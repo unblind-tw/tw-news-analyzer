@@ -1,7 +1,7 @@
 name: Threads Preview
 
 # 手動試跑：用 news_history.json 最新一期產生 Threads 貼文文字與圖卡，結果看本次執行的 Summary
-# 不會跑新聞分析、不會呼叫 Threads、不會發文；圖卡會推到 threads-cards 分支供預覽
+# 不會跑新聞分析、不會發文；只用權杖做唯讀檢查（帳號、發文額度）；圖卡會推到 threads-cards 分支供預覽
 on:
   workflow_dispatch:
 
@@ -32,9 +32,10 @@ jobs:
           pip install requests playwright
           command -v google-chrome || python -m playwright install --with-deps chromium
 
-      - name: 產生預覽（不發文）
+      - name: 產生預覽並檢查權杖（不發文）
         env:
           THREADS_AUTOPOST: preview
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "News Analyzer Bot"
