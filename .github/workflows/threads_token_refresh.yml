@@ -1,0 +1,39 @@
+name: Refresh Threads Token
+
+# Threads 長期權杖 60 天到期；每週一自動刷新一次（刷新後重新計算 60 天）
+# 需要兩個 Secrets：
+#   THREADS_ACCESS_TOKEN  目前的長期權杖（刷新後會自動覆寫成新的）
+#   GH_SECRETS_PAT        GitHub 細粒度個人存取權杖，只開這個 repo 的「Secrets：讀寫」
+# 注意：權杖要建立滿 24 小時才能刷新，剛設定好當天手動執行會失敗，屬正常
+on:
+  schedule:
+    - cron: '47 1 * * 1'   # 每週一台灣時間 09:47
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 刷新權杖並寫回 Secrets
+        env:
+          OLD_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+        run: |
+          set -euo pipefail
+          resp=$(curl -sS -G "https://graph.threads.net/refresh_access_token" \
+            --data-urlencode "grant_type=th_refresh_token" \
+            --data-urlencode "access_token=${OLD_TOKEN}")
+          new=$(printf '%s' "$resp" | python3 -c 'import sys,json; d=json.load(sys.stdin); print(d.get("access_token",""))')
+          if [ -z "$new" ]; then
+            err=$(printf '%s' "$resp" | python3 -c 'import sys,json; d=json.load(sys.stdin); print(d.get("error",{}).get("message","未知錯誤"))')
+            echo "❌ 刷新失敗：$err" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "::add-mask::$new"
+          days=$(printf '%s' "$resp" | python3 -c 'import sys,json; print(int(json.load(sys.stdin).get("expires_in",0))//86400)')
+          gh secret set THREADS_ACCESS_TOKEN --body "$new" --repo "$GITHUB_REPOSITORY"
+          echo "✅ Threads 權杖已刷新，新的有效期約 ${days} 天" | tee -a "$GITHUB_STEP_SUMMARY"

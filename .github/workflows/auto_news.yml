@@ -54,3 +54,26 @@ jobs:
           git config --local user.name "News Analyzer Bot"
           git add news_history.json
           git diff --staged --quiet || (git commit -m "Auto update news analysis" && git pull --rebase origin main && git push)
+
+      # ===== 以下為 Threads 自動發文（開關：Variables 的 THREADS_AUTOPOST = off／preview／on）=====
+      - name: Threads - 判斷這次要不要發
+        id: threads_check
+        env:
+          THREADS_AUTOPOST: ${{ vars.THREADS_AUTOPOST }}
+        run: python threads_post.py --check
+
+      - name: Threads - 安裝圖卡工具（中文字型＋Playwright）
+        if: steps.threads_check.outputs.should_post == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji
+          pip install playwright
+          # GitHub 的 Ubuntu 機器已內建 Chrome；萬一沒有才下載 Chromium
+          command -v google-chrome || python -m playwright install --with-deps chromium
+
+      - name: Threads - 產生圖卡並發文
+        if: steps.threads_check.outputs.should_post == 'true'
+        env:
+          THREADS_AUTOPOST: ${{ vars.THREADS_AUTOPOST }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python threads_post.py

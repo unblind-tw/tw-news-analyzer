@@ -1,0 +1,41 @@
+name: Threads Preview
+
+# 手動試跑：用 news_history.json 最新一期產生 Threads 貼文文字與圖卡，結果看本次執行的 Summary
+# 不會跑新聞分析、不會呼叫 Threads、不會發文；圖卡會推到 threads-cards 分支供預覽
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news-analyzer
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安裝圖卡工具（中文字型＋Playwright）
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji
+          pip install requests playwright
+          command -v google-chrome || python -m playwright install --with-deps chromium
+
+      - name: 產生預覽（不發文）
+        env:
+          THREADS_AUTOPOST: preview
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "News Analyzer Bot"
+          python threads_post.py
