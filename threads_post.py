@@ -399,6 +399,19 @@ def main():
              "", "**主文**", "```", post_text, "```", "", "**回覆**", "```", reply_text, "```"]
 
     if MODE == "preview":
+        token = os.environ.get("THREADS_ACCESS_TOKEN", "").strip()
+        if token:  # 只讀檢查：權杖是哪個帳號、發文權限與今日額度（不發文）
+            try:
+                me = api("GET", "me", token, fields="id,username")
+                lim = api("GET", f"{me['id']}/threads_publishing_limit", token, fields="quota_usage,config")
+                d = (lim.get("data") or [{}])[0]
+                total = (d.get("config") or {}).get("quota_total", "?")
+                ok_acct = "✅" if me.get("username") == EXPECTED_USERNAME else "❌ 帳號不符"
+                lines.insert(1, f"- 權杖檢查：{ok_acct} @{me.get('username')}｜發文權限正常，24 小時內已用 {d.get('quota_usage', '?')}／{total} 則")
+            except Exception as e:
+                lines.insert(1, f"- ⚠️ 權杖檢查失敗：{e}")
+        else:
+            lines.insert(1, "- 權杖檢查：未提供 THREADS_ACCESS_TOKEN，略過")
         summary(lines)
         return
 
