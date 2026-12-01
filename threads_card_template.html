@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<style>
+  /* --s 是字級縮放比例：內容太長時程式會自動調小，直到整張卡放得下 */
+  :root { --s: 1; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1350px; box-sizing: border-box; overflow: hidden;
+    background: #0e1117; color: #e2e8f0;
+    font-family: "Noto Sans CJK TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    padding: 64px 72px 56px;
+    display: flex; flex-direction: column;
+  }
+  #wrap { display: flex; flex-direction: column; flex: 1; }
+  .kicker { display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: #94a3b8; letter-spacing: 1px; }
+  .kicker b { color: #fbbf24; font-weight: 700; }
+  h1 { font-size: calc(60px * var(--s)); line-height: 1.25; margin: 24px 0 8px; color: #f8fafc; font-weight: 900; }
+  .sub { font-size: calc(29px * var(--s)); color: #cbd5e1; margin: 0 0 calc(28px * var(--s)); line-height: 1.5; }
+  .block { border-radius: 20px; padding: calc(22px * var(--s)) 30px; margin-bottom: calc(18px * var(--s)); }
+  .block h2 { margin: 0 0 8px; font-size: calc(29px * var(--s)); font-weight: 800; display: flex; align-items: center; gap: 12px; }
+  .block p { margin: 0; font-size: calc(27px * var(--s)); line-height: 1.55; color: #e2e8f0; }
+  .fact { background: #161b26; border: 2px solid #263041; }
+  .fact h2 { color: #f8fafc; }
+  .blue { background: rgba(59,130,246,0.12); border: 2px solid #3b82f6; }
+  .blue h2 { color: #93c5fd; }
+  .green { background: rgba(34,197,94,0.12); border: 2px solid #22c55e; }
+  .green h2 { color: #86efac; }
+  .gap { background: rgba(251,191,36,0.10); border: 2px dashed #fbbf24; }
+  .gap h2 { color: #fcd34d; }
+  .sw { width: 22px; height: 22px; border-radius: 5px; display: inline-block; flex: none; }
+  .footer { margin-top: auto; padding-top: 12px; display: flex; justify-content: space-between; align-items: flex-end; font-size: 24px; color: #94a3b8; line-height: 1.5; }
+  .brand { color: #f8fafc; font-weight: 800; font-size: 30px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div class="kicker"><span><b>🔍 政治解盲</b>｜{{HEADLINE}}</span><span>{{DATE}} {{PERIOD}}</span></div>
+  <h1>{{TOPIC}}</h1>
+  <p class="sub">比對 {{COUNT}} 篇原生媒體報導，攤開兩邊各自較少看到的內容</p>
+
+  <div class="block fact">
+    <h2>📌 事實摘要</h2>
+    <p>{{FACT}}</p>
+  </div>
+
+  <div class="block blue">
+    <h2><span class="sw" style="background:#3b82f6"></span>只看泛藍／泛白媒體</h2>
+    <p>{{BLUE}}</p>
+  </div>
+
+  <div class="block green">
+    <h2><span class="sw" style="background:#22c55e"></span>只看泛綠媒體</h2>
+    <p>{{GREEN}}</p>
+  </div>
+
+  <div class="block gap">
+    <h2>🧩 兩邊都沒講清楚</h2>
+    <p>{{GAP}}</p>
+  </div>
+
+  <div class="footer">
+    <div><span class="brand">unblindnews.com</span><br>LINE 免費查：lin.ee/PTTOEMY</div>
+    <div style="text-align:right">AI 自動整理，可能有誤<br>出處見官網{{PERIOD}}</div>
+  </div>
+</div>
+</body>
+</html>
