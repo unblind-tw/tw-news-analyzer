@@ -41,6 +41,15 @@ GRAPH = "https://graph.threads.net/v1.0"
 EXPECTED_USERNAME = os.environ.get("THREADS_USERNAME", "unblindnews")  # 防呆：權杖不是這個帳號就不發
 LINE_URL = "https://lin.ee/PTTOEMY"
 SITE_URL = "https://unblindnews.com"
+THREADS_SITE_URL = SITE_URL + "/t"  # Threads 專用入口（內容同首頁），Cloudflare 路徑統計可分辨從 Threads 來的造訪（20261203）
+# 主文結尾的提問，依日期輪替，避免每天同一句（20261203 改短版主文）
+QUESTIONS = [
+    "你平常比較常看哪一邊的報導？",
+    "圖卡裡兩邊漏掉的，你覺得哪一個比較重要？",
+    "圖卡裡的哪一點是你原本不知道的？",
+    "你覺得還有哪個角度，兩邊都沒講？",
+    "看完圖卡，跟你原本的印象一樣嗎？",
+]
 
 MODE = (os.environ.get("THREADS_AUTOPOST") or "off").strip().lower()
 MAX_POST_WEIGHT = 470  # 官方上限 500，留一點緩衝
@@ -140,33 +149,37 @@ def topic_tag_of(topic):
     return tag or "政治解盲"
 
 
+def question_of(f):
+    digits = re.sub(r"\D", "", f.get("id", "")) or "0"
+    return QUESTIONS[int(digits[:8]) % len(QUESTIONS)]
+
+
 def build_post_text(f):
-    limits = {"fact": 120, "blue": 100, "green": 100, "gap": 90}
+    """短版主文（20261203 起）：開頭一句事實＋一個提問，藍綠盲點和缺失拼圖交給圖卡。"""
+    limit = 90
     while True:
         text = "\n".join([
             f"🔍 {HEADLINE.get(f['period'], '今晚解盲')}｜{f['topic']}",
             "",
-            f"📌 {safe_cut(f['fact'], limits['fact'])}",
+            safe_cut(first_sentences(f["fact"], 1), limit),
             "",
-            f"🟦 只看泛藍／泛白媒體，{safe_cut(f['blue'], limits['blue'])}",
+            f"只看藍營或只看綠營的媒體，各會漏掉什麼？還有一件事兩邊都沒講清楚 👉 我們比對 {f['count']} 篇原生報導，整理在圖卡。",
             "",
-            f"🟩 只看泛綠媒體，{safe_cut(f['green'], limits['green'])}",
+            question_of(f),
             "",
-            f"🧩 兩邊都沒講清楚：{safe_cut(f['gap'], limits['gap'])}",
-            "",
-            f"（AI 自動整理，比對 {f['count']} 篇原生報導，可能有誤；各段出處見官網{f['period']}）",
+            f"（AI 自動整理，可能有誤；出處見官網{f['period']}）",
         ])
         if text_weight(text) <= MAX_POST_WEIGHT:
             return text
-        limits = {k: v - 10 for k, v in limits.items()}
-        if min(limits.values()) < 40:
+        limit -= 10
+        if limit < 40:
             raise RuntimeError("貼文縮到最短仍超過字數上限")
 
 
 def build_reply_text():
     return (f"🔗 想自己查其他新聞？免費加 LINE「隨手解盲」：{LINE_URL}\n"
             "丟關鍵字或新聞網址，就會列出藍綠白各自的盲點和報導出處。\n\n"
-            f"📊 每天早中晚報完整分析、媒體分類清單 👉 {SITE_URL}")
+            f"📊 每天早中晚報完整分析、媒體分類清單 👉 {THREADS_SITE_URL}")
 
 
 # ==========================================
