@@ -1,0 +1,138 @@
+[
+ {
+  "id": "20261204_1145",
+  "date_str": "2026-12-04 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "盧秀燕 補選",
+  "headline": "KMT Figures Propose By-Election Bids for Senior Politicians, Prompting Response from Lu",
+  "what_all_sides_report": "Following the local elections, KMT members proposed that figures including Taichung Mayor Lu Shiow-yen and Legislative Speaker Han Kuo-yu run in upcoming legislative by-elections. Lu responded by thanking supporters and stating that the legislature needs new blood. Taipei Mayor Chiang Wan-an stated that the party has a nomination mechanism and emphasized the need for party reform.",
+  "missed_if_blue_only": "Criticisms from smaller parties regarding internal calculations to secure a legislative majority, alongside local grassroots opposition and actual winning-odds risks.",
+  "missed_if_green_only": "Grassroots demands within the Kuomintang for sweeping party reform and the maximization of opposition strength during thank-you tours.",
+  "nobody_explained": "The specific statutory schedules, exact vacancy handover dates, or detailed election administrative plans for the eight legislative by-elections.",
+  "source_trail": "CTS first reported Lu Shiow-yen's initial response on 2 December at 18:33, followed by expanded coverage on 3 December regarding Chiang Wan-an's remarks and commentary.",
+  "reliability_verdict": "Lu Shiow-yen's public statement that the legislature needs new blood and her avoidance of a direct run are confirmed facts. Interpretations regarding strategic motives, 2028 preparations, and commentators' recommendations remain political analyses and speculations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised strategic rationales, such as commentators' suggestions that running for a by-election could help build political momentum and create a turning point for a 2028 presidential bid."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "Newtalk",
+     "SETN"
+    ],
+    "summary": "Emphasised inside accounts and political challenges, framing a potential run as an uphill battle and highlighting internal party difficulties regarding the 2028 outlook."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 9,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "「五虎將」戰立委補選？盧秀燕表態了「國會應該注入新血」",
+    "url": "https://www.chinatimes.com/realtimenews/20261204001867-260407",
+    "time": "2026-12-04 10:23"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "影／國民黨立委補選有人建議她回鍋 盧秀燕：國會該注入新血",
+    "url": "https://udn.com/news/story/125082/9919619",
+    "time": "2026-12-03 20:22"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕選不選2028？陳學聖：選！不會改變",
+    "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5662570",
+    "time": "2026-12-04 01:08"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "接國民黨團總召？被點名「親征台中立委補選」 盧秀燕1理由表態了",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6bXdGbEFvSDF3OEhXblV1ZXY5SjVuMjg4d2g0R2tERzdLd0JUOHhPLVk5dS1Sb1BLWkVuaHRnVlUtMjNnZzkxTElyRHFxT3NuU1dUeFRmTXdZbmc?oc=5",
+    "time": "2026-12-04 11:37"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "國民黨立委補選布局 盧秀燕：國會應注入新血",
+    "url": "https://news.ebc.net.tw/news/politics/583843",
+    "time": "2026-12-04 11:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "拱盧秀燕補選根本「叫博士重讀大學」！江和樹揭背後盤算劍指白營",
+    "url": "https://www.nownews.com/news/6898092",
+    "time": "2026-12-04 09:55"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-04 14:25"
+ }
+]
