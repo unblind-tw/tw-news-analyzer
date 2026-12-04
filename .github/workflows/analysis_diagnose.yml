@@ -4,23 +4,25 @@ name: Analysis Diagnose
 #   fetch        只跑新聞抓取：看拿得到幾篇原始網址、內文抓取成功幾篇與失敗原因（不呼叫 AI，不花錢）
 #   consistency  對已存的某一期跑一致性檢查（呼叫 1 次 Gemini）
 #   full         完整試跑一期：抓取＋AI 分析＋檢查，結果只顯示在 Summary（呼叫 2～5 次 Gemini）
+#   english      對已存的某一期試產英文版，只顯示在 Summary（呼叫 1～2 次 Gemini）
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "fetch＝抓取診斷（免費）；consistency＝一致性檢查；full＝完整試跑但不寫入"
+        description: "fetch＝抓取診斷（免費）；consistency＝一致性檢查；full＝完整試跑但不寫入；english＝試產英文版"
         type: choice
         options:
           - fetch
           - consistency
           - full
+          - english
         default: fetch
       topic:
         description: "fetch 用：議題關鍵字（留空＝最新一期的議題）"
         type: string
         default: ""
       entry_id:
-        description: "consistency 用：期別 id，例如 20261203_1145"
+        description: "consistency、english 用：期別 id，例如 20261203_1145"
         type: string
         default: "20261203_1145"
 
@@ -61,3 +63,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python fetch_and_analyze.py --dry-run
+
+      - name: 試產英文版（不寫入）
+        if: inputs.mode == 'english'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DIAG_ENTRY: ${{ inputs.entry_id }}
+        run: python english_edition.py --entry "$DIAG_ENTRY" --dry-run
