@@ -1,5 +1,273 @@
 [
   {
+    "id": "20261204_1845",
+    "date_str": "2026-12-04 18:45",
+    "period": "晚報",
+    "topic": "國防預算",
+    "article_count": 30,
+    "fulltext_count": 8,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "google": 34,
+      "bing": [
+        5,
+        7
+      ],
+      "bing_new": 4,
+      "fetchable": 10,
+      "tried": 9,
+      "page": 8,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：國防預算\n**【多方對照事實摘要】**：立法院外交及國防委員會初審明年度國防預算，國民黨立委馬文君提案刪凍引發朝野交鋒。民眾黨主席黃國昌批首輪刪減比例僅0.0068%形同「審了個寂寞」，遭民進黨立委沈伯洋反擊分母分子皆算錯。綠營批評藍委濫刪潛艦國造與飛安預算，在野則聚焦陸軍阿帕契模擬器採購超支爭議要求究責。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜黃國昌與沈伯洋因預算刪凍比例隔空交火\n**【當事人表態對照】**：\n- ⬜ 黃國昌：首輪國防預算刪減僅0.0068%形同審了個寂寞，並質疑阿帕契模擬器案超支586倍。\n- 🟩 沈伯洋：反擊黃國昌計算預算刪凍比的分母與分子皆出錯，批其刻意帶風向。\n- 🟦 馬文君：針對明年度國防部預算提出266案進行刪減與凍結。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、聯合新聞網、TVBS新聞、經濟日報|聚焦黃國昌指控刪減比例低與阿帕契模擬器超支586倍，並報導馬文君提266案審查內容（見中時新聞網、聯合新聞網報導）。|行政部門預算編列與執行有重大疏失，在野黨監督理所當然。|\n|泛綠傾向|鏡週刊、自由時報、三立新聞、民視新聞網|強調沈伯洋秒打臉黃國昌分母分子算錯，並抨擊國民黨立委濫刪國防預算影響國安與飛安（見鏡週刊、自由時報報導）。|在野黨為政治鬥爭無理阻撓國防自主與國軍建軍備戰。|\n|公媒／通訊社與商業綜合|FTNN新聞網、鏡新聞、NOWnews今日新聞、ETtoday新聞雲|綜合報導立委攻防、日本防衛預算爭議及綠營對馬文君提案之批評（見FTNN新聞網、鏡新聞報導）。|提供多方衝突焦點與國際防衛動態的綜合視角。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌批評國防預算首輪刪減比例僅0.0068%、刪凍比1.91%一事，泛藍媒體（如中時新聞網、TVBS新聞）聚焦於引述其「審了個寂寞」及質疑阿帕契模擬器超支586倍的監督力道；泛綠媒體（如自由時報、鏡週刊）則大篇幅報導民進黨立委沈伯洋反擊黃國昌「分母分子都算錯」及批評其雙標。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風総評**：本時段由在野黨以「預算刪凍比例極低」與「採購超支」率先發動議題設定，執政黨立委則隨即以「計算基礎錯誤」與「阻礙國防自主」展開強勢反擊，形成國會議員社群隔空交鋒的攻防態勢。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白報導漏掉沈伯洋指出黃國昌計算預算分母應為6918億而非1兆多元的具體修正數據（見鏡週刊、自由時報報導）。行政院長卓榮泰強調國民黨立委每一條都全刪將導致國防空洞的說法（見聯合新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：綠營報導漏掉黃國昌質疑陸軍阿帕契模擬器維持案超支美方586倍的具體金額與監督細節（見中時新聞網、TVBS新聞報導）。國防部長顧立雄回應該案屬於行政疏失而非違法的爭議說明（見中時新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月4日凌晨0時，中時新聞網與鏡週刊率先發布黃國昌質疑預算刪減比例與沈伯洋留言反擊的報導；隨後聯合新聞網、自由時報、TVBS等媒體於上午陸續跟進立委臉書交鋒與國會質詢細節；下午民進黨發言系統與各家媒體進一步擴大報導馬文君提案刪凍金額及綠營批評。\n- **🔗 真正消息源頭]**：民眾黨主席黃國昌與民進黨立委沈伯洋於社群媒體臉書之公開貼文與留言互動。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於口水攻防與首輪刪凍比例時，均未詳細說明立法院第一輪初審保留之59案及第二輪協商的法定程序與確切影響範圍。\n- **🛡️ 消息可靠度評分**：78分\n  - **具名來源（22/25分）**：核心說法皆來自黃國昌、沈伯洋、卓榮泰、馬文君等具名政治人物之公開貼文與國會質詢記錄。\n  - **跨陣營共識（20/25分）**：預算初審案量、刪凍金額數據及雙方互槓事實獲跨陣營媒體共同證實，但對數據解讀歧異大。\n  - **具體數據與文本（21/25分）**：報導中包含具體預算總額、刪減金額、凍結數字及提案案數。\n  - **單一來源風險控管（15/25分）**：部分攻防過度依賴政治人物個人臉書貼文及隔空喊話，缺乏第三方獨立單位的全面預算審查評估。\n  - **查證結論**：立法院預算初審數字與立委發言為「已確認事實」，但刪凍比例之計算方式與預算刪減之實質影響則屬於「各政黨政治解讀與攻防口水」。",
+    "sources": [
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "批國防預算刪刪刪？ 白委反嗆初步刪減、凍結不到2％根本「照單全收」 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261204001670-260417",
+        "time_str": "2026-12-04 00:00",
+        "timestamp": 1796313600.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "黃國昌批立法院國防預算「審了個寂寞」 沈伯洋留言嗆：分母分子都錯 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/mirrordaily_101974",
+        "time_str": "2026-12-04 00:00",
+        "timestamp": 1796313600.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "馬文君提266案刪凍預算國防預算 卓榮泰：每一條都全刪無法接受 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9920765",
+        "time_str": "2026-12-04 03:26",
+        "timestamp": 1796325960.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "日本5年國防預算擬從80兆砍至50兆！前陸上幕僚長痛批：無異於對外喊「儘管攻打台灣」 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/602471",
+        "time_str": "2026-12-04 03:28",
+        "timestamp": 1796326080.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "黃國昌轟國防預算「審了個寂寞」！沈伯洋：老師你的分母和分子都錯 - 自由時報",
+        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5662627",
+        "time_str": "2026-12-04 10:30",
+        "timestamp": 1796351423.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "酸國防預算刪1.91%「審個寂寞」 黃國昌轟阿帕契超支586倍要究責 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4060568",
+        "time_str": "2026-12-04 10:36",
+        "timestamp": 1796351760.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "沈伯洋稱國防預算凍刪比算錯 黃國昌批可恥：超支挪用視而不見？ - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6aWg4bnVXM0hfNl9kX3pGV3FtNmJVQzNoY3VvYzQzOWdfN2RoWTdJcElObHo2d2JPc1VzQVhoR0xhbUE1NUpGNU92RDdVd0lJ0gFWQVVfeXFMTXZ2WHp5MWQzeE5UUEp3dGJTMlRPRlhWVWtwUnQybE1yYXVjVjNrYjFVT0hueExFLUF2RWUteHJxc2lieGVHeUx6enRDQ3lpaEI0YmRuWEE?oc=5",
+        "time_str": "2026-12-04 11:18",
+        "timestamp": 1796354330.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "黃國昌嗆國防預算「審了個寂寞」！沈伯洋神KO：分母和分子都錯　網讚爆 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11MG5CWlNxWDFnUVhGNnpTejNkVzE0Y1owZUt0SlROSkZISHJXMU5uVmZtNGx6Um84OU80UWU5VlNxYTJIcWlaOdIBTEFVX3lxTFA1MHA5bU5vN040ZnhuUHZKb0RDb0lOOUJFRWY2VWRqYXJVNDhVVTBaRkNiRUYtdEVfQ053cklRRXB1WTFnaGh4N3lNd3I?oc=5",
+        "time_str": "2026-12-04 11:26",
+        "timestamp": 1796354760.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "場外交鋒！國防預算初審 黃國昌、沈伯洋臉書互槓 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oazh3YndfQU1DaHN1Y0pFZjJNVnpSbXFqMTlOR09oQm02V2psQjJXNkxEeVZpalZLRTBGU2FNY3Z4d0dmZ2RIUGZObW45UkF2NjlDOEVId245SmVmT3J1M21kYWF2WjdFTVHSAW9BVV95cUxNeHcwSWd1TFdHNTRHQl83X1lBRGh3VmJfSVhEa2dONHlXc3BWV012RmFBQ1pTNXl1cUZaRWdvMUczYVpvTTdob2lfcW91ajdkaGJzbnl4WjgwTmh4WlVZMFRwMTdlY1EweWwzV0hVUjg?oc=5",
+        "time_str": "2026-12-04 11:44",
+        "timestamp": 1796355871.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "日大砍國防預算！前自衛隊高層重話批：形同對中釋出攻台訊號| 國際焦點| 全球 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94VHhTYUJSX2p3SW1jdF96XzF2RDh0OE1HRjlnUk4wOEpVcllEeU9ib19LNS1jc3NfRzZxNmozQkVBRi1LNWFEVXJNZkZwcWpa?oc=5",
+        "time_str": "2026-12-04 11:54",
+        "timestamp": 1796356449.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "黃國昌與沈伯洋臉書開戰！為國防預算互控帶風向 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4060616",
+        "time_str": "2026-12-04 12:17",
+        "timestamp": 1796357820.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "國防預算連爆爭議！阿帕契超支586倍 電池清運一年變三年 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RME40blg0SmQ1RUZvTlM0empSRVR0Tk0zeFZiN2pRSUs4M0ItZWR1WkZzN3dNZGlGdXhHa2VJd1lVNm1jLWk4TlBMSDRiaHd5YUHSAVdBVV95cUxQUkNISXRBUldtdERsNmM4a0hlMmRSdWVZMlFRZmhRNGdYM0FFRFlVSDRqekNXTmcwVWNTYzRWSTBGdF83UU9Tc3lkMzRWa3drcS1XQ3N2WDQ?oc=5",
+        "time_str": "2026-12-04 12:24",
+        "timestamp": 1796358292.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "為明年國防部預算槓上 沈伯洋酸黃國昌：數學不會就是不會 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfcUliSHV5dl82amt3d0swdkMxWE5LU0NVWlZINWJ4UzdObUItekxhV0dvZnFTVkxMNlFEZzhmWjhCRjNMWDlzbGlKbkZCay1u0gFWQVVfeXFMUDJSQUVramxJcW94MXY5azgtYk5MbzQ5aWI3VV9XeTZTMWd3UXZ1ZXk0OGFsbDYyWnhRUjR0RDhoRGVLaEpkc25jTkZoY2J0WENlZlBkc1E?oc=5",
+        "time_str": "2026-12-04 12:46",
+        "timestamp": 1796359600.0
+      },
+      {
+        "source": "品觀點",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "一年變三年、4900萬變4430萬 馬文君轟電池清運案藏貓膩 國防部認了 - 品觀點",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaXQxYVFOVzdqaDc0TEdPRC1tZHBnWTBhSUI1NjM4M0M5bWt5MHZfRWlfWUJ6NkNYTXJ5aDN2ZjdtOEpFdHprRGZraVFmMmNHbS1hMw?oc=5",
+        "time_str": "2026-12-04 13:31",
+        "timestamp": 1796362305.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "從潛艦到機場都不放過！ 綠營批：國民黨重演濫刪國防預算 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wcHE3NF9oU2gycjd0UXdPaUVfN0p1eGlfcmhLYXZKUXVaNFdxU3V6bzJBclI1RWNBTXlwY2lIeDlTNTRhN1R2VEVJa0RMbm10RnJ2bXpFWl9KVDI0cXJPM0ZUQXlFaWJwdXfSAW9BVV95cUxNVkNpOXBTTjZtdEJmcEJLQUNBWUstdDUyUTROd041eUVEUmdOVUNpVVJYOGpqbU9JdEt0QW56TXg0bzM2Nlp5WTlicVpjQ2dVaHNtb3pyV2d2dEJseklrbmxjVjVtcm00VVlfWnhsckU?oc=5",
+        "time_str": "2026-12-04 13:32",
+        "timestamp": 1796362360.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "黃國昌稱預算審了個寂寞 沈伯洋轟雙標：之前怎稱是在保護國防？ - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd01OMFFBeWI4ZXFVeU1acnRSQ1NUVVB1SHF0cExLM19lRC1CazJnXzJBcThtWGI2MS1sd3VFUHdjcTBMVFpQSXNIanF5Mjhta1hWZGJ5RUhBdl90Yy1BZFd3MHM2M19pUVF3R3FvS3NpM0xqeDQ4VzAzNEM2VUdUdVZ3ZFgxZw?oc=5",
+        "time_str": "2026-12-04 13:37",
+        "timestamp": 1796362620.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "民進黨批藍委刪凍國防預算連飛航安全也不放過| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Nb3A2dGVBM2lJLTFoYUF3ZzI5Q1pPLUgyXzllUnFwR0k3TlNpeEdoREpVTThReTBGZWVfd1NSOEoyY0tYLVBWSkJKUElyRVRl?oc=5",
+        "time_str": "2026-12-04 14:13",
+        "timestamp": 1796364795.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "黃國昌批國防預算「審了個寂寞」 沈伯洋轟帶風向：分子分母都錯了| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90RUJwWDBUc1RMTmJoLTBJa0praWFwQXI3alpjY2ZveHE0aEtvandmZDI1QmVZSWFNVTl2U084elVJQjZvMWdPWndpMlBFa0NkZ0o2T1NNMWkzcFlM?oc=5",
+        "time_str": "2026-12-04 14:27",
+        "timestamp": 1796365677.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "日擬大砍國防預算！前自衛隊高官：如同對中宣告「儘管攻打台灣」 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MRy1DNEJBLTY5b3JOY0FPUi1kODloYkQyR09iZVhwX2VsVWRjcEVjR3VUcllsemZnVTdTYXI5bG9jaTFoQ2gyOFJleTdRanNtVWUtaUY1VDRkMTFyUnfSAUtBVV95cUxQb0Z2UmN1R3hBSFpVVUVLbUJublRuQVYwbWtVOEY0MUJWZVhUR2VnRkZydGVEYXZFbkx4T0V5c0FSYVFJZjZwZmFjVWc?oc=5",
+        "time_str": "2026-12-04 14:53",
+        "timestamp": 1796367180.0
+      },
+      {
+        "source": "元丰傳媒",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "馬文君表示：林楚因拿我在委員會審查國防預算.提出266案. 刪凍500多億元 - 元丰傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzb2NYSS1sOVBWcl9pZHJXdnA2aVJHNE0xV1NrdVU5V0xrNHVZMm1RSzRrMV9QYkU4WXNUb3pIMnY2b3NkUWY5aHNHQWlDQjNZazlEUUhxaWIyRlFnaUtfT1R4THpNNXd1?oc=5",
+        "time_str": "2026-12-04 15:05",
+        "timestamp": 1796367935.0
+      },
+      {
+        "source": "民主進步黨",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "一人提266案、擬刪凍國防預算逾500億元 民進黨：國防自主禁不起藍委一再阻撓 - 民主進步黨",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhei1KRmxBX1pzRlByLXdnZVpLalI4RENzRUhvd1RiaVpLTHE2OHJHWEd4RUxVNm1lUHllTmFTWERqU0xBbGZyR3laTzJqcE1GUy1OOThB?oc=5",
+        "time_str": "2026-12-04 15:06",
+        "timestamp": 1796367995.0
+      },
+      {
+        "source": "FTNN新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "馬文君一人提266案刪凍逾500億！綠批：連裝備汰換維修、飛安設施整建都不放過 - FTNN新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kODFCU19SYkc3RnFKaGZ4Zy0zN2R2b1dKSUEzdzNEemVEcEE0NkN5WkdqOEw0OC1oVnNQQ2FqdU1CUXF3UENFVDhwbw?oc=5",
+        "time_str": "2026-12-04 15:24",
+        "timestamp": 1796369040.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "黃國昌批國防預算刪凍比例超低「審了個寂寞」 沈伯洋親回：你分母分子都錯 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybmxPeG5MM3Rya0tSYTVQbGMxcFZWWlZlTlE2UW52aHRFU2ItYzhmNnFmU2Y5SEZzel9GUkhrRnBlN05kdGxLWkhIcWdMTnRhM3l3RHpoaEtHckE?oc=5",
+        "time_str": "2026-12-04 16:14",
+        "timestamp": 1796372040.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "馬文君砍國防預算「跑道整建也凍」　綠轟：軍民安全不該成政治攻防代價 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41ZXM4b1IyWk5KNGpYcEVHMlNmSEtzRXRQY3RNOGs5cFJyR2ZkaHppRDFoSnB4QWZobl9Gd3hseVNycGRfeVFnV3oyNFbSAUxBVV95cUxONWVzOG9SMlpOSjRqWHBFRzJTZkhLc0V0UGN0TThrOXBSckdmZGh6aUQxaEpweEFmaG5fRnd4bHlTcnBkX3lRZ1d6MjRW?oc=5",
+        "time_str": "2026-12-04 16:22",
+        "timestamp": 1796372520.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "國防預算議題槓上　沈伯洋、黃國昌交鋒 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9920640",
+        "time_str": "2026-12-04 16:36",
+        "timestamp": 1796373408.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "再批馬文君濫刪國防預算　民進黨：攸關飛航安全也未能倖免 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6898232",
+        "time_str": "2026-12-04 16:42",
+        "timestamp": 1796373722.0
+      },
+      {
+        "source": "天天上新聞",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "民進黨批馬文君刪凍國防預算波及清泉崗跑道整建 馬文君稱凍結非刪除 - 天天上新聞",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKWE9uOGhXRGJTMXEyazNHeWFjeGVQWEtEODdvdG55NzhXXzFodUdMMEtTR0F2Q0duS29zb3pNWTJ6T0VzUWZ4MW10VzFsZzA?oc=5",
+        "time_str": "2026-12-04 17:14",
+        "timestamp": 1796375699.0
+      },
+      {
+        "source": "民視新聞網",
+        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+        "title": "快新聞／黃國昌又翻車了！批國防預算「審了個寂寞」再槓沈伯洋 遭本人秒打臉 - 民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83TGpmVmpfVE5QNmc5eWV3bFE5S0lJLXhIVmlwZTdXT0FESkdieGVlakRJeEw1dW8xZkp2Z1JwMXhTZlhaSWRzUXN2aVJ6ZFR2bWZfMFcyMGhpRmFNMlR3UA?oc=5",
+        "time_str": "2026-12-04 17:22",
+        "timestamp": 1796376122.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "馬文君提266案刪凍預算國防預算卓榮泰：每一條都全刪無法接受| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MM1NxbGQyZUY4VnFkS2w4dlFNQ0dJeFdmUnRYMmJaTWNiOTRyT2RUNmxpQkJpTlktS0hqUGExdlViR0tBYUZrUUl3NWJ3bjBlQXRlNzN6Y2VGU21TdG5MUGsxVGpaQmYwTlpfNks1dm14QQ?oc=5",
+        "time_str": "2026-12-04 17:26",
+        "timestamp": 1796376373.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "黃國昌稱國防預算刪凍比例低　沈伯洋：分母分子都錯 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261204sot1814001",
+        "time_str": "2026-12-04 18:14",
+        "timestamp": 1796379240.0
+      }
+    ]
+  },
+  {
     "id": "20261204_1145",
     "date_str": "2026-12-04 11:45",
     "period": "午報",
@@ -6943,257 +7211,6 @@
         "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOVFpRSlVEV2lpcDhuZHd4TWNlMmVhbnNCWWZaNXYyb2U3cE9uRWcwT2FsS3Vwc1FtM2tiazlFY2dBVmtCNFM3R3d1TFNLazg3QnhXd0hWamtwSEMtMnFPTGFQVnAtdDdPQVVZUGNrdWpyYmxnMi1YNDFSSlFyQVRZTGRYcXJRdm1sMFFkR3lQbGY2Z2Exam1sMzRFZUJ5akhobkNLaEE3eFRTSHhjQXcySm9RZ1lkQ2YwRkJvbzBsdDBSZ1MxaS0xbEdhSzkwc1pfenlqdUhUNGUzdF80ODUwWURYVi1vWVRIMlBVeXlsRFFoYU9aeEczOTM3OTVZbG4zYVA3V01lWEx5RTZ1Z1huVmJ4VXBoblExS2pneG55Vy0tNncwbGc3WXhhRFk0b3dyRUxSY2ZmVm1JOWhlOGtGNE5UR1RsQ1p4MjNsM3VGUTJEcnhSbWI3cHdXcjhNdkgzazBnbHE3X3QtUy12TEo1bFNiY0Jubi1INmpYVVdNS21uS2U4bWx5allpdHlmSUl3WTlwekFINGpQXzctdWp3amM5NVNEMjNyRFFibHFtUTlIVnQ0aWFEVkxOMUVYWXVNWC1Hbi1BTVg?oc=5",
         "time_str": "2026-11-26 07:42",
         "timestamp": 1795650176.0
-      }
-    ]
-  },
-  {
-    "id": "20261125_1946",
-    "date_str": "2026-11-25 19:46",
-    "period": "晚報",
-    "topic": "緊急應變小組",
-    "article_count": 30,
-    "fulltext_count": 5,
-    "report": "### 🎯 本時段焦點政治議題：緊急應變小組\n**【多方對照事實摘要】**：民進黨於2026年11月25日中常會宣布，將在11月28日九合一選舉投票日開設開票中心與緊急應變小組，由秘書長徐國勇與總統府資政邱義仁擔任召集人，並配置律師團應對突發狀況。黨主席賴清德呼籲國人踴躍投票衝高投票率，徐國勇則提醒黨公職謹言慎行，避免歧視言論。\n\n**【議題主導陣營】**：🟩 泛綠傾向｜民進黨主動宣布應變小組成立，並藉此催票與規範選風。\n\n**【當事人表態對照】**：\n- 🟩 民進黨：宣布於11月28日開設開票中心與緊急應變小組，由徐國勇、邱義仁擔任召集人，並進駐律師團應對突發狀況 (見三立新聞網、聯合新聞網)。\n- 🟩 賴清德 (民進黨主席)：呼籲國人踴躍投票，衝高投票率，強調選票決定未來生活，並檢視候選人政見與價值觀 (見知新聞、聯合新聞網、TVBS新聞網)。\n- 🟩 徐國勇 (民進黨秘書長)：提醒黨公職在選前務必謹言慎行、戒慎恐懼，嚴防失言，特別是避免歧視女性言論 (見三立新聞網、太報 TaiSounds、TVBS新聞網)。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 Training for the `緊急應變小組` (Emergency Response Team) is crucial, especially given the context of election monitoring and legal support. Let's break down the requirements and potential challenges.\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體\n| 泛綠傾向 | 三立新聞網、太報 TaiSounds、自由時報、Newtalk新聞、鏡週刊Mirror Media\n| 泛藍傾向 | UDN、聯合新聞網、TVBS新聞網、中天新聞網\n| 泛藍傾向 | UDN、聯合新聞網、TVBS新聞網、中天新聞網 (繼續閱讀)\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：接任閣揆？卓揆公開喊話「在政院等你」 陳其邁笑回這句| 政治 | 要聞 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：批司法讓毒梟60萬交保免監控 黃國昌：柯文哲竟被賴清德羞辱 - UDN\n| 泛藍傾向 | udn 【泛藍傾向（聯合報系）】 | 標題：「戒急用忍」抗衡中國學者回憶決策過程| 政治 | 要聞 - udn\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：綠委：中共介選手法非法挹注資金、廉價機票動員返台| 政治 | 要聞 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：肖像被放入沈伯洋助選影片 葛來儀親回提問：我反對 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：美選之後 外交部：拓展維繫友台力量 把握時間推動避免雙重課稅 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：【重磅快評】黃仁勳獲美背書賴政府還要繼續以國安之名獵巫？ | 政治 | 要聞 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：林智群挺水庫光電板轟就妳最聰明？ 陳沂「連三問」4字狠反擊 - UDN\n| 泛藍傾向 | 聯合新聞網 【泛藍傾向（聯合報系）】 | 標題：民進黨組投票日緊急應變小組 徐國勇、邱義仁任召集人 - 聯合新聞網\n| 泛藍傾向 | TVBS新聞網 【泛藍／商業綜合傾向（關注藍營動態與民生監督）】 | 標題：綠部署開票設「緊急應變小組」 賴清德喊話：一起衝高投票率 - TVBS新聞網\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：不要因為討厭民進黨引進共產黨？張雅屏：別讓話術控制我們思考 - UDN\n| 泛藍傾向 | udn 【泛藍傾向（聯合報系）】 | 標題：民進黨組投票日緊急應變小組徐國勇、邱義仁任召集人| 2026九合一選舉 - udn\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：傅崐萁指沈伯洋拿境外資金4800萬免賠 上訴二審 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：趙少康風雨中巧遇車掃「有揮手」 蔣萬安致電還原當下狀況 - UDN\n| 泛藍傾向 | UDN 【泛藍傾向（聯合報系）】 | 標題：選前3天宜蘭員山鄉長交保 妻子黃雯如續拚選戰按部就班走行程 - UDN\n| 泛藍傾向 | TVBS新聞 【泛藍／商業綜合傾向（關注藍營動態與民生監督）】 | 標題：綠部署開票設「緊急應變小組」 賴清德喊話：一起衝高投票率 - TVBS新聞\n| 泛藍傾向 | 中天新聞網 【深藍／強烈監督執政黨傾向（旺中集團）】 | 標題：清大垃圾堆突竄火！師急拿滅火器控制 校方：無人受傷無財損 - 中天新聞網\n| 泛綠傾向 | 三立新聞網 【泛綠傾向（親執政黨，常聚焦批判藍白陣營）】 | 標題：迎戰1128！民進黨設「緊急應變小組」律師團進駐 徐國勇、邱義仁親坐鎮 - 三立新聞網\n| 泛綠傾向 | 太報 TaiSounds 【泛綠／本土自由派傾向】 | 標題：投票日成立緊急應變小組 徐國勇再喊話謹言慎行：勿出現歧視言論 - 太報 TaiSounds\n| 泛綠傾向 | 自由時報 【泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）】 | 標題：戒慎恐懼！民進黨設緊急應變小組 邱義仁、徐國勇坐鎮 - 自由時報\n| 泛綠傾向 | 三立新聞 【泛綠傾向】 | 標題：迎戰1128！民進黨設「緊急應變小組」律師團進駐　徐國勇、邱義仁親坐鎮 - 三立新聞\n| 泛綠傾向 | 太報 TaiSounds 【泛綠／本土自由派傾向】 | 標題：投票日成立緊急應變小組徐國勇再喊話謹言慎行：勿出現歧視言論| 政治焦點 - 太報 TaiSounds\n| 泛綠傾向 | Newtalk新聞 【泛綠／本土派傾向】 | 標題：沈伯洋喊「市民之夜」超精彩！吳思瑤揭曉神秘嘉賓| 政治 - Newtalk新聞\n| 泛綠傾向 | 鏡週刊Mirror Media 【偏綠／揭弊調查傾向（常進行政商黑幕調查報導）】 | 標題：何欣純人氣漲！「追欣族」清晨守候獻祝福 - 鏡週刊Mirror Media\n| 泛綠傾向 | Newtalk新聞 【泛綠／本土派傾向】 | 標題：直播》選前倒數3天蘇巧慧粉紅超跑再掃土城樹林| 政治 - Newtalk新聞\n| 公媒／通訊社與商業綜合 | 知新聞 【未預設光譜之原生媒體（請依標題與內文用詞直接判定）】 | 標題：賴清德喊話意向猶疑選民：靠選票實現期待的生活 綠開設緊急應變小組 - 知新聞\n| 公媒／通訊社與商業綜合 | NOWnews今日新聞 【商業綜合／立場視議題而定】 | 標題：選前催票！賴清德喊衝高投票率　民進黨投票日設緊急應變小組 - NOWnews今日新聞\n| 公媒／通訊社與商業綜合 | NOWnews今日新聞 【商業綜合／立場視議題而定】 | 標題：選前催票！賴清德喊衝高投票率：自己的未來不能交給別人決定 - NOWnews今日新聞\n| 公媒／通訊社與商業綜合 | 中國評論新聞 【未預設光譜之原生媒體（請依標題與內文用詞直接判定）】 | 標題：邱義仁、徐國勇將坐鎮黨中央掌握開票 - 中國評論新聞\n| 公媒／通訊社與商業綜合 | Rti 中央廣播電臺 【公媒／國家廣播電台（央廣）】 | 標題：民進黨投票日設緊急應變小組 邱義仁、徐國勇任召集人 - Rti 中央廣播電臺\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n- **關於「緊急應變小組」的具體部署與目的**：泛綠媒體如三立新聞網強調「律師團進駐 徐國勇、邱義仁親坐鎮」，並在導言中指出「應對突發狀況」，同時呼籲支持者參與投開票所「外監」落實監票 (見三立新聞網)。泛藍媒體如聯合新聞網則報導「民進黨組投票日緊急應變小組 徐國勇、邱義仁任召集人」，並稱其為「作為投票日當天任何緊急狀況應變處置」，主要聚焦於召集人與應變處置的框架 (見聯合新聞網)。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。各家媒體的標題均直接反映了民進黨宣布成立緊急應變小組，以及賴清德呼籲衝高投票率的核心訊息。\n\n**🧭 風向總評**：民進黨主動發布此消息，因此議題設定權在綠營。目前媒體報導焦點在於民進黨選前最後的部署、催票策略以及對選風的呼籲。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體報導了民進黨成立緊急應變小組的訊息與召集人，以及賴清德的催票呼籲 (見聯合新聞網、TVBS新聞網)。然而，這些報導較少強調民進黨秘書長徐國勇在中常會中特別提醒黨公職「謹言慎行、戒慎恐懼」，並點出「這兩天有其他候選團隊出現歧視女性的言論」應嚴格避免的脈絡 (見三立新聞網、太報 TaiSounds)。同時，也較少提及民進黨呼籲支持者參與投開票所「外監」落實監票的具體行動 (見三立新聞網)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體詳細報導了民進黨成立緊急應變小組的具體人員配置、律師團進駐，以及其對黨公職的謹言慎行呼籲 (見三立新聞網、太報 TaiSounds)。然而，這些報導主要聚焦於民進黨的內部部署與其發布的訊息，較少提供其他政黨或評論者對此舉的立即性解讀或潛在影響的分析 (見資料中未有相關報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n\n- **🕒 傳播時間軸還原**：最早報導由三立新聞網（泛綠）於2026-11-25 01:48發布，緊接著聯合新聞網（泛藍）於01:55、太報 TaiSounds（泛綠）於02:06跟進。隨後，TVBS新聞網（泛藍/商業綜合）於05:11報導。其他泛綠、公媒及商業綜合媒體則在當天下午15:00至16:00之間陸續發布相關報導，顯示消息在上午由綠營媒體率先披露後，迅速擴散至各陣營媒體。\n- **🔗 真正消息源頭判定**：這波新聞的最原始起點為民進黨中央黨部於2026年11月25日召開的「中常會」（中央常務委員會），會中由黨主席賴清德發表談話，秘書長徐國勇進行黨務報告，並宣布相關部署 (見三立新聞網、知新聞、TVBS新聞網)。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n    報導中雖提及「應對突發狀況」，但未具體說明過去選舉中民進黨或選務機關曾遭遇哪些「緊急狀況」類型，以及這些狀況的處理經驗，以供讀者評估此次小組成立的必要性與應對範圍。\n    報導中也未提及中央選舉委員會對各政黨設立「緊急應變小組」的相關規範或態度，以及此類小組在選務法規下的權限與限制，例如其監票行為是否符合中選會規定。\n- **🛡️ 消息可靠度評分**：95分\n  - **具名來源（25/25分）**：核心說法來自民進黨主席賴清德、秘書長徐國勇在中常會的公開發言與黨務報告，並明確指出召集人為徐國勇與邱義仁。\n  - **跨陣營共識（25/25分）**：民進黨成立緊急應變小組的事實，獲得泛綠、泛藍及公媒/商業綜合等多個陣營媒體的共同報導與證實，內容基本一致。\n  - **具體數據與文本（20/25分）**：報導明確指出成立時間點為11月28日，並具體列出召集人姓名與律師團進駐等細節，但未提供小組的具體運作章程或過去應變案例的詳細文本。\n  - **單一來源風險控管（25/25分）**：此消息並非單一媒體獨家爆料，而是由民進黨中央黨部在中常會後公開發布，並獲得多方媒體轉述，風險極低。\n  - **查證結論**：民進黨將於11月28日成立緊急應變小組與開票中心，由徐國勇、邱義仁擔任召集人，並配置律師團，以及賴清德呼籲衝高投票率、徐國勇提醒謹言慎行等，均屬於「已確認事實」。目前報導中未見明顯的「政黨推論或待查證放話」。",
-    "sources": [
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "接任閣揆？卓揆公開喊話「在政院等你」 陳其邁笑回這句| 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZZ3VIRU9CeUlyb2xER0hqTS1lbWpNdm9FOHQ4UmwxMER1aklIM2pSZEhjZGpnTXJVdmMyLURlT24yTmxpRXE0YUZvMFQwYUlD?oc=5",
-        "time_str": "2026-11-23 20:53",
-        "timestamp": 1795438439.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "批司法讓毒梟60萬交保免監控 黃國昌：柯文哲竟被賴清德羞辱 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54TDZldktmYmJvZExtcVVtbUZmdkp2Nm5rbm5LdldFazJveWlTdzRUNHJtaWtBWVotWk9uREdTWmdyMThVWHZnUnFDaGdQTVl30gFWQVVfeXFMTldrNm9BcmlYaDR5YUw3R3l4UmhiMkZtWnJUSHE4c05vLVFlaDZfUmI0elJ4N0I5Tk9Qczl5b2M3Rm1HS1BWVTRLUkRicTlRdXZKbWdxbFE?oc=5",
-        "time_str": "2026-11-24 08:40",
-        "timestamp": 1795480836.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "「戒急用忍」抗衡中國學者回憶決策過程| 政治 | 要聞 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81OVVpd1J5ZnFlZmVUZEJaeEczUW5qWjl5RHFYb2Q2N2hfa0JpbGZOb2g4bkFpTkc1WXFTM180eHoxd1VKUmxhUHphbjVRal9J?oc=5",
-        "time_str": "2026-11-24 12:27",
-        "timestamp": 1795494464.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "綠委：中共介選手法非法挹注資金、廉價機票動員返台| 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PbFZnRERuaENleEd1aHBpalpuYjk2eGpCemZjSmlxa1NmLXo3bHozODRBeFRTVDdaMlNaZjJ6TUxyajJ4TUU1YVEyRUVseEhK?oc=5",
-        "time_str": "2026-11-24 12:28",
-        "timestamp": 1795494526.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "肖像被放入沈伯洋助選影片 葛來儀親回提問：我反對 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4enA5VzZZNXVMUGdGWk12a0hFWUVhemVxTWRvVS1ISUZiZEYtNXF5SXNteEZ4eHRaT0l6aXFfMS1qbmFOcHdGMkdOUEhBQzhk0gFWQVVfeXFMTkpBU1lUM3dfWDN1QWhHeWJaaW5kOTdMS2hzbktqWTFGSkxwLUxETHJacFZ1aXo5SjBkMUt6OFpOUVhWNFlMb1BzUlNiYXo5c05UX0U1a0E?oc=5",
-        "time_str": "2026-11-24 12:59",
-        "timestamp": 1795496375.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "美選之後 外交部：拓展維繫友台力量 把握時間推動避免雙重課稅 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qYWYyekRCbF9wSDRrWG1iS1VhMW9TU0llaEZXdnYyaWlYVTdMUUNYZG9Cb0ZKaktadU82MGRXQTZtRUxTcVFBSlYwcF90eDdU0gFWQVVfeXFMUEtqVVRTYlY2VVAyRTl3Yi1xcTYwenI4V19BYi1yVFpzVjJqVnZPQ3M2RmIzTXZuN0ZTSVFNNTZGT1VtajdBUUxieXBSU2todDlmdndSanc?oc=5",
-        "time_str": "2026-11-24 12:59",
-        "timestamp": 1795496395.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "【重磅快評】黃仁勳獲美背書賴政府還要繼續以國安之名獵巫？ | 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEZGd6V3F1aHdYckhMWWo0cWpINGptNnZ4cjVTN1c0b1dpMlpkUVQ2YjNoVUltUHBRRXpCeHBOTjI5ODVxVkNuYlZQQy1pbW5r?oc=5",
-        "time_str": "2026-11-24 19:36",
-        "timestamp": 1795520181.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "林智群挺水庫光電板轟就妳最聰明？ 陳沂「連三問」4字狠反擊 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CVzF5el9pdGFhcTNOTmdhVmRXYmlIaVBVal9SVHV4V1JicXc2bm5RMEo4bXZ1WnVyazFNWkRXaTBVdC1ZSFNWTEFuNHNLbFBY0gFWQVVfeXFMTUk0UWNieGxXM1dlOXp1RGFNQnNmdldzUTFYWkdHRzRHcGpFcUNiUkZUSkpYNUQ1TnJzaVdYeFF2QnhISDRBVkRYMHhKMjZ4Y1pSeHVHNnc?oc=5",
-        "time_str": "2026-11-24 21:32",
-        "timestamp": 1795527174.0
-      },
-      {
-        "source": "三立新聞網",
-        "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
-        "title": "迎戰1128！民進黨設「緊急應變小組」律師團進駐 徐國勇、邱義仁親坐鎮 - 三立新聞網",
-        "link": "https://www.setn.com/news/1944726",
-        "time_str": "2026-11-25 01:48",
-        "timestamp": 1795542480.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "民進黨組投票日緊急應變小組 徐國勇、邱義仁任召集人 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9901403",
-        "time_str": "2026-11-25 01:55",
-        "timestamp": 1795542900.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "投票日成立緊急應變小組 徐國勇再喊話謹言慎行：勿出現歧視言論 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/311789",
-        "time_str": "2026-11-25 02:06",
-        "timestamp": 1795543560.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "綠部署開票設「緊急應變小組」 賴清德喊話：一起衝高投票率 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4055998",
-        "time_str": "2026-11-25 05:11",
-        "timestamp": 1795554660.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "不要因為討厭民進黨引進共產黨？張雅屏：別讓話術控制我們思考 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40N0c2NE81cENjdUROcWRLUHBjRHFSeURzbURrejBUdWFIS2tEcWpxUjc3S3VsMWdQN1JkdHdNX0daU0ViQUNaUEtGU29YUTFL0gFWQVVfeXFMT3UxTTV5VGR6QmJib3dmMmZOWGF2djJJLWg0bzNTUk1LN3k5WmJKb184bjBVdWZVZXhCWU5HLU42cklWOGpwd0FoZ3pxQ29EalR0bHp1Snc?oc=5",
-        "time_str": "2026-11-25 13:30",
-        "timestamp": 1795584600.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "戒慎恐懼！民進黨設緊急應變小組 邱義仁、徐國勇坐鎮 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCSDh3T0pnQVNqWEdvMXhCLUp3X1FGU3FOYmRabFcweVFCc2ZTSFNwWHcxOHk4dDNwTVg0MEllNHZvZEhON1RoLXE4MDJocEI0c1Y4TzhzOG1aaTdQeUNqejVsbWxabXZVRlHSAW9BVV95cUxOZk9BU0xNQ2ZJTVhtRzQ0Mk1fT1AzMDNYajJDZm4wSTJiYzB2X0tnYVQyNC1hbGI5UzZpaGg3Ujd3Z2dIR0xTaUExazRQYmhoSnQxRzJpM2JMUEhZWEFsc1N1MkZjXzAzZUJKRk9VYlE?oc=5",
-        "time_str": "2026-11-25 15:29",
-        "timestamp": 1795591788.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "賴清德喊話意向猶疑選民：靠選票實現期待的生活 綠開設緊急應變小組 - 知新聞",
-        "link": "https://www.knews.com.tw/news/70980DD9EAFF123934521EF982A77BA9",
-        "time_str": "2026-11-25 15:33",
-        "timestamp": 1795591980.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "選前催票！賴清德喊衝高投票率　民進黨投票日設緊急應變小組 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lQmZNZ09ORGZ4aGI0OGlucGNvajdXNjdlUndqel9RWFY2cVJJZnk0dzNGMmJ2SUxLSVNPa0ZHeFRRLVJKUXFhQXZQSDLSAVJBVV95cUxOaXljSVZCWmk2dndzc3diRUlaTllNaWk2LUt3V2RkQnVNY2tsRWpnQlU2bmFqdm4yRW5zZWZWSUU2eU1MYk5lNHhnYTBtdTB2T19n?oc=5",
-        "time_str": "2026-11-25 15:40",
-        "timestamp": 1795592456.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "選前催票！賴清德喊衝高投票率：自己的未來不能交給別人決定 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5peWNJVkJaaTZ2d3Nzd2JFSVpOWU1paTYtS3dXZGRCdU1ja2xFamdCVTZuYWp2bjJFbnNlZlZJRTZ5TUxiTmU0eGdhMG11MHZPX2fSAVJBVV95cUxOaXljSVZCWmk2dndzc3diRUlaTllNaWk2LUt3V2RkQnVNY2tsRWpnQlU2bmFqdm4yRW5zZWZWSUU2eU1MYk5lNHhnYTBtdTB2T19n?oc=5",
-        "time_str": "2026-11-25 15:40",
-        "timestamp": 1795592456.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "迎戰1128！民進黨設「緊急應變小組」律師團進駐　徐國勇、邱義仁親坐鎮 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MXzY2UGVER09XMEVOZnVoTDJSR0sweFFRaGZiS1NSQWo2SnY0bkhWZkI5cXVXUWI0M1hiV043SlhldlNIa2N4VtIBTEFVX3lxTFBadkFuZDVOdWhNdkwtZDE4d3RHekUzZlBYMkM1TEVqU0lMM0pVaG9yVW9zbzJxV3hfcUR1NWpmVU1ZOTVhUHg5Yi1oRDg?oc=5",
-        "time_str": "2026-11-25 15:48",
-        "timestamp": 1795592880.0
-      },
-      {
-        "source": "中國評論新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "邱義仁、徐國勇將坐鎮黨中央掌握開票 - 中國評論新聞",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96dU1YbnVvV2tNOW0xNmRqTTFSSGs2cTJhbTU1YUx0SjRRTlFNT19tRE44UmVwc1NoRkxKcXI0WkFEUDNKLW10aDZtUmk0QnJybnVuMTVkOUkxWXZpOUdDMm5sMnAzNnFMTnZzdzVB?oc=5",
-        "time_str": "2026-11-25 15:54",
-        "timestamp": 1795593256.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "民進黨組投票日緊急應變小組徐國勇、邱義仁任召集人| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9la09tanlLLU5GeHhjME5oTnpwd3ZZVmFoNUpIUENPZmpPVFpmeVhpbDVUY1U0ZFVYUzlINzBjOTlnMEtvX2JaU3NxODMyTWdENTlFVFFR?oc=5",
-        "time_str": "2026-11-25 15:56",
-        "timestamp": 1795593394.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "投票日成立緊急應變小組徐國勇再喊話謹言慎行：勿出現歧視言論| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZHE4c04teWIxbTlCeFBMZjlDZUY2Z3VuNDlHYllLUjhnbTZzeE4zSWhvb1h6R3BWOFJpZDd2cms1QUR6ajVicVNESk1hVXRsdDEzNWhYU2N3U1pW?oc=5",
-        "time_str": "2026-11-25 16:07",
-        "timestamp": 1795594074.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "沈伯洋喊「市民之夜」超精彩！吳思瑤揭曉神秘嘉賓| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GcHBKaTZDN1NBZVl2dEplUnUxU1hpTGdnaC1Zbl9jZTNTYTRzSHdtcnpxYU4wM1RxQTFaMGcyQmhXYlZfaGxrY0dURjJISXp6U2s0eHJHOFY2QWs?oc=5",
-        "time_str": "2026-11-25 16:12",
-        "timestamp": 1795594341.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "傅崐萁指沈伯洋拿境外資金4800萬免賠 上訴二審 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HT2NxS0VtY3JCc3doNTVSbXdaVERPc2pWZHVSY24yazZKZklJREk1cjc1UWpaME5pNnRMaGs0blRGX0lCQXNldFgxbWVWNmFi0gFWQVVfeXFMTmxWamx5MzhxSU1HZnpNTUJkUHkxUnUtUWVtc3ctQ19rV1lLcl9CUkxIdlVjaGxoTVg4OUZObm1HOUR5UENDVDBNYlVIUzV3OTVNdzkzU1E?oc=5",
-        "time_str": "2026-11-25 16:13",
-        "timestamp": 1795594381.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "民進黨投票日設緊急應變小組 邱義仁、徐國勇任召集人 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KNWpJSEpTcFQ1XzUxRzV0V3YyTWZPQWh3WHJNOWlIVzFsZGpTSGVoVFBhWTNJZFluTVpMZlFaNDZNWTJ5cUlzUm1mVDRjQU51RUFfWmdsdVk?oc=5",
-        "time_str": "2026-11-25 16:35",
-        "timestamp": 1795595722.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "趙少康風雨中巧遇車掃「有揮手」 蔣萬安致電還原當下狀況 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ESVpZdW9JaDV4WHdDN2VuZWtEVmhiRXBfRGxTYlBkOUZKOXVUdXk2c1pxdnhhb2x3Nk45WGdOZ3oxUTNSZGhVdWlhelN6eDluV0x30gFYQVVfeXFMTWhCV1VGemJ6SEstMmp5RHB3SnpKd2RkYlBIMTd6MWtLRUthRzZiUEsweHFNeS0yY1JiSVhaajBHbEdKeE9IODdfVGhGLURtMkJSbHd2dm9Zdg?oc=5",
-        "time_str": "2026-11-25 16:43",
-        "timestamp": 1795596219.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "清大垃圾堆突竄火！師急拿滅火器控制 校方：無人受傷無財損 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rYjZ2X1M4b3ZPSjNsVmEwQTZEMHlkdFl1QmxveDhtSno3R1hka0hHSkVlZDJzVzhGZkJhZW90ZHViMTdTMHp2a19kQl9oNWg0TG9z?oc=5",
-        "time_str": "2026-11-25 16:50",
-        "timestamp": 1795596639.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "選前3天宜蘭員山鄉長交保 妻子黃雯如續拚選戰按部就班走行程 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0V1g2WUhQYnFBLTdYTXRhN1dQZHlCc0lhdWs4aC1EcWZXNlY1NWhaeHFLSFFVSjlYOU1JLTJxY2NRWWdwbVAzWl9pYzczRWZT0gFWQVVfeXFMTlNNekRPSE90SkdCSy1KUE9BQlBHck56WFpXS3dObnpwSVk1N3gzeklBM19TOEE4bzBhamVPSVg3ZEpPNGNLOGtaVVJQMW5ocW9vWFhUeEE?oc=5",
-        "time_str": "2026-11-25 17:56",
-        "timestamp": 1795600597.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "何欣純人氣漲！「追欣族」清晨守候獻祝福 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HT3QzajdsT2R0LXh3Mjk3U0ZJNWVST0JBdVY5bWVOMTJici1HV1RHWFRxSmNNOXZ3ZU1GeEZZaGEzLU5vOWVKdVIyZGswaUdHemU5UW5qT2kzYnZl?oc=5",
-        "time_str": "2026-11-25 18:08",
-        "timestamp": 1795601280.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "直播》選前倒數3天蘇巧慧粉紅超跑再掃土城樹林| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsbnZwRUl0TmpEMjNVU3RuU3dael9ib3h6b2dCWkZSSThKMjBIVXc2VWZKT0t2bGl2NnBQNmxwcUlvajVIa0pjZTdObWRHdTB4Ry00N0NBdUVPeXM?oc=5",
-        "time_str": "2026-11-25 18:37",
-        "timestamp": 1795603068.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "綠部署開票設「緊急應變小組」 賴清德喊話：一起衝高投票率 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41R3Y0VlMzLVRlWHpKSXM5R2lzMGtUV3ltcF8zUDUzWGJEZVNMUWZkZHp5YnVoWWpNTDV0Y1NmQnFxMDVULUNEOExZNjJvdEFSM0dr?oc=5",
-        "time_str": "2026-11-25 19:11",
-        "timestamp": 1795605060.0
       }
     ]
   }

@@ -1,5 +1,152 @@
 [
  {
+  "id": "20261204_1845",
+  "date_str": "2026-12-04 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "國防預算",
+  "headline": "Taiwan Parliament Committee Debates Next Year Defense Budget Amid Inter-Party Clash",
+  "what_all_sides_report": "The Legislative Yuan's Foreign and National Defense Committee conducted an initial review of next year's national defense budget. Lawmakers clashed over proposed budget cuts and freezes, with cross-party disputes erupting on social media between politicians over the review figures.",
+  "missed_if_blue_only": "The specific correction data provided by a legislator regarding the budget calculation denominator, and the Cabinet premier's statement that cutting every proposed item would leave national defense hollow.",
+  "missed_if_green_only": "The specific details regarding the Apache simulator maintenance cost overrun and the response from the Ministry of National Defense regarding administrative oversights.",
+  "nobody_explained": "Neither camp explained the statutory procedures or exact impact scope for the remaining reviewed cases and secondary consultations during the initial committee review.",
+  "source_trail": "The story started on 4 December at 00:00 when online outlets published initial reports on social media remarks, followed by morning and afternoon legislative and party follow-ups.",
+  "reliability_verdict": "Initial committee budget figures and public statements by named politicians are confirmed facts, whereas the calculation methods of budget ratios and the substantive impact of cuts remain political interpretations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "Economic Daily News"
+    ],
+    "summary": "Emphasised accusations that the initial budget reduction and freeze ratios were minimal and highlighted an Apache simulator procurement cost overrun, alongside the Kuomintang (KMT)'s proposed budget cuts."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Liberty Times",
+     "SETN",
+     "FTV News",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised a Democratic Progressive Party (DPP) legislator's rebuttal that calculation denominators and numerators were incorrect, while criticising the opposition for obstructing national defense."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "FTNN",
+     "MNews",
+     "NOWnews",
+     "ETtoday"
+    ],
+    "summary": "Emphasised comprehensive reports on the legislative clashes, budget review figures, and international defense budget controversies."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency.",
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 78,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 15,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 10,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "國防預算議題槓上 沈伯洋、黃國昌交鋒",
+    "url": "https://money.udn.com/money/story/7307/9920640",
+    "time": "2026-12-04 16:36"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌與沈伯洋臉書開戰！為國防預算互控帶風向",
+    "url": "https://news.tvbs.com.tw/politics/4060616",
+    "time": "2026-12-04 12:17"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "黃國昌轟國防預算「審了個寂寞」！沈伯洋：老師你的分母和分子都錯",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662627",
+    "time": "2026-12-04 10:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "黃國昌批立法院國防預算「審了個寂寞」 沈伯洋留言嗆：分母分子都錯",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_101974",
+    "time": "2026-12-04 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "黃國昌稱國防預算刪凍比例低 沈伯洋：分母分子都錯",
+    "url": "https://www.mnews.tw/story/20261204sot1814001",
+    "time": "2026-12-04 18:14"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "再批馬文君濫刪國防預算 民進黨：攸關飛航安全也未能倖免",
+    "url": "https://www.nownews.com/news/6898232",
+    "time": "2026-12-04 16:42"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-04 18:45"
+ },
+ {
   "id": "20261204_1145",
   "date_str": "2026-12-04 11:45",
   "period": "午報",
