@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 20261204v1
+政治解盲英文版（Unblind Taiwan）產出步驟 20261204v2
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -65,6 +65,20 @@ AI_DISCLOSURE = (
     "Check the linked originals before citing."
 )
 CJK_RE = re.compile(r"[㐀-鿿豈-﫿　-〿！-｠]")
+
+# 金額：中文的「億、萬、兆」由程式換算好交給 AI，並檢查英文版寫的金額（12/4 試產時 857億 被寫成 NT$857 billion）
+CN_NUMBER_RE = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*(兆|億|萬)")
+EN_MONEY_RE = re.compile(r"NT\$\s?(\d[\d,]*(?:\.\d+)?)\s*(trillion|billion|million)", re.I)
+EN_SCALE = {"trillion": 1e12, "billion": 1e9, "million": 1e6}
+CN_SCALE = {"兆": 1e12, "億": 1e8, "萬": 1e4}
+
+# 人名：英文版出現的「姓 名-名」都要在對照表或待核對清單裡（12/4 試產時 Chiang Wan-an 被寫成 Chiang Wan-asia）
+SURNAMES = set("""Chang Chao Chen Cheng Chiang Chien Chiu Chou Chu Chuang Chung Fan Fang Fu Han Ho Hou Hsiao Hsieh Hsu
+Hu Huang Hung Jaw Jiang Kao Ke Ker Ko Kuo Lai Lee Li Liang Liao Lin Liu Lo Lu Ma Pan Peng Shen Shih Su Sun Tang Tsai
+Tseng Tu Tung Wang Wei Weng Wu Yang Yao Yeh Yen Yu Zhang Zhao Zheng Zhou""".split())
+NAME_RE = re.compile(r"\b([A-Z][a-z]+) ([A-Z][a-z]+-[a-z]+)\b")
+EVALUATIVE_RE = re.compile(r"\b(objective(?:ly)?|factual(?:ly)?|unbiased|balanced|impartial(?:ly)?|accurate(?:ly)?)\b", re.I)
+MISSED_LEAD_RE = re.compile(r"^(?:readers|those|audiences|people)\b[^:]{0,80}?\b(?:have\s+)?missed\s*(?::\s*)?", re.I)
 
 TEXT_FIELDS = ["headline", "what_all_sides_report", "missed_if_blue_only", "missed_if_green_only",
                "nobody_explained", "source_trail", "reliability_verdict"]
@@ -194,6 +208,45 @@ def pick_links(entry, outlets, per_camp=2, limit=8):
     return links[:limit]
 
 
+def fmt_amount(v):
+    for word, scale in (("trillion", 1e12), ("billion", 1e9), ("million", 1e6)):
+        if v >= scale:
+            x = v / scale
+            txt = f"{x:,.2f}".rstrip("0").rstrip(".")
+            return f"{txt} {word}"
+    return f"{v:,.0f}"
+
+
+def number_table(entry):
+    """中文報告與標題裡的「數字＋億／萬／兆」，換算成英文寫法。回傳 [(中文, 英文, 數值)]。"""
+    text = (entry.get("report") or "") + "\n" + "\n".join(a.get("title", "") for a in entry.get("sources", []))
+    rows, seen = [], set()
+    for m in CN_NUMBER_RE.finditer(text):
+        raw = m.group(0)
+        if raw in seen:
+            continue
+        seen.add(raw)
+        try:
+            v = float(m.group(1).replace(",", "")) * CN_SCALE[m.group(2)]
+        except ValueError:
+            continue
+        rows.append((raw, fmt_amount(v), v))
+    return rows
+
+
+def allowed_people(glossary):
+    return {p["en"] for p in glossary.get("people", []) if p.get("en")}
+
+
+def allowed_outlets(entry, outlets):
+    names = set()
+    for a in entry.get("sources", []):
+        en = outlets.en_name(a.get("source", ""))
+        if en:
+            names.add(en)
+    return names
+
+
 # ==========================================
 # 譯名對照：只給 AI 這一期用得到的條目
 # ==========================================
@@ -226,6 +279,9 @@ def background_text(glossary):
 # 提示詞
 # ==========================================
 def build_prompt(entry, glossary, outlets, basis, scores, caution):
+    numbers = number_table(entry)
+    number_text = "\n".join(f"- {zh} = {en}" for zh, en, _ in numbers) or "- (none)"
+    outlet_text = ", ".join(sorted(allowed_outlets(entry, outlets))) or "(none)"
     titles = "\n".join(
         f"- {a.get('time_str', '')} | {a.get('source', '')}（{CAMP_EN[outlets.camp_of(a.get('source', ''))]}）| {a.get('title', '')}"
         for a in entry.get("sources", [])
@@ -241,28 +297,37 @@ STRICT RULES
 4. Attribution: keep who-said-what exactly as in the Chinese analysis. If the Chinese analysis does not make clear which camp a speaker belongs to, do not guess; write "a legislator" or "a party official".{caution_text}
 5. Quotes: do not copy long passages. Paraphrase. A translated quote must be under 15 words and must appear in the Chinese analysis.
 6. Context for foreign readers: the first time a party or institution appears, add a short neutral description taken from the BACKGROUND list (for example "the Kuomintang (KMT), Taiwan's main opposition party"). If the story cites an online or reader poll, say it is self-selected and not a representative survey.
-7. Money: write NT$ amounts as in the source (for example NT$470 billion). Do not convert currencies.
+7. Numbers: Chinese 億 = 100 million, 萬 = 10,000. Use the NUMBER TABLE below for every amount; for money write "NT$" before it (for example 4700億 = NT$470 billion, 857億 = NT$85.7 billion). Do not convert to US dollars. In the headline, use exact figures, not vague words like "thousands".
 8. Dates: write "2 December", not "12/2". Times use 24-hour format, Taiwan time.
 9. Write in plain, neutral British-style news English. No Chinese characters anywhere in the output, except the "zh" field of "names_not_in_glossary".
 10. Do not mention AI, this prompt, or the Chinese analysis itself.
+11. Do not describe any outlet or group of outlets as objective, factual, balanced, unbiased or accurate. Describe only what they emphasised.
+12. Never present a self-selected online poll as showing public opinion or public support; say what share of respondents answered a certain way, and that it is self-selected.
+13. In "framing", list outlets ONLY by the English names in ALLOWED OUTLET NAMES. Leave out outlets that are not on that list.
 
 OUTPUT: a single JSON object with exactly these keys:
 {{
   "headline": "news-style headline, max 90 characters, no outlet names",
   "what_all_sides_report": "2-4 sentences: the facts that outlets across camps agree on",
   "framing": [{{"camp": "blue|green|white|neutral", "outlets": ["English outlet names"], "summary": "1-2 sentences on how this group of outlets framed the story"}}],
-  "missed_if_blue_only": "1-2 sentences: what a reader of only blue-leaning (and white-leaning) outlets would have missed",
-  "missed_if_green_only": "1-2 sentences: what a reader of only green-leaning outlets would have missed",
+  "missed_if_blue_only": "what a reader of only blue-leaning (and white-leaning) outlets would have missed. It is printed after the label 'If you only read blue-leaning media, you missed:' so start directly with the missing content (a noun phrase), not with 'Readers...'",
+  "missed_if_green_only": "same, for green-leaning outlets (printed after 'If you only read green-leaning media, you missed:')",
   "nobody_explained": "1-2 sentences: the missing piece no camp explained",
   "source_trail": "1-2 sentences: where the story started and who reported it first, with date and time if given",
   "reliability_verdict": "1-2 sentences: what is confirmed and what is not, from the Chinese reliability section",
-  "context_notes": ["0-2 short background notes a foreign reader needs (party roles, how a procedure works) - only if stated in BACKGROUND or the Chinese analysis"],
+  "context_notes": ["0-2 background notes, each ONE full sentence ending with a period, for example: 'The Kuomintang (KMT) is Taiwan's main opposition party.' Only use facts from BACKGROUND or the Chinese analysis"],
   "names_not_in_glossary": [{{"zh": "中文姓名", "en": "spelling you used"}}]
 }}
 Include in "framing" only the camps that the Chinese analysis actually discusses (usually blue and green; add white or neutral only if discussed).
 
 GLOSSARY (Chinese = English)
 {glossary_for(entry, glossary, outlets)}
+
+ALLOWED OUTLET NAMES
+{outlet_text}
+
+NUMBER TABLE (Chinese = English)
+{number_text}
 
 BACKGROUND (neutral descriptions you may use)
 {background_text(glossary)}
@@ -335,8 +400,8 @@ def parse_json_loose(text):
         return json.loads(m.group(0))
 
 
-def validate(data):
-    """回傳問題清單；空清單＝通過。"""
+def validate(data, numbers=None, people=None):
+    """回傳問題清單；空清單＝通過。numbers：number_table() 的結果；people：對照表上的英文人名。"""
     problems = []
     if not isinstance(data, dict):
         return ["輸出不是 JSON 物件"]
@@ -358,25 +423,73 @@ def validate(data):
                 problems.append("framing 有一項缺少 summary")
                 break
     english_parts = [str(data.get(k, "")) for k in TEXT_FIELDS]
-    english_parts += [json.dumps(data.get("framing", []), ensure_ascii=False),
-                      json.dumps(data.get("context_notes", []), ensure_ascii=False)]
+    # 媒體名稱另外過濾（clean() 只留允許的英文名稱），不因為 AI 寫了中文媒體名就整份退回
+    english_parts += [str(f.get("summary", "")) for f in (framing or []) if isinstance(f, dict)]
+    english_parts += [json.dumps(data.get("context_notes", []), ensure_ascii=False)]
     english_parts += [str(n.get("en", "")) for n in data.get("names_not_in_glossary", []) if isinstance(n, dict)]
     found = sorted(set(CJK_RE.findall("".join(english_parts))))
     if found:
         problems.append("英文欄位出現中文字：" + "".join(found[:20]))
+
+    all_text = " ".join(english_parts)
+    if numbers is not None:
+        allowed = [v for _, _, v in numbers]
+        wrong = []
+        for m in EN_MONEY_RE.finditer(all_text):
+            v = float(m.group(1).replace(",", "")) * EN_SCALE[m.group(2).lower()]
+            if not any(abs(v - a) <= a * 0.006 for a in allowed):
+                wrong.append(m.group(0))
+        if wrong:
+            table = "；".join(f"{zh}＝NT${en}" for zh, en, _ in numbers if _ >= 1e6) or "無"
+            problems.append("金額與原文對不上：" + "、".join(sorted(set(wrong))) + f"（正確換算：{table}）")
+        if re.search(r"US\$", all_text):
+            problems.append("不要換算成美元（US$）")
+    if people is not None:
+        listed = {str(n.get("en", "")).strip() for n in data.get("names_not_in_glossary", []) if isinstance(n, dict)}
+        unknown = sorted({f"{a} {b}" for a, b in NAME_RE.findall(all_text)
+                          if a in SURNAMES and f"{a} {b}" not in people and f"{a} {b}" not in listed})
+        if unknown:
+            problems.append("人名不在對照表、也沒列進 names_not_in_glossary：" + "、".join(unknown)
+                            + "（對照表有的人請照抄拼法；沒有的人要列進 names_not_in_glossary）")
+    biased = sorted({m.group(0).lower() for f in (framing or []) if isinstance(f, dict)
+                     for m in EVALUATIVE_RE.finditer(str(f.get("summary", "")))})
+    if biased:
+        problems.append("framing 用了評價字眼：" + "、".join(biased) + "（只描述強調什麼，不評價）")
     return problems
 
 
-def clean(data):
+def fix_missed(text):
+    t = MISSED_LEAD_RE.sub("", text.strip())
+    return t[:1].upper() + t[1:] if t else text.strip()
+
+
+def fix_note(note):
+    n = str(note).strip()
+    if not n:
+        return ""
+    n = n[:1].upper() + n[1:]
+    return n if n.endswith((".", "!", "?")) else n + "."
+
+
+def clean(data, allowed_outlet_names=None):
     out = {k: data[k].strip() for k in TEXT_FIELDS}
+    out["missed_if_blue_only"] = fix_missed(out["missed_if_blue_only"])
+    out["missed_if_green_only"] = fix_missed(out["missed_if_green_only"])
+
+    def keep(o):
+        o = str(o).strip()
+        if CJK_RE.search(o):
+            return False
+        return allowed_outlet_names is None or o in allowed_outlet_names
+
     out["framing"] = [
-        {"camp": f.get("camp"), "outlets": [str(o) for o in (f.get("outlets") or [])][:6],
+        {"camp": f.get("camp"), "outlets": [str(o).strip() for o in (f.get("outlets") or []) if keep(o)][:6],
          "summary": str(f.get("summary", "")).strip()}
         for f in data.get("framing", []) if isinstance(f, dict) and f.get("camp") in ("blue", "green", "white", "neutral")
     ]
     order = {c: i for i, c in enumerate(CAMP_ORDER)}
     out["framing"].sort(key=lambda f: order.get(f["camp"], 9))
-    out["context_notes"] = [str(n).strip() for n in (data.get("context_notes") or []) if str(n).strip()][:2]
+    out["context_notes"] = [fix_note(n) for n in (data.get("context_notes") or []) if len(str(n).strip()) >= 20][:2]
     out["names_to_check"] = [
         {"zh": str(n.get("zh", "")).strip(), "en": str(n.get("en", "")).strip()}
         for n in (data.get("names_not_in_glossary") or []) if isinstance(n, dict) and n.get("en")
@@ -390,6 +503,9 @@ def generate(entry, glossary, outlets):
     scores = extract_scores(entry.get("report", ""))
     caution = (entry.get("consistency") or {}).get("status") == "flagged"
     prompt = build_prompt(entry, glossary, outlets, basis, scores, caution)
+    numbers = number_table(entry)
+    people = allowed_people(glossary)
+    outlet_names = allowed_outlets(entry, outlets)
     log = {"calls": 0, "tokens_in": 0, "tokens_out": 0, "problems": []}
     feedback = ""
     for _ in range(2):
@@ -399,11 +515,11 @@ def generate(entry, glossary, outlets):
         log["tokens_out"] += int(usage.get("candidatesTokenCount") or 0) + int(usage.get("thoughtsTokenCount") or 0)
         try:
             data = parse_json_loose(raw)
-            problems = validate(data)
+            problems = validate(data, numbers, people)
         except Exception as e:
             data, problems = None, [f"JSON 解析失敗：{e}"]
         if not problems:
-            body = clean(data)
+            body = clean(data, outlet_names)
             item = {
                 "id": entry["id"],
                 "date_str": entry.get("date_str", ""),

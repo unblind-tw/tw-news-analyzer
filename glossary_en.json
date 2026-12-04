@@ -1,6 +1,6 @@
 {
  "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。",
- "version": "20261204v1",
+ "version": "20261204v2",
  "people": [
   {
    "zh": "賴清德",
@@ -558,6 +558,12 @@
    "zh": "網路投票",
    "en": "online poll (self-selected respondents; not a representative survey)",
    "status": "common"
+  },
+  {
+   "zh": "洋流",
+   "en": "the 'Puma wave' (a pun on Puma Shen's Chinese name)",
+   "status": "common",
+   "note": "依驗證報告樣刊的譯法；Focus Taiwan 2026-11-28 標題用過 'O-Shen wave'，是否同一個說法不確定，需要再查證"
   }
  ],
  "background": {
