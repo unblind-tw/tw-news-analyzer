@@ -1,5 +1,276 @@
 [
   {
+    "id": "20261204_1145",
+    "date_str": "2026-12-04 11:45",
+    "period": "午報",
+    "topic": "盧秀燕 補選",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 6,
+    "fetch_stats": {
+      "google": 33,
+      "bing": [
+        6,
+        9
+      ],
+      "bing_new": 7,
+      "fetchable": 12,
+      "tried": 9,
+      "page": 6,
+      "summary_only": 0,
+      "fail": {
+        "http_403": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：盧秀燕 補選\n**【多方對照事實摘要】**：2026九合一選舉落幕後有8席立委需補選，國民黨中常委羅明才等人提案建議徵召即將卸任的台中市長盧秀燕、立法院長韓國瑜等「五虎將」投入補選，前立委沈富雄更建議盧秀燕藉此挑戰並爭取黨團總召布局2028（見東森新聞、中時新聞網報導）。對此，盧秀燕公開回應謝謝好意並強調國會應注入新血（見華視新聞網、UDN報導），而台北市長蔣萬安則表示黨內有提名機制並強調黨務必須改革（見ETtoday新聞雲、聯合新聞網報導）。\n**【議題主導陣營】**：🟦 藍營內部主導戰場｜透過中常委點名五虎將補選與黨內改革引爆話題。\n**【當事人表態對照】**：\n- 🟦 盧秀燕：回應謝謝各界好意，並明確表態認為「國會應該注入新血」（見華視新聞網、UDN報導）。\n- 🟦 蔣萬安：指出黨內有相關提名機制，並強調黨務一定要改革與強化在野合作（見ETtoday新聞雲、聯合新聞網報導）。\n- 🟦 陳學聖：在廣播節目中直言盧秀燕選2028「選！不會改變」，並透露其已在台北台中設辦公室（見自由時報電子報、三立新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中時新聞網、TVBS新聞、中國評論新聞|聚焦沈富雄建議盧秀燕補選的戰略考量，如中時引述「沈富雄逆風建議盧秀燕參加立委補選原因曝：不是要害她」（見中時新聞網報導）。|盧秀燕參選立委補選並接任黨團總召，能累積政治聲望並為2028總統大選創造轉機（見東森新聞、中時新聞網報導）。|\n|泛綠傾向|自由時報電子報、三立新聞、鏡週刊、Newtalk新聞|放大陳學聖等人的內幕爆料與政壇對盧秀燕的質疑，如自由時報引述陳學聖說「選！不會改變」（見自由時報電子報報導）。|盧秀燕參選立委補選是不可能的任務，且其2028之路已陷入逆境與背水一戰（見自由時報電子報、Newtalk新聞報導）。|\n|公媒／通訊社與商業綜合|華視新聞網、ETtoday新聞雲、NOWnews今日新聞、東森新聞、美麗島電子報|客觀引述各方說法與盧秀燕本人回應，如華視報導「立委補選未表態 盧秀燕：國民黨須大刀闊斧改革」（見華視新聞網報導）。|聚焦於盧秀燕本人的婉拒與國會注入新血說法，並呈現民眾黨江和樹等第三方對藍營算計的批評（見NOWnews今日新聞、華視新聞網報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對中常委羅明才拋出「五虎將」補選構想，泛藍媒體（如中時新聞網、東森新聞）多結合沈富雄的分析，將其詮釋為突破困境、為2028大選創造轉機的戰略布局；泛綠與民眾黨相關報導（如自由時報、NOWnews今日新聞）則聚焦於內鬥或黨內派系算計，如江和樹批評拱盧秀燕補選是「叫博士重讀大學」，旨在國會單獨過半並劍指白營（見NOWnews今日新聞、自由時報報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體對於盧秀燕回應「國會應該注入新血」及沈富雄、陳學聖的發言引述均與內文實質內容相符（見華視新聞網、自由時報電子報報導）。\n- **🧭 風向總評**：議題主導權掌握在泛藍陣營內部，由中常委提案與藍營名嘴放話揭開序幕，各陣營媒體隨後各自切入2028布局、黨內改革或在野競合等角度進行解讀。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白陣營多聚焦於盧秀燕的政治動向與2028戰略布局，漏掉了民眾黨基層如江和樹重砲批評此舉是滿腦子算計國會單獨過半、企圖擺脫白營合作的批判觀點（見NOWnews今日新聞報導）。同時也較少深入探討在民進黨當選人何欣純原選區直接對決的實際勝率風險與地方基層反彈（見東森新聞、中時新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體多著墨於盧秀燕選2028的困境與黨內互打陰謀論，漏掉了國民黨基層及黨員在謝票過程中強烈要求黨務改革、強化在野力量極大化的具體訴求（見ETtoday新聞雲、聯合新聞網報導）。同時也淡化了沈富雄提出此建議係基於「知其不可為而為之」的逆勢開局邏輯（見中時新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由華視新聞網於2026-12-02 18:33率先發布盧秀燕針對中常委建議補選未正面回應的報導（見華視新聞網報導）；隨後聯合新聞網、東森新聞與ETtoday於12月3日晚間擴大報導蔣萬安反應與沈富雄的廣播建議（見聯合新聞網、東森新聞、ETtoday新聞雲報導）；12月4日起自由時報、中時新聞網與三立等陣營則進一步跟進陳學聖爆料、羅明才AI分析及各界評論（見自由時報電子報、中時新聞網、三立新聞報導）。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自國民黨敗選後首次中常會中，中常委羅明才與多位中常委針對8席立委補選提出的口頭建議與構想（見ETtoday新聞雲、中時新聞網報導）。\n- **🧩 各陣營都沒講的環節（缺失拼圖）**：藍綠雙方在爭論盧秀燕是否參選或2028布局時，皆未具體說明這8席立委補選的法定時程規範、實際缺額交接日期，以及地方選委會針對補選作業的具體選務規劃（見華視新聞網、自由時報報導）。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（22/25分）**：核心說法來自盧秀燕本人公開回應、蔣萬安受訪發言、沈富雄廣播節目及陳學聖專訪，均為具名發言（見華視新聞網、自由時報電子報報導）。\n  - **跨陣營共識（20/25分）**：中常委提出五虎將補選名單與盧秀燕婉拒回應之事實獲各陣營媒體共同證實，但關於2028布局與背後政治動機則各方解讀分歧（見ETtoday新聞網、自由時報報導）。\n  - **具體數據與文本（21/25分）**：報導明確指出8席立委補選、候選人名單及各方原話，具備一定文本基礎（見華視新聞網、東森新聞報導）。\n  - **單一來源風險控管（22/25分）**：事件有多家媒體交叉引述與現場採訪，非依賴單一獨家爆料（見聯合新聞網、ETtoday新聞雲報導）。\n  - **查證結論**：盧秀燕本人已公開表態「國會應注入新血」並婉拒補選，屬於已確認事實；至於黨內派系推派五虎將的動機、沈富雄的戰略建議及陳學聖對2028的推論，則屬於政黨人士與名嘴的政治判讀與推論。",
+    "sources": [
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "立委補選未表態 盧秀燕：國民黨須大刀闊斧改革 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cna/local/202612/202612023107788.html",
+        "time_str": "2026-12-02 18:33",
+        "timestamp": 1796207580.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "九合一選舉落幕 盧秀燕、韓國瑜和鄭麗文被點名投入立委補選…蔣萬安說話了 - 聯合新聞網",
+        "link": "https://udn.com/news/story/124652/9918605",
+        "time_str": "2026-12-03 18:26",
+        "timestamp": 1796293560.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "盧秀燕卸任後新規劃？沈富雄曝關鍵布局 牽動2028 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/583794",
+        "time_str": "2026-12-03 19:09",
+        "timestamp": 1796296140.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "中常委點韓國瑜、盧秀燕出馬立委補選　蔣萬安：黨務一定要改革 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261203/3283080.htm",
+        "time_str": "2026-12-03 19:26",
+        "timestamp": 1796297160.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／國民黨立委補選有人建議她回鍋 盧秀燕：國會該注入新血 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9919619",
+        "time_str": "2026-12-03 20:22",
+        "timestamp": 1796300520.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "沈富雄逆風建議盧秀燕參加立委補選原因曝：不是要害她- 政治 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261203004757-260407",
+        "time_str": "2026-12-03 21:20",
+        "timestamp": 1796304043.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "接國民黨團總召？被點名「親征台中立委補選」 盧秀燕1理由表態了 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/mm-20261204edi032",
+        "time_str": "2026-12-03 21:41",
+        "timestamp": 1796305260.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "藍營拋盧秀燕、韓國瑜投入立委補選！蔣萬安喊黨務改革：讓在野力量極大化 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/602237",
+        "time_str": "2026-12-03 21:52",
+        "timestamp": 1796305920.0
+      },
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "盧秀燕選不選2028？陳學聖：選！不會改變 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/Taichung/breakingnews/5662570",
+        "time_str": "2026-12-04 01:08",
+        "timestamp": 1796317680.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "不是黨主席！他勸盧秀燕先接1位置 曝藍營「遭賴清德輾壓」警訊 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fckFUUlhTZ2NSR1A5Q1Bqb0U1T1pNdl9hSHg0bzhKWEZvWWJkQVpfYlRmYk5BVGM1c1Y2S29qVktzU055Ry1RcThvU1BVb05wajRZ?oc=5",
+        "time_str": "2026-12-04 07:52",
+        "timestamp": 1796341920.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "羅明才拋盧秀燕、韓國瑜投入立委補選 范雲：是不是在幫鄭麗文？ - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HS2ZFTUMwdERXTXpXTDQ2RnNwUlBuQzhwM1d3QkZLY1ZYMlI1VXZTeVBiMHNVVXdXUGNCQkFNVXhkZHRoeXRQQ2k2d1dtRk0wV2RF0gFYQVVfeXFMTlBBQ21TOXFLa1ZodjdtLVZ6Q0pZWWliNjQwTkpDOGJoQ2JxeTBkaVVIR1hyOFJGa3c1UkZzdFN3TU14aXFPV25iaGpsN08tZ1FYa2dIUHVMYw?oc=5",
+        "time_str": "2026-12-04 08:02",
+        "timestamp": 1796342530.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "盧秀燕選立委？接黨團總召？葉耀元3點分析：不如挑戰鄭麗文 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55NVJUcmx0UnBEeEkySFp4UnpQSkZVaExsWmtUZi1xRGNQbEwyZFR6cDExaG00MkdBbXZYdmRRbVlrUmJOQjFkRm14VmNCR3M1VTF4cWduRGdCVlZzaG8yd2VnZS0weUk5ZFHSAW9BVV95cUxONHYzTXFueTBVMjJFUXVTcU9KMXBwa2thNGlpMHBqeFYzemQzQnRQZWZDTVNPc19Ga3dCVERnejdnbmVJVktZZ3BtTVAtbUpLRWVuS1V4V2w3N1NocVYzWU1aY2QyYkxNZnlWUUlxdDg?oc=5",
+        "time_str": "2026-12-04 08:31",
+        "timestamp": 1796344261.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "脫口2028「盧秀燕選！不會改變了」　陳學聖：在台北、台中都有辦公室了 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wV2U0YjdwNTRJZE5yZWwtai1DanBrdDlWVTFuYmhBdlFnSnBRd1g1ZGt5dTk3dW1CMDl5V2dHV3d3R0xMeC0yU2x2dXbSAUxBVV95cUxNMFdlNGI3cDU0SWROcmVsLWotQ2pwa3Q5VlUxbmJoQXZRZ0pwUXdYNWRreXU5N3VtQjA5eVdnR1d3d0dMTHgtMlNsdnV2?oc=5",
+        "time_str": "2026-12-04 09:06",
+        "timestamp": 1796346360.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "不是黨主席！他勸盧秀燕先接1位置 - 東森新聞",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoUlI5T1lLZFpyT2MyUXZyTUdPcW8tQi1lR1RhbDJYdkhMTmF3Z1dHQzdDWmdKZjNhZ1d1UWZoNGtmcXFmVE92Nk5VN1ppLTVRTWhGRk5mNA?oc=5",
+        "time_str": "2026-12-04 09:09",
+        "timestamp": 1796346540.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "藍「五虎將」投入立委補選？近5千人網路投票結果太驚人 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WFBIWmRSN09QR0oxUGthclAybUV5aXZXbzdkN2pLd2hjVVhaXzRPMjFFNXBIRENpXy13UjA4b25rdUlYblRDaXpJX3NtTUUzVlpv?oc=5",
+        "time_str": "2026-12-04 09:45",
+        "timestamp": 1796348710.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "拋「五虎將」補選立委！羅明才曝AI分析結果：每個都能選上 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45MHFnR2VqTTNqSU1sdFpTQ1BqeVB1S2xBLTNxMDlSZWRtSmNFek1wWlBzaEw0WHJqdi1CakpiN2lyT1A1R19NcHdLcDJ0Z2RVbFdR?oc=5",
+        "time_str": "2026-12-04 09:54",
+        "timestamp": 1796349240.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "拱盧秀燕補選根本「叫博士重讀大學」！江和樹揭背後盤算劍指白營 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6898092",
+        "time_str": "2026-12-04 09:55",
+        "timestamp": 1796349303.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "藍營布局8席立委補選！傳點名盧秀燕、韓國瑜 盧秀燕回應了 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iaHVkd0hxUUhqZ2JLdTU3OGJhYVJHZG5OeVhBZV9WYW03OV9VN1o3eG85Q1B0ei14b1p1aXU0SmRxTjlFN3JyZzgxVkRuTDJWTlFEdDhLTlJrQzNnaE5TQzhPM1V5LThnWGfSAW9BVV95cUxNaE1aOVNXWVdCVlhuUzIwa3dGVW9scVl5aVZKLVFZb0RVN2c0N0J0cTdnSDROTFhJM0VOTU5lb1VQenRpTkdqTU9qZnBHZF9Vbmt6ekktd2RDUHY5a2xOZFBPSEZtM0dGbzRTQXdvYlU?oc=5",
+        "time_str": "2026-12-04 10:16",
+        "timestamp": 1796350562.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "「五虎將」戰立委補選？盧秀燕表態了「國會應該注入新血」 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261204001867-260407",
+        "time_str": "2026-12-04 10:23",
+        "timestamp": 1796350987.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／被中常委點名回鍋補選立委盧秀燕：國會該注入新血| 九合一選後焦點| 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94MElIZGY5OVZyMkJZSjctd1RJaVhNcmZBVThBZUZIaWhfcXhnWHNLSk96eXdRTkVFb05lS01OR2RFa01LakYzZ1pSWWJHb242eEdN?oc=5",
+        "time_str": "2026-12-04 10:23",
+        "timestamp": 1796351012.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／國民黨立委補選有人建議她回鍋盧秀燕：國會該注入新血| 九合一選後焦點| 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MT2FrY2pEY3QzQkdLcjNvY2l3cTRXMnNVV2daY0t3aEtVNEVIR0FyNjRVLWFCcHVLeFVUZS1pQ29SX0RZN29PaUNWVDNHR3EybHQtT3hPZUhSYVY3eVBNODFCRHZSZ2JubzkwU1c2ejMydEE?oc=5",
+        "time_str": "2026-12-04 10:23",
+        "timestamp": 1796351012.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "台中第三家好市多地點曝光！盧秀燕全說了 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ra1JFTzdCTzEzVWlCUDNaQV8zbWVjaHM1QjkzYm15OU5FdXBvc1h6Z1pRZDFnU084UXlFSUZ4X3hhcGN5YWYzWndXaXFUSjB6My1EM1hDY3VwS3pL?oc=5",
+        "time_str": "2026-12-04 10:27",
+        "timestamp": 1796351220.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "被點名戰台中“立委”補選 盧秀燕拒絕了 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XWDhsR0RoMGtJbVB5RXF0by1faDR6dGJPTlNmLXRPOTBpbHpoVTEyVzZwY2hiRXAwZFhUdmNJeE5fOFZ6dmlNazg4YWNWY05MNFE5ckhULTF0LWpSWE0yS3F0OGkzcmc?oc=5",
+        "time_str": "2026-12-04 10:44",
+        "timestamp": 1796352259.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "盧秀燕是否投入立委補選？ 他直言不可能：與其這樣不如挑戰鄭麗文| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVU9YZHUzZllzc0xXWXlseVBqVTJybWk5cUViekRFNmZ4c3dhZTdfRF9sOGdOS3VlU0pqNVBraU1kZHZyVF9IejFlQjZpSXFjMEdFMmx0SWNRUGM?oc=5",
+        "time_str": "2026-12-04 10:50",
+        "timestamp": 1796352611.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "盧秀燕婉拒立委補選 盼國會注入新血 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55bmJwbm83cy1xSUZaVzQ3SmlUbDN4aHlWOEFwUW9xb251d0lqWXJuX29FeHFqUWwtSlNqZnhITF8xRWFpZFFHaUdsYkx1NVdrRXctZA?oc=5",
+        "time_str": "2026-12-04 11:25",
+        "timestamp": 1796354733.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "國民黨拱「五虎將」戰立委補選！趙曉慧反問：年輕人要排隊排到哪一年？ - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXeG9XZ3VwZV9nZ2s0SFVmYnBSLVAzWVhCT0JabzV6QV9mSjBaZkFhMkxwSWpMbmtUaG5XczJOMkJxTDItUGJSMlZvNnNjek1Yc3RKS19XRGU3aUNkb3RtN1dKR0tWS1RmZWfSAW9BVV95cUxPYXF3MW1xMFF1ZHZKM3dCQ1dCeDlraHhmb0I2ejFvVW9HRk0wa00xWEJ4T2pINHBuUGxZdW9na3dvUE9ZUFF3aWtiRDBSSy1wMzZGS1BCM0VoNWpMMVVRYnJBTFYtVFkxSWE5SS1vTFk?oc=5",
+        "time_str": "2026-12-04 11:25",
+        "timestamp": 1796354759.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "被點名卸任後補選立委盧秀燕表態：國會應注入新血| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pMjUwY3dEV0RocXFFV0lxNUxUb0ZsZENLTW9pVHVYNEpOaHdtS3QyQ0RRYjh1b3A1cFlkR3llVUUtcUtJbTEwTzdaTG1xcllFN1p3OWVURUkxMDQ?oc=5",
+        "time_str": "2026-12-04 11:27",
+        "timestamp": 1796354869.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "國民黨立委補選布局 盧秀燕：國會應注入新血 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/583843",
+        "time_str": "2026-12-04 11:31",
+        "timestamp": 1796355060.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "再提「五虎將」出戰立委補選！羅明才搬AI佐證：每個都可以上 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ta3haRVExNnZwUHQ5S1R0a0prcTF3U0wwcmFZakNTTHBGU01mckRtSlZEZ19QS2hwai1SWmNWWTF6VUM1Ui1JVUo1SU_SAVJBVV95cUxPLTZES1VoX1lBbFVrMFJvRFhSQWxQWFpxbmQ4Nk1qZG4tUkR2a2NhYkRiLXRtVkdiWVBiU2tqX1B5TVFLcklRUDc2am15R0g4VFBR?oc=5",
+        "time_str": "2026-12-04 11:33",
+        "timestamp": 1796355221.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "接國民黨團總召？被點名「親征台中立委補選」 盧秀燕1理由表態了 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6bXdGbEFvSDF3OEhXblV1ZXY5SjVuMjg4d2g0R2tERzdLd0JUOHhPLVk5dS1Sb1BLWkVuaHRnVlUtMjNnZzkxTElyRHFxT3NuU1dUeFRmTXdZbmc?oc=5",
+        "time_str": "2026-12-04 11:37",
+        "timestamp": 1796355420.0
+      }
+    ]
+  },
+  {
     "id": "20261204_0745",
     "date_str": "2026-12-04 07:45",
     "period": "早報",
@@ -6923,257 +7194,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41R3Y0VlMzLVRlWHpKSXM5R2lzMGtUV3ltcF8zUDUzWGJEZVNMUWZkZHp5YnVoWWpNTDV0Y1NmQnFxMDVULUNEOExZNjJvdEFSM0dr?oc=5",
         "time_str": "2026-11-25 19:11",
         "timestamp": 1795605060.0
-      }
-    ]
-  },
-  {
-    "id": "20261125_1849",
-    "date_str": "2026-11-25 18:49",
-    "period": "晚報",
-    "topic": "沈伯洋 索羅斯",
-    "article_count": 30,
-    "fulltext_count": 1,
-    "report": "### 🎯 本時段焦點政治議題：沈伯洋 索羅斯\n**【多方對照事實摘要】**：民進黨台北市長候選人沈伯洋創辦的「台灣民主實驗室」曾獲索羅斯旗下「開放社會基金會」資助約135萬美元（約新台幣4,400萬元）。沈伯洋承認曾獲經費，強調款項未進個人口袋，且為學者夢寐以求的研究經費，已於今年6月結束。國民黨立委馬文君、王鴻薇及台北市長蔣萬安、民眾黨主席柯文哲等人質疑金援條件、資金流向及是否涉及境外勢力干預政治。聯電創辦人曹興誠則聲援沈伯洋，稱獲索羅斯贊助是榮譽，攻擊者與中共站在一起。\n**【議題主導陣營】**：🟦 泛藍傾向｜在野黨質疑金援條件與資金流向，要求沈伯洋說明。\n**【當事人表態對照】**：\n- 🟩 沈伯洋/台灣民主實驗室：承認台灣民主實驗室曾獲索羅斯開放社會基金會約4400萬元資助，款項未進個人口袋，是學者夢寐以求的研究經費，已於今年6月結束。\n- 🟦 馬文君/國民黨：質疑沈伯洋收受索羅斯4千多萬元，要求說明金援條件、資金流向及交換了什麼，並列出四大問題。\n- ⬜ 曹興誠：聲援沈伯洋，稱獲索羅斯開放社會基金會贊助是榮譽，攻擊者是與中共站在一起，反對維護民主自由活動。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 【立場分類】 | 【本次上榜媒體】\n| 【立場分類】 | 【本次上榜媒體】 to",
-    "sources": [
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "【重磅快評】沈伯洋拿索羅斯4200萬在台灣實驗了什麼？ - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJMHBxNHY1STlrbzJjSlZFbFgtTlpEZDJyWVhnVEl6ZTZTX1lDM0JhQWhVc0RUaU4yQWgtNkFhRVA1aU4tNGJGTXBiTmVCb1hiaWtF0gFYQVVfeXFMUHRDSkJ6dERyQzNvVHVkeUxELVhoRjV6b3FHM2lyV18xRWNiQnhLeHY2OGpUb0Z0b0U4SjN3N3NEYm9UTmhhWEN2Vzl5azQ2aHNJaTd3ZVFaYQ?oc=5",
-        "time_str": "2026-11-25 11:37",
-        "timestamp": 1795577828.0
-      },
-      {
-        "source": "中國國民黨全球資訊網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "索羅斯基金會贊助台灣九團體沈伯洋一人占三個賴苡任：偷換概念、認知作戰「躲了三天還封鎖小水滴」 - 中國國民黨全球資訊網",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tTmJuSnlCclIzdHZWYVZ3WHhJeDN6WUNWc1FOQlpJdGplX3p0ZGhwQTRYVUlfZ3FxbDVBeDZHZkpJMGJiTkh4YWx2QWdLUmRyWVphdTdsXzN5U2I3?oc=5",
-        "time_str": "2026-11-25 12:20",
-        "timestamp": 1795580427.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "沈伯洋認了拿索羅斯錢「一毛沒進口袋」 馬文君拋4大問題- 政治 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsMGdhYTdxcDJLYWZMRXE0TEpnMExRQ25VTlhmdHY1dWxKdmpCbTZnY3RfY081aWJUS1l0MTUwWHNRV1NQekxJZ2c3bWkyTnI1SVc1UjY2dWxxQ2N0UzloOUw3eEk3MHhtbDZmYlN3?oc=5",
-        "time_str": "2026-11-25 12:32",
-        "timestamp": 1795581175.0
-      },
-      {
-        "source": "公視新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "北市選戰沈伯洋談索羅斯補助 蔣萬安稱謙卑面對民主政治 - 公視新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNak1aWC1GeUFONVAwdGVNdW1kT0puY1RLTl9FQUtyTS1Zdks4QzlQLWg2TkJzZWtyclNpbGNua0VCMThmVVdqMlVuVG4zSXc?oc=5",
-        "time_str": "2026-11-25 12:34",
-        "timestamp": 1795581291.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "拿索羅斯補助說沒進口袋就沒事？柯文哲酸「我眾望沒掛名也被判刑」：這會是沈伯洋致命傷| 張庭維 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GeFlDZUlxOXRLVzhwUVdwcXJkZERBTkM1WjBtT0lBQlZMZnhSeExrbXh6am5ZZzdIRHFCRkdfdWplU3ZUN1RkdFZHT0hTUQ?oc=5",
-        "time_str": "2026-11-25 12:58",
-        "timestamp": 1795582680.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "索羅斯資助沈伯洋組織逾4千萬 馬文君列「4大問」追金援條件 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZbmVXdTZCb3UyYUo4dU9UXzZ3RjdORkZsZEl0Y0Y3WmlSWEJ2RGR1Sm5pWnFCbXltckdQc3MwbndkVkg3RVJra1NTcmVvRVBYOU84?oc=5",
-        "time_str": "2026-11-25 13:37",
-        "timestamp": 1795585053.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "沈伯洋遭牽扯索羅斯補助 綠營揭套路：「死貓戰術」一環 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CTzQxb3d2OFVITUNEYjJmcmJsYTFBbHRoOExySlpXUUhxUDVsdklUZ1JtaWwyLUJ4dDhmOW9ydlZFQlVMNkliVXJxQzZlSVhzQjBaZExHVU9zN1dySTh3aE13V0RRLWszOFHSAW9BVV95cUxPa3EwaWpBQ3B5YmV5QXA4Tk5ZeWN5WHFlSXB4a1FHTGJOYkVWc1FiUUJDWHhkNVpDX1Z4NkJtNlRnNjl6MTdFaEFkNzk2bnQtcWdNdWdybzdHNXNhRmljMi1mVW0tdnl5V29rWjZkOEE?oc=5",
-        "time_str": "2026-11-25 14:26",
-        "timestamp": 1795588012.0
-      },
-      {
-        "source": "自由評論網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "曹興誠八不居士》沈伯洋得到索羅斯的贊助，是一種榮譽！ - 自由評論網",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSMWhGNWFsM1dMYVV1Sk9JbnVsTjcxMUszdXFESmg4ZnBLQ0tMRF80WU9qbHh6eDJzeHAxa3AzS1ZacmNzVTBrWG4wVnZRUnBGU2M3MGp1WG0tS1NNbXBoUTlB0gFnQVVfeXFMTm9OdG9uUF9XNmdFTkhSSENaMENycUtZSGc0MXpPY3pPZWwwYjRoR3FjVkpzRi11RHZiemhGRWxHWC10clFMUzdlTnJiQm8xMHBEV29fdDNEYnRJNk1Hek1TY3d5cVdzVQ?oc=5",
-        "time_str": "2026-11-25 15:00",
-        "timestamp": 1795590000.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "沈伯洋澄清索羅斯補助案 傅崐萁喊要大家看判決書 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YUkVJNFNKZk8tajFsTFJJSjRLeVVhRVpseXNMeVBwLVdLNU1tb0xVX3hpZXl4ckNDWWhWTHg3Unh0QWpnSktIaWFBaFd1TWRhVGc4dHV0NVFLdEFKei1YZ2JYOGgyY2pZTVHSAW9BVV95cUxPZ3ZOS25tam9KcTYxNjlOR0xzNGY0QWE2UWdqeXAwaHU0TnB6LWxKZlJmRWhvbnRacWFkMlBPcGpGaGwzanlSaGl6NkJoeWJXTnFsbkk4VVhaOERqeVFMQmg0YlNGbjNUSUhjRzNPN3M?oc=5",
-        "time_str": "2026-11-25 15:01",
-        "timestamp": 1795590075.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "曾獲索羅斯補助引議 沈伯洋：向各國申請研究經費「是學者夢寐以求」 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SRFRQdTN1Q2tpdGU1U3A2QWpyZUplRnFjdnRwZHJOWmNmZFFFcUc4ZmE3WC15Ry1ReE1rNzJIRGxvQmxSOFZpZFZrdllSRnVsNTlPdlpoYXdxTEU?oc=5",
-        "time_str": "2026-11-25 15:13",
-        "timestamp": 1795590780.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "沈伯洋談索羅斯補助「沒進到自己口袋」 蔣萬安：為何申請才是市民真正擔心的事 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTmpCZUNLOEVxblpIb3VPR1lrSFd2bmpqNnY0LTBLZ0ZGd1QtT0tqMTA1OHVVS1d4TnBOMzRmZ1V6TElraVl4UU5yMGw0c2Vrdmtnbzg4Z1VtTzQ?oc=5",
-        "time_str": "2026-11-25 15:13",
-        "timestamp": 1795590780.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "遭質疑收受索羅斯補助 沈伯洋自豪：能申請到經費是「我實力好」 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sLUtaa29sVHhUaURJVVQ0VTg0akdBal9rbm1GNVBEeVBjaWxEVEU2aDlUMDV4b2ZFZE1hMzBJU3RpcklGTndjMEgybnVKLW92cXFxMHpEYkFWMkkzTGpwY0VfQUp3NHVBT0pVWGh3?oc=5",
-        "time_str": "2026-11-25 15:22",
-        "timestamp": 1795591353.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "評論／藍白緊咬沈伯洋「索羅斯」補助 陳東豪：選舉節奏怎麼變來變去？ - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrbGItbGtOeHFsWGlxUHRhWl8xcmRJajhITTFVc2s3SnQwV1F0NUszWVBsdHZ0UlJVNE5IZUJpSUxZR1U2RWh3MFNkeGpONlpadFF0QzU1VjJJNFE?oc=5",
-        "time_str": "2026-11-25 15:30",
-        "timestamp": 1795591800.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "沈伯洋認曾獲索羅斯基金會逾4千萬　馬文君質疑：交換了什麼？ - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxaUVGai12R3NyVGNIcFc2WktuMHkwcXZ1YjRKSzBNd0JQTFpIVFYtMFN2NlNqbGNIbWlDQUlwUWI0b2Y4dC1OWEx1d0TSAVJBVV95cUxNMGpycWE3MDgtRmRtczl2MHRrQmpTWDFBc2dKT2Ytb3p1NFFUUzNMS0t0WTh1NmlTUE1Mem80MjIyaU1JeWlIUzdRTVVYYk5YdnFB?oc=5",
-        "time_str": "2026-11-25 15:46",
-        "timestamp": 1795592773.0
-      },
-      {
-        "source": "香港01",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台北市長選舉｜沈伯洋認曾申請索羅斯經費 蔣萬安：他是爭議人物 - 香港01",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZS1zeVpzTlE4SGVmb0V2Q0FKRmNtRGRZbmxScExxcDQ3aHVJM0lwZ2VYUnhUODU4Ul9zQ3Z4dEZ1dHNYQnJ5czNNSlFxdw?oc=5",
-        "time_str": "2026-11-25 16:00",
-        "timestamp": 1795593616.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "申請索羅斯經費做什麼？沈伯洋：我實力好申請很多，被抹黑蠻奇特的 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlTkxRY1MxTUdKcFY3dy1aVWVQRXBzLWFPWktIbjgydDdQa2k0bjJXV0pDd3FjX2tCQWVMTHg2SEJuLWl4LUpKcjV4aUpiR0ppV0o40gFYQVVfeXFMTlZBaFduS19WS1JaR25qNXRpZ0RyeDNnTzhCS3h6S3d6RWc5S0owUlZuTUctbWlZX2JfNUU2NWh5ZVdSTFMtMzg0NVpfNHo0QmZDOTNXWGk1dQ?oc=5",
-        "time_str": "2026-11-25 16:04",
-        "timestamp": 1795593895.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "曹興誠：沈伯洋得到索羅斯贊助是榮譽 蔣萬安跟中共站在一起 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VbERBNDQyLVh3SmxrWm5kRU9TYlg5LWFTQmN3SG12RE9ZT2J3bC1iQUZwaW43QXhidEVNb0lNVnQ1YXo2NGtYMkRzVkdteFlNLTVhNFdaN1rSAVhBVV95cUxNVWxEQTQ0Mi1Yd0psa1puZEVPU2JYOS1hU0Jjd0htdkRPWU9id2wtYkFGcGluN0F4YnRFTW9JTVZ0NWF6NjRrWDJEc1ZHbXhZTS01YTRXWjda?oc=5",
-        "time_str": "2026-11-25 16:14",
-        "timestamp": 1795594497.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "沈伯洋遭牽扯索羅斯補助疑雲 粉專酸對手：沒招了 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JcVlIVi1FN2lMbTlKWTZYWGNDMGs0UVh2RTdlUFYwU014czIzemV5Umduc1NtWFoxdWlLbFRYTFE4MzBGbjBIZnlyTGxkV2Q0eDVnWHl1ZjZ4YUptSVpXZGJJTUVzTTVyMXfSAW9BVV95cUxPTmJzNDJNckpCWTYwNmhUUmhxbTI4T2paZUJTSHRMa28tNTQ2OTJ6WWxkRDdOWmF2NUpSMGhWOTZkQ2Vib3RwbEpFMm9KWUltd1puQlowdHpReWM5akFFOTBQZkNhSUYzNGhIXzRGbUk?oc=5",
-        "time_str": "2026-11-25 16:18",
-        "timestamp": 1795594719.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "索羅斯是誰？從納粹統治下的猶太少年到「擊垮英格蘭銀行」的金融大亨一次看懂他的人生與政治立場| 江勳紘| 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lWDBUbDJjTVdqTGRvOTVva3ZhSWFacEVoY2l5N3NwUndMcnpodGFWcFVoNFZFbDhKTE5aUTJKOU5BMWoxWFI0ZGhZLVdUdw?oc=5",
-        "time_str": "2026-11-25 16:22",
-        "timestamp": 1795594920.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "沈伯洋認拿索羅斯錢 王鴻薇籲講清楚合作專案：大罷免是否相關？ - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OeXp4YVo2M2EzTHBOc3picDI3S1JlZXJqbjl3Smg0dlNhZmRYX25VSnd4SFdOWVItWERqLTZzQmdNZDhxY2xyc0NJUE1kX25KYzVhd2l0WnE?oc=5",
-        "time_str": "2026-11-25 16:27",
-        "timestamp": 1795595245.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "影／索羅斯的錢用去哪？柯文哲：沈伯洋要交代資金流向、不能切割| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sMGhxbE92TW1YdXZoeG9NTHJxY2NaamluMU92R2RBSkFieUJpdWRkYkNSOFZRRmpsV290cjQ1M0RWeVo0cjVVMmZ3YTRxNVZlbVBWNjhFNzM?oc=5",
-        "time_str": "2026-11-25 16:29",
-        "timestamp": 1795595351.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "沈伯洋接受索羅斯贊助 賴苡任批偷換概念「躲三天還封鎖小水滴」 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcW5YQmh6cm5pSjdYbzBIQV9iTnp3TDlXQzIxalNQekNSMUJhN0tvbDlUUUIycnUwZThxZHl2bk9nNThlZDZBY2k0bUlPdVBrMWMxb2oyRjPSAVhBVV95cUxQb3FuWEJoenJuaUo3WG8wSEFfYk56d0w5V0MyMWpTUHpDUjFCYTdLb2w5VFFCMnJ1MGU4cWR5dm5PZzU4ZWQ2QWNpNG1JT3VQazFjMW9qMkYz?oc=5",
-        "time_str": "2026-11-25 16:29",
-        "timestamp": 1795595391.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "拿索羅斯經費沈伯洋再解釋 申請各國經費做研究是學者夢寐已求的事 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kVmE1VG0tQXB5RFZuWnAxekoxNWtsSTlBOHIwb3VudEFEbnRJNjBGaF8yY3BEODZITmpjaUdLN1RrM1NUaFZ3ZTdBWDNYNGo5bEk40gFYQVVfeXFMTVFMZ2NVYU9taWFLLU1JbkxLZXZ4aXdIVXNxN2t3aTc3ZjBEZWtCWkhCZG1hdUowZTFOSTI3b3lPVjBOb0hMNzdCVjJSTnVKQzJGeXFEbFRGdw?oc=5",
-        "time_str": "2026-11-25 16:31",
-        "timestamp": 1795595485.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "索羅斯爭議 蔣萬安批沈伯洋說法反覆：算不算境外勢力干預台灣政治？ - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SRkJFNVBCd2lQdjk3dnlMa0FtWldqVExDYzFFUEw4OWQxZGZVQmtyYkdsX2lXNFhXNlU3TXZVRFU4X1JwdWY3MldOZDd1eF9ZLW8xMmlxc04?oc=5",
-        "time_str": "2026-11-25 16:33",
-        "timestamp": 1795595618.0
-      },
-      {
-        "source": "元丰傳媒",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "馬文君問沈伯洋，收下索羅斯4千多萬元.當時當時，答應了什麼？ - 元丰傳媒",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybjNsS3kwRUIzVVc4T0lEM3h6d1NfS1l5VGplSXBOR2E4WEhJSFN2MjZETkdCalZHWUZiZ1VxNTFNeUhTTE42VlVkUWxRdS0yNDBlMVJUOTN0ZGl0Qncyc0lQYXg1MTRKT0NBNmpR?oc=5",
-        "time_str": "2026-11-25 16:57",
-        "timestamp": 1795597037.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "蔣萬安質疑為何申請索羅斯經費沈伯洋：能申請到研究經費代表我實力好| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90a3JZOEw0cVpjZWNFODhtZU9JTFlmOHVKR1p0NEpIWjZ1OEVuZUMwVHh1QWhXTnlDNXVKVFd4dU5OVTZscHZJb2NEYXF2cnJKTWNrUDNnZkN1ZGc?oc=5",
-        "time_str": "2026-11-25 17:06",
-        "timestamp": 1795597585.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "沈伯洋接受索羅斯補助 綠嗆：悖於事實 胡亂操弄 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRjdNZXZ2c1dwRmwxVU1meXRQWURpUU9lMWtsUkx4ZW9RZkh3UjItLWZYbUF4dkpDOTdSeEV4NTRJUm9wMExOTkJ6akhZTUFTSlQzSlF1OXJnNDF1SE9EUDE1ck1oMjJBVWhpSE1B?oc=5",
-        "time_str": "2026-11-25 17:29",
-        "timestamp": 1795598961.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "沈伯洋陷索羅斯補助爭議喊「11/28當台北市長」 郭正亮批疑點重重 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1idU5GTURZMllWYUVkVGpBQlEzeFR0dENtRUhleFk5X19qU0tyZEp1bkduaXdNR25TNjBVYWttcUtUeHQ5RzR1cjhkekdaclZIbmpj?oc=5",
-        "time_str": "2026-11-25 17:41",
-        "timestamp": 1795599719.0
-      },
-      {
-        "source": "台灣好新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "藍營控拿索羅斯經費 沈伯洋：沒進自己口袋 台灣民主實驗室：補助已於6月結束 - 台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQclJRZExqWWdFdjNyaUx4MzZ0X0ZrNTBVZzhzaWpvS01wV3c1WThNUThCODZ1VGtXeHZHMmJmOFR5ejFQVDdLY2xvYnk1c0JrT1EtZkozZjNlRHk2SHZkbjlGMFdvVHUtUXNHXzhsWm83U0hJbE5MeDFfbGxObmNJREpCZWpBTHppT2VaOHBVdjBsTC0zMElNQ2h5QmRpQ1VscWRXSEN2WVQyQ0hyNHNpZnhKNVFnZjRSajZNUTFtTDlHQkE0VDVzbnpZbzhLUFVrM1RWZFRvVjBrTGlxNXhMUnF0Ym9yV2RBbmVSZmY0VkstUllYUDNvdDdnQTVQakpxNEhXVVBMVTFGb1R1UW1YNW94LWMxaFBVN1RpUlVTdXlUUXBrVUZWaTlQekI3d05EU29tWU04RndsLWl3azFIc2pZSlZyQm5vVDNrcjVvVS1WaS1FOVBld3RxTGZ6dHEzUThHUS0tSXJsMl9YSXZoV2xQb1VpRFZGSXRFZGpCQWdaVUNwYXQ5MmlDOUNFY0FEN2phdVlGQzNpd2pPUXV4NUhWQ0pTcVNvbU0wRkM4V2swYmVYWlV3T002WGZkR214UnE5T1c0LV9KNDFRaThQaXJxQVJaY01xWndZWTFzbjZUSWFnY3EwTmFxX3I?oc=5",
-        "time_str": "2026-11-25 18:01",
-        "timestamp": 1795600903.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "曹興誠：沈伯洋獲索羅斯贊助是榮譽　蔣萬安攻擊是和中共站一起 - 鏡新聞",
-        "link": "https://www.mnews.tw/story/mm-20261125edi056",
-        "time_str": "2026-11-25 18:40",
-        "timestamp": 1795603200.0
       }
     ]
   }
