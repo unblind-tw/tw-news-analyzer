@@ -1,0 +1,873 @@
+{
+ "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。",
+ "version": "20261204v1",
+ "people": [
+  {
+   "zh": "賴清德",
+   "en": "Lai Ching-te",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-29",
+   "note": "總統。Taipei Times 寫 William Lai"
+  },
+  {
+   "zh": "蕭美琴",
+   "en": "Hsiao Bi-khim",
+   "party": "DPP",
+   "status": "verified",
+   "source": "CIA World Leaders",
+   "note": "副總統"
+  },
+  {
+   "zh": "卓榮泰",
+   "en": "Cho Jung-tai",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-26",
+   "note": "行政院長"
+  },
+  {
+   "zh": "李慧芝",
+   "en": "Michelle Lee",
+   "party": "",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-10-29",
+   "note": "行政院發言人"
+  },
+  {
+   "zh": "邱垂正",
+   "en": "Chiu Chui-cheng",
+   "party": "",
+   "status": "verified",
+   "source": "Taipei Times 2026-03",
+   "note": "陸委會主委"
+  },
+  {
+   "zh": "韓國瑜",
+   "en": "Han Kuo-yu",
+   "party": "KMT",
+   "status": "verified",
+   "source": "CIA World Leaders",
+   "note": "立法院長"
+  },
+  {
+   "zh": "蔡英文",
+   "en": "Tsai Ing-wen",
+   "party": "DPP",
+   "status": "common",
+   "note": "前總統"
+  },
+  {
+   "zh": "沈伯洋",
+   "en": "Puma Shen",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-28"
+  },
+  {
+   "zh": "吳崢",
+   "en": "Justin Wu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Taipei Times 2025-10-30",
+   "note": "民進黨發言人；Taiwan News 有時寫 Wu Cheng"
+  },
+  {
+   "zh": "吳沛憶",
+   "en": "Wu Pei-yi",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Taipei Times"
+  },
+  {
+   "zh": "吳思瑤",
+   "en": "Wu Szu-yao",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "王世堅",
+   "en": "Wang Shih-chien",
+   "party": "DPP",
+   "status": "common"
+  },
+  {
+   "zh": "莊瑞雄",
+   "en": "Chuang Jui-hsiung",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站、Taiwan News"
+  },
+  {
+   "zh": "林楚茵",
+   "en": "Lin Chu-yin",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站"
+  },
+  {
+   "zh": "林俊憲",
+   "en": "Lin Chun-hsien",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站"
+  },
+  {
+   "zh": "何欣純",
+   "en": "Ho Hsin-chun",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站、Focus Taiwan 2026-11-28",
+   "note": "2026 年當選台中市長"
+  },
+  {
+   "zh": "蘇巧慧",
+   "en": "Su Chiao-hui",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Taiwan News、立法院英文網站"
+  },
+  {
+   "zh": "柯建銘",
+   "en": "Ker Chien-ming",
+   "party": "DPP",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "鄭麗文",
+   "en": "Cheng Li-wun",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-29",
+   "note": "國民黨主席"
+  },
+  {
+   "zh": "蔣萬安",
+   "en": "Chiang Wan-an",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-28",
+   "note": "台北市長；SCMP 寫 Wayne Chiang"
+  },
+  {
+   "zh": "盧秀燕",
+   "en": "Lu Shiow-yen",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-28",
+   "note": "台中市長，2026-12-25 卸任"
+  },
+  {
+   "zh": "侯友宜",
+   "en": "Hou Yu-ih",
+   "party": "KMT",
+   "status": "common",
+   "note": "新北市長"
+  },
+  {
+   "zh": "張善政",
+   "en": "Chang San-cheng",
+   "party": "KMT",
+   "status": "verified",
+   "source": "桃園市政府英文網站",
+   "note": "桃園市長"
+  },
+  {
+   "zh": "江啟臣",
+   "en": "Johnny Chiang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-28"
+  },
+  {
+   "zh": "羅智強",
+   "en": "Lo Chih-chiang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站、Taiwan News"
+  },
+  {
+   "zh": "徐巧芯",
+   "en": "Hsu Chiao-hsin",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站、Taipei Times"
+  },
+  {
+   "zh": "王鴻薇",
+   "en": "Wang Hung-wei",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "李彥秀",
+   "en": "Lee Yen-hsiu",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "傅崐萁",
+   "en": "Fu Kun-chi",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taiwan News",
+   "note": "國民黨立法院黨團總召"
+  },
+  {
+   "zh": "羅明才",
+   "en": "Lo Ming-tsai",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站、Taipei Times"
+  },
+  {
+   "zh": "陳學聖",
+   "en": "Apollo Chen",
+   "party": "KMT",
+   "status": "uncertain",
+   "source": "Taipei Times 2010",
+   "note": "不確定，需要再查證：Taipei Times 2010 寫 Apollo Chen；不要寫 Chen Hsueh-sheng，會和馬祖的陳雪生撞名"
+  },
+  {
+   "zh": "陳玉珍",
+   "en": "Chen Yu-jen",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站、Focus Taiwan 2026-11-28",
+   "note": "2026 年當選金門縣長"
+  },
+  {
+   "zh": "鍾東錦",
+   "en": "Chung Tung-chin",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-11-28",
+   "note": "苗栗縣長；2022 年以無黨籍當選，2026 年 Focus Taiwan 寫國民黨籍"
+  },
+  {
+   "zh": "楊文科",
+   "en": "Yang Wen-ke",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taiwan News",
+   "note": "新竹縣長"
+  },
+  {
+   "zh": "趙少康",
+   "en": "Jaw Shaw-kong",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "李四川",
+   "en": "Lee Shu-chuan",
+   "party": "KMT",
+   "status": "common"
+  },
+  {
+   "zh": "李乾龍",
+   "en": "Lee Chien-lung",
+   "party": "KMT",
+   "status": "uncertain",
+   "note": "不確定，需要再查證"
+  },
+  {
+   "zh": "葉元之",
+   "en": "Yeh Yuan-chih",
+   "party": "KMT",
+   "status": "common"
+  },
+  {
+   "zh": "朱立倫",
+   "en": "Eric Chu",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "黃國昌",
+   "en": "Huang Kuo-chang",
+   "party": "TPP",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-10-10",
+   "note": "民眾黨主席"
+  },
+  {
+   "zh": "柯文哲",
+   "en": "Ko Wen-je",
+   "party": "TPP",
+   "status": "verified",
+   "source": "TVBS English"
+  },
+  {
+   "zh": "黃珊珊",
+   "en": "Vivian Huang",
+   "party": "TPP",
+   "status": "verified",
+   "source": "Taipei Times 2026-11-29"
+  },
+  {
+   "zh": "江和樹",
+   "en": "",
+   "party": "TPP",
+   "status": "uncertain",
+   "note": "不確定，需要再查證；英文拼法查不到，請 AI 依通行拼法並列入待核對"
+  },
+  {
+   "zh": "沈富雄",
+   "en": "Shen Fu-hsiung",
+   "party": "",
+   "status": "verified",
+   "source": "立法院英文網站、TVBS English",
+   "note": "前民進黨立委"
+  }
+ ],
+ "parties": [
+  {
+   "zh": "國民黨",
+   "en": "Kuomintang (KMT)",
+   "status": "verified",
+   "source": "Focus Taiwan",
+   "note": "Taipei Times 寫 Chinese Nationalist Party (KMT)"
+  },
+  {
+   "zh": "民進黨",
+   "en": "Democratic Progressive Party (DPP)",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "民眾黨",
+   "en": "Taiwan People's Party (TPP)",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "時代力量",
+   "en": "New Power Party (NPP)",
+   "status": "common"
+  },
+  {
+   "zh": "台灣基進",
+   "en": "Taiwan Statebuilding Party (TSP)",
+   "status": "verified",
+   "source": "Taipei Times"
+  }
+ ],
+ "institutions": [
+  {
+   "zh": "總統府",
+   "en": "Presidential Office",
+   "status": "common"
+  },
+  {
+   "zh": "行政院",
+   "en": "Executive Yuan (Cabinet)",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "立法院",
+   "en": "Legislative Yuan (the legislature)",
+   "status": "verified",
+   "source": "立法院英文網站"
+  },
+  {
+   "zh": "司法院",
+   "en": "Judicial Yuan",
+   "status": "verified",
+   "source": "CIA World Leaders"
+  },
+  {
+   "zh": "監察院",
+   "en": "Control Yuan",
+   "status": "verified",
+   "source": "CIA World Leaders"
+  },
+  {
+   "zh": "考試院",
+   "en": "Examination Yuan",
+   "status": "verified",
+   "source": "CIA World Leaders"
+  },
+  {
+   "zh": "憲法法庭",
+   "en": "Constitutional Court",
+   "status": "common"
+  },
+  {
+   "zh": "中選會",
+   "en": "Central Election Commission (CEC)",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "陸委會",
+   "en": "Mainland Affairs Council (MAC)",
+   "status": "verified",
+   "source": "Taipei Times"
+  },
+  {
+   "zh": "國台辦",
+   "en": "China's Taiwan Affairs Office (TAO)",
+   "status": "verified",
+   "source": "TVBS English"
+  },
+  {
+   "zh": "海基會",
+   "en": "Straits Exchange Foundation (SEF)",
+   "status": "common"
+  },
+  {
+   "zh": "國防部",
+   "en": "Ministry of National Defense",
+   "status": "common"
+  },
+  {
+   "zh": "財政部",
+   "en": "Ministry of Finance",
+   "status": "common"
+  },
+  {
+   "zh": "主計總處",
+   "en": "Directorate-General of Budget, Accounting and Statistics (DGBAS)",
+   "status": "common"
+  },
+  {
+   "zh": "內政部",
+   "en": "Ministry of the Interior",
+   "status": "common"
+  },
+  {
+   "zh": "中常會",
+   "en": "KMT Central Standing Committee meeting",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "中常委",
+   "en": "member of the KMT Central Standing Committee",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  }
+ ],
+ "terms": [
+  {
+   "zh": "九合一",
+   "en": "local elections (held 28 November 2026)",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "補選",
+   "en": "by-election",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "罷免",
+   "en": "recall vote",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "公投",
+   "en": "referendum",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "不信任案",
+   "en": "no-confidence vote",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "覆議",
+   "en": "reconsideration motion (the Cabinet asks the legislature to vote again on a law)",
+   "status": "common"
+  },
+  {
+   "zh": "三讀",
+   "en": "third reading (final passage)",
+   "status": "common"
+  },
+  {
+   "zh": "黨團總召",
+   "en": "caucus convener",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "黨團書記長",
+   "en": "caucus secretary-general",
+   "status": "verified",
+   "source": "Taiwan News"
+  },
+  {
+   "zh": "黨主席",
+   "en": "party chair",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "立委",
+   "en": "legislator",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "議員",
+   "en": "city or county councilor",
+   "status": "common"
+  },
+  {
+   "zh": "縣市長",
+   "en": "mayors and county magistrates",
+   "status": "verified",
+   "source": "Focus Taiwan"
+  },
+  {
+   "zh": "歲計賸餘",
+   "en": "accumulated fiscal surplus",
+   "status": "common"
+  },
+  {
+   "zh": "普發",
+   "en": "universal cash payment",
+   "status": "common"
+  },
+  {
+   "zh": "財劃法",
+   "en": "Act Governing the Allocation of Government Revenues and Expenditures",
+   "status": "verified",
+   "source": "行政院英文新聞稿 2025-12-15"
+  },
+  {
+   "zh": "統戰",
+   "en": "united front (Beijing's influence operations)",
+   "status": "verified",
+   "source": "Taipei Times"
+  },
+  {
+   "zh": "網路投票",
+   "en": "online poll (self-selected respondents; not a representative survey)",
+   "status": "common"
+  }
+ ],
+ "background": {
+  "KMT": "the Kuomintang (KMT), Taiwan's main opposition party",
+  "DPP": "the Democratic Progressive Party (DPP), the governing party, which holds the presidency",
+  "TPP": "the Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections",
+  "Legislative Yuan": "the Legislative Yuan, Taiwan's legislature",
+  "Executive Yuan": "the Executive Yuan, Taiwan's Cabinet, headed by the premier",
+  "online poll": "an online poll answered by self-selected readers, which is not a representative survey"
+ },
+ "outlets": {
+  "聯合報": {
+   "en": "United Daily News",
+   "status": "common"
+  },
+  "聯合新聞網": {
+   "en": "UDN",
+   "status": "verified"
+  },
+  "udn": {
+   "en": "UDN",
+   "status": "verified"
+  },
+  "UDN": {
+   "en": "UDN",
+   "status": "verified"
+  },
+  "經濟日報": {
+   "en": "Economic Daily News",
+   "status": "common"
+  },
+  "中國時報": {
+   "en": "China Times",
+   "status": "common"
+  },
+  "中時新聞網": {
+   "en": "China Times",
+   "status": "common"
+  },
+  "工商時報": {
+   "en": "Commercial Times",
+   "status": "common"
+  },
+  "中天新聞": {
+   "en": "CTi News",
+   "status": "common"
+  },
+  "中天新聞網": {
+   "en": "CTi News",
+   "status": "common"
+  },
+  "中視": {
+   "en": "CTV",
+   "status": "common"
+  },
+  "TVBS": {
+   "en": "TVBS",
+   "status": "verified"
+  },
+  "TVBS新聞網": {
+   "en": "TVBS",
+   "status": "verified"
+  },
+  "風傳媒": {
+   "en": "Storm Media",
+   "status": "verified"
+  },
+  "梅花新聞網": {
+   "en": "Meihua News",
+   "status": "uncertain"
+  },
+  "中廣新聞網": {
+   "en": "BCC News Network",
+   "status": "common"
+  },
+  "CTWANT": {
+   "en": "CTWANT",
+   "status": "verified"
+  },
+  "旺得富": {
+   "en": "Wantrich",
+   "status": "uncertain"
+  },
+  "中國評論": {
+   "en": "China Review News Agency",
+   "status": "common"
+  },
+  "自由時報": {
+   "en": "Liberty Times",
+   "status": "verified"
+  },
+  "三立新聞網": {
+   "en": "SETN",
+   "status": "verified"
+  },
+  "三立新聞": {
+   "en": "SETN",
+   "status": "verified"
+  },
+  "民視新聞網": {
+   "en": "FTV News",
+   "status": "common"
+  },
+  "民視新聞": {
+   "en": "FTV News",
+   "status": "common"
+  },
+  "新頭殼": {
+   "en": "Newtalk",
+   "status": "verified"
+  },
+  "Newtalk": {
+   "en": "Newtalk",
+   "status": "verified"
+  },
+  "太報": {
+   "en": "TaiSounds",
+   "status": "verified"
+  },
+  "鏡週刊": {
+   "en": "Mirror Media",
+   "status": "verified"
+  },
+  "鏡報": {
+   "en": "Mirror Daily",
+   "status": "common"
+  },
+  "放言": {
+   "en": "Fount Media",
+   "status": "uncertain"
+  },
+  "民報": {
+   "en": "People News",
+   "status": "uncertain"
+  },
+  "Taiwan News": {
+   "en": "Taiwan News",
+   "status": "verified"
+  },
+  "民眾之聲": {
+   "en": "Voice of the People (TPP)",
+   "status": "uncertain"
+  },
+  "匯流新聞網": {
+   "en": "CNEWS",
+   "status": "verified"
+  },
+  "CNEWS": {
+   "en": "CNEWS",
+   "status": "verified"
+  },
+  "中央社": {
+   "en": "Central News Agency (CNA)",
+   "status": "verified"
+  },
+  "公視新聞網": {
+   "en": "PTS News",
+   "status": "common"
+  },
+  "中央廣播電臺": {
+   "en": "Radio Taiwan International (Rti)",
+   "status": "common"
+  },
+  "央廣": {
+   "en": "Radio Taiwan International (Rti)",
+   "status": "common"
+  },
+  "報導者": {
+   "en": "The Reporter",
+   "status": "common"
+  },
+  "華視": {
+   "en": "CTS",
+   "status": "common"
+  },
+  "台視": {
+   "en": "TTV",
+   "status": "common"
+  },
+  "鏡新聞": {
+   "en": "MNews",
+   "status": "uncertain"
+  },
+  "ETtoday": {
+   "en": "ETtoday",
+   "status": "verified"
+  },
+  "NOWnews": {
+   "en": "NOWnews",
+   "status": "verified"
+  },
+  "壹蘋新聞網": {
+   "en": "Nextapple News",
+   "status": "common"
+  },
+  "菱傳媒": {
+   "en": "Ling Media",
+   "status": "uncertain"
+  },
+  "上報": {
+   "en": "Up Media",
+   "status": "common"
+  },
+  "信傳媒": {
+   "en": "CM Media",
+   "status": "common"
+  },
+  "遠見雜誌": {
+   "en": "Global Views Monthly",
+   "status": "common"
+  },
+  "東森": {
+   "en": "EBC",
+   "status": "common"
+  },
+  "壹電視": {
+   "en": "Next TV",
+   "status": "common"
+  },
+  "FTNN": {
+   "en": "FTNN",
+   "status": "verified"
+  },
+  "知新聞": {
+   "en": "Knews",
+   "status": "uncertain"
+  },
+  "震傳媒": {
+   "en": "Z.Media",
+   "status": "verified"
+  },
+  "台灣好新聞": {
+   "en": "Taiwan Hot News",
+   "status": "uncertain"
+  },
+  "TEEPR": {
+   "en": "TEEPR",
+   "status": "verified"
+  },
+  "客新聞": {
+   "en": "Hakka News",
+   "status": "uncertain"
+  },
+  "關鍵評論網": {
+   "en": "The News Lens",
+   "status": "common"
+  },
+  "今周刊": {
+   "en": "Business Today",
+   "status": "common"
+  },
+  "財訊": {
+   "en": "Wealth Magazine",
+   "status": "common"
+  },
+  "商業周刊": {
+   "en": "Business Weekly",
+   "status": "common"
+  },
+  "天下雜誌": {
+   "en": "CommonWealth Magazine",
+   "status": "common"
+  },
+  "經理人": {
+   "en": "Manager Today",
+   "status": "common"
+  },
+  "數位時代": {
+   "en": "Business Next",
+   "status": "common"
+  },
+  "鉅亨": {
+   "en": "Anue (cnyes)",
+   "status": "common"
+  },
+  "富聯網": {
+   "en": "Fulian Net",
+   "status": "uncertain"
+  },
+  "CMoney": {
+   "en": "CMoney",
+   "status": "verified"
+  },
+  "BBC": {
+   "en": "BBC",
+   "status": "verified"
+  },
+  "RFI": {
+   "en": "RFI",
+   "status": "verified"
+  },
+  "DW.com": {
+   "en": "DW",
+   "status": "verified"
+  },
+  "香港01": {
+   "en": "HK01",
+   "status": "common"
+  },
+  "端傳媒": {
+   "en": "Initium Media",
+   "status": "common"
+  },
+  "星島": {
+   "en": "Sing Tao",
+   "status": "common"
+  },
+  "大紀元": {
+   "en": "The Epoch Times",
+   "status": "common"
+  }
+ }
+}
