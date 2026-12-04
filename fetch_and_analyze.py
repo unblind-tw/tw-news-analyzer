@@ -1,5 +1,6 @@
 import os
 import re
+import sys
 import html
 import json
 import time
@@ -27,16 +28,33 @@ TOPIC_MAX_OUTPUT_TOKENS = 512
 ANALYSIS_MAX_OUTPUT_TOKENS = 16384  # 思考 4096＋報告；正常報告約 4～6 千 token
 # 手動執行 workflow 時勾選 force 才會在同一時段重跑
 FORCE_RUN = os.environ.get("FORCE_RUN", "").strip().lower() == "true"
+# 試跑（--dry-run 或 DRY_RUN=true）：完整跑一次抓取＋AI 分析＋檢查，但不寫入 news_history.json，結果只顯示在 Summary
+DRY_RUN = os.environ.get("DRY_RUN", "").strip().lower() == "true"
 
-# 內文抓取上限（跨 4 陣營各最多抓 2 篇，兼顧深度與執行速度）
-MAX_FULLTEXT_PER_CAMP = 2
-MAX_FULLTEXT_TOTAL = 8
+# 內文抓取上限（跨 4 陣營各最多 3 篇、總計最多 12 篇；20261204 由 2 篇／8 篇提高）
+MAX_FULLTEXT_PER_CAMP = 3
+MAX_FULLTEXT_TOTAL = 12
 MAX_EXCERPT_CHARS = 750
 
 # 內文抓取：單頁最多讀取位元組數、並行執行緒數、每陣營最多嘗試幾家媒體
 MAX_PAGE_BYTES = 400_000
 FETCH_WORKERS = 8
-MAX_CANDIDATES_PER_CAMP = 6
+MAX_CANDIDATES_PER_CAMP = 8
+
+# 保留 30 篇清單時，優先留下「拿得到原始網址」的報導（才抓得到內文）：最多優先幾篇、最舊幾小時
+MAX_FETCHABLE_PRIORITY = 15
+FETCHABLE_PRIORITY_MAX_AGE_HOURS = 72
+
+# 一致性檢查（20261204 新增）：報告產生後，檢查同一句引述的發言者前後是否一致
+# 環境變數 CONSISTENCY_CHECK=off 可關掉 AI 檢查（程式內建的比對仍會執行，不花 AI 費用）
+CONSISTENCY_CHECK_AI = os.environ.get("CONSISTENCY_CHECK", "on").strip().lower() != "off"
+CHECK_THINKING_BUDGET = 1024
+CHECK_MAX_OUTPUT_TOKENS = 2048
+
+BROAD_QUERY = "(政治 OR 立法院 OR 行政院 OR 總統府 OR 國民黨 OR 民進黨 OR 民眾黨) when:18h"
+
+# 每次執行的抓取統計，會存進 news_history.json 的 fetch_stats，方便之後追蹤全文比例
+FETCH_STATS = {}
 
 # 較友善、易成功抓取純文字內文的台灣主流媒體網域（優先抽取內文）
 SCRAPER_FRIENDLY_DOMAINS = [
@@ -103,6 +121,59 @@ def match_media(source_name):
         if key in s:
             return MEDIA_RULES["media"][key]
     return None
+
+
+def match_media_key(source_name):
+    s = source_name or ""
+    for key in MEDIA_KEYS_LONGEST_FIRST:
+        if key in s:
+            return key
+    return None
+
+
+def canonical_outlet(source_name):
+    """回傳這家媒體在 media_spectrum.json 的代表名稱；別名條目可用選填欄位 alias_of 指向本名。"""
+    key = match_media_key(source_name)
+    if not key:
+        return None
+    return MEDIA_RULES["media"][key].get("alias_of") or key
+
+
+_NAME_SUFFIXES = ("新聞網", "電子報", "新聞雲", "新聞")
+
+
+def _strip_media_name(name):
+    s = re.sub(r"\s+", "", name or "").lower()
+    for suf in _NAME_SUFFIXES:
+        if s.endswith(suf) and len(s) > len(suf):
+            return s[: -len(suf)]
+    return s
+
+
+def _name_contains(a, b):
+    a, b = _strip_media_name(a), _strip_media_name(b)
+    return len(a) >= 2 and len(b) >= 2 and (a in b or b in a)
+
+
+def same_outlet(name_a, name_b):
+    """兩個媒體名稱是不是同一家的不同寫法（例：TVBS新聞網／TVBS新聞、自由時報電子報／自由時報、Rti 中央廣播電臺／中央廣播電臺）。"""
+    ca, cb = canonical_outlet(name_a), canonical_outlet(name_b)
+    if ca and cb:
+        return ca == cb or _name_contains(ca, cb)
+    if ca or cb:
+        return False  # 一家在名單內、另一家不在，不當成同一家
+    return _name_contains(name_a, name_b)
+
+
+def normalize_title(title):
+    """去掉「 - 媒體名」尾巴、空白與標點，用來比對 Google 和 Bing 抓到的是不是同一篇。"""
+    t = (title or "").split(" - ")[0]
+    return re.sub(r"[\W_]+", "", t).lower()
+
+
+def title_key(title):
+    t = normalize_title(title)
+    return t[:24] if len(t) >= 10 else ""
 
 
 def get_media_bias_tag(source_name):
@@ -188,16 +259,25 @@ def fetch_rss(query, max_items=45):
     return articles
 
 
-def fetch_bing_rss(query, max_items=25):
-    """補充抓取 Bing News 台灣繁中 RSS，取得未加密原始網址與導言摘要。"""
+def fetch_bing_rss(query, max_items=25, sort_by_date=False):
+    """補充抓取 Bing News 台灣繁中 RSS，取得未加密原始網址與導言摘要。
+    sort_by_date=True 時請 Bing 依時間排序，比較容易對上 Google 那邊的最新報導。"""
     encoded = urllib.parse.quote(query)
     url = f"https://www.bing.com/news/search?q={encoded}&format=rss&mkt=zh-TW&setlang=zh-Hant"
-    try:
-        resp = SESSION.get(url, timeout=15)
-        resp.raise_for_status()
-        root = ET.fromstring(resp.content)
-    except Exception as e:
-        print(f"Bing RSS 抓取異常 ({query}): {e}")
+    if sort_by_date:
+        url += "&qft=" + urllib.parse.quote('sortbydate="1"')
+    root = None
+    for attempt in range(2):
+        try:
+            resp = SESSION.get(url, timeout=15)
+            resp.raise_for_status()
+            root = ET.fromstring(resp.content)
+            break
+        except Exception as e:
+            print(f"Bing RSS 抓取異常 ({query}，第 {attempt + 1} 次): {e}")
+            if attempt == 0:
+                time.sleep(2)
+    if root is None:
         return []
 
     now_ts = time.time()
@@ -241,8 +321,8 @@ def fetch_bing_rss(query, max_items=25):
 
 def fetch_topic_articles(hot_topic, pool):
     """
-    結合 Google News RSS 與 Bing News RSS 抓取原生媒體報導，
-    合併時優先保留未加密原始網址與導言摘要，以供後續跨陣營內文抽取。
+    結合 Google News RSS 與 Bing News RSS 抓取原生媒體報導。
+    Google 的連結是加密轉址、抓不到內文；Bing 才有原始網址，所以合併時要盡量把 Bing 的網址對回 Google 的同一篇報導。
     """
     words = [w for w in hot_topic.split() if w]
     short_topic = " ".join(words[:2]) if len(words) >= 2 else hot_topic
@@ -254,43 +334,85 @@ def fetch_topic_articles(hot_topic, pool):
     queries_to_try.append(f"{short_topic} when:72h")
 
     merged_map = {}
+    title_index = {}  # 正規化標題 → 已收錄的報導（用來對回「同一家媒體、名稱寫法不同」的同一篇）
+
+    def fill(existing, a):
+        # 新來源有原始網址或導言摘要時，補進既有紀錄
+        if not existing.get("direct_url") and a.get("direct_url"):
+            existing["direct_url"] = a["direct_url"]
+        if not existing.get("snippet") and a.get("snippet"):
+            existing["snippet"] = a["snippet"]
+        if existing.get("timestamp", 0) == 0 and a.get("timestamp", 0) > 0:
+            existing["timestamp"] = a["timestamp"]
+            existing["time_str"] = a["time_str"]
 
     def merge_batch(batch):
+        added = matched = 0
         for a in batch:
             clean_title = a["title"].split(" - ")[0].strip()
             dedup_key = (a["source"], clean_title[:16])
-            if dedup_key not in merged_map:
+            tkey = title_key(a["title"])
+            existing = merged_map.get(dedup_key)
+            if existing is None and tkey:
+                # 同一篇報導在 Google 和 Bing 的媒體名稱常常不同（TVBS新聞／TVBS新聞網、自由時報／自由時報電子報），
+                # 舊版因此對不上：原始網址沒補進去，清單裡還多一篇重複的
+                for cand in title_index.get(tkey, []):
+                    if same_outlet(cand["source"], a["source"]):
+                        existing = cand
+                        break
+            if existing is None:
                 merged_map[dedup_key] = a
+                if tkey:
+                    title_index.setdefault(tkey, []).append(a)
+                added += 1
             else:
-                existing = merged_map[dedup_key]
-                # 若新來源具備直連網址或導言摘要，補齊進既有紀錄
-                if not existing.get("direct_url") and a.get("direct_url"):
-                    existing["direct_url"] = a["direct_url"]
-                if not existing.get("snippet") and a.get("snippet"):
-                    existing["snippet"] = a["snippet"]
-                if existing.get("timestamp", 0) == 0 and a.get("timestamp", 0) > 0:
-                    existing["timestamp"] = a["timestamp"]
-                    existing["time_str"] = a["time_str"]
+                fill(existing, a)
+                matched += 1
+        return added, matched
 
     for q in queries_to_try:
         merge_batch(fetch_rss(q, max_items=35))
         print(f"Google 查詢「{q}」後，累計不重複原生報導：{len(merged_map)} 篇")
         if len(merged_map) >= 15:
             break
+    FETCH_STATS["google"] = len(merged_map)
 
-    # 同步補撈 Bing News RSS（為跨陣營內文抓取提供直連網址與導言摘要）
-    bing_batch = fetch_bing_rss(short_topic, max_items=25)
-    merge_batch(bing_batch)
+    # 補撈 Bing News RSS（提供原始網址與導言摘要）：依關聯、依時間各查一次
+    bing_counts, bing_added, bing_matched = [], 0, 0
+    for by_date in (False, True):
+        bing_batch = fetch_bing_rss(short_topic, max_items=25, sort_by_date=by_date)
+        added, matched = merge_batch(bing_batch)
+        bing_counts.append(len(bing_batch))
+        bing_added += added
+        bing_matched += matched
+        print(f"Bing 查詢（{'依時間' if by_date else '依關聯'}）：{len(bing_batch)} 篇，"
+              f"對上既有報導 {matched} 篇、新增 {added} 篇")
+    FETCH_STATS["bing"] = bing_counts
+    FETCH_STATS["bing_new"] = bing_added
     print(f"合併 Bing News 備援與直連網址後，累計不重複原生報導：{len(merged_map)} 篇")
 
     merged = list(merged_map.values())
     if len(merged) < 6:
         print("樣本數仍過少，回退採用綜合政治新聞池前 25 篇")
+        FETCH_STATS["fetchable"] = 0
         return pool[:25]
 
-    # 優先保留最新 30 篇，但盡量不丟失帶直連網址的代表性報導
+    # 保留 30 篇：先留「有原始網址、72 小時內」的報導（最多 15 篇），其餘名額依時間由新到舊補滿。
+    # 舊版只留最新 30 篇，Bing 找到的報導常常整批被擠掉（12/3 晚報：38 篇裡有原始網址的 3 篇全被擠掉，內文 0 篇）
     merged.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
-    return merged[:30]
+    now_ts = time.time()
+    max_age = FETCHABLE_PRIORITY_MAX_AGE_HOURS * 3600
+    priority = [
+        a for a in merged
+        if a.get("direct_url") and a.get("timestamp", 0) > 0 and (now_ts - a["timestamp"]) <= max_age
+    ][:MAX_FETCHABLE_PRIORITY]
+    priority_ids = {id(a) for a in priority}
+    rest = [a for a in merged if id(a) not in priority_ids]
+    keep = priority + rest[: max(0, 30 - len(priority))]
+    keep.sort(key=lambda x: x.get("timestamp", 0), reverse=True)
+    FETCH_STATS["fetchable"] = sum(1 for a in keep if a.get("direct_url"))
+    print(f"保留 {len(keep)} 篇，其中有原始網址（可嘗試抓內文）{FETCH_STATS['fetchable']} 篇")
+    return keep
 
 
 def extract_article_excerpt(raw_html, max_chars=MAX_EXCERPT_CHARS):
@@ -341,38 +463,59 @@ def decode_html_bytes(raw, declared_encoding):
         return raw.decode("big5", errors="replace")
 
 
-def fetch_page_excerpt(url):
-    if not url or "news.google.com" in url:
+def extract_jsonld_body(raw_html, max_chars=MAX_EXCERPT_CHARS):
+    """部分網站的內文不在 <p> 裡（前端渲染），但結構化資料（JSON-LD）的 articleBody 有全文。"""
+    m = re.search(r'"articleBody"\s*:\s*"((?:[^"\\]|\\.){80,})"', raw_html)
+    if not m:
         return ""
+    try:
+        body = json.loads('"' + m.group(1) + '"')
+    except Exception:
+        return ""
+    return clean_html_text(body)[:max_chars].strip()
+
+
+def fetch_page_excerpt(url):
+    """回傳 (文字, 種類, 狀態)。種類 page＝抓到網頁內文；og＝只拿到網頁的摘要欄位；空字串＝失敗。"""
+    if not url or "news.google.com" in url:
+        return "", "", "no_url"
     try:
         # stream=True：只讀前 MAX_PAGE_BYTES，不必把整個大網頁下載完；timeout=(連線逾時, 讀取逾時)
         with requests.get(url, headers=BROWSER_HEADERS, timeout=(4, 6),
                           allow_redirects=True, stream=True) as resp:
             if resp.status_code != 200:
-                return ""
+                return "", "", f"http_{resp.status_code}"
             raw_bytes = resp.raw.read(MAX_PAGE_BYTES, decode_content=True) or b""
             declared = resp.encoding
         raw_html = decode_html_bytes(raw_bytes, declared)
         excerpt = extract_article_excerpt(raw_html, MAX_EXCERPT_CHARS)
         if len(excerpt) >= 80:
-            return excerpt
-        # 若 <p> 抓不到（部分 CSR 網頁），退回抓 og:description
+            return excerpt, "page", "ok"
+        body = extract_jsonld_body(raw_html, MAX_EXCERPT_CHARS)
+        if len(body) >= 80:
+            return body, "page", "ok"
+        # 若 <p> 抓不到（部分 CSR 網頁），退回抓 og:description（這只是摘要，不算內文）
         og_m = re.search(
             r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']+)["\']',
             raw_html,
             flags=re.IGNORECASE
         )
         if og_m:
-            return clean_html_text(og_m.group(1))[:300]
-        return ""
+            text = clean_html_text(og_m.group(1))[:300]
+            if text:
+                return text, "og", "og_only"
+        return "", "", "no_text"
+    except requests.exceptions.Timeout:
+        return "", "", "timeout"
     except Exception:
-        return ""
+        return "", "", "error"
 
 
 def enrich_cross_camp_excerpts(articles):
     """
-    依四大立場群組均衡挑選具直連網址的報導抓取內文摘錄（每群組最多 2 篇、總計最多 8 篇），
+    依四大立場群組均衡挑選具直連網址的報導抓取內文摘錄（每群組最多 3 篇、總計最多 12 篇），
     確保 AI 看得到真實數字、法條與完整引述，而非只憑標題推測。
+    每筆摘錄會標 kind：page＝網頁內文；og／snippet＝只有摘要或導言（不算內文）。
     """
     buckets = {
         "公媒／通訊社與商業綜合": [],
@@ -402,39 +545,58 @@ def enrich_cross_camp_excerpts(articles):
                 break
         plan[camp] = picked
 
-    # 並行抓取所有候選網址（原本逐篇排隊，每篇最多等 6 秒，失敗越多越慢）
+    # 並行抓取所有候選網址
     unique_urls = list(dict.fromkeys(art["direct_url"] for arts in plan.values() for art in arts))
-    page_texts = {}
+    results = {}
     if unique_urls:
         with ThreadPoolExecutor(max_workers=min(FETCH_WORKERS, len(unique_urls))) as executor:
-            for url, text in zip(unique_urls, executor.map(fetch_page_excerpt, unique_urls)):
-                page_texts[url] = text
+            for url, res in zip(unique_urls, executor.map(fetch_page_excerpt, unique_urls)):
+                results[url] = res
 
-    # 依原本的優先順序挑選：每陣營最多 MAX_FULLTEXT_PER_CAMP 篇、總計最多 MAX_FULLTEXT_TOTAL 篇
+    # 記錄每個網址的結果，之後才知道全文比例卡在哪（被擋、逾時、還是抓不到段落）
+    fail_counter = Counter()
+    for url, (_, kind, status) in results.items():
+        domain = urllib.parse.urlparse(url).netloc
+        print(f"  內文抓取 {domain}：{status}")
+        if kind != "page":
+            fail_counter[status] += 1
+
+    # 每陣營最多 MAX_FULLTEXT_PER_CAMP 篇、總計最多 MAX_FULLTEXT_TOTAL 篇；先挑真的抓到內文的，名額沒滿才用摘要補
     excerpts = []
     used_sources = set()
     for camp, arts in plan.items():
         picked_in_camp = 0
-        for art in arts:
-            if len(excerpts) >= MAX_FULLTEXT_TOTAL or picked_in_camp >= MAX_FULLTEXT_PER_CAMP:
-                break
-            if art["source"] in used_sources:
-                continue
-            text = page_texts.get(art["direct_url"], "")
-            if not text and art.get("snippet"):
-                text = art["snippet"]
-            if len(text) >= 60:
-                excerpts.append({
-                    "camp": camp,
-                    "source": art["source"],
-                    "time_str": art["time_str"],
-                    "title": art["title"].split(" - ")[0].strip(),
-                    "excerpt": text
-                })
-                used_sources.add(art["source"])
-                picked_in_camp += 1
+        for want_page in (True, False):
+            for art in arts:
+                if len(excerpts) >= MAX_FULLTEXT_TOTAL or picked_in_camp >= MAX_FULLTEXT_PER_CAMP:
+                    break
+                if art["source"] in used_sources:
+                    continue
+                text, kind, _ = results.get(art["direct_url"], ("", "", "no_url"))
+                if want_page != (kind == "page"):
+                    continue
+                if kind != "page" and not text and art.get("snippet"):
+                    text, kind = art["snippet"], "snippet"
+                if len(text) >= 60:
+                    excerpts.append({
+                        "camp": camp,
+                        "source": art["source"],
+                        "time_str": art["time_str"],
+                        "title": art["title"].split(" - ")[0].strip(),
+                        "excerpt": text,
+                        "kind": kind
+                    })
+                    used_sources.add(art["source"])
+                    picked_in_camp += 1
 
-    print(f"成功取得跨陣營代表性內文摘錄：{len(excerpts)} 篇")
+    page_count = sum(1 for e in excerpts if e["kind"] == "page")
+    FETCH_STATS["tried"] = len(unique_urls)
+    FETCH_STATS["page"] = page_count
+    FETCH_STATS["summary_only"] = len(excerpts) - page_count
+    if fail_counter:
+        FETCH_STATS["fail"] = dict(fail_counter)
+    print(f"成功取得跨陣營代表性內文摘錄：{len(excerpts)} 篇（網頁內文 {page_count} 篇、只有摘要 {len(excerpts) - page_count} 篇；"
+          f"嘗試 {len(unique_urls)} 個網址）")
     return excerpts
 
 
@@ -442,7 +604,7 @@ class GeminiError(RuntimeError):
     """可重試的 Gemini 錯誤（限流、暫時故障、空白回應）。"""
 
 
-def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_tokens=None):
+def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_tokens=None, json_mode=False):
     """呼叫 Gemini：金鑰放在 x-goog-api-key 標頭（官方寫法）；限流或暫時錯誤時退避重試。"""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     headers = {"x-goog-api-key": API_KEY, "Content-Type": "application/json"}
@@ -455,6 +617,8 @@ def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_toke
     }
     if max_output_tokens:
         payload["generationConfig"]["maxOutputTokens"] = max_output_tokens
+    if json_mode:
+        payload["generationConfig"]["responseMimeType"] = "application/json"
 
     last_err = None
     for attempt in range(GEMINI_MAX_ATTEMPTS):
@@ -530,6 +694,295 @@ def validate_report(report_md):
     return ""
 
 
+def _report_section(report_md, num):
+    m = re.search(rf"###\s*{num}\.(.*?)(?=\n###\s*\d\.|\Z)", report_md or "", re.S)
+    return m.group(1) if m else ""
+
+
+def find_missing_markers(report_md):
+    """
+    回傳報告缺少（或被 AI 改字）的必要欄位。官網、Threads 圖卡、英文版都靠這些欄位名稱抽內容，規則與 threads_post.py 相同。
+    實例：12/3 晚報把「缺失拼圖」寫成「設施拼圖」，Threads 那一期沒發、官網也少一張卡；
+    另有 4 期漏寫【多方對照事實摘要】這個欄位名稱。缺了就附上原因請 AI 重寫一次。
+    """
+    text = report_md or ""
+    sec2, sec3 = _report_section(text, 2), _report_section(text, 3)
+
+    def has(pattern, where):
+        m = re.search(pattern, where)
+        return bool(m and len(m.group(1).strip()) >= 15)
+
+    missing = []
+    if not has(r"【多方對照事實摘要】\**\s*[：:]\s*\**\s*(.+)", text):
+        missing.append("【多方對照事實摘要】")
+    if not has(r"只看泛藍[^：:\n]*?[：:]\**\s*(.+)", sec2):
+        missing.append("只看泛藍／泛白媒體的受眾盲點")
+    if not has(r"只看泛綠[^：:\n]*?[：:]\**\s*(.+)", sec2):
+        missing.append("只看泛綠媒體的受眾盲點")
+    if not has(r"缺失拼圖[^：:\n]*?[：:]\**\s*(.+)", sec3):
+        missing.append("各陣營都沒講的「缺失拼圖」（事實基準線）")
+    return missing
+
+
+# ==========================================
+# 一致性檢查：同一句引述的發言者前後要一致
+# （12/3 午報的「殺人誅心」一處寫綠委說的、兩處寫藍委說的）
+# ==========================================
+QUOTE_RE = re.compile(r"「([^「」\n]{4,40})」")
+CLAUSE_BREAK_RE = re.compile(r"[，。；！？｜|\n（(]")
+CAMP_SPEAKER_TOKENS = {
+    "綠": ("綠委", "民進黨立委", "民進黨籍立委", "綠營立委"),
+    "藍": ("藍委", "國民黨立委", "國民黨籍立委", "藍營立委"),
+    "白": ("白委", "民眾黨立委", "民眾黨籍立委", "白營立委"),
+}
+
+
+def find_quote_conflicts(report_md):
+    """程式內建比對（不花 AI 費用）：同一句引述在報告不同位置，被寫成不同陣營的立委說的。"""
+    report_md = report_md or ""
+    seen = {}
+    for m in QUOTE_RE.finditer(report_md):
+        quote = m.group(1).strip()
+        window = report_md[max(0, m.start() - 60): m.start()]
+        clause = CLAUSE_BREAK_RE.split(window)[-1]  # 引號前面、同一個子句裡的文字
+        camps = {camp for camp, tokens in CAMP_SPEAKER_TOKENS.items() if any(t in clause for t in tokens)}
+        if len(camps) == 1:
+            seen.setdefault(quote, set()).update(camps)
+    conflicts = []
+    for quote, camps in seen.items():
+        if len(camps) >= 2:
+            who = "、".join(f"{c}委" for c in sorted(camps))
+            conflicts.append({
+                "quote": quote,
+                "problem": f"同一句引述在報告中分別被寫成{who}說的",
+                "source_says": "",
+                "by": "rule",
+            })
+    return conflicts
+
+
+def parse_json_loose(text):
+    t = (text or "").strip()
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
+    try:
+        return json.loads(t)
+    except Exception:
+        m = re.search(r"\{[\s\S]*\}", t)
+        if not m:
+            raise
+        return json.loads(m.group(0))
+
+
+def check_consistency_ai(report_md, timeline_text, excerpts_text, suspects):
+    """多一次便宜的 AI 呼叫，檢查引述與發言者是否一致。回傳 (問題清單, 是否完成)；呼叫或解析失敗時不擋報告。"""
+    suspects_text = "\n".join(f"- 「{s['quote']}」：{s['problem']}" for s in suspects) or "（無）"
+    prompt = f"""你是報告校對員。下面是一份台灣政治新聞分析報告，以及產生這份報告所依據的資料。
+請只檢查「引述與發言者」是否一致，不要評論其他內容，也不要改寫報告。
+
+只找這兩種問題：
+A. 同一句引述或同一個說法，在報告的不同地方被歸給不同的人或不同陣營（例如一處寫綠委說、另一處寫藍委說）。
+B. 報告寫的發言者，和資料中的標題或內文明顯矛盾（例如資料標題寫「綠委」，報告寫成「藍委」）。
+
+以下不算問題：措辭不同但發言者相同；不同的人各自說了類似的話，而且資料支持；資料沒有提到、無法判斷的情況。
+
+請輸出 JSON，格式如下，沒有問題就輸出 {{"issues":[]}}：
+{{"issues":[{{"quote":"報告中有問題的引述，逐字照抄引號內的文字","problem":"一句話說明哪裡矛盾","source_says":"資料顯示的發言者；資料無法確認就寫「無法確認」"}}]}}
+
+【程式初步比對發現的可疑引述】
+{suspects_text}
+
+【報告】
+{report_md}
+
+【資料一：媒體標題清單】
+{timeline_text}
+
+【資料二：報導摘錄】
+{excerpts_text}
+"""
+    try:
+        raw = call_gemini(prompt, model=TOPIC_MODEL, thinking_budget=CHECK_THINKING_BUDGET,
+                          max_output_tokens=CHECK_MAX_OUTPUT_TOKENS, json_mode=True)
+        data = parse_json_loose(raw)
+        issues = []
+        for it in (data.get("issues") or [])[:5]:
+            if not isinstance(it, dict):
+                continue
+            problem = str(it.get("problem") or "").strip()
+            if not problem:
+                continue
+            issues.append({
+                "quote": str(it.get("quote") or "").strip().strip("「」")[:40],
+                "problem": problem[:120],
+                "source_says": str(it.get("source_says") or "").strip()[:60],
+                "by": "ai",
+            })
+        return issues, True
+    except Exception as e:
+        print(f"⚠️ 一致性 AI 檢查未完成（{e}），改用程式內建比對結果")
+        return [], False
+
+
+def run_consistency(report_md, timeline_text, excerpts_text):
+    """回傳 (問題清單, AI 檢查是否完成)。程式內建比對一定會跑；AI 檢查可關閉，失敗也不擋報告。"""
+    suspects = find_quote_conflicts(report_md)
+    if not CONSISTENCY_CHECK_AI or not API_KEY:
+        return suspects, False
+    ai_issues, ok = check_consistency_ai(report_md, timeline_text, excerpts_text, suspects)
+    if not ok:
+        return suspects, False
+    ai_quotes = {it["quote"] for it in ai_issues if it["quote"]}
+    return ai_issues + [s for s in suspects if s["quote"] not in ai_quotes], True
+
+
+def build_feedback(missing, issues):
+    lines = ["", "", "【上一版草稿被退回的原因——請重寫整份報告並修正以下問題，其餘格式要求完全不變】"]
+    for mk in missing:
+        lines.append(f"- 找不到規定的欄位「{mk}」（漏寫、內容太短，或欄位名稱被改字）：請逐字使用上方格式中的欄位名稱，並把內容寫完整。")
+    for it in issues:
+        q = f"「{it['quote']}」" if it.get("quote") else "某句引述"
+        says = it.get("source_says") or ""
+        says_text = f"資料顯示：{says}。" if says and says != "無法確認" else ""
+        lines.append(
+            f"- 引述{q}的發言者有問題：{it['problem']}。{says_text}"
+            "請回到資料一、資料二確認是誰說的，全篇寫法要一致；"
+            "資料無法確認發言者屬於哪個陣營時，改用不指明陣營的寫法（例如「有立委」），或刪除這句引述。"
+        )
+    return "\n".join(lines)
+
+
+REMOVED_NOTE = "（此處引述因發言者前後不一致已移除）"
+
+
+def remove_quote_sentences(report_md, quotes):
+    """最後手段：重寫後仍前後不一致時，把含有問題引述的句子拿掉。回傳 (新報告, 拿掉的句數)。"""
+    quotes = [q for q in quotes if q and len(q) >= 2]
+    if not quotes:
+        return report_md, 0
+    removed = 0
+
+    def strip_text(text):
+        nonlocal removed
+        kept = []
+        for part in re.split(r"(?<=。)", text):
+            if part and any(q in part for q in quotes):
+                removed += 1
+            else:
+                kept.append(part)
+        return "".join(kept).strip()
+
+    out = []
+    for line in report_md.split("\n"):
+        if not any(q in line for q in quotes):
+            out.append(line)
+        elif line.lstrip().startswith("|"):
+            cells = []
+            for cell in line.split("|"):
+                if any(q in cell for q in quotes):
+                    cells.append(strip_text(cell) or REMOVED_NOTE)
+                else:
+                    cells.append(cell)
+            out.append("|".join(cells))
+        else:
+            m = re.match(r"^(\s*(?:[-*]\s+)?(?:\*\*[^*\n]+\*\*\s*[：:]\s*)?)(.*)$", line)
+            head, body = m.group(1), m.group(2)
+            out.append(head + (strip_text(body) or REMOVED_NOTE))
+    return "\n".join(out), removed
+
+
+def generate_report(analysis_prompt, timeline_text, excerpts_text):
+    """
+    產生報告並檢查。回傳 (報告, 一致性紀錄)。
+    - 格式不完整（太短、缺段落、缺評分）：重新產生，連續兩次不完整就中止、保留上一期（與舊版相同）。
+    - 缺必要欄位名稱或引述前後不一致：附上問題請 AI 重寫一次；
+      重寫後同一句引述仍不一致，就把那句拿掉並留紀錄。
+    主分析最多呼叫 3 次（舊版 2 次）。
+    """
+    valid = None  # 格式完整的版本：(報告, 缺少欄位, 一致性問題, AI 檢查是否完成)
+    first_issue_quotes = set()
+    hard_fails, calls, feedback, problem = 0, 0, "", ""
+    rewritten = False
+
+    while calls < 3:
+        calls += 1
+        raw_report = call_gemini(
+            analysis_prompt + feedback,
+            model=ANALYSIS_MODEL,
+            thinking_budget=ANALYSIS_THINKING_BUDGET,
+            max_output_tokens=ANALYSIS_MAX_OUTPUT_TOKENS
+        )
+        report_md = sanitize_report(raw_report)
+        if len(raw_report) - len(report_md) > 2000:
+            print(f"⚠️ 偵測到 AI 輸出暴衝空白，已清除 {len(raw_report) - len(report_md):,} 個字元")
+        problem = validate_report(report_md)
+        if problem:
+            hard_fails += 1
+            if valid is not None:
+                print(f"重寫版格式不完整（{problem}），改用前一版")
+                break
+            if hard_fails >= 2:
+                raise RuntimeError(f"報告連續兩次格式不完整（{problem}），本次不更新 news_history.json，保留上一期內容")
+            print(f"報告格式檢查未通過（{problem}），重新產生一次…")
+            feedback = ""
+            continue
+
+        missing = find_missing_markers(report_md)
+        issues, ai_done = run_consistency(report_md, timeline_text, excerpts_text)
+        cand = (report_md, missing, issues, ai_done)
+        if not missing and not issues:
+            valid = cand
+            break
+        for it in issues:
+            print(f"⚠️ 一致性問題：「{it['quote']}」{it['problem']}")
+        if missing:
+            print(f"⚠️ 缺少必要欄位名稱：{'、'.join(missing)}")
+        if valid is not None:
+            # 這已經是重寫版，仍有問題：留問題比較少的那一版
+            def score(c):
+                return len(c[1]) * 10 + len(c[2])
+            valid = cand if score(cand) <= score(valid) else valid
+            break
+        valid = cand
+        first_issue_quotes = {it["quote"] for it in issues if it["quote"]}
+        feedback = build_feedback(missing, issues)
+        rewritten = True
+        print("附上問題，請 AI 重寫一次…")
+
+    report_md, missing, issues, ai_done = valid
+    info = {"status": "ok", "ai_checked": ai_done}
+    if rewritten:
+        info["status"] = "rewritten" if not issues and not missing else "flagged"
+    elif issues or missing:
+        info["status"] = "flagged"
+
+    if issues:
+        # 只拿掉「重寫前後都有問題」或程式比對確定前後矛盾的引述，避免 AI 檢查一次誤判就刪句子
+        persistent = [
+            it["quote"] for it in issues
+            if it["quote"] and it["quote"] in report_md and (it["by"] == "rule" or it["quote"] in first_issue_quotes)
+        ]
+        trimmed, removed = remove_quote_sentences(report_md, persistent) if rewritten else (report_md, 0)
+        if removed and not validate_report(trimmed) and not find_missing_markers(trimmed):
+            report_md = trimmed
+            info["status"] = "trimmed"
+            info["removed"] = removed
+            print(f"重寫後仍前後不一致，已拿掉 {removed} 句含問題引述的句子")
+        info["issues"] = [f"「{it['quote']}」{it['problem']}"[:140] for it in issues[:3]]
+    if missing:
+        info["missing"] = missing
+    return report_md, info
+
+
+def write_summary(lines):
+    """把重點寫到 GitHub Actions 的 Summary（本機執行時只印出來）。"""
+    text = "\n".join(lines)
+    print(text)
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(text + "\n")
+
+
 def period_of(dt):
     return "早報" if dt.hour < 11 else ("午報" if dt.hour < 17 else "晚報")
 
@@ -543,7 +996,7 @@ def main():
     # 同一時段只產一份：cron-job.org 與 GitHub 排程都會觸發（曾每個時段各跑兩次、Gemini 費用加倍）
     started_tw = datetime.now(TW_TZ)
     current_period = period_of(started_tw)
-    if history and not FORCE_RUN:
+    if history and not FORCE_RUN and not DRY_RUN:
         latest = history[0]
         if (str(latest.get("date_str", ""))[:10] == started_tw.strftime("%Y-%m-%d")
                 and latest.get("period") == current_period):
@@ -555,10 +1008,7 @@ def main():
     recent_topics_str = "、".join(recent_topics) if recent_topics else "無"
     print(f"近期已分析過的議題：{recent_topics_str}")
 
-    broad_query = (
-        "(政治 OR 立法院 OR 行政院 OR 總統府 OR 國民黨 OR 民進黨 OR 民眾黨) when:18h"
-    )
-    pool = fetch_rss(broad_query, max_items=60)
+    pool = fetch_rss(BROAD_QUERY, max_items=60)
     headlines_text = "\n".join([f"- [{a['source']}] {a['title']}" for a in pool])
 
     topic_prompt = f"""
@@ -621,13 +1071,28 @@ def main():
         )
     timeline_text = "\n".join(timeline_lines)
 
+    # 只有 kind == "page" 才是真的抓到網頁內文；og／snippet 只是摘要或導言
+    page_count = sum(1 for e in fulltext_excerpts if e.get("kind") == "page")
     if fulltext_excerpts:
         excerpts_text = "\n\n".join([
-            f"[{e['camp']}] {e['source']}（{e['time_str']}）\n標題：{e['title']}\n內文摘錄：{e['excerpt']}"
+            f"[{e['camp']}] {e['source']}（{e['time_str']}）\n標題：{e['title']}\n"
+            + (f"內文摘錄：{e['excerpt']}" if e.get("kind") == "page"
+               else f"摘要（只有導言，不是內文）：{e['excerpt']}")
             for e in fulltext_excerpts
         ])
     else:
         excerpts_text = "（本時段未能取得額外內文，請嚴格依據上方清單標題與導言進行分析，切勿腦補未出現的數字或細節。）"
+
+    if page_count > 0:
+        headline_rule = (
+            "- **📰 標題 vs. 內文落差抓包**：比對資料二中標示「內文摘錄」的報導與資料一標題，點出是否有「標題情緒激化或斷章取義，"
+            "但內文原話其實相對平緩／附帶前提條件」的案例（若各家標題皆大致符合內文，請直接誠實註記「本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲」；"
+            "只有摘要、沒有內文的報導不要拿來下這個結論）。"
+        )
+    else:
+        headline_rule = (
+            "- **📰 標題 vs. 內文落差抓包**：本期沒有取得任何報導內文，請直接寫「本期未取得報導內文，無法比對標題與內文是否有落差」，不要推測。"
+        )
 
     analysis_prompt = f"""
 你是一位專精台灣政治生態、公共政策與媒體識讀的資深查核分析師。
@@ -637,7 +1102,7 @@ def main():
 【資料一：依發布時間由早到晚排序之原生媒體清單（已排除轉載入口）】
 {timeline_text}
 
-【資料二：跨陣營代表性報導內文摘錄（共 {len(fulltext_excerpts)} 篇）】
+【資料二：跨陣營代表性報導摘錄（共 {len(fulltext_excerpts)} 篇，其中網頁內文 {page_count} 篇，其餘只有導言摘要）】
 {excerpts_text}
 
 【核心寫作鐵律（務必嚴格遵守，否則報告不合格）】
@@ -645,6 +1110,8 @@ def main():
 2. **禁止腦補原則**：所有數據與引述必須來自上方資料一或資料二；資料中未提及的細節不得自行編造。
 3. **強制出處括號**：所有資訊落差與盲點句尾，一律附上實際有報導該資訊的媒體出處，例如 `（見中央社、自由時報報導）`，把主觀評論轉化為客觀可查證的「資訊覆蓋差」。
 4. **拒絕貼標籤與偽均衡**：不預設任何媒體絕對中立，亦不各打五十大板。誰的標題煽動、誰平實引述數據、誰刻意省略關鍵前提，皆依實際文本客觀點出。
+5. **引述與發言者前後一致**：同一句引述在全篇只能歸給同一位發言者或同一個陣營；資料無法確認發言者屬於哪個陣營時，寫「有立委」「有黨內人士」等不指明陣營的說法，不要自行推測。
+6. **欄位名稱逐字保留**：下方格式中的粗體欄位名稱（例如【多方對照事實摘要】、「只看泛藍／泛白媒體的受眾盲點」、各陣營都沒講的「缺失拼圖」）必須一字不改地寫出來，網站靠這些名稱顯示內容。
 
 請嚴格依照以下標題與格式輸出繁體中文 Markdown 報告（不要在開頭加任何問候語）：
 
@@ -663,7 +1130,7 @@ def main():
 - 請建立一個 Markdown 比較表格，欄位包含：【立場分類】、【本次上榜媒體】、【主打敘事框架與具體引述】、【試圖引導受眾相信的結論】。
 - **表格格式鐵律**：請用最精簡的 Markdown 表格寫法，每個儲存格前後只留 1 個半形空白，**嚴禁用空白補齊欄寬或對齊**，分隔列只寫 `|---|---|---|---|`。
 - **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：從資料中挑出 1～2 個「同一個數字、法條或當事人原話」，並列呈現藍白媒體與綠營媒體分別怎麼剪輯與詮釋（附上媒體名稱）。
-- **📰 標題 vs. 內文落差抓包**：比對資料二內文與資料一標題，點出是否有「標題情緒激化或斷章取義，但內文原話其實相對平緩／附帶前提條件」的案例（若各家標題皆大致符合內文，請直接誠實註記「本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲」）。
+{headline_rule}
 - **🧭 風向總評**：2～3 句總結目前是哪一方掌握議題設定權（Agenda Setting）與實質攻防焦點。
 
 ### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）
@@ -683,23 +1150,7 @@ def main():
   - **查證結論**：簡潔區分哪些屬於「已確認事實」，哪些屬於「政黨推論或待查證放話」。
 """
 
-    report_md, problem = "", ""
-    for _ in range(2):
-        raw_report = call_gemini(
-            analysis_prompt,
-            model=ANALYSIS_MODEL,
-            thinking_budget=ANALYSIS_THINKING_BUDGET,
-            max_output_tokens=ANALYSIS_MAX_OUTPUT_TOKENS
-        )
-        report_md = sanitize_report(raw_report)
-        if len(raw_report) - len(report_md) > 2000:
-            print(f"⚠️ 偵測到 AI 輸出暴衝空白，已清除 {len(raw_report) - len(report_md):,} 個字元")
-        problem = validate_report(report_md)
-        if not problem:
-            break
-        print(f"報告格式檢查未通過（{problem}），重新產生一次…")
-    else:
-        raise RuntimeError(f"報告連續兩次格式不完整（{problem}），本次不更新 news_history.json，保留上一期內容")
+    report_md, consistency = generate_report(analysis_prompt, timeline_text, excerpts_text)
 
     now_tw = datetime.now(TW_TZ)
     period = current_period  # 以開始執行的時段為準，與上方防重複檢查一致
@@ -723,10 +1174,30 @@ def main():
         "period": period,
         "topic": hot_topic,
         "article_count": len(compact_sources),
-        "fulltext_count": len(fulltext_excerpts),
+        # 20261204 起 fulltext_count 只算「真的抓到網頁內文」的篇數（舊版把只有導言摘要的也算進去）
+        "fulltext_count": page_count,
+        "excerpt_count": len(fulltext_excerpts),
+        "fetch_stats": dict(FETCH_STATS),
+        "consistency": consistency,
         "report": report_md,
         "sources": compact_sources
     }
+
+    if DRY_RUN:
+        write_summary([
+            f"### 🧪 試跑（不寫入 news_history.json）：{hot_topic}",
+            f"- 報導 {len(compact_sources)} 篇；網頁內文 {page_count} 篇、只有摘要 {len(fulltext_excerpts) - page_count} 篇",
+            f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
+            f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+            f"- 缺少的必要欄位：{'、'.join(find_missing_markers(report_md)) or '無'}",
+            "",
+            "<details><summary>報告全文</summary>",
+            "",
+            report_md,
+            "",
+            "</details>",
+        ])
+        return
 
     # 順便清理舊紀錄中 AI 暴衝的空白（官網資料曾因此膨脹到 11MB，拖慢官網與 LINE 機器人）
     for old_entry in history:
@@ -742,7 +1213,68 @@ def main():
         json.dump(history, f, ensure_ascii=False, indent=2)
     os.replace(tmp_path, DATA_FILE)
     print(f"✅ 已寫入 {DATA_FILE}（共 {len(history)} 期）")
+    write_summary([
+        f"### {now_tw:%Y-%m-%d} {period}：{hot_topic}",
+        f"- 報導 {len(compact_sources)} 篇；網頁內文 {page_count} 篇、只有摘要 {len(fulltext_excerpts) - page_count} 篇",
+        f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
+        f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+    ])
+
+
+# ==========================================
+# 診斷模式（手動執行，不產生報告、不寫入 news_history.json）
+#   python fetch_and_analyze.py --diagnose [議題]      只跑抓取，看全文比例卡在哪；不呼叫 AI
+#   python fetch_and_analyze.py --check-entry <期別id>  對已存的某一期跑一致性檢查；有金鑰才會呼叫 AI
+#   python fetch_and_analyze.py --dry-run               完整試跑一期（會呼叫 AI），但不寫入
+# ==========================================
+def diagnose_fetch(topic):
+    history = load_history()
+    topic = (topic or "").strip() or (history[0]["topic"] if history else "")
+    if not topic:
+        raise ValueError("請提供議題關鍵字，例如：--diagnose 普發2萬")
+    pool = fetch_rss(BROAD_QUERY, max_items=60)
+    articles = fetch_topic_articles(topic, pool)
+    excerpts = enrich_cross_camp_excerpts(articles)
+    camp_counts = Counter(classify_camp_bucket(a["source"]) for a in articles)
+    unlisted = Counter(a["source"] for a in articles if not match_media_key(a["source"]))
+    lines = [
+        f"### 抓取診斷：{topic}",
+        f"- 保留報導 {len(articles)} 篇；各分類：{json.dumps(dict(camp_counts), ensure_ascii=False)}",
+        f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
+        f"- 摘錄 {len(excerpts)} 篇：" + "、".join(f"{e['source']}（{e['kind']}，{len(e['excerpt'])} 字）" for e in excerpts),
+        f"- 不在媒體光譜名單內的來源：{json.dumps(dict(unlisted.most_common(20)), ensure_ascii=False)}",
+    ]
+    write_summary(lines)
+
+
+def check_entry(entry_id):
+    history = load_history()
+    matches = [e for e in history if e.get("id") == entry_id]
+    if not matches:
+        raise ValueError(f"news_history.json 裡找不到 {entry_id}")
+    entry = matches[0]
+    timeline_text = "\n".join(
+        f"時間：{a.get('time_str', '')} | 媒體：{a.get('source', '')} | 標題：{a.get('title', '')}"
+        for a in entry.get("sources", [])
+    )
+    issues, ai_done = run_consistency(entry.get("report", ""), timeline_text, "（未保存當期摘錄）")
+    lines = [f"### 一致性檢查：{entry_id} {entry.get('topic', '')}",
+             f"- AI 檢查：{'已完成' if ai_done else '未執行（沒有金鑰或已關閉）'}",
+             f"- 缺少的必要欄位：{'、'.join(find_missing_markers(entry.get('report', ''))) or '無'}"]
+    if issues:
+        lines += [f"- ⚠️（{it['by']}）「{it['quote']}」{it['problem']}｜資料顯示：{it.get('source_says') or '—'}" for it in issues]
+    else:
+        lines.append("- 沒有發現引述前後不一致")
+    write_summary(lines)
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--diagnose":
+        diagnose_fetch(" ".join(sys.argv[2:]))
+    elif len(sys.argv) > 2 and sys.argv[1] == "--check-entry":
+        check_entry(sys.argv[2])
+    elif len(sys.argv) > 1 and sys.argv[1] == "--dry-run":
+        DRY_RUN = True
+        main()
+    else:
+        main()

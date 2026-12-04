@@ -1,7 +1,8 @@
 {
   "_說明": "《政治解盲》媒體光譜共用規則檔：官網 app.py、早中晚報 fetch_and_analyze.py、LINE 機器人 worker.js 三方共用。修改分類只要改這一份。",
-  "version": "20261126v1",
+  "version": "20261204v1",
   "classify_rule": "1) 媒體名稱包含 media 清單中的名稱時，取「最長」的那一筆的 camp；2) 都沒有時，依 keyword_fallback 依序 green → blue → white 比對媒體名稱子字串；3) 仍沒有則為 neutral。",
+  "_欄位說明": "alias_of（選填）：這個名稱是另一個條目的別名（同一家媒體的不同寫法）。早中晚報用它把 Google、Bing 抓到的同一篇報導對在一起；官網與 LINE 機器人不使用這個欄位。",
   "camp_labels": {
     "blue": "泛藍傾向",
     "green": "泛綠傾向",
@@ -17,7 +18,8 @@
     "蕃新聞",
     "Match生活網",
     "HiNet",
-    "Hinet"
+    "Hinet",
+    "Facebook"
   ],
   "default_desc": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
   "media": {
@@ -204,6 +206,177 @@
     "遠見雜誌": {
       "camp": "neutral",
       "desc": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）"
+    },
+    "Storm.mg": {
+      "camp": "blue",
+      "desc": "泛藍白／批判執政黨傾向（風傳媒的英文名稱）",
+      "alias_of": "風傳媒"
+    },
+    "i-meihua": {
+      "camp": "blue",
+      "desc": "泛藍傾向（梅花新聞網的網域名稱）",
+      "alias_of": "梅花新聞網"
+    },
+    "mirrordaily": {
+      "camp": "green",
+      "desc": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+      "alias_of": "鏡報"
+    },
+    "公視新聞": {
+      "camp": "neutral",
+      "desc": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+      "alias_of": "公視新聞網"
+    },
+    "news.nextapple": {
+      "camp": "neutral",
+      "desc": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+      "alias_of": "壹蘋新聞網"
+    },
+    "東森": {
+      "camp": "neutral",
+      "desc": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）"
+    },
+    "壹電視": {
+      "camp": "neutral",
+      "desc": "商業綜合／電視新聞台（仍須依當篇用詞判讀）"
+    },
+    "nexttv": {
+      "camp": "neutral",
+      "desc": "商業綜合／電視新聞台（壹電視的網域名稱）",
+      "alias_of": "壹電視"
+    },
+    "FTNN": {
+      "camp": "neutral",
+      "desc": "商業綜合／網路媒體（立場視議題而定）"
+    },
+    "知新聞": {
+      "camp": "neutral",
+      "desc": "商業綜合／網路媒體（立場視議題而定）"
+    },
+    "震傳媒": {
+      "camp": "neutral",
+      "desc": "商業綜合／網路媒體（政治新聞與民調）"
+    },
+    "台灣好新聞": {
+      "camp": "neutral",
+      "desc": "商業綜合／地方新聞網路媒體"
+    },
+    "TEEPR": {
+      "camp": "neutral",
+      "desc": "商業綜合／網路內容媒體"
+    },
+    "客新聞": {
+      "camp": "neutral",
+      "desc": "商業綜合／客家議題網路媒體"
+    },
+    "關鍵評論網": {
+      "camp": "neutral",
+      "desc": "商業綜合／網路媒體（評論與多方投書）"
+    },
+    "今周刊": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經雜誌（仍須依當篇用詞判讀）"
+    },
+    "財訊": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經雜誌（仍須依當篇用詞判讀）"
+    },
+    "商業周刊": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經雜誌（仍須依當篇用詞判讀）"
+    },
+    "商周": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經雜誌（商業周刊的簡稱）",
+      "alias_of": "商業周刊"
+    },
+    "天下雜誌": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）"
+    },
+    "經理人": {
+      "camp": "neutral",
+      "desc": "商業綜合／管理與財經媒體"
+    },
+    "數位時代": {
+      "camp": "neutral",
+      "desc": "商業綜合／科技與產業媒體"
+    },
+    "鉅亨": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經新聞網站"
+    },
+    "富聯網": {
+      "camp": "neutral",
+      "desc": "商業綜合／財經新聞網站"
+    },
+    "CMoney": {
+      "camp": "neutral",
+      "desc": "商業綜合／投資理財網站"
+    },
+    "BBC": {
+      "camp": "neutral",
+      "desc": "境外媒體／英國公共廣播（以國際視角報導台灣）"
+    },
+    "RFI": {
+      "camp": "neutral",
+      "desc": "境外媒體／法國國際廣播電台"
+    },
+    "DW.com": {
+      "camp": "neutral",
+      "desc": "境外媒體／德國之聲"
+    },
+    "香港01": {
+      "camp": "neutral",
+      "desc": "境外媒體／香港網路媒體（仍須依當篇用詞判讀）"
+    },
+    "端傳媒": {
+      "camp": "neutral",
+      "desc": "境外媒體／華文深度報導網路媒體"
+    },
+    "星島": {
+      "camp": "neutral",
+      "desc": "境外媒體／香港星島新聞集團（仍須依當篇用詞判讀）"
+    },
+    "Singtao": {
+      "camp": "neutral",
+      "desc": "境外媒體／香港星島新聞集團（英文名稱）",
+      "alias_of": "星島"
+    },
+    "singtao": {
+      "camp": "neutral",
+      "desc": "境外媒體／香港星島新聞集團（網域名稱）",
+      "alias_of": "星島"
+    },
+    "大紀元": {
+      "camp": "neutral",
+      "desc": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）"
+    },
+    "CTWANT": {
+      "camp": "blue",
+      "desc": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）"
+    },
+    "旺得富": {
+      "camp": "blue",
+      "desc": "泛藍／財經產業界傾向（旺中集團理財網站）"
+    },
+    "中國評論": {
+      "camp": "blue",
+      "desc": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）"
+    },
+    "中評": {
+      "camp": "blue",
+      "desc": "港媒／親北京、促統立場（中國評論通訊社）",
+      "alias_of": "中國評論"
+    },
+    "Taiwan News": {
+      "camp": "green",
+      "desc": "泛綠傾向（英文網路報，義美食品經營）"
+    },
+    "台灣英文新聞": {
+      "camp": "green",
+      "desc": "泛綠傾向（Taiwan News 的中文名稱）",
+      "alias_of": "Taiwan News"
     }
   },
   "keyword_fallback": {
