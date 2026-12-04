@@ -54,6 +54,13 @@ st.markdown("""
 #MainMenu { visibility: hidden !important; }
 footer { visibility: hidden !important; }
 
+/* 縮小頁面最上方的預設留白（Streamlit 預設約 6rem，手機上標題前會空一大段）20261204 */
+.block-container,
+[data-testid="stMainBlockContainer"],
+[data-testid="stAppViewBlockContainer"] {
+    padding-top: 1.2rem !important;
+}
+
 /* LINE 隨手解盲導流橫幅 */
 .line-promo-banner {
     background: linear-gradient(90deg, #064e3b 0%, #0f172a 100%);
