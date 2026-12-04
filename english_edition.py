@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 20261204v2
+政治解盲英文版（Unblind Taiwan）產出步驟 20261204v3
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -77,7 +77,12 @@ SURNAMES = set("""Chang Chao Chen Cheng Chiang Chien Chiu Chou Chu Chuang Chung 
 Hu Huang Hung Jaw Jiang Kao Ke Ker Ko Kuo Lai Lee Li Liang Liao Lin Liu Lo Lu Ma Pan Peng Shen Shih Su Sun Tang Tsai
 Tseng Tu Tung Wang Wei Weng Wu Yang Yao Yeh Yen Yu Zhang Zhao Zheng Zhou""".split())
 NAME_RE = re.compile(r"\b([A-Z][a-z]+) ([A-Z][a-z]+-[a-z]+)\b")
-EVALUATIVE_RE = re.compile(r"\b(objective(?:ly)?|factual(?:ly)?|unbiased|balanced|impartial(?:ly)?|accurate(?:ly)?)\b", re.I)
+EVALUATIVE_RE = re.compile(r"\b(objective(?:ly)?|factual(?:ly)?|unbiased|balanced|impartial(?:ly)?|accurate(?:ly)?|neutral(?:ly)?|"
+                           r"straightforward(?:ly)?|without (?:any |added )?(?:commentary|spin|bias))\b", re.I)
+# 音譯的中文詞（12/4 試產時「五虎將」被寫成 Wu-hu-chiang）：首字大寫、三段以上連字號
+ROMANIZED_RE = re.compile(r"\b[A-Z][a-z]+(?:-[a-z]+){2,}\b")
+ENGLISH_HYPHEN_OK = {"Up-to-date", "Face-to-face", "Day-to-day", "State-of-the-art", "One-on-one", "Hand-to-hand", "Year-on-year"}
+FRAMING_LEAD_RE = re.compile(r"^(?:the |these |such )?outlets\s+", re.I)
 MISSED_LEAD_RE = re.compile(r"^(?:readers|those|audiences|people)\b[^:]{0,80}?\b(?:have\s+)?missed\s*(?::\s*)?", re.I)
 
 TEXT_FIELDS = ["headline", "what_all_sides_report", "missed_if_blue_only", "missed_if_green_only",
@@ -239,11 +244,12 @@ def allowed_people(glossary):
 
 
 def allowed_outlets(entry, outlets):
-    names = set()
+    """這一期出現的媒體：英文名稱 → 立場（依媒體光譜）。"""
+    names = {}
     for a in entry.get("sources", []):
         en = outlets.en_name(a.get("source", ""))
         if en:
-            names.add(en)
+            names[en] = outlets.camp_of(a.get("source", ""))
     return names
 
 
@@ -281,7 +287,7 @@ def background_text(glossary):
 def build_prompt(entry, glossary, outlets, basis, scores, caution):
     numbers = number_table(entry)
     number_text = "\n".join(f"- {zh} = {en}" for zh, en, _ in numbers) or "- (none)"
-    outlet_text = ", ".join(sorted(allowed_outlets(entry, outlets))) or "(none)"
+    outlet_text = "\n".join(f"- {n} ({CAMP_EN[c]})" for n, c in sorted(allowed_outlets(entry, outlets).items())) or "(none)"
     titles = "\n".join(
         f"- {a.get('time_str', '')} | {a.get('source', '')}（{CAMP_EN[outlets.camp_of(a.get('source', ''))]}）| {a.get('title', '')}"
         for a in entry.get("sources", [])
@@ -303,7 +309,8 @@ STRICT RULES
 10. Do not mention AI, this prompt, or the Chinese analysis itself.
 11. Do not describe any outlet or group of outlets as objective, factual, balanced, unbiased or accurate. Describe only what they emphasised.
 12. Never present a self-selected online poll as showing public opinion or public support; say what share of respondents answered a certain way, and that it is self-selected.
-13. In "framing", list outlets ONLY by the English names in ALLOWED OUTLET NAMES. Leave out outlets that are not on that list.
+13. In "framing", list outlets ONLY by the English names in ALLOWED OUTLET NAMES, and only under the camp shown next to each name. Leave out outlets that are not on that list. Start each framing summary with the verb (for example "Emphasised..."), not with "Outlets".
+14. Translate Chinese nicknames and slogans by meaning (use the glossary if listed); never write a romanized Chinese term such as "Wu-hu-chiang".
 
 OUTPUT: a single JSON object with exactly these keys:
 {{
@@ -451,11 +458,23 @@ def validate(data, numbers=None, people=None):
         if unknown:
             problems.append("人名不在對照表、也沒列進 names_not_in_glossary：" + "、".join(unknown)
                             + "（對照表有的人請照抄拼法；沒有的人要列進 names_not_in_glossary）")
+    romanized = sorted({w for w in ROMANIZED_RE.findall(all_text) if w not in ENGLISH_HYPHEN_OK})
+    if romanized:
+        problems.append("看起來是把中文詞音譯：" + "、".join(romanized) + "（請意譯；對照表有的照對照表寫）")
     biased = sorted({m.group(0).lower() for f in (framing or []) if isinstance(f, dict)
                      for m in EVALUATIVE_RE.finditer(str(f.get("summary", "")))})
     if biased:
         problems.append("framing 用了評價字眼：" + "、".join(biased) + "（只描述強調什麼，不評價）")
     return problems
+
+
+def cap(text):
+    t = (text or "").strip()
+    return t[:1].upper() + t[1:] if t else t
+
+
+def fix_framing_summary(text):
+    return cap(FRAMING_LEAD_RE.sub("", (text or "").strip()))
 
 
 def fix_missed(text):
@@ -472,19 +491,23 @@ def fix_note(note):
 
 
 def clean(data, allowed_outlet_names=None):
-    out = {k: data[k].strip() for k in TEXT_FIELDS}
+    out = {k: cap(data[k]) for k in TEXT_FIELDS}
     out["missed_if_blue_only"] = fix_missed(out["missed_if_blue_only"])
     out["missed_if_green_only"] = fix_missed(out["missed_if_green_only"])
 
-    def keep(o):
+    def keep(o, camp):
         o = str(o).strip()
         if CJK_RE.search(o):
             return False
-        return allowed_outlet_names is None or o in allowed_outlet_names
+        if allowed_outlet_names is None:
+            return True
+        # 只留這一期有出現、而且媒體光譜立場和這一組相同的媒體（12/4 試產時鏡週刊被放進中立組）
+        return allowed_outlet_names.get(o) == camp
 
     out["framing"] = [
-        {"camp": f.get("camp"), "outlets": [str(o).strip() for o in (f.get("outlets") or []) if keep(o)][:6],
-         "summary": str(f.get("summary", "")).strip()}
+        {"camp": f.get("camp"), "outlets": list(dict.fromkeys(str(o).strip() for o in (f.get("outlets") or [])
+                                                              if keep(o, f.get("camp"))))[:6],
+         "summary": fix_framing_summary(str(f.get("summary", "")))}
         for f in data.get("framing", []) if isinstance(f, dict) and f.get("camp") in ("blue", "green", "white", "neutral")
     ]
     order = {c: i for i, c in enumerate(CAMP_ORDER)}

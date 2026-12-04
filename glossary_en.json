@@ -1,6 +1,6 @@
 {
  "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。",
- "version": "20261204v2",
+ "version": "20261204v3",
  "people": [
   {
    "zh": "賴清德",
@@ -48,7 +48,7 @@
    "party": "KMT",
    "status": "verified",
    "source": "CIA World Leaders",
-   "note": "立法院長"
+   "note": "立法院長（Focus Taiwan 寫 Legislative Speaker Han Kuo-yu）"
   },
   {
    "zh": "蔡英文",
@@ -454,6 +454,12 @@
    "en": "member of the KMT Central Standing Committee",
    "status": "verified",
    "source": "Focus Taiwan"
+  },
+  {
+   "zh": "立法院長",
+   "en": "Legislative Speaker",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-10-10、Taipei Times 2026-10-11"
   }
  ],
  "terms": [
@@ -564,6 +570,12 @@
    "en": "the 'Puma wave' (a pun on Puma Shen's Chinese name)",
    "status": "common",
    "note": "依驗證報告樣刊的譯法；Focus Taiwan 2026-11-28 標題用過 'O-Shen wave'，是否同一個說法不確定，需要再查證"
+  },
+  {
+   "zh": "五虎將",
+   "en": "the 'five tiger generals' (a nickname for five senior KMT figures)",
+   "status": "common",
+   "note": "依字面意譯；沒有查到主要英文媒體的固定譯法"
   }
  ],
  "background": {
