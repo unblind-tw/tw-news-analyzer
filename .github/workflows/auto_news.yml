@@ -48,11 +48,22 @@ jobs:
           FORCE_RUN: ${{ github.event.inputs.force }}
         run: python fetch_and_analyze.py
 
+      # ===== 英文版（開關：Variables 的 ENGLISH_EDITION = off／preview／on；目前只產檔、不發布）=====
+      # 出錯不影響中文報告與 Threads：程式本身不會讓這一步失敗，另外加 continue-on-error 雙重保險
+      - name: English edition - 產生英文版
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ENGLISH_EDITION: ${{ vars.ENGLISH_EDITION }}
+        run: python english_edition.py
+
       - name: Commit and Push updated JSON
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "News Analyzer Bot"
           git add news_history.json
+          if [ -f news_history_en.json ]; then git add news_history_en.json; fi
           git diff --staged --quiet || (git commit -m "Auto update news analysis" && git pull --rebase origin main && git push)
 
       # ===== 以下為 Threads 自動發文（開關：Variables 的 THREADS_AUTOPOST = off／preview／on）=====
