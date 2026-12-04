@@ -124,7 +124,8 @@ def extract_fields(entry):
     sec2, sec3 = section(report, 2), section(report, 3)
     mb = re.search(r"只看泛藍[^：:\n]*?[：:]\**\s*(.+)", sec2)
     mg = re.search(r"只看泛綠[^：:\n]*?[：:]\**\s*(.+)", sec2)
-    mp = re.search(r"缺失拼圖[^：:\n]*?[：:]\**\s*(.+)", sec3)
+    # 20261204：AI 的標籤會變（例如「設施拼圖」「環節（缺失拼圖）」），只要該行有「拼圖」加冒號就算；12/3 晚報因此漏發
+    mp = re.search(r"拼圖[^：:\n]*?[：:]\**\s*(.+)", sec3)
     fields = {
         "topic": (entry.get("topic") or "").strip(),
         "fact": first_sentences(fact, 2),
