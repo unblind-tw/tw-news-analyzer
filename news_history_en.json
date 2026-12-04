@@ -1,5 +1,164 @@
 [
  {
+  "id": "20261205_0745",
+  "date_str": "2026-12-05 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "普發2萬 卓榮泰",
+  "headline": "Premier Cho Jung-tai Declares Refusal to Countersign NT$20,000 Cash Distribution",
+  "what_all_sides_report": "The Legislative Yuan passed the special act on sharing economic dividends, which requires a universal cash distribution of NT$20,000. Premier Cho Jung-tai announced his decision not to countersign the legislation. The Executive Yuan cited three reasons, including violations of the separation of powers and fiscal discipline, while opposition parties strongly criticized the decision.",
+  "missed_if_blue_only": "The specific fiscal gap details showing that the NT$471.4 billion required for the NT$20,000 payout far exceeds the NT$85.7 billion accumulated fiscal surplus, as well as legal constraints regarding budgetary powers.",
+  "missed_if_green_only": "The opposition's relative deprivation arguments questioning government subsidies to state-owned enterprises, alongside internal legislative policy maneuvers within smaller opposition parties.",
+  "nobody_explained": "Whether the legislature will face constitutional litigation or specific legal deadlines for responding to the special act following the refusal to countersign.",
+  "source_trail": "Business Today first reported the preview and background analysis of the decision on 4 December at 10:34, followed by PTS News and NOWnews reporting the premier's formal statements in the legislature.",
+  "reliability_verdict": "The Executive Yuan's decision not to countersign the special act and its three stated reasons are confirmed facts. Public opinion percentages and budgetary impacts remain matters of political interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Economic Daily News",
+     "China Times",
+     "CTWANT",
+     "Meihua News"
+    ],
+    "summary": "Emphasised that the decision goes against public sentiment and criticized the premier for undermining the legislature and leaving debt for future generations."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk",
+     "SETN",
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Media"
+    ],
+    "summary": "Emphasised that the Cabinet is defending constitutional separation of powers and fiscal discipline, noting that the NT$20,000 payout requires heavy borrowing while a planned NT$10,000 payout does not."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "PTS News",
+     "Business Today",
+     "NOWnews",
+     "Business Weekly",
+     "MNews",
+     "Radio Taiwan International (Rti)"
+    ],
+    "summary": "Reported both the Cabinet's three reasons for refusing to countersign and the opposition's criticisms, while outlining the timeline for the alternative NT$10,000 distribution."
+   }
+  ],
+  "context_notes": [
+   "The Executive Yuan is Taiwan's Cabinet, headed by the premier.",
+   "The Legislative Yuan, Taiwan's legislature."
+  ],
+  "names_to_check": [
+   {
+    "zh": "翁曉玲",
+    "en": "Weng Hsiao-ling"
+   },
+   {
+    "zh": "陳以信",
+    "en": "Chen Yi-shin"
+   }
+  ],
+  "reliability": {
+   "score": 93,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 8,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰不副署普發2萬 陳以信：非要跟人民過不去",
+    "url": "https://udn.com/news/story/6656/9920973",
+    "time": "2026-12-04 19:41"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "普發2萬不副署 翁曉玲砲轟賴清德卓榮泰：和人民頭家有仇嗎？",
+    "url": "https://www.chinatimes.com/realtimenews/20261204004440-260407",
+    "time": "2026-12-04 15:05"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰擋下普發2萬 藍黨團書記長轟：站在民眾對立面",
+    "url": "https://newtalk.tw/news/view/2026-12-04/1075436",
+    "time": "2026-12-04 13:52"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "12/05 各報重點新聞一覽",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxWTBJQ0R2M0JYa01VTEpsRG13ZWtGQTlDeU9lQS1IbC1KUzF6NHdPYXNPdk9ZeE9yQTc5eF9oT3J4djE5WjRCY291Qmg0cjYzYkgyczMyVloyckxkYlk5N2l4SWbSAWpBVV95cUxPdmlfWk04WnhxUnNpTi1YWVhpX1QwQWtYMWdXOEpvTDZsamF5ZFhKX0w0TGh6OE1UalQ4TmxjaGFLYndYQmhqRUdKYkxxRmtkc0NBRVQ5RHFnYVBDN3VFNG9PNXljS2FlYnpR?oc=5",
+    "time": "2026-12-05 06:26"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "The Epoch Times",
+    "outlet_listed": true,
+    "title_zh": "普發2萬元案 卓榮泰拍板不副署",
+    "url": "https://www.epochtimes.com/b5/26/12/4/n14900995.htm",
+    "time": "2026-12-04 21:17"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰又不副署！普發2萬沒了 許宇甄開轟：跟9成民意作對",
+    "url": "https://news.nextapple.com/politics/20261204/0C40E3D8121E2C4D718E66BA53A6B5BE",
+    "time": "2026-12-04 14:06"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-05 07:45"
+ },
+ {
   "id": "20261204_1845",
   "date_str": "2026-12-04 18:45",
   "period": "晚報",

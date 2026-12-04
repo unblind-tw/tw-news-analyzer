@@ -1,5 +1,273 @@
 [
   {
+    "id": "20261205_0745",
+    "date_str": "2026-12-05 07:45",
+    "period": "早報",
+    "topic": "普發2萬 卓榮泰",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "google": 34,
+      "bing": [
+        10,
+        12
+      ],
+      "bing_new": 16,
+      "fetchable": 15,
+      "tried": 12,
+      "page": 7,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：普發2萬 卓榮泰\n**【多方對照事實摘要】**：立法院三讀通過「全民共享經濟成果及穩定民生特別條例」，要求普發現金2萬元，行政院長卓榮泰宣布行使副署權不予副署。政院提出違反權力分立、舉債逾4700億破壞財政紀律及立法程序倉促三大理由；在野黨則強烈批評其與9成民意作對、架空國會，而行政院已於總預算編列普發1萬元，盼農曆年前發放。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜行政院以財政紀律與違憲為由拒絕副署，藍白陣營則抨擊其背離民意\n**【當事人表態對照】**：\n- 🏛️ 行政院長卓榮泰：基於憲法賦予權力宣布不副署普發2萬元條例，強調普發2萬需舉債4714億元且破壞權力分立。\n- 🟦 國民黨立法院黨團書記長許宇甄：抨擊卓榮泰不副署與9成民意作對，呼籲藍白合作監督執政黨撥亂反正。\n- 🏛️ 行政院發言人李慧芝：說明政院不副署三大理由，並呼籲立院盡速審議總預算，讓民眾在春節前領到普發1萬元。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、經濟日報、中時新聞網、CTWANT、梅花新聞網|強調92%民意支持普發2萬，批評卓揆「11度不副署」是與民意作對、債留子孫，如翁曉玲質疑「和人民頭家有仇嗎？」|執政黨擁有龐大預算卻苛刻對待人民，不副署法案是剝奪民眾福利並架空國會。|\n|泛綠傾向|Newtalk新聞、三立新聞、放言Fount Media、自由時報、鏡週刊Mirror Media|聚焦行政院捍衛憲法權力分立與財政紀律，強調普發2萬須舉債4714億元，而明年普發1萬不需舉債。|在野黨強推普發2萬是破壞財政紀律與違憲，行政院不副署是為了守護國家財政健全。|\n|公媒／通訊社與商業綜合|公視新聞、今周刊、NOWnews今日新聞、商業周刊、鏡新聞、中央廣播電臺、大紀元、報新聞|並陳行政院不副署的三大理由與在野黨的批評，同步說明普發1萬的法定進程與時程。|事件核心在於行政立法權力衝突與財政紀律爭辯，民眾最關心何時能領到現金。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對歲計賸餘與普發金額，泛藍媒體如《聯合新聞網》強調「歲計賸餘僅857億元，若普發2萬須費4714億元，恐被迫舉債」，但同時引述藍委羅明才質疑稅收超徵超過2兆多；而泛綠媒體如《自由時報》與《公視新聞》則聚焦於行政院秘書長李慧芝說明的「不增加實質舉債、不排擠其他政策、合法合憲」三大原則，強調明年普發1萬元不需舉債，凸顯在野黨版本會造成代際負義。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由行政院宣佈「不副署」啟動防守戰，藍營透過民意比例與財政質疑發動猛烈攻勢，雙方在「代際負義」與「還稅於民」的論述上形成強烈對峙。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白報導詳細記錄了在野黨抨擊卓榮泰不副署與92%民意作對的說法，卻淡化了行政院提出普發2萬所需4714億元遠超857億元歲計賸餘的具體財政缺口細節 (見聯合新聞網、中時新聞網報導)。同時也較少深入探討大法官釋字與預算法第91條關於侵害預算編製權的法理約束 (見經濟日報、公視新聞報導)。\n- **只看泛綠媒體的受眾盲點**：綠營報導詳細闡述了行政院不副署的三大理由與不舉債普發1萬元的規劃，卻忽略了在野黨質疑政府補貼台電、中油及其他政策預算時毫不手軟的相對剝奪感質疑 (見中時新聞網、聯合新聞網報導)。同時也未充分提及民眾黨內部在選後針對副署案的實際政策拉鋸與具體投票意向脈絡 (見今周刊、鏡週刊報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月4日上午10:34由《今周刊》率先發布卓榮泰將不副署的預告與背景分析；隨後《公視新聞》與《NOWnews今日新聞》於10:50左右報導卓揆在立法院答詢時的正式表態；中午過後各陣營媒體（聯合報系、三立、中時、自由等）陸續跟進發布政院三大理由、藍營立委許宇甄與翁曉玲的砲轟以及綠營回應。\n- **🔗 真正消息源頭判定**：此波新聞的原始起點為行政院長卓榮泰於2026年12月4日赴立法院接受質詢時的公開答詢，以及行政院發言人李慧芝隨後在院會記者會上的正式說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在攻防行政院不副署與普發金額時，皆未詳細說明若行政院不副署後，立法院後續除了覆議案之外，是否將面臨憲法訴訟或釋憲程序的具體憲政運作時程，以及該特別條例從三讀送到行政院的確切法定回覆期限（12月6日）對決行使的時間壓迫。\n- **🛡️ 消息可靠度評分**：93分\n  - **具名來源（25/25分）**：核心說法皆來自行政院長卓榮泰本人、行政院發言人李慧芝以及具名立委（許宇甄、翁曉玲、羅明才等）的公開質詢與記者會發言。\n  - **跨陣營共識（25/25分）**：不副署決定、三大理由及在野黨反彈等核心事件獲各大跨陣營媒體共同證實。\n  - **具體數據與文本（23/25分）**：報導包含歲計賸餘857億元、普發2萬需4714億元、普發1萬預算2357.2億元等具體數字，惟部分法條引述較為簡略。\n  - **單一來源風險控管（20/25分）**：多數報導皆有官方正式發言與立院質詢直播佐證，未過度依賴匿名放話。\n  - **查證結論**：行政院不副署普發2萬元特別條例及提出三大理由屬「已確認事實」；至於民意支持度比例與預算影響之政治口水，則屬於「政黨立場詮釋與政治攻防」。",
+    "sources": [
+      {
+        "source": "今周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "普發2萬不副署！卓榮泰喊違反「權力分立」，普發一萬何時入帳？一件事過關：農曆年前領得到 - 今周刊",
+        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612040009/",
+        "time_str": "2026-12-04 10:34",
+        "timestamp": 1796351640.0
+      },
+      {
+        "source": "公視新聞",
+        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+        "title": "批法案破壞國家財政紀律 卓榮泰：不副署普發2萬特別條例 - 公視新聞",
+        "link": "https://news.pts.org.tw/article/838572",
+        "time_str": "2026-12-04 10:53",
+        "timestamp": 1796352789.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "普發2萬卓榮泰不副署！藍營喊話白營合作 洪毓祥揭3原則 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6898116",
+        "time_str": "2026-12-04 10:56",
+        "timestamp": 1796352960.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "債留子孫不副署普發2萬 卓榮泰：明年發1萬免舉債 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9919973",
+        "time_str": "2026-12-04 12:21",
+        "timestamp": 1796358060.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "卓榮泰決定不副署普發2萬元特別條例 行政院列三大理由 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9919986",
+        "time_str": "2026-12-04 12:26",
+        "timestamp": 1796358360.0
+      },
+      {
+        "source": "商業周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "普發2萬卓榮泰表態不副署！還能領嗎？發放時間、最新進度一次看 - 商業周刊",
+        "link": "https://www.businessweekly.com.tw/focus/blog/3023621",
+        "time_str": "2026-12-04 12:57",
+        "timestamp": 1796360220.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "不副署普發2萬 卓榮泰：債留子孫 明年普發1萬免舉債 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9919973",
+        "time_str": "2026-12-04 13:08",
+        "timestamp": 1796360880.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "稱「普發2萬」破壞財政紀律 卓榮泰公布：不副署 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261204sot1324001",
+        "time_str": "2026-12-04 13:24",
+        "timestamp": 1796361840.0
+      },
+      {
+        "source": "news.nextapple",
+        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+        "title": "卓榮泰不副署普發2萬 侯友宜這樣說 - news.nextapple",
+        "link": "https://news.nextapple.com/politics/20261204/946D1179D62164BFA963E733AF3C18DB",
+        "time_str": "2026-12-04 13:44",
+        "timestamp": 1796363040.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "卓榮泰擋下普發2萬 藍黨團書記長轟：站在民眾對立面 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-04/1075436",
+        "time_str": "2026-12-04 13:52",
+        "timestamp": 1796363520.0
+      },
+      {
+        "source": "news.nextapple",
+        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+        "title": "卓榮泰又不副署！普發2萬沒了 許宇甄開轟：跟9成民意作對 - news.nextapple",
+        "link": "https://news.nextapple.com/politics/20261204/0C40E3D8121E2C4D718E66BA53A6B5BE",
+        "time_str": "2026-12-04 14:06",
+        "timestamp": 1796364360.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "卓榮泰不副署普發2萬 許宇甄嗆：別跟92%民意作對 - CTWANT",
+        "link": "https://www.ctwant.com/article/509894/",
+        "time_str": "2026-12-04 14:40",
+        "timestamp": 1796366400.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "普發2萬不副署 翁曉玲砲轟賴清德卓榮泰：和人民頭家有仇嗎？ - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261204004440-260407",
+        "time_str": "2026-12-04 15:05",
+        "timestamp": 1796367900.0
+      },
+      {
+        "source": "Rti 中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "卓揆不副署普發2萬元條例 政院說明3大理由 - Rti 中央廣播電臺",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uc1NXVWN3WEJYR2l4WE9XeU12MHVwMTZMSktLTkdtZHZTbGl0cjN2Q25zRGJmOU5IVjBLRDZuMVNjbXV6RGt3S0xwTHFPbFBsN1c2RVFhNVk?oc=5",
+        "time_str": "2026-12-04 15:15",
+        "timestamp": 1796368556.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "卓揆拍板不副署普發2萬 白委「拍手鼓掌」解釋了：反對菜市場喊價 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWTk5UXdRZm5aYkdJYW9HenV4S2hCUUtnQW9pb2UyZ2hrZVBsT3p6LWEzbzExaE9jU3d2Y2NkVXNieHVXTXlNcmt6aS0xWm5YRU1IazVBZTRfaUU?oc=5",
+        "time_str": "2026-12-04 15:19",
+        "timestamp": 1796368740.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "卓榮泰不副署普發2萬　國民黨團怒喊：架空國會！漠視民眾期待 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsM09XMFdsUjBuZi1uNmxsSU5Ba2FoRHh5YWxmSVpuSEhrbHV4aEVURktEZXF2ZUg1eVJENjB0V0tMNG5EMDNaeNIBTEFVX3lxTE1QOUVPeHpoX2twRlBuekt1Rl9kdHpmbi0yLUFsdDFWUWZLc2cyV005NU1LZDN4UlhtajFlZlU4MEZUdXFzdHJfek5tbTU?oc=5",
+        "time_str": "2026-12-04 16:26",
+        "timestamp": 1796372760.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "卓榮泰宣布普發2萬元不副署！立院答詢更正口誤：是「不副署」，不是「不覆議」 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iRTZSbU5UN3doUUExVzlsSzNtQm1sLTJrMXoxT05hRVo4czZWZnJqdjI5YnRTTnFfTUozLWRwYVd6S25tNEpPMEhwUEh0TXZxVmc?oc=5",
+        "time_str": "2026-12-04 17:19",
+        "timestamp": 1796375975.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "政院「不副署」普發2萬　陳以信：卓榮泰為何非要和人民過不去？ - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YUF95RXF1eENyNXlBMDJwWWF0b0t2OEtpeWE3YUZXVzZZbDVTSFJNbkRLWElWY3NQeHgxS3dCMzBNNHF5V21jWtIBTEFVX3lxTE50N1RST3gxUGNLNFFFemRqZUFKQXhkdnZ3QWxvTE95ZVNKMTNrNGhmeHpKWTlYUjlETnJUVVVqcjhoSXI5M1Itb1pOMUo?oc=5",
+        "time_str": "2026-12-04 18:27",
+        "timestamp": 1796380020.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "卓榮泰不副署普發2萬 陳以信：非要跟人民過不去 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9920973",
+        "time_str": "2026-12-04 19:41",
+        "timestamp": 1796384460.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "卓榮泰不副署普發2萬 陳以信：非要跟人民過不去 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93VkpLQmREM25sM09iNk1tcU50bG9sZHlnUlRsV19BekRBYlFyQWpaY25WbWw0WWNLRmppejRIeFhVaFFtWEg1czE0M3BFUjRZbGVhODhn0gFWQVVfeXFMT3NmSUJ5eG1SNmhWeUZjdFQ4RUFGLTBULTdTSEVLakZCdmtkek9GdjFYbXZUTTNmSmwybWZEeHN6QjBkY25ONGFCNWxlbnZlZ0FMLVNFbnc?oc=5",
+        "time_str": "2026-12-04 19:41",
+        "timestamp": 1796384484.0
+      },
+      {
+        "source": "梅花新聞網",
+        "bias_tag": "泛藍傾向",
+        "title": "卓榮泰不副署普發2萬元 陳以信轟偷換概念：和人民過不去 - 梅花新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81VHFyY1NYbWJ6MzFYcmZfNWtrak5qNWhqb0pLeU9TdTRUTVFGRVpNLVl1QlNydnh4N0tYbzNtMjNGeG0tSWk1OGpTWW9GTHM3WVBwejdERVc?oc=5",
+        "time_str": "2026-12-04 20:47",
+        "timestamp": 1796388420.0
+      },
+      {
+        "source": "大紀元",
+        "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+        "title": "普發2萬元案 卓榮泰拍板不副署 - 大紀元",
+        "link": "https://www.epochtimes.com/b5/26/12/4/n14900995.htm",
+        "time_str": "2026-12-04 21:17",
+        "timestamp": 1796390220.0
+      },
+      {
+        "source": "大紀元",
+        "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+        "title": "卓榮泰不副署普發兩萬 綠白回應 - 大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xUXFWUUxsamxNMy0zSU1ma2VzNHJla29ILWpJbXJ1SUtnb0daYmQ0V0NGUlAwczUxYldXSDFhYnpUcWx1eDVoN2c0ZTZ1MzRDVFoxUUZSQ1FmVDJFZWEwMNIBZkFVX3lxTE1yREtMdFNFbG1aa1V5ZTQySU9KUkc5NS14TGlDR1VxZlpjTjZQVGJXTnUzZ0RUaENMTTB3RHN1TExXVlpxTmhZZUlNTzFRZE5qQ0VDWVZlUDlCWnFCQ0lqX2RpcDFNUQ?oc=5",
+        "time_str": "2026-12-04 21:17",
+        "timestamp": 1796390220.0
+      },
+      {
+        "source": "報新聞 Mega News",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "補發2萬 卓榮泰：行政院做出不副署決定 - 報新聞 Mega News",
+        "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQkpRVXZzS0RWcUFhLUpiN2dldlJ5S2RmVzh0LUI2bFVKSVlGYWRZbFpvVUh0NFRucUk5M0p1RThpQWNSSkJBY2xxQzNBYUw5OW1aZWJMLUx2OGM0T3RWZzdFaHRBWjNmaFU3Umh5cG9zVFJ2T3FvSUNWSXZ1bmpmQloxT3JWNVh2bmRNaGF2MnBxZlM4dVlfTElOdWVVTEJHUmxLc2JlcFJlbXY2VXNSRUI2MmtKbmZUcHFSVW05bTUwVjhsUWVUX1ZYcXI4Rm45X2FURGZGTG4yaEd2VXRpVklkXzRZU2N2X0R6cXJQUTgyNnpkRzYzYWQ4QnUzc2VQcVc4Zm1oa29wZTQtbVY1Zk1wNUpiNlYzT2pmM1VSdkJjcTEwWGRMTEFiNjluMU9mNHlnVGZ1amQ?oc=5",
+        "time_str": "2026-12-05 01:07",
+        "timestamp": 1796404032.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "11度不副署…卓揆拒普發2萬 白營：用財政紀律大旗 破壞憲政 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40U2dOQy1lazBvbmNjOVM3RWdvMTJzc0xOYV9JNnZmMmdmQ2ktdDF0VUxKLTJGVDc4MUhVTk1LQkdvZ1VZSmVxMFNrQ1pnYWxnWlF3NG530gFWQVVfeXFMTVpIRlpFTGpTandZdDJQRWhvWWJwNnpVMGJ0aUhVODh5Zkd6NjNRRjhjLXhuM3BreHBXcDhBNTdFQXMzT0pqZUpXRkxZbU5SMEZadUxQVWc?oc=5",
+        "time_str": "2026-12-05 01:49",
+        "timestamp": 1796406563.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "普發2萬元 政院不副署 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CTUlXSUJDM3JGT1hnRkU3VHFOVzJ6S3pFZTRaMmRGdnBrUTNzVDdGbW9LaG9ZN3dfeXlENVpOWEFmcG9QbHZiUXNYUFF4dlhl0gFWQVVfeXFMT0FIUHhMRlBDMUppOWh2VUhYNkFjUzFRMHIxSDJSVzlaUHRFTGdSalFhcVVHY0lLdTYxSXI3WmpRNWFET0ZwSUdVV2Vsb1ptdUpUSm1vcXc?oc=5",
+        "time_str": "2026-12-05 02:27",
+        "timestamp": 1796408834.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "2萬沒了 藍營不阻擋普發1萬元 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MYV9PZ2hMZnlQWXpXWDU4VzEzcVFiTFNibklEYzZmY2M0WTJFTXNtYlBoMkxLdlNIYktXQ2VEM1Z5WlByZ3hYR2VNVmt1a1JUaTZkbGI0eUh3Q3FGcFpoZmhXYTYzb21Yd0tz?oc=5",
+        "time_str": "2026-12-05 04:10",
+        "timestamp": 1796415000.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "普發2萬 政院不副署 卓揆：國家預算由政院編製、立院審議 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLaWVVaGVXSVlnS1huYnpMdDI4TGRtTVhQM2NSbHpYRV9sZ3BjaTVxRVlKeTg4QXN6b2dESkZvaVhIUnBocUZXdFZiZV8yZzVvYTBfWVJsZkVaX2FKTDZCd9IBZkFVX3lxTE1SQ2hvaWpqZDRsbl9MRmM0YXNzMlp3MWc5TGxDbjFLUXZ3SVdhUGEzdVJNeHBicEZYclg1bHlSWFNpa3NOZEtHSEZBck1OTWVqeFJtandDR2xDM1lpOVBXTHVLTmphUQ?oc=5",
+        "time_str": "2026-12-05 05:30",
+        "timestamp": 1796419800.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "藍白批政院不副署普發2萬 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jc3VSeXJ5OUpxU3kxX0xIVGVqSjlLUnRaeUlSUy1PcmJsemJOOXQ0VC1fSU51LUNyQ0JEdy1raDFyRUliMnVCMndhOE1LdkU5NmVQa3JHRXZFLVU2RHFRZNIBZkFVX3lxTFB0enI4dkZkNEtSVS1FVzZ1R1ZnMkdBNEFuS2tURFN4eHpFb3JiZWRHY1NXVVNPOVBFNWtRUktIS2NOZ1FsQ0xRN3QxQ3NtektpakRUeEllRGpPSHhIaU8zbW9PNWl6QQ?oc=5",
+        "time_str": "2026-12-05 05:30",
+        "timestamp": 1796419800.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "12/05 各報重點新聞一覽 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxWTBJQ0R2M0JYa01VTEpsRG13ZWtGQTlDeU9lQS1IbC1KUzF6NHdPYXNPdk9ZeE9yQTc5eF9oT3J4djE5WjRCY291Qmg0cjYzYkgyczMyVloyckxkYlk5N2l4SWbSAWpBVV95cUxPdmlfWk04WnhxUnNpTi1YWVhpX1QwQWtYMWdXOEpvTDZsamF5ZFhKX0w0TGh6OE1UalQ4TmxjaGFLYndYQmhqRUdKYkxxRmtkc0NBRVQ5RHFnYVBDN3VFNG9PNXljS2FlYnpR?oc=5",
+        "time_str": "2026-12-05 06:26",
+        "timestamp": 1796423173.0
+      }
+    ]
+  },
+  {
     "id": "20261204_1845",
     "date_str": "2026-12-04 18:45",
     "period": "晚報",
@@ -6960,257 +7228,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfa19qbTVTd2dlaVdLb1FVamNHRDQ2eVo4OUF6ZWJRTmh1Y013MG5wMkVRWnA0X0hTdzUxQjNGX201RVI3SjMtWFdhNnI5eDh0TklhelBlUXVMV1pvOFBpYg?oc=5",
         "time_str": "2026-11-26 08:15",
         "timestamp": 1795652100.0
-      }
-    ]
-  },
-  {
-    "id": "20261126_0745",
-    "date_str": "2026-11-26 07:45",
-    "period": "早報",
-    "topic": "沈伯洋 選前之夜",
-    "article_count": 30,
-    "fulltext_count": 2,
-    "report": "### 🎯 本時段焦點政治議題：沈伯洋 選前之夜\n**【多方對照事實摘要】**：\n民進黨台北市長候選人沈伯洋原定於2026年11月27日在仁愛路舉辦選前之夜，但因11月25日舞台架設期間引發交通不順與民怨，沈伯洋於當晚宣布取消活動並連夜拆除舞台，強調市民交通優先。總統賴清德與前總統蔡英文隨後發文支持，賴清德稱此為「睿智且勇敢的決定」，蔡英文則宣布將於11月26日與沈伯洋合體直播。此事件引發各界熱議，部分綠營人士將取消歸咎於場地借用困難，並批評台北市政府。\n\n**【議題主導陣營】**：\n🟩 泛綠傾向｜沈伯洋取消選前之夜，綠營聲援並質疑場地借用。\n\n**【當事人表態對照】**：\n- 🟩 沈伯洋：因舞台搭設影響交通，宣布取消選前之夜，強調市民交通最重要。(見自由時報、Rti)\n- 🟩 賴清德：讚揚沈伯洋取消選前之夜是「睿智且勇敢的決定」，將市民權益擺第一。(見台視新聞網、中天新聞網)\n- 🟦 蔣萬安（台北市政府）：被報導願出讓27日市府路權給沈伯洋，其開票夜改線上。(見三立新聞、Facebook)\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛綠傾向 | 自由時報、鏡週刊、三立新聞、Newtalk新聞、民視新聞網 | 強調沈伯洋為顧及交通「忍痛取消」；指控蔣萬安市府「技術性奧步」、「借光場地」導致沈伯洋無法辦理；引用陳致中稱沈伯洋將成第二位「被迫停辦」仍當選者，類比陳水扁319事件；引用蔡康永、台大名醫等名人發聲批評蔣萬安。(見自由時報、鏡週刊、三立新聞、Newtalk新聞、民視新聞網) | 沈伯洋展現高格調與對市民的關懷，蔣萬安市府則使用不當手段阻撓競選，激發市民反感。 |\n| 泛藍傾向 | 中天新聞網 | 平實報導沈伯洋取消選前之夜，並引述賴清德、蔡英文支持沈伯洋的發言；提及舞台架設引發民怨是取消原因。(見中天新聞網) | 報導事件本身及執政黨的回應，未深入評論取消原因或場地爭議，但提及民怨。 |\n| 公媒／通訊社與商業綜合 | Rti 中央廣播電臺、台視新聞網、中央社 CNA、NOWnews今日新聞、ETtoday新聞雲、Facebook | 報導沈伯洋取消選前之夜的事實，引述沈伯洋本人、賴清德、蔡英文的說法；部分報導提及場地借用困難，或蔣萬安市府後續的回應；部分報導引用社群媒體輿論或名人發言。(見Rti、台視新聞網、中央社、NOWnews、ETtoday、Facebook) | 提供事件發展的各方說法與進度，但部分報導仍受社群輿論影響，呈現多方觀點。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**\n- **沈伯洋取消選前之夜的原因：**\n    - **泛綠傾向媒體：** 強調沈伯洋因「不忍仁愛路搭設舞台影響交通」而「忍痛取消」，並將原因歸咎於「凱道、北平東路等處都被借走，市府廣場不給借」導致的場地困難，暗示蔣萬安市府的「技術性奧步」或「借光場地」 (見鏡週刊、三立新聞、自由時報、Newtalk新聞)。\n    - **泛藍傾向媒體：** 報導沈伯洋取消選前之夜，主要引述沈伯洋本人說法「交通上還是不順暢，市民朋友的交通是最重要的」，並提及「舞台架設期間引發民怨」是取消的背景 (見中天新聞網)。\n\n**📰 標題 vs. 內文落差抓包**\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**\n目前泛綠陣營掌握議題設定權，將沈伯洋取消選前之夜塑造成「為民犧牲」並將矛頭指向台北市政府的「場地奧步」。泛藍陣營則主要報導事件本身及執政黨的回應，尚未大規模發動反擊。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：\n    泛藍媒體報導沈伯洋取消選前之夜時，較少提及綠營支持者對蔣萬安市府「技術性奧步」或「借光場地」的強烈指控 (見自由時報、三立新聞、Newtalk新聞)。同時，也未深入報導前總統陳水扁之子陳致中將沈伯洋類比為2004年陳水扁因319槍擊案「被迫停辦」選前之夜仍當選的「神巧合」論述，以及蔡康永等名人對此事件的批評與輿論發酵 (見鏡週刊、自由時報)。\n- **只看泛綠媒體的受眾盲點**：\n    泛綠媒體在報導沈伯洋取消選前之夜時，多聚焦於其「為民犧牲」與蔣萬安市府的「場地奧步」，但較少提及沈伯洋最初選定仁愛路搭設舞台確實「引發民怨」導致交通不順暢的具體細節 (見中天新聞網)。此外，對於國民黨方面如楊植斗「搶輸那下次請早」或楊智伃「裝可憐也要怪蔣萬安？」等反駁言論，泛綠媒體多以引述後再反駁的方式呈現，而非作為獨立觀點探討 (見自由時報、ETtoday新聞雲)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n    自由時報於2026-11-25 22:55率先發布「震撼！沈伯洋宣布停辦選前市民之夜 親自曝原因」。隨後，Rti中央廣播電臺（23:08）、台視新聞網（23:12、23:16）、中央社CNA（23:17）等公媒與商業綜合媒體迅速跟進報導沈伯洋取消活動及賴清德、蔡英文的回應。泛綠傾向的鏡週刊（23:28）和三立新聞（23:42）則開始加入對蔣萬安市府的批評，並引述陳致中等人的說法。中天新聞網（23:37）作為泛藍媒體，則相對平實報導事件與執政黨回應。隔日凌晨至上午，泛綠媒體持續擴散對蔣萬安的批評，並報導名人聲援及支持者反應。\n- **🔗 真正消息源頭判定**：\n    這波新聞的最原始起點是**沈伯洋本人於2026-11-25晚間在Threads發布影片，宣布取消選前之夜並說明原因** (見中天新聞網、鏡週刊)。隨後，總統賴清德與前總統蔡英文在社群媒體發文支持，成為第二波消息源頭。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n    藍綠雙方在攻防中，都未詳細說明台北市選前之夜路權申請的具體法規、流程與審核標準，以及各候選人申請路權的完整時間序，導致外界難以判斷「借光場地」指控的真實性與蔣萬安市府決策的合理性。此外，對於仁愛路舞台搭設具體造成多大程度的交通衝擊，以及是否有其他替代方案的可行性，各方報導也未提供具體數據或評估報告。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（25/25分）**：核心說法來自沈伯洋本人影片、賴清德與蔡英文的社群媒體發文，以及陳致中、楊植斗、楊智伃等具名政治人物的公開表態，來源明確。\n  - **跨陣營共識（25/25分）**：沈伯洋取消選前之夜、賴清德與蔡英文公開支持並宣布合體直播等核心事件本身，已獲泛藍、泛綠及公媒／商業綜合媒體共同證實。\n  - **具體數據與文本（18/25分）**：報導引述了多位政治人物的原話，並提及活動時間與地點，但對於交通影響的具體數據、路權申請的詳細時間軸與法規依據等細節仍有不足。\n  - **單一來源風險控管（20/25分）**：事件起點為沈伯洋本人發布，後續有總統、前總統及多位政治人物表態，並非單一媒體獨家爆料。然而，部分報導在解讀「場地被借光」或「技術性奧步」時，仍帶有政黨推論色彩，缺乏第三方獨立查證。\n  - **查證結論**：沈伯洋宣布取消選前之夜、賴清德與蔡英文公開支持並宣布合體直播，以及舞台連夜拆除等為已確認事實。關於蔣萬安市府「技術性奧步」或「借光場地」的指控，以及陳致中類比陳水扁的「神巧合」論述，則屬於政黨推論或輿論觀點，其背後的路權申請細節與動機仍待進一步查證。",
-    "sources": [
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "震撼！沈伯洋宣布停辦選前市民之夜 親自曝原因 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IMVZ2clA3MzdYc3VsQUs5and6bHdIZEk4NUtjbEt6NlNLM1FHQmlPRWtIcXRxVUFiVUVmZUtvX2tZQU1zRDdMeTFpdjhkcERDU25VbldrWWpWT1JGTEoyWldDS0ZGTmRVM2fSAW9BVV95cUxNbElILWxmVTV5MVdHQUloX3hyWVlvaXpKY21pNzd2enBwOWZFUWloczY4cGZPVGFBUlhmSm00VmtOdHRXUnJZck9hVFRNY0VJYUlRcmVRdGk5aG1ZUl9UUXhHUGZnODJuaTJWU1lKSUk?oc=5",
-        "time_str": "2026-11-25 22:55",
-        "timestamp": 1795618501.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "台北市長選戰／避免影響交通 沈伯洋突宣布取消選前之夜 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqZDFKSXNRYThvUWVyYXo3NDVFLTVoN3RsSDAtTjlEWGY3blFmeDIzMkJKM29nQzBYa1U4Tk5TUHNrcFhEYXJmQVpoRE5CeUVaMV9jSkRnVGY?oc=5",
-        "time_str": "2026-11-25 23:08",
-        "timestamp": 1795619296.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "沈伯洋宣布取消選前之夜 蔡英文宣布明天同台直播 - 台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByUnJUTm01bzZjdGdteGdBd2JNMjRHek5GalFJMTdaYy14SndYMDBOUXhQWV9KNURRZm5vWm1Ebkx0Znozbk5ybm1hWlByS2psVWdkZTQ5UQ?oc=5",
-        "time_str": "2026-11-25 23:12",
-        "timestamp": 1795619566.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "沈伯洋取消選前之夜 賴總統發文：睿智且勇敢的決定 - 台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hX21LSWJpZGpmR25XcE5vdS1OU2xoNTY1RmYxMkJDSHZ5cjYwdWNLT2JfcjdfVlFCaGowYjF0VXhUNE52azU1aHo1Zm1YRHJJUl9jN0pKdw?oc=5",
-        "time_str": "2026-11-25 23:16",
-        "timestamp": 1795619778.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "沈伯洋取消仁愛路選前之夜舞台晚間拆除、活動重新規劃| 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yMm94Q1VyalFQOVgzQTRzNUw1bW5yTzVkMjVkR0NrQmVjTmoxc21lMDhNVEdWRTM3czJWRjdRMlJ6ZTNyQUZIRW1ZbmVlY3JBSFBWRmVuRUJSb0ZKRVRR?oc=5",
-        "time_str": "2026-11-25 23:17",
-        "timestamp": 1795619820.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "陳致中：沈會當選 網見扁3神巧合雞皮疙瘩 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1945054",
-        "time_str": "2026-11-25 23:28",
-        "timestamp": 1795620480.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "沈伯洋急取消選前之夜！賴清德讚勇敢 蔡英文預告26日合體直播 - 中天新聞網",
-        "link": "https://ctinews.com/news/items/m0x7RzMlav",
-        "time_str": "2026-11-25 23:37",
-        "timestamp": 1795621020.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "沈伯洋辦不了選前之夜！他嗆：蔣萬安最後一根稻草來了| 政治 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jQUpkcVBYcUlRVUpoejNJMDgwbjV2eWZCdnpIRzdJT2hCRlRUMmlIdlFWRW9vZ1o3VzczNElfSWNiVVE0bUcxeg?oc=5",
-        "time_str": "2026-11-25 23:42",
-        "timestamp": 1795621320.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "沈伯洋借不到場地辦選前之夜！蔣萬安臉書被灌爆　網炸鍋：存什麼心 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sOVEzWHZCYU13Ym9vdVVRRGN4NHRPN3A2emY1ck5kWlFmNHUwdHBCS3U2Z3gzNXFPdFItOW4taWpXdzliRHNhS9IBTEFVX3lxTE5Mall4dThPOUZoZTItUHFya0JTQ3NEMUhhOEZMU3V2SnowMTJmLWx3VmRicG5oY0dBdUJyZGZhY2pwWlo1WW9hVDR1MHU?oc=5",
-        "time_str": "2026-11-26 00:42",
-        "timestamp": 1795624920.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "沈伯洋被迫取消選前之夜 台大名醫怒了：越無能越會耍手段心機 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcldieEhUY0RwdVl4N3F1X3h3Qm1oSGRJMFlDYU9aREZnMWVkMy1rWnNPV25qUzdPZVVCMDRlYW9WWHRqX1AzT1NXNVgtSFZTYnFMVWJfTzFRY3U3OFBUN1dteVJqQW1kWXfSAW9BVV95cUxPS0FZSDhIdGNyNmlrWXkzYlljdVNDb3VpRXJnMFhEWXc2US1QX0JkbHV0cXNqTFNadDFrZUgtM01oNjBXdTNtS0d0akQ3WUU5djBSMEVHYzFoX3BkdDd5V1drcURHNEJ5LU1JRTdTa0k?oc=5",
-        "time_str": "2026-11-26 00:44",
-        "timestamp": 1795625097.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "國民黨借光場地、沈伯洋取消選前之夜　蔡康永用40字全說完了　 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sTS1CU3lVekh6ZDRRSG40WmlwNTU5NlN2TnpPZWlXT0doQl9VeVVKSS14VHU2Tmh0X0hYVWNNZnVrYzkwcmoxenRWdW3SAVJBVV95cUxOR2ZaaUl1dXVUZEJ6d3BLUGxVdF84Ym9qYXEydndRVXZaXzRHOU1qeTliUDFBeVZWWk9fYlJLSXh3ZlZvYnFtUEhLemR4YkZHYkNR?oc=5",
-        "time_str": "2026-11-26 00:57",
-        "timestamp": 1795625834.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "蔣萬安把路借走、沈伯洋選前之夜造勢喊卡詹凌瑀：借得走場地借不到格調| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mOU03cncyZW5KdkJELU1WTjR6emRvaVQ3NXhNQ1J4SlduTEktWldZdWo2VVloaTMtaTdlMkNBb0sydTZsak5YWllqdmN6N1VRNUt4TUJuX0pmZk0?oc=5",
-        "time_str": "2026-11-26 01:21",
-        "timestamp": 1795627260.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "沈伯洋取消選前之夜！羅智強深夜急轉：蔣萬安願讓27日路權　網不挺灌爆 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LUmh2eWpINHNOMEVVWDlzYjFqNEREMHJjeEY5LVVXdFFkVlFxRkx5QkR3cGI3Zl90bzZ3R3J4N29Ja2pSNWJPUdIBTEFVX3lxTE5hTDE2UHNOWC1SODJRYXhaaFZqYWd0UUJHdFl6dkh5OW1KWDRUUWdGSGRuOWt2bFo5M1JUZDJGMVllYWNUOC1oV1dWd0E?oc=5",
-        "time_str": "2026-11-26 04:30",
-        "timestamp": 1795638600.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【快訊／震撼彈！沈伯洋宣布取消選前之夜 「市民交通最重要」】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQSmpqTWR1NDFjaWZYZTBEc01rMV96akpoWDRYSUFGRVZQd3NQUVg4c05jNUYwc1hGRi0xSXlaU2NBdGdHNUd3UHllYURMS3hEMHNBUHRCMXktNDB1V2ZxSnBFNGkzQVRqaGpMWTc5YTdEVGIzWHNiR3F2WXFBMEhfWWJyUnpZVHNVUEpmOUJtZjRsTENNRlRnWWhVbmgya0ZNSVE3QnpJSXpGc3BfYmhHWkNIWTN0SzFyY2t4eUcxUGdpT1ZoYlVremV3eDA3S25vNXgtNkxQTlUyMENGOUY2R0NTMVVoZnd1TGZLOG1CYkp4Q2FVSE5HMFNSYWVoQ0x3OS1qVGl2bWNPV0x2SF91VlduZUVfOHlVcmN6ZWJqbHFTdEdvQ3B3SmhaZl9zSVhSdFVzZmhjaDNtTVl4LVNaTWJoRndMOHBKSFpneFBMeXh4MVhGZHg2SElfblVsSS1JWWRMVFBUcmN6cnVtTHRlcjZVdHkyaE4tN0dfTFMxTDZrX2xjX0ZsNWhEdUJ4T1AwTDJqVzFEeWNrdWRITFp1VmxB?oc=5",
-        "time_str": "2026-11-26 04:41",
-        "timestamp": 1795639281.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【別難過！沈伯洋選前之夜取消 蔡英文宣布明合體直播】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPSUt3MHlHMGtkeFFxaGIzY0x4WHJLZzJHVTluZFpvUXhzTng4SVFIWFUxQ3o5ZzVvTEtoRnFoMVNjRko2YlVoTS1FZnUxSjdKU0I1LWVHbWF4WEZ2ZmJ5bjVYa1prTFlLR1VZeC1QTkVrQkFrSHJoQ3BPNTdOS3RlejhxMjdfRzRvb2NnLVFhdmpaTHB4c2hlOU9Id3QwY3UxLVF0VEU4ZnlKN1ByVUJyRHVsZ0pOdlBoOXJ1cndvMm8tUWdkNkxfZUYycXA2cTFobjZXcFNKRWRtTV9UZldaQ3Vxa0ktX0J2a1FrbFpZXzRvNE84VTlodlRGQkUtTjhSdEhBcU9ySlJvQ0ljVDFubDhQeUVyX3FyQndibk5VUmdYZFUzVWZOTkRac05mVkMxMVc5bzhCMmVnelhsZllUUmVSc3ZCcDE4ZnU5b25vZWg2dEF0N01kRkp3bE03Rld5SmpBMUhEQmJ6bGNadV9JNk4xUjEzLXhnekl0c3VlaGxEdktYYnVKRVJvWUhRLV96aU0wSUdR?oc=5",
-        "time_str": "2026-11-26 05:23",
-        "timestamp": 1795641833.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "沈伯洋無奈「取消選前之夜」！萬人淚喊：放棄嬰兒的那位，才是真的母親 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wZHJTWWtMSEJpWDUzU2ZadUVVMTdwQXRFbFgtS0pnLUlkS2JnZk1hdDlVOHhZMXJwTXpsZlBVSllEbWdNRHdHNdIBTEFVX3lxTFA0eHBFa2ZIaGJJWS1QdENTNy1QcFV0UDQ1cEdEMkl6bzJqVEQtTWo5Z1JLUVRjTEc4NXA3Y2hGOU5VeXJlZGtub0ExWHM?oc=5",
-        "time_str": "2026-11-26 05:35",
-        "timestamp": 1795642500.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "太明顯了！沈伯洋無奈取消選前之夜 蔡康永「超兇」發聲網暴動 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KUjN0U3RXM0oxTzREVzFtR2YwOXp0XzdHZEFUSVc3X1RqM2xWb2RlYVlDMkZHY3pEOHNTVngtZ0pSWHUzLTBjcTR2ajJIVGdTVXJoYWhuRE5zZExhckYxaDBTZ1d1VFV2bkHSAW9BVV95cUxQT1ZHaGozNlJTUzlsOHlIOV9sc25UUXNfM2tPTXZudG1ROFd0X2ZYbTA4X3JsU3JJX1NxQzVlWnBFTlc3U3dNbHljdVJYbDJtQjdsODdoUHdkU19IMkI3YTBwUXpnSjNTektuWWs1ZE0?oc=5",
-        "time_str": "2026-11-26 06:01",
-        "timestamp": 1795644060.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "不要難過！沈伯洋選前之夜取消 小英宣布將合體直播：今天晚上見 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NVVRROWJzUndHVHg3RUNOTUFhdmxzWFRCM1I0MzNsbGFPd2FXWTRYNHl5c256b0NCd2JHcXp1dWxCajRnMWhqUVFfNVNaSlNoUE1nQUNReXpaNzVGei1HNw?oc=5",
-        "time_str": "2026-11-26 06:03",
-        "timestamp": 1795644209.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "沈伯洋選前之夜喊停！蔣萬安被灌爆 楊植斗搬吳思瑤4年前的話反嗆 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkbDM3UUNuRmZkLU9LSTJOYkxYMVJLeWJGMFJVUzlrOXc5TjZUNmVNZVFFbDBvWERFQzVjM09JSjdXM0NTQkZlT3NCdVhkaU84dm1mQjdxTHh6Q1R2Qmc1UEp0dnhLeW1HYmfSAW9BVV95cUxPQ1V5N1plaTRQSVlyZUtjZ3d4U2JwSkpPZF82Tzc5TWJhNVd1WFJ3QkJjS0ZGZERjVFhUSUV3UUx1eEM2ZEFzcVpQMUQzSnU2WkdyZ3p0TjJzUWt0N3JPbm5SdVJUbnpJSHcyNFdWUUk?oc=5",
-        "time_str": "2026-11-26 06:13",
-        "timestamp": 1795644788.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "沈伯洋停辦選前之夜 黃帝穎轟蔣萬安：技術性奧步 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zQzBmRHRQTHpVVGdNaDI0NEZSZ0daenFYWWstM0Y5UGd1OTRYN0JOUE42OWF2Vjc0OEprTldOODBCU0FFeS0wWmExNE44eUs2REdwWENjSnM1RWJ3TFhvUk1STEtBRkJuN1HSAW9BVV95cUxPWE5kalhHNGtHTExyZkktMDRxb3NrNzJXdXNlaExxRmlTYWhYRno5S0Yyc3JBQWpaVGZHX09ocjdROWZXT2E2RXV6N3NYczVOWkYtNnVCYmoyOUhTLVFZdTl1WG5VRS1USk4zdTJhTk0?oc=5",
-        "time_str": "2026-11-26 06:14",
-        "timestamp": 1795644864.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【沈伯洋取消選前之夜 楊植斗引吳思瑤4年前金句：搶輸那下次請早】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNRTVLWVlLbDZaSUdaRjVpTXc4XzRrY0lqb1dKLW9vSW95SV9mRmtJdjg0TVRiR2psVUxJODdGa2VQcFhMRHNHY19XTThhdVpSS1I4RnFKX29PS3ZMQ0h2dFB6ZG9oazhFQ0xLSTl5NTZ6bFhZeERENEVUMUFHZ01MR1FPb2RnbGFXSXp3cUdxNlBrbEpNQ2NCVGJqQUpSTmxQdVFLY2F6aDdYaTZfSkZtc1puQi1rRjVJbXdIeVRwVVFwYVEtcnN4eEd5c0Z6dUpHMDdycUxqWjBfNmZ2QU43YUs2d0VXUW94bklETzU5UFg3dFhWaElzeHFFX2VpSmluLU9NcVV6czBYVWlFQVZvQlgzQVd2cTNRQy1LZ1psWFZOdi1lVGNEWDM5WWhBMVdwR0ZWZUVkdE44MFlCbzJhbnRPOEZpYzgyVC1zc3dNcGZqTHB2SHBVLXhxTjhDUnBJcDRfSDh3LTQ0TXBfczJVb29yYW11LVBDVnAzcVRxWGpHeDlsV0hDNTZEOVpkNVZFWWJ1Yzd0dWZLVEFMbWF6clZhbDhTb1hQbDNWRHU0dkd6MS1pNndFQ2xYUy1FYnFDc3c2ZEdiSEtKcHJhVnlJMEE1Qmk?oc=5",
-        "time_str": "2026-11-26 06:18",
-        "timestamp": 1795645139.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "3處路權被借走！沈伯洋宣布取消選前之夜 台灣迷因怒批：噁心到不行 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tNTlSRV9GN2VPNUxhYXJKUXBkZTVfRTZRSTJLTElLcTBOX3BhMEw5RUtQM3lRSjdvakJQNTg2RVBBNFljWVQ0N9IBTEFVX3lxTFBCa0hxNGJsbDRjbFdPWmpGQjBJTmNNREp1R1lKOE8tTXRYS0xjUklab3pEUTRjdmV1eGF4NVVTXzBPT1JFbUlPRHpNQXA?oc=5",
-        "time_str": "2026-11-26 06:21",
-        "timestamp": 1795645260.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "沈伯洋取消選前之夜舞台拆了！他預言「壓垮蔣萬安」：點燃市民怒火 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HOGY0bzNmRzBaYURLYTllMnVnYmktSUF2WldaTEpCODB1V0dZbjg3MHp6WWZlRVlPaXVHS0dBelY0SXNqWFdLb9IBTEFVX3lxTFBJald5TjE1OGNKeV9WSlZtOElHOGlMZ0o5VG1vTFkzVHdlRmZhWjlRODZOWWVhZjZRVHpiVFlINjRycFZIbDBkS09pUVQ?oc=5",
-        "time_str": "2026-11-26 06:51",
-        "timestamp": 1795647060.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "沈伯洋選前之夜喊卡　楊智伃：裝可憐也要怪蔣萬安？ - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SUTV4RWQxWUs0NEMtNmFibUVOSDJRTWtRUnRsOWtuRjZmLTd0N2hGVWxKR0w3U1cwOEpuX1JZekE5VVlqalJSUkdma0VoOWRZWVhnOEdWR2ptT3gyY0HSAUtBVV95cUxOQ0dTR09xT0p6ampFTUN2NHNhak1nN3NiZFpSM0x5WkJGZjJZc21JRnJyVjJzb1FmRVp1b2JCOWZvbmRNVHJZZU01UFE?oc=5",
-        "time_str": "2026-11-26 06:55",
-        "timestamp": 1795647300.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "沈伯洋取消選前之夜！蔡康永深夜曬5句話引熱議 早上突然刪文了 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lUjlUQzRRNlRPajdVSDFRSGtkeGdKUlcyNFp2UUxxelc1bkVlWC1ReGtjNlA3M2JES2c4NEFVOHZabV9FYV9lYzdhcldsaGpLS21vUTItSk9tcnM?oc=5",
-        "time_str": "2026-11-26 07:03",
-        "timestamp": 1795647780.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "沈伯洋選前之夜喊卡　支持者趕赴舞台高舉洋流合照 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kU281TzdHcEJLdmxSYlpzOFk4LU9tMzB4aXRxSTBKQUIteWhneW1rcXhlRkw2X2FHM3hTLWRhX1lOeDZtNXYzMVRYdF9wWnNpWlZTVlNWc0J6NUxqQXfSAUtBVV95cUxQcmZYajk3YndmT1RVMmg2OUx5SnJNa05scWtjRV9wS2xfWmNBYkIyQVliWFNBeUVOREdMdkN1dDZ4bm4zeVRYcjFPbEE?oc=5",
-        "time_str": "2026-11-26 07:06",
-        "timestamp": 1795647960.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【震撼彈！】沈伯洋宣布取消選前之夜 「市民交通最重要」 影片來源：翻攝 FB／沈伯洋 - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNVzBKcUhQRm1ycTFoeG8yaWFjYmlaMGlNc0lrWk12NWRkem8xMUQwYzZKMDFOWWZWQmZtMHNkeVpISDQ3elZaOEE3WUJxMERsVnQ3elViTmxjdlFkM3NCUXlWdGliSTNHMU1qbXpkd0ZDbHM3U1d4Rld3NW8yY3BSS0RXZm44UWh3SzZnNHBTbWl1WkVkazFMM25iQVppb2JWZFVZcFAtcjU2V3BKNkxkRkNsbTUtM0dSMFNaU1Y4c0pLZEpHMFh0ODNLdndsU3BVQnlQaVNtUm1rUndzVTlod0FxSFB6WHJSOEJKb3h5UEtNc0ZIWWExLV9CNEJ0d3ZpdktNN3VZQ0lCbFM4bk5EWGpNenQzNWRpdld4bVNaUnh5WkVoYldyUU1fZHFPSFlzUmphQ3JkTjdDdEN6LVZQaW1NeUpRY2VwQzdESUdmT0E0a0l3T0dzZ1pSN2JjdHpDSFVpdENvRWZxeTBSZmhLclFwa3AtTG5NYnlRTmdueDQ1TkZQd09iT0ZQcVhtVHVwUV9DMV9PTHJKcWFJTmxYLWRZazB0ZC1JOFgyTDlsekltc0VrMnpacFkzcUU1VXZxRE9NUEVSYVFQOEI1SWljRzltcWtkcGs?oc=5",
-        "time_str": "2026-11-26 07:10",
-        "timestamp": 1795648208.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "沈伯洋宣布取消市民之夜 賴清德：睿智且勇敢的決定 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMXZ6bjJTVGVNZnJKdGY5QktSVTh2UmFRRU45RThSQTJSVy1MQWJMSDNXdi1SLUJ6OEhBR2Q5WTE3RkpVSm1GX1RncUZXNS0wTml6THZEb28?oc=5",
-        "time_str": "2026-11-26 07:13",
-        "timestamp": 1795648439.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【沈伯洋取消選前之夜 蔣萬安願出讓27日市府路給沈、開票夜改線上】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNSlJmaGhHOTBGQnpfQ0FTSkhXbjhZRVJxeEhONVZpT0drQ0tZdmE4MjJWd0xBWC1naXkycXRwMm5TY1ktRzV2cDJ0VkZjVlE5UHAxajdVamJRY0Yyb09ZbkpTelFwWkNfazlnaTdFNERKaDI1WjJ5Ty1yOTNxU2tNMHZWUnRRNmtVVmpzbHVLZHQ4SUs0aWtEMzdXT1hpcWlpc0dpOG52UTVCbEdyaFNoc0N3LWpwQzlWaXhtc2JXTS1Wa1Zpb0czSHh1R1ZRSXF3YXd4NFZhX3ZkM29jRXJiU084NE5TQUxxMGRNSU9PZXFlYnk2dXBKQVpMMmZDbndVT2lKWElvbHY3aFJKTWlrSGMxTVMxNEpnSUNtR1N6aFhSdHhadktqcE5pMUt6MVpyMDBZTEgwYWlVRk9sSTlwbmotS1lsUmZ4S1pLbHJ2TFEtOE9PRjBFRC1peXo4T3k4OTNtZjdwN3dORFhjYWlmVUMtRW5EOXZ4bThBSS1zXzJsOFk5YloyZ09LVldOdFp6ckY0d2doeG10bTVHck00NjRRQ2padmFjaVZod1ZBaTVaVXR1MWtnbkMyQ1phc1BmSTJuVGRxX2lFSzZObWtEZjMwQ2M?oc=5",
-        "time_str": "2026-11-26 07:20",
-        "timestamp": 1795648800.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【沈伯洋選前之夜封路4天！ 民眾開轟「還沒順起來就讓台北卡住了」】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOVFpRSlVEV2lpcDhuZHd4TWNlMmVhbnNCWWZaNXYyb2U3cE9uRWcwT2FsS3Vwc1FtM2tiazlFY2dBVmtCNFM3R3d1TFNLazg3QnhXd0hWamtwSEMtMnFPTGFQVnAtdDdPQVVZUGNrdWpyYmxnMi1YNDFSSlFyQVRZTGRYcXJRdm1sMFFkR3lQbGY2Z2Exam1sMzRFZUJ5akhobkNLaEE3eFRTSHhjQXcySm9RZ1lkQ2YwRkJvbzBsdDBSZ1MxaS0xbEdhSzkwc1pfenlqdUhUNGUzdF80ODUwWURYVi1vWVRIMlBVeXlsRFFoYU9aeEczOTM3OTVZbG4zYVA3V01lWEx5RTZ1Z1huVmJ4VXBoblExS2pneG55Vy0tNncwbGc3WXhhRFk0b3dyRUxSY2ZmVm1JOWhlOGtGNE5UR1RsQ1p4MjNsM3VGUTJEcnhSbWI3cHdXcjhNdkgzazBnbHE3X3QtUy12TEo1bFNiY0Jubi1INmpYVVdNS21uS2U4bWx5allpdHlmSUl3WTlwekFINGpQXzctdWp3amM5NVNEMjNyRFFibHFtUTlIVnQ0aWFEVkxOMUVYWXVNWC1Hbi1BTVg?oc=5",
-        "time_str": "2026-11-26 07:42",
-        "timestamp": 1795650176.0
       }
     ]
   }
