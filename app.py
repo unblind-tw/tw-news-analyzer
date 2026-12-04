@@ -32,7 +32,7 @@ UPDATE_NOTES = """
 2. **🧩 盲點加註媒體出處 ＋「缺失拼圖」卡片**：所有同溫層盲點皆標註實際報導出處，並獨立呈現藍綠雙方都未講明的事實基準線。
 3. **🛡️ 可查證度四維度公開拆解**：將原本單一評分拆解為「具名來源、跨陣營共識、具體數據與文本、單一來源風險控管」四項各 25 分，評分依據公開可檢驗。
 4. **🔴 標題情緒煽動詞透明高亮**：修正舊版單字誤判，並於第 4 分頁原始報導清單直接紅底高亮計分用詞，提供一鍵篩選檢驗。
-5. **💬 LINE 隨手解盲機器人上線**：貼新聞網址或關鍵字 5 秒拆解盲點，支援免費拉進親友群組（平常靜默，點名才回應）。
+5. **💬 LINE 隨手解盲機器人上線**：貼新聞網址或關鍵字，列出藍綠白各自的盲點，支援免費拉進親友群組（平常靜默，點名才回應）。
 """
 
 if SHOW_UPDATE_POPUP and hasattr(st, "dialog"):
@@ -164,7 +164,7 @@ footer { visibility: hidden !important; }
     line-height: 1.4;
 }
 
-/* 3秒看懂爭點摘要框 */
+/* 爭點摘要框 */
 .summary-box {
     background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
     border-left: 6px solid #2563eb;
@@ -781,7 +781,7 @@ st.markdown(f"""
 <div class="line-promo-banner">
     <div>
         <div class="line-promo-title">💬 新功能上線｜《政治解盲》LINE 隨手查核機器人（免費免註冊）</div>
-        <div class="line-promo-desc">看到疑似帶風向的新聞？直接轉傳網址或輸入關鍵字，5 秒拆解藍綠白盲點；還可免費拉進親友群組（平常靜默不吵人）。</div>
+        <div class="line-promo-desc">看到疑似帶風向的新聞？直接轉傳網址或輸入關鍵字，列出藍綠白各自漏掉什麼；還可免費拉進親友群組（平常靜默不吵人）。</div>
     </div>
     <a href="{LINE_ADD_URL}" target="_blank" class="line-promo-btn">＋ 加入 LINE 免費解盲</a>
 </div>
@@ -835,7 +835,7 @@ else:
                     💬 LINE 隨手解盲機器人
                 </div>
                 <div style="font-size:0.83rem; color:#e2e8f0; line-height:1.5; margin-bottom:10px;">
-                    轉傳新聞網址或輸入關鍵字，5 秒攤開藍綠白盲點！支援拉進親友群組（點名才回話）。
+                    轉傳新聞網址或輸入關鍵字，攤開藍綠白各自的盲點！支援拉進親友群組（點名才回話）。
                 </div>
                 <a href="{LINE_ADD_URL}" target="_blank" style="display:block; text-align:center; background-color:#06c755; color:#ffffff; font-weight:800; padding:9px 12px; border-radius:6px; text-decoration:none; font-size:0.88rem;">
                     ＋ 加入 LINE 官方帳號
@@ -950,7 +950,7 @@ else:
         if parsed["summary"]:
             st.markdown(f"""
             <div class="summary-box">
-                <strong>⚖️ 【3秒看懂爭點】去情緒化多方事實摘要：</strong><br>
+                <strong>⚖️ 【一眼看懂爭點】去情緒化多方事實摘要：</strong><br>
                 {html.escape(parsed["summary"])}
             </div>
             """, unsafe_allow_html=True)
