@@ -1,0 +1,63 @@
+name: Analysis Diagnose
+
+# 手動診斷用，三種模式都「不寫入 news_history.json、不發 Threads」：
+#   fetch        只跑新聞抓取：看拿得到幾篇原始網址、內文抓取成功幾篇與失敗原因（不呼叫 AI，不花錢）
+#   consistency  對已存的某一期跑一致性檢查（呼叫 1 次 Gemini）
+#   full         完整試跑一期：抓取＋AI 分析＋檢查，結果只顯示在 Summary（呼叫 2～5 次 Gemini）
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "fetch＝抓取診斷（免費）；consistency＝一致性檢查；full＝完整試跑但不寫入"
+        type: choice
+        options:
+          - fetch
+          - consistency
+          - full
+        default: fetch
+      topic:
+        description: "fetch 用：議題關鍵字（留空＝最新一期的議題）"
+        type: string
+        default: ""
+      entry_id:
+        description: "consistency 用：期別 id，例如 20261203_1145"
+        type: string
+        default: "20261203_1145"
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: 抓取診斷（不呼叫 AI）
+        if: inputs.mode == 'fetch'
+        env:
+          DIAG_TOPIC: ${{ inputs.topic }}
+        run: python fetch_and_analyze.py --diagnose "$DIAG_TOPIC"
+
+      - name: 一致性檢查（指定期別）
+        if: inputs.mode == 'consistency'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DIAG_ENTRY: ${{ inputs.entry_id }}
+        run: python fetch_and_analyze.py --check-entry "$DIAG_ENTRY"
+
+      - name: 完整試跑（不寫入）
+        if: inputs.mode == 'full'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_and_analyze.py --dry-run
