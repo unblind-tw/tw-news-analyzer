@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 20261204v3
+政治解盲英文版（Unblind Taiwan）產出步驟 20261204v4
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -26,6 +26,7 @@ import re
 import sys
 import json
 import time
+import difflib
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -83,6 +84,10 @@ EVALUATIVE_RE = re.compile(r"\b(objective(?:ly)?|factual(?:ly)?|unbiased|balance
 ROMANIZED_RE = re.compile(r"\b[A-Z][a-z]+(?:-[a-z]+){2,}\b")
 ENGLISH_HYPHEN_OK = {"Up-to-date", "Face-to-face", "Day-to-day", "State-of-the-art", "One-on-one", "Hand-to-hand", "Year-on-year"}
 FRAMING_LEAD_RE = re.compile(r"^(?:the |these |such )?outlets\s+", re.I)
+# 程式直接刪掉的評價副詞與片語（形容詞如 factual、balanced 仍退回重寫，因為刪掉後句子可能不通）
+EVAL_ADVERB_RE = re.compile(r"\s*\b(?:objectively|factually|neutrally|impartially|accurately|straightforwardly)\b", re.I)
+EVAL_PHRASE_RE = re.compile(r",?\s*without (?:any |added )?(?:commentary|spin|bias)\b", re.I)
+MAX_ATTEMPTS = 3
 MISSED_LEAD_RE = re.compile(r"^(?:readers|those|audiences|people)\b[^:]{0,80}?\b(?:have\s+)?missed\s*(?::\s*)?", re.I)
 
 TEXT_FIELDS = ["headline", "what_all_sides_report", "missed_if_blue_only", "missed_if_green_only",
@@ -396,6 +401,68 @@ def call_gemini(prompt):
     raise last
 
 
+def entry_people(entry, glossary):
+    """這一期中文報告或標題裡出現的人（對照表上的英文名稱）。"""
+    text = (entry.get("report") or "") + "\n" + "\n".join(a.get("title", "") for a in entry.get("sources", []))
+    return [p["en"] for p in glossary.get("people", []) if p.get("en") and p["zh"] in text]
+
+
+def _walk_strings(data, fn):
+    """對輸出裡所有英文字串套用 fn（names_not_in_glossary 的中文欄位除外）。"""
+    for k in TEXT_FIELDS:
+        if isinstance(data.get(k), str):
+            data[k] = fn(data[k])
+    for f in data.get("framing") or []:
+        if isinstance(f, dict) and isinstance(f.get("summary"), str):
+            f["summary"] = fn(f["summary"])
+    if isinstance(data.get("context_notes"), list):
+        data["context_notes"] = [fn(n) if isinstance(n, str) else n for n in data["context_notes"]]
+
+
+def autofix(data, present_people, people, listed=None):
+    """
+    程式能確定的小錯直接修，不必整份重寫。回傳修了什麼（寫進紀錄）。
+    - 人名拼錯：只修「這一期出現的人」，而且姓相同、名字第一個音節相同、整體相似度 ≥ 0.6、只有一個候選
+      （12/4 試產：Chiang Wan-asia、Chiang Wan-ahn → Chiang Wan-an）
+    - framing 的評價副詞與「without commentary」片語：直接刪掉
+    """
+    fixes = []
+    if not isinstance(data, dict):
+        return fixes
+    listed = listed if listed is not None else {
+        str(n.get("en", "")).strip() for n in data.get("names_not_in_glossary", []) if isinstance(n, dict)}
+    blob = json.dumps({k: data.get(k) for k in TEXT_FIELDS + ["framing", "context_notes"]}, ensure_ascii=False)
+    replace = {}
+    for sur, given in set(NAME_RE.findall(blob)):
+        name = f"{sur} {given}"
+        if sur not in SURNAMES or name in people or name in listed:
+            continue
+        first = given.split("-")[0]
+        cands = [p for p in present_people
+                 if p.split(" ")[0] == sur and len(p.split(" ")) == 2 and p.split(" ")[1].split("-")[0] == first
+                 and difflib.SequenceMatcher(None, p, name).ratio() >= 0.6]
+        if len(cands) == 1:
+            replace[name] = cands[0]
+    if replace:
+        def fix_names(t):
+            for wrong, right in replace.items():
+                t = re.sub(r"\b" + re.escape(wrong) + r"\b", right, t)
+            return t
+        _walk_strings(data, fix_names)
+        fixes += [f"人名 {w} → {r}" for w, r in sorted(replace.items())]
+    removed = []
+    for f in data.get("framing") or []:
+        if isinstance(f, dict) and isinstance(f.get("summary"), str):
+            new = EVAL_PHRASE_RE.sub("", EVAL_ADVERB_RE.sub("", f["summary"]))
+            new = re.sub(r"\s{2,}", " ", new).replace(" ,", ",").replace(" .", ".").strip()
+            if new != f["summary"]:
+                removed.append(f.get("camp", ""))
+                f["summary"] = new
+    if removed:
+        fixes.append("刪掉 framing 的評價副詞（" + "、".join(removed) + "）")
+    return fixes
+
+
 def parse_json_loose(text):
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip())
     try:
@@ -529,15 +596,21 @@ def generate(entry, glossary, outlets):
     numbers = number_table(entry)
     people = allowed_people(glossary)
     outlet_names = allowed_outlets(entry, outlets)
-    log = {"calls": 0, "tokens_in": 0, "tokens_out": 0, "problems": []}
+    present = entry_people(entry, glossary)
+    log = {"calls": 0, "tokens_in": 0, "tokens_out": 0, "problems": [], "autofix": []}
     feedback = ""
-    for _ in range(2):
+    all_problems = []
+    for _ in range(MAX_ATTEMPTS):
         log["calls"] += 1
         raw, usage = call_gemini(prompt + feedback)
         log["tokens_in"] += int(usage.get("promptTokenCount") or 0)
         log["tokens_out"] += int(usage.get("candidatesTokenCount") or 0) + int(usage.get("thoughtsTokenCount") or 0)
         try:
             data = parse_json_loose(raw)
+            fixes = autofix(data, present, people)
+            if fixes:
+                log["autofix"] += fixes
+                print("🔧 自動修正：" + "；".join(fixes))
             problems = validate(data, numbers, people)
         except Exception as e:
             data, problems = None, [f"JSON 解析失敗：{e}"]
@@ -564,8 +637,10 @@ def generate(entry, glossary, outlets):
             return item, log
         log["problems"].append(problems)
         print("⚠️ 英文版檢查未通過：" + "；".join(problems))
-        feedback = ("\n\nYOUR PREVIOUS ANSWER WAS REJECTED. Fix these problems and output the complete JSON again:\n- "
-                    + "\n- ".join(problems))
+        # 累積所有退回原因，避免改了一個又冒出之前的問題（12/4 主流程實測：第 2 次修好人名卻用了 objectively）
+        all_problems += [p for p in problems if p not in all_problems]
+        feedback = ("\n\nYOUR PREVIOUS ANSWERS WERE REJECTED. Output the complete JSON again and avoid ALL of these problems:\n- "
+                    + "\n- ".join(all_problems))
     return None, log
 
 
@@ -669,8 +744,10 @@ def run(argv):
 
     item, log = generate(entry, glossary, outlets)
     cost_note = f"Gemini 呼叫 {log['calls']} 次；輸入 {log['tokens_in']:,} tokens、輸出（含思考）{log['tokens_out']:,} tokens"
+    if log.get("autofix"):
+        cost_note += "；程式自動修正：" + "、".join(log["autofix"])
     if item is None:
-        write_summary([f"### ⚠️ 英文版：{entry['id']} 兩次都沒通過檢查，這期不產生",
+        write_summary([f"### ⚠️ 英文版：{entry['id']} {log['calls']} 次都沒通過檢查，這期不產生",
                        f"- {cost_note}",
                        *[f"- 第 {i + 1} 次：{'；'.join(p)}" for i, p in enumerate(log["problems"])]])
         return 0
@@ -689,7 +766,8 @@ def run(argv):
     names = "、".join(f"{n['zh']}＝{n['en']}" for n in item["names_to_check"]) or "無"
     write_summary([
         f"### 🇬🇧 英文版：{entry['id']} {entry.get('topic', '')}｜{status}",
-        f"- {cost_note}" + (f"；第 1 次被退回：{'；'.join(log['problems'][0])}" if log["problems"] else ""),
+        f"- {cost_note}",
+        *[f"- 第 {i + 1} 次被退回：{'；'.join(p)}" for i, p in enumerate(log["problems"])],
         f"- 對照表沒有、要人工核對的人名：{names}",
         "",
         "<details><summary>英文版預覽</summary>",
