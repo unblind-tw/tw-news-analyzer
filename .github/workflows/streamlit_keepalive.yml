@@ -1,0 +1,86 @@
+name: Keep Streamlit Awake
+
+# Streamlit Community Cloud 的 App 12 小時沒人造訪就會休眠，訪客要按按鈕等它醒來。
+# 本站流量小，很容易遇到；這裡每 4 小時用無頭瀏覽器開一次完整儀表板，
+# 如果已經休眠就按「喚醒」按鈕。只讀取，不改任何資料。（20261204）
+on:
+  schedule:
+    - cron: '23 */4 * * *'   # UTC 每 4 小時的 23 分（台灣 00:23、04:23、08:23、12:23、16:23、20:23）
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: streamlit-keepalive
+  cancel-in-progress: false
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: 安裝無頭瀏覽器
+        run: |
+          pip install -q playwright
+          command -v google-chrome || python -m playwright install --with-deps chromium
+
+      - name: 開啟儀表板（休眠就喚醒）
+        run: |
+          python - <<'PY'
+          import os, shutil, sys, time
+          from playwright.sync_api import sync_playwright
+
+          URL = "https://unblind.streamlit.app/"
+          MARK = "本時段最大政治議題"   # 儀表板主畫面一定會出現的字
+          WAKE_TEXTS = ["Yes, get this app back up", "get this app back up"]
+
+          def find_mark(page):
+              for fr in page.frames:
+                  try:
+                      if fr.locator(f"text={MARK}").count() > 0:
+                          return True
+                  except Exception:
+                      pass
+              return False
+
+          def click_wake(page):
+              for fr in page.frames:
+                  for t in WAKE_TEXTS:
+                      try:
+                          btn = fr.get_by_text(t, exact=False)
+                          if btn.count() > 0:
+                              btn.first.click()
+                              return True
+                      except Exception:
+                          pass
+              return False
+
+          start = time.time()
+          woke = False
+          ok = False
+          with sync_playwright() as p:
+              kw = {"channel": "chrome"} if shutil.which("google-chrome") else {}
+              browser = p.chromium.launch(**kw)
+              page = browser.new_page()
+              page.goto(URL, wait_until="domcontentloaded", timeout=60000)
+              while time.time() - start < 300:
+                  if find_mark(page):
+                      ok = True
+                      break
+                  if not woke and click_wake(page):
+                      woke = True
+                      print("App 在休眠，已按喚醒")
+                  time.sleep(3)
+              browser.close()
+
+          secs = round(time.time() - start)
+          if ok:
+              msg = f"✅ 儀表板正常（{'剛喚醒，' if woke else ''}{secs} 秒內出現主畫面）"
+          else:
+              msg = f"❌ {secs} 秒內沒看到儀表板主畫面{'（有按喚醒）' if woke else ''}"
+          print(msg)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(msg + "\n")
+          sys.exit(0 if ok else 1)
+          PY
