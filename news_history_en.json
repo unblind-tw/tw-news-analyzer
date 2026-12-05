@@ -1,5 +1,145 @@
 [
  {
+  "id": "20261206_0745",
+  "date_str": "2026-12-06 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "奶昔大哥 入黨",
+  "headline": "Kuomintang party membership campaign using Grimace image draws copyright questions",
+  "what_all_sides_report": "The Kuomintang launched a membership recruitment campaign. Former Kuomintang spokesperson Lin Chia-hing posted promotional material on Threads using an image of the McDonald's character Grimace wearing a hard hat, which prompted online questioning over potential copyright issues.",
+  "missed_if_blue_only": "The online criticism and copyright controversy surrounding the use of the Grimace image in the party's recruitment promotion.",
+  "missed_if_green_only": "The details of public support and interactions during Lee Shu-chuan's street-sweeping tour.",
+  "nobody_explained": "Whether McDonald's official representatives would take formal legal action or issue a statement regarding the use of the image.",
+  "source_trail": "The story originated from a promotional post published on Threads by former Kuomintang spokesperson Lin Chia-hing, which was captured and posted by political figure Chou Hsuan before being picked up by media outlets on 5 December.",
+  "reliability_verdict": "The use of the Grimace image in the Kuomintang's promotional material is a confirmed fact, but whether it constitutes legal copyright infringement and the official stance of McDonald's remain unverified.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS"
+    ],
+    "summary": "Emphasised high public support for Lee Shu-chuan during a street-sweeping tour, highlighting supporters carrying Grimace-themed bags to get autographs."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "Liberty Times",
+     "Mirror Media",
+     "SETN"
+    ],
+    "summary": "Emphasised that the Kuomintang's recruitment promotional material used the Grimace image without authorization, sparking online mockery and criticism over a lack of copyright awareness."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Nextapple News"
+    ],
+    "summary": "Reported on the Kuomintang's use of Grimace for recruitment promotion and highlighted public questions regarding whether McDonald's had granted permission."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "林家興",
+    "en": "Lin Chia-hing"
+   },
+   {
+    "zh": "周軒",
+    "en": "Chou Hsuan"
+   }
+  ],
+  "reliability": {
+   "score": 70,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 10,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 30,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 1,
+    "green": 25,
+    "white": 0,
+    "neutral": 2,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "李四川謝票應援超狂！有人亮4張Ace 奶昔大哥包出動搶簽名",
+    "url": "https://news.tvbs.com.tw/politics/4059709",
+    "time": "2026-12-02 16:43"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "藍委稱遇洋流用「下流」致勝 網炸鍋狂酸",
+    "url": "https://www.mirrormedia.mg/external/setn_1950228",
+    "time": "2026-12-06 07:28"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "國民黨拿「奶昔大哥」推廣入黨！周軒怒轟：麥當勞的法務在路上了",
+    "url": "https://news.ltn.com.tw/topic/%E5%A5%B6%E6%98%94%E5%A4%A7%E5%93%A5",
+    "time": "2026-12-05 23:50"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "北市選舉「有效票袋」被扔新北街頭 選委會回應了",
+    "url": "https://news.nextapple.com/politics/20261205/A7455EDCF96EB21DDC75CB15BC02BF13",
+    "time": "2026-12-05 21:19"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "國民黨用「奶昔大哥」宣傳入黨 網：麥當勞同意嗎？",
+    "url": "https://news.nextapple.com/politics/20261205/1069B6EC80F6EFB4DE8BB29DCE3AE3EE",
+    "time": "2026-12-05 20:58"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-06 07:45"
+ },
+ {
   "id": "20261205_1845",
   "date_str": "2026-12-05 18:45",
   "period": "晚報",
