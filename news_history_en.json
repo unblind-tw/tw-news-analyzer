@@ -1,5 +1,152 @@
 [
  {
+  "id": "20261205_1845",
+  "date_str": "2026-12-05 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "盧秀燕 鄭麗文",
+  "headline": "KMT Faces Internal Strife and 2028 Leadership Speculation After Local Election Losses",
+  "what_all_sides_report": "Following the Kuomintang's loss of 6 governing counties and cities in the local elections held on 28 November 2026, party chair Cheng Li-wun bowed and apologized, calling for unity for the 2028 elections. Meanwhile, Taichung Mayor Lu Shiow-yen stated she felt responsible and urged major reforms, while she and Cheng attended a veteran alumni event in Taichung at different times without appearing on stage together. A self-selected poll by Formosa Poll showed nearly 60% of blue-leaning respondents supported Cheng remaining in office, while 36.8% of respondents felt Lu should bear the primary responsibility for the Taichung defeat.",
+  "missed_if_blue_only": "The poll results indicating that 36.8% of respondents believe Lu Shiow-yen should bear the main responsibility for the Taichung defeat, as well as detailed accounts of internal criticism and pressure regarding party leadership.",
+  "missed_if_green_only": "The stable support from blue-leaning survey respondents, with nearly 60% supporting Cheng Li-wun's retention for review, along with deeper context regarding grassroots party dynamics.",
+  "nobody_explained": "Neither side detailed the actual baseline political leanings of the individual legislative by-election districts, nor did they clarify the specific threshold and legal procedures under current party rules for convening an extraordinary congress or triggering an early leadership election if the party underperforms.",
+  "source_trail": "The story began on 2 December 2026 when PTS News reported on Cheng Li-wun's apology at the KMT Central Standing Committee meeting, followed by interviews and coverage from UDN and TVBS on 4 December regarding Lu Shiow-yen's preparations and public events.",
+  "reliability_verdict": "Cheng Li-wun's apology, Lu Shiow-yen's calls for reform, their separate appearances at the alumni event, and the poll statistics are confirmed facts. Speculation regarding Lu Shiow-yen's definitive 2028 presidential candidacy and internal leadership challenges remains political positioning and commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "China Times",
+     "CTi News"
+    ],
+    "summary": "Emphasised Lu Shiow-yen's preparations for 2028, her criticism of attempts to promote Taiwan independence, and political commentary regarding party leadership and upcoming by-elections."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "SETN",
+     "Liberty Times",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised internal party conflicts, factional divisions, and online exchanges involving Cheng Li-wun and legislator Hsu Chiao-hsin, framing the party as facing leadership struggles."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "PTS News",
+     "ETtoday",
+     "NOWnews",
+     "CTS",
+     "MNews"
+    ],
+    "summary": "Reported on Cheng Li-wun's apology, the separate arrivals of Cheng and Lu Shiow-yen at the veterans' event, and cited survey data showing divided public opinion on responsibility and retention."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "An online poll answered by self-selected readers, which is not a representative survey."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 78,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 18,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 5,
+    "white": 0,
+    "neutral": 8,
+    "unclassified": 5
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "與鄭麗文王不見王！轟有人想借殼上市 盧秀燕喊反台獨是一生職志",
+    "url": "https://www.chinatimes.com/realtimenews/20261205002117-260407",
+    "time": "2026-12-05 15:10"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "藍委要鄭麗文徵召「五虎將」戰補選 盧秀燕笑了：我當過六屆立委",
+    "url": "https://news.tvbs.com.tw/politics/4060770",
+    "time": "2026-12-04 17:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文海巡回「您真內行」 徐巧芯嗆3字",
+    "url": "https://www.mirrormedia.mg/external/setn_1949919",
+    "time": "2026-12-05 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "造反了？鄭麗文稱讚網友貼文「內行」 徐巧芯直接留言開嗆",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DVmQ4SWFoOWhiUS0yVzl2ZkhGN3dCVkJJVFpNalBNUEFKZk9MY213cWZuUmUwMEFTYkJPZFpubkx2ZDFJQi1rN0tKUTlVLW1pX09DejhTWTVtdXNobkxnM3JTcE83d3pPWEHSAW9BVV95cUxOdWotWVFuV0ZwN3JiTXhQX1dzTWZHSHI5YUZ3YmFoWl9sb0pMTHg5Q2NYbmtNc0F4NkhFZldiZFVvWFlKMUhOeTA0UjlKTWF2anY2eHFJS05ORzJfZkFLWmxSbmhoT3ltcE5FZ1RBTUU?oc=5",
+    "time": "2026-12-05 17:20"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "一提前一遲到！ 盧秀燕.鄭麗文同場活動不同框- 政治",
+    "url": "https://news.cts.com.tw/cts/politics/202612/202612053108853.html",
+    "time": "2026-12-05 18:05"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "現身台中巧妙避開盧秀燕！鄭麗文淡定回應逼宮：榮辱得失不放心上",
+    "url": "https://www.nownews.com/news/6898439",
+    "time": "2026-12-05 15:25"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-05 18:45"
+ },
+ {
   "id": "20261205_1145",
   "date_str": "2026-12-05 11:45",
   "period": "午報",

@@ -1,5 +1,276 @@
 [
   {
+    "id": "20261205_1845",
+    "date_str": "2026-12-05 18:45",
+    "period": "晚報",
+    "topic": "盧秀燕 鄭麗文",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "google": 30,
+      "bing": [
+        8,
+        10
+      ],
+      "bing_new": 9,
+      "fetchable": 12,
+      "tried": 10,
+      "page": 7,
+      "summary_only": 0,
+      "fail": {
+        "http_403": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：盧秀燕 鄭麗文\n**【多方對照事實摘要】**：九合一大選國民黨丟失6個執政縣市，黨主席鄭麗文鞠躬道歉並展開全台檢討，但黨內隨即爆發逼宮風浪與立委補選布局角力。台中市長盧秀燕坦言自責並喊話政黨必須大刀闊斧改革、走正確路線，更在陸軍專科班校友會上砲轟黨內有人想「借殼上市」搞台獨立場。同時《美麗島電子報》民調顯示近6成藍軍挺鄭麗文留任，但亦有36.8%民眾認為盧秀燕應為台中敗選負最大責任。\n**【議題主導陣營】**：🟦 藍營內部路線派與主席陣營｜藍營選後因六都版圖縮減陷入黨內檢討與立委補選路線之爭。\n**【當事人表態對照】**：\n- 🟦 鄭麗文：為選舉失利鞠躬道歉，強調個人榮辱得失不放心上，高呼2028只能贏不能輸。\n- 🟦 盧秀燕：坦言個人非常自責，強調國民黨必須改革走正確路線，痛批有人借殼上市搞台獨。\n- 🟦 陳學聖：直言盧秀燕選2028不會改變且已設辦公室，若鄭麗文兩岸路線輸掉補選則應知進退。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、TVBS、中時新聞網、中天新聞網、世界新聞網|聚焦盧秀燕備戰2028及砲轟台獨，如陳學聖稱「盧秀燕選2028不會改變，台北台中設辦公室」與盧秀燕喊「反台獨是一生職志」。（見聯合新聞網、中時新聞網報導）|藍營雖敗但盧秀燕具備本土與兩岸防線主導權，並將敗選矛頭指向路線偏差。|\n|泛綠傾向|鏡週刊、三立新聞、自由時報、鏡報|聚焦藍營內鬥與鄭麗文網路上回應「您真內行」遭徐巧芯開嗆，突顯黨內逼宮與路線分裂。（見鏡週刊、自由時報報導）|國民黨內部矛盾深化，且鄭麗文的親中路線無法獲得多數認同，藍營2028布局陷入混亂。|\n|公媒／通訊社與商業綜合|公視新聞網、ETtoday、NOWnews、華視新聞、鏡新聞|客觀報導鄭麗文鞠躬道歉、盧秀燕未同台的「王不見王」現象，並引述美麗島民調數據。（見公視新聞網、ETtoday新聞雲報導）|選後版圖縮減引發藍營焦慮，民眾與藍營支持者對鄭麗文留任與盧秀燕責任看法分歧。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對盧秀燕與鄭麗文出席軍系活動未同台一事，泛藍媒體（如中時新聞網）強調盧秀燕致詞重砲轟擊「有人想借殼上市搞台獨」，形塑其捍衛中華民國的正當性；泛綠與公媒陣營（如自由時報、華視新聞）則聚焦兩人「一提前、一遲到」的「后不見后」錯開時間與黨內心結。（見中時新聞網、自由時報、華視新聞網報導）\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，例如聯合新聞網報導陳學聖專訪之標題與內文皆明確指出盧秀燕已設置辦公室並將參選2028；ETtoday引述美麗島民調之標題與內文也直接對應具體百分比數字。（見聯合新聞網、ETtoday新聞雲報導）\n- **🧭 風向總評**：本時段議題主導權由泛藍內部的「盧陣營與反鄭勢力」占據發動端，透過密集釋放2028備戰訊息與路線檢討，迫使黨中央面對逼宮危機與立委補選考驗。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：部分泛藍報導過度聚焦於盧秀燕的參選鋪陳與反台獨論述，漏掉了《美麗島電子報》民調中高達36.8%民眾認為盧秀燕應為台中敗選負最大責任的警訊（見ETtoday新聞雲報導）。第二句同時淡化了台北市與整體民意對黨主席鄭麗文去留的負面聲浪與逼宮細節（見公視新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體側重於藍營內鬥、鄭麗文遭網友酸言及立委徐巧芯開嗆的戲劇化場面，漏掉了藍營基層與支持者在民調中仍有近6成支持鄭麗文留任檢討的穩定盤勢（見ETtoday新聞雲報導）。第二句亦未深入檢討綠營在該波立委補選中面對的實際選戰壓力與布局動態（見公視新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月2日由公視新聞網率先報導鄭麗文在中常會鞠躬道歉與盧秀燕呼籲改革；隨後12月4日由聯合新聞網與TVBS擴大報導陳學聖專訪揭露盧秀燕設立辦公室與立委補選提名爭議；12月5日引爆美麗島民調數據與陸軍專科班校友會活動中盧鄭兩人「王不見王」的現場衝突達到高峰。（見公視新聞網、聯合新聞網、TVBS新聞網、ETtoday新聞雲報導）\n- **🔗 真正消息源頭判定**：此波新聞源頭主要來自國民黨中常會公開檢討、政論節目專訪（如陳學聖接受「千秋萬事」專訪）、《美麗島電子報》公開民調數據，以及盧秀燕與鄭麗文兩人公開出席軍系校友會之公開致詞與行程。（見公視新聞網、聯合新聞網、ETtoday新聞雲、中時新聞網報導）\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯黨主席去留與2028總統布局時，皆未詳細說明8席立委補選在各選區的實際政黨基本盤對比，亦未釐清若國民黨無法在補選中拿下足夠席次，現行黨章對於黨主席提前改選或召開臨時全代會的具體門檻與法律程序為何。（見公視新聞網、聯合新聞網報導）\n- **🛡️ 消息可靠度評分**：78分\n  - **具名來源（20/25分）**：核心說法多來自盧秀燕、鄭麗文、陳學聖等具名政治人物之公開發言與專訪。\n  - **具體數據與文本（20/25分）**：報導包含《美麗島電子報》具體民調百分比與校友會現場引述，但部分人事布局（如辦公室細節）依賴單一政論來賓說法。\n  - **跨陣營共識（18/25分）**：敗選檢討與兩人未同台活動為跨陣營共同確認事實，但對責任歸屬與解讀方向存在強烈陣營分歧。\n  - **單一來源風險控管（20/25分）**：綜合多家傳統媒體與民調機構交叉印證，未過度依賴匿名放話。\n  - **查證結論**：鄭麗文道歉、盧秀燕呼籲改革、校友會未同台及民調數據屬「已確認事實」；至於盧秀燕是否確定參選2028及黨內逼宮能否成功，目前仍屬於「政黨推論與政治角力放話」。",
+    "sources": [
+      {
+        "source": "公視新聞網 PNN",
+        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+        "title": "鄭麗文為選戰鞠躬道歉 盧秀燕籲國民黨大力改革 - 公視新聞網 PNN",
+        "link": "https://news.pts.org.tw/article/838363",
+        "time_str": "2026-12-02 20:37",
+        "timestamp": 1796215020.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "國民黨2028最佳組合！詹惟中：盧秀燕+鄭麗文「絕代雙驕」3重加分 - 中天新聞網",
+        "link": "https://ctinews.com/news/items/yDa2JzqNaK",
+        "time_str": "2026-12-03 20:30",
+        "timestamp": 1796301000.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "直言「盧秀燕選2028不會改變」 陳學聖嗆鄭麗文：補選輸就知進退 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9920535",
+        "time_str": "2026-12-04 15:58",
+        "timestamp": 1796371080.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "曝盧秀燕台北台中設辦公室備戰2028 陳學聖嗆鄭麗文：補選輸就知進退 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9920535",
+        "time_str": "2026-12-04 15:58",
+        "timestamp": 1796371080.0
+      },
+      {
+        "source": "TVBS新聞網",
+        "bias_tag": "泛藍／商業綜合傾向",
+        "title": "藍委要鄭麗文徵召「五虎將」戰補選 盧秀燕笑了：我當過六屆立委 - TVBS新聞網",
+        "link": "https://news.tvbs.com.tw/politics/4060770",
+        "time_str": "2026-12-04 17:50",
+        "timestamp": 1796377800.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "鄭麗文海巡回「您真內行」 徐巧芯嗆3字 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1949919",
+        "time_str": "2026-12-05 00:00",
+        "timestamp": 1796400000.0
+      },
+      {
+        "source": "more-news",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台中軍系活動 盧秀燕、鄭麗文后不見后 - more-news",
+        "link": "https://more-news.tw/785773/",
+        "time_str": "2026-12-05 09:00",
+        "timestamp": 1796432400.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／陳學聖說盧秀燕會選2028 盧秀燕：以後會向大家報告 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qdXNaMVYyaWIwUWlfVzZIellOaF82RUNVdV9DT1RpZ1RUOFhVYW5tb0pqdkhjSldUR3pFdWdBU1RoR2I3NnQ0OTdwWmlJUmxfTVFQb1ZR0gFWQVVfeXFMT2p1c1oxVjJpYjBRaV9XNkh6WU5oXzZFQ1V1X0NPVGlnVFQ4WFVhbm1vSmp2SGNKV1RHekV1Z0FTVGhHYjc2dDQ5N3BaaUlSbF9NUVBvVlE?oc=5",
+        "time_str": "2026-12-05 11:33",
+        "timestamp": 1796441629.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "立委補選「五虎將」呼聲起！蔣萬安：黨有自己提名機制 - LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUHpKa0xyVFNHUXJUdjZ0R2R3UFBoc0ZiSUF2TmNQaWp5UkNzTzVDMkFmX2dIZ1E3SHNJUFZNOGtTQi1sUWpVeGU4c04zdWJVUExwZFIySlFQZzZ1YzVKQVBBX1hySUFLa0IwbzdXZ1dzcTFHdmdQSlpsWnhuYTNoQzZGaG9ZZmpQMDB5blY1TmFoNmhsaS1ac0pNUTczV0d4RkYxZzdWU0dENDlwLXNsV2hmZWtpdFhJRzJaX1FMb19YSHE0LXA4NW1KUkRvU21CN20tOFVFRU5CS0huWkdBZnRFb1ZMbjFrNUhYTk5FelRNN2pYN1V6bldldUNGTnlOYTF1MzZvcUJsSUx2VHk2SC1XQS1Vam4yTWtDejlsS2NCZl9NRV92MFhlVEpPUi1ZNEo0VXVtTWt5TkhHaEtnZmZhNXc3cVlq?oc=5",
+        "time_str": "2026-12-05 11:37",
+        "timestamp": 1796441855.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "美麗島民調／近6成藍軍挺鄭麗文留任　37%要盧秀燕為台中敗選負責 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261205/3283865.htm",
+        "time_str": "2026-12-05 11:51",
+        "timestamp": 1796442660.0
+      },
+      {
+        "source": "翻爆",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "鄭麗文被點名親征台中！蔣萬安：黨內有自己的提名機制 - 翻爆",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fbk5ZNVI4NW9hNTNKbFFHaWwtbWg0QkhnSFUwUjY4MHNmOERDRWxINkt3cW5Ea1hhNWlzUTZISlE5SjdqNG9UWGw4dzBTYnFwenN4ejFfX3BPTjhjaVcxZEVZTlN6ODhSN2NOTmJ3TXhrcGM?oc=5",
+        "time_str": "2026-12-05 11:57",
+        "timestamp": 1796443038.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "幕後／藍營中生代「脆上海巡＋招募黨員」 竟藏2028總統門票密碼 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RQ0VDMlFWM2dGdGc0WEw3UHNTMklzVFgzM0psMFF2eG9IUGh0N2VCWGVRbjJEVzNDYTVqREN5WnEyUERuUGo0ZElnSC1YbnVuLWxF?oc=5",
+        "time_str": "2026-12-05 12:43",
+        "timestamp": 1796445780.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "鄭麗文被點名親征台中補選 蔣萬安說話了 - 壹蘋新聞網",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFdzeUNUWjFxY3M1NjRuMmJmOVBLT2RyaldQcEZSRWJhbEJvVEJOYXpxR0txT3diM0loLThfS0kzZnAwU1VnT1dzNE01UzExb29sTVZTeDFPRlNPTEo0SzVLRVRzaFdOTmRCNHBJNGJRdjYxTHFYa3ZFNmF4eHlBVnJFNA?oc=5",
+        "time_str": "2026-12-05 13:30",
+        "timestamp": 1796448600.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "盧秀燕翻盤3招！　學者：強化盧蔣聯盟、與鄭麗文博弈 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261205/3283879.htm",
+        "time_str": "2026-12-05 13:55",
+        "timestamp": 1796450100.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "台中軍系活動 盧秀燕、鄭麗文后不見后 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lTWltMGYtVkpzWFkwdzN2cm1XQndFdnVrb3ZBWEVNMzV5TmhOUzkyYlE0VmFyakNSODRaOE1vc0hSNTZmb211a1RfeW1LYkxOOHoyd1lFaVZJUlZfMFhUc2toSWN6UmM?oc=5",
+        "time_str": "2026-12-05 14:12",
+        "timestamp": 1796451151.0
+      },
+      {
+        "source": "世界新聞網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "「盧秀燕備戰2028」陳學聖稱她台北、台中已設辦公室 - 世界新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53TDN3cHlNQ0lLX2piNkxhMkZiNUx6TTJpck4xOS01NVhMTjdGaG95QUtoeHRhSnRkSnA4eVhjbmFqNlJva3VzNDk5b0lLREg4aHJleXp3eURhZ0ZrazNXZUlR0gFnQVVfeXFMUGoySklDWWpaenZKZU5mNkJaa2JtVzlOS1ZXWXVrRXJLUDREbkJqT3NzVmVGN2ZiYWxFV05zSGhXRkdQczlHMkFqVF81eW1URFdOMFFIZWt1RUdWU1ZnWG1jNk1MU2tfNA?oc=5",
+        "time_str": "2026-12-05 14:28",
+        "timestamp": 1796452080.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／選後主席現況？鄭麗文高呼不計個人榮辱「2028不能輸」：打贏歷史聖戰| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPQ2YyMGtpTlIwNnVyQWpoSVFsODc3RE9fX3hOR2YweVVzZGJzeUpKX29HMmJDMGVmQnpvbHByWUFkSHJpYmctUUxRblIxMzA2VXBQWHlVeTA?oc=5",
+        "time_str": "2026-12-05 15:07",
+        "timestamp": 1796454420.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "國民黨丟6縣市誰該負責？鄉民「1分析」釣鄭麗文回應：您真內行 徐巧芯也看傻 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50bWRRNWljWmZEZlQ2M2IteEp4MU1VcVV6Sms3eHpWY2trMC1RX1dOSGlvWFh4UXhscXZDQkt2a3RSUjFsZkFqd1g3YXZjMVllbzZv?oc=5",
+        "time_str": "2026-12-05 15:07",
+        "timestamp": 1796454420.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／選後「主席現況」？鄭麗文喊：不計個人榮辱、2028只能贏不能輸| 九合一選後焦點| 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzd0lFbWJXQ2VINkN5Sm5pWVJzemwxLUNmMlhUQ2JXaUl1bXdKVkl3VENXNTh2RFQzdGY2Tk9kWlA1Mk01aEE3NkdNMWwwSUJi?oc=5",
+        "time_str": "2026-12-05 15:07",
+        "timestamp": 1796454458.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "與鄭麗文王不見王！轟有人想借殼上市 盧秀燕喊反台獨是一生職志 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261205002117-260407",
+        "time_str": "2026-12-05 15:10",
+        "timestamp": 1796454628.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "角逐2028？盧秀燕一句話埋伏筆　談黨內檢討：最大問題是要不要藍白合 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43TVJjamVlMDRfZUt5S1FfdWw2UzI4TEE5eVVkbU1MT3hSRGt3S2VJSW5kckxQMkFyekM3d29hYUo4N3hDRTNKLUJzLXbSAUxBVV95cUxON01SY2plZTA0X2VLeUtRX3VsNlMyOExBOXlVZG1NTE94UkRrd0tlSUluZHJMUDJBcnpDN3dvYWFKODd4Q0UzSi1Ccy12?oc=5",
+        "time_str": "2026-12-05 15:24",
+        "timestamp": 1796455440.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "現身台中巧妙避開盧秀燕！鄭麗文淡定回應逼宮：榮辱得失不放心上 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6898439",
+        "time_str": "2026-12-05 15:25",
+        "timestamp": 1796455522.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "拚立委補選藍擬徵召「五虎將」！大數據曝恐牽動2028政治布局 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96eDV0SVVfcTBIZHlEb0ZEZ1VDR1BJRjlPZGlpaXI5ZEMtOVB1b3RFSzZSb2pXclUzczV2VlEyN0hlYWdZYV9UWnJnZGtIaUpkajJJ?oc=5",
+        "time_str": "2026-12-05 15:32",
+        "timestamp": 1796455925.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "藍營九合一大選吞敗！學者獻策盧秀燕「翻盤三招」 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lYnNZOFN4MjI4X2U5UVRzUjB1WjNMeHViaUVqR1FZQkwxLTExOTdEUW8tbDJxOE5YVXd5Rm1BRWVYYnFrQ19KcTZDNjRETjh5Wm5V?oc=5",
+        "time_str": "2026-12-05 16:00",
+        "timestamp": 1796457607.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "后不見后？盧秀燕、鄭麗文出席台中活動 一提前、一遲到避同台 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KdnIzT0lYcmVBRXYzYnVXbWh6MkZ5YmRMV1luNVp0QmxMVGdMU1IyYlB1N2E2eEd5bW1yMTZKeHNCc0ZjQjlsT0s2MjZyMl9Jajc4dGpPcHZQUHRkdWpYbDdBRms0YkliNGfSAW9BVV95cUxQRnFFZjNTcll3X09VNEhpZjFnNmxXa2tDWGtEenBfLVYtNnNzYnVUNHl5UEtMcjE5VUVVY1BlcXVWdVZ4clZFWXNzT1FaQ3JrUjVjSkhVdW5jdTFaNi1QRzlCM1VpQ3N3dkxsYVZsUnM?oc=5",
+        "time_str": "2026-12-05 16:18",
+        "timestamp": 1796458732.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "盧秀燕出席陸官校友會活動喊捍衛中華民國、反台獨- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iYkZ3cXdvMWRGS3ZDbmJkcXVwdXhiNG9CdnZHbFBNUHNiNTF3ZDhDVjZkSWwxa1Zva1RaQlVFWmZzYlljdWQyUXlpUHRXMnplLUNZSllXazFpS2twNXZreWZtZUxSbUJ0cWx4QmtCWlZMUQ?oc=5",
+        "time_str": "2026-12-05 16:49",
+        "timestamp": 1796460569.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "開轟「有人想借殼上市」搞台獨 盧秀燕喊捍衛中華民國是終身職志 - LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNLWdXVUxfNGM0VHo3Y1JpaWxseHZpS3hFYThMVVhlT3FQUW5OMFV3bDVranZLMXE4NEZ6NWlpVDI4VTVxeG5XZGNiR1NJR3B4LWdva080aHl6dlpvNmkwNTljOWozZTFzN3ZzWjB1VVdyN0lOcUJZQnJmT2dTTkw2R05wcEhiaVVyc2NGLW5wRnBfaWFSVmI3YjRGbVpORExIckZlX0J3dGlrZk0tY0ktcHcyWUNheHIzZ0JtSktoOUtUQ3d1SFRmX0RvTVA2amVBVXZuTGpiRmt0T3NNNUN6b295bjdPTk40YmM3VlNrbUhCOGNmVkVPQkZwWlFGeHFnUjZwN2hEQ19RZFVGaXNFVmhtN0dfSml2bkNwZEFibzRUTktoWFI5ZmlaZWhVSFZYLUVvM2h5ZWFsU051MHF6bzlsMXg2RVlwNi1RRkpoOEZWS0RtUnBSQlFaSE5rZGdZODdjVkxzQ3VrRVFOY1FweXo5Rm1BSTF0aVNsLWdHOTl1RURKSDRKanJYVGRjeFk?oc=5",
+        "time_str": "2026-12-05 17:05",
+        "timestamp": 1796461520.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "造反了？鄭麗文稱讚網友貼文「內行」 徐巧芯直接留言開嗆 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DVmQ4SWFoOWhiUS0yVzl2ZkhGN3dCVkJJVFpNalBNUEFKZk9MY213cWZuUmUwMEFTYkJPZFpubkx2ZDFJQi1rN0tKUTlVLW1pX09DejhTWTVtdXNobkxnM3JTcE83d3pPWEHSAW9BVV95cUxOdWotWVFuV0ZwN3JiTXhQX1dzTWZHSHI5YUZ3YmFoWl9sb0pMTHg5Q2NYbmtNc0F4NkhFZldiZFVvWFlKMUhOeTA0UjlKTWF2anY2eHFJS05ORzJfZkFLWmxSbmhoT3ltcE5FZ1RBTUU?oc=5",
+        "time_str": "2026-12-05 17:20",
+        "timestamp": 1796462452.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "一提前一遲到！ 盧秀燕.鄭麗文同場活動不同框- 政治 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cts/politics/202612/202612053108853.html",
+        "time_str": "2026-12-05 18:05",
+        "timestamp": 1796465100.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "「洋流慧聚」競總熄燈爆場　揭「綠藻幫」AI滲透2／將問鼎2028？　盧秀燕：捍衛中華民國反台獨是一生職志 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1WHNIMWt4c2lvTG1EcHlKbHIwcnlhSnNHTHJuT0xYeFJYUG9MUEJQMWVjSmtCVEtaZXhEc0Q2UHd0MGVkdVc1NHFpNklUNU5fckNlYzJRdUnSAV5BVV95cUxQNUVxQ2xWUVEtY3NnNzVYXzVPbk10NnJUR1JoZ2FJUFpRS2pkTGc0UXNPOWpsb3Z6UVNZWF83NVI1UFV6TXN0UTlKLVJjT3NMdmh3TVNlM3A0SG1OUzZ3?oc=5",
+        "time_str": "2026-12-05 18:20",
+        "timestamp": 1796466000.0
+      }
+    ]
+  },
+  {
     "id": "20261205_1145",
     "date_str": "2026-12-05 11:45",
     "period": "午報",
@@ -7146,105 +7417,6 @@
         "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNQmNwYzNRZE5UaXNzWHBVV3R0cDlYZ0dWN0FKOEJXTXJjZ1BCWTVVSWxvc2k0OW1HcGVZWVZpNGRCQ1JLQUFBQjZDNmZWLWVWbmRSNTRaR09sc0NXR0RqQkpUU1h6eTloZGxRRlVyYUxSbDk2Y3VDel9aeUNTdHpQTTJKNGpTLVhhQ3M4VFFHLWRWUnZPNUp0NFJhUDMwSkpLc0pnVmNhTUhKeWdCZ0ZOcGpVMWNKUXFDQ1RiT0JoTzNtakY1T0NPM0NIX01SZ2ZrVk5ESDZ4SkdkakQxcC1yR2FvUDdTMzB6dkRNQTJDaHMxcmQ2SG5oMmRDc24zcUNsRFNhTjBmQlFQeEI5TE1PUnhIemFhQTBvaWNGVWlCNm5OSEVEZTVHZE01YmtIQ2ZsUEZDYW11NndVZjhQX1RLSUVGVW4wWG9RSWZpOTBWUDc2MEVyY0RrSTFwbUZQN3RLR3BoMFVWeTJPdWtzZ2xEZXhIWEdCMzVVS3QwUnM0SmJSaDVoWmlwcVllNDdLalRBTFcxZVQ2eWlnS21yZUJnY3ZEelFxaVRKRmJnQWQ1R2NLdmVJT3JDYUFGRlFFR3NUTjVpZXJrV2FLekpYTWJuSUVuWmk2UDNKZ1pMRnpsUzFiTTVSRmJnUDFR?oc=5",
         "time_str": "2026-11-26 12:20",
         "timestamp": 1795666818.0
-      }
-    ]
-  },
-  {
-    "id": "20261126_1149",
-    "date_str": "2026-11-26 11:49",
-    "period": "午報",
-    "topic": "台糖 吳乃仁",
-    "article_count": 11,
-    "fulltext_count": 3,
-    "report": "### 🎯 本時段焦點政治議題：台糖 吳乃仁\n**【多方對照事實摘要】**：台糖前董事長吳乃仁因低價出售土地背信罪，至今積欠台糖約1.7億元（或1.8億元）。吳乃仁已提出新的還款方案，但台糖公司表示對內容「不滿意」，並預計需花費一個月時間進行研議。國民黨立委王鴻薇與民眾黨主席黃國昌批評台糖此舉是「拖延戰術」，意圖拖過選舉，並質疑台糖為吳乃仁量身打造「VIP方案」。\n\n**【議題主導陣營】**：🟦 泛藍主導戰場｜以吳乃仁欠款案延宕批台糖「拖過選舉」\n\n**【當事人表態對照】**：\n- 🟦 國民黨立委王鴻薇：台糖拒提供吳乃仁還款計畫細節，稱要「研議」一個月，擺明拖過選舉，痛批是為吳乃仁量身打造「VIP方案」。\n- 🏛️ 台糖公司：已收到吳乃仁還款方案，但內部對內容「不滿意」，預計花一個月研議其具體性與合宜性，再決定下一步。\n- ⬜ 民眾黨主席黃國昌：諷刺台糖第三度讓吳乃仁還款拖延，質疑賴總統曾拿政治生命擔保，現在應面對。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 【立場分類】 | 【本次上榜媒體】\n| 泛綠傾向 | 三立新聞 | 泛藍傾向 | 中時新聞網、聯合新聞網、udn、富聯網 |\n| 泛綠傾向 | 三立新聞 泛藍傾向 | 中時新聞網、聯合新聞網、udn、富聯網、TEEPR 亮新聞",
-    "sources": [
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "經濟部讚台糖是乖寶寶！國民黨團稱「綠寶寶」：董事長是酬庸位置 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBdzcwYXhRMzdMaGRta1JFR190bmdmNWVJVURvMnJkVl8yWUZXLTZfay1xWG5KVnluQU5odkFuUWtGbmlTRC1ISNIBTEFVX3lxTE1aRzBhWW93b0N4MWRraXd0OWlTQ2IzeFV0ZTNDajVTU3Y2c3NMVUdvOHk4WmVJYm41dU5YVFlONXdOd0kzTjBQQ3NROGY?oc=5",
-        "time_str": "2026-11-25 06:26",
-        "timestamp": 1795559176.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "吳乃仁欠台糖1.8億提新還款方案 台糖「不滿意」尚須研議 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261125004007-260410",
-        "time_str": "2026-11-25 09:52",
-        "timestamp": 1795571520.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "吳乃仁1.7億還款計畫沒下文 王鴻薇指台糖拒提供：擺明要拖過今年選舉 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9900960",
-        "time_str": "2026-11-25 13:21",
-        "timestamp": 1795584060.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "吳乃仁1.7億還款計畫沒下文 王鴻薇指台糖拒提供：擺明要拖過今年選舉| 政治 | 要聞 - udn",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12ZmxaLUw1LVM3dzBoVzFRQ0xzd3J4QVoxTHBPLS1PMC1jY2RhUU4tRFNmVUdNb3FKVEZFRl9selByWkp4dl9nbUx0MFdwdWM2LUdNRmpHaTd3WExpbGUtZ01Fd0FoVnZvV2lwTE9Iakp1QQ?oc=5",
-        "time_str": "2026-11-25 13:22",
-        "timestamp": 1795584124.0
-      },
-      {
-        "source": "旺得富理財網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "吳乃仁欠台糖1.8億提新還款方案台糖「不滿意」尚須研議- 其他 - 旺得富理財網",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xQjBvYlRaaHo0TjlUcjFuYUh5c0YwTjQxd3RmNUhVWUFCemlQTkI0bnc5RG4tSWlyVHhjRm4zQjdLQ05Fczc5dFpmOU4tSGUzMGtLRU82MnlZaTJPY1BKSkxqV0NtX2liTkE?oc=5",
-        "time_str": "2026-11-25 18:07",
-        "timestamp": 1795601259.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台糖第三度讓吳乃仁還款拖延 黃國昌酸：賴總統拿政治生命擔保 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9903119",
-        "time_str": "2026-11-25 21:37",
-        "timestamp": 1795613820.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "吳乃仁1.7億還款卡關？王鴻薇：台糖「拒絕提供」 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BUHhsR2dGaGtIbFlDV1ZzeU5iODBVaU5DSWJNcVQ5N05qNjBQd0EtLXRneWstMS01eHNxQnVIX2h2QVdzNzh6SUVJTENZWTJmMVZPOU5yV2ZubjhmZVphbHpqRzRibk91TzNtMFB1TXduZw?oc=5",
-        "time_str": "2026-11-25 23:02",
-        "timestamp": 1795618959.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "吳乃仁1.7億還款 藍批台糖以拖待變 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSkswamdtbjh6UXlDems0bUpRNXRDbnhwNnlTQ3Z5SVNOa0xfMjBIUDRMX2pnRTcybGlrMkxVbTM3SXBWcV9lRXRlYjNwYjZiaTVhNGNaVnhtS3h3MDNseTZpYmFaQk9ETkRV?oc=5",
-        "time_str": "2026-11-26 04:10",
-        "timestamp": 1795637400.0
-      },
-      {
-        "source": "富聯網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "《政治》吳乃仁1.7億還款 藍批台糖以拖待變 - 富聯網",
-        "link": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6372200001",
-        "time_str": "2026-11-26 08:17",
-        "timestamp": 1795652220.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "吳乃仁欠款近1.8億 民眾黨列5案例批台糖「厚待權貴」 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZLU5FNEVXeUtSWEtFeG5ZcWhsT0VDMENGWFEwMnFJcnc0TDE5d1k1RzB0TklhdFlXVHNuWE05OGdIMVJxSVlkWGxWYTM4LVBIUHJUeTVuLXpEbm1iOXFibkJYMWJwdEU2cWhHZld3?oc=5",
-        "time_str": "2026-11-26 10:39",
-        "timestamp": 1795660743.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台糖第三度讓吳乃仁還款拖延 黃國昌酸：賴總統拿政治生命擔保 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xaC1PbWlrekotNzUzLW1MdDFuQi0yLVlTeEFWelJ5UmI0OUk0djNoRUh6d09iaDcxczdYSG9XVUNTc1lwZ250eU5iclV3ZnRh0gFWQVVfeXFMTjVFeUhhS29fbEc4UGs2czJHUm9hdFdpSzd5UGtDYnlNb0dRdThRbTFDT2ZRQjhvMzRxMDlyUUhtb0YtdzBIbF95bmN0NllaakNOSUI3Q3c?oc=5",
-        "time_str": "2026-11-26 11:37",
-        "timestamp": 1795664260.0
       }
     ]
   }
