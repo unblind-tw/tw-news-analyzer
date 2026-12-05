@@ -1,5 +1,154 @@
 [
  {
+  "id": "20261205_1145",
+  "date_str": "2026-12-05 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "蔣萬安 蔡英文",
+  "headline": "Taipei City Government Apologizes After Using Tsai Ing-wen Campaign Music at Event",
+  "what_all_sides_report": "During a Taipei City Government press conference to promote Christmas and New Year events, the entrance music used for Mayor Chiang Wan-an was identified as the 2016 campaign song associated with Tsai Ing-wen. The Taipei City Department of Information and Tourism issued an apology, stating that an outsourced vendor mistakenly used the music, and Mayor Chiang stated that the city will hold the vendor accountable according to the contract. The Democratic Progressive Party (DPP) accused the city of copyright infringement and demanded a public apology and removal of the audio.",
+  "missed_if_blue_only": "The Democratic Progressive Party's official legal evidence collection and the demand for a three-day deadline to issue a public apology and remove the audiovisual content, along with political criticism from political figures.",
+  "missed_if_green_only": "The detailed contractual procedures of the Department of Information and Tourism's internal administrative investigation regarding the outsourced vendor's operational error, as well as Mayor Chiang Wan-an's responses to other political topics.",
+  "nobody_explained": "Neither side explained the name of the winning outsourced vendor, the specific penalty clauses in the procurement contract, or whether the music file was downloaded directly from YouTube by the vendor or mistakenly inserted by internal staff.",
+  "source_trail": "The issue started when internet users noticed and posted about the music during a live stream on the evening of 4 December. UDN and CTi News reported on the incident first at 20:52 and 20:58 on 4 December, respectively.",
+  "reliability_verdict": "The unauthorized use of the 2016 entrance music during the Taipei City Government press conference, the Democratic Progressive Party's demand for an apology with threatened legal action, and the city government's apology acknowledging the vendor's mistake are confirmed facts. Whether an actual copyright violation occurred remains a matter of ongoing political and legal contention.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTi News",
+     "Economic Daily News",
+     "CTWANT"
+    ],
+    "summary": "Emphasised that the city government admitted the error and apologized immediately, framing the incident as a technical mistake by an outsourced vendor."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "SETN",
+     "FTV News",
+     "TaiSounds",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised the infringement on the Democratic Progressive Party's rights and the issuance of a three-day deadline for an apology, criticizing the city administration for a lack of legal awareness."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "Up Media",
+     "Knews",
+     "ETtoday",
+     "TTV"
+    ],
+    "summary": "Emphasised both the city government's explanation and apology alongside the specific demands made by the Democratic Progressive Party."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 16,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安耶誕活動進場樂鬧烏龍 誤播蔡英文專屬神曲北市府致歉 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/510004/",
+    "time": "2026-12-05 10:56"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場播蔡英文專屬神曲 民進黨怒批侵權擬提告",
+    "url": "https://www.chinatimes.com/realtimenews/20261205001069-260407",
+    "time": "2026-12-05 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場被抓包「竟用蔡英文專屬音樂」！爆未獲授權 北市府道歉認了：廠商誤用",
+    "url": "https://www.mirrormedia.mg/story/20261205edi011",
+    "time": "2026-12-05 10:20"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安宣傳耶誕跨年竟用蔡英文專屬音樂北市府道歉：廠商誤用- 政治",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663625",
+    "time": "2026-12-05 09:27"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場播「蔡英文競選音樂」 民進黨怒喊下架：公開道歉",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276226",
+    "time": "2026-12-05 11:24"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場！竟播放蔡英文專屬音樂 綠控侵權氣炸北市府回應了",
+    "url": "https://www.knews.com.tw/news/A6E60CD90B362FE1B064DBC7ACE7959B",
+    "time": "2026-12-05 10:33"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-05 11:45"
+ },
+ {
   "id": "20261205_0745",
   "date_str": "2026-12-05 07:45",
   "period": "早報",

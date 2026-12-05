@@ -1,5 +1,273 @@
 [
   {
+    "id": "20261205_1145",
+    "date_str": "2026-12-05 11:45",
+    "period": "午報",
+    "topic": "蔣萬安 蔡英文",
+    "article_count": 30,
+    "fulltext_count": 9,
+    "excerpt_count": 9,
+    "fetch_stats": {
+      "google": 34,
+      "bing": [
+        7,
+        8
+      ],
+      "bing_new": 5,
+      "fetchable": 11,
+      "tried": 10,
+      "page": 9,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：蔣萬安 蔡英文\n**【多方對照事實摘要】**：台北市政府舉辦耶誕跨年宣傳記者會，市長蔣萬安進場音樂遭網友及民進黨抓包誤用民進黨2016年蔡英文專屬進場樂〈ViVa Taiwan〉。民進黨指控未獲授權涉嫌侵權，要求3日內公開道歉並下架。北市府及觀傳局隨即致歉，坦承係外包廠商誤用，蔣萬安回應將依合約追究廠商相關責任。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜綠營抓包侵權限期要求道歉，北市府認錯將依約究責。\n**【當事人表態對照】**：\n- 🟦 蔣萬安：強調係外包廠商誤用音樂，觀傳局已對外致歉並將依合約追究責任。\n- 🟩 吳崢：指控北市府未獲授權涉侵權，要求3日內說明、公開道歉並下架相關影音。\n- 🏛️ 台北市觀傳局：坦承廠商誤用音樂並向著作權人表達歉意，將依契約條款處置。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中時新聞網、中天新聞網、經濟日報等|強調市府第一時間已坦承疏失並致歉，定調為「外包廠商誤用」（見聯合新聞網、中天新聞網報導）。|爭議屬於技術性疏失與外包廠商責任，北市府處置明快。|\n|泛綠傾向|自由時報、鏡週刊、民視新聞網、放言等|聚焦民進黨權益受侵害與下達「限3天道歉」通牒，批評北市府缺乏版權概念（見自由時報、鏡週刊報導）。|北市府行政螺絲鬆動，蔣萬安市府團隊缺乏法治觀念。|\n|公媒／通訊社與商業綜合|NOWnews、上報、知新聞、ETtoday、台視等|並列北市府致歉說明與民進黨「限3天內道歉、下架並委請律師蒐證」之具體訴求（見上報、知新聞報導）。|事件屬於著作權爭議與合約究責範疇，呈現雙方攻防。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對「進場音樂誤用」，泛藍媒體如中天新聞網強調「蔣萬安：承包廠商誤用、觀傳局也道歉，後續會依合約追究責任」；泛綠媒體如自由時報與民視新聞網則聚焦「北市宣傳耶誕跨年用蔡英文進場曲挨批侵權，綠營轟限3天內道歉擬提告」。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：綠營透過黨發言人吳崢發動「限期3天道歉與提告」成功主導議題設定，泛藍媒體則以「外包廠商疏失、市府已致歉並依約究責」進行防守。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白報導漏掉民進黨已委請律師正式蒐證並提出「3日內公開道歉與下架影音」之強硬期限（見上報、鏡週刊報導）。泛綠陣營政治工作者痛批蔣萬安才剛連任就開始飄了的政治批判（見鏡週刊、放言報導）。\n- **只看泛綠媒體的受眾盲點**：綠營報導較少深入探討外包廠商實際作業疏失的契約細節與觀傳局內部行政調查程序（見聯合新聞網、中天新聞網報導）。蔣萬安在同場聯訪中針對其他政治議題（如館長抖音影片與黨內提名機制）的回應脈絡（見聯合新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月4日晚間北市府舉辦跨年宣傳記者會後，網友於網路發文質疑進場音樂；同日20:52聯合新聞網與20:58中天新聞網率先發布蔣萬安受訪回應外包廠商誤用；隨後12月5日上午民進黨發言人吳崢正式召開記者會或發布新聞稿提出3點要求，各家泛綠與綜合媒體隨即跟進擴大報導。\n- **🔗 真正消息源頭判定**：起點為民眾／網友於網路直播中發現並發文質疑，隨後經民進黨官方（發言人吳崢）正式發布聲明追究，並透過台北市長蔣萬安上午公開受訪及北市觀傳局書面說明定調。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方皆未進一步公開該場記者會之得標外包廠商名稱、採購合約具體罰則條款，以及該段音樂究竟是由廠商直接從YouTube下載還是內部工作人員誤植的技術細節。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心說法皆來自台北市長蔣萬安本人公開受訪、民進黨發言人吳崢及台北市政府觀傳局正式回應。\n  - **跨陣營共識（25/25分）**：音樂誤用事實與雙方發言內容獲各大跨陣營媒體共同報導證實。\n  - **具體數據與文本（22/25分）**：報導明確指出音樂名稱〈2016蔡英文主席進場樂-ViVa Taiwan〉與民進黨3點要求，惟合約具體罰則金額未明。\n  - **單一來源風險控管（20/25分）**：事件具備公開影音與雙方官方說法，無過度依賴匿名放話之虞。\n  - **查證結論**：北市府記者會誤播民進黨2016年蔡英文進場樂、民進黨要求道歉擬提告、北市府坦承廠商誤用並致歉，均屬已確認之事實；至於是否構成侵權及後續法律責任，則屬後續待觀察之政黨攻防。",
+    "sources": [
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "宣傳耶誕跨年記者會誤用蔡英文進場樂 蔣萬安：觀傳局已經道歉 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7323/9921744",
+        "time_str": "2026-12-04 20:52",
+        "timestamp": 1796388720.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "進場播蔡英文專屬神曲挨批侵權！蔣萬安：廠商誤用、觀傳局也道歉 - 中天新聞網",
+        "link": "https://ctinews.com/news/items/4bnbgp7EWP",
+        "time_str": "2026-12-04 20:58",
+        "timestamp": 1796389080.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "蔣萬安出場播「蔡英文專屬進場樂」涉侵權 民進黨要求道歉擬提告 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/mirrordaily_102135",
+        "time_str": "2026-12-05 00:00",
+        "timestamp": 1796400000.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "蔣萬安進場播蔡英文專屬神曲 民進黨怒批侵權擬提告 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261205001069-260407",
+        "time_str": "2026-12-05 00:00",
+        "timestamp": 1796400000.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "蔣萬安播小英出場樂 他轟：開始飄了 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1949849",
+        "time_str": "2026-12-05 00:00",
+        "timestamp": 1796400000.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "蔣萬安宣傳耶誕跨年竟用蔡英文專屬音樂北市府道歉：廠商誤用- 政治 - 自由時報",
+        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5663625",
+        "time_str": "2026-12-05 09:27",
+        "timestamp": 1796434028.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "蔣萬安主持耶誕跨年啟動儀式，怎麼響起蔡英文進場樂？網友追問授權周軒批「才剛剛僥倖連任，蔣萬安就開始飄了是嗎？」 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nWjBMaFI0Uks2eHl6TWNadlpOZjREUnh2RlFNSnRDOFg4VGQ0QkpWQ1p2UlZRT0lCemt6cFZhNXFjQWtqbUhsT1NLVnVIVE5BSWc?oc=5",
+        "time_str": "2026-12-05 09:29",
+        "timestamp": 1796434167.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "蔣萬安活動竟播蔡英文競選音樂！北市府致歉：廠商將依契約處置 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6898350",
+        "time_str": "2026-12-05 09:37",
+        "timestamp": 1796434664.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "侵權！蔣萬安進場播「蔡英文出場樂」　觀傳局表達歉意：廠商誤用 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sWnVETUhrUkpzSk91Q09Ma3g1WEhoZzJ6Q2phV3ZWbDM1UUpORGtGVVNsNjh6X2ZSVVl6bDZtci1PaldSMTJmONIBTEFVX3lxTE1IVFlJZjJYQl9XVnBSV0VyZHJ2MkxsWXdhenVyN2VsNVVPS1lNY25TWXhEek5mLUdFeUlhOVE1cDlFSEdOX1J3bDBGdFQ?oc=5",
+        "time_str": "2026-12-05 09:43",
+        "timestamp": 1796434980.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "蔣萬安進場使用蔡英文出場樂　民進黨要求市府3點：已涉嫌侵權 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5SnB5Z045X0hKYU1keFdWSjBZUS1IaEs5S3VMUFZiZzV0S3B6b1hLZnc3cTJlbzBfMHlEa0c2aWFNT1ZvOTZkNlZDVnTSAVJBVV95cUxQVENIYmRpZWVMOWxzY0t4SF9QTDFSbGtrLVJtMHljcWhPSE5YRTBpS0pSa1V3R1NzWDdVZm5FQmQwSHk2Q1JlN1U0YVg4d3IwZ0hB?oc=5",
+        "time_str": "2026-12-05 09:50",
+        "timestamp": 1796435455.0
+      },
+      {
+        "source": "民視新聞網",
+        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+        "title": "抓包！蔣萬安出席活動「竟播蔡英文出場樂」 綠營轟侵權限3天內道歉 - 民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iQmYxbVhySEpOamcwVENiNi1aUkMybGM5bkJMV3JyTGk4aW9uNF83MzNLNzhXZGtGY1hpZlhJbmVkZGY5UDlENV9ESWdoOUlPSmhoRGM3OWZvSkZ6VUx6Rw?oc=5",
+        "time_str": "2026-12-05 10:06",
+        "timestamp": 1796436365.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "北市府耶誕記者會誤用蔡英文進場樂蔣萬安：依合約向廠商追究責任| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nLVVveGE3VjdHZ1RmR2J5dU9HcVhVMGx2Ylcwem1YLXFqY2htUlVuRjhOV3dGbDBHVG1nc1k2N3IyZ0o0cjRQdWcwSVpCTDFhcVItUFVCZWN2Uzlv?oc=5",
+        "time_str": "2026-12-05 10:10",
+        "timestamp": 1796436646.0
+      },
+      {
+        "source": "民視新聞網",
+        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+        "title": "快新聞／蔣萬安進場音樂「抄襲蔡英文」！民進黨限3天道歉 本人回應了 - 民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iNnJDWXp1NFJzcmVKMnE5dV9KeTlPcW9oUTBWc0xFQVVjWHZsbnJabzVoWVhFRlVLZTBDQVpLUm1PR1pCRGpCeE51TjFOakNmZXB0U0hXZmNWSVBlZExzOGZqSGJ5aFE?oc=5",
+        "time_str": "2026-12-05 10:15",
+        "timestamp": 1796436913.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "記者會用「蔡英文進場」音樂遭綠轟侵權！蔣萬安：外包廠商誤用 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQWjZjNl9QemxreWJhU21HR3lxZ01kWlB5MlhCc2dXaXlCR0dUS054Ymg4em5aMnlCWUY0N2hLTzNNNS1JOFZJZ1k1RXc3TzN1Ty0w?oc=5",
+        "time_str": "2026-12-05 10:16",
+        "timestamp": 1796436988.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "蔣萬安出場播「蔡英文專屬進場樂」涉侵權 民進黨要求道歉擬提告 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VSTE5Wm85cjQwdEJDaHBLcm9rSkNQckpVYnhrYVI5Y1M4clNfZHNydllNZmJTdVVtclk5SkM5M05yRXNybmswUHBYNlFFZjB5aFJF?oc=5",
+        "time_str": "2026-12-05 10:18",
+        "timestamp": 1796437133.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "蔣萬安進場被抓包「竟用蔡英文專屬音樂」！爆未獲授權 北市府道歉認了：廠商誤用 - 鏡週刊Mirror Media",
+        "link": "https://www.mirrormedia.mg/story/20261205edi011",
+        "time_str": "2026-12-05 10:20",
+        "timestamp": 1796437200.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "蔣萬安出場竟播蔡英文「專屬音樂」！他酸：連任就開始飄了 背後原因網友神預言 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLc2YyMTU5N2p1UWF4NGZUNDhHajBxWnVkcFFjbzZ0Vms1MlBib0QzaTVRX3ZRZlZCTzNjTnlCNl9lWGd0a05XM3lHVUFSOWcwd1djTkp3RER1QzVZTjdJYWs0akE?oc=5",
+        "time_str": "2026-12-05 10:25",
+        "timestamp": 1796437500.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "蔣萬安出場竟播蔡英文「專屬音樂」！他酸：連任就開始飄了 背後原因網友神預言 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNFd3aW1FT01RMFdMWGt0Nmx5RkUxY0ZYcXhZQzRkTmMwaXpERU9MQWpHTmJaVXBVTllpbkYtaEFlUmNqcXQwOHF6eFp5NnYtZVBF?oc=5",
+        "time_str": "2026-12-05 10:26",
+        "timestamp": 1796437580.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "北市府誤用蔡英文進場曲 民進黨怒控侵權！觀傳局致歉回應了 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kTXNWc09QVnV3ZmJvU3dDd1lZS2RvT2NEVjRIX2xrdmlmYTZKZ2RHbkFtaEMwNzZUMUdWY08taHpkVE9JMm9oY3Zrd09nZU8tSkxz?oc=5",
+        "time_str": "2026-12-05 10:27",
+        "timestamp": 1796437633.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "蔣萬安進場！竟播放蔡英文專屬音樂 綠控侵權氣炸北市府回應了 - 知新聞",
+        "link": "https://www.knews.com.tw/news/A6E60CD90B362FE1B064DBC7ACE7959B",
+        "time_str": "2026-12-05 10:33",
+        "timestamp": 1796437980.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "進場播蔡英文專屬音樂民進黨擬提告 蔣萬安回應了 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91MmV1TEhFQTJuTXNTX0RNOHNpWm5vZDMwOVljTVM1QU10dFNIYkV0ajlUN2doRXFuN19hRXd5VlVsTlVjVlVYVlhELU5uUzV1MEIza2VZT3hZb3hDWmJfdS1lNTZMRVFSRkhMWmNn?oc=5",
+        "time_str": "2026-12-05 10:36",
+        "timestamp": 1796438208.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "鄭麗文也被點名投入立委補選！蔣萬安：黨有自己提名機制 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MQmEtVUR3Vm5xM19mbEplcDNXLURsU2Y5ckVIMkVWN0xkX3FSdmNmOEpKeDVBS01sVWJYcTQwY2pOQVNneVBKVUNOMV93M2JvdzMw?oc=5",
+        "time_str": "2026-12-05 10:37",
+        "timestamp": 1796438220.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "蔣萬安進場配樂涉侵權　北市府致歉：廠商誤用將依約處置 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90T2FRRkFPZ1JVQkU4a2FTS2JUdS11elhjaV9TRThmYThDcm9sWXVCdXRrTVJUOUJPZUpaV1VLZVloOWxJS1NhTmoxNUxLZWNucXJVQ25yMHY0QdIBX0FVX3lxTE1HelVpOXdycWM2RWNvM2pDeDBfY1VNMUduZDd2aXJJTEJQZkR3NnhYdjhNLUNocDhPN0Y2SktsbjJQdkhvLU1xMTJtRFczVHJ3bmZKSWhINnhSQU0xcTRN?oc=5",
+        "time_str": "2026-12-05 10:45",
+        "timestamp": 1796438729.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "小內閣人事有望「藍白合」？蔣萬安：不分黨派、有共同理念都會考慮 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHb29NSGJiVnBuVEppZEIybTVsak5Sajdnc2YtT2JoSW5QUFdyR3gydUgwVjhRTTVfZDVYQzlxR09UczBfbkRGTDExQzFLZFB6eGI4MWwzcnVocDB0b0V5M0kzWVo?oc=5",
+        "time_str": "2026-12-05 10:52",
+        "timestamp": 1796439120.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "宣傳耶誕跨年記者會誤用蔡英文進場樂蔣萬安：觀傳局已經道歉| 大台北| 地方 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LM2xRU0hmbUF1Mnlia2pUZWoybWlpM19adVh6TFBfVENLeklRN2E2RG1yUW9NeUtDb2lpcUdJMzNqT3RRVlFLUXFac1JPM0lHUERmbDNB?oc=5",
+        "time_str": "2026-12-05 10:52",
+        "timestamp": 1796439126.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "蔣萬安耶誕活動進場樂鬧烏龍　誤播蔡英文專屬神曲北市府致歉 | 政治 | CTWANT - CTWANT",
+        "link": "https://www.ctwant.com/article/510004/",
+        "time_str": "2026-12-05 10:56",
+        "timestamp": 1796439398.0
+      },
+      {
+        "source": "台視新聞網",
+        "bias_tag": "商業綜合／傳統老三台",
+        "title": "北市府用蔡英文進場樂！綠營控侵權擬提告 蔣萬安：觀傳局已道歉 - 台視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuam9WYzFqM242d2VheVZzM05NTHQ2ZzdpSy1UYng0S0FxLWpyZHJpX1ltcEdYMVMwOExoQm1JN2dnUkl4Y1ZnM1VkbU9xc1Q5c1V5aldfRQ?oc=5",
+        "time_str": "2026-12-05 10:57",
+        "timestamp": 1796439463.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "宣傳耶誕跨年記者會誤用蔡英文進場樂　蔣萬安：承包廠商誤用 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uT0ZtSXV2Ry04S0NJelNkNlJQQVNxSzM0VDRMbmZQN2hra3BsZkNuR2RVMmhjZ1ZjQ2lNcktiTVRSSnJlTS1idTU3NlVqYTFhUjdIRmlrWk1IMnNkdUHSAUtBVV95cUxNaEhTVHlLWEVvdlBuUHpLZWlYTUhRUmdwODRES0FBampaRlVmdnhtcjdmZHdBLU10Nk5obXVoM0k3akVpZmF6cXhtalU?oc=5",
+        "time_str": "2026-12-05 11:00",
+        "timestamp": 1796439600.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "北市宣傳耶誕跨年用「蔡英文進場曲」挨批 蔣萬安：廠商誤用將咎責 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aExzNnd6ZGVJUzlkRm9hamU5VkQzRmlwNm02aTFBRm11TndSWHBrME9QOWVSeTV1aDFiNFByY0liUTk0NDJockNxdVFoMW5aNHZSZzliRnNhbGt0ZkUxYk9rRjhrV3NyZ0HSAW9BVV95cUxNeDRRemN3UEtza2NXekZHeW9IRldPMThxMkVxZmhvVHJfQWRQUENEejMwektDODZkeVRldks2NldJQ3NtQV9RdDVicUFweTFndGFHN0hxZEt3YkVKN3FuWVB4SGk3RHBrZEdpMVpvcWs?oc=5",
+        "time_str": "2026-12-05 11:10",
+        "timestamp": 1796440252.0
+      },
+      {
+        "source": "上報Up Media",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "蔣萬安進場播「蔡英文競選音樂」 民進黨怒喊下架：公開道歉 - 上報Up Media",
+        "link": "https://www.upmedia.mg/tw/focus/politics/276226",
+        "time_str": "2026-12-05 11:24",
+        "timestamp": 1796441040.0
+      }
+    ]
+  },
+  {
     "id": "20261205_0745",
     "date_str": "2026-12-05 07:45",
     "period": "早報",
@@ -6977,257 +7245,6 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xaC1PbWlrekotNzUzLW1MdDFuQi0yLVlTeEFWelJ5UmI0OUk0djNoRUh6d09iaDcxczdYSG9XVUNTc1lwZ250eU5iclV3ZnRh0gFWQVVfeXFMTjVFeUhhS29fbEc4UGs2czJHUm9hdFdpSzd5UGtDYnlNb0dRdThRbTFDT2ZRQjhvMzRxMDlyUUhtb0YtdzBIbF95bmN0NllaakNOSUI3Q3c?oc=5",
         "time_str": "2026-11-26 11:37",
         "timestamp": 1795664260.0
-      }
-    ]
-  },
-  {
-    "id": "20261126_0837",
-    "date_str": "2026-11-26 08:37",
-    "period": "早報",
-    "topic": "美301調查",
-    "article_count": 30,
-    "fulltext_count": 2,
-    "report": "### 🎯 本時段焦點政治議題：美301調查\n**【多方對照事實摘要】**：美國貿易代表署（USTR）於美東時間11月25日公布針對14個經濟體的製造業結構性產能過剩301調查報告，認定台灣相關產業政策對美國商業活動造成負擔，並提議對台灣課徵最高15%關稅。行政院隨後表示，台灣獲建議稅率為15%不疊加MFN，且不再疊加強迫勞動301關稅，與日本、韓國、歐盟等同屬最低稅率級別。此為建議措施，最終定案前仍須經公眾意見徵詢（至明年1月5日）及公聽會（1月25日起）等法定程序。\n\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍營先發點出問題，綠營隨後強調最低級別。\n\n**【當事人表態對照】**\n- 🏛️ 美國貿易代表署（USTR）：認定台灣9項產業政策具「不合理性」，損害美商業利益，提議課徵15%關稅。\n- 🏛️ 行政院 / 台美經貿工作小組：台灣建議稅率15%不疊加，屬最低級別，將持續鞏固談判結果。\n- 🏛️ 美國最高法院：2月判決對等關稅法源依據失效，導致美方啟動兩項301調查替代原法源。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 【立場分類】 | 【本次上榜媒體】\n| 【立場分類】 | 【本次上榜媒體】 | 【主打敘事框架與具體引述】\n| 【立場分類】 | 【本次上榜媒體】",
-    "sources": [
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "301調查結果出爐！美打擊產能過剩 擬對台課15% 對中加徵20%關稅 | 國際焦點 | 國際 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BREgtSHc3SnY1YVVMZ25EY2FrT0ZNc00xb3BhVzUwZHRBbVhkZnlmbUxVa2RxRy1ZQTFQel8xMUJmRXlmVjBScVZCaWZOS3RXbDNNNml1YVBTX0x4RjlvcGhxWDNBTURqMTd5N1h6cW9sV3QzMDE0?oc=5",
-        "time_str": "2026-11-25 21:37",
-        "timestamp": 1795613849.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "美301調查出爐擬對14經濟體加關稅　台灣協議稅率至少15% - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYklZTFJiZEVta3Z4U3l4Rm1NRF9EWG9DN1JWeS1wWFVicTI0OFVTZGdlVVhlRnR4TmhVdHZ1dFJXd2Izd0FIREhaOENOWXl1T1lQR1BIeWg2UFNhQlJ0b3FLMU9QNTRlTU54TC12N19DSExnT216d3UtUW1tZnRlMNIBX0FVX3lxTE9Va1lZQy1pdlUxTnFxQlF5bWFmSXNkZHY5cnRjWEh1NjVWSk9MS0FJdVRYRVc2M0hVclFQSFhQTmFQejdpNTlXWERoNUZxcjRadjdBaW8wRXp6X1BKM1Bz?oc=5",
-        "time_str": "2026-11-25 21:45",
-        "timestamp": 1795614324.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "美301調查結果出爐！將對14個經濟體加徵關稅 台灣協議稅率至少15％ - 知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44UmZJbHZsQ3RacVcxemhnb1ZRZlBwN3R0Z3g5MXdycjVoeU5PRk9rUlNnZjBVYW51WnBFREZwcmtmZVRmeFlQVGtINUJ3M3VNZldiUkFXYl9GTGhxMXFUdGtNRk1qMUZkVWlLQ05lWQ?oc=5",
-        "time_str": "2026-11-25 21:53",
-        "timestamp": 1795614780.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "美301調查點台灣9問題！認定損害美商業利益、提議課15%關稅 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/world/4056217",
-        "time_str": "2026-11-25 22:30",
-        "timestamp": 1795617000.0
-      },
-      {
-        "source": "短新聞SHOTNEWS",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "美301新關稅點名台灣 稅率上限15% - 短新聞SHOTNEWS",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YX1dJcnFZUnJfSFJ5aUNXQXJnbU12WDRORWdvZ0Zldm1pYmJySTF0dnVvY3ZsN0RZeDVycmVGN1Nid1NKdVB6bnp1OC0teFE1RFQ5eQ?oc=5",
-        "time_str": "2026-11-25 22:54",
-        "timestamp": 1795618440.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "美301調查／擬對台課15%關稅 政院今早8：30開記者會說明 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4056231",
-        "time_str": "2026-11-25 23:46",
-        "timestamp": 1795621560.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "301調查出爐 美擬對台徵最高15%關稅 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55aUVLNVllSDdSQkEyMWZZVWtzTDNRc192MHJjN1J1VWUtR2l1UHpIQi1kRzNZSXotLTQ4d19JOUxRMTZ1R3JyWlJJbFZiTVVs?oc=5",
-        "time_str": "2026-11-26 00:05",
-        "timestamp": 1795622730.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "美301調查出爐擬對台稅率最高15%、特定商品可豁免| 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uem1yV2JlYjcxVWJBd0lFQkZhd1hxZE8xZmJpQ2txc3h0eHdhVldlNC1pN2tCeGhQX19Vdnh1RkFoUUE2WXpIaHRRaHhucGlLeVBsQVNIdWgxWkVxcDlB?oc=5",
-        "time_str": "2026-11-26 00:13",
-        "timestamp": 1795623180.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "301調查擬課台15%不疊加　政院：屬最低級別 將持續鞏固談判結果 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44aWxWZWtUQ29ReXdHNjNoaTdwQ0JNdEhORjM5T0dFNV9WemU3SHZRQzdSQ0l1bmZ2bHNFMXVGRndMWTRWc2NBLWFwYUJucDFp0gFWQVVfeXFMT3NrRmpUUHFUSHlmZWNENnkwTjB4MS0ydUlwaTVubHhvS3E3VXhlbHE4UEM2X1hZalY1OWNzWUZlUkpJQU5mTU95OEVLREVRZTdGTEJGUUE?oc=5",
-        "time_str": "2026-11-26 00:53",
-        "timestamp": 1795625615.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "美301開鍘擬對台課 15% 關稅 對14 個貿易夥伴加稅 對陸疊加20% - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16NE1NcHFKcnZnQzBFck1LUEpXX1FXMlN1MmFMbkFMTnVtdi1PTjVpTC1MV0JnTTdORDZJWjZCNnRuWkU4TGJxWGJzTVR4NF9VOXo1aUpwWm5IZ9IBX0FVX3lxTE1SYWFCemNYVWN6bmNtS3pGS2U0LUY0ZWZtVExhSE1scWd1V2xsXy1KRE1zMmFnN0Q1aDdhaXRyV3JTUWdlcFZ0SGVyNFZwNUJhUUF6Z2dHeGRsaDdhN05V?oc=5",
-        "time_str": "2026-11-26 01:32",
-        "timestamp": 1795627945.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "美301調查對台稅率最高15％ 政院8點半將召開記者會說明 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JYkpGcjl4MjFjRFNxZ290VUg3TjJ4UWtiREp3VHB4d3V5a2w0eHlmRWVMXzcyQzZhMHVBODJBM2NncEdPV1g5bFphUWtndV9haWpJeDZWNHRpdnRvdXFrZEZsbzlIR2dLZUs1YUdhNNIBb0FVX3lxTE9JYkpGcjl4MjFjRFNxZ290VUg3TjJ4UWtiREp3VHB4d3V5a2w0eHlmRWVMXzcyQzZhMHVBODJBM2NncEdPV1g5bFphUWtndV9haWpJeDZWNHRpdnRvdXFrZEZsbzlIR2dLZUs1YUdhNA?oc=5",
-        "time_str": "2026-11-26 01:39",
-        "timestamp": 1795628360.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "美祭301調查 政院：有信心維持15％稅率不疊加 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IRFE0UXozQzdGUXhwQTE0cEF6Z2NGQnRZcDF5MUNrQ0gtQW8wc0xtSmo2OEVpdHVMY3BXYXp0enNIaF82UHhGaFlBajhncDM40gFWQVVfeXFMTWJuRWE2YTl3S2NhMUp1OVBVM1FLLTZYaF9KVjR6ZFpnR3BGTEtYVGo4NzFPYmRQa3dTYXZIMXNTV1JaNnBjb1pEZkJsOHhCaTVCS1cxMlE?oc=5",
-        "time_str": "2026-11-26 01:42",
-        "timestamp": 1795628570.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "美301調查出爐「稅率最高15%」台灣半導體擬豁免 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUUh0M1EwLWt3M0t3clRSdHMtOElmVlhQNlllaHpEdXBoNl9seUhRSGwyMnZXbFZob01uYTY4dS1MUGRjRkFyYnJuVE9YS0xaanphT3Q0SENETUJmNGRTUjNwZGYzVVR0UkhOUFowVEFSWWEwNG5CQnJsdU5LcHdlTFFiMFJmWWxGZUZaNFZlSXRoSDd5SFVmWS1zSEp6cjZOblEtcVlnWEZ1ODF0WnYzRmlsQW1ocElPNUFvNUlHOUVFMkZzMU92MUVpUGVxZlBhazl5X1dvM2k3eF9wQlo3X1BmMGJXV0E0X2FLT2xKY2k1QmFKNzhtam15QmI1U2hZRjY0dzh3andyZVBsMnhmVG15d2V1N0d4bjhKNnp1VFpObEhlVXRLcm1UNEdrSEtxVmwxT3dQaDNCeFNCdlJaN01IWjY?oc=5",
-        "time_str": "2026-11-26 01:42",
-        "timestamp": 1795628570.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "美產能過剩301稅率15％不疊加 政院：並非最終稅率 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tZThmVUMteEtOcWliYjA0MEVjOGJOWl9iLWNpaThmNWQzQmNrRVAtNHlIaENzd0NFM3lRcGt2aTY3UmJXSWg1bnJJLURRZUhl0gFWQVVfeXFMUEtzNDJGY0ZTSkEyOXpoM25vZmFqRUMwTDdzdmtJVUxsS0xPSEx0YU5aQUw5OW9YTUFFVnRBR2lTb2FFa2lWVmNUaTR4ZTFjUFJwU3I2M2c?oc=5",
-        "time_str": "2026-11-26 02:33",
-        "timestamp": 1795631606.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "美301開鍘！擬對台課15%關稅、對陸疊加20% - UDN",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wWDMtWVZsd2ZQUGUzQWdEeERHV1pkV2NqQk5tOVY5MmdNeHNhbHd5MkhQNUNhb0hBUHJOQzQxS0E5b191UXBoSWFKTVg0VGhzNExNS0tUd21qaUxNZmI4NWxpeDQ0SHBXQ0wzV1dMd3FCZw?oc=5",
-        "time_str": "2026-11-26 02:34",
-        "timestamp": 1795631695.0
-      },
-      {
-        "source": "工商時報",
-        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
-        "title": "美301關稅出爐》關稅15％定音符合政院預期- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lN19peS1PcmctTFg4OHlDZzdGX2FnRUpDTE50WVRHYTVVeWxLaGMtcTQ1ZkhRR3lxNTZXUXBRT1ktLWs2cUJRcVVQbm41NFZtdzhCRm8xRGkxQTlqUG00?oc=5",
-        "time_str": "2026-11-26 03:00",
-        "timestamp": 1795633200.0
-      },
-      {
-        "source": "工商時報",
-        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
-        "title": "美301關稅出爐》台產NB擬免加徵雙A仍看產地- 日報 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iX3dfaWdDeXdncFV4Y0ZfdUIxcjZjbS1selRIaUpfYnFMeHVMbWI5SlFaZkg0WERzeVJfbGo3dkx3LUkzNk9lb01NTlRzdUl6ZUpJS0d5eXg4V0JyYkxR?oc=5",
-        "time_str": "2026-11-26 03:00",
-        "timestamp": 1795633200.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "301調查擬課台15％不疊加 政院今早親上火線說明：持續鞏固既有談判結果 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fZlRRT1AyREtBeXFTeXhBRDNBZkQ3VFN0ZnluWUJWak9EWmtYVVdoWFZISVI0SGxHLWQ4Q2NkUGxWMkU3T2lWNE1LS2ctdlJOX1BlVGJ2Z3ZXWjE1eEJXTkdKSkRLQVVIZl9kNUJB?oc=5",
-        "time_str": "2026-11-26 05:47",
-        "timestamp": 1795643262.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "11/26國際早報｜美301擬對台灣等14經濟體加稅中國恐40%、川普稱赦免黃仁勳「始終是一個選項」、立陶宛總統要查議員訪台行程| 國際中心| 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41OFBpNlhWNzIwR084T3lEaWNBYkdQWEpNZk5lQlRhc3g4YUJoWkRUVExNZmJSTE1tSGpuUk96QWl6UWhTTnJTd3lkYWdjQQ?oc=5",
-        "time_str": "2026-11-26 06:21",
-        "timestamp": 1795645260.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "美301調查點台灣9問題！認定損害美商業利益、提議課15%關稅 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqcG5ubG0zNEhES0RoMjlCWExxVy16cjJoRUNhOGlOSmZ1b00yb0trN2hHM0VlVk5rUEJLZm1wS2ZZQWNXV0s3Z3FlVTdRVmM?oc=5",
-        "time_str": "2026-11-26 06:30",
-        "timestamp": 1795645800.0
-      },
-      {
-        "source": "鉅亨網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "美擬對14國課產能過剩關稅 台灣建議稅率15%不疊加 - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lODlKVC1OLTIycTBaRHhQeElzcHMzazJ0eWxPLW1wOGxrS1VuY1hTdVFZdlVBUDJRX2tkWXNFT1M0RXRiOF9UWFJmZk9WSWM?oc=5",
-        "time_str": "2026-11-26 06:41",
-        "timestamp": 1795646475.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "快訊／美公布14國301調查！台灣獲最低「15%不疊加」 - 東森新聞",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oa0tobDBiVEpFOXN5SlRWR0VFQmQ1RHdodHdWeUViWDVxY25kcjdlNHlVS3BXVTBCbWwyM0tGaUJYM2pDVWE2QTRXU0ZMNEhjNmxkZ2Rfaw?oc=5",
-        "time_str": "2026-11-26 06:52",
-        "timestamp": 1795647120.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "美301調查政院：台灣建議稅率15%不疊加級別最低| 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbTFVZHBOZkJpVzdfaHIwQXdRRTVOWE9jLVZPZ2xJRkIxYlZwOHZQdDhoMUFkUVhvQUFPV0VPZFFXeGkzNlJ6UlZpY1BFaHEzMU8wUEZtUnI2Zm5sZVd3?oc=5",
-        "time_str": "2026-11-26 06:59",
-        "timestamp": 1795647540.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "直播／美301調查台建議稅率15%不疊加 鄭麗君8時30分親上火線說明 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBva1oyajN3TUF6R0pJTHRzSUZrYnNNMTQ2VDYzYzJnMHVibW9tcHBSWkM3alN1c3NvRGxFbXVERlFpelBwQlRIYkZDZ3ZfM3B40gFWQVVfeXFMUGF4eGdPMXR2NmgwZS1QNHRQRkpYSTJ6UFVsYURjRkZwVEw4RS1XUXFyQVdKMzZRUVVUR3puNWVuUVNRNHpFTkxQaWNjcDgtQXdTRmRyV3c?oc=5",
-        "time_str": "2026-11-26 07:44",
-        "timestamp": 1795650298.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "早安世界》美301關稅擬對台課最高15%稅率特定商品可豁免| 生活 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XUUEyR3F0cm1BblFVRnRibFp4eVdWdkp5VEoyVThzSURMRjF4QVhrS1BHdXBoQnhHeVNUaVEwVzBiX3RWcWcwRmxKRlRsVEdoMWV3Z29KWGdaOTJYa3k4?oc=5",
-        "time_str": "2026-11-26 07:45",
-        "timestamp": 1795650300.0
-      },
-      {
-        "source": "富聯網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "《經濟》美301調查建議稅率 台灣獲最低級別15%不疊加 - 富聯網",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2JBLXoxVUxhQzIxcEpsWFNwTEJiVGRDQnVYd0Vyc0pYV2hyeDYwM2o1ZTF6dnMwSzRDZjZhRnBTTThBazNuR0JneFJUZGZiQ0prSFNqQXZUNGRlNGFCdEw1dFBPalNvVURjWnBBRDVPcTZiUVIxeTRDU1VmM3FKYXpXSTdDMHJw?oc=5",
-        "time_str": "2026-11-26 07:51",
-        "timestamp": 1795650660.0
-      },
-      {
-        "source": "鉅亨網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "iPhone、晶片暫列美301關稅豁免！台積電、輝達鬆口氣 越南製AirPods恐遭課最高35% - 鉅亨網",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CNmUyYlRYeUtabGJncUpjdjM0SmR0OFljeXY5clplb0gtTV9sc1ZBY3JCZjZGRFgxWVIyZVVrb1lFZlpvOFFjWHhwQTV5Zkk?oc=5",
-        "time_str": "2026-11-26 07:55",
-        "timestamp": 1795650925.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "直播》美301調查對台稅率最高15％！行政院今天早上8點半召開記者會說明| 政治 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-11-26/1073775",
-        "time_str": "2026-11-26 08:09",
-        "timestamp": 1795651742.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "感恩節前美科技股走弱301新關稅成台股變數| 證券 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43bkhucjNyWXgwQXRpOUdrcmJzcFg3TC0ySnRkS2Fza3Yzc1k5aGZXR2ZiRGM2WFYweUNHSzRwOEdBOXRKcHlMQ2ZjRG1QNnVvVnN5RllpTDBFX3NBemc?oc=5",
-        "time_str": "2026-11-26 08:10",
-        "timestamp": 1795651800.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "美301調查擬對台徵15%關稅！政院08:30記者會 鄭麗君親自說明 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfa19qbTVTd2dlaVdLb1FVamNHRDQ2eVo4OUF6ZWJRTmh1Y013MG5wMkVRWnA0X0hTdzUxQjNGX201RVI3SjMtWFdhNnI5eDh0TklhelBlUXVMV1pvOFBpYg?oc=5",
-        "time_str": "2026-11-26 08:15",
-        "timestamp": 1795652100.0
       }
     ]
   }
