@@ -1105,6 +1105,28 @@ def _row_camps(cell):
     return [camp for camp, hints in CAMP_ROW_HINTS if any(h in t for h in hints)]
 
 
+GROUP_LEAK_RE = re.compile(r"^\s*(?:[-*]\s*)?\**\s*(?:泛藍傾向|泛綠傾向|泛白／第三勢力|公媒／通訊社與商業綜合)\s*\**\s*[：:]")
+
+
+def strip_group_leak(report_md):
+    """拿掉 AI 照抄在第 1 段表格前面的分組清單（12/6 試跑發生過）。只看表格前面的行。回傳 (新報告, 拿掉幾行)。"""
+    m = re.search(r"###\s*1\.(.*?)(?=\n###\s*\d\.|\Z)", report_md or "", re.S)
+    if not m:
+        return report_md, 0
+    out, removed, in_table_or_after = [], 0, False
+    for line in m.group(1).split("\n"):
+        if line.lstrip().startswith("|"):
+            in_table_or_after = True
+        if not in_table_or_after and GROUP_LEAK_RE.match(line):
+            removed += 1
+            continue
+        out.append(line)
+    if not removed:
+        return report_md, 0
+    s1 = re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+    return report_md[:m.start(1)] + s1 + report_md[m.end(1):], removed
+
+
 def fill_table_media(report_md, groups):
     """把第 1 段表格每一列的【本次上榜媒體】換成程式分組。表頭第 2 欄不是「上榜媒體」時不動。回傳 (新報告, 改了幾列)。"""
     m = re.search(r"###\s*1\.(.*?)(?=\n###\s*\d\.|\Z)", report_md or "", re.S)
@@ -1522,6 +1544,8 @@ def main():
 你是一位專精台灣政治生態、公共政策與媒體識讀的資深查核分析師。
 本時段鎖定分析的重大政治新聞議題為：【{hot_topic}】
 本時段和議題相關的原生報導共 {len(topic_articles)} 篇，陣營分布：{camp_stats_str}{dominance_guardrail}{relevant_note}
+【第 1 段表格分組（程式依預設背景光譜算好，只供填表用，不要另外列在報告裡）】
+{table_groups_str}
 
 【資料一：依發布時間由早到晚排序之原生媒體清單（已排除轉載入口）】
 {timeline_text}
@@ -1552,8 +1576,7 @@ def main():
 ---
 
 ### 1. 🧭 政黨風向與媒體立場光譜分析
-報導分為 **泛藍傾向、泛綠傾向、泛白／第三勢力、公媒／通訊社與商業綜合** 四大類。分組已由程式依「預設背景光譜」算好（如下），表格【本次上榜媒體】欄請照抄這份分組，不要把媒體移到別的列；某家媒體本篇的寫法和它平常的立場不同時，請在【主打敘事框架與具體引述】欄註明「（本篇偏○○）」。寫「（本期無）」的分類請省略那一列。
-{table_groups_str}
+報導分為 **泛藍傾向、泛綠傾向、泛白／第三勢力、公媒／通訊社與商業綜合** 四大類。分組已由程式依「預設背景光譜」算好（見上方「第 1 段表格分組」），表格【本次上榜媒體】欄請照抄那份分組，不要把媒體移到別的列，也不要把分組清單另外列在表格前面；某家媒體本篇的寫法和它平常的立場不同時，請在【主打敘事框架與具體引述】欄註明「（本篇偏○○）」。寫「（本期無）」的分類請省略那一列。
 - 請建立一個 Markdown 比較表格，欄位包含：【立場分類】、【本次上榜媒體】、【主打敘事框架與具體引述】、【試圖引導受眾相信的結論】。
 - **表格格式鐵律**：請用最精簡的 Markdown 表格寫法，每個儲存格前後只留 1 個半形空白，**嚴禁用空白補齊欄寬或對齊**，分隔列只寫 `|---|---|---|---|`。
 - **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：從資料中挑出 1～2 個「同一個數字、法條或當事人原話」，並列呈現藍白媒體與綠營媒體分別怎麼剪輯與詮釋（附上媒體名稱）。
@@ -1579,9 +1602,13 @@ def main():
 
     report_md, consistency = generate_report(analysis_prompt, timeline_text, excerpts_text)
     # 表格【本次上榜媒體】欄以程式分組為準，確保和官網光譜條、LINE 機器人、英文版一致
+    report_md, leak_removed = strip_group_leak(report_md)
+    if leak_removed:
+        print(f"拿掉 AI 照抄在表格前面的分組清單 {leak_removed} 行")
     report_md, table_rows_fixed = fill_table_media(report_md, groups)
     if table_rows_fixed:
         print(f"第 1 段表格有 {table_rows_fixed} 列的上榜媒體改成依媒體光譜分組")
+    table_note = f"{table_rows_fixed} 列" + (f"；拿掉照抄的分組清單 {leak_removed} 行" if leak_removed else "")
 
     now_tw = datetime.now(TW_TZ)
     period = current_period  # 以開始執行的時段為準，與上方防重複檢查一致
@@ -1631,7 +1658,7 @@ def main():
             relevance_line,
             f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
             f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
-            f"- 表格上榜媒體依光譜改寫：{table_rows_fixed} 列",
+            f"- 表格上榜媒體依光譜改寫：{table_note}",
             f"- 缺少的必要欄位：{'、'.join(find_missing_markers(report_md)) or '無'}",
             f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
             "",
@@ -1663,7 +1690,7 @@ def main():
         relevance_line,
         f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
         f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
-        f"- 表格上榜媒體依光譜改寫：{table_rows_fixed} 列",
+        f"- 表格上榜媒體依光譜改寫：{table_note}",
         f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
     ])
 
