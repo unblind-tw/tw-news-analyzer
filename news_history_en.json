@@ -1,5 +1,154 @@
 [
  {
+  "id": "20261206_1845",
+  "date_str": "2026-12-06 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "藍白合 黃國昌",
+  "headline": "Taiwan People's Party Chair Huang Kuo-chang criticises Kuomintang over lack of response on cooperation",
+  "what_all_sides_report": "Taiwan People's Party (TPP) Chair Huang Kuo-chang criticised the Kuomintang (KMT) for failing to respond to his calls to review inter-party cooperation regarding the 2028 election and legislative by-elections, stating he had waited a week without an answer. KMT representatives responded that reviewing cooperation takes time and does not mean rejecting the partnership. TPP figures also discussed the framework for cooperation and joint governance.",
+  "missed_if_blue_only": "Green-leaning media coverage of strong political criticisms regarding opposition infighting, alongside grassroots Kuomintang anxieties over post-election accountability.",
+  "missed_if_green_only": "Kuomintang statements emphasising that reviews take time and calls for institutionalised negotiation mechanisms, alongside TPP views on joint governance.",
+  "nobody_explained": "Neither camp explained the exact timeline or organisational procedures for the Kuomintang's formal review report, nor whether rumors of official offers for mayoral positions were substantiated.",
+  "source_trail": "The story was first reported by Mirror Daily on 5 December 2026 at 21:12 regarding Huang Kuo-chang's remarks, followed by broader media coverage after Huang's public comments on 6 December.",
+  "reliability_verdict": "Huang Kuo-chang's public criticism and the Kuomintang's official responses are confirmed facts. Rumors regarding deputy mayoral positions and the final outcome of 2028 cooperation remain political speculation and unverified claims.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Meihua News",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the Kuomintang's stance that reviewing cooperation does not equal rejecting it, highlighting party calls for institutionalised consultation and patience following the local elections."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "FTV News",
+     "TaiSounds",
+     "Newtalk",
+     "Mirror Media",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's sharp criticism of the Kuomintang for ignoring cooperation reviews, framing the situation as escalating internal tensions and friction within the pan-blue and white opposition alliance."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "MNews",
+     "Up Media",
+     "NOWnews",
+     "TTV",
+     "Taiwan Hot News"
+    ],
+    "summary": "Emphasised a comprehensive record of Huang Kuo-chang's one-week deadline complaints, Ko Wen-je's governance remarks, and the Kuomintang's response that review processes take time."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT), Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 6,
+    "green": 13,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 5,
+   "total": 30,
+   "note": "Full article text was read for 5 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Meihua News",
+    "outlet_listed": true,
+    "title_zh": "黃國昌等不到藍白合作答案 徐巧芯也喊「先問鄭麗文一下」",
+    "url": "https://www.i-meihua.com/Article/Detail/60605",
+    "time": "2026-12-06 03:30"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "黃國昌喊合作要說到做到許宇甄：彌補裂痕讓磋商機制制度化| 政治 | 要聞",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pQTRYY1ZHNlJ5YUVkWFBCUkh2VG9IODEzRE05WVpkazczS1ZWWVRSd0RrQW9TbWlzNFh5UXhpX05lRzNDT1dkN01INzNWZng4eVVXY3hB?oc=5",
+    "time": "2026-12-06 18:41"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "2028藍白合有變數？黃國昌：至今沒看到國民黨表態| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/313750",
+    "time": "2026-12-06 09:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "接新北市副市長？黃國昌反批：有人躲在背後放話",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_102295",
+    "time": "2026-12-06 00:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "黃國昌再開嗆鄭麗文！藍白合等一周沒下文 國民黨回應了",
+    "url": "https://news.ebc.net.tw/news/politics/584186",
+    "time": "2026-12-06 17:18"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "2028藍白合怎麼走？黃國昌喊檢討等1周 陳以信：檢討需要時間",
+    "url": "https://www.nownews.com/news/6898598",
+    "time": "2026-12-06 13:27"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-06 18:45"
+ },
+ {
   "id": "20261206_1145",
   "date_str": "2026-12-06 11:45",
   "period": "午報",
