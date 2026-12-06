@@ -667,6 +667,27 @@ def clean_topic(raw_topic):
     return " ".join(text.split()[:2])
 
 
+# 20261206：12/5 晚報出現「第二句同時…」「第二句亦…」，舊規則只認「第二句補充／指出…」所以漏掉；
+# 改成第 2 段（盲點）句首的「第一句／第二句／第三句」一律拿掉。第 3 段引號裡的「第二句歌詞」這類正常用法不受影響。
+LEAK_RE = re.compile(r"(^|[。：:！？\n]\**\s*)第[一二三]句(?:具體)?(?:指出|補充|說明)?[：:，,、]?")
+# AI 偶爾把欄位名稱寫錯（12/2、12/4 晚報「風總評」「風総評」；12/4 晚報「真正消息源頭]」；12/6 午報「消息源頭判定」），改回標準寫法
+LABEL_FIXES = [
+    (re.compile(r"\*\*🧭\s*風[向]?[總総总]評\*\*"), "**🧭 風向總評**"),
+    (re.compile(r"\*\*🔗\s*(?:真正)?消息源頭(?:判定)?\s*[\]］】]?\*\*"), "**🔗 真正消息源頭判定**"),
+]
+
+
+def fix_leaks_and_labels(text):
+    """第 2 段句首的「第一句／第二句」拿掉；已知的欄位名稱變體改回標準寫法。"""
+    m = re.search(r"###\s*2\.(.*?)(?=\n###\s*\d\.|\Z)", text, re.S)
+    if m:
+        s2 = LEAK_RE.sub(lambda mm: mm.group(1), m.group(1))
+        text = text[:m.start(1)] + s2 + text[m.end(1):]
+    for pat, rp in LABEL_FIXES:
+        text = pat.sub(rp, text)
+    return text
+
+
 def sanitize_report(text):
     """清除 AI 暴衝輸出的連續空白（曾單期塞入 200 萬個空白，官網資料膨脹到 11MB），並去除行尾空白。"""
     text = re.sub(r"[ \t　]{8,}", " ", text or "")
@@ -674,6 +695,7 @@ def sanitize_report(text):
     text = re.sub(r"\n{4,}", "\n\n\n", text)
     # AI 偶爾照抄提示詞裡的「第一句具體指出」「第二句補充」寫作指示（12/2 晚報發生過），這裡拿掉
     text = re.sub(r"第[一二三]句(?=具體|指出|補充|說明|[：:])(?:具體)?(?:指出|補充|說明)?[：:，,]?", "", text)
+    text = fix_leaks_and_labels(text)
     return text.strip()
 
 
@@ -761,6 +783,95 @@ def find_quote_conflicts(report_md):
     return conflicts
 
 
+# ==========================================
+# 20261206 新增的程式比對（不花 AI 費用），結果和引述問題一起送回重寫
+# - 職稱：12/5 早報同一篇裡李慧芝三處寫「行政院發言人」、一處寫「行政院秘書長」（行政院官網：秘書長是張惇涵）
+# - 媒體陣營：12/5 早報「泛綠媒體如《自由時報》與《公視新聞》」、12/4 午報「泛藍媒體（如中時新聞網、東森新聞）」，
+#   公視、東森在媒體光譜都是公媒／商業綜合，和同一篇的表格矛盾
+# ==========================================
+TITLE_WORDS = ["副秘書長", "秘書長", "發言人", "副院長", "院長", "副主席", "主席", "書記長", "幹事長", "總召", "召委",
+               "副部長", "部長", "政務次長", "次長", "副主委", "主委", "副市長", "市長", "副縣長", "縣長", "議長",
+               "副總統", "總統"]
+TITLE_NAME_RE = re.compile(
+    "(" + "|".join(TITLE_WORDS) + r")([\u4e00-\u9fff]{2,3}?)"
+    r"(?=[說表指強批回稱認提質坦呼重透則曾也已並將在與和、，。；「『：:（(）)\s]|$)"
+)
+
+
+def find_title_conflicts(report_md):
+    """同一個人名前面出現兩種以上的職稱，就列為可疑。"""
+    seen = {}
+    for m in TITLE_NAME_RE.finditer(report_md or ""):
+        seen.setdefault(m.group(2), {}).setdefault(m.group(1), 0)
+        seen[m.group(2)][m.group(1)] += 1
+    issues = []
+    for name, titles in seen.items():
+        if len(titles) >= 2:
+            listed = "、".join(f"{t}（{n} 處）" for t, n in titles.items())
+            issues.append({
+                "quote": name,
+                "problem": f"同一人「{name}」在報告中被寫成不同職稱：{listed}",
+                "source_says": "",
+                "by": "rule",
+                "kind": "title",
+            })
+    return issues
+
+
+CAMP_WORD = {"藍": "blue", "綠": "green", "白": "white"}
+CAMP_CLAIM_RE = re.compile(
+    r"泛(藍|綠|白)(?:[與和及、／/]泛?(藍|綠|白))?(?:傾向)?(?:媒體|陣營媒體|陣營|報導)?[（(]?(?:如|例如|包括)[《〈（(]?([^）)。；\n]{2,40})"
+)
+CAMP_NAME_CUT_RE = re.compile(r"[）)]|則|多|聚焦|強調|大篇幅|將|引述|報導|均|皆|都|主打|著重|側重|偏重|著墨|公媒|中立|通訊社|商業")
+
+
+def find_camp_label_mismatches(report_md):
+    """文中寫「泛綠媒體如○○」，但○○在媒體光譜不是泛綠，就列為可疑。光譜沒有的媒體不判斷。"""
+    issues, seen = [], set()
+    for m in CAMP_CLAIM_RE.finditer(report_md or ""):
+        claimed = {CAMP_WORD[m.group(1)]} | ({CAMP_WORD[m.group(2)]} if m.group(2) else set())
+        rest = CAMP_NAME_CUT_RE.split(m.group(3))[0]
+        while rest:
+            hit = None
+            for key in MEDIA_KEYS_LONGEST_FIRST:
+                i = rest.find(key)
+                if i >= 0 and (hit is None or i < hit[0]):
+                    hit = (i, key)
+            if not hit:
+                break
+            key = hit[1]
+            rest = rest[hit[0] + len(key):]
+            camp = MEDIA_RULES["media"][key]["camp"]
+            if camp in claimed or (key, camp) in seen:
+                continue
+            seen.add((key, camp))
+            claimed_text = "與".join(CAMP_LABELS[c] for c in sorted(claimed))
+            issues.append({
+                "quote": key,
+                "problem": f"報告把「{key}」寫成{claimed_text}媒體，但媒體光譜（第 1 段表格同一套分類）是「{CAMP_LABELS[camp]}」",
+                "source_says": "",
+                "by": "rule",
+                "kind": "camp",
+            })
+    return issues
+
+
+NON_BIG5_WHITELIST = set("崐")  # 傅崐萁的「崐」不在 Big5，但是正確的人名用字
+
+
+def find_non_traditional_chars(text):
+    """列出不在 Big5 的漢字（例：12/4 晚報的日文漢字「総」），只寫進 Summary 提醒，不改內容。"""
+    out = []
+    for ch in sorted(set(re.findall(r"[\u4e00-\u9fff\u3400-\u4dbf]", text or ""))):
+        if ch in NON_BIG5_WHITELIST:
+            continue
+        try:
+            ch.encode("big5")
+        except UnicodeEncodeError:
+            out.append(ch)
+    return out
+
+
 def parse_json_loose(text):
     t = (text or "").strip()
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
@@ -777,18 +888,19 @@ def check_consistency_ai(report_md, timeline_text, excerpts_text, suspects):
     """多一次便宜的 AI 呼叫，檢查引述與發言者是否一致。回傳 (問題清單, 是否完成)；呼叫或解析失敗時不擋報告。"""
     suspects_text = "\n".join(f"- 「{s['quote']}」：{s['problem']}" for s in suspects) or "（無）"
     prompt = f"""你是報告校對員。下面是一份台灣政治新聞分析報告，以及產生這份報告所依據的資料。
-請只檢查「引述與發言者」是否一致，不要評論其他內容，也不要改寫報告。
+請只檢查「引述與發言者」以及「人物職稱」是否一致，不要評論其他內容，也不要改寫報告。
 
-只找這兩種問題：
+只找這三種問題：
 A. 同一句引述或同一個說法，在報告的不同地方被歸給不同的人或不同陣營（例如一處寫綠委說、另一處寫藍委說）。
 B. 報告寫的發言者，和資料中的標題或內文明顯矛盾（例如資料標題寫「綠委」，報告寫成「藍委」）。
+C. 同一個人在報告不同地方被寫成不同職稱（例如一處寫「行政院發言人」、另一處寫「行政院秘書長」），或報告寫的職稱和資料明顯矛盾。
 
-以下不算問題：措辭不同但發言者相同；不同的人各自說了類似的話，而且資料支持；資料沒有提到、無法判斷的情況。
+以下不算問題：措辭不同但發言者相同；不同的人各自說了類似的話，而且資料支持；資料沒有提到、無法判斷的情況；同一人同時具有兩種身分而資料也這樣寫（例如立委兼黨團總召）。
 
 請輸出 JSON，格式如下，沒有問題就輸出 {{"issues":[]}}：
-{{"issues":[{{"quote":"報告中有問題的引述，逐字照抄引號內的文字","problem":"一句話說明哪裡矛盾","source_says":"資料顯示的發言者；資料無法確認就寫「無法確認」"}}]}}
+{{"issues":[{{"type":"A、B 或 C","quote":"A、B 類：報告中有問題的引述，逐字照抄引號內的文字；C 類：那個人的姓名","problem":"一句話說明哪裡矛盾","source_says":"資料顯示的發言者或職稱；資料無法確認就寫「無法確認」"}}]}}
 
-【程式初步比對發現的可疑引述】
+【程式初步比對發現的可疑項目】
 {suspects_text}
 
 【報告】
@@ -816,6 +928,7 @@ B. 報告寫的發言者，和資料中的標題或內文明顯矛盾（例如�
                 "problem": problem[:120],
                 "source_says": str(it.get("source_says") or "").strip()[:60],
                 "by": "ai",
+                "kind": "title" if str(it.get("type") or "").strip().upper().startswith("C") else "quote",
             })
         return issues, True
     except Exception as e:
@@ -825,14 +938,15 @@ B. 報告寫的發言者，和資料中的標題或內文明顯矛盾（例如�
 
 def run_consistency(report_md, timeline_text, excerpts_text):
     """回傳 (問題清單, AI 檢查是否完成)。程式內建比對一定會跑；AI 檢查可關閉，失敗也不擋報告。"""
-    suspects = find_quote_conflicts(report_md)
+    suspects = find_quote_conflicts(report_md) + find_title_conflicts(report_md)
+    camp_issues = find_camp_label_mismatches(report_md)  # 依媒體光譜判斷，結果確定，不必再問 AI
     if not CONSISTENCY_CHECK_AI or not API_KEY:
-        return suspects, False
+        return suspects + camp_issues, False
     ai_issues, ok = check_consistency_ai(report_md, timeline_text, excerpts_text, suspects)
     if not ok:
-        return suspects, False
+        return suspects + camp_issues, False
     ai_quotes = {it["quote"] for it in ai_issues if it["quote"]}
-    return ai_issues + [s for s in suspects if s["quote"] not in ai_quotes], True
+    return ai_issues + [s for s in suspects if s["quote"] not in ai_quotes] + camp_issues, True
 
 
 def build_feedback(missing, issues):
@@ -840,9 +954,22 @@ def build_feedback(missing, issues):
     for mk in missing:
         lines.append(f"- 找不到規定的欄位「{mk}」（漏寫、內容太短，或欄位名稱被改字）：請逐字使用上方格式中的欄位名稱，並把內容寫完整。")
     for it in issues:
-        q = f"「{it['quote']}」" if it.get("quote") else "某句引述"
+        kind = it.get("kind", "quote")
         says = it.get("source_says") or ""
         says_text = f"資料顯示：{says}。" if says and says != "無法確認" else ""
+        if kind == "title":
+            lines.append(
+                f"- 職稱前後不一致：{it['problem']}。{says_text}"
+                "請以資料一、資料二的寫法為準，全篇統一用同一個職稱；資料沒寫職稱就只寫姓名，不要自行加上職稱。"
+            )
+            continue
+        if kind == "camp":
+            lines.append(
+                f"- 媒體陣營寫錯：{it['problem']}。文中提到某家媒體屬於哪個陣營時，要和「預設背景光譜」及第 1 段表格一致；"
+                "公媒、通訊社或商業綜合媒體請寫「公媒」或「中立媒體」，不要歸進藍、綠、白。"
+            )
+            continue
+        q = f"「{it['quote']}」" if it.get("quote") else "某句引述"
         lines.append(
             f"- 引述{q}的發言者有問題：{it['problem']}。{says_text}"
             "請回到資料一、資料二確認是誰說的，全篇寫法要一致；"
@@ -943,7 +1070,7 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
             valid = cand if score(cand) <= score(valid) else valid
             break
         valid = cand
-        first_issue_quotes = {it["quote"] for it in issues if it["quote"]}
+        first_issue_quotes = {it["quote"] for it in issues if it["quote"] and it.get("kind", "quote") == "quote"}
         feedback = build_feedback(missing, issues)
         rewritten = True
         print("附上問題，請 AI 重寫一次…")
@@ -959,7 +1086,8 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
         # 只拿掉「重寫前後都有問題」或程式比對確定前後矛盾的引述，避免 AI 檢查一次誤判就刪句子
         persistent = [
             it["quote"] for it in issues
-            if it["quote"] and it["quote"] in report_md and (it["by"] == "rule" or it["quote"] in first_issue_quotes)
+            if it.get("kind", "quote") == "quote"
+            and it["quote"] and it["quote"] in report_md and (it["by"] == "rule" or it["quote"] in first_issue_quotes)
         ]
         trimmed, removed = remove_quote_sentences(report_md, persistent) if rewritten else (report_md, 0)
         if removed and not validate_report(trimmed) and not find_missing_markers(trimmed):
@@ -1111,7 +1239,9 @@ def main():
 3. **強制出處括號**：所有資訊落差與盲點句尾，一律附上實際有報導該資訊的媒體出處，例如 `（見中央社、自由時報報導）`，把主觀評論轉化為客觀可查證的「資訊覆蓋差」。
 4. **拒絕貼標籤與偽均衡**：不預設任何媒體絕對中立，亦不各打五十大板。誰的標題煽動、誰平實引述數據、誰刻意省略關鍵前提，皆依實際文本客觀點出。
 5. **引述與發言者前後一致**：同一句引述在全篇只能歸給同一位發言者或同一個陣營；資料無法確認發言者屬於哪個陣營時，寫「有立委」「有黨內人士」等不指明陣營的說法，不要自行推測。
-6. **欄位名稱逐字保留**：下方格式中的粗體欄位名稱（例如【多方對照事實摘要】、「只看泛藍／泛白媒體的受眾盲點」、各陣營都沒講的「缺失拼圖」）必須一字不改地寫出來，網站靠這些名稱顯示內容。
+6. **欄位名稱逐字保留**：下方格式中的粗體欄位名稱（例如【多方對照事實摘要】、「只看泛藍／泛白媒體的受眾盲點」、「🧭 風向總評」、「🔗 真正消息源頭判定」、各陣營都沒講的「缺失拼圖」）必須一字不改地寫出來，網站靠這些名稱顯示內容。
+7. **媒體陣營與光譜一致**：全文任何地方提到某家媒體屬於哪個陣營（例如「泛綠媒體如…」），都必須和上方「預設背景光譜」以及第 1 段表格的分類一致；公媒、通訊社或商業綜合媒體（例如公視、中央社、東森、ETtoday）請寫「公媒」或「中立媒體」，不要歸進藍、綠、白。
+8. **人物職稱前後一致**：同一人在全篇只能用同一個職稱，並以資料一、資料二的寫法為準；資料沒寫職稱就只寫姓名，不要自行加上或改寫職稱。
 
 請嚴格依照以下標題與格式輸出繁體中文 Markdown 報告（不要在開頭加任何問候語）：
 
@@ -1134,9 +1264,9 @@ def main():
 - **🧭 風向總評**：2～3 句總結目前是哪一方掌握議題設定權（Agenda Setting）與實質攻防焦點。
 
 ### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）
-交叉比對不同陣營報導的「資訊覆蓋差」，揪出選擇性揭露的具體事實（**格式鐵律**：請務必嚴格保留以下兩個粗體子標題，且每個盲點請寫成 **同一行內 2～3 句具體事實，以句號「。」分隔**，每句皆須帶具體內容與 `(見OO媒體報導)` 出處括號，不要再另開次層換行清單；下方的「第一句／第二句」只是寫作說明，**請直接寫內容，不要寫出「第一句」「第二句」等字樣**）：
-- **只看泛藍／泛白媒體的受眾盲點**：第一句具體指出藍白報導漏掉的執政方數據、法理依據或完整原話（見OO、XX報導）。第二句補充另一項被淡化的脈絡或公媒查證細節（見OO報導）。
-- **只看泛綠媒體的受眾盲點**：第一句具體指出綠營報導漏掉的在野黨核心質疑、預算／程序細節或民間反彈依據（見OO、XX報導）。第二句補充第三勢力或中立機構的不同觀點（見OO報導）。
+交叉比對不同陣營報導的「資訊覆蓋差」，揪出選擇性揭露的具體事實（**格式鐵律**：請務必嚴格保留以下兩個粗體子標題，且每個盲點請寫成 **同一行內 2～3 句具體事實，以句號「。」分隔**，每句皆須帶具體內容與 `(見OO媒體報導)` 出處括號，不要再另開次層換行清單；冒號後面括號裡是寫作說明，**請直接寫內容，不要照抄括號裡的說明**）：
+- **只看泛藍／泛白媒體的受眾盲點**：（寫藍白報導漏掉的執政方數據、法理依據或完整原話，附出處；再補一項被淡化的脈絡或公媒查證細節，附出處）
+- **只看泛綠媒體的受眾盲點**：（寫綠營報導漏掉的在野黨核心質疑、預算／程序細節或民間反彈依據，附出處；再補第三勢力或中立機構的不同觀點，附出處）
 
 ### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核
 - **🕒 傳播時間軸還原**：哪一家原生媒體在幾點幾分率先發布第一篇報導？隨後各陣營媒體如何接力擴散、改寫標題或發動反擊？
@@ -1190,6 +1320,7 @@ def main():
             f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
             f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
             f"- 缺少的必要欄位：{'、'.join(find_missing_markers(report_md)) or '無'}",
+            f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
             "",
             "<details><summary>報告全文</summary>",
             "",
@@ -1218,6 +1349,7 @@ def main():
         f"- 報導 {len(compact_sources)} 篇；網頁內文 {page_count} 篇、只有摘要 {len(fulltext_excerpts) - page_count} 篇",
         f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
         f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+        f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
     ])
 
 
@@ -1262,9 +1394,11 @@ def check_entry(entry_id):
              f"- AI 檢查：{'已完成' if ai_done else '未執行（沒有金鑰或已關閉）'}",
              f"- 缺少的必要欄位：{'、'.join(find_missing_markers(entry.get('report', ''))) or '無'}"]
     if issues:
-        lines += [f"- ⚠️（{it['by']}）「{it['quote']}」{it['problem']}｜資料顯示：{it.get('source_says') or '—'}" for it in issues]
+        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營"}
+        lines += [f"- ⚠️（{it['by']}／{kind_name.get(it.get('kind', 'quote'), '引述')}）「{it['quote']}」{it['problem']}｜資料顯示：{it.get('source_says') or '—'}" for it in issues]
     else:
-        lines.append("- 沒有發現引述前後不一致")
+        lines.append("- 沒有發現引述、職稱或媒體陣營前後不一致")
+    lines.append(f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(entry.get('report', ''))) or '無'}")
     write_summary(lines)
 
 
