@@ -319,6 +319,111 @@ def fetch_bing_rss(query, max_items=25, sort_by_date=False):
     return articles
 
 
+# ==========================================
+# 20261206：來源和議題的相關性篩選
+# 12/6 早報「奶昔大哥 入黨」30 篇裡約 25 篇和議題無關（Google News 搜尋混進氣溫、槍擊、公益募款等新聞），
+# 其中 22 篇是綠營媒體，官網光譜條和交給 AI 的陣營篇數都被灌水。
+# 做法：標題或導言含議題關鍵字的直接保留；不含的有 RELEVANCE_AI_MIN 篇以上時，多一次 AI 判斷是不是同一事件；
+# 篇數不夠就少收，不用無關報導補滿 30 篇。
+# ==========================================
+RELEVANCE_AI_MIN = 3       # 標題、導言都沒有關鍵字的報導達到這個篇數，才請 AI 判斷（1～2 篇直接保留）
+RELEVANCE_AI_MAX_ITEMS = 60
+RELEVANCE_LOW_WARN = 10    # 相關報導少於這個篇數時，在 Summary 提醒
+_FW_DIGITS = str.maketrans("０１２３４５６７８９", "0123456789")
+
+
+def _norm_for_match(text):
+    t = (text or "").translate(_FW_DIGITS).replace("臺", "台")
+    t = re.sub(r"[兩二]萬", "2萬", t)
+    t = t.replace("一萬", "1萬")
+    return re.sub(r"\s+", "", t)
+
+
+def _topic_grams(word):
+    w = _norm_for_match(word)
+    if len(w) <= 2:
+        return [w] if w else []
+    return [w[i:i + 2] for i in range(len(w) - 1)]
+
+
+def topic_match(article, hot_topic):
+    """標題（去掉「 - 媒體名」）或導言是否含議題關鍵字。
+    每個關鍵字切成兩字一組，命中一半以上就算含有，例如「立委補選」也認得「補選立委」、「普發2萬」也認得「普發兩萬」；
+    「奶昔大哥」要命中 2 組，只有「大哥」兩個字不算。"""
+    text = _norm_for_match((article.get("title") or "").split(" - ")[0] + " " + (article.get("snippet") or ""))
+    for word in [w for w in (hot_topic or "").split() if w]:
+        grams = _topic_grams(word)
+        if not grams:
+            continue
+        hit = sum(1 for g in grams if g in text)
+        if hit >= max(1, -(-len(grams) // 2)):
+            return True
+    return False
+
+
+def judge_relevance_ai(hot_topic, matched, unmatched):
+    """請 AI 判斷標題沒有關鍵字的報導是不是同一事件。回傳 (相關的 unmatched 索引集合, 是否完成)。"""
+    examples = "\n".join(f"- {a['title'].split(' - ')[0]}" for a in matched[:12]) or "（無）"
+    items = []
+    for i, a in enumerate(unmatched[:RELEVANCE_AI_MAX_ITEMS], 1):
+        snip = f"｜導言：{a['snippet'][:80]}" if a.get("snippet") else ""
+        items.append(f"{i}. [{a['source']}] {a['title'].split(' - ')[0]}{snip}")
+    prompt = f"""你是新聞編輯。本期要分析的台灣政治事件，搜尋關鍵字是【{hot_topic}】。
+「已確認相關」是標題含有關鍵字的報導，代表這個事件；「待判斷」是標題沒有關鍵字的報導。
+請判斷每一篇待判斷的報導，是不是在報導同一個事件，或這個事件的直接後續、當事人回應、相關爭議。
+只是同一個政黨或同一個人的其他新聞、一般選舉新聞，或和政治無關的社會、天氣、生活新聞，都不算相關。
+
+【已確認相關】
+{examples}
+
+【待判斷】
+{chr(10).join(items)}
+
+請只輸出 JSON：{{"related":[相關報導的編號]}}；都不相關就輸出 {{"related":[]}}。
+"""
+    try:
+        raw = call_gemini(prompt, model=TOPIC_MODEL, thinking_budget=0, max_output_tokens=512, json_mode=True)
+        data = parse_json_loose(raw)
+        related = set()
+        for x in data.get("related") or []:
+            try:
+                n = int(x)
+            except (TypeError, ValueError):
+                continue
+            if 1 <= n <= len(items):
+                related.add(n - 1)
+        return related, True
+    except Exception as e:
+        print(f"⚠️ 相關性 AI 判斷未完成（{e}），改用關鍵字比對結果")
+        return set(), False
+
+
+def filter_relevant(articles, hot_topic):
+    """回傳 (相關報導, 統計)。統計：method＝all_match／kept_few／ai／rule／no_key，dropped＝篩掉篇數。"""
+    matched = [a for a in articles if topic_match(a, hot_topic)]
+    unmatched = [a for a in articles if not topic_match(a, hot_topic)]
+    if not unmatched:
+        return articles, {"method": "all_match", "dropped": 0}
+    if len(unmatched) < RELEVANCE_AI_MIN:
+        return articles, {"method": "kept_few", "dropped": 0}
+    if API_KEY:
+        related, ok = judge_relevance_ai(hot_topic, matched, unmatched)
+        if ok:
+            keep_ids = {id(a) for a in matched} | {id(unmatched[i]) for i in related}
+            kept = [a for a in articles if id(a) in keep_ids]
+            dropped = [a for a in articles if id(a) not in keep_ids]
+            for a in dropped[:40]:
+                print(f"  篩掉（AI 判斷無關）：[{a['source']}] {a['title'][:50]}")
+            return kept, {"method": "ai", "dropped": len(dropped)}
+        method = "rule"
+    else:
+        method = "no_key"
+    # AI 沒有完成：關鍵字比對有 3 篇以上才篩，否則維持原樣（避免只剩 1、2 篇）
+    if len(matched) >= 3:
+        return matched, {"method": method, "dropped": len(unmatched)}
+    return articles, {"method": method + "_kept", "dropped": 0}
+
+
 def fetch_topic_articles(hot_topic, pool):
     """
     結合 Google News RSS 與 Bing News RSS 抓取原生媒體報導。
@@ -372,8 +477,10 @@ def fetch_topic_articles(hot_topic, pool):
 
     for q in queries_to_try:
         merge_batch(fetch_rss(q, max_items=35))
-        print(f"Google 查詢「{q}」後，累計不重複原生報導：{len(merged_map)} 篇")
-        if len(merged_map) >= 15:
+        # 20261206：改用「標題含關鍵字」的篇數判斷夠不夠，無關報導多的時候會繼續放寬時間範圍多找一些
+        n_match = sum(1 for a in merged_map.values() if topic_match(a, hot_topic))
+        print(f"Google 查詢「{q}」後，累計不重複原生報導：{len(merged_map)} 篇（標題含關鍵字 {n_match} 篇）")
+        if n_match >= 15:
             break
     FETCH_STATS["google"] = len(merged_map)
 
@@ -392,9 +499,30 @@ def fetch_topic_articles(hot_topic, pool):
     print(f"合併 Bing News 備援與直連網址後，累計不重複原生報導：{len(merged_map)} 篇")
 
     merged = list(merged_map.values())
+    merged, rel = filter_relevant(merged, hot_topic)
+    FETCH_STATS["relevant"] = len(merged)
+    FETCH_STATS["dropped"] = rel["dropped"]
+    FETCH_STATS["relevance"] = rel["method"]
+    print(f"相關性篩選（{rel['method']}）：保留 {len(merged)} 篇，篩掉 {rel['dropped']} 篇")
+
     if len(merged) < 6:
-        print("樣本數仍過少，回退採用綜合政治新聞池前 25 篇")
+        # 相關報導太少：只補綜合政治新聞池裡標題含關鍵字的報導，不拿無關報導補滿
+        seen = {normalize_title(a["title"]) for a in merged}
+        added = 0
+        for a in pool:
+            nt = normalize_title(a["title"])
+            if nt and nt not in seen and topic_match(a, hot_topic):
+                merged.append(a)
+                seen.add(nt)
+                added += 1
+        if added:
+            FETCH_STATS["pool_added"] = added
+            FETCH_STATS["relevant"] = len(merged)
+            print(f"相關報導不足 6 篇，從綜合政治新聞池補上 {added} 篇含關鍵字的報導")
+    if len(merged) < 3:
+        print("相關報導不到 3 篇，回退採用綜合政治新聞池前 25 篇")
         FETCH_STATS["fetchable"] = 0
+        FETCH_STATS["fallback"] = "pool"
         return pool[:25]
 
     # 保留 30 篇：先留「有原始網址、72 小時內」的報導（最多 15 篇），其餘名額依時間由新到舊補滿。
@@ -872,6 +1000,151 @@ def find_non_traditional_chars(text):
     return out
 
 
+# 20261206：12/6 早報出現「單一來源風險控管（30/25分）」，四項加總 70 也等於總分，所以舊檢查沒抓到。
+# 分項寫法和官網 app.py 解析分項的規則一致（例：「具名來源（25/25分）」）
+SUBSCORE_NAMES = ("具名來源", "跨陣營共識", "具體數據與文本", "單一來源風險控管")
+SUBSCORE_RE = re.compile(r"(具名來源|跨陣營共識|具體數據與文本|單一來源風險控管)\s*[\(（]\s*(\d{1,3})\s*[/／]\s*25\s*分?\s*[\)）]")
+
+
+def parse_scores(report_md):
+    """回傳 (總分或 None, {分項名稱: 分數})；同一分項只取第一次出現。"""
+    m = re.search(SCORE_PATTERN, report_md or "")
+    total = int(m.group(1)) if m else None
+    subs = {}
+    for mm in SUBSCORE_RE.finditer(report_md or ""):
+        subs.setdefault(mm.group(1), int(mm.group(2)))
+    return total, subs
+
+
+def find_score_problems(report_md):
+    """每個分項不能超過 25 分，四項加總要等於總分。四項沒寫齊時不判斷（格式由其他檢查負責）。"""
+    total, subs = parse_scores(report_md)
+    if total is None or len(subs) < len(SUBSCORE_NAMES):
+        return []
+    problems = []
+    over = [f"{n} {v}/25" for n, v in subs.items() if v > 25]
+    if over:
+        problems.append("分項超過滿分 25 分：" + "、".join(over))
+    s = sum(subs.values())
+    if s != total:
+        problems.append(f"四項加總 {s} 分，和總分 {total} 分不同")
+    if not problems:
+        return []
+    return [{"quote": "消息可靠度評分", "problem": "；".join(problems), "source_says": "", "by": "rule", "kind": "score"}]
+
+
+def fix_scores(report_md):
+    """最後手段：重寫後評分仍有誤，把超過 25 的分項改成 25，總分改成四項加總。"""
+    total, subs = parse_scores(report_md)
+    if total is None or len(subs) < len(SUBSCORE_NAMES):
+        return report_md
+    capped = {n: min(v, 25) for n, v in subs.items()}
+    done = set()
+
+    def rep_sub(mm):
+        name = mm.group(1)
+        if name in done:
+            return mm.group(0)
+        done.add(name)
+        return mm.group(0)[:mm.start(2) - mm.start(0)] + str(capped[name]) + mm.group(0)[mm.end(2) - mm.start(0):]
+
+    text = SUBSCORE_RE.sub(rep_sub, report_md)
+    m = re.search(SCORE_PATTERN, text)
+    if m:
+        text = text[:m.start(1)] + str(sum(capped.values())) + text[m.end(1):]
+    return text
+
+
+# 20261206：第 1 段表格「本次上榜媒體」欄改由程式依媒體光譜填入（交接單 v2 第 3 項，採做法 A）。
+# 舊版讓 AI 依當篇用詞調整陣營，12/6 早報把壹蘋放進泛綠列、12/6 晚報把三立放進公媒列，
+# 和官網光譜條、LINE 機器人、英文版（都照 media_spectrum.json 算）不一致。
+CAMP_KEY_BY_LABEL = {v: k for k, v in CAMP_LABELS.items()}
+CAMP_ROW_HINTS = (
+    ("blue", ("泛藍",)),
+    ("green", ("泛綠",)),
+    ("white", ("泛白", "第三勢力")),
+    ("neutral", ("公媒", "通訊社", "商業綜合", "中立")),
+)
+NO_MEDIA_TEXT = "（本期無）"
+
+
+def camp_groups(articles):
+    """依媒體光譜分組：{camp: [媒體名稱, ...]}，同一家媒體只列一次（別名合併），篇數多的排前面。"""
+    counts = {k: Counter() for k in CAMP_LABELS}
+    raw_names = {}
+    first_seen = {}
+    for i, a in enumerate(articles):
+        raw = (a.get("source") or "").strip() or "未知媒體"
+        camp = CAMP_KEY_BY_LABEL.get(classify_camp_bucket(raw), "neutral")
+        key = canonical_outlet(raw) or raw
+        counts[camp][key] += 1
+        raw_names.setdefault((camp, key), Counter())[raw] += 1
+        first_seen.setdefault((camp, key), i)
+
+    def display(camp, key):
+        # 顯示報導上實際的媒體名稱（例：光譜代表名稱「東森」→「東森新聞」）；別名（news.nextapple）不顯示
+        names = raw_names[(camp, key)]
+        good = [n for n, _ in names.most_common() if key in n]
+        return good[0] if good else key
+
+    return {
+        camp: [display(camp, k) for k in sorted(c, key=lambda k: (-c[k], first_seen[(camp, k)]))]
+        for camp, c in counts.items()
+    }
+
+
+def camp_groups_text(groups):
+    return "\n".join(
+        f"- {CAMP_LABELS[camp]}：{'、'.join(groups[camp]) or NO_MEDIA_TEXT}"
+        for camp in ("blue", "green", "white", "neutral")
+    )
+
+
+def _row_camps(cell):
+    t = re.sub(r"[*\s]", "", cell or "")
+    return [camp for camp, hints in CAMP_ROW_HINTS if any(h in t for h in hints)]
+
+
+def fill_table_media(report_md, groups):
+    """把第 1 段表格每一列的【本次上榜媒體】換成程式分組。表頭第 2 欄不是「上榜媒體」時不動。回傳 (新報告, 改了幾列)。"""
+    m = re.search(r"###\s*1\.(.*?)(?=\n###\s*\d\.|\Z)", report_md or "", re.S)
+    if not m:
+        return report_md, 0
+    lines = m.group(1).split("\n")
+    header_ok, changed = None, 0
+    for i, line in enumerate(lines):
+        if not line.lstrip().startswith("|"):
+            if header_ok is not None:
+                break  # 表格結束
+            continue
+        cells = line.split("|")
+        if len(cells) < 4:
+            continue
+        if header_ok is None:
+            header_ok = "上榜" in cells[2] or "媒體" in cells[2]
+            if not header_ok:
+                return report_md, 0
+            continue
+        if re.fullmatch(r"\s*:?-{3,}:?\s*", cells[1]):
+            continue  # 分隔列
+        camps = _row_camps(cells[1])
+        if not camps:
+            continue
+        names = [n for c in camps for n in groups.get(c, [])]
+        old = cells[2]
+        lead = old[: len(old) - len(old.lstrip())]
+        trail = old[len(old.rstrip()):]
+        new = lead + ("、".join(names) or NO_MEDIA_TEXT) + trail
+        if new != old:
+            cells[2] = new
+            lines[i] = "|".join(cells)
+            changed += 1
+    if not changed:
+        return report_md, 0
+    s1 = "\n".join(lines)
+    return report_md[:m.start(1)] + s1 + report_md[m.end(1):], changed
+
+
 def parse_json_loose(text):
     t = (text or "").strip()
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
@@ -940,6 +1213,7 @@ def run_consistency(report_md, timeline_text, excerpts_text):
     """回傳 (問題清單, AI 檢查是否完成)。程式內建比對一定會跑；AI 檢查可關閉，失敗也不擋報告。"""
     suspects = find_quote_conflicts(report_md) + find_title_conflicts(report_md)
     camp_issues = find_camp_label_mismatches(report_md)  # 依媒體光譜判斷，結果確定，不必再問 AI
+    camp_issues += find_score_problems(report_md)          # 評分分項超過 25 或加總不符，也是程式就能確定
     if not CONSISTENCY_CHECK_AI or not API_KEY:
         return suspects + camp_issues, False
     ai_issues, ok = check_consistency_ai(report_md, timeline_text, excerpts_text, suspects)
@@ -961,6 +1235,12 @@ def build_feedback(missing, issues):
             lines.append(
                 f"- 職稱前後不一致：{it['problem']}。{says_text}"
                 "請以資料一、資料二的寫法為準，全篇統一用同一個職稱；資料沒寫職稱就只寫姓名，不要自行加上職稱。"
+            )
+            continue
+        if kind == "score":
+            lines.append(
+                f"- 消息可靠度評分有誤：{it['problem']}。四個分項每項最高 25 分，請依給分說明重新評分，"
+                "總分必須等於四項加總。"
             )
             continue
         if kind == "camp":
@@ -1077,6 +1357,14 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
 
     report_md, missing, issues, ai_done = valid
     info = {"status": "ok", "ai_checked": ai_done}
+    if any(it.get("kind") == "score" for it in issues):
+        # 最後手段：評分仍有誤，把超過 25 的分項改成 25、總分改成四項加總
+        fixed = fix_scores(report_md)
+        if fixed != report_md and not find_score_problems(fixed) and not validate_report(fixed):
+            print("重寫後評分仍有誤，已把分項上限改回 25 分、總分改成四項加總")
+            report_md = fixed
+            issues = [it for it in issues if it.get("kind") != "score"]
+            info["score_fixed"] = True
     if rewritten:
         info["status"] = "rewritten" if not issues and not missing else "flagged"
     elif issues or missing:
@@ -1184,6 +1472,14 @@ def main():
         f"泛白／第三勢力 {camp_counts['泛白／第三勢力']} 篇｜"
         f"公媒／通訊社與商業綜合 {camp_counts['公媒／通訊社與商業綜合']} 篇"
     )
+    groups = camp_groups(topic_articles)
+    table_groups_str = camp_groups_text(groups)
+    relevant_note = ""
+    if len(topic_articles) < RELEVANCE_LOW_WARN:
+        relevant_note = (
+            f"\n⚠️【報導篇數提醒】：本時段和議題相關的原生報導只有 {len(topic_articles)} 篇，"
+            "請依實際篇數下結論，不要寫成大規模報導或延燒。"
+        )
     dominance_guardrail = ""
     if camp_counts["泛藍傾向"] < 2 or camp_counts["泛綠傾向"] < 2:
         dominance_guardrail = (
@@ -1225,7 +1521,7 @@ def main():
     analysis_prompt = f"""
 你是一位專精台灣政治生態、公共政策與媒體識讀的資深查核分析師。
 本時段鎖定分析的重大政治新聞議題為：【{hot_topic}】
-本時段原生媒體陣營分布：{camp_stats_str}{dominance_guardrail}
+本時段和議題相關的原生報導共 {len(topic_articles)} 篇，陣營分布：{camp_stats_str}{dominance_guardrail}{relevant_note}
 
 【資料一：依發布時間由早到晚排序之原生媒體清單（已排除轉載入口）】
 {timeline_text}
@@ -1256,7 +1552,8 @@ def main():
 ---
 
 ### 1. 🧭 政黨風向與媒體立場光譜分析
-請結合「預設背景光譜」與「本篇實際標題／內文用詞」，將報導歸類為 **泛綠傾向、泛藍傾向、泛白／第三勢力傾向、公媒／通訊社與商業綜合** 四大類：
+報導分為 **泛藍傾向、泛綠傾向、泛白／第三勢力、公媒／通訊社與商業綜合** 四大類。分組已由程式依「預設背景光譜」算好（如下），表格【本次上榜媒體】欄請照抄這份分組，不要把媒體移到別的列；某家媒體本篇的寫法和它平常的立場不同時，請在【主打敘事框架與具體引述】欄註明「（本篇偏○○）」。寫「（本期無）」的分類請省略那一列。
+{table_groups_str}
 - 請建立一個 Markdown 比較表格，欄位包含：【立場分類】、【本次上榜媒體】、【主打敘事框架與具體引述】、【試圖引導受眾相信的結論】。
 - **表格格式鐵律**：請用最精簡的 Markdown 表格寫法，每個儲存格前後只留 1 個半形空白，**嚴禁用空白補齊欄寬或對齊**，分隔列只寫 `|---|---|---|---|`。
 - **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：從資料中挑出 1～2 個「同一個數字、法條或當事人原話」，並列呈現藍白媒體與綠營媒體分別怎麼剪輯與詮釋（附上媒體名稱）。
@@ -1281,6 +1578,10 @@ def main():
 """
 
     report_md, consistency = generate_report(analysis_prompt, timeline_text, excerpts_text)
+    # 表格【本次上榜媒體】欄以程式分組為準，確保和官網光譜條、LINE 機器人、英文版一致
+    report_md, table_rows_fixed = fill_table_media(report_md, groups)
+    if table_rows_fixed:
+        print(f"第 1 段表格有 {table_rows_fixed} 列的上榜媒體改成依媒體光譜分組")
 
     now_tw = datetime.now(TW_TZ)
     period = current_period  # 以開始執行的時段為準，與上方防重複檢查一致
@@ -1313,12 +1614,24 @@ def main():
         "sources": compact_sources
     }
 
+    method_name = {"all_match": "全部含關鍵字", "kept_few": "不含關鍵字的只有 1～2 篇，直接保留",
+                   "ai": "AI 判斷", "rule": "AI 未完成，改用關鍵字比對", "no_key": "關鍵字比對",
+                   "rule_kept": "AI 未完成，含關鍵字的不到 3 篇，未篩", "no_key_kept": "含關鍵字的不到 3 篇，未篩"}
+    relevance_line = (
+        f"- 來源相關性：保留 {len(compact_sources)} 篇、篩掉 {FETCH_STATS.get('dropped', 0)} 篇無關報導"
+        f"（{method_name.get(FETCH_STATS.get('relevance'), FETCH_STATS.get('relevance') or '—')}）"
+        + (f"｜⚠️ 相關報導不到 {RELEVANCE_LOW_WARN} 篇" if len(compact_sources) < RELEVANCE_LOW_WARN else "")
+        + ("｜⚠️ 相關報導不到 3 篇，改用綜合政治新聞池" if FETCH_STATS.get("fallback") == "pool" else "")
+    )
+
     if DRY_RUN:
         write_summary([
             f"### 🧪 試跑（不寫入 news_history.json）：{hot_topic}",
             f"- 報導 {len(compact_sources)} 篇；網頁內文 {page_count} 篇、只有摘要 {len(fulltext_excerpts) - page_count} 篇",
+            relevance_line,
             f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
             f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+            f"- 表格上榜媒體依光譜改寫：{table_rows_fixed} 列",
             f"- 缺少的必要欄位：{'、'.join(find_missing_markers(report_md)) or '無'}",
             f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
             "",
@@ -1347,8 +1660,10 @@ def main():
     write_summary([
         f"### {now_tw:%Y-%m-%d} {period}：{hot_topic}",
         f"- 報導 {len(compact_sources)} 篇；網頁內文 {page_count} 篇、只有摘要 {len(fulltext_excerpts) - page_count} 篇",
+        relevance_line,
         f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
         f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+        f"- 表格上榜媒體依光譜改寫：{table_rows_fixed} 列",
         f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
     ])
 
@@ -1394,11 +1709,21 @@ def check_entry(entry_id):
              f"- AI 檢查：{'已完成' if ai_done else '未執行（沒有金鑰或已關閉）'}",
              f"- 缺少的必要欄位：{'、'.join(find_missing_markers(entry.get('report', ''))) or '無'}"]
     if issues:
-        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營"}
+        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營", "score": "評分"}
         lines += [f"- ⚠️（{it['by']}／{kind_name.get(it.get('kind', 'quote'), '引述')}）「{it['quote']}」{it['problem']}｜資料顯示：{it.get('source_says') or '—'}" for it in issues]
     else:
-        lines.append("- 沒有發現引述、職稱或媒體陣營前後不一致")
+        lines.append("- 沒有發現引述、職稱、媒體陣營或評分的問題")
     lines.append(f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(entry.get('report', ''))) or '無'}")
+    # 試算來源相關性（不改資料）：這一期如果用新的篩選規則，會篩掉哪些報導
+    srcs = [dict(a) for a in entry.get("sources", [])]
+    kept, rel = filter_relevant(srcs, entry.get("topic", ""))
+    kept_ids = {id(a) for a in kept}
+    dropped = [a for a in srcs if id(a) not in kept_ids]
+    before = Counter(classify_camp_bucket(a.get("source", "")) for a in srcs)
+    after = Counter(classify_camp_bucket(a.get("source", "")) for a in kept)
+    lines.append(f"- 來源相關性試算（{rel['method']}，不改資料）：{len(srcs)} 篇 → 保留 {len(kept)} 篇、篩掉 {len(dropped)} 篇")
+    lines.append(f"  - 陣營篇數 篩選前：{json.dumps(dict(before), ensure_ascii=False)}｜篩選後：{json.dumps(dict(after), ensure_ascii=False)}")
+    lines += [f"  - 篩掉：[{a.get('source', '')}] {a.get('title', '')[:60]}" for a in dropped[:30]]
     write_summary(lines)
 
 
