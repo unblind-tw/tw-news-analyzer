@@ -1,5 +1,158 @@
 [
  {
+  "id": "20261207_0745",
+  "date_str": "2026-12-07 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "核廢 國民黨",
+  "headline": "Taiwan Premier Cho Jung-tai Addresses 7.43 Million Anti-Nuclear Referendum Votes",
+  "what_all_sides_report": "Following the passage of a referendum to scrap the nuclear-free homeland policy with 7.43 million votes, Premier Cho Jung-tai stated that the Executive Yuan will propose legal amendments while seeking broader social consensus. The Kuomintang criticized the remarks as administrative arrogance and demanded an apology, while planning legislative changes to replace non-nuclear policies with low-carbon alternatives.",
+  "missed_if_blue_only": "The Legislative Yuan budget center report pointing out that the final nuclear waste storage site has remained undecided for ten years.",
+  "missed_if_green_only": "The Kuomintang's legislative initiatives to replace the non-nuclear policy with low-carbon alternatives and criticisms from local officials regarding how consensus will be executed.",
+  "nobody_explained": "How the government intends to solve the long-standing administrative and engineering difficulty of finding a final nuclear waste storage site.",
+  "source_trail": "The story began on 1 December 2026 when ETtoday first reported Premier Cho Jung-tai's remarks at the Legislative Yuan regarding legal amendments following the anti-nuclear referendum.",
+  "reliability_verdict": "The referendum results and the premier's statements on proposing amendments and social consensus are confirmed facts, whereas interpretations of whether the premier called the referendum redundant remain a subject of political dispute.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "Commercial Times",
+     "Economic Daily News",
+     "TVBS"
+    ],
+    "summary": "Emphasised that the premier's call for higher consensus ignores the 7.43 million referendum votes and amounts to administrative arrogance, while highlighting Kuomintang plans to amend laws to replace the non-nuclear policy."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk"
+    ],
+    "summary": "Focused on the Kuomintang's sharp response to the premier's remarks, reporting that party officials demanded a public apology from Cho Jung-tai for dismissing the referendum results."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "NOWnews",
+     "TTV",
+     "PTS News"
+    ],
+    "summary": "Reported that the Executive Yuan will propose amendments bound by the referendum, noting that restarting second and third nuclear plants and SMRs are options, and that the Cabinet accused critics of taking statements out of context."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Executive Yuan, Taiwan's Cabinet, headed by the premier."
+  ],
+  "names_to_check": [
+   {
+    "zh": "陳以信",
+    "en": "Chen Yi-shin"
+   },
+   {
+    "zh": "賴士葆",
+    "en": "Lai Shyh-bao"
+   },
+   {
+    "zh": "王育敏",
+    "en": "Wang Yu-min"
+   },
+   {
+    "zh": "游盈隆",
+    "en": "Yu Ying-lung"
+   }
+  ],
+  "reliability": {
+   "score": 84,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 15,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 21,
+   "counts": {
+    "blue": 15,
+    "green": 1,
+    "white": 0,
+    "neutral": 4,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 21,
+   "note": "Full article text was read for 6 of 21 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "政院：依法落實廢除非核家園公投內容 外界勿片面解讀",
+    "url": "https://money.udn.com/money/story/12622/9916647",
+    "time": "2026-12-07 00:44"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "新聞眼／民進黨不拆彈 廢核戰火延燒2028",
+    "url": "https://udn.com/news/story/6656/9923808",
+    "time": "2026-12-06 10:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "卓揆昨談廢非核家園公投稱多餘 國民黨要求向全國道歉",
+    "url": "https://newtalk.tw/news/view/2026-12-02/1074906",
+    "time": "2026-12-02 09:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰稱「公投多餘」？行政院批國民黨斷章取義重申三原則",
+    "url": "https://www.nownews.com/news/6897731",
+    "time": "2026-12-02 23:42"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "743萬人要廢非核家園 卓揆點2方向：行政機關受公投約束會提修法",
+    "url": "https://www.ettoday.net/news/20261201/3281535.htm",
+    "time": "2026-12-01 14:59"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-07 07:45"
+ },
+ {
   "id": "20261206_1845",
   "date_str": "2026-12-06 18:45",
   "period": "晚報",
