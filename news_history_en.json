@@ -1,5 +1,157 @@
 [
  {
+  "id": "20261206_1145",
+  "date_str": "2026-12-06 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "林廷翰 普發2萬",
+  "headline": "Cabinet Refuses to Countersign NT$20,000 Cash Grant as Nominee Declines Post",
+  "what_all_sides_report": "The Legislative Yuan passed a special bill proposed by the Kuomintang (KMT) caucus for a universal cash grant of NT$20,000. Executive Yuan Premier Cho Jung-tai announced that the Cabinet would not countersign the bill, citing violations of the separation of powers and fiscal discipline. Meanwhile, the Executive Yuan has budgeted a universal cash grant of NT$10,000, aiming for disbursement as early as 26 January. Additionally, following scrutiny over the planned appointment of 24-year-old Lin Ting-han as head of the Keelung City Children and Youth Department, the Taiwan People's Party (TPP) legislator Huang Kuo-chang and relevant parties announced that Lin would first complete his academic thesis and decline the invitation.",
+  "missed_if_blue_only": "The specific details that the Executive Yuan pointed out, including that the NT$20,000 grant required NT$470 billion while available accumulated fiscal surpluses were only NT$85.7 billion, and the legal and scheduling conditions under which the NT$10,000 grant is included in next year's general budget without requiring additional substantive borrowing.",
+  "missed_if_green_only": "The legislative procedure through which the bill was passed by the Legislative Yuan and the Kuomintang caucus's justification of returning tax revenues to the people, alongside the practical implementation hurdles faced by local governments regarding cash handouts.",
+  "nobody_explained": "Whether the NT$10,000 grant can still be disbursed on 26 January if the central government's general budget for next year is indefinitely delayed or sent back by the Legislative Yuan.",
+  "source_trail": "The story originated from Executive Yuan Premier Cho Jung-tai's public statements during legislative interpellation and formal remarks by Cabinet spokesperson Michelle Lee through media groups, initially reported by Mirror Media on 4 December at 04:55.",
+  "reliability_verdict": "The Executive Yuan's refusal to countersign the NT$20,000 grant and its promotion of the NT$10,000 grant in the general budget are confirmed facts. Debates concerning constitutional precedents and budget encroachment remain matters of political and legal interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised that the Cabinet's refusal to countersign sets a negative constitutional precedent, while questioning the controversy surrounding the appointment of Lin Ting-han."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "SETN"
+    ],
+    "summary": "Emphasised that the refusal to countersign aligns with generational justice and fiscal discipline, while pushing back against the opposition's perceived encroachment on budgetary powers."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "Business Weekly",
+     "Next TV",
+     "FTNN"
+    ],
+    "summary": "Emphasised detailed schedules and explanations regarding the stalled NT$20,000 grant and the conditions for the NT$10,000 grant to be disbursed as early as 26 January."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Executive Yuan is Taiwan's Cabinet, headed by the premier."
+  ],
+  "names_to_check": [
+   {
+    "zh": "林廷翰",
+    "en": "Lin Ting-han"
+   },
+   {
+    "zh": "郭國文",
+    "en": "Kuo Kuo-wen"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 14,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 4,
+   "total": 30,
+   "note": "Full article text was read for 4 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "選後內閣改組？ 郭國文：高層一直針對情勢變化有所討論| 政治 | 要聞",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UURlT2kzTnJfN2tESXZnS0NoemtVSWxicUxUNFlfX2p1MGNtLURJZG5WLXNwWWJIVl9YenBUSVpOOWhWaldtdGx4ZUdyTFJ5?oc=5",
+    "time": "2026-12-06 11:39"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "2028繼續藍白合？黃國昌等不到鄭麗文回應批：裝沒聽到",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DaXhxM0t2UTJwWXBtbHB3QkVPbnpUQzBNTmdVTS1IcTlSMlZFUS1aUUFPMzNOS0RkWUhfdHdjbk83bWtsRGVEOUM1bzN5ekx4RklN?oc=5",
+    "time": "2026-12-06 11:07"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "普發2萬確定卡關！全民紅包剩1萬？ 最快入帳時間曝光",
+    "url": "https://www.mirrormedia.mg/story/20261204-14mon-125543",
+    "time": "2026-12-04 04:55"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "林廷翰婉拒接基隆兒少處長 謝國樑發聲、舉李洋為例回應了",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ueElmLUE5R2J4TDlEbTVVWEhTNE96bW1UX1QxM1JYNDcyZW9VTllrdnpsUndrSm9RR3NqeGlUSm9SU2JwdFA2M9IBTEFVX3lxTE5NeFptclBJR0FKQ1NkbVZuV2MtZkNRTEx0aERDX3RRVWlRekI4azVvOGRISUE5SmM3clRoMTJPZjRXUU5QdVVJN3V2dkY?oc=5",
+    "time": "2026-12-06 11:36"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "普發2萬元行政院不副署！王定宇支持：總不能借錢來發紅包",
+    "url": "https://www.ftnn.com.tw/news/602718",
+    "time": "2026-12-05 17:04"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "政院不副署普發2萬！民眾既願多領 亦重財政紀律",
+    "url": "https://news.ebc.net.tw/news/politics/584016",
+    "time": "2026-12-05 13:23"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-06 11:45"
+ },
+ {
   "id": "20261206_0745",
   "date_str": "2026-12-06 07:45",
   "period": "早報",
