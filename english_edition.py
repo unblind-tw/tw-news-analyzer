@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 20261204v4
+政治解盲英文版（Unblind Taiwan）產出步驟 20261207v5
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -15,6 +15,16 @@
   python english_edition.py --entry 20261203_1145 --dry-run
                                                指定某一期試產，不寫檔（診斷流程用）
   python english_edition.py --entry <id> --force   已有英文版也重新產生
+
+v5（20261207，依 12/4–12/7 試跑品質報告）：
+  - 人名：對照表有的人照抄；AI 列為「對照表沒有」但其實對照表有的，程式直接換成對照表寫法；
+    擋中國大陸拼音（例：秦慧珠 Qin Huizhu）；對照表沒有的人或機構，正文第一次出現時由程式補上中文名，例：Lin Chia-hsing (林家興)
+  - 背景說明改成完整句子，正文只能用短稱；「網路民調」說明只在中文真的提到網路民調時才給
+  - glossary 的 checks：容易寫反、寫錯的說法（例：廢除非核家園公投不可寫成 anti-nuclear referendum）
+  - 盲點三欄逐段對照中文原文
+  - 產出後多一次「英文對照中文」的 AI 檢查（環境變數 ENGLISH_REVIEW=off 可關掉）；3 次都沒通過時，
+    只剩 AI 檢查意見的那一版仍存檔但標為 review.status=flagged，網站不顯示
+  - 標題每字大寫；可靠度分項超過滿分或加總不符時不顯示分項；原文連結同一家媒體只放一次
 
 設計原則：
   - 英文版只改寫中文報告，不另外分析，避免中英文說法不一致。
@@ -41,6 +51,8 @@ GLOSSARY_FILE = os.path.join(HERE, "glossary_en.json")
 API_KEY = os.environ.get("GEMINI_API_KEY")
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 THINKING_BUDGET = 1024
+REVIEW_THINKING_BUDGET = 512
+REVIEW_MAX_OUTPUT_TOKENS = 2048
 MAX_OUTPUT_TOKENS = 8192
 MAX_EN_ENTRIES = 90          # 保留約 30 天（每天三期）
 PUBLICATION = "Unblind Taiwan"  # 暫定刊名，還沒查是否重名
@@ -82,6 +94,30 @@ EVALUATIVE_RE = re.compile(r"\b(objective(?:ly)?|factual(?:ly)?|unbiased|balance
                            r"straightforward(?:ly)?|without (?:any |added )?(?:commentary|spin|bias))\b", re.I)
 # 音譯的中文詞（12/4 試產時「五虎將」被寫成 Wu-hu-chiang）：首字大寫、三段以上連字號
 ROMANIZED_RE = re.compile(r"\b[A-Z][a-z]+(?:-[a-z]+){2,}\b")
+# 中國大陸拼音的人名（12/7 午報：秦慧珠寫成 Qin Huizhu）。台灣人名用威妥瑪式，對岸人士用拼音是對的，
+# 所以 AI 列在 names_not_in_glossary 時要標 origin；標 PRC 的才放行
+PINYIN_SURNAMES = set("""Qin Qiu Qian Xu Xie Xiao Xia Xue Xiong Xing Zhang Zhao Zhou Zheng Zhu Zhuang Zhong Cai Cao Cui Zou Zeng
+Zhan Zhai Xin Qi Que""".split())
+PINYIN_NAME_RE = re.compile(r"\b([A-Z][a-z]+) ([A-Z][a-z]{3,})\b(?!-)")
+PINYIN_GIVEN_RE = re.compile(r"q|x|zh", re.I)
+_PY_INITIALS = ["", "b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h", "j", "q", "x", "zh", "ch", "sh", "r", "z", "c", "s", "y", "w"]
+_PY_FINALS = ["a", "o", "e", "i", "u", "v", "ai", "ei", "ao", "ou", "an", "en", "ang", "eng", "ong", "er", "ia", "ie", "iao",
+              "iu", "ian", "in", "iang", "ing", "iong", "ua", "uo", "uai", "ui", "uan", "un", "uang", "ue"]
+PINYIN_SYLLABLES = {i + f for i in _PY_INITIALS for f in _PY_FINALS}
+
+
+def is_pinyin_given(word):
+    """名字能不能完整切成 2 個以上的拼音音節（Huizhu = hui + zhu；英文字 Quits、Criticises 切不出來）。"""
+    w = word.lower()
+    best = [None] * (len(w) + 1)
+    best[0] = 0
+    for i in range(len(w)):
+        if best[i] is None:
+            continue
+        for j in range(i + 1, min(len(w), i + 6) + 1):
+            if w[i:j] in PINYIN_SYLLABLES and (best[j] is None or best[j] < best[i] + 1):
+                best[j] = best[i] + 1
+    return best[len(w)] is not None and best[len(w)] >= 2
 ENGLISH_HYPHEN_OK = {"Up-to-date", "Face-to-face", "Day-to-day", "State-of-the-art", "One-on-one", "Hand-to-hand", "Year-on-year"}
 FRAMING_LEAD_RE = re.compile(r"^(?:the |these |such )?outlets\s+", re.I)
 # 程式直接刪掉的評價副詞與片語（形容詞如 factual、balanced 仍退回重寫，因為刪掉後句子可能不通）
@@ -202,9 +238,11 @@ def pick_links(entry, outlets, per_camp=2, limit=8):
         arts = sorted(arts, key=lambda a: "news.google.com" in a.get("link", ""))
         seen = set()
         for a in arts:
-            if a.get("source") in seen:
+            # 同一家媒體只放一次：用英文名判斷（12/6 早報「壹蘋新聞網」和「news.nextapple」都是 Nextapple News）
+            key = outlets.en_name(a.get("source", "")) or a.get("source")
+            if key in seen:
                 continue
-            seen.add(a.get("source"))
+            seen.add(key)
             links.append({
                 "camp": camp,
                 "outlet": outlets.en_name(a.get("source", "")) or a.get("source", ""),
@@ -282,8 +320,63 @@ def glossary_for(entry, glossary, outlets):
     return "\n".join(lines)
 
 
-def background_text(glossary):
-    return "\n".join(f"- {v}" for v in glossary.get("background", {}).values())
+def zh_text(entry):
+    """中文報告加上標題（檢查「中文有沒有寫」時用）。"""
+    return (entry.get("report") or "") + "\n" + "\n".join(a.get("title", "") for a in entry.get("sources", []))
+
+
+def has_online_poll(entry, glossary):
+    text = zh_text(entry)
+    return any(k in text for k in glossary.get("poll_keywords", []))
+
+
+def _bg_items(glossary, entry=None):
+    """背景說明：[(名稱, 完整句子, 正文短稱)]。網路民調那一條只在中文真的提到網路民調時才給。"""
+    items = []
+    for k, v in (glossary.get("background") or {}).items():
+        if isinstance(v, dict):
+            items.append((k, v.get("note", ""), v.get("short", "")))
+        else:  # v3 以前的舊格式（片語）
+            items.append((k, str(v), ""))
+    poll = glossary.get("online_poll_note")
+    if poll and (entry is None or has_online_poll(entry, glossary)):
+        items.append(("online poll", poll.get("note", ""), poll.get("short", "")))
+    return items
+
+
+def background_text(glossary, entry=None):
+    lines = []
+    for k, note, short in _bg_items(glossary, entry):
+        lines.append(f"- {note}" + (f"  [short form for use inside a sentence: {short}]" if short else ""))
+    return "\n".join(lines)
+
+
+def background_predicates(glossary):
+    """背景句子的後半段（例：a smaller opposition party that cooperated with the KMT...）。
+    這種長片語出現在正文，代表 AI 把背景說明塞進句子（12/7 午報句子因此斷掉）。"""
+    preds = []
+    for k, note, short in _bg_items(glossary):
+        m = re.search(r"\b(?:is|are)\s+(.+?)\.?$", note)
+        if m and len(m.group(1).split()) >= 5:
+            preds.append(m.group(1))
+    return preds
+
+
+ZH_FIELD_PATTERNS = {
+    "missed_if_blue_only": r"只看泛藍[^：:\n]*[：:]\**\s*(.+)",
+    "missed_if_green_only": r"只看泛綠[^：:\n]*[：:]\**\s*(.+)",
+    "nobody_explained": r"拼圖[^：:\n]*[：:]\**\s*(.+)",
+}
+
+
+def field_sources(entry):
+    """盲點三欄各自對應的中文原段（12/5–12/7 試跑：英文常把別段內容搬過來，或漏掉一點）。"""
+    out = {}
+    for field, pat in ZH_FIELD_PATTERNS.items():
+        m = re.search(pat, entry.get("report") or "")
+        if m:
+            out[field] = re.sub(r"\*\*", "", m.group(1)).strip()
+    return out
 
 
 # ==========================================
@@ -299,23 +392,33 @@ def build_prompt(entry, glossary, outlets, basis, scores, caution):
     )
     score_text = f"{scores['score']}/100" if scores["score"] is not None else "（中文報告沒有分數）"
     caution_text = "\n- 本期中文報告的自動檢查仍標記「引述與發言者可能不一致」：英文版不要寫出有疑問的引述，發言者無法確認時寫 \"a legislator\" 這類不指明陣營的說法。" if caution else ""
+    poll = has_online_poll(entry, glossary)
+    poll_rule = ("12. This story cites an online or reader poll: never present it as showing public opinion; say what share of "
+                 "respondents answered a certain way, and that the poll is self-selected.") if poll else \
+                ("12. No online poll is cited in this story. Do NOT call any poll self-selected, online or unrepresentative; "
+                 "describe a poll only as the Chinese analysis does (for example 'a poll by My-Formosa').")
+    src = field_sources(entry)
+    src_text = "\n".join(f"[{k}] {v}" for k, v in src.items()) or "(not found)"
     return f"""You are the English editor of "{PUBLICATION}", a daily brief that compares how Taiwanese media outlets of different political leanings frame the same news story. Rewrite the Chinese analysis below into a concise English brief for foreign journalists, researchers and diplomats.
 
 STRICT RULES
 1. Use ONLY facts stated in the Chinese analysis or in the headline list. Do not add facts, numbers, dates, quotes or motives from your own knowledge. If the Chinese text is vague, stay vague.
 2. Even-handedness: treat blue-leaning, green-leaning and white-leaning outlets with the same tone, length and level of detail. Describe what each side emphasised; never say which side is right. Do not use loaded labels (such as "pro-China" or "pro-independence") unless you are attributing them to a named speaker.
-3. Names: use the glossary spellings exactly. For a person or outlet not in the glossary, use the romanization commonly used by Focus Taiwan or the Taipei Times if you know it, otherwise Wade-Giles style "Surname Given-name", and list the person in "names_not_in_glossary".
+3. Names: use the glossary spellings exactly. For a Taiwanese person not in the glossary, use the spelling used by Focus Taiwan or the Taipei Times if you know it, otherwise Wade-Giles style "Surname Given-name" (for example Lin Chia-hsing). Never use mainland Chinese pinyin (such as "Qin Huizhu") for a Taiwanese person; pinyin is only for people from the PRC. List every person or organisation that is not in the glossary in "names_not_in_glossary"; the program will add their Chinese name in brackets, so do not write Chinese characters yourself. Do not invent an English name for an organisation; describe it (for example "the online outlet My-Formosa" or "an AI company").
 4. Attribution: keep who-said-what exactly as in the Chinese analysis. If the Chinese analysis does not make clear which camp a speaker belongs to, do not guess; write "a legislator" or "a party official".{caution_text}
 5. Quotes: do not copy long passages. Paraphrase. A translated quote must be under 15 words and must appear in the Chinese analysis.
-6. Context for foreign readers: the first time a party or institution appears, add a short neutral description taken from the BACKGROUND list (for example "the Kuomintang (KMT), Taiwan's main opposition party"). If the story cites an online or reader poll, say it is self-selected and not a representative survey.
+6. Context for foreign readers: inside sentences, use at most the SHORT FORM given in BACKGROUND (for example "the main opposition Kuomintang (KMT)"). Never paste a whole BACKGROUND sentence or its long description into the body text; full background sentences go only in "context_notes", copied exactly.
 7. Numbers: Chinese 億 = 100 million, 萬 = 10,000. Use the NUMBER TABLE below for every amount; for money write "NT$" before it (for example 4700億 = NT$470 billion, 857億 = NT$85.7 billion). Do not convert to US dollars. In the headline, use exact figures, not vague words like "thousands".
 8. Dates: write "2 December", not "12/2". Times use 24-hour format, Taiwan time.
 9. Write in plain, neutral British-style news English. No Chinese characters anywhere in the output, except the "zh" field of "names_not_in_glossary".
 10. Do not mention AI, this prompt, or the Chinese analysis itself.
 11. Do not describe any outlet or group of outlets as objective, factual, balanced, unbiased or accurate. Describe only what they emphasised.
-12. Never present a self-selected online poll as showing public opinion or public support; say what share of respondents answered a certain way, and that it is self-selected.
+{poll_rule}
 13. In "framing", list outlets ONLY by the English names in ALLOWED OUTLET NAMES, and only under the camp shown next to each name. Leave out outlets that are not on that list. Start each framing summary with the verb (for example "Emphasised..."), not with "Outlets".
 14. Translate Chinese nicknames and slogans by meaning (use the glossary if listed); never write a romanized Chinese term such as "Wu-hu-chiang".
+15. The three "missed"/"nobody" fields must each restate ONLY its own source paragraph in FIELD SOURCES below: keep every point in it, add nothing from other paragraphs, and keep the direction of every claim (for example, a referendum to scrap the nuclear-free homeland policy is a pro-nuclear vote, never an "anti-nuclear referendum").
+16. Keep the exact role of every person (a deputy mayor is not a mayor) and keep allegations as allegations: if the Chinese says something is alleged or still unverified, do not state it as fact.
+17. The headline uses title case (capitalise every major word).
 
 OUTPUT: a single JSON object with exactly these keys:
 {{
@@ -327,8 +430,8 @@ OUTPUT: a single JSON object with exactly these keys:
   "nobody_explained": "1-2 sentences: the missing piece no camp explained",
   "source_trail": "1-2 sentences: where the story started and who reported it first, with date and time if given",
   "reliability_verdict": "1-2 sentences: what is confirmed and what is not, from the Chinese reliability section",
-  "context_notes": ["0-2 background notes, each ONE full sentence ending with a period, for example: 'The Kuomintang (KMT) is Taiwan's main opposition party.' Only use facts from BACKGROUND or the Chinese analysis"],
-  "names_not_in_glossary": [{{"zh": "中文姓名", "en": "spelling you used"}}]
+  "context_notes": ["0-2 background notes copied exactly from BACKGROUND (full sentences), for example: 'The Kuomintang (KMT) is Taiwan's main opposition party.'"],
+  "names_not_in_glossary": [{{"zh": "中文名稱", "en": "spelling you used", "type": "person|organisation", "origin": "Taiwan|PRC|other"}}]
 }}
 Include in "framing" only the camps that the Chinese analysis actually discusses (usually blue and green; add white or neutral only if discussed).
 
@@ -342,7 +445,10 @@ NUMBER TABLE (Chinese = English)
 {number_text}
 
 BACKGROUND (neutral descriptions you may use)
-{background_text(glossary)}
+{background_text(glossary, entry)}
+
+FIELD SOURCES (the Chinese paragraph each field must restate)
+{src_text}
 
 FACTS ALREADY COMPUTED (do not restate numbers that conflict with these)
 - Reliability score: {score_text}
@@ -363,16 +469,16 @@ class GeminiError(RuntimeError):
     pass
 
 
-def call_gemini(prompt):
+def call_gemini(prompt, thinking=None, max_tokens=None):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
     headers = {"x-goog-api-key": API_KEY, "Content-Type": "application/json"}
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.2,
-            "maxOutputTokens": MAX_OUTPUT_TOKENS,
+            "temperature": 0.2 if thinking is None else 0,
+            "maxOutputTokens": max_tokens or MAX_OUTPUT_TOKENS,
             "responseMimeType": "application/json",
-            "thinkingConfig": {"thinkingBudget": THINKING_BUDGET},
+            "thinkingConfig": {"thinkingBudget": THINKING_BUDGET if thinking is None else thinking},
         },
     }
     last = None
@@ -417,6 +523,40 @@ def _walk_strings(data, fn):
             f["summary"] = fn(f["summary"])
     if isinstance(data.get("context_notes"), list):
         data["context_notes"] = [fn(n) if isinstance(n, str) else n for n in data["context_notes"]]
+
+
+def glossary_people_by_zh(glossary):
+    return {p["zh"]: p["en"] for p in (glossary or {}).get("people", []) if p.get("en")}
+
+
+def autofix_listed(data, glossary):
+    """AI 把對照表有的人列進 names_not_in_glossary（拼法也不同）時，直接換成對照表的寫法。
+    例：林家興 列成 Lin Chia-hing → 對照表 Lin Chia-hsing；秦慧珠 列成 Qin Huizhu → Chin Huei-chu。"""
+    fixes = []
+    if not isinstance(data, dict):
+        return fixes
+    by_zh = glossary_people_by_zh(glossary)
+    keep, replace = [], {}
+    for n in data.get("names_not_in_glossary") or []:
+        if not isinstance(n, dict):
+            continue
+        zh, en = str(n.get("zh", "")).strip(), str(n.get("en", "")).strip()
+        right = by_zh.get(zh)
+        if right:
+            if en and en != right:
+                replace[en] = right
+        else:
+            keep.append(n)
+    if replace:
+        def fix(t):
+            for wrong, right in replace.items():
+                t = re.sub(r"\b" + re.escape(wrong) + r"\b", right, t)
+            return t
+        _walk_strings(data, fix)
+        fixes += [f"人名 {w} → {r}（對照表寫法）" for w, r in sorted(replace.items())]
+    if len(keep) != len(data.get("names_not_in_glossary") or []):
+        data["names_not_in_glossary"] = keep
+    return fixes
 
 
 def autofix(data, present_people, people, listed=None):
@@ -474,8 +614,22 @@ def parse_json_loose(text):
         return json.loads(m.group(0))
 
 
-def validate(data, numbers=None, people=None):
-    """回傳問題清單；空清單＝通過。numbers：number_table() 的結果；people：對照表上的英文人名。"""
+def listed_names(data):
+    return [n for n in (data.get("names_not_in_glossary") or []) if isinstance(n, dict) and n.get("en")]
+
+
+def strip_allowed_zh(text, data):
+    """程式會在對照表沒有的名稱後面補「(中文)」；AI 自己寫了也不算違規。"""
+    for n in listed_names(data):
+        zh = str(n.get("zh", "")).strip()
+        if zh:
+            text = text.replace(f"({zh})", "").replace(f"（{zh}）", "")
+    return text
+
+
+def validate(data, numbers=None, people=None, entry=None, glossary=None):
+    """回傳問題清單；空清單＝通過。numbers：number_table() 的結果；people：對照表上的英文人名；
+    entry、glossary：有給的話，加做 v5 的檢查（拼音人名、背景說明塞進正文、網路民調、checks 規則）。"""
     problems = []
     if not isinstance(data, dict):
         return ["輸出不是 JSON 物件"]
@@ -501,7 +655,7 @@ def validate(data, numbers=None, people=None):
     english_parts += [str(f.get("summary", "")) for f in (framing or []) if isinstance(f, dict)]
     english_parts += [json.dumps(data.get("context_notes", []), ensure_ascii=False)]
     english_parts += [str(n.get("en", "")) for n in data.get("names_not_in_glossary", []) if isinstance(n, dict)]
-    found = sorted(set(CJK_RE.findall("".join(english_parts))))
+    found = sorted(set(CJK_RE.findall(strip_allowed_zh("".join(english_parts[1:]), data) + english_parts[0])))
     if found:
         problems.append("英文欄位出現中文字：" + "".join(found[:20]))
 
@@ -525,6 +679,31 @@ def validate(data, numbers=None, people=None):
         if unknown:
             problems.append("人名不在對照表、也沒列進 names_not_in_glossary：" + "、".join(unknown)
                             + "（對照表有的人請照抄拼法；沒有的人要列進 names_not_in_glossary）")
+    if people is not None:
+        # 中國大陸拼音的人名：對照表沒有、也沒標成 PRC 的人，不准用拼音（12/7 午報 Qin Huizhu）
+        prc = {str(n.get("en", "")).strip() for n in listed_names(data) if str(n.get("origin", "")).upper() == "PRC"}
+        pinyin = sorted({f"{a} {b}" for a, b in PINYIN_NAME_RE.findall(all_text)
+                         if is_pinyin_given(b)
+                         and (a in PINYIN_SURNAMES or (a in SURNAMES and PINYIN_GIVEN_RE.search(b)))
+                         and f"{a} {b}" not in people and f"{a} {b}" not in prc})
+        if pinyin:
+            problems.append("台灣人名用了中國大陸拼音：" + "、".join(pinyin)
+                            + "（台灣人請用威妥瑪式，例如 Chin Huei-chu；若是中國大陸人士，請在 names_not_in_glossary 標 origin: PRC）")
+    if entry is not None and glossary is not None:
+        zh_all = zh_text(entry)
+        body = " ".join([str(data.get(k, "")) for k in TEXT_FIELDS]
+                        + [str(f.get("summary", "")) for f in (framing or []) if isinstance(f, dict)])
+        pasted = [p for p in background_predicates(glossary) if p.lower() in body.lower()]
+        if pasted:
+            problems.append("把背景說明整段塞進正文：" + "；".join(pasted)
+                            + "（正文只能用短稱，例如 the opposition Taiwan People's Party (TPP)；完整句子放 context_notes）")
+        if not has_online_poll(entry, glossary) and re.search(r"self-selected|online poll|not a representative|unrepresentative", all_text, re.I):
+            problems.append("中文沒有提到網路民調，英文卻說民調是自選樣本或網路民調（12/5 晚報把電話民調寫成網路民調）")
+        for c in glossary.get("checks", []):
+            if any(z in zh_all for z in c.get("zh_any", [])) and not any(z in zh_all for z in c.get("zh_none", [])):
+                m = re.search(c["en_forbid"], all_text, re.I)
+                if m:
+                    problems.append(f"寫法不對：「{m.group(0)}」——{c['message']}")
     romanized = sorted({w for w in ROMANIZED_RE.findall(all_text) if w not in ENGLISH_HYPHEN_OK})
     if romanized:
         problems.append("看起來是把中文詞音譯：" + "、".join(romanized) + "（請意譯；對照表有的照對照表寫）")
@@ -557,8 +736,67 @@ def fix_note(note):
     return n if n.endswith((".", "!", "?")) else n + "."
 
 
-def clean(data, allowed_outlet_names=None):
+SMALL_WORDS = {"a", "an", "the", "and", "but", "or", "nor", "for", "so", "yet", "as", "at", "by", "in", "of", "on", "to",
+               "up", "via", "vs", "per", "with", "from", "into", "over", "amid"}
+
+
+def title_case(text):
+    """標題每字大寫（12/6、12/7 有三期標題全小寫）。已大寫的字（KMT、NT$、Chiang Wan-an）不動。"""
+    words = (text or "").strip().split(" ")
+    out = []
+    for i, w in enumerate(words):
+        if not w:
+            out.append(w)
+            continue
+        core = w.lstrip("'\"‘“(")
+        lead = w[:len(w) - len(core)]
+        if core[:1].islower() and (i == 0 or i == len(words) - 1 or core.lower().strip(",:;") not in SMALL_WORDS):
+            core = core[:1].upper() + core[1:]
+        out.append(lead + core)
+    return " ".join(out)
+
+
+def add_zh_names(out, data):
+    """對照表沒有的人或機構：正文第一次出現時補上中文名，例 Lin Chia-hsing (林家興)。標題不加。"""
+    fixes = []
+    order = [k for k in TEXT_FIELDS if k != "headline"]
+    for n in listed_names(data):
+        en, zh = str(n.get("en", "")).strip(), str(n.get("zh", "")).strip()
+        if not en or not zh or CJK_RE.search(en):
+            continue
+        pat = re.compile(r"\b" + re.escape(en) + r"\b(?!\s*[（(]" + re.escape(zh) + r")")
+        if any(f"{en} ({zh})" in out[k] or f"{en}（{zh}）" in out[k] for k in order):
+            continue
+        targets = [("field", k) for k in order] + [("framing", i) for i in range(len(out.get("framing", [])))]
+        for kind, k in targets:
+            text = out[k] if kind == "field" else out["framing"][k]["summary"]
+            if pat.search(text):
+                new = pat.sub(f"{en} ({zh})", text, count=1)
+                if kind == "field":
+                    out[k] = new
+                else:
+                    out["framing"][k]["summary"] = new
+                fixes.append(f"{en} 補上 ({zh})")
+                break
+    return fixes
+
+
+def fix_context_notes(notes, glossary):
+    """背景說明換成對照表的完整句子（12/5–12/7：AI 寫成片語或文法不通，例 The Legislative Yuan, Taiwan's legislature.）。"""
+    if not glossary:
+        return notes
+    full = [note for _, note, _ in _bg_items(glossary) if note]
+    out = []
+    for n in notes:
+        head = " ".join(re.findall(r"[A-Za-z']+", n)[:3]).lower()
+        hit = next((f for f in full if " ".join(re.findall(r"[A-Za-z']+", f)[:3]).lower() == head), None)
+        out.append(hit or n)
+    return list(dict.fromkeys(out))
+
+
+def clean(data, allowed_outlet_names=None, glossary=None):
     out = {k: cap(data[k]) for k in TEXT_FIELDS}
+    out["headline"] = title_case(out["headline"])
     out["missed_if_blue_only"] = fix_missed(out["missed_if_blue_only"])
     out["missed_if_green_only"] = fix_missed(out["missed_if_green_only"])
 
@@ -579,27 +817,107 @@ def clean(data, allowed_outlet_names=None):
     ]
     order = {c: i for i, c in enumerate(CAMP_ORDER)}
     out["framing"].sort(key=lambda f: order.get(f["camp"], 9))
-    out["context_notes"] = [fix_note(n) for n in (data.get("context_notes") or []) if len(str(n).strip()) >= 20][:2]
+    out["context_notes"] = fix_context_notes(
+        [fix_note(n) for n in (data.get("context_notes") or []) if len(str(n).strip()) >= 20], glossary)[:2]
     out["names_to_check"] = [
-        {"zh": str(n.get("zh", "")).strip(), "en": str(n.get("en", "")).strip()}
+        {"zh": str(n.get("zh", "")).strip(), "en": str(n.get("en", "")).strip(),
+         "type": str(n.get("type", "")).strip(), "origin": str(n.get("origin", "")).strip()}
         for n in (data.get("names_not_in_glossary") or []) if isinstance(n, dict) and n.get("en")
     ][:10]
+    out["_zh_added"] = add_zh_names(out, data)
     return out
 
 
+REVIEW_ON = (os.environ.get("ENGLISH_REVIEW") or "on").strip().lower() != "off"
+
+
+def check_scores(scores):
+    """分項超過滿分或加總對不上時，不顯示分項（12/6 早報中文報告寫成 30/25）。回傳 (scores, 是否拿掉分項)。"""
+    parts = scores.get("parts") or []
+    if not parts:
+        return scores, False
+    bad = any(p["got"] > p["max"] for p in parts) or (
+        scores.get("score") is not None and len(parts) == 4 and sum(p["got"] for p in parts) != scores["score"])
+    if bad:
+        return {"score": scores.get("score"), "parts": []}, True
+    return scores, False
+
+
+def build_review_prompt(entry, data):
+    english = {k: data.get(k) for k in TEXT_FIELDS}
+    english["framing"] = [{"camp": f.get("camp"), "summary": f.get("summary")} for f in data.get("framing") or [] if isinstance(f, dict)]
+    english["context_notes"] = data.get("context_notes") or []
+    src = field_sources(entry)
+    return f"""You are a fact-checker. Compare an English news brief with the Chinese analysis it was translated from.
+List ONLY material errors in the English:
+1. It contradicts the Chinese or reverses its meaning (for example, a referendum to scrap the "nuclear-free homeland" policy described as an "anti-nuclear referendum").
+2. A wrong person, role, title, party or camp (for example, "deputy mayor" written as "mayor").
+3. A wrong number, date or time.
+4. Something the Chinese presents as alleged, disputed or unverified is stated as fact.
+5. A fact, number, date or motive that is not in the Chinese analysis or its headline list.
+6. A "missed_if_blue_only", "missed_if_green_only" or "nobody_explained" field that does not restate its own Chinese source paragraph (listed below), for example content moved from another paragraph.
+Do NOT report: omitted minor details, style, word choice, name spellings, or anything you are unsure about.
+"english" must be an exact quote from the English brief.
+Return JSON: {{"issues": [{{"field": "...", "english": "exact quote", "problem": "short explanation"}}]}}. Return {{"issues": []}} if there are no material errors.
+
+CHINESE SOURCE PARAGRAPHS FOR THE THREE FIELDS
+{json.dumps(src, ensure_ascii=False, indent=1)}
+
+CHINESE ANALYSIS
+{entry.get('report', '')}
+
+HEADLINE LIST
+{chr(10).join('- ' + a.get('title', '') for a in entry.get('sources', []))}
+
+ENGLISH BRIEF
+{json.dumps(english, ensure_ascii=False, indent=1)}
+"""
+
+
+def review(entry, data, log):
+    """英文對照中文的 AI 檢查。回傳問題清單（空＝沒問題）；呼叫失敗時回傳 None（不擋產出，記在紀錄）。"""
+    log["review_calls"] += 1
+    try:
+        raw, usage = call_gemini(build_review_prompt(entry, data), thinking=REVIEW_THINKING_BUDGET,
+                                 max_tokens=REVIEW_MAX_OUTPUT_TOKENS)
+    except Exception as e:
+        log["review_errors"].append(f"{type(e).__name__}: {str(e)[:120]}")
+        return None
+    log["tokens_in"] += int(usage.get("promptTokenCount") or 0)
+    log["tokens_out"] += int(usage.get("candidatesTokenCount") or 0) + int(usage.get("thoughtsTokenCount") or 0)
+    try:
+        issues = parse_json_loose(raw).get("issues") or []
+    except Exception as e:
+        log["review_errors"].append(f"檢查結果無法解析：{e}")
+        return None
+    blob = json.dumps({k: data.get(k) for k in TEXT_FIELDS + ["framing", "context_notes"]}, ensure_ascii=False)
+    real = []
+    for it in issues:
+        if not isinstance(it, dict):
+            continue
+        quote = str(it.get("english", "")).strip().strip('"')
+        # 引用的英文必須真的在英文版裡，避免檢查的 AI 憑空挑錯
+        if len(quote) >= 4 and quote in blob:
+            real.append(f"[{it.get('field', '')}] 「{quote}」：{str(it.get('problem', '')).strip()}")
+    return real
+
+
 def generate(entry, glossary, outlets):
-    """回傳 (英文版內容, 紀錄)。兩次都沒通過檢查就回傳 (None, 紀錄)。"""
+    """回傳 (英文版內容, 紀錄)。3 次都沒通過程式檢查就回傳 (None, 紀錄)；
+    程式檢查通過、只剩 AI 對照檢查意見的最後一版，存檔但標成 flagged（網站不顯示）。"""
     basis = basis_of(entry)
-    scores = extract_scores(entry.get("report", ""))
+    scores, parts_dropped = check_scores(extract_scores(entry.get("report", "")))
     caution = (entry.get("consistency") or {}).get("status") == "flagged"
     prompt = build_prompt(entry, glossary, outlets, basis, scores, caution)
     numbers = number_table(entry)
     people = allowed_people(glossary)
     outlet_names = allowed_outlets(entry, outlets)
     present = entry_people(entry, glossary)
-    log = {"calls": 0, "tokens_in": 0, "tokens_out": 0, "problems": [], "autofix": []}
+    log = {"calls": 0, "review_calls": 0, "tokens_in": 0, "tokens_out": 0, "problems": [], "autofix": [],
+           "review_errors": [], "review": "off" if not REVIEW_ON else "", "parts_dropped": parts_dropped}
     feedback = ""
     all_problems = []
+    flagged = None  # (data, issues)：程式檢查通過、只剩 AI 對照意見的最新一版
     for _ in range(MAX_ATTEMPTS):
         log["calls"] += 1
         raw, usage = call_gemini(prompt + feedback)
@@ -607,41 +925,65 @@ def generate(entry, glossary, outlets):
         log["tokens_out"] += int(usage.get("candidatesTokenCount") or 0) + int(usage.get("thoughtsTokenCount") or 0)
         try:
             data = parse_json_loose(raw)
-            fixes = autofix(data, present, people)
+            fixes = autofix_listed(data, glossary) + autofix(data, present, people)
             if fixes:
                 log["autofix"] += fixes
                 print("🔧 自動修正：" + "；".join(fixes))
-            problems = validate(data, numbers, people)
+            problems = validate(data, numbers, people, entry, glossary)
         except Exception as e:
             data, problems = None, [f"JSON 解析失敗：{e}"]
+        review_status = "off"
+        if not problems and REVIEW_ON:
+            issues = review(entry, data, log)
+            if issues is None:
+                review_status = "error"
+            elif issues:
+                review_status = "flagged"
+                flagged = (data, issues)
+                problems = ["AI 對照檢查：" + x for x in issues]
+            else:
+                review_status = "ok"
         if not problems:
-            body = clean(data, outlet_names)
-            item = {
-                "id": entry["id"],
-                "date_str": entry.get("date_str", ""),
-                "period": entry.get("period", ""),
-                "period_en": PERIOD_EN.get(entry.get("period", ""), ""),
-                "topic_zh": entry.get("topic", ""),
-                **body,
-                "reliability": {"score": scores["score"], "parts": scores["parts"]},
-                "coverage": coverage_of(entry, outlets),
-                "basis": basis,
-                "links": pick_links(entry, outlets),
-                "caution": ("Our automated check flagged a possible inconsistency in who said what in the "
-                            "underlying analysis; treat attributed remarks with care.") if caution else "",
-                "ai_disclosure": AI_DISCLOSURE,
-                "model": MODEL,
-                "glossary_version": glossary.get("version", ""),
-                "generated_at": datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M"),
-            }
-            return item, log
+            log["review"] = review_status
+            return build_item(entry, data, outlet_names, glossary, scores, basis, outlets, caution,
+                              {"status": review_status, "issues": []}), log
         log["problems"].append(problems)
         print("⚠️ 英文版檢查未通過：" + "；".join(problems))
         # 累積所有退回原因，避免改了一個又冒出之前的問題（12/4 主流程實測：第 2 次修好人名卻用了 objectively）
         all_problems += [p for p in problems if p not in all_problems]
         feedback = ("\n\nYOUR PREVIOUS ANSWERS WERE REJECTED. Output the complete JSON again and avoid ALL of these problems:\n- "
                     + "\n- ".join(all_problems))
+    if flagged and log["problems"] and all(p.startswith("AI 對照檢查：") for p in log["problems"][-1]):
+        data, issues = flagged
+        log["review"] = "flagged"
+        return build_item(entry, data, outlet_names, glossary, scores, basis, outlets, caution,
+                          {"status": "flagged", "issues": issues}), log
     return None, log
+
+
+def build_item(entry, data, outlet_names, glossary, scores, basis, outlets, caution, review_result):
+    body = clean(data, outlet_names, glossary)
+    zh_added = body.pop("_zh_added", [])
+    return {
+        "id": entry["id"],
+        "date_str": entry.get("date_str", ""),
+        "period": entry.get("period", ""),
+        "period_en": PERIOD_EN.get(entry.get("period", ""), ""),
+        "topic_zh": entry.get("topic", ""),
+        **body,
+        "reliability": {"score": scores["score"], "parts": scores["parts"]},
+        "coverage": coverage_of(entry, outlets),
+        "basis": basis,
+        "links": pick_links(entry, outlets),
+        "caution": ("Our automated check flagged a possible inconsistency in who said what in the "
+                    "underlying analysis; treat attributed remarks with care.") if caution else "",
+        "ai_disclosure": AI_DISCLOSURE,
+        "review": review_result,
+        "zh_names_added": zh_added,
+        "model": MODEL,
+        "glossary_version": glossary.get("version", ""),
+        "generated_at": datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M"),
+    }
 
 
 # ==========================================
@@ -667,6 +1009,8 @@ def render_markdown(item):
     ]
     if item.get("caution"):
         lines += ["", f"> ⚠️ {item['caution']}"]
+    if (item.get("review") or {}).get("status") == "flagged":
+        lines += ["", "> ⚠️ (Internal) The automated cross-check still found possible errors; this edition is held back from the website."]
     lines += ["", f"**What all sides report:** {item['what_all_sides_report']}", ""]
     for f in item["framing"]:
         outlets = f" ({', '.join(f['outlets'])})" if f["outlets"] else ""
@@ -743,7 +1087,8 @@ def run(argv):
     outlets = Outlets(rules, glossary)
 
     item, log = generate(entry, glossary, outlets)
-    cost_note = f"Gemini 呼叫 {log['calls']} 次；輸入 {log['tokens_in']:,} tokens、輸出（含思考）{log['tokens_out']:,} tokens"
+    cost_note = (f"Gemini 呼叫 {log['calls'] + log.get('review_calls', 0)} 次（產生 {log['calls']}、對照檢查 {log.get('review_calls', 0)}）；"
+                 f"輸入 {log['tokens_in']:,} tokens、輸出（含思考）{log['tokens_out']:,} tokens")
     if log.get("autofix"):
         cost_note += "；程式自動修正：" + "、".join(log["autofix"])
     if item is None:
@@ -764,10 +1109,24 @@ def run(argv):
 
     status = "試產（不寫入）" if dry_run else f"已寫入 news_history_en.json（共 {len(en_history)} 期）"
     names = "、".join(f"{n['zh']}＝{n['en']}" for n in item["names_to_check"]) or "無"
+    rv = item.get("review", {})
+    review_line = {"ok": "AI 對照檢查：沒有發現問題",
+                   "off": "AI 對照檢查：關閉（ENGLISH_REVIEW=off）",
+                   "error": "AI 對照檢查：呼叫失敗，這期沒有檢查（" + "；".join(log.get("review_errors", [])[:2]) + "）",
+                   "flagged": "⚠️ AI 對照檢查 3 次都還有意見：這期存檔但網站不顯示，請人工看"}.get(rv.get("status"), "AI 對照檢查：－")
+    extra = []
+    if rv.get("status") == "flagged":
+        extra += [f"  - {x}" for x in rv.get("issues", [])]
+    if log.get("parts_dropped"):
+        extra.append("- 中文報告的可靠度分項超過滿分或加總不符，英文版只顯示總分")
+    if item.get("zh_names_added"):
+        extra.append("- 補上中文名：" + "、".join(item["zh_names_added"]))
     write_summary([
         f"### 🇬🇧 英文版：{entry['id']} {entry.get('topic', '')}｜{status}",
         f"- {cost_note}",
         *[f"- 第 {i + 1} 次被退回：{'；'.join(p)}" for i, p in enumerate(log["problems"])],
+        f"- {review_line}",
+        *extra,
         f"- 對照表沒有、要人工核對的人名：{names}",
         "",
         "<details><summary>英文版預覽</summary>",

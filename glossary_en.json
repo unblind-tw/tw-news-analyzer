@@ -1,6 +1,6 @@
 {
- "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。",
- "version": "20261204v3",
+ "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。 v4（20261207）：背景說明改成完整句子並加短稱；新增 checks（容易寫反、寫錯的說法）與 poll_keywords。",
+ "version": "20261207v4",
  "people": [
   {
    "zh": "賴清德",
@@ -325,6 +325,46 @@
    "status": "verified",
    "source": "立法院英文網站、TVBS English",
    "note": "前民進黨立委"
+  },
+  {
+   "zh": "林家興",
+   "en": "Lin Chia-hsing",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taipei Times 2020-03-18；中央社英文 2022-08-24",
+   "note": "前國民黨文傳會副主委"
+  },
+  {
+   "zh": "秦慧珠",
+   "en": "Chin Huei-chu",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taipei Times 2022-12-25；立法院英文網站 CHIN, HUEI CHU",
+   "note": "台北市議員；Taiwan News 寫 Chin Hui-chu"
+  },
+  {
+   "zh": "馬英九",
+   "en": "Ma Ying-jeou",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Taipei Times",
+   "note": "前總統"
+  },
+  {
+   "zh": "蕭旭岑",
+   "en": "Hsiao Hsu-tsen",
+   "party": "KMT",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-02-01",
+   "note": "國民黨副主席"
+  },
+  {
+   "zh": "游盈隆",
+   "en": "Michael You",
+   "party": "",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-04-27；Taipei Times 2026-03-14",
+   "note": "中選會主委"
   }
  ],
  "parties": [
@@ -540,8 +580,9 @@
   },
   {
    "zh": "歲計賸餘",
-   "en": "accumulated fiscal surplus",
-   "status": "common"
+   "en": "budget surplus",
+   "status": "common",
+   "note": "v3 寫 accumulated fiscal surplus，中文沒有「累計」的意思，12/5、12/6 試跑被照抄，改掉"
   },
   {
    "zh": "普發",
@@ -562,8 +603,9 @@
   },
   {
    "zh": "網路投票",
-   "en": "online poll (self-selected respondents; not a representative survey)",
-   "status": "common"
+   "en": "online poll",
+   "status": "common",
+   "note": "只有中文報告真的提到網路投票、網路民調時才加「自選樣本」的說明"
   },
   {
    "zh": "洋流",
@@ -576,15 +618,73 @@
    "en": "the 'five tiger generals' (a nickname for five senior KMT figures)",
    "status": "common",
    "note": "依字面意譯；沒有查到主要英文媒體的固定譯法"
+  },
+  {
+   "zh": "廢除非核家園",
+   "en": "scrapping the 'nuclear-free homeland' policy",
+   "status": "common",
+   "note": "擁核方向；不可寫成 anti-nuclear"
+  },
+  {
+   "zh": "非核家園",
+   "en": "the 'nuclear-free homeland' policy",
+   "status": "common"
+  },
+  {
+   "zh": "副市長",
+   "en": "deputy mayor",
+   "status": "common"
+  },
+  {
+   "zh": "掃街",
+   "en": "street campaigning",
+   "status": "common",
+   "note": "不是 street-sweeping"
+  },
+  {
+   "zh": "謝票",
+   "en": "thank-you tour",
+   "status": "common"
+  },
+  {
+   "zh": "涉嫌侵權",
+   "en": "alleged copyright infringement",
+   "status": "common",
+   "note": "未證實前不可寫 unauthorized"
+  },
+  {
+   "zh": "不副署",
+   "en": "refusal to countersign",
+   "status": "common"
+  },
+  {
+   "zh": "全民共享經濟成果及穩定民生特別條例",
+   "en": "Special Act on Sharing the Fruits of Economic Growth with the Entire Population and Stabilizing People's Livelihoods",
+   "status": "verified",
+   "source": "Focus Taiwan 2026-09-29"
   }
  ],
  "background": {
-  "KMT": "the Kuomintang (KMT), Taiwan's main opposition party",
-  "DPP": "the Democratic Progressive Party (DPP), the governing party, which holds the presidency",
-  "TPP": "the Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections",
-  "Legislative Yuan": "the Legislative Yuan, Taiwan's legislature",
-  "Executive Yuan": "the Executive Yuan, Taiwan's Cabinet, headed by the premier",
-  "online poll": "an online poll answered by self-selected readers, which is not a representative survey"
+  "KMT": {
+   "note": "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "short": "the main opposition Kuomintang (KMT)"
+  },
+  "DPP": {
+   "note": "The Democratic Progressive Party (DPP) is the governing party and holds the presidency.",
+   "short": "the governing Democratic Progressive Party (DPP)"
+  },
+  "TPP": {
+   "note": "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections.",
+   "short": "the opposition Taiwan People's Party (TPP)"
+  },
+  "Legislative Yuan": {
+   "note": "The Legislative Yuan is Taiwan's legislature.",
+   "short": "the Legislative Yuan (the legislature)"
+  },
+  "Executive Yuan": {
+   "note": "The Executive Yuan is Taiwan's Cabinet and is headed by the premier.",
+   "short": "the Executive Yuan (the Cabinet)"
+  }
  },
  "outlets": {
   "聯合報": {
@@ -886,6 +986,76 @@
   "大紀元": {
    "en": "The Epoch Times",
    "status": "common"
+  },
+  "美麗島電子報": {
+   "en": "My-Formosa",
+   "status": "common",
+   "note": "網站 my-formosa.com；正式英文名不確定"
   }
- }
+ },
+ "online_poll_note": {
+  "note": "An online poll is answered by self-selected respondents and is not a representative survey.",
+  "short": "a self-selected online poll"
+ },
+ "poll_keywords": [
+  "網路投票",
+  "網路民調",
+  "線上投票",
+  "網路調查",
+  "臉書投票",
+  "網友投票",
+  "線上調查"
+ ],
+ "checks": [
+  {
+   "zh_any": [
+    "廢除非核",
+    "非核家園公投"
+   ],
+   "en_forbid": "\\banti-nuclear (?:referendum|vote|ballot)s?\\b|\\breferendum against nuclear\\b",
+   "message": "這是要廢除「非核家園」政策的公投（擁核方向），不可寫成 anti-nuclear referendum；請寫 the referendum on scrapping the 'nuclear-free homeland' policy"
+  },
+  {
+   "zh_any": [
+    "副市長"
+   ],
+   "zh_none": [
+    "市長選舉",
+    "市長參選",
+    "市長人選"
+   ],
+   "en_forbid": "(?<!deputy )(?<!deputy-)\\bmayoral (?:post|position|job|offer|seat)s?\\b",
+   "message": "中文是「副市長」，英文要寫 deputy mayor，不可寫成 mayoral positions"
+  },
+  {
+   "zh_any": [
+    "涉嫌侵權",
+    "是否構成侵權",
+    "是否侵權"
+   ],
+   "en_forbid": "\\bunauthori[sz]ed\\b|\\bwithout (?:permission|authori[sz]ation)\\b",
+   "message": "中文只說涉嫌侵權、是否侵權還待查，英文不可寫成已確定 unauthorized；請寫 alleged copyright infringement"
+  },
+  {
+   "zh_any": [
+    "歲計賸餘"
+   ],
+   "en_forbid": "\\baccumulated (?:fiscal |budget )?surplus",
+   "message": "「歲計賸餘」請寫 budget surplus，不要加 accumulated"
+  },
+  {
+   "zh_any": [
+    "掃街"
+   ],
+   "en_forbid": "\\bstreet[- ]sweeping\\b|\\bsweep(?:ing)? the streets\\b",
+   "message": "「掃街」是沿街拜票，請寫 street campaigning，不是 street-sweeping"
+  },
+  {
+   "zh_any": [
+    "民眾黨"
+   ],
+   "en_forbid": "\\bsmaller (?:opposition )?parties\\b",
+   "message": "中文明確寫民眾黨，英文要寫 the Taiwan People's Party (TPP)，不要泛稱 smaller parties"
+  }
+ ]
 }
