@@ -1,5 +1,211 @@
 [
  {
+  "id": "20261208_0745",
+  "date_str": "2026-12-08 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "黃國昌 藍白合",
+  "headline": "Huang Kuo-chang Proposes 2028 Blue-White Presidential Polling Mechanism",
+  "what_all_sides_report": "Taiwan People's Party (TPP) Chair Huang Kuo-chang proposed that the 2028 presidential election feature blue-white cooperation through head-to-head polling, where the winner runs for president and the loser as vice president. He also criticized Kuomintang (KMT) figures regarding election coordination. In response, KMT lawmakers expressed openness to dialogue while the Democratic Progressive Party (DPP) criticized the proposal.",
+  "missed_if_blue_only": "The debate over grassroots KMT friction regarding local elections and the observation by public media that despite KMT calls to negotiate using eight legislative seats, both parties lack concrete consensus on rules.",
+  "missed_if_green_only": "Internal KMT anxieties over 2028 opposition integration, voter expectations for political rotation, and substantive policy discussions by KMT lawmakers on establishing structured communication platforms.",
+  "nobody_explained": "That the TPP party chair election is scheduled for 19 December with Huang running unopposed, giving his 2028 proposal internal political mobilization value, and that past cooperative agreements lacked institutional constraints.",
+  "source_trail": "The story originated on 7 December at 08:47 when more-news published an interview of Huang Kuo-chang on an internet program, followed by widespread media coverage.",
+  "reliability_verdict": "Huang Kuo-chang's proposal for 2028 presidential polling and his criticism of KMT figures are confirmed facts, whereas interpretations of political motives and future cooperation prospects remain political speculation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Economic Daily News",
+     "UDN",
+     "TVBS",
+     "Storm Media",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised KMT responses welcoming structured communication and stressing the need for fair mechanisms to avoid past failures."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "FTV News",
+     "SETN"
+    ],
+    "summary": "Emphasised criticisms that the proposal resembled intimidation or political pricing, framing the cooperation as a political calculation."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's direct interview statements advocating for transparent polling rules and criticizing internal KMT rhetoric."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Nextapple News",
+     "NOWnews",
+     "Business Today",
+     "TTV",
+     "MNews",
+     "Taiwan Hot News"
+    ],
+    "summary": "Emphasised a comprehensive summary of Huang Kuo-chang's interview remarks alongside responses from KMT and DPP figures."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "廖偉翔",
+    "en": "Liao Wei-hsiang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "羅廷瑋",
+    "en": "Lo Ting-wei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "許淑華",
+    "en": "Hsu Shu-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹凌瑀",
+    "en": "Chan Ling-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "錢怡君",
+    "en": "Chien Yi-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔣季容",
+    "en": "Chiang Chi-jung",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 12,
+    "white": 1,
+    "neutral": 8,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Review News Agency",
+    "outlet_listed": true,
+    "title_zh": "且十：2028藍白合，黃國昌在開價了",
+    "url": "https://hk.crntt.com/doc/136_4711_107266239_1_1208010339.html",
+    "time": "2026-12-08 01:09"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害",
+    "url": "https://udn.com/news/story/6656/9925316",
+    "time": "2026-12-07 16:43"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "藍白合不合？黃國昌等一週沒下文 林俊憲給建議：不如先玩閉眼往後倒的信任遊戲",
+    "url": "https://www.mirrormedia.mg/story/20261207edi044",
+    "time": "2026-12-07 12:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UFgxbGhqN2xjMFAwNXRlQjlDa0JTT3ZkcWtJQndiUGhlaktBQXZQUTFLRm9IaGlOc0xwNGRNVHU2SWh3UUV3SkRWNXp3RndGalBJSmF1WFB6cVVNWWRNVtIBZkFVX3lxTE9HQ2tRT2VQZXR2bC1uSlVkT1pIT1RyejZteUhTdU1uQ00xN2lsREpqc0djZnJBQjBDLWtOOWtkN1A3VTNRU21IM3pQQlN2N3MxdXpGUFpsb0I4dlh0WXNTOTVSRVdGQQ?oc=5",
+    "time": "2026-12-08 05:30"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌拋2028總統大選藍白合「比民調」 贏的當正、 輸當副",
+    "url": "https://cnews.com.tw/250261207a03/",
+    "time": "2026-12-07 14:19"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "藍白合不能再卡竹北！蕭旭岑拋球給黃國昌：8席立委可提人選來談",
+    "url": "https://www.nownews.com/news/6898908",
+    "time": "2026-12-07 17:39"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Business Today",
+    "outlet_listed": true,
+    "title_zh": "2028藍白合怎麼合？黃國昌：派最強人選比民調「輸就當副」！轟鄭麗文投票前放火，蕭旭岑喊給一點時間檢討",
+    "url": "https://www.businesstoday.com.tw/article/category/183027/post/202612070055/",
+    "time": "2026-12-07 17:05"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-08 07:45"
+ },
+ {
   "id": "20261207_1845",
   "date_str": "2026-12-07 18:45",
   "period": "晚報",
