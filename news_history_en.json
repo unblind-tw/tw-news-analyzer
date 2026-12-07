@@ -1,5 +1,167 @@
 [
  {
+  "id": "20261207_1845",
+  "date_str": "2026-12-07 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "鄭麗文 國民黨路線",
+  "headline": "KMT Faces Internal Leadership and Cross-Strait Policy Debate After Local Elections",
+  "what_all_sides_report": "Following the loss of six governing cities and counties in the 2026 local elections, the Kuomintang (KMT) is experiencing internal leadership tensions and a debate over its cross-strait platform. Party Chair Cheng Li-wun expressed disappointment over being distanced by local leaders, while figures like Jaw Shaw-kong and Hsu Chiao-hsin called for a reassessment of party direction. Meanwhile, defenders of the leadership, such as Hsiao Hsu-tsen, maintained that the existing cross-strait stance is correct.",
+  "missed_if_blue_only": "The structural factors behind the loss of young and independent voters, as well as the direct electoral warnings from the defeat in six governing areas.",
+  "missed_if_green_only": "Challenges and policy backlash faced by the Democratic Progressive Party (DPP) in local governance and administration.",
+  "nobody_explained": "Specific policy strategies or legislative countermeasures regarding cross-strait relations leading up to the 2028 elections.",
+  "source_trail": "The story began on 4 December with reports quoting Jaw Shaw-kong's critique, followed by social media friction involving party figures on 5 and 6 December, and expanded broadly on 7 December following media interviews with Hsiao Hsu-tsen.",
+  "reliability_verdict": "The party's electoral defeat and subsequent leadership friction are confirmed facts, while debates over whether Cheng Li-wun's platform caused the defeat remain a matter of political interpretation and debate among factions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "CTi News",
+     "Storm Media",
+     "China Review News Agency",
+     "CTWANT"
+    ],
+    "summary": "Emphasised that the party should conduct a thorough platform debate rather than engage in internal conflict, framing the criticism against Cheng Li-wun as an internal power struggle and defending the party's cross-strait stance."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "Mirror Media",
+     "SETN",
+     "FTV News"
+    ],
+    "summary": "Highlighted internal division and criticism regarding the party's cross-strait direction, featuring remarks that voters fear the party is too closely aligned with Beijing."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Focused on internal personnel shifts and future opposition coordination, highlighting local leadership developments."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "蕭旭岑",
+    "en": "Hsiao Hsu-tsen"
+   },
+   {
+    "zh": "馬英九",
+    "en": "Ma Ying-jeou"
+   }
+  ],
+  "reliability": {
+   "score": 84,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 9,
+    "white": 1,
+    "neutral": 6,
+    "unclassified": 7
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "力挺鄭麗文！蕭旭岑定調「和平興台」：兩岸路線不是選擇題",
+    "url": "https://ctinews.com/news/items/JmxN2AQGx8",
+    "time": "2026-12-07 17:25"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文路線哪裡錯了",
+    "url": "https://www.chinatimes.com/newspapers/20261207000562-260109",
+    "time": "2026-12-07 04:10"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "兩岸路線成2028大選核心議題蕭旭岑：國民黨沒有路線問題| 政治",
+    "url": "https://newtalk.tw/news/view/2026-12-07/1075818",
+    "time": "2026-12-07 17:55"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "讚鄭麗文「和平興台」！蕭旭岑：國民黨兩岸路線已有答案「一定要做」",
+    "url": "https://www.setn.com/news/1950888",
+    "time": "2026-12-07 14:05"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "中午來開匯／盧秀燕是國民黨重要資產、領袖人物 蕭旭岑： 樂見她破釜沈舟",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xUC03TWttTEdlQThJdjUzRFlYWi0yRUVaRUxlYThnT3VtZkw5a0hSVm9nOGQ2NnFHbEYtcU42b2FXM3duX3RlTVVB?oc=5",
+    "time": "2026-12-07 14:04"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "自信大家會承認國民黨兩岸路線 蕭旭岑讚：鄭麗文就是和平興台",
+    "url": "https://www.ettoday.net/news/20261207/3284734.htm",
+    "time": "2026-12-07 14:32"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "徐巧芯坦言已做好2028落選準備 喊話鄭麗文：別把同志當敵人",
+    "url": "https://news.ebc.net.tw/news/politics/584332",
+    "time": "2026-12-07 01:04"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-07 18:45"
+ },
+ {
   "id": "20261207_1145",
   "date_str": "2026-12-07 11:45",
   "period": "午報",
