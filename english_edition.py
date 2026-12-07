@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 20261207v5
+政治解盲英文版（Unblind Taiwan）產出步驟 20261207v5.1
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -123,6 +123,9 @@ FRAMING_LEAD_RE = re.compile(r"^(?:the |these |such )?outlets\s+", re.I)
 # 程式直接刪掉的評價副詞與片語（形容詞如 factual、balanced 仍退回重寫，因為刪掉後句子可能不通）
 EVAL_ADVERB_RE = re.compile(r"\s*\b(?:objectively|factually|neutrally|impartially|accurately|straightforwardly)\b", re.I)
 EVAL_PHRASE_RE = re.compile(r",?\s*without (?:any |added )?(?:commentary|spin|bias)\b", re.I)
+# 評價形容詞直接刪掉（v5.1：12/5 晚報重跑時，AI 3 次都把公媒寫成 factual reporting，整期沒產生）。
+# 只刪後面接名詞的 factual／unbiased／impartial（例：factual reporting → reporting），刪完修正 a／an
+EVAL_ADJ_RE = re.compile(r"\b(?:factual|unbiased|impartial)\s+(?=[a-z])", re.I)
 MAX_ATTEMPTS = 3
 MISSED_LEAD_RE = re.compile(r"^(?:readers|those|audiences|people)\b[^:]{0,80}?\b(?:have\s+)?missed\s*(?::\s*)?", re.I)
 
@@ -593,7 +596,9 @@ def autofix(data, present_people, people, listed=None):
     removed = []
     for f in data.get("framing") or []:
         if isinstance(f, dict) and isinstance(f.get("summary"), str):
-            new = EVAL_PHRASE_RE.sub("", EVAL_ADVERB_RE.sub("", f["summary"]))
+            new = EVAL_ADJ_RE.sub("", EVAL_PHRASE_RE.sub("", EVAL_ADVERB_RE.sub("", f["summary"])))
+            new = re.sub(r"\b([Aa]) (?=[aeiouAEIOU])", r"\1n ", new)
+            new = re.sub(r"\b([Aa])n (?=[b-df-hj-np-tv-zB-DF-HJ-NP-TV-Z])", r"\1 ", new)
             new = re.sub(r"\s{2,}", " ", new).replace(" ,", ",").replace(" .", ".").strip()
             if new != f["summary"]:
                 removed.append(f.get("camp", ""))
@@ -1028,7 +1033,7 @@ def render_markdown(item):
     ]
     if rel["score"] is not None:
         parts = " · ".join(f"{p['name']} {p['got']}/{p['max']}" for p in rel["parts"])
-        lines.append(f"**Reliability:** {rel['score']}/100. {parts}. {item['reliability_verdict']}")
+        lines.append(f"**Reliability:** {rel['score']}/100. " + (f"{parts}. " if parts else "") + item["reliability_verdict"])
     else:
         lines.append(f"**Reliability:** {item['reliability_verdict']}")
     lines += ["", f"**Coverage mix:** {cov['total']} articles. {mix}."]
