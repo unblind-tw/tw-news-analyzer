@@ -1,5 +1,108 @@
 [
  {
+  "id": "20261207_1145",
+  "date_str": "2026-12-07 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "蔣萬安 曠世智能",
+  "headline": "Taipei Mayor Chiang Wan-an's municipal visits and TPP's Kuang Shih Intelligence investigation proposal",
+  "what_all_sides_report": "Taipei Mayor Chiang Wan-an conducted a series of visits and online interactions, including meeting with Qin Huizhu and handling soft news topics. Meanwhile, the Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections and Huang Kuo-chang moved to establish a parliamentary investigation committee regarding the Kuang Shih Intelligence case.",
+  "missed_if_blue_only": "The ruling party's specific defenses and legal explanations regarding the case, as well as detailed verification of the actual contract contents and budget flows.",
+  "missed_if_green_only": "The broader context of municipal governance and grassroots communication from the blue camp, along with the detailed procedural content of the Legislative Yuan, Taiwan's legislature proposal.",
+  "nobody_explained": "The original contract terms, administrative review standards, and third-party verification results of specific illegal evidence regarding the Kuang Shih Intelligence case.",
+  "source_trail": "The story started on 4 December at 15:12 when UDN first reported Chiang Wan-an's visit to Qin Huizhu, with Newtalk following up later that afternoon.",
+  "reliability_verdict": "Public visits by politicians and legislative proposals are confirmed facts, while the attributions of responsibility and accusations regarding the Kuang Shih Intelligence case remain unverified political inferences.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN"
+    ],
+    "summary": "Emphasised Chiang Wan-an's grassroots connections, soft news engagement, and the procedural steps by the Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections to form a legislative investigation committee."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk"
+    ],
+    "summary": "Emphasised the resolution of political tensions between Chiang Wan-an and Qin Huizhu, as well as Huang Kuo-chang's political demands targeting Su Chiao-hui."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Legislative Yuan, Taiwan's legislature serves as the nation's lawmaking body."
+  ],
+  "names_to_check": [
+   {
+    "zh": "秦慧珠",
+    "en": "Qin Huizhu"
+   }
+  ],
+  "reliability": {
+   "score": 75,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 25,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 8,
+   "counts": {
+    "blue": 6,
+    "green": 2,
+    "white": 0,
+    "neutral": 0,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 0,
+   "total": 8,
+   "note": "No full article text was available this time; the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "洋流續航…2028掀「清」流？蔣萬安：我相信台灣人的智慧",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85alpndURuTjliWENQZy16WG52U0pITE1lSzZnRGl2X3VnZG9FVGxieW5Gc1NncTRpVnFCckttMUlORVJvT1d1OS1HT091Y0E50gFWQVVfeXFMTnV2dGlUVlRDak4wcE9BNklFZTlsOWJkQTVpVGZYbUZ2alVyTTRfNUxKdzhtU2NFUF8yNThvZEhfbjM1eEJicWtyQ19iQkktV2JFTEhKMkE?oc=5",
+    "time": "2026-12-07 10:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "黃國昌：立院提案查曠世智能、要蘇巧慧給國人交代| 政治",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cS1ENnZpaEJWX01KTTdsbHBYeC1aWnJQNjU0a2ZKWnY5QUtPNC1pMmpqeHNxamFBR0hlbDZ0TlBENGxGWHFsNUUwMHlSS0lFcGpIaEM2QmRuS0k?oc=5",
+    "time": "2026-12-07 09:20"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-07 11:45"
+ },
+ {
   "id": "20261207_0745",
   "date_str": "2026-12-07 07:45",
   "period": "早報",

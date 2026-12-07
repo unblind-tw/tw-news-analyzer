@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261207_1145",
+    "date_str": "2026-12-07 11:45",
+    "period": "午報",
+    "topic": "蔣萬安 曠世智能",
+    "article_count": 8,
+    "fulltext_count": 0,
+    "excerpt_count": 0,
+    "fetch_stats": {
+      "google": 8,
+      "bing": [
+        0,
+        0
+      ],
+      "bing_new": 0,
+      "relevant": 8,
+      "dropped": 0,
+      "relevance": "kept_few",
+      "fetchable": 0,
+      "tried": 0,
+      "page": 0,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：蔣萬安 曠世智能\n**【多方對照事實摘要】**：台北市長蔣萬安近期展開一系列拜會與互動，除親自拜會秦慧珠聊正副議長選舉與小內閣人事，也處理深夜致電人妻、復刻泡麵等軟性話題；同時，民眾黨與黃國昌針對「曠世智能」案，於立法院提案成立調查委員會並要求蘇巧慧給國人交代，引發朝野關注與政壇話題。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以市長拜會與網路互動轉移焦點，在野則針對曠世案發動國會調查。\n**【當事人表態對照】**：\n- 🟦 蔣萬安：強調持續聽取網友與民眾建議，並回應有關2028與台灣人智慧之議題（見UDN、Newtalk新聞報導）。\n- ⬜ 黃國昌：要求立法院提案調查曠世智能，並要蘇巧慧給國人交代（見Newtalk新聞報導）。\n- 🟦 秦慧珠：落選後坦言未接到市長電話，隨後與親自拜訪的蔣萬安聊了1小時（見UDN、Newtalk新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|🟦 泛藍傾向|UDN|聚焦蔣萬安拜會秦慧珠、深夜致電人妻、泡麵致謝及追曠世案民眾黨提案與2028言論（見UDN報導）。|塑造蔣萬安親民、積極溝通形象，並關注在野黨對曠世案的追查（見UDN報導）。|\n|🟩 泛綠／本土派傾向|Newtalk新聞|報導蔣萬安拜會解開與秦慧珠心結，以及黃國昌揚言在立院提案查曠世智能、要蘇巧慧給交代（見Newtalk新聞報導）。|突顯地方人事布局與在野黨針對特定政治人物的國會攻防（見Newtalk新聞報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌提案查曠世智能一事，泛藍媒體UDN側重於民眾黨將提案成立調查委員會的立院程序（見UDN報導），泛綠媒體Newtalk新聞則強調黃國昌點名要蘇巧慧給國人交代的政治訴求（見Newtalk新聞報導）。\n- **📰 標題 vs. 內文落差抓包**：本期未取得報導內文，無法比對標題與內文是否有落差。\n- **🧭 風向總評**：本時段議題設定權由泛藍陣營的蔣萬安市政動態與軟性經營主導，但泛白與泛綠陣營則透過「曠世智能」案的國會調查訴求，強力拉抬對特定政治人物的監督與攻防。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體詳細報導蔣萬安的市政拜會與黃國昌針對曠世智能的國會調查提案，卻忽略了執政黨針對該案的具體答辯與法理說明（見UDN、Newtalk新聞報導）。同時，報導多聚焦於政治人物的動作與發言，較少深入探討曠世智能案實質合約內容與預算流向的查證細節（見UDN報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體聚焦於黃國昌點名蘇巧慧與蔣萬安的政治互動，卻未完整呈現泛藍陣營對於市政經營與基層溝通的全面脈絡（見Newtalk新聞報導）。此外，對於民眾黨提案成立調查委員會的具體提案內容與立院議事程序的著墨相對有限（見Newtalk新聞報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早於2026-12-04 15:12由UDN率先發布蔣萬安拜會秦慧珠的報導，隨後Newtalk新聞於同日下午跟進（見UDN、Newtalk新聞報導）；隨後數日陸續由UDN與Newtalk新聞接力報導蔣萬安網路經營、泡麵事件及黃國昌追查曠世智能案等議題（見UDN、Newtalk新聞報導）。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自政治人物的公開行程、自爆通話內容、臉書或社群發文，以及立法院在野黨團的公開記者會與提案（見UDN、Newtalk新聞報導）。\n- **🧩 各陣營都沒講的礦世智能「缺失拼圖」（事實基準線）**：在各陣營與媒體聚焦於政治口水攻防、國會調查提案及市長軟性新聞時，皆未具體說明「曠世智能」案的原始合約條款、行政審查標準及具體違法事證的第三方檢驗結果（見UDN、Newtalk新聞報導）。\n- **🛡️ 消息可靠度評分**：75分\n  - **具名來源（20/25分）**：核心發言多來自蔣萬安、秦慧珠、黃國昌等具名政治人物的公開訪談或拜會行程（見UDN、Newtalk新聞報導）。\n  - **跨陣營共識（15/25分）**：針對曠世智能案與蔣萬安動態，藍綠雙方雖有報導，但多各自引述陣營說法，缺乏跨陣營對事實細節的共同核實（見UDN、Newtalk新聞報導）。\n  - **具體數據與文本（15/25分）**：報導多著墨於談話內容與提案意向，缺乏具體的公文、合約條文或預算數據支持（見UDN、Newtalk新聞報導）。\n  - **單一來源風險控管（25/25分）**：多數事件（如拜會過程、通話致謝）皆有多家媒體交叉報導，非完全依賴單一獨家爆料（見UDN、Newtalk新聞報導）。\n  - **查證結論**：政治人物的公開拜會與立法院提案屬於「已確認事實」，但針對曠世智能案的責任歸屬與相關指控，目前多屬於「政黨推論與政治攻防發話」，仍待司法與國會進一步調查釐清（見UDN、Newtalk新聞報導）。",
+    "sources": [
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "秦慧珠坦言落選後沒接到市長電話 蔣萬安今親自拜訪聊1小時 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NWxTV3RKdkZLSzhqeWxETXBkUkNiYkdkZzU2cWRTWWR1YzRQOV9EVlpCeHRzbDhYc1dKNEFKeWd5V2t3dHl1cVNNS0FNLXI0X3Fn0gFYQVVfeXFMTXk3Nlg5MV9ySE5wTXJIMGh4eGhPWkF6V2xid2NSNVlPLXhXMlVYbjJxVFdOQkdHTXFiOUtnckxvMEc0a2MyczItR3hLTnN2aDNWUFJ0WWFkSQ?oc=5",
+        "time_str": "2026-12-04 15:12",
+        "timestamp": 1796368343.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "心結解開了！蔣萬安拜會秦慧珠聊正副議長選舉、小內閣人事| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RNGtUMDQ0NWw4QUd0RGpMQkxocHhLNEZjdzJhd1VYX1pGdVZqbFZ4TEp1MGIyRnprN1RvMDRfRmR5b1RJNWRsSmtidDd5d2llRjEzSmFFNjB1VUU?oc=5",
+        "time_str": "2026-12-04 15:48",
+        "timestamp": 1796370516.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "超尷尬！蔣萬安自爆深夜致電人妻致謝…遭尪問「你先講你是誰」 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HZ3gzU043cTh5Yy1jTUNiMnl5bmhFY3Z4WWNIbGxfbHp1bnYzbFVMVU42R1pvaUZMdWVMdlJiMl9DN1dXZjB4UW8zR3Bpdk9sTXZv0gFYQVVfeXFMUGVRcVQtSlprU25sQ0VzTzJVRzVPVjZSOW5sZk1OZlowc19DUmJGR0swbkVxS1EwLWxUX2tUZmxULXlNNXhQbnFqcVI4c2ZLaWFLWlR2dmVJZw?oc=5",
+        "time_str": "2026-12-06 09:09",
+        "timestamp": 1796519371.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "延續「講晚安」系列…加強網路經營 蔣萬安：持續聽網友、民眾給建議 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuNTlGcDMyTF9keXUyVWh3ZmdKRWJJYmEwaVItejYwN0xXR09waUUyYlU0UGt5MFdkc0NLdzg1Sm83M2JESTVCTnBoa3dTY1J10gFWQVVfeXFMTmhBOFJMS2ZMZ2FHQmcxSFdmMS04MlFGb1A0Y3VEZ1JOY1NzaHd3RG1fYTE0VTZqenhYZldaa2FVNXI1STRvQnoxTUdOYTZaM0RUVGFhSlE?oc=5",
+        "time_str": "2026-12-06 12:01",
+        "timestamp": 1796529707.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "復刻蔣萬安泡麵竟接到本人來電！醫自爆通話內容 封他「政壇蕭敬騰」 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55UlFHVFA2NmN4X3hTdXpMUENHYl81Q3dzemxmOWd6UnZkSWVCOVhEUHd2SVM4U2NyTUJwRnpSX2hnM3RCdGZVZERMY0ZFazlL0gFWQVVfeXFMT0J0a2FSQlFCd1ZodGI0aFNBU1BhVnZIS0pITUtrblNMNXlYYnBtT0ZwZlBGTDNWZTIwLXhWU2NrRTQzTlFZalRxaW9LWENENnktN2l6OGc?oc=5",
+        "time_str": "2026-12-06 14:55",
+        "timestamp": 1796540153.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "追曠世案 民眾黨將提案成立調查委員會 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZY3hmTXhQd1N5YkhIMXhpR3pjelBCNHZTVnZuV0I0UjdrQmpFRS1GbThNbHdyUko3eUFZMnowRUtxNVRiMnJjRUd3bkdtV2Rj0gFWQVVfeXFMTW92MFVSeGlpeHRlalVyQ21aY3JGMGVGbl83Mmw5M01HQ2dqVmpFNW9jRWNNQXp3d3NNS0RWLVdjYzI3RDEyTnduX1hyeHMyOEdlV0psN2c?oc=5",
+        "time_str": "2026-12-07 00:00",
+        "timestamp": 1796572800.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "黃國昌：立院提案查曠世智能、要蘇巧慧給國人交代| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cS1ENnZpaEJWX01KTTdsbHBYeC1aWnJQNjU0a2ZKWnY5QUtPNC1pMmpqeHNxamFBR0hlbDZ0TlBENGxGWHFsNUUwMHlSS0lFcGpIaEM2QmRuS0k?oc=5",
+        "time_str": "2026-12-07 09:20",
+        "timestamp": 1796606405.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "洋流續航…2028掀「清」流？蔣萬安：我相信台灣人的智慧 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85alpndURuTjliWENQZy16WG52U0pITE1lSzZnRGl2X3VnZG9FVGxieW5Gc1NncTRpVnFCckttMUlORVJvT1d1OS1HT091Y0E50gFWQVVfeXFMTnV2dGlUVlRDak4wcE9BNklFZTlsOWJkQTVpVGZYbUZ2alVyTTRfNUxKdzhtU2NFUF8yNThvZEhfbjM1eEJicWtyQ19iQkktV2JFTEhKMkE?oc=5",
+        "time_str": "2026-12-07 10:57",
+        "timestamp": 1796612233.0
+      }
+    ]
+  },
+  {
     "id": "20261207_0745",
     "date_str": "2026-12-07 07:45",
     "period": "早報",
@@ -7235,257 +7330,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LU3lKcVQ1ZEo4alc2UVd1Z3pMOHNzUjIyQ1VBc1lHeE5iX2xZYVpNUEFGWXNkRkU2UnUwWFN5YTdERGowMkVxeEpQc0RUekdnbXBN?oc=5",
         "time_str": "2026-11-27 18:39",
         "timestamp": 1795775940.0
-      }
-    ]
-  },
-  {
-    "id": "20261127_1146",
-    "date_str": "2026-11-27 11:46",
-    "period": "午報",
-    "topic": "北平東路 路權",
-    "article_count": 30,
-    "fulltext_count": 3,
-    "report": "### 🎯 本時段焦點政治議題：北平東路 路權\n**【多方對照事實摘要】**：民進黨台北市長候選人沈伯洋因競總前北平東路25、26日路權遭借走，取消選前之夜。該路權申請分別在系統開放後0.4秒及1.11秒完成，申請人資料顯示為「林ＯＯ」，引發外界質疑是否有人刻意卡位。國民黨台北市議員候選人林杏兒被點名後發聲明駁斥並提告。台北市長蔣萬安則表示看不到申請人，並稱已詢問競選團隊，姓林的同仁都沒有去借。爭議點聚焦於路權申請者身份及其動機，以及市府行政中立性。\n**【議題主導陣營】**：🟩 泛綠主導戰場｜大量報導質疑路權申請公平性與蔣市府行政中立。\n**【當事人表態對照】**：\n- 🟦 林杏兒：駁斥搶路權指控為子虛烏有、不實抹黑，已蒐證將提告，強調路權申請公開透明 (見ETtoday新聞雲)。\n- 🟦 蔣萬安：稱看不到申請人資料，已問競選團隊，姓林的同仁都沒借，新工處依法辦理 (見鏡週刊)。\n- 🟩 沈伯洋：取消選前之夜，很在意25、26日誰借走北平東路，蔣萬安提的交通配套無解 (見華視新聞網)。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛綠傾向 | 鏡週刊、自由時報、三立新聞、太報、民視新聞網、Newtalk新聞 | 質疑路權申請公平性與蔣市府行政中立，強調申請速度異常（0.4秒、1.11秒），追問申請人身份。引述：「誰0.4秒搶走北平東路路權？」(鏡週刊)、「律師轟蔣萬安：欺人太甚」(鏡週刊)、「黃智賢轟蔣萬安『黃牛市長』」(Newtalk新聞)。 | 蔣市府行政不中立，或其團隊涉嫌卡位，導致沈伯洋選前之夜受阻。 |\n| 泛藍傾向 | UDN、中時新聞網、TVBS新聞 | 報導蔣萬安否認團隊涉入，強調依法行政，並報導林杏兒提告駁斥。引述：「蔣萬安：不知申請人、團隊姓林同仁都沒借」(UDN)、「林杏兒發聲明要告了」(ETtoday)。 | 蔣萬安團隊清白，路權申請合法，綠營指控為不實抹黑。 |\n| 公媒／通訊社與商業綜合 | ETtoday新聞雲、NOWnews今日新聞、華視新聞網、BBC、東森新聞 | 平衡報導各方說法，呈現爭議點，引述蔣萬安、林杏兒的否認與沈伯洋的處境。引述：「被點名『搶北平東路路權』卡位 林杏兒發聲明要告了」(ETtoday)、「蔣萬安稱『看不到』誰借北平東路 否認是競選同仁搶路權」(ETtoday)。 | 呈現爭議事實與各方說法，讓讀者自行判斷。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對蔣萬安表示「看不到申請人，但是我問了競選團隊，姓林的同仁都沒有去借」的說法，泛綠媒體如鏡週刊標題「誰0.4秒搶走北平東路路權？ 蔣萬安：問過團隊姓林同仁都沒去借」，內文質疑市府為何無法得知申請人身份，並與2024年民眾黨租借場地被否決的案例對比，暗示市府處理標準不一 (見鏡週刊)。Newtalk新聞更直接以「律師點破殷瑋『裝傻』話術：如果不知道對方是誰怎麼收保證金？」為標題，質疑蔣萬安團隊說法的合理性 (見Newtalk新聞)。\n相對地，泛藍媒體如UDN標題「誰卡北平東路25、26日路權？蔣萬安：不知申請人、團隊姓林同仁都沒借」，中時新聞網標題「北平東路25、26日路權被誰借走？蔣萬安回應了」，則直接引述蔣萬安的否認，並將其視為「最新調查結果」，傾向接受其說法，未深入質疑其說法背後的邏輯或行政程序 (見UDN、中時新聞網)。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。各媒體標題多直接引述當事人發言或點出核心爭議，內文也詳述了相關背景與各方說法。\n\n**🧭 風向總評**：\n泛綠陣營在此議題上掌握了議題設定權，透過大量報導與質疑，將焦點集中在路權申請的公平性、市府行政中立以及蔣萬安團隊的涉入。泛藍陣營則主要透過當事人澄清與蔣萬安的否認來回應，試圖導正輿論風向。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體報導主要聚焦於林杏兒的提告與蔣萬安的否認，可能讓受眾忽略了路權申請「0.4秒、1.11秒」的異常速度，以及民進黨市議員簡舒培質疑轄區警分局未收到集會申請的疑點 (見鏡週刊、華視新聞網報導)。此外，資深媒體人陳文茜質疑市府行政不中立，以及律師點破「如果不知道對方是誰怎麼收保證金」的質疑，也未被泛藍媒體提及 (見鏡週刊、Newtalk新聞報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體大量質疑路權申請的公平性與蔣萬安團隊的涉入，但較少強調國民黨台北市議員候選人林杏兒已發布聲明，駁斥相關內容完全是子虛烏有、不實抹黑，並已完成蒐證將向警方報案提告 (見ETtoday新聞雲、鏡週刊報導)。此外，蔣萬安多次強調新工處都是依照法定規定辦理，此一說法在綠營報導中常被質疑或淡化，但其作為市府首長的立場仍是依法行政 (見NOWnews今日新聞、UDN報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n\n- **🕒 傳播時間軸還原**：\n    2026-11-26 21:16 ETtoday新聞雲率先報導林杏兒發聲明要告了，回應被點名搶路權。隨後，鏡週刊 (22:40) 報導林杏兒提告，BBC (23:33) 報導沈伯洋取消選前之夜。2026-11-27 00:00 鏡週刊開始追問「誰0.4秒搶走路權？」並引述蔣萬安初步回應。2026-11-27 上午，泛綠媒體（自由時報、鏡週刊、Newtalk新聞、三立新聞、民視新聞網、太報）大量報導質疑蔣萬安的說法與市府行政中立。同時，公媒/商業綜合媒體（NOWnews、ETtoday、華視新聞網、東森新聞）與泛藍媒體（UDN、中時新聞網、TVBS新聞）則報導蔣萬安否認團隊涉入，並引述其「看不到申請人、姓林同仁沒借」的說法，形成攻防。\n- **🔗 真正消息源頭判定**：\n    這波新聞的原始起點是民進黨台北市長候選人沈伯洋宣布取消選前之夜，以及其競選總部前北平東路路權遭人以「0.4秒、1.11秒」速度搶先申請的資訊曝光 (見BBC、鏡週刊報導)。具體指控林杏兒搶場的源頭是「特定網友在Threads散布不明截圖」 (見ETtoday新聞雲報導)。路權申請速度與「林ＯＯ」申請人資料則來自民進黨台北市議員簡舒培曝光台北市新工處提供的資料 (見鏡週刊報導)。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n    雙方在攻防中，都未明確說明台北市路權申請系統的具體運作流程、申請人資料的隱私保護規定，以及市府在何種情況下可以或不能揭露申請人身份的法規依據 (見所有報導)。此外，對於「0.4秒、1.11秒」完成送件是否為人工操作極限，或是否存在程式輔助的可能性，以及市府對此類異常申請速度是否有查核機制，也未見詳細說明 (見所有報導)。\n- **🛡️ 消息可靠度評分**：75分\n  - **具名來源（20/25分）**：核心說法來自具名的政治人物（林杏兒、蔣萬安、沈伯洋、簡舒培、張景森、陳文茜、黃智賢、何博文、殷瑋）本人表態或其團隊發言，而非匿名放話。\n  - **跨陣營共識（20/25分）**：核心事件（沈伯洋取消選前之夜、北平東路路權被借走、蔣萬安否認團隊涉入、林杏兒提告）獲不同立場媒體及公媒共同報導與證實。\n  - **具體數據與文本（20/25分）**：報導中附有具體時間點（25、26日）、申請速度（0.4秒、1.11秒）及當事人原話，但缺乏路權申請的完整公文或系統截圖供第三方核對。\n  - **單一來源風險控管（15/25分）**：部分指控（如「林ＯＯ」身份、程式搶場）主要來自特定議員揭露的資料與政黨推論，雖有後續討論，但缺乏獨立第三方查證。\n  - **查證結論**：沈伯洋取消選前之夜、北平東路路權25、26日被借走、林杏兒否認並提告、蔣萬安否認團隊涉入為已確認事實。路權申請人「林ＯＯ」的真實身份、其與蔣萬安團隊的關聯性、以及是否存在刻意卡位行為，則屬於政黨推論與待查證放話。",
-    "sources": [
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "被點名「搶北平東路路權」卡位 林杏兒發聲明要告了 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261126/3279127.htm",
-        "time_str": "2026-11-26 21:16",
-        "timestamp": 1795698960.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "遭點名「搶北平東路路權」卡位 林杏兒怒提告：共同守護乾淨的選舉環境 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sYUVnVEFmMlB1MDdVUmhydFVib3BDRXdIU1NpTUdwcjJ3dkJnMjU0dWpNUkNtTlRpbC0zbTNBcnBZSkpGZlZtbF93MW95MnBDd1RKWkFadTN5NG8?oc=5",
-        "time_str": "2026-11-26 22:40",
-        "timestamp": 1795704000.0
-      },
-      {
-        "source": "BBC",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "九合一選前反轉：沈伯洋破天荒取消台北「選前之夜」，如何影響選情？ - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZHo4bFlRNzAxcGhSeFBIY2lua1lUV1R0cElxVktXN1RwTjgyV2JtMkZOcEtrcTVRU0lMYldjN1J1eUppNE56YTBqbkFZa1ZmLU1CS2xIeGl1X3NTNE5ORXhfWGhxUFnSAWxBVV95cUxOTGc3Q1pUZ0ptcV82d3JxeEl6QjJfX2xMV2IzX1ZPbUY0LTZoWnMtTGlpYnRWOVpmNGFxMDdVMTljRTBZQmZtakNQOWI1b1pnbFVsVHhPVEpOUV8wTVo1aWJMb1RtSzEwNkR5Q20?oc=5",
-        "time_str": "2026-11-26 23:33",
-        "timestamp": 1795707226.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "誰0.4秒搶走北平東路路權？ 蔣萬安：問過團隊姓林同仁都沒去借 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/mnews_20261127nm006",
-        "time_str": "2026-11-27 00:00",
-        "timestamp": 1795708800.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "和北市府交手過！她揭路權制度黑洞爆料「挖坑給沈伯洋」 陳文茜：說好的行政中立呢 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZM1g3bjBWZmtXUUVnS09JejhlX2VrR0RGUmxIVWhzMy0xWmJxTzlQd2NTWWNPeUlMLTR5WEF2T1ozQ2RhSDZpWmFzaVdDY3NBRGx4MGJsSWdvNU0?oc=5",
-        "time_str": "2026-11-27 06:28",
-        "timestamp": 1795732138.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "誰借走北平東路卻不用？張景森喊話蔣萬安：是不是你的人？Yes or No？ - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTlljOWZoQ2oxU0NBc1Z0dVBEdm85UE11ZnJaUkNiN3VqUlBWVXFWWHI2aTkxR25PZXJVcXZha1dRYU5uaW8zcFZsc25BVjRzMkdLRXZNdEowQl9mMnFsMnlsekNVRC1TYlHSAW9BVV95cUxPRVF5eWM3elp3THJBRVFyTEN5MHBLelFYc0txeE1QZWlyLUl6Rldialo3TVVOTFZpVDZYbC1NOTFIcGpYUEJwZzlNSVRpNWZDaDd4ZUlBXzJSdng3Z0M0ZXNwWWhCT3pWNjFPcE0xeG8?oc=5",
-        "time_str": "2026-11-27 08:07",
-        "timestamp": 1795738029.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "沈伯洋路權遭卡！律師轟蔣萬安：欺人太甚 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9adHlaUnl4bDlZeFJueEpDWDg2RWtxQ01FZmZlR3NJeFNnaURmVTRURldURWxoMnE2VDhUZ3RfbUhQdlNsXzZ5Wm1wNExFb093d25DWVFjOXpQREtU?oc=5",
-        "time_str": "2026-11-27 08:47",
-        "timestamp": 1795740420.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "蔣萬安願讓市府路路權沈伯洋：交通配套無解- 政治 - 華視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTXI3NTNxSzZ4elBRaTJORm54cWhoWURiTEh0QU43cnJtMXNDZi1yTzk1bU9Ub3ZCNEl4bGVlYkZrc0lMMXdxb3RJNnFXWjVKUGc2ZVdFLU0wRDdJWm01Z0xvcE9jOENvdVZXOTZKWDE5QQ?oc=5",
-        "time_str": "2026-11-27 09:20",
-        "timestamp": 1795742400.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【被點名「搶北平東路路權」卡位 林杏兒發聲明要告了】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNbXVDWHRpUjJ6RnRDdXNkZk1aTS1venA4T1hyNUF1RG9RYlh0RXdTTndaaV85VndnNWZJUGhsQ1BVdmg4WDNKeHFjMGdJSlNHa2NsUnRCN19PaVJpbmVFSnBsNV9vRE0tRTFpYzVNRDltaDBzNjRFdDVRRFB0UE9MT0VvLVVfeXZqazNoNjZaSTBabDE3YU5aM1p2YjI4RGh1clhWRGVFWVpkMGVQbk5vT1NwczdHb1NidlBQd09MQllEWTc4aHB5b05LVlZQMnZKRW1JenliX1R0RkFJSjd0b0FONHhKbkJkdkR3ODlBYTlBZzlfZUY5MlUzTlBZRko0cXMwZnloYU5MLWUxb3Zsd0Q0dGNXei05M0k0ZkJRUndOUURyQkxEeHQ2YkFYdUJPcGxZTWI4YXEyeTJqTGJNM09BZndhVnk1eVl3bmtEMGszNGZEcjlfV21wZ3BneVdYTzFqXzdDdk8tclRmUDNHSUh0RHNsckF5OUNIQlB6UXl4V3NRNkR2NV9kWQ?oc=5",
-        "time_str": "2026-11-27 09:30",
-        "timestamp": 1795743038.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "競辦搶北平東路路權卡沈伯洋？蔣萬安否認：同仁都沒有去借 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6895952",
-        "time_str": "2026-11-27 09:41",
-        "timestamp": 1795743672.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "快訊／蔣萬安稱「看不到」誰借北平東路　否認是競選同仁搶路權 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261127/3279245.htm",
-        "time_str": "2026-11-27 09:49",
-        "timestamp": 1795744140.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "沈伯洋選前之夜喊卡！北平東路被借走卻「無申請集會」 市府、警方回應了 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oRWVUSm5xNjA3b25GaVF5VlRwSkZxdXVXRVNQODF4cEJYN1NlZ3B3cWdSdzRWUmVPREZRMDVXem1KVTA4YXoyS2dmYl9IZWVNS1BCajU5RVBHZ18tS2dCZXJHTnU?oc=5",
-        "time_str": "2026-11-27 09:57",
-        "timestamp": 1795744620.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "誰借走北平東路？蔣萬安「過1天」喊：我不知道！團隊姓林的人沒有去借 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZNUJSMXFWNzljbENiblgtZnVMWXJvZlMxeUJzaEd6QkF4QTUxMVJhdlREMk9nMGhFdndRWWV3T3hMUmY4eU5FatIBTEFVX3lxTE4ySGx0X1VzVnhXMjgyWWlac3IzMDhJZ293ajRTR0lWekNIVzk2NXF0UlJPLVM3bmdGZmZZcGlvalUwZDlMUDdIWFBGeDU?oc=5",
-        "time_str": "2026-11-27 09:57",
-        "timestamp": 1795744620.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "誰卡北平東路25、26日路權？蔣萬安：不知申請人、團隊姓林同仁都沒借| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tWl9qb01ZdlplUG04eG1RQXpLQ1BDd3Q2a1hQcHpJMmk5RWNSaFVrejk0em5LQnM5OVY4QTVRV2FUQlZLSzIya3NCNV9RQVZCQzVaV0J0SDg?oc=5",
-        "time_str": "2026-11-27 09:58",
-        "timestamp": 1795744682.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【快訊／蔣萬安稱「看不到」誰借北平東路 否認是競選同仁搶路權】 蔣萬安表示，問了競選團隊姓林的同仁，都沒有人去租借。 （#豬頭皮） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMizwVBVV95cUxQMndXMXhXTlFFOHM0U2Z0bmhobjVfektNN3I3eGpWVnlVeUY4X1F2LTJPRmU1MTJTUURiQnRKRTNSOXVkdlZpZmJOS0Q4S2ptaldnNlc0UER5dDNnNkplRW1wRHhwbDQ2b3Q5UkZQV01KVXM2djFHV3VGaXVDaWkwc3MyekhoOVBaVXFROUdQM3lxSEEwVjZTMUxYOEtZdGUzbEMycUptczdJN3lYakpxRjlUOWI3V0pJS2JRUkxEY2JtOGFtYlQ3NEdrMU00QTRaYm1SWi11VWxLZ1JMUVpMTDhMelA1VGI2VE9XQ1p5VVc2Um01T0hENXRIWndnVU50UF9ZZS1QOEt3TTdGaUxhNW9CYl83QXNqZEhQakU3RmhkX1YwOHBsWloySFVQYk9WQV91NS1NZG9QakFvbnY2VnM4UG1RdzQ4Q0NNUTBuZmFTTExUNHM4dEoyQnU3S05SRU44NzlYbXBMMnhUS01IdWxHV1kzak1neHNmRTlqelJQTHZueUdqVDQ1UFY1T2EyRUhYRUo0RmJPMEdIM3pnc3g3VktBV2p2QXJHRmVUM2hsZlFnYXluTU9VYWRwV0xBMXJvRWtYZEZTUnZaRXhtWHFDUnlibFlqbkw0SXVfSXdxSFJiNXVCd1VDTHZxRFl6VHJqdmJSUndwTkJqbWswWWg5TGJDNEttaGhKYjFmQjZQZnB3TjdDR1ZGWnk5SEk5azNuQVE5YWJmTFQ0UlY3VVMtV0JUeUIybjdXdF94RmZyX2t4ZC1sS2lIRUlGUGpEc3ZhMlcwMzBQZXBGanhpYl85SUdpM2d0ZkJNdXFTX21Xc1U2SjVLSk5qZWllS1dUNWJ4WmpJaHNmVktHU0sydHdTSk9iX1NaLUZkd1NpYnFhek5tc2tkdVd0elpMZEJqdkowOUIwX1JyOHBQNGNHZnR3Y3U1V0ZxNk9NYVUwYw?oc=5",
-        "time_str": "2026-11-27 10:00",
-        "timestamp": 1795744820.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "北平東路25、26兩天路權誰借的？ 蔣萬安：不知道是誰，但非競選團隊成員| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14c2ZhajdjcXl3ZV9xbGM5SVVKY2dBNGY0cDZrYldnYTR3SU5vVnlKQ2lkR2tQcUhHb0hEVUZqSXVNX0pzbzVZYlJJeXNEeC1NV3VETGxGTEdYX3Ns?oc=5",
-        "time_str": "2026-11-27 10:05",
-        "timestamp": 1795745151.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／到底誰租借北平東路？蔣萬安稱「看不到申請人」 說法全曝光 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmb0VtUVljaWREQVZKV2ZyMWVBdWdjeVVpb2lSdE1xMHNicFMxTHpNcnpnS29ORDE4SGtWTjJiREgyQnRueTVuSEV1c0daN2owRENrazdLd0hiWGZYUlpwNg?oc=5",
-        "time_str": "2026-11-27 10:09",
-        "timestamp": 1795745368.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "開外掛0.35秒搶路權？黃智賢轟蔣萬安「黃牛市長」 ：你怎會當到這麼Low - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eVNkb3d3akxHSEhHckNFMkRVd2ZFUDlPeHEtUnE1eEdUNnl4WW5ndXhsVWxScWY1RFFHWHNvSWo3eHpER1p6LV9fN05mWi1VUl90eklIWHZ1TGs?oc=5",
-        "time_str": "2026-11-27 10:11",
-        "timestamp": 1795745466.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "誰借走北平東路？蔣萬安：不知申請人、團隊姓林同仁都沒去借 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90VnhISkFqY0ZMTnFPNTdYMTluSkhrTGhsVG10aW1vc0tVNDZ1ZGpZWjNwT0RLVHRYWmp0cjZaeXk0TU1uX0NqSHhqdEMwSUdSR3gxN1gxczVUWVRWVVJ2bVl5WDhvTFI5aWfSAW9BVV95cUxQREJBSG4zQmZIdEg2UlpBRXZ0YWRraVFJX2NLNVBQR3l2Z1c0VzAtQWF4Yk04X29wS0JzcUxlS0RQNk9VeEVJUVhSSjU2bVJ6TWhwZG00ajNPQ1NSNDgxWDlCWTUweUZtSndFQUtMc3M?oc=5",
-        "time_str": "2026-11-27 10:13",
-        "timestamp": 1795745597.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "競選團隊租借北平東路「搶路權」？ 蔣萬安否認：競選團隊同仁沒去借- 政治 - 華視新聞網",
-        "link": "https://news.cts.com.tw/cts/politics/202611/202611273105781.html",
-        "time_str": "2026-11-27 10:14",
-        "timestamp": 1795745640.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "北平東路25、26日路權被誰借走？蔣萬安回應了 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tSkFGdUxjU2p3X1ZpRUF3RDlrYjNjb3ozMTI1TnpXd0Z4RTBsVTNnWXJWTF9aMjNUYzNNLXJiVElyemJZeFlpMEdVSnJyX2RrbVluYWVpZWxtaVM4dzVFUHZHMEdaYlQzMW8tVE1n?oc=5",
-        "time_str": "2026-11-27 10:16",
-        "timestamp": 1795745819.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "誰卡北平東路路權？蔣萬安曝最新調查結果：團隊姓林同仁都沒借 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIQU9zZndVaElnNkhIbnhUTURMcHBleWoxMG90aFQ2UUxxRnZmUzNNRkFYQVo1T20wRTl6bXo1aDhqNHI5UVJoRzEtT0JaWUhRdS13?oc=5",
-        "time_str": "2026-11-27 10:38",
-        "timestamp": 1795747080.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "ETtoday新聞雲. . 【真的不知道？】蔣萬安稱「看不到」誰連2天借北平東路 否認是競選同仁搶路權 - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcW41anRKcGFtazNoamxTd0ZUMmktVW45R2NWYWFiTDJIaUdfMTV5VUtjVnAycC1qdktHX1o1WUhLajkxc1BEZjlfdmwtYThQUGs0OVNHOWV0QzZlejk0ME5vd2pPQ0FtSk03Ylc5TFgtUGRqNm85ZzZibC0yaXFCWUpSUktGQ0xieGYxOHdFOGd6NFhhcThOdXpqdlRtZmhHaXBCZTdkSkpHbGRSMng5QWJlVUhWT1VDOGRrenhJUFRSZXQ1X25rb2ZnX01UQllBRFRXM2txeEVUSGRfY0ctV0c5RS1YY1FiRFZpQXA5UEFMdkhaX21FQi15Q2VCNjg0cUI2WVJULVlXV2JnekdZQXlZUUk3NDlrM0dXekpTUVBvRkY5aXNNQkxJNlJTOTFrU3RRaG8yVGt6dU45OS1QZHRsWjRhUDdRNHJ1U0FfYmFva081REkzMXNBUzRmQl95ZzJCSXpYYk15WmxtZFExQzlPM0p3U2RFTjkwclZFMTktLWFBSjRyeW9lSFd5WFFfZFNTWnp5OTJUN1FtbEltTEdYRGQybGZtSXBjNG14UDNVNVo4N1JEb2xuNmlhOFk1SXZnOUllTUVfLXEyUFFzUmx3cXE?oc=5",
-        "time_str": "2026-11-27 10:43",
-        "timestamp": 1795747392.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "#蔣萬安 稱「看不到」誰連2天借北平東路 否認是競選同仁搶路權 - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNZ1dVX3ZYR2piSjZTaTVSZ1Etc1ExU1JFTGdkMlhXcnJmMUFuZGJEY3BZcTZBckpVZUZVcXF4SUZUdTRnd2s3RW54QXY4MUhyeHVDNDU5Znp2UnhLYk00aDU5QUFiemFpNEV1bXM0ZG9yVFlOZUNzRjB5UDR4NTVGWVVCSldrX0ZkZGpWVTZvZFV4Vm9ua25sWEtSQUFUWk1sdlBHbFlkX1ItM2FUMWExYXRGRDUxemx6N05ieGE2ZV9oUXdVNGcxZUg0UjAtaUlqNGJOVU83dmx2Z1pkaVAwcDNsQkdaY1NOcllEbzN4bVBZVXRMY1hIcXBjMTRwSHNGRHVoWTFyVUlWVG9EU1BCQkNIa19CdExmV3FpX1VUcG5tWXZkd1U4NUhrVl9PM1g5aWVGYzZrNkN3SUtBNUZMMTlLVkxEM0R4UTFLTk9kUU9YdGhYZkktQ3pOc3BRQWNjQWdPRzdwQjczX2FQZHN5ZVJSbklTOU1Rckp4V2xXUTFQVmMtSTkzZ3NmLUJWMFJJdGk5UTdDczQ?oc=5",
-        "time_str": "2026-11-27 10:43",
-        "timestamp": 1795747434.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "搶走北平東路是誰？ 律師點破殷瑋「裝傻」話術：如果不知道對方是誰怎麼收保證金？ - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rNVVjUEFWQW8wSVVrSEFvcTE3VkU1c3piLUxWYWxjMnhhUGl2Z3hGU3NFanljTlo4VHpManN6SmVMUXVoMzRpd3dxNUFSQXdrei1SSHRNY2Q5WXc?oc=5",
-        "time_str": "2026-11-27 10:44",
-        "timestamp": 1795747478.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "北平東路路權惹議！簡舒培揭3姓氏 蔣萬安稱看不到申請人 - 東森新聞",
-        "link": "https://news.ebc.net.tw/news/politics/582700",
-        "time_str": "2026-11-27 10:53",
-        "timestamp": 1795747980.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "北平東路誰借走卻不用？蔣萬安稱看不到申請人 張景森：是不是你的人？Yes or No？ - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yZWYxWTFxQkk1VkdKbzlVMmptTWE2akVsRVFNZng1Rkc1SXVTTW84VDZlUWg1NmYtQ2V1OEt4OEUtRFVCU01qa0NSYUF3dW42SzZFUWxORHY5Y0RX?oc=5",
-        "time_str": "2026-11-27 11:11",
-        "timestamp": 1795749084.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "「小水滴」怪北市核准仁愛路路權徐巧芯：百思不得其解| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aLU1TcGVjdUpDUEQ0Y3hnQVZwdXExNDZmbjRCZG5zVzhJNmdHUEd1T3Q2SjFFZkdKNzQ0cVNjbXg1VnBWUVkwN2g0ZEJNb2NSYVJiamVveVphdHc?oc=5",
-        "time_str": "2026-11-27 11:13",
-        "timestamp": 1795749210.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "陳文茜批蔣萬安行政不中立沈伯洋：還是很在意25、26日誰借走北平東路| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUU5ETkR0emQ5LW4yVjQ4M0RmTVdtY19rMTBhRHU1X2FPU3BPSklTYWJVb0xtVnBuWm4wTkduRjk3WXpSd1FuazhyRUNQaGZEQjVQbkpvNG9hSjQ?oc=5",
-        "time_str": "2026-11-27 11:15",
-        "timestamp": 1795749334.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "為誰搶北平東路吵起來！　何博文嗆無恥、殷瑋回擊要不要指名道姓 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNnNUYnlVenhMcHB0S3N6Q3lkQ3JGTzNxY0VIcmZKMm9leS05cnExUm9haXZsY0xQTi1uR0VCZTFRMXh5QWV6UjNvcTdObUVmZHo0TE02WXpFb0QxZ1HSAUtBVV95cUxOaWJiQTU4eERHTnVhOG1yVGQwejRnZkxMeW9MT0llY1oza1lWNVlVR0NTbkFiYWYtc2p6UUFGSUZHSTdua3E1UzF1WTQ?oc=5",
-        "time_str": "2026-11-27 11:27",
-        "timestamp": 1795750020.0
       }
     ]
   }
