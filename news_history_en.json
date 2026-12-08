@@ -1,5 +1,156 @@
 [
  {
+  "id": "20261208_1146",
+  "date_str": "2026-12-08 11:46",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "立法院 總預算",
+  "headline": "Cabinet Refuses To Countersign NT$20,000 Cash Payout As Budget Battles Intensify",
+  "what_all_sides_report": "The Executive Yuan announced its refusal to countersign a special bill for a NT$20,000 cash payout, citing fiscal discipline. Meanwhile, the Cabinet incorporated a NT$10,000 AI dividend into the central government's general budget, urging the Legislative Yuan to complete its review so the funds can be distributed before the Lunar New Year.",
+  "missed_if_blue_only": "The Executive Yuan pointed out that the NT$20,000 cash payout would create a massive funding gap of NT$470 billion and necessitate borrowing, while an objective supervisory report by the Legislative Yuan's Budget Center noted that the final nuclear waste disposal site has remained undetermined for 10 years.",
+  "missed_if_green_only": "Opposition legislators' core criticisms that government spending is fluctuating and contradictory, such as claiming a lack of funds while substantially supplementing state-owned enterprises, along with strong pushback from local leaders like Lee Shu-chuan criticizing the move as castrating legislative powers.",
+  "nobody_explained": "Neither side detailed the specific backup administrative relief procedures or treasury dispatch details if the Legislative Yuan fails to complete the third reading of the general budget by 5 or 20 January, nor was there a cross-party public audit consensus on the specific funding allocation proportions for the NT$10,000 AI dividend.",
+  "source_trail": "The story started on 3 December when CTWANT reported on the ruling party caucus's response to calls to expedite the budget, followed by further statements from the Executive Yuan and Premier Cho Jung-tai.",
+  "reliability_verdict": "The Executive Yuan's refusal to countersign the NT$20,000 payout and its inclusion of the NT$10,000 payout in the general budget are confirmed facts. Assessments of state financial sufficiency and political rhetoric remain partisan positions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "CTWANT",
+     "CTi News",
+     "UDN"
+    ],
+    "summary": "Emphasised criticism of the Cabinet's refusal to countersign as a political calculation that strips the legislature of its powers and amounts to emotional blackmail."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised that the Cabinet's refusal protects fiscal discipline and prevents excessive borrowing, urging the legislature to pass the general budget for the Lunar New Year payout."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "EBC",
+     "MNews",
+     "NOWnews",
+     "Nextapple News",
+     "The News Lens"
+    ],
+    "summary": "Reported on the Cabinet's refusal to countersign and its three guiding principles, while documenting the budget review progress and pushback from opposition figures."
+   }
+  ],
+  "context_notes": [
+   "The Executive Yuan is Taiwan's Cabinet and is headed by the premier.",
+   "The Legislative Yuan is Taiwan's legislature."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 17,
+   "counts": {
+    "blue": 7,
+    "green": 3,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 17,
+   "note": "Full article text was read for 8 of 17 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "過年前有望領到普發1萬元？ 賴士葆曝總預算審查進度",
+    "url": "https://www.chinatimes.com/realtimenews/20261208001761-260407",
+    "time": "2026-12-08 00:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "立院趕審總預算「絕無耽誤」 賴士葆：民眾農曆年前領1萬機率高",
+    "url": "https://udn.com/news/story/6656/9926480?list_ch2_index",
+    "time": "2026-12-07 20:06"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "體重掉了體脂卻沒降 醫：多練腿CP值更高",
+    "url": "https://www.setn.com/news/1951338",
+    "time": "2026-12-07 20:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "李四川批卓榮泰不副署普發兩萬元：「立法院可以廢掉了」！卓喊立院快審總預算 春節前就能領一萬元",
+    "url": "https://www.fountmedia.io/article/451666",
+    "time": "2026-12-06 00:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "新／普發1萬可望過年前領 卓揆：明年或許增加其他福利",
+    "url": "https://news.ebc.net.tw/news/politics/584477",
+    "time": "2026-12-07 21:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "擴大國安基金規模在野憂不副署 卓榮泰：朝野談妥就沒不副署條件",
+    "url": "https://news.nextapple.com/politics/20261208/6342ECD3A40C4F1C4AB9F6634B24C1A2",
+    "time": "2026-12-07 21:20"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-08 11:46"
+ },
+ {
   "id": "20261208_0745",
   "date_str": "2026-12-08 07:45",
   "period": "早報",
