@@ -1,5 +1,150 @@
 [
  {
+  "id": "20261208_1845",
+  "date_str": "2026-12-08 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "核能 政策",
+  "headline": "KMT Pushes For Nuclear Policy Revision Following 7.43 Million Referendum Votes",
+  "what_all_sides_report": "Following the approval of the referendum to scrap the 'nuclear-free homeland' policy with 7.43 million votes, the Kuomintang (KMT) urged the Executive Yuan to propose legislative amendments and a nuclear energy ratio within three months. Executive Yuan Premier Cho Jung-tai stated in the Legislative Yuan that while current energy projections through 2035 do not include nuclear power, the energy mix will be adjusted if safety checks allow for the continued operation of the Second and Third Nuclear Power Plants or if new nuclear technologies become commercially viable.",
+  "missed_if_blue_only": "The Nuclear Safety Commission's timeline to complete Small Modular Reactor technical documents by 2030 and the structural challenge of the 10-year delay in establishing a final nuclear waste disposal site.",
+  "missed_if_green_only": "The KMT's industrial demands—including the assertion that energy is national security and computing power is national strength, alongside business sector calls for a 20 percent nuclear share—and the legal implications of the referendum's wording.",
+  "nobody_explained": "The missing piece no camp explained is the decade-long regulatory deadlock and local autonomy resistance regarding final high-level and low-level nuclear waste disposal sites, leaving restart efforts without a complete statutory location framework.",
+  "source_trail": "The story originated from the Central Election Commission's announcement of the referendum results and a press conference held by the Kuomintang central party headquarters on 7 to 8 December 2026, followed by reporting from The News Lens, UDN, and subsequent coverage across media outlets.",
+  "reliability_verdict": "The referendum vote counts and the Executive Yuan premier's statements in the legislature are confirmed facts, whereas political criticisms regarding amendment deadlines and policy feasibility remain political inferences and pending administrative executions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Economic Daily News",
+     "Commercial Times",
+     "Storm Media",
+     "CTWANT",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the KMT's press conference demanding swift legislative action and a clear nuclear energy ratio based on the referendum results, while highlighting the Executive Yuan's current lack of a nuclear plan for 2035."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "SETN",
+     "Mirror Media"
+    ],
+    "summary": "Emphasised the procedural timeline for new nuclear technologies such as Small Modular Reactors and reported on the opposition's political pressure on the Cabinet regarding legislative revisions."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)"
+    ],
+    "summary": "Emphasised the full context of Premier Cho Jung-tai's legislative response, detailing the specific conditions under which energy ratios would be adjusted based on safety checks for existing plants."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 13,
+    "green": 2,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 9
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰：若核二核三再運轉、新式核能可商轉 將調整能源配比",
+    "url": "https://money.udn.com/money/story/7307/9926998",
+    "time": "2026-12-08 12:40"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "政府對核能鬆口了！卓揆：核二、核三安檢確定可運轉再調整配比",
+    "url": "https://www.storm.mg/article/11188960",
+    "time": "2026-12-08 03:41"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "再喊公投同意「廢非核」 國民黨：快修法",
+    "url": "https://www.mirrormedia.mg/external/setn_1951410",
+    "time": "2026-12-08 11:43"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "核安會：預計119年完成SMR技術文件 作為政策參考",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tXzBaUWF0RDZqRHMtWVhrcEM3LVhZc2lJWnBtOGRWV2s0Z0stb0Y2OWNRU3VXUmsyU3N1VjRuUU1pTGlodWRjX9IBTEFVX3lxTE5CbkVGbnk4TXNlR3lIb04wVUlmMWQ3T1g2RzJZdmREcWlNZUhfb0hwTEJJNU42VWJuTDM0VE5GY2ViaFN4Y0c1d3FEUHg?oc=5",
+    "time": "2026-12-07 21:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "廢除非核家園公投過關 陳建仁認社會共識、允提核能人才報告",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276411",
+    "time": "2026-12-08 10:28"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "The News Lens",
+    "outlet_listed": true,
+    "title_zh": "公投過了，題目邏輯還重要嗎？拆解第22案「使用核電以廢除非核」的深層算計",
+    "url": "https://www.thenewslens.com/article/271512",
+    "time": "2026-12-07 00:00"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-08 19:46"
+ },
+ {
   "id": "20261208_1146",
   "date_str": "2026-12-08 11:46",
   "period": "午報",
