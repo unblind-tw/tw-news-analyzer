@@ -1,5 +1,276 @@
 [
   {
+    "id": "20261208_1845",
+    "date_str": "2026-12-08 18:45",
+    "period": "晚報",
+    "topic": "核能 政策",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "google": 24,
+      "bing": [
+        6,
+        11
+      ],
+      "bing_new": 14,
+      "relevant": 37,
+      "dropped": 1,
+      "relevance": "ai",
+      "fetchable": 11,
+      "tried": 9,
+      "page": 7,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：核能 政策\n**【多方對照事實摘要】**：九合一選舉合併公投第22案以743萬張同意票通過「廢除非核家園」，國民黨召開記者會要求行政院在3個月內依公投法提出修法與核能占比計畫，並質疑政院遲未動作；行政院長卓榮泰則在立法院回應，現行到2035年的能源預估雖未納入核能，但若核二、核三自主安全檢查確定可再運轉或新式核能可商轉，將重新調整能源配比。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以743萬公投同意票為據，施壓政院限期修法與提核能計畫\n**【當事人表態對照】**：\n- 🟦 國民黨文傳會主委陳以信：強調公投通過是政策改變的開始，要求政院全面盤點法規並在3個月內提具體計畫。\n- 🟦 國民黨立委王育敏：批評卓榮泰稱光電與核電是多餘議題，要求依公投法第30條與工商界期待速提核能占比。\n- 🏛️ 行政院長卓榮泰：表示2035年前能源規劃暫未納核電，但核二、核三若安檢通過或新式核能商轉將調整配比。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|經濟日報、UDN、風傳媒、聯合新聞網、工商時報、CTWANT、中國評論新聞|聚焦國民黨團「743萬票廢非核家園，促政院速提修法與核能占比」記者會，強調公投民意不容忽視，並引述卓揆稱2035年前暫不規劃核電但條件符合將調整配比之說法（見聯合新聞網、工商時報報導）。|執政黨面對743萬張公投同意票仍消極以對、且且戰且走，政府必須加速修法並明定核電占比（見聯合新聞網、風傳媒報導）。|\n|泛綠傾向|三立新聞、鏡週刊Mirror Media|三立報導核安會預計119年完成SMR技術文件作為政策參考；鏡週刊則報導國民黨召開記者會批評政院遲未提修法、喊話「政府不能夠只靠一張嘴」（見三立新聞、鏡週刊報導）。|政府正依程序穩健推進SMR等新式核能技術評估，在野黨則持續藉公投結果施壓行政院（見三立新聞、鏡週刊報導）。|\n|公媒／通訊社與商業綜合|關鍵評論網、香港01、世界新聞網、元丰傳媒、TVB、報新聞 Mega News、more-news、LIFE 生活網、上報、台灣好新聞、中央社 CNA、maygoddejia.com.tw、大紀元、VOCO News、翻爆|多方報導卓榮泰在立法院表示核二、核三若安檢確定可再運轉將調整能源配比，以及關鍵評論網探討公投第22案題目邏輯與政府執行的深層算計（見中央社、關鍵評論網報導）。|核能政策調整需視安全檢查與新式核能商轉進度而定，公投文句邏輯也將影響政府實際執行方式（見中央社、關鍵評論網報導）。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對行政院長卓榮泰關於能源配比的表態，泛藍媒體如聯合新聞網與風傳媒側重於「卓揆坦言目前到2035年未納入核電，但若核二、核三安檢可行將調整配比」（見聯合新聞網、風傳媒報導），藉此凸顯政府現行規劃與公投民意有落差；而公媒中央社與商業媒體則平實報導卓榮泰說明的完整前提，即「未來若核二、三安全檢查確定可運轉再調整能源配比」（見中央社報導）。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n本時段由泛藍陣營主導議題設定，透過召開記者會緊咬「743萬張公投同意票」的民意正當性，強力施壓行政院必須在3個月內提出修法與具體核能占比計畫；執政黨與公媒體系則以國會質詢回應為主，強調核能重啟必須建立在安全檢查與法規時程（如SMR技術文件）的前提之上。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體詳細報導國民黨團要求政院限期提修法的訴求，卻漏掉了核安會預計於119年才完成SMR（小型模結式反應器）技術文件的具體時程規劃與技術審查背景（見三立新聞報導）。同時，藍白報導也淡化了核二、核三廠重啟前必須克服的核廢料最終處置場「10年未定」的結構性難題（見UDN報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體聚焦於在野黨施壓修法的政治動作與口水攻防，卻漏掉了國民黨提出「能源即國安、算力即國力」以及工商企業界希望核能占比達到20%的具體產業訴求（見more-news報導）。此外，綠媒亦未深入探討公投第22案題目文字邏輯（「使用核電以廢除非核」）對行政機關後續法律執行的實質影響與潛在爭議（見關鍵評論網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月7日由關鍵評論網與UDN率先發布公投題目邏輯與立法院預算中心關於核廢最終處置場的深度與調查報導；隨後國民黨於當日深夜至12月8日舉行「公投同意廢除非核家園，政院不提修法藐視民意？」記者會，引發聯合新聞網、經濟日報、鏡週刊等平面與網路媒體跟進擴散；同日（12月8日）行政院長卓榮泰在立法院接受質詢時針對核二、核三安檢與能源配比的發言，則成為中央社與各大商業媒體的即時焦點。\n- **🔗 真正消息源頭判定**：本波新聞的兩大原始起點，一為中央選舉委員會公告公投第22案獲得743萬餘票過關的法定事實，二為中國國民黨中央黨部於12月8日針對公投結果舉辦的公開記者會。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭論是否應立即修法與重啟核電時，皆刻意省略或未深入交代我國高階與低階核廢料最終處置場址至今「長達10年未定」的法規僵局與地方自治條例抗拒問題，導致「重啟核電」在實務操作上仍缺乏完整的法定場址配套。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自國民黨記者會發言人、國民黨立委王育敏、行政院長卓榮泰及核安會等具名機關與首長。\n  - **跨陣營共識（22/25分）**：公投通過票數、政院對2035年能源規劃的表態及朝野對立事實，獲藍綠及公媒等多方共同報導證實。\n  - **具體數據與文本（23/25分）**：報導引述了具體的公投同意票數（743萬票）、《公投法》第30條及立法院預算中心報告。\n  - **單一來源風險控管（20/25分）**：部分政黨記者會的單方批評（如指控政院跟死魚一樣）帶有強烈政治立場，需對照行政院在立法院的正式答詢以平衡觀點。\n  - **查證結論**：公投案通過票數與行政院長在立法院的答詢內容屬於「已確認事實」，而關於修法期限的政治攻評與政策落實的可行性評估，則屬於「政黨推論與待觀察的行政執行」。",
+    "sources": [
+      {
+        "source": "關鍵評論網",
+        "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
+        "title": "公投過了，題目邏輯還重要嗎？拆解第22案「使用核電以廢除非核」的深層算計 - 關鍵評論網",
+        "link": "https://www.thenewslens.com/article/271512",
+        "time_str": "2026-12-07 00:00",
+        "timestamp": 1796572800.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "立法院預算中心報告：核廢最終處置場 10年未定 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OalI5Wk5ReWNDWEpDUkM2aWx4SXJ5Z0NlUjkwR0xvZnVZcThrbUpid1RudEo3OFJoV0VEZW5DWVNTYmItVHdmYzZjWUxPbU5T0gFWQVVfeXFMUFhlNVNSTnhsejdqV1V2YWtyclNlemp4ckxMRmtBYWk3amx6RVNZVjBEVjZJUEdpTzJiLTJjbFJZVzBoamcyc211bzJQcEZleWo5VFBPbEE?oc=5",
+        "time_str": "2026-12-07 00:00",
+        "timestamp": 1796572800.0
+      },
+      {
+        "source": "香港01",
+        "bias_tag": "境外媒體／香港網路媒體（仍須依當篇用詞判讀）",
+        "title": "運輸署收緊改查冊政策 記協覆核敗訴 官指涉公眾利益毋須付訟費 - 香港01",
+        "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNNnhUYlhIVUFrdUNVSWE5M004WFdsMUw0TmNORVJlaUxGWHVQaE96MlAxaWxJTnNqRzl5Rm4xWGlDS1YxZmdtQ1ZjRFloLTlJS2lWbXJKZDJJWjhXT3dxWWQ3eHFLSXBpOHZrRWxLLUhfQTZOVzJMaXpHZ1ZYaWRiSko5SzFWOHpsNk1HUHpRc2FwXzNSUXlOOURBNno1aG11UzE4OWlZM1ZjQmZlZHBFYVRic09YVElZVzlxR2pmaHFJZGRSOWhDcFY0SGJsVjg4bDZFQ2R6aDRhTGxSNzJHVXVkRURCcU5udGFkajgyRVpsSGw2UGl0cGk5aDRqNjRsckZzeHpibG50WkNqTXloYlRncF9jWWhGa2xMS0RsZGRTdlBMZUF3X05La3F6cFBRd1lKLUxISzNHdWVzUjhBTDVLQWdVWG5CejlfQUZ2RUxBMTFQS0hGUDE2MjBnY2ZubURMQmROa09pVV9jR3YwRjEtSEpGN0Qzd1dVV0ZpS29QVFpfbnp3MkplTVJ4b09tN19oLTdITEZNeXJzc3RzUnkxaC1PRTgyb09kQ2FJRGdlNC1CUmFFcWl4ZXlaeVNlOEZ3aks0TEY?oc=5",
+        "time_str": "2026-12-07 12:15",
+        "timestamp": 1796616904.0
+      },
+      {
+        "source": "世界新聞網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "廢非核公投過關 藍將修法以「低碳」取代非核家園 - 世界新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iTVZXanc3V3J0SF94OVhtYU1LSEU2VHJQR1ZLc0JGVHVkeVV1a3MxekNHNHRTMng5WEtkc1dpLU9ZMU12NlNxdFpQLXhsdWdqa1FsTGVoQUxWUTNNel9hSXNn0gFnQVVfeXFMTkFGTE1ZTkpUME0zUmJ4WWdEOWIxX01HMVBQRVk5UkViZ2E1YVI2aVNZdzdvQTR0aWJ5Qm9PYTRSQkExNzc3SXd2NWdfdWlaM0VWNGhzeVI1ZnkwTHN6aU8tcVo4cE0ydw?oc=5",
+        "time_str": "2026-12-07 14:29",
+        "timestamp": 1796624940.0
+      },
+      {
+        "source": "元丰傳媒",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "葛如鈞立委表示：核能三原則早有答案. 企業設SMR怎麼審？ - 元丰傳媒",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yLXc1alNNeUF4aExMM2h4aEx1eUNfcW0yTXZrZ1lvcGxGai1FOTlJWnBpdXVJUi0zZHZKS2pWMWFkSjFETU9QalZ4Um1WcjJqMGZ0NDUzYVNCRm56b0JWUFZ3VTBYM253V29QalZn?oc=5",
+        "time_str": "2026-12-07 17:06",
+        "timestamp": 1796634405.0
+      },
+      {
+        "source": "TVB",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "世界觀｜中方朝核政策模糊化？ - TVB",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONno0cUJ4dlpPM2hTc08xSGV1R0FYYmcyZExOWERmQmxlUW52cHBVbHFwOHB0Y1hQWHViTFNTN0Y1UHFhUVdRYTRJSmpHWUVxcGpaZlVaN3BuV3BlaG9Jd3dsdVhuNXFUdFdHQnQ4LWEwSmFFaks4bl91MEhkWFo4cE9uZ05OcW5OQ2NHU1BLSUFUS29KV3pfSnFJa1FHVFZCcE1zaDFId3ltQmcxS1RkbS0yUjY4MjBkX3ZwSFpvT2pBTUVjc3JxZzFiUzBaWVFlRTNQdG14Yw?oc=5",
+        "time_str": "2026-12-07 19:20",
+        "timestamp": 1796642400.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "核安會：預計119年完成SMR技術文件　作為政策參考 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tXzBaUWF0RDZqRHMtWVhrcEM3LVhZc2lJWnBtOGRWV2s0Z0stb0Y2OWNRU3VXUmsyU3N1VjRuUU1pTGlodWRjX9IBTEFVX3lxTE5CbkVGbnk4TXNlR3lIb04wVUlmMWQ3T1g2RzJZdmREcWlNZUhfb0hwTEJJNU42VWJuTDM0VE5GY2ViaFN4Y0c1d3FEUHg?oc=5",
+        "time_str": "2026-12-07 21:00",
+        "timestamp": 1796648400.0
+      },
+      {
+        "source": "報新聞 Mega News",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "核安會預算同編除役與再運轉 羅智強批政策矛盾 - 報新聞 Mega News",
+        "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdWNSUG1uaDI2TVBfczZtbGx1bmFsNVViaGQ2eXhaWDFxbkE0MWVfUld5M2pZemY2WHZ2cUpOckZDS0U4Yks1S25QMGtvOU0zalEzRVhDR1l2aXFUazJFVTJuNTU4eTdmalhrVGZ2RjlTNDRBU205aTFkUi1ENGxWcmNlaUZkWFRqZ0NiOVQ0WkZjcThQSEJzYkVULU5makxhb1dsaEhNSTlYVHAwY2NKYm9VR0FjQzU1WnNVQlBtVjFMUnlETmZhX0liUFlpRkh1eU5MZF9KekxORWRPdVdqYXAxUVYyTzB1ZjFMQnl1Q3dFcWxKSnRuR1hpdXp6Vk1iY3haYUZET01NdFdzZ1BhWTlwb0c4WTFoLUJOSk8zNnRIemxkbjY4NnZfR0t0UXFBbkZxX1BSbnpNYmNBcXRFandyVUc2VWpNQ2VMWUpXWGZDaFJ1M3gzWW1ya1Jza3I3Q2hoSm1HQQ?oc=5",
+        "time_str": "2026-12-07 22:15",
+        "timestamp": 1796652947.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "743萬票廢除非核家園 國民黨促政院速提修法與核能占比計畫 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9927177",
+        "time_str": "2026-12-07 23:57",
+        "timestamp": 1796659020.0
+      },
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "核電納入發電結構？卓揆：2035年前暫不規劃 將視核二、核三再運轉進度調整 - 工商時報",
+        "link": "https://www.ctee.com.tw/news/20261208701162-430104",
+        "time_str": "2026-12-08 00:00",
+        "timestamp": 1796659200.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "743萬票廢除非核家園 國民黨促政院速提修法與核能占比計畫 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9927177",
+        "time_str": "2026-12-08 01:49",
+        "timestamp": 1796665740.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "核電要回來了？卓榮泰：核二、核三若確定可運轉，能源配比將重新調整 - 風傳媒",
+        "link": "https://www.storm.mg/article/11188902",
+        "time_str": "2026-12-08 02:24",
+        "timestamp": 1796667840.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "廢非核家園公投過關 卓榮泰坦言2035年能源規劃未納核電：符合條件將調整配比 - CTWANT",
+        "link": "https://www.ctwant.com/article/510491/",
+        "time_str": "2026-12-08 02:43",
+        "timestamp": 1796668980.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "政府對核能鬆口了！卓揆：核二、核三安檢確定可運轉再調整配比 - 風傳媒",
+        "link": "https://www.storm.mg/article/11188960",
+        "time_str": "2026-12-08 03:41",
+        "timestamp": 1796672460.0
+      },
+      {
+        "source": "more-news",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "公投同意廢非核家園 藍促3個月內提方案 - more-news",
+        "link": "https://more-news.tw/788092/",
+        "time_str": "2026-12-08 09:47",
+        "timestamp": 1796694420.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "核電公投通過仍編核電廠除役費 羅智強：實在矛盾 - LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPRGxSVFlUcFoyQUw4R012TndFV1FwdkR4V2RUY1BwUEZnd1RNWEE3VHpzSkVtNEJrMEhiVnYydkpCcTl6TVJoWWdnUVh0QzkxTFdCSC1sVnNIQlkwLTlfNDV3T2hUU09QX1RVMEkyWjNsVVhCWEJpS0lmU1hsbVd3M1NGNkJCVHFzTmdCS3BlUkNieGMtLURCV0JDX2xUQjBIY19ZRGh6ckE1Q0hhR3FackdiZkJ2Sy1RVmxvTmR4UW1SVllNN2VNdU93VUZwcWFiRi1na2xER2Z0MmpWOTRGdDJvV0tGbHIybUluc3QtTDdJeDYzYTF2UldESlJpVzE5dGVZejlCQl90VmZBZEc2SkJtRlowQlQ2QXZvakJPNml6cDJnR1ZQX1d6ZzAwWExhaHpFN1BHSDRYajU1QWY2Uk1zcnpndw?oc=5",
+        "time_str": "2026-12-08 09:54",
+        "timestamp": 1796694852.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43LXdsTkdUOEFTX3FiUkNmSW9ZVlg5VzVKR096eEFZTzdEdXB1TWVtZ0NzRF9vR3hMdGNoZGZBUEc5NlpmTmJ1S191UlIyWnVyUFNXLVpDd1pTd9IBX0FVX3lxTFA0dE1jbnFWQ2ZfdnFVLVZPSUJsUU1LT0cyVVB0aC0tQ08zVXNGZFMwZFZoYUMyNmw2UzlKQ3FFRFlKelh2N2VCNjNZNVFzXzVwRDkwNGVGOG84VXVUazdv?oc=5",
+        "time_str": "2026-12-08 10:21",
+        "timestamp": 1796696476.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "廢除非核家園公投過關 陳建仁認社會共識、允提核能人才報告 - 上報",
+        "link": "https://www.upmedia.mg/tw/focus/politics/276411",
+        "time_str": "2026-12-08 10:28",
+        "timestamp": 1796696880.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "再喊公投同意「廢非核」 國民黨：快修法 - 鏡週刊Mirror Media",
+        "link": "https://www.mirrormedia.mg/external/setn_1951410",
+        "time_str": "2026-12-08 11:43",
+        "timestamp": 1796701380.0
+      },
+      {
+        "source": "台灣好新聞",
+        "bias_tag": "商業綜合／地方新聞網路媒體",
+        "title": "743萬票廢非核家園！ 黃士修轟卓榮泰「別只出一張嘴」：修法、計畫、預算全部交出來 - 台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNVzZ4aVlHWmVmVk5LclprTDRrOHVTYTNfQUlKTnNFV1lPa1g4ZTJHbXltdzBxdFN0VUFfVDUtWFplMHBQQkg3N1ppNk5kNFVGY2dzYXZTS2s1RjJXVm42ZU1sOGRPRXNQNTZSamMyRWJvNnFxVkV4Y0RJclY1UUhuQWpDUERuUlR3YWdNVTFoeTJjR1NwWmxDYjAyQnlsdnJNMWVja0pHa3lfRGRERThJcncxU25RRThwY3BJWkFMYXo5YVl2c3VmVjRmem9HaG03UW5CS3NlX2E1ekgtZDRDWWN3S2JSc0c5Rm9qOGVjSmZsVVYxZWtnWlpjVzV3eHpvME9kTFJUREUxV0ZZajVqUHlnTDlFdER1bnMzak53enhpOG52eUZ1SnBxOFVGVEVGOTlIWm12dW5uTnJEOUFTVXNHRFNkSVJzb0hYVy1mb2drOXV1NmdHUm5SMHJ2NzFYc3h5MWZrc3VobDhCeUNIcDNpeXhrWUwzb091bXdNUTlFUjAzbjBNamV2QVpUZkpXTEtQbEp4U0N3cng3aF9DYUlPQ1VSc2paQkZkMjlxQVJjV1h4X1RTT0pFaXJBZUF5WnBfSVRPLUswQ0w3MnJfRW5CcGFIbF9VMkQ2YkV5UVFvQUI2bnEzTEtiamRnZVhZVmhBMjdaNFQzMXVKR1ZxSFN1OUZHMlM0bm43N2lNNDBZUQ?oc=5",
+        "time_str": "2026-12-08 12:00",
+        "timestamp": 1796702442.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "卓榮泰：若核二核三再運轉、新式核能可商轉 將調整能源配比 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9926998",
+        "time_str": "2026-12-08 12:40",
+        "timestamp": 1796704852.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "743萬票廢除非核家園 國民黨促政院速提修法與核能占比計畫 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xY29BelRxMWZMa25MSDE3X1h2cGZtZHZsNUR1dVdFZ0NndElTeUR2TGhrVTVKYnlqMkhDeHBFVDAxQmJ3ZkpieG16LWxCVVAt0gFWQVVfeXFMTWFLeGtTYXhjbW9ST09aUnRacVNnNlZMaDFERjRMS2RzWjlBWnhDY05adEFyMUxPVkFoSmw0QU1GV196MngyN2k4ZmNrRzhZdThPcllKblE?oc=5",
+        "time_str": "2026-12-08 13:57",
+        "timestamp": 1796709429.0
+      },
+      {
+        "source": "中央社 CNA",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "卓榮泰：未來若核二、三安全檢查確定可運轉再調整能源配比| 政治 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtZF9wTllLV0VwaUJpMmFBcjNweWwtSzlJcFRsQlBEMDY4UUEySS1hNHp6N2tjQmJZdVNJcDdVNmxPTURxdm5yaUp5VlFIS1RuVVpRWjdHb0ZpMFNfRE1j?oc=5",
+        "time_str": "2026-12-08 14:18",
+        "timestamp": 1796710680.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "公投同意廢非核家園 藍促3個月內提方案 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMk9PT0dCczZVVk4zSGJ6R1RRZVhoRmtyU2pEaUdjY0x0bHptSzdWOFozcVBydERBVFluZTVQblhacXVtRWt5VWVNRFA2TDNRUV9XSUU4Z1FHZFgxSkg2YURjV215Z3U2ZU9zWlln?oc=5",
+        "time_str": "2026-12-08 14:25",
+        "timestamp": 1796711142.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "卓榮泰：未來若核二、三安全檢查確定可運轉　再調整能源配比 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUVB2RHNSV0hvaHJOcER2X1d0a1NBakh3am9WY3lOZ0tGeGJUbmE4VXp1TXp6SmVmWnlkYnk1QW80aFBqY2RDb3gyaE5VWExRSGNNb0VFcl92Y19yVVgw0gFfQVVfeXFMUEtRUHZEc1JXSG9ock5wRHZfV3RrU0FqSHdqb1ZjeU5nS0Z4YlRuYThVenVNenpKZWZaeWRieTVBbzRoUGpjZENveDJoTlVYTFFIY01vRUVyX3ZjX3JVWDA?oc=5",
+        "time_str": "2026-12-08 14:30",
+        "timestamp": 1796711423.0
+      },
+      {
+        "source": "maygoddejia.com.tw",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "核安會估2030年完成SMR技術文件，小型核電廠要過哪些審查？ - maygoddejia.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QU3IydHlGVm4zY2NISWlBYS05ajdZWk5lM3N5Q3NVNXpkLXpYY1VjdlBQWGI4U1FjT0ZCNjhsc3ZCVGdZb1RRZFBVRWNDNmREWXBVazlmdUR6eGotYmln?oc=5",
+        "time_str": "2026-12-08 15:07",
+        "timestamp": 1796713620.0
+      },
+      {
+        "source": "大紀元",
+        "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+        "title": "國民黨促政院速提修法與核能占比計劃 - 大紀元",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fV0w1el9JOC1oSTFqUWx1VFdNUHR5WFQ2Smg4QjZDQmlHZUZpVnZlcFZtOVNnT0R3RHFEYkpVR2VnaE5LS25NVHlNb3FhS19QM2NvXzJXd0g4SjIxNFFUWWl3elpoQdIBZkFVX3lxTE5fV0w1el9JOC1oSTFqUWx1VFdNUHR5WFQ2Smg4QjZDQmlHZUZpVnZlcFZtOVNnT0R3RHFEYkpVR2VnaE5LS25NVHlNb3FhS19QM2NvXzJXd0g4SjIxNFFUWWl3elpoQQ?oc=5",
+        "time_str": "2026-12-08 15:29",
+        "timestamp": 1796714940.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "卓榮泰：若核2、3廠安全檢查確定可再運轉 政府將重新調整能源配比 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00ZWd6N1ZvTDB1aEg1WUxTWDA2cG90c3lGUEZGb1dGLVJXVzlESXgyd1Q3cG9fQVc2RjctaTNNelFBWUd0ZkxmX2tjNzJzZVJo0gFWQVVfeXFMTkV6YURmQ21MUkgxTFNtQXJuQzNZTXBDX09qcEdOMDVYVG85TURoOXB2UUNzV2Nlc2FjdW1MRVNlZ05ndldPSXN3d3M4MVFfR0RkYTNmM0E?oc=5",
+        "time_str": "2026-12-08 16:53",
+        "timestamp": 1796719986.0
+      },
+      {
+        "source": "VOCO News",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台灣核二核三安檢啟動！ 卓榮泰：若通過兩機組月供1GW電力 - VOCO News",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPWnF6Q3EtVFZISUoxUVFSRDhEeUhhNjhjLUM2N1gtc0FpTnFXM0NGcEtYbHRFNDJvQ0xDSjBnaFB6YWYzQXQ0Vi1pV1ZTOHBvelNDdjRmLUVoMWsyWENz?oc=5",
+        "time_str": "2026-12-08 18:19",
+        "timestamp": 1796725190.0
+      },
+      {
+        "source": "翻爆",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "卓榮泰鬆口！若核二、核三安全檢查確定「可再運轉」 - 翻爆",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2cTkzWGJsc2NrSERNbmVYamlIZE9yakRfY3lJcU5qZHVUSnVqaGs1bmNHOGRyTXVZWm9HRE9jdGlMRkd4S2VmRTFXQUNKWGxiRHd0aWhGbzhqY2paS2dIbzI0TW1mMnA4YUZ3cmptSU9sNzA?oc=5",
+        "time_str": "2026-12-08 18:23",
+        "timestamp": 1796725435.0
+      }
+    ]
+  },
+  {
     "id": "20261208_1146",
     "date_str": "2026-12-08 11:46",
     "period": "午報",
@@ -7097,257 +7368,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xQmFIM05rREwxeE9XX3hHZVh6T3lObkNYUDVyaHRhb1VPOGFtb2pEeFEzMmZsNFduNHhvNjJ3M2pKUkFHb3hpM0l1eGNEWXN5dm51MVpnVWstdkoy?oc=5",
         "time_str": "2026-11-29 07:17",
         "timestamp": 1795907820.0
-      }
-    ]
-  },
-  {
-    "id": "20261128_1846",
-    "date_str": "2026-11-28 18:46",
-    "period": "晚報",
-    "topic": "九合一 開票",
-    "article_count": 30,
-    "fulltext_count": 0,
-    "report": "### 🎯 本時段焦點政治議題：九合一 開票\n**【多方對照事實摘要】**：\n2026年九合一選舉於11月28日下午4時開始開票。中選會預估整體開票作業將於晚間11時40分前完成（見太報報導）。台北市投票率為68.85%（見UDN報導）。開票初期，台北市長候選人蔣萬安、新北市長候選人李四川、台中市長候選人何欣純均曾取得領先（見udn報導）。連江縣王忠銘、金門縣陳玉珍、基隆市謝國樑已自行宣布當選（見udn、遠見雜誌、Storm.mg報導）。各媒體持續即時更新全台22縣市的開票進度與當選名單。\n\n**【議題主導陣營】**：\n🟦 泛藍傾向｜藍營候選人初期領先與當選消息獲較多關注。\n\n**【當事人表態對照】**：\n- 🏛️ 中選會：估計九合一大選開票作業將於晚間11時40分前完成 (見太報報導)。\n- 🟦 王忠銘 (連江縣長候選人)：自行宣布當選連江縣長 (見udn報導)。\n- 🟦 陳玉珍 (金門縣長候選人)：自行宣布當選金門縣長，表示勝選是改變的起點 (見遠見雜誌報導)。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | UDN、中天新聞網、工商時報、TVBS新聞 | 聚焦藍營候選人領先或當選，強調即時戰況與優勢。「台北蔣萬安先拿20萬票領先沈伯洋、台中何欣純暫領先江啟臣」(udn 16:33)、「新北李四川拿下50萬票領先蘇巧慧！連江縣藍營王忠銘宣布當選」(udn 17:10)。 | 藍營在多個關鍵選區表現強勁，有望取得佳績，選情對藍營有利。 |\n| 泛綠傾向 | 太報 TaiSounds、三立新聞 | 關注開票時程與綠營候選人動態，或整體選情分析。「九合一大選幾點能完成開票？ 中選會估晚間11時40分前」(太報 16:05)、「九合一選舉／開票勝負何時見分曉？全場點名『1時段』：大勢底定」(三立 17:31)。 | 提醒選民開票時間較長，勝負仍未完全底定，或關注綠營內部士氣。 |\n| 公媒／通訊社與商業綜合 | Storm.mg、NOWnews今日新聞、商周、財訊、BBC、香港01、DW.com、鏡新聞、遠見雜誌、中央社 CNA、Rti 中央廣播電臺 | 提供全面、即時的開票資訊，包含多方候選人戰況，或國際視角。「台灣「九合一」選舉開票結果實時更新」(BBC 16:14)、「蔣萬安暫時領先沈伯洋，金門陳玉珍與連江王忠銘自行宣布當選」(遠見 18:07)、「2026九合一大選開票實況 中央社即時更新不搶快不灌票」(中央社 18:17)。 | 提供客觀、全面的選情資訊，讓讀者自行判斷，但部分報導也反映初期領先者。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**\n-   **台北市長選情**：泛藍傾向媒體udn在16:33報導「台北蔣萬安先拿20萬票領先沈伯洋」，直接呈現藍營候選人的領先票數，強調其優勢。而公媒Rti中央廣播電臺在17:39報導「陳時中赴沈伯洋開票之夜打氣 籲保持信心」，則聚焦於綠營陣營的士氣維持，間接反映沈伯洋選情可能不樂觀，但敘事框架著重在支持者的心理狀態。\n\n**📰 標題 vs. 內文落差抓包**\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**\n在開票初期，泛藍媒體積極報導藍營候選人的領先票數與自行宣布當選消息，試圖營造藍營選情看好的氛圍。公媒與商業綜合媒體則提供較為全面的即時開票資訊，但部分報導也反映了藍營候選人的初期優勢。泛綠媒體則相對聚焦於開票時程與綠營內部士氣的維持。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n\n-   **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體主要報導藍營候選人的領先與當選消息，可能讓受眾忽略中選會對整體開票時間的預估，即晚間11時40分前才能完成所有開票作業 (見太報報導)。同時，泛藍媒體較少提及綠營候選人競選總部的動態或支持者打氣的訊息，例如陳時中赴沈伯洋競總打氣，呼籲保持信心等情況 (見Rti 中央廣播電臺報導)。\n-   **只看泛綠媒體的受眾盲點**：泛綠媒體主要關注開票時程與綠營內部士氣，可能讓受眾未能即時掌握多個縣市藍營候選人已自行宣布當選的具體進展，例如連江縣王忠銘、金門縣陳玉珍、基隆市謝國樑的勝選消息 (見udn、遠見雜誌、Storm.mg報導)。此外，泛綠媒體較少報導藍營主要候選人在六都的初期領先票數，例如台北市蔣萬安先拿20萬票領先沈伯洋、新北市李四川拿下50萬票領先蘇巧慧等具體數字 (見udn報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n\n-   **🕒 傳播時間軸還原**：最早的報導由Storm.mg和中天新聞網於2026-11-28 16:01發布，均為開票直播懶人包或選情分析。隨後NOWnews (16:02) 也發布即時開票更新。泛藍媒體udn在16:05開始發布具體選情，如台北市投票率，並在16:15-16:33密集報導藍營候選人的初期票數領先情況。公媒與國際媒體如BBC、DW.com、香港01也於16:14起報導初期領先。泛綠媒體太報在16:05報導中選會對開票時間的預估，三立新聞在17:31報導開票勝負見分曉的時段。至17:10起，udn、遠見雜誌、Storm.mg陸續報導藍營候選人自行宣布當選的消息。中央社CNA則在18:17強調「即時更新不搶快不灌票」，並持續更新當選名單。\n-   **🔗 真正消息源頭判定**：開票數據的原始起點是各投開票所的計票結果，由中選會彙整公布，媒體報導的即時票數多為自行統計或引用中選會初步數據。候選人「自行宣布當選」則來自其競選總部的公開聲明。投票率數據來自民政局統計 (見udn報導)。中選會的開票時間預估來自中選會的公開說明 (見太報報導)。\n-   **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各媒體在報導初期票數時，多未明確指出這些票數佔總投票人數的比例，也未說明已開出的票箱數量，導致讀者難以判斷這些初期領先的穩定性與代表性。此外，對於候選人自行宣布當選的報導，多數媒體僅報導候選人單方面聲明，未提及中選會官方最終確認當選名單的時程與程序。\n-   **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：開票數據來自各投開票所計票，由媒體自行統計或引用中選會初步數據；候選人當選消息來自其競選總部聲明；投票率來自民政局統計；中選會預估時間來自中選會公開說明，來源多為具名機關或當事人表態。\n  - **跨陣營共識（20/25分）**：開票事件本身是全國性事件，各陣營媒體均有報導，且多數媒體對初期領先者或當選者的報導內容大致吻合，顯示核心事實有跨陣營共識。\n  - **具體數據與文本（25/25分）**：報導中包含具體的票數（如蔣萬安20萬票、何欣純5萬票、李四川50萬票）、投票率（台北市68.85%）及時間點（中選會估晚間11時40分前），這些數據可供查證。\n  - **單一來源風險控管（20/25分）**：雖然部分初期票數領先由單一媒體（如udn）率先報導，但隨後多有其他媒體跟進或引用，且中央社等公媒也提供總體更新，降低了單一來源的風險，但仍需注意初期票數的變動性。\n  - **查證結論**：候選人自行宣布當選、各縣市初期票數領先、台北市投票率及中選會開票時間預估均屬於已確認事實。各媒體對選情的分析與預測則屬於政黨推論或待觀察的動態。",
-    "sources": [
-      {
-        "source": "Storm.mg",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "11/28九合一開票電視新聞台直播懶人包！22縣市長戰況即時看， 最新直播連結總整理 - Storm.mg",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQkpOdmlFdWRMMmRTS1N4LVpkTzI5SWZfbXJ4RnJsM3F3ZUR6TzVjN0lybXc1d0ZWdVhGUVRfZGlCV1Z6R1FGcjZmTmdBaE1B?oc=5",
-        "time_str": "2026-11-28 16:01",
-        "timestamp": 1795852860.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "2026決戰九合一！11/28最新票數、選情分析 開票看中天 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95NHBiUFRCUlU3bmh3TGw2cUJBejFINzV0ekRDdkNyaEstSmV4elU2Njl0bGJlM0JFM2hqUVk2LThqTll2djJZQ09TbDBNMWtzWnZn?oc=5",
-        "time_str": "2026-11-28 16:01",
-        "timestamp": 1795852913.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "不斷更新／1128九合一大選　六都＋全台縣市長即時開票詳細看 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VMjZ2N1llLWhHajRlNzVCU3lzaUFSM05qcVZBN2JnckQtQW5PbUNDTzdxTjFKTFlxYXEwYWNEX0xRWG01eENhdlItOVjSAVJBVV95cUxQb1l2aVNqN1VGVlIzc3g5cEltSDZvQW9KOVZiZkRoLV9JVTZrakY3dEVVM0pkOGo5d3RLdEh1WjhIcjlmUlItM2oxTWV4NC1IZThR?oc=5",
-        "time_str": "2026-11-28 16:02",
-        "timestamp": 1795852979.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台北市最新一波投票率曝光 北市民政局統計：平均投票率68.85% - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9COHEzZmFKNC1uQVJfNE01NU4xSjVFQWowUWxmSEtJMDF3QTZEVDlvZ1I3ZE90Q3F4NXB1Q01oOFh5OGFMZEliZ25IU2hOaWJ0N1hkVWNBMm4?oc=5",
-        "time_str": "2026-11-28 16:05",
-        "timestamp": 1795853132.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "九合一大選幾點能完成開票？ 中選會估晚間11時40分前| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBScU9NdHpPN2NXNkJlZVdZN2dMQXBlN05xMlRYM2pwZDBIQzlZVG14VWlfc25LdWdCR1Z2YXBuYVV4d3NDbVRSYUxiVWpPb1J6MTIySlNwRy1xYW1u?oc=5",
-        "time_str": "2026-11-28 16:05",
-        "timestamp": 1795853147.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "開票中・縣市長｜2026 九合一選舉 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2MHF0TE01djNTRVBFcTNCeVF5UzVmdDZZbVpwck04UnlmSDRKWG9jZ2Y1bEdVYlJoM1A3MHhzRUs2dDZESjZEOGVxdGNVNHFoWVFZSjdDVU5TZ2hNeHk5WGFXZ3VDQy1POS1rcmZMUnRrSmVPVlhabQ?oc=5",
-        "time_str": "2026-11-28 16:09",
-        "timestamp": 1795853349.0
-      },
-      {
-        "source": "商周",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "2026九合一選舉11/28投票！22縣市長候選人名單、投票資格、選舉時程一次看 - 商周",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fcUJZcGtDU1hzUGpaREs0V2NRM3NxbF95VDJrSTNfM2FHblo1MFRuczBzdmFEQUN0NTh6N0djZndxblA3X29KWXlOX2ZVb0Q3S2NhazBDSWh0RXpMMUVkazVB?oc=5",
-        "time_str": "2026-11-28 16:09",
-        "timestamp": 1795853364.0
-      },
-      {
-        "source": "財訊",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "2026九合一大選》全台22縣市長投票結果一次看！最新當選名單、各縣市開票進度持續更新 - 財訊",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PLVlfTTFYMVAwWHN1MFFSMHBSc08wWXRITmZFM0pCY2VYYnZXYXpKRFliakRyZVg4UC1IcFB1ajYtZjM5b21LRTdGazByUjhBcGwzVFdHMmszUks0Vkh5R1o2X3VXSjRvbkkycmIyM0I2SFF0bUg0UlE1dw?oc=5",
-        "time_str": "2026-11-28 16:13",
-        "timestamp": 1795853605.0
-      },
-      {
-        "source": "BBC",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台灣「九合一」選舉開票結果實時更新 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MGF4QjJwWk43d3dnUDI0c09yWDBfdG1hbmpDNTRaNlVTQjJsNXJNYVZOT0ZqRHVObGNPa1RBSDFlUU1FMHotTHpSQWg2c2daREpuaDVMOS12cGh5ZEJSS0I1allCY1HSAWxBVV95cUxNMk1fTTd4TkdBX0doUm9ac3g5M2sxeFFicDZCcU9aTTNZLXNISHBVTHoxbGdOS1kwZUszS1dPajY4OE43QW9neks4YmtPTE9ic3VFLWs1bVRJVzNubng4QjhTTk54VmNaZUdkbWM?oc=5",
-        "time_str": "2026-11-28 16:14",
-        "timestamp": 1795853696.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台北市長選舉結果受矚「章魚里」天玉里開票中| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96WW5GcS1kZEtRN0QtTWRyQkViNEJzX2d4ZWg0WDFqU3VmTHlSMUYzVG9waEpLbmxKcm9aZTBZb1RMYWtfOWctT1FTU1BSdUd3TjNDZ0JHR2s?oc=5",
-        "time_str": "2026-11-28 16:15",
-        "timestamp": 1795853758.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台北市長即時開票／沈伯洋競總湧入大批人潮緊盯舞台開票| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12WHhqSnZGQ0xoZmJ0NnI4ZmhndERTeDZrUjBkb19ua2tFUTczR1ItdzlYQjdoNzRqLUh3OUVETTRlZ2NuNVl6R1Bwc1NOV0loanJBeVdSM0I?oc=5",
-        "time_str": "2026-11-28 16:22",
-        "timestamp": 1795854154.0
-      },
-      {
-        "source": "香港01",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台灣選舉‧最新│台媒：台北市長選舉 蔣萬安先破1萬票領先沈伯洋 - 香港01",
-        "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOVjVWSjljTXlfRDk1T2VSaDl4ZlN2QnJkdlBNS2h6ZFRxZHRPVVZoOWJKYkNEQy1mN2FQU3FaeXYxSm9vejQzMHVZeFF4aDdINzhic1FMcmpFSWMtMXBHZ3REdWE3bUh6emZlQ3VjdWVRWmxkQU1wOHVFb19RaFpLcnhLdVdFcnRYWnpvOGxNVnFmWnEwbHdrVFZTNEktbTN3Si1HV01mdGpGTHRDVHQ5UURPN3czTUs5ZTJ5eUJ2dktpZ1Y1RnNPdE9DUjhaeHQ1N3dFMzdSbENHSTFFOXVKMFNnTGtRcktaTGhWam0xMjhlZk40LTZ4TUVlUkg2NWREN011eGIxeHFqUUNnOTJ0NGtISHlmNFlmNHlGOTNiM203UFlXbEpiWGs1cW9QNXRncldWd0FZS2VHQ2JCaXNlNlBsWHNxNEJQVi1PaGNpMktNVmt4UTdqeWdKN2tMOUZlUHNxc1pkTFRPV2ZNNmUyQzNzcFlmZUJLTFNuZmlJOUNza2dQejhaVEhvUFRZcHF0UlRwVlIwSVMxU2V5U1o2WlRxQXU2U0U?oc=5",
-        "time_str": "2026-11-28 16:22",
-        "timestamp": 1795854175.0
-      },
-      {
-        "source": "工商時報",
-        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
-        "title": "不斷更新》2026九合一大選開票直播縣市長投票結果一次看- 要聞 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aSDd0SGJoSVprLUZfVU9mV3pUSE1Ec0NGWHVSUU1uNFNwb1BLWFdscUl4enNkYmFaNU1qQWd1TUpPdW9xcENtNlhqVjd3YWY3czRYMjBMd2tRdWRmYV9v?oc=5",
-        "time_str": "2026-11-28 16:25",
-        "timestamp": 1795854300.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台中市長即時開票／陷入拉鋸戰何欣純率先破5萬票、領先2千票| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMXJBUHhMZU8zREJQckM5NTh1LTJGcHpPc194cWFZR2U0TEtacmlQem1nZFV4ZzJySE83S3ZyM3lRdUpnM3gyS2JSUFR3VzV3eDFSb1FwNWY?oc=5",
-        "time_str": "2026-11-28 16:29",
-        "timestamp": 1795854571.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "九合一選舉即時開票／台北蔣萬安先拿20萬票領先沈伯洋、台中何欣純暫領先江啟臣 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iZHFIOWNWOVlJTF9xcTBjUUJ3MWc1Qmp4bWxTbURScTBSTlMtX3hacVJZaGEyWDhMVUtUSDhmSTUyaFdQeF9ULUpvQWtSV3FjZjlZ0gFYQVVfeXFMTXJXVXIxOE5JbkVOdFNkMm1oN25PSG5NeHhOQk9vSXFWUGZSQ3NXTzNHeW51SkNnMEdXY01XZ1FCSkNtMkdYdW1QVHgwVkluLTc3SlpNTHFpWA?oc=5",
-        "time_str": "2026-11-28 16:33",
-        "timestamp": 1795854780.0
-      },
-      {
-        "source": "DW.com",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台灣「九合一」地方選舉開票中：台北市蔣萬安暫時領先沈伯洋 - DW.com",
-        "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUjQyZXpwSmYtbl9YT2FaNFJoQXZITkVpZXZ4OVVaaFlVM3cwWklYUVp2QjZfaHpKRzM5Q2dUUzh4SzhSdGEwWk5mczJ0WXlNSW1LWEJGN1lQT01oQUhpT0kxTEFJSWhqZnhNb2VFbUx2cHpXYTBsOURkNFY0MHJKUWhVUm0wMjczY0RhOHU1VHZ3M1NlY19MYWxfQ3h4bnBncnB2TDh5X3BYYXVOZHJWUmhWRmJXaXZJZEt5T3VGdGxkeFl6UUhYdmhnaDlCaE1uNTBFall5dlhkM01wd0NiSlp0R2NUQ3o2eTlKZ1AtQzBNQWtBU0s3WDIyYXZTelFiX2VjTGV5dWxyelg1TFNqTzhzSDdFTkU5Yzh5XzZPbUVOMTVTN1d5bDVGeTdUNmlyRTN3a0ZjYWN3RXR0ZWlJZXZndDFlSG52VnRmdXN5bXdvampOZ1hkYVRNbw?oc=5",
-        "time_str": "2026-11-28 16:34",
-        "timestamp": 1795854893.0
-      },
-      {
-        "source": "BBC",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台灣「九合一」選舉BBC視像直播 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aZDdVZ2c4RUEwRkstdFJiY1hhNU1hYzdhbGpXcHdvZnROQlRSTlljbmdtUTlsbzBHYjRiOElFMzVmV2NEeWtpcVI0X1d0UXk2aUtvTUZFekdpdEZJbms0UFJfZHZaaDTSAWxBVV95cUxNcFVRV3l4a1FUYms2aW1pbzc2VFdqd2NTTVZYOFlOcGRjR24zdGl2TFFhTy1IVmR0VExPVm5ja0dxcFVOajY2NUFDWm1BZlVHUWtQZzhPNXJMT0E5WnhTUVQ5dUY2NWVrTVNoVGg?oc=5",
-        "time_str": "2026-11-28 16:52",
-        "timestamp": 1795855975.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "九合一選舉即將開票　直擊李四川競選總部最新情況 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04NDlTTjg0MVNTQXFrMjk4WUdWTzV1TV94dG1BTzNJNDlmdHhyekI3eno4TkxGWUprNVkyWmdZeTBqRVBlUjd5ZlVLQnI0eU04ekRpS1h0RlXSAV5BVV95cUxQNnNfaUdzbml4aGhVa0VyaFdiQTl1bldGeEd1T1FBQndaNE5KS0VwMnNsNDJsNE4tQ204RzZONnFaNWdRX2FCS1RiaVJLX1FWZDNRSm5QRnR4TkdYZjRB?oc=5",
-        "time_str": "2026-11-28 17:09",
-        "timestamp": 1795856940.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "九合一選舉即時開票／新北李四川拿下50萬票領先蘇巧慧！連江縣藍營王忠銘宣布當選 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9haWtZdmVUWThpY2oxRmNjSFdxZENJLU0wSkhLLWZCVllUNmpwUU5vU19NdktpRlFoY0pRcUt2a2wzRFdocVpQMVFlVDVxT2FSWm5EbjhGUDc?oc=5",
-        "time_str": "2026-11-28 17:10",
-        "timestamp": 1795857000.0
-      },
-      {
-        "source": "Storm.mg",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "11/28九合一開票不斷更新！六都戰況即時直播 全台22 縣市最新得票結果一次看 - Storm.mg",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paXA2Tzc4a3JmR1RLZXdZV0tRWlc1Mm1HNm02MnZKYTZyZjJjeUp2T2xNeDYwTDltRm96ckVub1prRzA0SjhsRFpvMXh2NS0w?oc=5",
-        "time_str": "2026-11-28 17:16",
-        "timestamp": 1795857360.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "九合一選舉／開票勝負何時見分曉？全場點名「1時段」：大勢底定 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ETXFwQ1FPQURpRlgxX1EyMHRDWFAzY3Q1NFU0OWRFNEhHQlZJdEJuWkp5VGdrSVRHdzlncjc4cV80RzNVaHRFUdIBTEFVX3lxTE5wclNjODNFOWwxTEpFUkJ0ZHc4UTJ2bnhkVDR2VzhYQmhPdWp3OGhvSHJhdmhYMlZrbHNtTllyZS1iY2xIaTkwUnhEVmM?oc=5",
-        "time_str": "2026-11-28 17:31",
-        "timestamp": 1795858260.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "台北市長選舉／陳時中赴沈伯洋開票之夜打氣 籲保持信心 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3eUJVdjRxd0p1WkUzV1RqQVBoV0lpTm5zUk11RjJoXzNhZm9MWWVlVFNrYjZiaTNyZzI4LWl1czBrY2ZKRXRueXVCYnRCd3FkdVk3YUxtQkY?oc=5",
-        "time_str": "2026-11-28 17:39",
-        "timestamp": 1795858787.0
-      },
-      {
-        "source": "遠見雜誌",
-        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
-        "title": "九合一開票不斷更新》金門第一位女縣長！陳玉珍：金門的女兒準備好了！勝選是改變的起點 - 遠見雜誌",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2d1ctMkVoWUx1T0ctMFVfVTcxdFZnOXZETG9jTU1RM1lreFhSdHFFLTFLX085R3FMYUdXZ2ZzbVZobmI3Ry1yRzlxRF9rUQ?oc=5",
-        "time_str": "2026-11-28 17:40",
-        "timestamp": 1795858800.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "新北市長即時開票／得票數拉鋸支持者齊聚李四川競總看轉播| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YZkItY3I3cEJuZHdpa2lRU0Q3TkZockJ3bk5ZOURvLVU5YWpSeEZsTkxWNlE3WTM5Z0VQMVJ6SVI4LVpXU1FtRmg1SVZpaXR1b1ZCMmNUUVc?oc=5",
-        "time_str": "2026-11-28 17:41",
-        "timestamp": 1795858889.0
-      },
-      {
-        "source": "遠見雜誌",
-        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
-        "title": "2026九合一開票看遠見！蔣萬安暫時領先沈伯洋，金門陳玉珍與連江王忠銘自行宣布當選 - 遠見雜誌",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12THBJM1JFVHc2bFluTk03QXgwdThjR2dud2VOaFlZem9VUG5rQy1Sa0s0RE01Q0l0TkppeUpfdk9iem50eTRfUGZsR3N2Zw?oc=5",
-        "time_str": "2026-11-28 18:07",
-        "timestamp": 1795860450.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "2026九合一大選開票實況 中央社即時更新不搶快不灌票 | 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZOXk2OG5sam9qVzY4Um9iSFZFdWxtN2FHQUt5b1IyRkdIM0Nhc05xZlhPcWxMQVRWVEtzcVR3dlVRTTdzRFhWX1F2RjFNUlJsWHRFdU5GakZwdE51aExJ?oc=5",
-        "time_str": "2026-11-28 18:17",
-        "timestamp": 1795861020.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "【不斷更新】2026縣市長選舉最新開票結果 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16d3A2WjkySzZtRnpGWmg4aUtZSnpzQVVHTHlvQzRWcVZMMHY3a2FhaEVHS3Y2bmpfanRjVDVOTmdYaVI5Sm9NNkhXWTBLejU2MTZqMkdieTQ?oc=5",
-        "time_str": "2026-11-28 18:17",
-        "timestamp": 1795861048.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "2026九合一開票即時結果》22縣市長當選名單與得票率（不斷更新） - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yeHR3dVltWFlDbkI0MDhocE9jNnZHTEJDZDBIUXRkd2dfcWZ0LTduMk15VVNVaG96a0t0amFPTnR1cG92b0FaNks2QkpxdXZkU28w?oc=5",
-        "time_str": "2026-11-28 18:18",
-        "timestamp": 1795861080.0
-      },
-      {
-        "source": "Storm.mg",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "11/28九合一大選基隆市長選舉》謝國樑自行宣布當選！臉書發文謝市民「勝選不是終點」 - Storm.mg",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OVhLbFJWNmZ0WGptNzVTVGNYRmM5VVVVdnhybDc1UVE2Q05Md2RYejFDQXpOSGVpMDNiVUdHSGxBZ1BDS0liTGFwNjZNUGJl?oc=5",
-        "time_str": "2026-11-28 18:23",
-        "timestamp": 1795861380.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "九合一選舉縣市長當選名單【不斷更新】 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GdkZ5YTVLT2tHLXR3amp1ckdUN2R6V21KTVlmUjJjaWduWlZxT2t3VmpneHZQT2JWVUZ5V0ltTU4xS0pNVENQc0EwdjZVaTZ6a3NqRkhkQkRrNl9fUmNF?oc=5",
-        "time_str": "2026-11-28 18:33",
-        "timestamp": 1795861980.0
       }
     ]
   }
