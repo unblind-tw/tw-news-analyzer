@@ -150,6 +150,26 @@ def topic_tag_of(topic):
     return tag or "政治解盲"
 
 
+def ab_topic_tag(f, now=None):
+    """主題標籤輪流測試（20261210 起約 2 週，使用者 12/10 同意）：
+    報告日期（台北）是偶數日用廣主題「政治」，奇數日用當期議題（topic_tag_of）。
+    回傳 (標籤, 組別)，組別 broad＝廣主題、topic＝當期議題；兩組都記進 posted.json，之後比較瀏覽數。"""
+    m = re.search(r"/(\d{1,2})$", f.get("date", "")) if f.get("date") else None
+    day = int(m.group(1)) if m else (now or datetime.now(TW_TZ)).day
+    if day % 2 == 0:
+        return "政治", "broad"
+    return topic_tag_of(f["topic"]), "topic"
+
+
+def posted_record(f, media_id, permalink, tag, group, card_url, now=None):
+    """posted.json 的一筆紀錄（官網單期報告頁也讀這裡的 card_url 當 og:image）。"""
+    return {
+        "id": f["id"], "media_id": media_id, "permalink": permalink,
+        "posted_at": (now or datetime.now(TW_TZ)).strftime("%Y-%m-%d %H:%M"),
+        "topic_tag": tag, "tag_group": group, "card_url": card_url,
+    }
+
+
 def question_of(f):
     digits = re.sub(r"\D", "", f.get("id", "")) or "0"
     return QUESTIONS[int(digits[:8]) % len(QUESTIONS)]
@@ -395,7 +415,7 @@ def main():
 
     post_text = build_post_text(fields)
     reply_text = build_reply_text()
-    tag = topic_tag_of(fields["topic"])
+    tag, tag_group = ab_topic_tag(fields)
     card_name = f"card_{fields['id']}.png"
     render_card(fields, card_name)
     with open(card_name, "rb") as fp:
@@ -408,7 +428,7 @@ def main():
     wait_public(image_url)
 
     lines = [f"### Threads：{'預覽（未發文）' if MODE == 'preview' else '自動發文'}",
-             f"- 期別：{fields['id']} {fields['topic']}｜話題標籤：{tag}",
+             f"- 期別：{fields['id']} {fields['topic']}｜話題標籤：{tag}（{'廣主題' if tag_group == 'broad' else '當期議題'}組，輪流測試）",
              f"- 圖卡：{image_url}",
              f"- 字數：{text_weight(post_text)}／500",
              "", "**主文**", "```", post_text, "```", "", "**回覆**", "```", reply_text, "```"]
@@ -442,10 +462,7 @@ def main():
     permalink = api("GET", media_id, token, fields="permalink").get("permalink", "")
 
     # 主文發成功就先記錄，避免回覆失敗時下次重發主文
-    state.setdefault("posted", []).insert(0, {
-        "id": fields["id"], "media_id": media_id, "permalink": permalink,
-        "posted_at": datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M"),
-    })
+    state.setdefault("posted", []).insert(0, posted_record(fields, media_id, permalink, tag, tag_group, image_url))
     state["posted"] = state["posted"][:60]
     push_branch({card_name: card_bytes,
                  STATE_FILE: json.dumps(state, ensure_ascii=False, indent=1).encode("utf-8")},
