@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 20261207v5.1
+政治解盲英文版（Unblind Taiwan）產出步驟 v5.2（20261209）
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -25,6 +25,15 @@ v5（20261207，依 12/4–12/7 試跑品質報告）：
   - 產出後多一次「英文對照中文」的 AI 檢查（環境變數 ENGLISH_REVIEW=off 可關掉）；3 次都沒通過時，
     只剩 AI 檢查意見的那一版仍存檔但標為 review.status=flagged，網站不顯示
   - 標題每字大寫；可靠度分項超過滿分或加總不符時不顯示分項；原文連結同一家媒體只放一次
+
+v5.2（20261209，依 12/8–12/9 再試跑抽查）：
+  - 黨務機關歸屬：中文只寫某一黨的中常會、中執會、黨團時，英文寫成別黨就退回（12/9 早報把民進黨中常會寫成 KMT）
+  - 外國人名：對照表沒有、中文也沒寫英文拼法的外國人，不准 AI 自己拼，改寫成身分（例 a Japanese scholar），
+    程式在後面補中文名（12/9 午報把小笠原欣幸編成 Koike Koichi）
+  - 標題：非開頭、非結尾的 and、to、for 等小字改回小寫（up 除外，常是片語動詞的一部分）
+  - 產生提示詞與 AI 對照檢查：個人說法不可寫成整個政黨或多數人；不同對象的批評不可合併；提出者不可模糊；
+    逐一核對黨務機關與外國人名
+  - 對照表 v5：小笠原欣幸、陳以信、各黨中常會與中執會
 
 設計原則：
   - 英文版只改寫中文報告，不另外分析，避免中英文說法不一致。
@@ -407,7 +416,7 @@ def build_prompt(entry, glossary, outlets, basis, scores, caution):
 STRICT RULES
 1. Use ONLY facts stated in the Chinese analysis or in the headline list. Do not add facts, numbers, dates, quotes or motives from your own knowledge. If the Chinese text is vague, stay vague.
 2. Even-handedness: treat blue-leaning, green-leaning and white-leaning outlets with the same tone, length and level of detail. Describe what each side emphasised; never say which side is right. Do not use loaded labels (such as "pro-China" or "pro-independence") unless you are attributing them to a named speaker.
-3. Names: use the glossary spellings exactly. For a Taiwanese person not in the glossary, use the spelling used by Focus Taiwan or the Taipei Times if you know it, otherwise Wade-Giles style "Surname Given-name" (for example Lin Chia-hsing). Never use mainland Chinese pinyin (such as "Qin Huizhu") for a Taiwanese person; pinyin is only for people from the PRC. List every person or organisation that is not in the glossary in "names_not_in_glossary"; the program will add their Chinese name in brackets, so do not write Chinese characters yourself. Do not invent an English name for an organisation; describe it (for example "the online outlet My-Formosa" or "an AI company").
+3. Names: use the glossary spellings exactly. For a Taiwanese person not in the glossary, use the spelling used by Focus Taiwan or the Taipei Times if you know it, otherwise Wade-Giles style "Surname Given-name" (for example Lin Chia-hsing). Never use mainland Chinese pinyin (such as "Qin Huizhu") for a Taiwanese person; pinyin is only for people from the PRC. List every person or organisation that is not in the glossary in "names_not_in_glossary"; the program will add their Chinese name in brackets, so do not write Chinese characters yourself. Do not invent an English name for an organisation; describe it (for example "the online outlet My-Formosa" or "an AI company"). For a person who is neither Taiwanese nor from the PRC and is not in the glossary, never spell the name yourself unless that English spelling is written in the Chinese analysis: describe the person by nationality and role (for example "a Japanese scholar"), and list them in "names_not_in_glossary" with "en" set to exactly that phrase and "origin": "other"; the program adds the Chinese name after it.
 4. Attribution: keep who-said-what exactly as in the Chinese analysis. If the Chinese analysis does not make clear which camp a speaker belongs to, do not guess; write "a legislator" or "a party official".{caution_text}
 5. Quotes: do not copy long passages. Paraphrase. A translated quote must be under 15 words and must appear in the Chinese analysis.
 6. Context for foreign readers: inside sentences, use at most the SHORT FORM given in BACKGROUND (for example "the main opposition Kuomintang (KMT)"). Never paste a whole BACKGROUND sentence or its long description into the body text; full background sentences go only in "context_notes", copied exactly.
@@ -422,6 +431,9 @@ STRICT RULES
 15. The three "missed"/"nobody" fields must each restate ONLY its own source paragraph in FIELD SOURCES below: keep every point in it, add nothing from other paragraphs, and keep the direction of every claim (for example, a referendum to scrap the nuclear-free homeland policy is a pro-nuclear vote, never an "anti-nuclear referendum").
 16. Keep the exact role of every person (a deputy mayor is not a mayor) and keep allegations as allegations: if the Chinese says something is alleged or still unverified, do not state it as fact.
 17. The headline uses title case (capitalise every major word).
+18. Attribute every statement and action to exactly who made it in the Chinese. One legislator's or official's words are not the position of a whole party, of "opposition legislators", of "critics" or of most people: write "KMT legislator Weng Hsiao-ling filed a complaint", not "opposition legislators filed a complaint". When the Chinese names who proposed something, name that person (for example "TPP chairman Huang Kuo-chang proposed..."), never "party figures" or "some".
+19. Keep separate criticisms separate: do not merge criticisms made by different people, or aimed at different targets or issues, into one sentence or one claim.
+20. Party bodies: write the party exactly as the Chinese does (民進黨中常會 = DPP Central Standing Committee, 國民黨中常會 = KMT Central Standing Committee, 民進黨中執會 = DPP Central Executive Committee); never move a meeting, caucus or spokesperson to another party.
 
 OUTPUT: a single JSON object with exactly these keys:
 {{
@@ -545,18 +557,24 @@ def autofix_listed(data, glossary):
             continue
         zh, en = str(n.get("zh", "")).strip(), str(n.get("en", "")).strip()
         right = by_zh.get(zh)
-        if right:
+        if right and en and not looks_like_proper_name(en):
+            # 身分描述（例 a Japanese scholar）不換成人名，避免句子不通；留著讓程式補中文名
+            keep.append(n)
+        elif right:
             if en and en != right:
-                replace[en] = right
+                replace[en] = (right, zh)
         else:
             keep.append(n)
     if replace:
         def fix(t):
-            for wrong, right in replace.items():
+            for wrong, (right, zh) in replace.items():
+                # 對照表有的人不補中文名：連同後面的（中文）一起換掉
+                if zh:
+                    t = re.sub(r"\b" + re.escape(wrong) + r"\s*[（(]" + re.escape(zh) + r"[）)]", right, t)
                 t = re.sub(r"\b" + re.escape(wrong) + r"\b", right, t)
             return t
         _walk_strings(data, fix)
-        fixes += [f"人名 {w} → {r}（對照表寫法）" for w, r in sorted(replace.items())]
+        fixes += [f"人名 {w} → {r}（對照表寫法）" for w, (r, _) in sorted(replace.items())]
     if len(keep) != len(data.get("names_not_in_glossary") or []):
         data["names_not_in_glossary"] = keep
     return fixes
@@ -630,6 +648,80 @@ def strip_allowed_zh(text, data):
         if zh:
             text = text.replace(f"({zh})", "").replace(f"（{zh}）", "")
     return text
+
+
+# ==========================================
+# v5.2：黨務機關歸屬、外國人名
+# ==========================================
+PARTY_ZH = {"國民黨": "KMT", "民進黨": "DPP", "民眾黨": "TPP"}
+PARTY_EN = {"KMT": "KMT", "Kuomintang": "KMT", "DPP": "DPP", "Democratic Progressive Party": "DPP",
+            "TPP": "TPP", "Taiwan People's Party": "TPP"}
+ORGAN_ZH = {"中常會": "CSC", "中執會": "CEC", "黨團": "caucus", "團": "caucus"}
+ORGAN_NAME = {"CSC": "中常會", "CEC": "中執會", "caucus": "黨團"}
+# 「國民黨團」「民進黨團」是黨團的常見簡稱；「民進黨團結」之類的誤抓只會放寬，不會誤擋
+ZH_ORGAN_RE = re.compile(r"(國民黨|民進黨|民眾黨)(?:籍)?(?:立院)?(中常會|中執會|黨團|團)")
+_PARTY_EN_ALT = r"(KMT|Kuomintang|DPP|Democratic Progressive Party|TPP|Taiwan People's Party)"
+_ORGAN_EN_ALT = r"(Central Standing Committee|Central Executive Committee|caucus)"
+EN_ORGAN_RES = [
+    # KMT Central Standing Committee、the DPP's caucus、Kuomintang (KMT) legislative caucus
+    (re.compile(r"\b" + _PARTY_EN_ALT + r"(?: \((?:KMT|DPP|TPP)\))?(?:['’]s)?\s+(?:legislative\s+)?" + _ORGAN_EN_ALT + r"\b", re.I), 1, 2),
+    # Central Standing Committee of the KMT
+    (re.compile(r"\b" + _ORGAN_EN_ALT + r"\s+of\s+the\s+" + _PARTY_EN_ALT + r"\b", re.I), 2, 1),
+]
+
+
+def _organ_key(en_organ):
+    t = en_organ.lower()
+    return "CSC" if "standing" in t else "CEC" if "executive" in t else "caucus"
+
+
+def party_organ_problems(entry, text):
+    """中文只寫某一黨的中常會、中執會、黨團時，英文卻寫成另一黨（12/9 早報：民進黨中常會 → KMT Central Standing Committee）。
+    中文沒有寫明是哪一黨的機關，就不判斷。"""
+    zh = zh_text(entry)
+    zh_parties = {}
+    for party, organ in ZH_ORGAN_RE.findall(zh):
+        zh_parties.setdefault(ORGAN_ZH[organ], set()).add(PARTY_ZH[party])
+    problems = []
+    for rx, pi, oi in EN_ORGAN_RES:
+        for m in rx.finditer(text):
+            party_word = next((k for k in PARTY_EN if k.lower() == m.group(pi).lower()), None)
+            if not party_word:
+                continue
+            party, organ = PARTY_EN[party_word], _organ_key(m.group(oi))
+            allowed = zh_parties.get(organ)
+            if allowed and party not in allowed:
+                zh_name = "、".join(f"{p}{ORGAN_NAME[organ]}" for p in sorted(allowed))
+                problems.append(f"黨務機關寫錯黨：「{m.group(0)}」，中文只寫了 {zh_name}（{', '.join(sorted(allowed))}）")
+    return sorted(set(problems))
+
+
+def looks_like_proper_name(en):
+    """兩個字以上、每個字都大寫開頭（例 Koike Koichi）；身分描述（例 a Japanese scholar）不算。"""
+    words = [w for w in re.split(r"\s+", (en or "").strip()) if w]
+    return len(words) >= 2 and all(w[:1].isupper() for w in words)
+
+
+def foreign_name_problems(data, entry, glossary):
+    """對照表沒有、中文也沒寫英文拼法的外國人（origin 不是 Taiwan、PRC），AI 自己拼了名字就退回
+    （12/9 午報：小笠原欣幸 → Koike Koichi，origin: other）。origin 沒寫的不判斷（舊資料與台灣人）。"""
+    zh = zh_text(entry)
+    known = allowed_people(glossary or {})
+    bad = []
+    for n in listed_names(data):
+        origin = str(n.get("origin", "")).strip().lower()
+        kind = str(n.get("type", "person")).strip().lower()
+        en = str(n.get("en", "")).strip()
+        if not origin or origin in ("taiwan", "prc") or kind not in ("person", ""):
+            continue
+        if not looks_like_proper_name(en) or en in known or en in zh:
+            continue
+        bad.append(f"{en}（{n.get('zh', '')}）")
+    if not bad:
+        return []
+    return ["外國人名不要自己拼：" + "、".join(bad)
+            + "。對照表沒有、中文也沒寫英文拼法的外國人，正文請寫身分（例如 a Japanese scholar），"
+            + "names_not_in_glossary 的 en 填同一段身分文字（例如 \"en\": \"a Japanese scholar\"），程式會在後面補中文名"]
 
 
 def validate(data, numbers=None, people=None, entry=None, glossary=None):
@@ -709,6 +801,8 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
                 m = re.search(c["en_forbid"], all_text, re.I)
                 if m:
                     problems.append(f"寫法不對：「{m.group(0)}」——{c['message']}")
+        problems += party_organ_problems(entry, all_text)
+        problems += foreign_name_problems(data, entry, glossary)
     romanized = sorted({w for w in ROMANIZED_RE.findall(all_text) if w not in ENGLISH_HYPHEN_OK})
     if romanized:
         problems.append("看起來是把中文詞音譯：" + "、".join(romanized) + "（請意譯；對照表有的照對照表寫）")
@@ -743,10 +837,13 @@ def fix_note(note):
 
 SMALL_WORDS = {"a", "an", "the", "and", "but", "or", "nor", "for", "so", "yet", "as", "at", "by", "in", "of", "on", "to",
                "up", "via", "vs", "per", "with", "from", "into", "over", "amid"}
+# 已大寫的小字要改回小寫的（v5.2）。up 不改：常是片語動詞的一部分（Steps Up、Ramps Up）
+LOWER_SMALL_WORDS = SMALL_WORDS - {"up"}
 
 
 def title_case(text):
-    """標題每字大寫（12/6、12/7 有三期標題全小寫）。已大寫的字（KMT、NT$、Chiang Wan-an）不動。"""
+    """標題每字大寫（12/6、12/7 有三期標題全小寫）。已大寫的字（KMT、NT$、Chiang Wan-an）不動。
+    v5.2：非開頭、非結尾的小字（and、to、for…）改回小寫（12/8 To、For，12/9 And）；冒號後面算開頭；全大寫縮寫不動。"""
     words = (text or "").strip().split(" ")
     out = []
     for i, w in enumerate(words):
@@ -755,7 +852,13 @@ def title_case(text):
             continue
         core = w.lstrip("'\"‘“(")
         lead = w[:len(w) - len(core)]
-        if core[:1].islower() and (i == 0 or i == len(words) - 1 or core.lower().strip(",:;") not in SMALL_WORDS):
+        bare = core.strip(",:;.!?'\"’”)")
+        first = i == 0 or (out and out[-1].endswith((":", "—", "–")))
+        last = i == len(words) - 1
+        acronym = len(bare) > 1 and bare.isupper()
+        if not first and not last and not acronym and bare.lower() in LOWER_SMALL_WORDS and core[:1].isupper():
+            core = core[:1].lower() + core[1:]
+        elif core[:1].islower() and (first or last or bare.lower() not in SMALL_WORDS):
             core = core[:1].upper() + core[1:]
         out.append(lead + core)
     return " ".join(out)
@@ -769,14 +872,16 @@ def add_zh_names(out, data):
         en, zh = str(n.get("en", "")).strip(), str(n.get("zh", "")).strip()
         if not en or not zh or CJK_RE.search(en):
             continue
-        pat = re.compile(r"\b" + re.escape(en) + r"\b(?!\s*[（(]" + re.escape(zh) + r")")
-        if any(f"{en} ({zh})" in out[k] or f"{en}（{zh}）" in out[k] for k in order):
+        # 身分描述（v5.2，例 a Japanese scholar）可能出現在句首變成大寫，所以不分大小寫
+        flags = re.I if en[:1].islower() else 0
+        pat = re.compile(r"\b" + re.escape(en) + r"\b(?!\s*[（(]" + re.escape(zh) + r")", flags)
+        if any(f"{en} ({zh})".lower() in out[k].lower() or f"{en}（{zh}）" in out[k] for k in order):
             continue
         targets = [("field", k) for k in order] + [("framing", i) for i in range(len(out.get("framing", [])))]
         for kind, k in targets:
             text = out[k] if kind == "field" else out["framing"][k]["summary"]
             if pat.search(text):
-                new = pat.sub(f"{en} ({zh})", text, count=1)
+                new = pat.sub(lambda m: f"{m.group(0)} ({zh})", text, count=1)
                 if kind == "field":
                     out[k] = new
                 else:
@@ -861,7 +966,10 @@ List ONLY material errors in the English:
 4. Something the Chinese presents as alleged, disputed or unverified is stated as fact.
 5. A fact, number, date or motive that is not in the Chinese analysis or its headline list.
 6. A "missed_if_blue_only", "missed_if_green_only" or "nobody_explained" field that does not restate its own Chinese source paragraph (listed below), for example content moved from another paragraph.
-Do NOT report: omitted minor details, style, word choice, name spellings, or anything you are unsure about.
+7. A party body (central standing committee, central executive committee, legislative caucus) or a party spokesperson attributed to a different party than in the Chinese (for example, the Chinese says 民進黨中常會 but the English says "KMT Central Standing Committee"). Check every party body and spokesperson in the English one by one.
+8. A non-Taiwanese person given a name that is not the person named in the Chinese (for example, the Chinese names 小笠原欣幸 but the English gives a different name). Check every non-Taiwanese name in the English one by one.
+9. One person's statement or action presented as that of a whole party, "opposition legislators", "critics" or most people; criticisms by different people, or aimed at different targets, merged into one; or a person the Chinese names as the proposer replaced by a vague group (for example "party figures").
+Do NOT report: omitted minor details, style, word choice, spellings of Taiwanese names, or anything you are unsure about.
 "english" must be an exact quote from the English brief.
 Return JSON: {{"issues": [{{"field": "...", "english": "exact quote", "problem": "short explanation"}}]}}. Return {{"issues": []}} if there are no material errors.
 
