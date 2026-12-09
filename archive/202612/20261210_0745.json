@@ -1,0 +1,277 @@
+{
+ "id": "20261210_0745",
+ "date_str": "2026-12-10 07:45",
+ "period": "早報",
+ "topic": "沈伯洋 抖內",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 5
+  },
+  "google": 35,
+  "bing": [
+   4,
+   9
+  ],
+  "bing_new": 12,
+  "relevant": 47,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 13,
+  "tried": 11,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：沈伯洋 抖內\n**【多方對照事實摘要】**：民進黨立委沈伯洋8日晚間舉辦選後首場YouTube直播，觀看人數突破14萬人，單場抖內金額更突破200萬元，引發外界對《政治獻金法》適用與非選舉期間金流規範的爭議。國民黨與民眾黨質疑執政黨雙重標準，監察院則回應非選舉期界線難認並建議修法，而沈伯洋本人表示會依法申報並將款項用於節目與公益。\n**【議題主導陣營】**：🟦 藍白陣營主導｜以監院態度與昔日黃國昌案對比質疑綠營雙標。\n**【當事人表態對照】**：\n- 🟩 沈伯洋：坦言抖內金額驚人，強調這筆錢將用於節目製作與公益民主活動，並會依法申報且支持修法納管。\n- 🏛️ 監察院：表示非選舉期間涉及收受政治獻金的法定期間限制，適用上較難認定，建議未來修法擴大範圍。\n- 🟦 許宇甄：質疑內政部面對黃國昌與沈伯洋有雙重標準，批評立委不應將直播抖內當成重要被動收入。\n- 🟨 陳智菡：批評內政部先前封殺民眾之聲抖內卻對沈伯洋護航，質疑是為沈解套的個案修法。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、UDN、TVBS新聞網、風傳媒|聚焦在野黨對綠營雙標的批判，如陳智菡質疑內政部搞個案修法，並對比先前民眾黨YT抖內遭禁的待遇（見中時新聞網、UDN報導）。|沈伯洋收抖內明顯享有特權，執政黨標準不一且法規未備。|\n|泛綠傾向|鏡週刊Mirror Media、自由時報、Taiwan News、三立新聞、民視新聞網|強調沈伯洋主動喊會申報並將用於公益，同時透過苗博雅點名藍委開會員收費來進行政治防守與反擊（見自由時報、鏡週刊報導）。|沈伯洋處理透明且藍委也有類似行為，爭議屬於制度灰色地帶應修法解決。|\n|公媒／通訊社與商業綜合|鏡新聞、ETtoday新聞雲、上報、NOWnews今日新聞、東森新聞、FTNN 新聞網、TEEPR 亮新聞|客觀報導直播觀看與抖內數據，並羅列監察院說法、朝野立委質詢與內政部回應（見上報、ETtoday新聞雲報導）。|事件涉及政治獻金法規灰色地帶，朝野有共識應推動修法釐清。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對沈伯洋直播收受逾200萬元抖內一事，泛藍媒體如中時新聞網與UDN著重於民眾黨陳智菡與藍委的批評，強調內政部先前對民眾黨「民眾之聲」嚴格限制，如今卻對沈伯洋雙重標準；泛綠媒體如自由時報與鏡週刊則強調沈伯洋本人主動表示將依法申報並用於節目與公益，並引用苗博雅說法點名藍營立委亦有開會員收費情形。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題主導權初期由泛藍與民眾黨掌握，透過對比過去黃國昌與民眾之聲遭禁的案例，強力質疑執政黨「綠能你不能」；隨後泛綠陣營與沈伯洋本人以主動申報、公益用途及推動修法進行防守，並反打藍委亦有營利行為，使焦點轉向《政治獻金法》的修法必要性。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（藍白陣營報導聚焦於執政黨雙重標準與內政部函釋，卻較少詳細交代沈伯洋本人已公開承諾將該筆款項用於節目製作與社會公益的具體規劃。見中時新聞網、UDN報導。同時也淡化了現行《政治獻金法》在非選舉期間針對個人直播抖內確實存在法規空白與灰色地帶的客觀事實，見上報報導。）\n- **只看泛綠媒體的受眾盲點**：（綠營報導側重於沈伯洋將依法申報及反打藍委收費的攻防，較少深入探討民眾黨先前官方YT頻道遭內政部限制的具體行政函釋標準。見自由時報、三立新聞報導。同時也忽略監察院在立法院備詢時對於個案閃躲、未能給出明確執法標準所引發的制度性批評，見ETtoday新聞雲報導。）\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月8日深夜23時55分，TVBS新聞網率先發布沈伯洋直播破200萬及律師預告藍白將打此題的報導；隨後9日凌晨起，中時新聞網、鏡週刊等媒體跟進報導抖內金額與政治獻金爭議；9日上午至下午，上報、自由時報與ETtoday等媒體進一步報導監察院說法及朝野立委（如王鴻薇、許宇甄、陳智菡）的質詢與抨擊；9日晚間至10日，各陣營媒體持續擴大延伸至苗博雅點名藍委開會員收費的攻防戰。\n- **🔗 真正消息源頭判定**：本新聞事件的最原始起點為民進黨立委沈伯洋於2026年12月8日晚間在YouTube平台舉辦的選後直播活動，經由數據分析網站《Playboard》即時曝光抖內金額突破200萬元後，引發政壇與媒體關注。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在進行政治攻防與口水戰時，皆未具體釐清現行《政治獻金法》對一般公職人員在非選舉期間利用個人社群平台（如YouTube Super Chat）進行小額贊助的罰則與主管機關（內政部與監察院）權責分工的法理盲點，僅停留在政治口水與雙標指控上。\n- **🛡️ 消息可靠度評分**：83分\n  - **具名來源（22/25分）**：核心說法來自沈伯洋本人、監察院官方回應，以及立委王鴻薇、許宇甄、陳智菡等具名發言。\n  - **跨陣營共識（20/25分）**：直播觀看人數與抖內金額破200萬之客觀數據獲各陣營媒體共同證實，但對適法性與雙標與否解讀分歧。\n  - **具體數據與文本（21/25分）**：報導附有確切金額（200萬元）、時間點及相關法規名稱（《政治獻金法》），但缺乏具體法條條文對照。\n  - **單一來源風險控管（20/25分）**：事件發展有多家媒體交叉追蹤，未過度依賴單一匿名爆料。\n  - **查證結論**：沈伯洋直播收受抖內金額破200萬及各陣營政治人物的公開批評為「已確認事實」；至於是否違反政治獻金法及是否存在雙重標準，則屬於「各政黨政治解讀與待修法釐清的灰色地帶」。",
+ "sources": [
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "沈伯洋直播抖內破2百萬！律師預告「藍白將打這題」 搬內政部函釋反酸 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4062686",
+   "time_str": "2026-12-08 23:55",
+   "timestamp": 1796745300.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "沈伯洋一晚抖內收200萬！陳智菡批內政部：搞個案修法？ - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261209002930-260407",
+   "time_str": "2026-12-09 00:01",
+   "timestamp": 1796745660.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "沈伯洋直播單場抖內衝破200萬！ 將用於節目與公益、主動喊會申報 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/mnews_20261209nm011",
+   "time_str": "2026-12-09 03:24",
+   "timestamp": 1796757840.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "一晚直播抖內破200萬 沈伯洋：支持修法限定用途 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261209002552-260407",
+   "time_str": "2026-12-09 05:07",
+   "timestamp": 1796764020.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "直播抖內1天破200萬 沈伯洋曝2用途、表態挺修法納管 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/mm-20261209edi016",
+   "time_str": "2026-12-09 11:40",
+   "timestamp": 1796787600.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "「再次出發」布局地面組織 沈超狂直播抖內逾220萬1／直播「小水滴暴動」抖內破200萬元 沈伯洋「有點嚇到」 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261209sot1219002",
+   "time_str": "2026-12-09 12:19",
+   "timestamp": 1796789940.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "沈伯洋直播獲逾200萬元抖內 監察院：非選舉期收抖內界線難認沈伯洋直播獲逾200萬元抖內 監察院：非選舉期收抖內界線難認 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/276536",
+   "time_str": "2026-12-09 13:10",
+   "timestamp": 1796793000.0
+  },
+  {
+   "source": "台灣英文新聞",
+   "bias_tag": "泛綠傾向（Taiwan News 的中文名稱）",
+   "title": "沈伯洋直播抖內金額逾200萬 是否屬政治獻金掀爭議 - 台灣英文新聞",
+   "link": "https://www.taiwannews.com.tw/zh/news/6486567",
+   "time_str": "2026-12-09 14:10",
+   "timestamp": 1796796600.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "沈伯洋直播賺221萬幹掉館長？1天超車朱學恒1整年 驚人對比曝光 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6899487",
+   "time_str": "2026-12-09 16:31",
+   "timestamp": 1796805060.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "沈伯洋、黃國昌收抖內待遇不同？ 許宇甄嗆監察院雙標：乾脆廢掉 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261209/3286095.htm",
+   "time_str": "2026-12-09 16:44",
+   "timestamp": 1796805840.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "直播「抖內破200萬」！ 沈伯洋：目的「陪伴」大家 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/584665",
+   "time_str": "2026-12-09 16:54",
+   "timestamp": 1796806440.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "沈伯洋直播收抖內200萬被批「疏於公務」許宇甄：不樂見立委經營直播抖內 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/603889",
+   "time_str": "2026-12-09 19:06",
+   "timestamp": 1796814360.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "沈伯洋直播狂吸200萬抖內！脫北者冰狼：支持修法納管抖內金流 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uQlZQNEIwY01hOHBkMFpucUJZVnI4Uy1jSHppSWxpY2tBcjRQVnVONkZ4VXlIcHoxbGZlRnZ0eDBLV2YtTFBVNnR4ZE5KbVZGb1ZPelNHaXNTalNtRGdjTmlhQTRKVE9IUGfSAW9BVV95cUxONVhTUTBIdFhEY2RYNzE0Vmp1bkxWd24zQ0YwTlFMa1BaNUdWVnlWSTJ1dU5PVHNqdG1mX05oby1oX0NzWkc1QWNCeFdxSGcyLTRZOFJ5eFdHUGFla2xGLVg4M0lUS0dHRVdadlRUakU?oc=5",
+   "time_str": "2026-12-09 19:57",
+   "timestamp": 1796817477.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "沈伯洋直播80分鐘抖內破200萬！藍白會打政治獻金法嗎？ 律師林智群解答 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHktaENkOThGWjl5RFpoUDFOMTVEQXdDbTJobE9jR1d2cFRRUW94b3VUU2ZVTnJIMHRZOXQtbkNLYjU4clIzYnpyTUE1LVd3YjdzZ1d1b3AzemM?oc=5",
+   "time_str": "2026-12-09 21:15",
+   "timestamp": 1796822100.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "沈伯洋直播收200萬抖內 林智群：政治獻金的法外之地 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TVFdXRndCYVlsclRpTzRzdjdaRDBlLU94V3RJeGJrYVk0bUMwZW40UXN3Vk9qeDluWVk0WVpua3MxZ1RhVFU2WXZialdRSjNPZjVZaklRSEV5ZUt2b0p5YWlTbWVHZW1xeHfSAW9BVV95cUxQenJVbmpRV2VOOTZxVF9jSVVuN1NZbG0xWWVZVGMxV2ZmdllPRHloQVFUN1RxRTEzcDIyMS1CUHV2dmoxX3BUNHRSRHBDa2FLRHhhSG5zOFh0SmVxOFRWVWtVcHNSeElIWWU2S2pDdDg?oc=5",
+   "time_str": "2026-12-09 21:58",
+   "timestamp": 1796824698.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "沈伯洋直播收抖內200萬 黃瀞瑩自曝「不敢開抖內」：因為我沒有民進黨黨證 | 蕭宥宸 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94blI0anR0STQ5dE84SUYtdGg4NkE3MlJsaE9qRVRtR0tkcGFMTllZUzI1MnVzcnhIZk5kLXp5Z1R3SGVHTkVDNlRnM3ZMZw?oc=5",
+   "time_str": "2026-12-09 22:12",
+   "timestamp": 1796825520.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "沈伯洋直播收到逾200萬抖內！內政部回應：現行未設限制 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TVhIbG9jWlY2aTB6bDdTVmVERUJ2N09IUUNZZ242NUZyYkl0ckIwaTRpTTR1cXJzUUNhajhoRnE2czB0SjJ2bnlNVnVVTDFNRDB3SjFVN2Q2QXJ2RFHSAUtBVV95cUxOYmdHQzlEaFFCdlFsUVdod0pRSnFPdVNMenlwMk52NTZHYTIzdW9QMW9lVWt5RzgzcHk4XzUwUGVtNEtoQ2NRZTI2Qkk?oc=5",
+   "time_str": "2026-12-09 22:12",
+   "timestamp": 1796825520.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "沈伯洋直播抖內破200萬！苗博雅點名徐巧芯、葉元之：還開會員收費 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HVHVielNTSXQ5VThHRUViRWpHUXpUd01hTHpHNXRXT0tWTDROWFRUNHV4a2RMVWNxNWI2dmhBQ3dPWkt2aXFwdjk2cmtOc1BYRVJjdnA0emp2eTNjVXA3R1F1eHBvS1lNeHfSAW9BVV95cUxOUzB2Zk9nSzJnbHBaQ29uMHJvWldLODE0YVFhbVl6WXd3QkJpXy1BdC02cmw5NEJnUF9HcjQ5ZGR2a1B6dXRUWllBS2JSRjhZUnE5QTdSV3JKM0xpSUhTMmJ3enJ2T1VuNkFHWlU3TWc?oc=5",
+   "time_str": "2026-12-09 22:57",
+   "timestamp": 1796828229.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "沈伯洋狂吸抖內200萬 賴政府遭質疑雙標 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RRlJNRXZnX3JKcGtBeU1oMnladnFLSXJxbVVHU2xsU3BtbTlGUXFTRWN1QVR6Yi1iV0dGVVJHRlRwODFFWGxHNnJwR0dBbXRwd3UwNzh30gFWQVVfeXFMT1dMWlhVaE4tRW9hdmc1QVN6b3pmZlNyTFFYbGE1T0Izc1RTNUh5M1I2RzFxemtzSnVqeGQ0ZGxENjlGSEhjeUlxM2QySm50TU14d3JCR0E?oc=5",
+   "time_str": "2026-12-10 01:04",
+   "timestamp": 1796835856.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "沈伯洋直播狂吸抖內監院：非選舉期間法規界線模糊| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VSkpFbkN2NURhWUlRTE9sNExwTXM3ekQyOGxiUWc0R2ZEb1JqUnd5Zi1mY20wV1RZbktXWW5vN25DZEFWQ1ktVEZ0eFNoUVZCTGFrQU1B?oc=5",
+   "time_str": "2026-12-10 01:12",
+   "timestamp": 1796836349.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "沈伯洋抖內破200萬惹議！苗博雅點名2藍委：還開會員收費 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYm1pbnFtVGljYkdsVllER28zQU8tdFJLVFJBTUhnZGpVZFVpLTlVN2IydnBuWmFQYkF2emVmUEVUNW9WamZHNzhsSmJQZ2JpTTdiME9XVE80dVRsdmfSAUtBVV95cUxOWm9feDhwTUlsZmlGT0hTbzVJdGxDbDlNbU00V25NWFZwWl9JaXJObXQ1V0NZV1JxSmxEZ1FJam1YZndCTjQ2TkFLaFk?oc=5",
+   "time_str": "2026-12-10 01:21",
+   "timestamp": 1796836860.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "新聞眼／確定「抖內」遊戲規則 避免「綠能你不能」 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02aGNFbEJONWNIZlRGNHR1SnVyd2J3WnFGX1NJbDV6NDlyRHgwdHRUajdXclBQdl8xbmNGQkNXSXNLcDl5OWh6eXpuNVZtTlhIa0ZieHZ30gFWQVVfeXFMTUdPUnoyamhGdFBhTkYzSW4tYTV5eXpIdzhwOU1PbGd1ZTRCOWhiMFY1WlR6dE5WZXFxQlNzdWVBcWFnMjZGcmFFNjcxQW9iZlJWYUpGWHc?oc=5",
+   "time_str": "2026-12-10 01:24",
+   "timestamp": 1796837044.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "狂收逾200萬抖內遭疑雙標！沈伯洋親曝「這筆錢用途」內政部也回應了| 政治 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55UGVabTVOdzBiQlZ6aGVlY3lFb3hPeW5GYVRLdmExdHk1TXl5Sk10UVZHem44blkwNVFBdzZQMzN6RVM4eF9PUg?oc=5",
+   "time_str": "2026-12-10 03:13",
+   "timestamp": 1796843580.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "沈伯洋曝200萬抖內去向！內政部也說話了 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FUFZnbEJka00zNDZWOWtORVByZXAxc2RPM19EaTZQQ2MzOWo2THRsR2pQN2VjcF9NQ29hNGdJeDR0aTVKeWZuOTl3aWt0ZUQ3cm9Zc2Y0eVVNdno5Z1E?oc=5",
+   "time_str": "2026-12-10 03:13",
+   "timestamp": 1796843580.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "沈伯洋抖內惹議！苗博雅點名2藍委開會員 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLOGFaQ19oX0FYMGhZNTNhaUp4ZHlydkVQMkNHZDZuVEF2QkNBVTI0SzFva0Z3SGUyWDJZUDJGbE05VHpneGJJa3hWeGtVNUhUbHltdW1fWUZlMzdK?oc=5",
+   "time_str": "2026-12-10 03:20",
+   "timestamp": 1796844000.0
+  },
+  {
+   "source": "TEEPR 亮新聞",
+   "bias_tag": "商業綜合／網路內容媒體",
+   "title": "沈伯洋直播「抖內破200萬」惹議！苗博雅反點名2藍委 - TEEPR 亮新聞",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjVMZzcyMWNKckFCbEVUcEI2blZpbjVSY3NpYnpKNEhOaEx3dThpY3QycmNoMWhhVU1qV0hWamFtMEdWdmJBaGZTR3lNSktsVFVVNzhBTlJDUDFQUHFZQUtoUDRUNWlxb25YbDlCVVJQek9DTHlRc0RmYU5zellTLWpHc3ExUlJoRHdFN0E2VTdLYS1ZUUVwTzlCU3g4bFVncXRrYW5xOUFfNWpwNmdmZWtxWmU1UUxiNVVyd3BWb241dUlCSkFZLW52UXdQVWJuVXFEczlJWGQ5TzJKS3NOeXRnU2VrMjA5bnpvZFFyVVlfbTV1Q2loUXFGOUZMSnZxNC1lQ3VGaklqQ2t1Q0hUTXAtM2xRX2FDNmRYTUZJMy1sdTd0YzNEYVprSGlkclBxNzM3c2M2VjhITGpPTEdHTDFpYlUxQjhGdVRxdjVEX3RCZw?oc=5",
+   "time_str": "2026-12-10 04:00",
+   "timestamp": 1796846411.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "沈伯洋直播收抖內 在野轟雙標 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GNVlPNEIxNGxHREl2Y1RjUGRkdTZCQ0VDc0x1b2NWUTlSQWFselc4ODhUeFhQaFJKWVZLYW5lSHU1WG9MSlhOdXdTSnVpU0tWWmhBUmdFN0NjLWVVdXhDWDFMZC1aRk9WUlVr?oc=5",
+   "time_str": "2026-12-10 04:10",
+   "timestamp": 1796847000.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "沈伯洋直播90分鐘 抖內超過200萬 - 自由時報",
+   "link": "https://news.ltn.com.tw/news/politics/paper/1781670",
+   "time_str": "2026-12-10 05:30",
+   "timestamp": 1796851800.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "沈伯洋收抖內不妥？正是立法補破網的好時機 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uREVVaFZYUTJ5dzRMNDA5aXI2UEZfbTZ6QUZVOXJMYWVMb28wZWJlbS1IMExFMTExTzdiN2ZjeVVYdU1HVFV6eU9OQUVPRHdwQnF1TzlHM0NQTWc?oc=5",
+   "time_str": "2026-12-10 06:40",
+   "timestamp": 1796856000.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "沈伯洋直播「狂收200萬抖內」引不滿！苗博雅點名「2藍委」神打臉 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWFZJSE1RVWM3M1IwREh3eUpwbWtSQjFlZzBqSXFxYVEwMWNzQnMxVkhaa2QxdTRjNVRyOVdLVVZOdFcwMUZaYWhGYjNhem5EMDF2dldIY0laa0Q4TVhUcA?oc=5",
+   "time_str": "2026-12-10 07:25",
+   "timestamp": 1796858744.0
+  }
+ ]
+}

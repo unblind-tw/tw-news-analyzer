@@ -1,5 +1,178 @@
 [
  {
+  "id": "20261210_0745",
+  "date_str": "2026-12-10 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "沈伯洋 抖內",
+  "headline": "Puma Shen Livestream Donations Exceed NT$2 Million, Sparking Political Debate",
+  "what_all_sides_report": "DPP legislator Puma Shen held a YouTube livestream that drew over 140,000 viewers and collected more than NT$2 million in donations. The amount sparked public and political debate regarding the application of the Political Donations Act during non-election periods. The Control Yuan stated that boundaries during non-election periods are difficult to determine and suggested legal amendments.",
+  "missed_if_blue_only": "Puma Shen has publicly promised specific plans to use the funds for program production and social public welfare. It also downplayed the objective fact that the current Political Donations Act contains regulatory gaps and grey areas regarding personal livestream donations during non-election periods.",
+  "missed_if_green_only": "The specific administrative interpretations that previously led the Ministry of the Interior to restrict the official YouTube channel of the Taiwan People's Party. It also ignored institutional criticisms sparked by the Control Yuan's vague responses during Legislative Yuan questioning.",
+  "nobody_explained": "The legal loopholes and regulatory blind spots regarding penalties and the division of authority between the Ministry of the Interior and the Control Yuan for general public officials receiving small-scale sponsorships via personal social media platforms during non-election periods.",
+  "source_trail": "The story began on 8 December 2026 at 23:55 when TVBS reported on Puma Shen's livestream donations surpassing NT$2 million and lawyers anticipating an upcoming political controversy.",
+  "reliability_verdict": "Puma Shen's livestream donations exceeding NT$2 million and the public criticisms by politicians are confirmed facts. Whether the donations violate the Political Donations Act and whether double standards exist remain matters of political interpretation and require legal clarification.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "Storm Media"
+    ],
+    "summary": "Emphasised opposition criticisms of alleged double standards by the ruling party, comparing the treatment of Puma Shen's livestream to previous restrictions on the Taiwan People's Party."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Liberty Times",
+     "Taiwan News",
+     "SETN",
+     "FTV News"
+    ],
+    "summary": "Emphasised Puma Shen's commitment to report the funds and use them for public welfare and program production, while highlighting counter-criticisms directed at KMT legislators."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency.",
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "許宇甄",
+    "en": "Hsu Yu-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳智菡",
+    "en": "Chen Chih-han",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃瀞瑩",
+    "en": "Huang Ching-ying",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "苗博雅",
+    "en": "Miao Piao-ya",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林智群",
+    "en": "Lin Chih-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 83,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 11,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "一晚直播抖內破200萬 沈伯洋：支持修法限定用途",
+    "url": "https://www.chinatimes.com/realtimenews/20261209002552-260407",
+    "time": "2026-12-09 05:07"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋直播抖內破2百萬！律師預告「藍白將打這題」 搬內政部函釋反酸",
+    "url": "https://news.tvbs.com.tw/politics/4062686",
+    "time": "2026-12-08 23:55"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋直播90分鐘 抖內超過200萬",
+    "url": "https://news.ltn.com.tw/news/politics/paper/1781670",
+    "time": "2026-12-10 05:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Taiwan News",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋直播抖內金額逾200萬 是否屬政治獻金掀爭議",
+    "url": "https://www.taiwannews.com.tw/zh/news/6486567",
+    "time": "2026-12-09 14:10"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋直播收抖內200萬被批「疏於公務」許宇甄：不樂見立委經營直播抖內",
+    "url": "https://www.ftnn.com.tw/news/603889",
+    "time": "2026-12-09 19:06"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "直播「抖內破200萬」！ 沈伯洋：目的「陪伴」大家",
+    "url": "https://news.ebc.net.tw/news/politics/584665",
+    "time": "2026-12-09 16:54"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-10 07:45"
+ },
+ {
   "id": "20261209_1845",
   "date_str": "2026-12-09 18:45",
   "period": "晚報",
