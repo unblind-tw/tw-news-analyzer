@@ -1,5 +1,233 @@
 [
  {
+  "id": "20261209_1145",
+  "date_str": "2026-12-09 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "國民黨 2028",
+  "headline": "KMT Faces Internal Reckoning And 2028 Strategy Debates After Local Poll Losses",
+  "what_all_sides_report": "Following losses in six cities and counties in the local elections, the Kuomintang (KMT) is facing internal debates over party reform and the 2028 presidential and legislative strategy. Party figures have discussed proposals for candidate selection and potential cooperation frameworks with the Taiwan People's Party (TPP), while party leaders maintain that returning to power is the primary goal.",
+  "missed_if_blue_only": "The analysis by Japanese scholar Koike Koichi (小笠原欣幸) regarding the strategic costs of elevating the TPP, and commentary on the structural flaws indicated by past vote shares.",
+  "missed_if_green_only": "Grassroots internal reflections calling for deep constructive policy dialogue rather than solely focusing on regaining power, alongside practical responses to upcoming local council speaker elections and legislative by-elections.",
+  "nobody_explained": "The discussions on 2028 presidential nominations and cooperation mechanisms overlooked the strict time limits set by the current KMT party charter regarding party chair terms and by-election procedures. Additionally, the power distribution among party factions regarding kingmakers versus personal runs has not been confirmed through formal internal democratic procedures, remaining largely political maneuvering by individual lawmakers and commentators.",
+  "source_trail": "The news cycle began on the morning of 8 December when Newtalk reported on the potential costs of TPP cooperation, followed by media coverage of calls for party chair Cheng Li-wun and responses from party figures throughout the day.",
+  "reliability_verdict": "The KMT's post-election review and discussions surrounding Cheng Li-wun's role and 2028 layout are confirmed facts. However, whether Lu Shiow-yen will run and the specific polling mechanisms for TPP-KMT cooperation remain political speculations and unverified talking points.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTWANT",
+     "TVBS",
+     "Storm Media",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised internal reviews, reform proposals for party chair Cheng Li-wun, and potential 2028 candidate positioning for figures such as Lu Shiow-yen and Chiang Wan-an."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk"
+    ],
+    "summary": "Emphasised external expert analyses warning of structural vulnerabilities for the KMT and the high political costs of potential cooperation with the TPP."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Focused on proposals for party restructuring, including suggestions for Cheng Li-wun to step back from running and appoint senior figures as vice chairs."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "FTNN",
+     "Z.Media"
+    ],
+    "summary": "Reported on specific reform proposals from party figures, responses from potential contenders, and external commentary regarding 2028 alignments."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "黃健豪",
+    "en": "Huang Chien-hao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳以信",
+    "en": "Chen Yi-shin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴士葆",
+    "en": "Lai Shyh-bao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "小笠原欣幸",
+    "en": "Koike Koichi",
+    "type": "person",
+    "origin": "other"
+   },
+   {
+    "zh": "林濁水",
+    "en": "Lin Cho-shui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李明璇",
+    "en": "Lee Ming-hsuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "朱蒲青",
+    "en": "Chu Pu-ching",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "顏嘉俊",
+    "en": "Yen Chia-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹惟中",
+    "en": "Chan Wei-chung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "游淑慧",
+    "en": "Yu Shu-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 21,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 17,
+    "green": 6,
+    "white": 1,
+    "neutral": 4,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "曝國民黨2028致命危機！沈富雄提「1解方」示警：不然就沒救了",
+    "url": "https://news.tvbs.com.tw/politics/4062744",
+    "time": "2026-12-09 10:18"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "秦慧珠獻藍營改革4建議 喊鄭麗文放棄戰2028：當好總教練 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/510573/",
+    "time": "2026-12-09 08:58"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "賴士葆籲鄭麗文公開承諾「不選2028」國民黨：重返執政是最高目標",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666397",
+    "time": "2026-12-08 12:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "國民黨2028藍白合付出代價恐更大！小笠原欣幸：可能要10立委選區不提人",
+    "url": "https://newtalk.tw/news/view/2026-12-08/1075860",
+    "time": "2026-12-08 10:50"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "呼籲鄭麗文放棄參選2028 秦慧珠建議納侯友宜等人任國民黨副主席",
+    "url": "https://cnews.com.tw/248261209a02/",
+    "time": "2026-12-09 00:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "被點名接國民黨副主席、2028扮何角色？侯友宜親揭現階段任務",
+    "url": "https://www.nownews.com/news/6899349",
+    "time": "2026-12-09 11:06"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "國民黨敗選掀逼宮聲浪！秦慧珠籲鄭麗文放棄2028 提4改革建議",
+    "url": "https://www.ftnn.com.tw/news/603496",
+    "time": "2026-12-08 17:17"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Koike Koichi 補上 (小笠原欣幸)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-09 11:45"
+ },
+ {
   "id": "20261209_0745",
   "date_str": "2026-12-09 07:45",
   "period": "早報",

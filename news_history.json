@@ -1,5 +1,276 @@
 [
   {
+    "id": "20261209_1145",
+    "date_str": "2026-12-09 11:45",
+    "period": "午報",
+    "topic": "國民黨 2028",
+    "article_count": 30,
+    "fulltext_count": 9,
+    "excerpt_count": 9,
+    "fetch_stats": {
+      "google": 34,
+      "bing": [
+        10,
+        12
+      ],
+      "bing_new": 12,
+      "relevant": 46,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 15,
+      "tried": 12,
+      "page": 9,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：國民黨 2028\n**【多方對照事實摘要】**：國民黨在2026九合一選舉中丟失台中市等6縣市，黨內掀起檢討與改革聲浪。針對2028大選布局，黨內出現要求黨主席鄭麗文放棄參選、擔任「總教練」或「造王者」的呼聲（如秦慧珠、賴士葆建議）；台中市長盧秀燕動向受矚，子弟兵黃健豪指其一定會承擔重任；民眾黨主席黃國昌則拋出藍白各推最強人選以民調定正副（見自由時報、聯合新聞網、FTNN新聞網報導）。\n**【議題主導陣營】**：⚔️ 朝野與在野內部攻防拉鋸｜九合一敗選後藍營內部爭奪2028話語權與世代路線對話\n**【當事人表態對照】**：\n- 🟦 鄭麗文：面對黨內要求下台與放棄參選2028之聲浪，黨中央強調重返執政為最高目標並正進行全面檢討（見自由時報、聯合新聞網報導）。\n- 🟦 蔣萬安：強調未來4年都會是台北市長，黨務改革與檢討遠比討論領導人候選人更重要（見香港新聞網報導）。\n- 🟦 盧秀燕：子弟兵黃健豪表態其一定會宣布承擔重任等待整合，盧本人則認同藍委徐巧芯所稱2028藍委恐不到20席之危機（見聯合新聞網、自由時報報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、中時新聞網、中國評論新聞、TVBS新聞、風傳媒、CTWANT|聚焦藍營內部對於敗選的檢討與2028布局，如賴士葆喊話鄭麗文不選2028當造王者，以及黃健豪透露盧秀燕將承擔重任（見聯合新聞網、中時新聞網報導）。|國民黨需內部大改革與整合，並審慎評估藍白合與2028人選機制以避免再次挫敗。|\n|泛綠傾向|Newtalk新聞、自由時報電子報|引述學者小笠原欣幸分析藍白合代價與林濁水斷言國民黨2028必敗，強調藍營內部矛盾與立委席次危機（見Newtalk新聞、自由時報報導）。|國民黨2028面臨結構性困境與民眾黨高度議價威脅，重返執政之路極為艱難。|\n|泛白／第三勢力|匯流新聞網|聚焦秦慧珠建議鄭麗文放棄2028並邀侯友宜等人任副主席，同步關注黨內權力空窗與改革建議（見匯流新聞網報導）。|鄭麗文應轉任總教練避免黨務空轉，且藍營必須妥善處理黨內天王定位與世代交替。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、FTNN 新聞網、香港新聞網、世界新聞網、震傳媒|客觀報導秦慧珠提4改革建議、蔣萬安回應未來4年當市長，以及黃國昌拋出民調定正副與林濁水評論（見FTNN新聞網、香港新聞網報導）。|選後國民黨面臨權力重組與路線辯論，各方政治人物動向及藍白合作模式充滿變數。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌拋出「藍白各推最強人選以民調定正副」一事，泛藍媒體聯合新聞網強調國民黨文傳會主委陳以信回應「以最大誠意尋求合作，但窗口請辭待命有不得已之處」（見聯合新聞網報導）；而綠營與其他媒體則聚焦於小笠原欣幸分析「藍白合付出代價恐更大，民眾黨可能要求10個立委選區不提人」（見Newtalk新聞報導），呈現藍營內部對合作條件的保留與外界對民眾黨高度議價能力的擔憂。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，例如秦慧珠呼籲鄭麗文放棄2028與蔣萬安表態未來4年擔任台北市長的標題與內文引述一致（見FTNN新聞網、香港新聞網報導）。\n- **🧭 風向總評**：本時段議題設定權由藍營內部的檢討聲浪與綠白陣營的第三方觀察交織主導。泛藍媒體聚焦於黨內天王（盧秀燕、蔣萬安、侯友宜）的動向與改革建議，綠白陣營則藉學者與黨政發言凸顯國民黨在2028面臨的結構性分裂與藍白合代價。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白陣營報導多聚焦於黨內大老動態與藍白合民調機制，卻淡化了日本學者小笠原欣幸指出蔣萬安拉抬民眾黨策略導致基層選區國民黨候選人落選的實質代價（見Newtalk新聞報導）。同時，對於林濁水點出國民黨歷屆得票變化所顯示的結構性致命傷缺乏深入反思（見NOWnews今日新聞報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中報導國民黨2028必敗論與藍白合讓出10個立委選區的衝擊，卻忽略了國民黨基層及新科議員如李明璇所強調的「不只是重返執政、而是進行深度建設性路線對話」的內部反省（見中時新聞網報導）。此外，也未充分平衡報導藍營基層對於地方議長選舉與8席立委補選等眼前最急迫政治任務的實際應對策略（見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月8日上午，Newtalk新聞首先發布日本學者小笠原欣幸對藍白合代價的分析；隨後自由時報與聯合新聞網於中午接力報導賴士葆呼籲鄭麗文不選2028及國民黨中央回應；下午至晚間，FTNN新聞網、聯合新聞網與匯流新聞網等陸續跟進秦慧珠提出4項改革建議及盧秀燕子弟兵表態等相關議題。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自九合一選舉落幕後國民黨內的檢討聲浪，具體引爆點包含台北市議員秦慧珠的臉書公開貼文、立委賴士葆與黃健豪在政論節目及專訪中的發言，以及民眾黨主席黃國昌的公開喊話。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營在討論2028總統提名與藍白合機制時，皆忽略了國民黨現行黨章對於黨主席任期與補選機制的嚴格時限規定，且黨內各山頭對於「造王者」與「親自參選」的權力分配尚未經過正式黨內民主程序確認，目前多屬個別民代與名嘴的政治喊話。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自具名政治人物（如陳以信、賴士葆、秦慧珠、黃健豪、黃國昌等）及學者公開發言。\n  - **跨陣營共識（22/25分）**：選舉結果席次縮減與黨內出現逼宮及檢討聲浪為各陣營媒體共同確認之事實。\n  - **具體數據與文本（22/25分）**：報導附有具體席次變化數據及政黨發言人原話，但2028候選人意向多屬揣測。\n  - **單一來源風險控管（21/25分）**：部分學者分析與子弟兵放話帶有政黨推論色彩，已由多家媒體交叉報導平衡。\n  - **查證結論**：國民黨敗選後檢討鄭麗文動向與2028布局為「已確認事實」，至於盧秀燕是否參選及藍白合具體民調機制則屬於「政黨推論與待查證之政治喊話」。",
+    "sources": [
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "國民黨2028藍白合付出代價恐更大！小笠原欣幸：可能要10立委選區不提人 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-08/1075860",
+        "time_str": "2026-12-08 10:50",
+        "timestamp": 1796698200.0
+      },
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "賴士葆籲鄭麗文公開承諾「不選2028」國民黨：重返執政是最高目標 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5666397",
+        "time_str": "2026-12-08 12:57",
+        "timestamp": 1796705820.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "黃國昌拋藍白2028人選民調定正副 國民黨：最大誠意 但窗口請辭待命 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9927064",
+        "time_str": "2026-12-08 13:08",
+        "timestamp": 1796706480.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "鐵口直斷2028「國民黨必敗」！林濁水點出致命傷：這道高牆難跨越 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6899110",
+        "time_str": "2026-12-08 14:18",
+        "timestamp": 1796710680.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "國民黨敗選掀逼宮聲浪！秦慧珠籲鄭麗文放棄2028 提4改革建議 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/603496",
+        "time_str": "2026-12-08 17:17",
+        "timestamp": 1796721420.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "卸任後接國民黨副主席、布局2028？侯友宜：把市政拚到最後一刻 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9928988",
+        "time_str": "2026-12-08 20:45",
+        "timestamp": 1796733900.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／子弟兵說她2028一定會宣布承擔重任 盧秀燕這樣回應 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9929091",
+        "time_str": "2026-12-08 21:15",
+        "timestamp": 1796735700.0
+      },
+      {
+        "source": "匯流新聞網",
+        "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+        "title": "呼籲鄭麗文放棄參選2028 秦慧珠建議納侯友宜等人任國民黨副主席 - 匯流新聞網",
+        "link": "https://cnews.com.tw/248261209a02/",
+        "time_str": "2026-12-09 00:01",
+        "timestamp": 1796745660.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "影》國民黨不能只想2028重返執政！ 李明璇喊話黨中央一事 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261209001132-260407",
+        "time_str": "2026-12-09 00:01",
+        "timestamp": 1796745660.0
+      },
+      {
+        "source": "香港新聞網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "國民黨選後討論2028布局 蔣萬安稱未來4年是台北市長 - 香港新聞網",
+        "link": "https://www.hkcna.hk/hk/content/s6b18ab62e4b0a7a0379f300f.html",
+        "time_str": "2026-12-09 03:45",
+        "timestamp": 1796759100.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "觀點投書：國民黨該怎麼走出2026面對2028 | 顏嘉俊 | 評論 - 風傳媒",
+        "link": "https://www.storm.mg/article/11188414",
+        "time_str": "2026-12-09 05:20",
+        "timestamp": 1796764800.0
+      },
+      {
+        "source": "世界新聞網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "代表國民黨參選2028？盧秀燕「一定承擔重任」 - 世界新聞網",
+        "link": "https://www.worldjournal.com/wj/story/121475/9928611",
+        "time_str": "2026-12-09 08:06",
+        "timestamp": 1796774795.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "秦慧珠獻藍營改革4建議　喊鄭麗文放棄戰2028：當好總教練 | 政治 | CTWANT - CTWANT",
+        "link": "https://www.ctwant.com/article/510573/",
+        "time_str": "2026-12-09 08:58",
+        "timestamp": 1796777892.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "看蔣萬安政治運勢！詹惟中斷言「絕不會選2028」 曝挑戰總統最佳時機| 九合一選後焦點| 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16MlZ6bkxHcUNPc3E5WlJpWmdkbXJuNHRnQXQtdXBidTBiQXBZRW1kRTNzRV9KXzhuRk81Mzhndkt0MGVJZVh3eFItZ3FneU5mNkVV?oc=5",
+        "time_str": "2026-12-09 09:27",
+        "timestamp": 1796779621.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "徐巧芯憂2028藍委恐不到20席賴士葆說話了- 政治 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85NkprOVNncEtkX3o1SHlzU2lhQmFxc005ZE1NV0hVV1Z6YkhtM3ZXOEUtTE1vdzU1eFNmQnRJRlYzMFNVTVZ5bDVlVXBWR2NQUE9hbm0za0lYT2pvcTd3X0xwS0NDUklZdkZuZkR3?oc=5",
+        "time_str": "2026-12-09 09:47",
+        "timestamp": 1796780879.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "黃國昌：參選2028總統機率「趨近於零」 民眾黨會推出自家人選 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aQ016bzhiNDFQZllCMnhJVUZfMlNZeWtFSTNLM0RvbG5YWUVQU3V4blpjdl9HdVhhS01ESm1DWDMtTkdMNFNvZzE5YWU5dmRWT1BtSFUtTzliRnM?oc=5",
+        "time_str": "2026-12-09 09:54",
+        "timestamp": 1796781257.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "曝國民黨2028致命危機！沈富雄提「1解方」示警：不然就沒救了 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4062744",
+        "time_str": "2026-12-09 10:18",
+        "timestamp": 1796782680.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "卸任後接國民黨副主席、布局2028？侯友宜：市政拚到最後一刻| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BNTFIWkZ1TmVBTXd0SXpuUDZDRmlQREFPanZtUWdVLUZFN2V6ekw3V0VYUy1sWV96ZTNza2c2dEQ0bjdkSTdaQWV3RUI3T0Qxc1lqeXJR?oc=5",
+        "time_str": "2026-12-09 10:45",
+        "timestamp": 1796784304.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "藍白沒有誰欠誰 游淑慧拋2028包裹協商：正副總統與內閣全談 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvNkVxX1RLV0JYWGx6WDI3UlVuT0lYdFN1V1daeGNVT1g3a21iU1JHeDFrU1F5anUxaVA1dHJ4aEMyOE9VRmx6OUpxRU5pbHR0c2c0?oc=5",
+        "time_str": "2026-12-09 10:54",
+        "timestamp": 1796784840.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "朱蒲青觀點》藍營上下急著補破網 鄭麗文如何布局2028？ - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4cjJROUZRNzdNZWRTdGtLU2RkRHQ4LURrLW1GMW5ib0laOUU5ZHpnYUx5NS1mLUJMS1U1ekdfSnNvblZmMUNlU0hhckdwSmNzeVJIcS0zYzdLVlE?oc=5",
+        "time_str": "2026-12-09 10:57",
+        "timestamp": 1796785058.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "羅智強：2028藍白合作先有兩大原則 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSWh4UXVvSFNmZHZQU01JdC0wekRxWk13TUJrMGoxdjE1R09yUFQzRkd1VFFsT0VYVHh0Z3NHTXpQUno3WTMtVEJQd3NmWmRyX1hnR1hjenp1ZGI4MDZ1TUpSb2M5VTQ?oc=5",
+        "time_str": "2026-12-09 10:59",
+        "timestamp": 1796785188.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "被點名接國民黨副主席、2028扮何角色？侯友宜親揭現階段任務 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6899349",
+        "time_str": "2026-12-09 11:06",
+        "timestamp": 1796785566.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／子弟兵說她2028一定會宣布承擔重任盧秀燕這樣回應| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TV2dsUkdvamhyU1M2UGdrYjBFdWp5YndjWU1rX3oxbjd6VWNJRHRBX2x4N0NlRms4OUd5X0pibWlENXk1cklMcFE3TE4yaHpsNzZQeFgtZnk?oc=5",
+        "time_str": "2026-12-09 11:14",
+        "timestamp": 1796786040.0
+      },
+      {
+        "source": "台灣中評網",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+        "title": "黃健豪：盧秀燕選2028 藍白合儘早協商 - 台灣中評網",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yelMwMTVidlh0QUZzNUhSYTRNN0cxWkxCRVc5UzRqOVdOWXhORFlob3cybjVfcXkzbEZhb3RNTlExZ0ctMDI0WkdrdDZNdjlFaTZCaFIzbFczWWhtWlFtSXF1SnV1ZUpmdHlCY2JyUGJfMFhlT0c3SExXMFEzQQ?oc=5",
+        "time_str": "2026-12-09 11:19",
+        "timestamp": 1796786399.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "國民黨人事大洗牌？秦慧珠點名「藍營天王」任副主席侯友宜回應了| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ucFdHTWQ2d1NrcHpfZXFQZktaSVNNNDdJWVFsbzlBRVFLekk2V0NTU3FiZnJLcDFhZ04wTE5MLWFzU3hBSU1HYTZIdm1UZV80cEZWUFNhRm1Pa3c?oc=5",
+        "time_str": "2026-12-09 11:22",
+        "timestamp": 1796786562.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／未鬆口2028選不選盧秀燕認同藍營確實面臨嚴峻危機| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03bGoxdUVZRWpQaDdqOWJIQTN5aGthelUtcGhtRVBaVTZpZnZZUnpNd0std3pIdHd6WDU1Q2Z6aDNCb1h6b3BoUmt4ODRXY0RoQmc4anhvTTc?oc=5",
+        "time_str": "2026-12-09 11:24",
+        "timestamp": 1796786640.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "盧秀燕何時表態戰2028？羅廷瑋曝這時間點 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHM4cl9JT0trRzZGVUplczFnNnZvZ2VaVEZGQXlmV1FMRXVfdDhJZ29KZmdLbXphRjVxM1MtZFRwNXAzMlV1UnhGSVV0Q1NKRWRRUERLdUx1cFVuc2NvMUlwMWZPUTMtZlNtdDdIQjhjVnpqYUZMc0swVEdyV1ZHUFI2VWd2UEJ2?oc=5",
+        "time_str": "2026-12-09 11:29",
+        "timestamp": 1796786947.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "2028藍委恐剩不到20席？ 盧秀燕：認同徐巧芯說法 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tWWpRU0Z0TTNoNG4yU1ZuNkhUN1RZVjZjeGc1TnRsOHcxRkt4UW42d2NrMWc4b0Z0SGhPclpUTjNsRTBhWEx0ZXM1VXNCUXVoZVBQeHpOWTZKSVgtckxBaHdrb1RrcnRHQkHSAW9BVV95cUxPckxQeEx0M3VMa1BLaTZzdk91bDAxWFhsMkp2NDZRcjJjNzJHRHBKQkFyWDZtcVphTUJWMXZJS0QydnduU0ZqS3FFVWxjdnVMdkJVU2RMNjJOWHhzLTR2OVFzeGVaSl9RRUNXbmUtYUk?oc=5",
+        "time_str": "2026-12-09 11:31",
+        "timestamp": 1796787086.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "盧秀燕認同2028選舉藍委可能不到20席 被問白營民調比拚反應曝 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGcGI3ZlJYSnY4a2w1cTZ1WWtvM0piUG84MlZ0VnNPRmlrSWdKY0lDMjhRZjAxR29xUFZGWHVnRzZ3THVtb0JRV1ZLYUlCcFlEZk1vRlExbVhiTkJjTTFVUU5vR2JVY2FtVXBjX1pn?oc=5",
+        "time_str": "2026-12-09 11:32",
+        "timestamp": 1796787130.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "急催藍「大人們」對2028表態牛煦庭：等人鋪紅地毯的時代過去了| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82ZDRUSEJ3OU1HYk5xcHYybGxvMXNtZkdyX0ExV1I2Umt2OElFMXVrMkhsbmVyZE04T1FXNExZTTNLUThVd1RoUnBYczR0Wm5GUkFiZFFKOHhaelE?oc=5",
+        "time_str": "2026-12-09 11:32",
+        "timestamp": 1796787158.0
+      }
+    ]
+  },
+  {
     "id": "20261209_0745",
     "date_str": "2026-12-09 07:45",
     "period": "早報",
@@ -7172,225 +7443,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NSVpUb3NmaUdoZ2Z2TlBiSnQ0ODRyVVVnSUxvVHl5NFBoRjllUXpOQXpaWWozRFZTd1puSl9jN1lmRWdXcDFHQzVMSkl3dzFfWEg5bnVPRjF3NjBMWDdHS3FB0gFnQVVfeXFMT1hqMURaRjRBNTFuQmRUQkpmSkg3MEdsUFEwRFRVNUl5MEJzcDg4R1FrdEtvM0hGY1dtZ3haSkFQYVp4akI0ZXRqUEdOWFdLaUJlMVdheW1hSVlqYTR3NVI0MHpXdnc0TQ?oc=5",
         "time_str": "2026-11-29 18:31",
         "timestamp": 1795948260.0
-      }
-    ]
-  },
-  {
-    "id": "20261129_1146",
-    "date_str": "2026-11-29 11:46",
-    "period": "午報",
-    "topic": "鄭麗文 辭職",
-    "article_count": 26,
-    "fulltext_count": 4,
-    "report": "### 🎯 本時段焦點政治議題：鄭麗文 辭職\n**【多方對照事實摘要】**：\n2026九合一選舉結果出爐，國民黨失守台中市、嘉義市、宜蘭縣、彰化縣、新竹縣等至少5縣市。國民黨主席鄭麗文於11月28日晚間9點30分召開記者會，兩度鞠躬感謝選民，但未辭黨主席，反而將部分敗選歸咎於司法粗暴介入宜蘭、新竹、彰化選情，並強調將進行全台檢討，立刻準備2028大選。國民黨新竹縣黨部主委楊文科、彰化縣黨部主委蕭景田、副主席兼秘書長李乾龍及副秘書長兼組發會主委李哲華已請辭負責，但鄭麗文尚未同意。媒體人黃揚明及部分藍營支持者則呼籲鄭麗文應辭職下台。\n\n**【議題主導陣營】**：\n⚔️ 藍營內部問責與外部檢討｜黨主席去留與敗選責任歸屬成焦點\n\n**【當事人表態對照】**：\n- 🟦 鄭麗文 (國民黨主席)：未辭黨主席，歸咎司法粗暴介入宜蘭、新竹、彰化選情，強調立刻準備2028大選。\n- ⬜ 黃揚明 (媒體人)：認為國民黨「一屍五命」，鄭麗文已無領導本錢，應主動請辭黨主席。\n- 🟦 楊文科、蕭景田、李乾龍、李哲華 (國民黨黨職人員)：已向鄭麗文請辭，表達為此次選戰結果負起政治責任。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 中時新聞網、TVBS新聞網、經濟日報、梅花新聞網 | 鄭麗文批「司法粗暴介入」宜蘭、彰化、新竹選情，黨內高層如楊文科、李乾龍、李哲華已請辭負責，但鄭麗文尚未同意。部分報導引述媒體人呼籲辭職，但也有報導提及「鄭麗文幾遭邊緣化反免辭主席」。 | 國民黨敗選有外部因素（司法介入），黨內有人負責，黨主席去留有複雜考量，或將焦點轉向未來。 |\n| 泛綠傾向 | 三立新聞、自由時報 | 國民黨「狂掉6縣市」，藍粉「灌爆鄭麗文臉書喊下台」，批評鄭麗文未辭職，並提及「藍白不合被按地上打」。 | 國民黨敗選嚴重，黨主席應負起責任下台，凸顯藍營內部混亂與領導力不足。 |\n| 公媒／通訊社與商業綜合 | SCOOP、news.nextapple、FTNN新聞網、Facebook、聯合影音、上報Up Media、LIFE生活網、NOWnews今日新聞、天下雜誌、ETtoday新聞雲 | 國民黨失守至少5縣市，鄭麗文未辭職，歸咎「司法介入影響選情」，媒體人黃揚明認為「國民黨一屍五命」應請辭。報導也提及黨內其他人士請辭。 | 客觀呈現選舉結果與鄭麗文的表態，以及外界對其去留的討論與壓力。 |\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n    *   **事實：國民黨在九合一選舉中失守多個縣市，鄭麗文未辭黨主席。**\n *   **泛藍傾向 (中時新聞網 2026-11-28 14:10)**：標題「鄭麗文批司法粗暴介入 楊文科辭竹縣黨部主委」，內文強調鄭麗文歸咎司法介入宜蘭、彰化、新竹，並感謝侯友宜，對台中敗選隻字未提，將焦點放在外部因素及黨內其他人的負責。\n *   **泛綠傾向 (三立新聞 2026-11-29 04:14)**：標題「國民黨狂掉6縣市！藍粉灌爆鄭麗文臉書喊下台：藍白不合被按地上打」，內文強調國民黨大敗，藍營支持者要求鄭麗文下台，並提及「藍白不合」的內部問題，將焦點放在內部責任與支持者不滿。\n    *   **事實：鄭麗文在選後記者會上表示「司法介入最粗暴、規模最大的一次，影響最大的就是宜蘭、新竹跟彰化」。**\n *   **泛藍傾向 (中時新聞網 2026-11-28 14:10)**：標題直接引用「鄭麗文批司法粗暴介入」，內文詳細引述其說法，並將此作為其選後談話的重點。\n *   **公媒／通訊社與商業綜合 (NOWnews今日新聞 2026-11-28 22:17)**：標題「快訊／國民黨失守5縣市！鄭麗文沒請辭 還稱司法介入影響選情」，將「司法介入」作為她「沒請辭」後的補充說明，語氣相對客觀，但暗示其說法是「還稱」。\n\n- **📰 標題 vs. 內文落差抓包**：\n    本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n- **🧭 風向總評**：\n    目前議題設定權主要由商業綜合媒體與部分泛綠媒體掌握，聚焦於國民黨敗選後的黨主席去留與責任歸屬。泛藍媒體則試圖將部分責任歸咎於外部因素（司法介入），並強調黨內其他人士已請辭負責。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n\n- **只看泛藍／泛白媒體的受眾盲點**：\n    泛藍媒體在報導鄭麗文未辭職時，較少直接呈現藍營支持者灌爆臉書要求其下台的強烈民意反彈 (見三立新聞、中時新聞網22:09)。部分泛藍報導雖提及媒體人黃揚明呼籲辭職，但未深入探討黨內外對鄭麗文領導力的質疑聲浪 (見news.nextapple、ETtoday新聞雲)。\n- **只看泛綠媒體的受眾盲點**：\n    泛綠媒體在強調鄭麗文未辭職並遭藍粉要求下台時，較少提及國民黨副主席兼秘書長李乾龍、副秘書長兼組發會主委李哲華已向鄭麗文請辭負責的黨內人事異動 (見經濟日報)。同時，鄭麗文在記者會上兩度鞠躬感謝選民，並強調未來還有艱困任務要完成的完整表態，也未被泛綠媒體充分呈現 (見SCOOP)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n\n- **🕒 傳播時間軸還原**：\n    最早的報導為中時新聞網於2026-11-28 14:10發布，提及鄭麗文批司法介入及楊文科辭職，可能基於早前消息或預期。SCOOP於2026-11-28 14:30預告鄭麗文將於晚間9點30分召開記者會。鄭麗文的正式記者會約在2026-11-28 21:30舉行，隨後NOWnews今日新聞於22:17發布快訊確認鄭麗文未辭職並歸咎司法介入。中時新聞網於22:09報導藍營支持者灌爆鄭麗文臉書，隔日ETtoday新聞雲、三立新聞、自由時報等媒體持續報導輿論壓力。\n\n- **🔗 真正消息源頭判定**：\n    這波新聞的原始起點主要有三：2026九合一選舉結果出爐；國民黨主席鄭麗文於2026年11月28日晚間9點30分召開的選後記者會，她在會中正式表態未辭職、歸咎司法介入，並宣布黨內部分人士請辭 (見SCOOP、NOWnews)；以及媒體人黃揚明等人的公開評論，引發「一屍五命」及呼籲辭職的討論 (見news.nextapple、TVBS)。\n\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n    各陣營報導在討論鄭麗文未辭職的責任歸屬時，較少提及國民黨黨章中對於黨主席因選舉失利而請辭的具體規定或慣例，導致外界難以判斷其決策的法理依據或政治壓力程度。鄭麗文所指控的「司法介入」具體內容與證據，以及這些司法案件對選情影響的程度，各家報導多僅引述其說法，未提供進一步的查證或細節說明。\n\n- **🛡️ 消息可靠度評分**：85分\n    - **具名來源（25/25分）**：核心說法來自國民黨主席鄭麗文本人在公開記者會上的表態，以及媒體人黃揚明的具名評論，國民黨黨部主委及副主席的請辭也有具名報導 (見SCOOP、經濟日報)。\n    - **跨陣營共識（20/25分）**：國民黨失守多縣市的選舉結果、鄭麗文未辭職、以及她歸咎司法介入的說法，均獲得泛藍、泛綠及商業綜合媒體的廣泛報導與共識。然而，對於「一屍五命」的嚴重性及辭職的必要性，各陣營的強調程度有所不同。\n    - **具體數據與文本（20/25分）**：報導中提及國民黨失守的縣市數量（至少5縣市），鄭麗文記者會的時間點，以及「一屍五命」等具體引述。但對於「司法介入」的具體案件細節或影響數據則較為缺乏。\n    - **單一來源風險控管（20/25分）**：主要事件（選舉結果、鄭麗文表態）有多家媒體報導，風險較低。但對於「司法介入」的指控，目前主要來自鄭麗文單一說法，缺乏第三方佐證或細節。\n    - **查證結論**：國民黨在2026九合一選舉中失利，鄭麗文未辭黨主席，並將部分敗選歸咎於司法介入，以及黨內部分高層請辭，這些均屬已確認事實。媒體人黃揚明及部分藍營支持者呼籲鄭麗文辭職，則屬於政黨推論或輿論反應。鄭麗文指控的「司法介入」具體細節仍待查證。",
-    "sources": [
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "鄭麗文批司法粗暴介入 楊文科辭竹縣黨部主委 - 中時新聞網",
-        "link": "https://www.chinatimes.com/newspapers/20261129000373-260118",
-        "time_str": "2026-11-28 14:10",
-        "timestamp": 1795846200.0
-      },
-      {
-        "source": "SCOOP",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "至少丟5縣市不提辭職 鄭麗文談2028必須立刻工作準備 - SCOOP",
-        "link": "https://www.scooptw.com/cnews/561235/%e8%87%b3%e5%b0%91%e4%b8%9f5%e7%b8%a3%e5%b8%82%e4%b8%8d%e6%8f%90%e8%be%ad%e8%81%b7%e3%80%80%e9%84%ad%e9%ba%97%e6%96%87%e8%ab%872028%e5%bf%85%e9%a0%88%e7%ab%8b%e5%88%bb%e5%b7%a5%e4%bd%9c%e6%ba%96/",
-        "time_str": "2026-11-28 14:30",
-        "timestamp": 1795847400.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨「一屍五命」！媒體人：鄭麗文應請辭 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261129/03BA42A32C4D13D7912500FFFC02404D",
-        "time_str": "2026-11-28 17:10",
-        "timestamp": 1795857000.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "國民黨「一屍五命」最大戰犯？ 他：鄭麗文應請辭黨主席 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4057979",
-        "time_str": "2026-11-28 18:19",
-        "timestamp": 1795861140.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨丟失6席鄭麗文未辭黨魁 抗議司法粗暴干預害3縣市敗選 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/600748",
-        "time_str": "2026-11-28 18:35",
-        "timestamp": 1795862100.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "外媒：大選曝藍綠「青壯派接班差距」、鄭麗文幾遭邊緣化反免辭主席 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/world/4058024",
-        "time_str": "2026-11-28 20:47",
-        "timestamp": 1795870020.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "李乾龍、李哲華為藍軍敗選請辭負責 鄭麗文尚未同意 - 經濟日報",
-        "link": "https://money.udn.com/money/story/12622/9908831",
-        "time_str": "2026-11-28 20:54",
-        "timestamp": 1795870440.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【快訊／國民黨4都丟1都！公投過關 鄭麗文晚間9時30分發表談話】 （#大表哥） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPYlNqbmhZMl9NYndxQUJxbzlIbll4MnVnTHBRSEl1dVRuemhFRlVTd19DdXR6MW53SHNHOTdXTVhWakR4ODJhY1ZEYXlNQy1oM3lTV3FzRHFhZjhsMUpJd2tSTkZxNFhMTkxORmlvRm5TUEtmSWpSbUNnVjNBOEJBSEF2SHdJV1FseWdMNmt3SndrN1BJVF8xSVdVM2xMMWpyS1ZQNmVyTHFMeXQ0VGlwdTFhU1k0ZFd0RmxhV09lckhLQkxiWXBnU2tqM0NYXzBoUUZHeU9SNHByb0pBaTNQbjF4T0o2eU96cU1iRzBuY3pabzNvbFJZZ0tEdzFQTlVOTkIwTnNpLVBBNEZrbkdYSjJuX1V5aWxYWHczd3ptNkE2ZTNCeF9JX0kzeG54OWRSZGF1ejMyVGxqbXRfYlYzbW9DckduZmZKWFVUTFJpZkJWTHNUTWdTNmJmR2dBLU94V1pBMktmTzlXY1padkk4VGhtWFpYZTFpZVdIT1hZQlYzMWJiM1E0aVVNLTE2dGFnb3c5RDZ3bnRkZ0hxSzYzck1Sc2JUQnF4TVE?oc=5",
-        "time_str": "2026-11-28 21:07",
-        "timestamp": 1795871254.0
-      },
-      {
-        "source": "聯合影音",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "彰化縣長選舉結果揭曉魏平政恭喜陳素月：你答應的要做到| 時事 - 聯合影音",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yd0xsMGlQakpld21vcmxkUnNHLWdvWnlUQVpSX1o1cTQ2Rld2aXJTRFR0OHJlMXhad21IYjFjd0QtOW5ueWxZaFdR?oc=5",
-        "time_str": "2026-11-28 21:23",
-        "timestamp": 1795872180.0
-      },
-      {
-        "source": "上報Up Media",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "這場地方選舉究竟在懲罰誰？ - 上報Up Media",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HbDE2UVA0MXhwajZLMzIzWFp3cjJHQldzUDdROXl2OXZCTEgtWTJNakp3Rk9pM1VkUFlBVWJZSTMyUF81M2YydFJCQjFvLTBXSVRSb1dHWWVPWU5RWVRGT3FQX2NyZFAzX3JNb3J2aDNqcngzYmZDVTJuWnVQTlE?oc=5",
-        "time_str": "2026-11-28 21:45",
-        "timestamp": 1795873500.0
-      },
-      {
-        "source": "LIFE 生活網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "鄭麗文怒控司法介入宜蘭、新竹、彰化！將全台徹底檢討 立刻準備2028 - LIFE 生活網",
-        "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPOVVqVWFFS3VxVXBlNUtZWHRILUM4a2lBYjl2a0RrVW0tbWFiSE5SQWVyUWlCbXRUWVBPZHFTLUVxeVQzQy12TVluYWI5Znl0X3dKTWdQREY5VVdrUUVTOHZuTTRwcUJHbFRaMUk5RFZIRi1PSEF5MHBlck1VTzBzM09QWmJvcWgwNlBrY1h0dm1HSldNX21XeDU5VFZTWGVaSDEwZ2hRTjItOWloY2RlT3dsejIzNXkyNmNrWkFNV0hsdkx3dWRNdzB5czhLSWI0NmdabmhlSHhROEZHVkFCbzRpMGVQY3hldkVVcEpKRXNRclBLeFlGSnllS0dSSGRaOWtEdklpSmRDNmVlMzRkbGpwTXlzUlZPVHNzX1hHWXJfaGZUZEMtdHd0THdUc1pTOWtxZDJwTUdtZDlpTmh6LVJ5clk3Tm53UVFSNTFjZElpU2VicGdidDAyQm9xZ1FKSnZ6UFZndDBaXzZKUEZXTHppYk14OVIyMlFjX3RwOFRaLVI5?oc=5",
-        "time_str": "2026-11-28 22:07",
-        "timestamp": 1795874831.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "守住雙北卻丟5縣市藍營支持者灌爆鄭麗文臉書：下台負責- 生活 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14cjl3Nmp6dXZSanB2Nm41aUJFQWs2ZlNxc1RoNTdvU1k5ei1hZmtxV01VTVpUWlk0VjlMVUdrY1NaTzlIcnZCQjdFVWVtV3lWS29EbXBVZGYwcC1IajBnOVpvcEl1dXk4ajJZSThB?oc=5",
-        "time_str": "2026-11-28 22:09",
-        "timestamp": 1795874962.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "快訊／國民黨失守5縣市！鄭麗文沒請辭 還稱司法介入影響選情 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6896517",
-        "time_str": "2026-11-28 22:17",
-        "timestamp": 1795875420.0
-      },
-      {
-        "source": "天下雜誌",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "先有2026，才有2028？國民黨九合一選後解析 盧秀燕、侯友宜、韓國瑜誰選總統？ - 天下雜誌",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WbzJLd2sxODJtMFNtSDlUYkJPOVhsNXdhYV85dFdEOVROOTZ5MDlKNE5DMU90V3QySC1qcWV4dXpoS2ptS1ozZFJONVFZUQ?oc=5",
-        "time_str": "2026-11-28 22:52",
-        "timestamp": 1795877520.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "國民黨「一屍五命」這次大輸　黃揚明：鄭麗文辭掉黨主席 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rNk0zcmZWNzlRRUFuM2ZWSXJTM3VGQW9ZYXk0d29CN2pjaXVUU0xwb19NS3hZSG50bnVSd1d5WVc5c3VCNVc4UzNDSThETklWS2FPWjYtWmVzUVpYbXfSAUtBVV95cUxOLVc5VC1pQl9rQUU3SllrZTIyVlBjclY3Z3g2OHZEYUUxaHR4cnQxZExUeERCYUZZN05rODFkdXhUaUstRUNac1hIUE0?oc=5",
-        "time_str": "2026-11-29 01:06",
-        "timestamp": 1795885560.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "國民黨痛失5縣市　鄭麗文臉書遭網洗版：你請辭吧 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0MGhJVTVQZ1BPT2R5TmxMb2E1ZjNBVERvb2lPNDc4MW9XLVpGTHJvbUZxRWprbnpneTdvWkhCamRQblVjMDBrTkN1Z3YxZDlxS0hPc1hwaGxCYnpKQXfSAUtBVV95cUxOU256a2xCektQZWU5LTlBOWhkdll0VFBWZFlSNnl6VjhlbmtObHUwNVFYUXZuWHYzWk85M0tKcHVGSFY1TjRPaFMtdEU?oc=5",
-        "time_str": "2026-11-29 02:03",
-        "timestamp": 1795888980.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "國民黨狂掉6縣市！藍粉灌爆鄭麗文臉書喊下台：藍白不合被按地上打 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqTVhKbVk0bng4eXFPRDFEUU9kMXp4N0VQUUEzTVV0YXJjYzdDRjBIU0tFNTd3MWpLemRoYUFRVUxQVGUwbGo2T9IBTEFVX3lxTFBUWEhnSU5SS1RaWmVXTmVFNlA1MmNtTVJNVllEY05DTXlaNl93NVJMdjkzYUdmU2toWjNpVURGNk00M3FHbEd1VF9VYTA?oc=5",
-        "time_str": "2026-11-29 04:14",
-        "timestamp": 1795896840.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "國民黨「一屍五命」最大戰犯？ 他：鄭麗文應請辭黨主席 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84bFZVdnhKNlZLd0pSU05QTzM0bEZmcGYyWG5rc1ZCTWVOZ1NBUGhOT1BDYTZJdDRtSHdXZWV2bEtiZlhLQTZxdkp1RnYzSldoeDZ3?oc=5",
-        "time_str": "2026-11-29 08:20",
-        "timestamp": 1795911600.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "為救黃仁勳矽谷有多拚？科技大老「輪番致電」施壓復職 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QNnlXWU5qNlptTjNWeXRKU0t5MzlubWprcU5KVXR3LUQtMm4wenphYlVMTEMyUkhXMmhFUmhVQ2ZIT2UzWWhWUUM0VldseTg?oc=5",
-        "time_str": "2026-11-29 09:38",
-        "timestamp": 1795916280.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【分析／藍丟6縣市鄭麗文沒辭！逼宮2要素沒成 盧秀燕戰2028先受傷】 （#嘴邊肉） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOYXl1Z3lhWk53OWhWRl9PU25MMDkzNVdCLUxHV2E4SkV0aHRzaWNNZS1VWW91elRkYlVBSHlFVjZpMlZ4QVhMRVZ1d2x5YzRmYU1vOUVNRV82enp3eFQweHl1cFk3ZEtpWEh1SnZmdzItRlItX09mejF6bVJYYXQ3emhyWm9FRDdzWG9NM1BrSGhvOVhoWC1YdEdGNzl0dG52YVM4dm5XUW1ZMmFPQjZ2MTFWV2x4U1o0N0pmZXQ3UTF6R3pTd1JXdTdRTlk4UHd1NmJ6NzRsSWRhallOaUE3X1NrRjlEQUJpUWdhdlR6eGtsQmZQUFlVTDAyQXdqSTNLeERBLXZ0TThraUdaTkxlOU1vYTlIbHM0LVk1UUpnclJSTzZieS0yN3lucndpOU1QcDFTR3NqQWp6SXBDX1lwaC1DdU9Cbkw5RFl1OTNzSmkxaXQ1V2t4X1c0UnhWRGdyUG1iTnFHZ1FIdzBONm5maThlaEwtem01TlBTREw1UGJVb2hjUHR4VFNhSWJLWnJjRnV1bzJCSThQTjQ5WjV0SmtjazJXVmJaLWJCZS1vSTZQMXJubFVR?oc=5",
-        "time_str": "2026-11-29 10:12",
-        "timestamp": 1795918322.0
-      },
-      {
-        "source": "FTNN新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨縣市長「一屍五命」算大輸 黃揚明：鄭麗文不如辭黨主席 - FTNN新聞",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGZHF0V21DazZzSUk3SjJtbDBBcFRnSWdLVk0zNEZLZV9ka1JiZWplY0pBTTVEM1l1U1pzS0JIQkdfMUdOdTJ6N1FGQQ?oc=5",
-        "time_str": "2026-11-29 10:24",
-        "timestamp": 1795919040.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "喊話鄭麗文辭黨主席！ 陳揮文：國民黨辭職速度不如民進黨 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BalFRXzVvMnRGeGFfNGpXOC0ya2hsWHBtRFhvVnJPbnJxZlNabDZQU21GRFRkN1ZWdjk3cnNWSDZwSHpQZzVBcVBnNGdteXlGVWRzU1BHMER1WkltQ3NWbmI2dWljM3I2RGfSAW9BVV95cUxQVHJMVTc3TGx6ZFMzZWF2Yl9oZ0RWRG1WZFFRUHVncVUxZ2RId3hjS2RGc1VoSUpJc0Q5T0JQYktfdW1oNWJSbWhwSUotUHVEZUZDMGlBWGRGY01rTmxhQkRvc3owS0w3UU5LYUFvOXc?oc=5",
-        "time_str": "2026-11-29 10:27",
-        "timestamp": 1795919246.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "屏東縣33鄉鎮市長當選名單 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBod1lXUm5DRjctUGc2UHNMWl9yZjhocnlueDRybXlDbWU5TFhveUZrRXJfRU9yTWhtTW5HZkMyb2NMc3NPUUZpRk83Zkhmc251Zmx0V3lhc2dZYm1oZmNkWHE0OTcyTTI4bVcwdzMzb9IBb0FVX3lxTFBod1lXUm5DRjctUGc2UHNMWl9yZjhocnlueDRybXlDbWU5TFhveUZrRXJfRU9yTWhtTW5HZkMyb2NMc3NPUUZpRk83Zkhmc251Zmx0V3lhc2dZYm1oZmNkWHE0OTcyTTI4bVcwdzMzbw?oc=5",
-        "time_str": "2026-11-29 10:29",
-        "timestamp": 1795919386.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "外媒：大選曝藍綠「青壯派接班差距」、鄭麗文幾遭邊緣化反免辭主席 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BdFYwcDF3eFZOQVJCZXl0d3VjZnVNcUYwdGtOc1A1NGhNcnRlOFhROWJGNUtoWTNzZnhhMVU0N0cya0tZN0pBeTdSVnJfRU0?oc=5",
-        "time_str": "2026-11-29 10:47",
-        "timestamp": 1795920420.0
-      },
-      {
-        "source": "梅花新聞網",
-        "bias_tag": "泛藍傾向",
-        "title": "記者編輯部| 【梅花專論】地方選舉大敗後國民黨黨內菁英的互動 - 梅花新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LTHp1ZDNwb2FyUWNqWG0tVkxoaTBDRkxYcnFLVF9DUW5mZXU3anNsV0FpY3U5NkhnQzJBN0UxU0VQZlFic181RWx0UWx5Zllzams5MlRfMzc?oc=5",
-        "time_str": "2026-11-29 11:00",
-        "timestamp": 1795921200.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "國民黨丟6縣市逼宮鄭麗文？　蔣萬安：必須謙卑以對、虛心檢討 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zcWxHblZlYS1HT0xDRUhFUEFVcmRYaWgxOXFXRlRrQkRhZlFLNDJQZnlxc2FfMFNUYnNHaXlqS1EwMXB4TVVwVDVpMWFkZEFhR1hIWUU3SjRQZVpONmfSAUtBVV95cUxOMHJnaHhhSy1zRnlfMnBqVlNsTWdBSndEVFYzMEpTWlFBd3JGZ3Q5bEVsdFN1MzNvaUpXbnh1YW8yWUtKRFFzbFJmLUU?oc=5",
-        "time_str": "2026-11-29 11:20",
-        "timestamp": 1795922400.0
       }
     ]
   }
