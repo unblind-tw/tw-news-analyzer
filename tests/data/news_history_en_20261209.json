@@ -1,0 +1,2719 @@
+[
+ {
+  "id": "20261209_1845",
+  "date_str": "2026-12-09 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "立委補選",
+  "headline": "Taiwan's Major Parties Adopt Nomination Rules for Upcoming Legislative By-Elections",
+  "what_all_sides_report": "Following the local elections, the Kuomintang (KMT) and the Democratic Progressive Party (DPP) simultaneously approved nomination and recruitment methods for upcoming regional legislative by-elections. Both parties moved to establish recruitment systems and coordination mechanisms to prepare for the contests.",
+  "missed_if_blue_only": "The specific member details and factional composition of the DPP's nine-person coordination group, as well as the mechanism offering 2028 priority nomination to election winners.",
+  "missed_if_green_only": "Discussions and internal anxieties within the KMT regarding high-profile figures, alongside debate and friction in the DPP Central Executive Committee over regulations concerning councilors running for legislative seats.",
+  "nobody_explained": "The social costs and electoral burdens of potential cascading by-elections if sitting councilors run for the legislative seats, nor the actual willingness and negotiation bottom lines of other opposition parties regarding cross-party cooperation.",
+  "source_trail": "Mirror Media first reported Cheng Li-wun's announcement of the recruitment system at 00:01 on 9 December 2026, followed by morning and afternoon reports from various outlets detailing the party meetings and nomination rules.",
+  "reliability_verdict": "It is confirmed that both parties passed nomination recruitment methods and formed coordination groups during their meetings. Details concerning internal factional friction and potential cross-party cooperation remain political speculation and strategic positioning.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "TVBS",
+     "UDN",
+     "Commercial Times",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised that KMT Chair Cheng Li-wun signalled openness to cooperation with other opposition parties, while highlighting internal debates and factions within the DPP regarding primary nominations and councilor candidacies."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "SETN",
+     "Newtalk",
+     "Mirror Media",
+     "FTV News",
+     "Fount Media"
+    ],
+    "summary": "Focused on DPP Chair Lai Ching-te's orders for party unity to defend legislative seats, highlighting the creation of a coordination group and a provision guaranteeing priority nomination in 2028 for successful candidates."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "Business Today",
+     "MNews",
+     "CTS",
+     "ETtoday",
+     "Up Media"
+    ],
+    "summary": "Outlined that both major parties concurrently passed recruitment measures for the by-elections, detailing the DPP's coordination group members and the KMT's openness to cross-party cooperation."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "徐國勇",
+    "en": "Hsu Kuo-yung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林錫耀",
+    "en": "Lin Hsi-yao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "邱義仁",
+    "en": "Chiou I-jen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳以信",
+    "en": "Alex Fai",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林智鴻",
+    "en": "Lin Chih-hung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳亭妃",
+    "en": "Chen Ting-fei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳怡珍",
+    "en": "Chen Yi-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 9,
+    "green": 9,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "「想選立委當初就不該選議員」綠中常委發聲 賴清德急轉話題",
+    "url": "https://www.chinatimes.com/realtimenews/20261209003692-260407",
+    "time": "2026-12-09 08:26"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Commercial Times",
+    "outlet_listed": true,
+    "title_zh": "全黨團結一致 賴清德：打贏立委缺額補選確保議事不受影響",
+    "url": "https://www.ctee.com.tw/news/20261209701497-430101",
+    "time": "2026-12-09 02:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "盤點各地立委補選人選 國民黨：視選情與友黨合作",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_102999",
+    "time": "2026-12-09 16:59"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "台南立委補選角力 林俊憲尊重黨徵召：賴清德要考量對黨的忠誠度",
+    "url": "https://www.mirrordaily.news/story/102950",
+    "time": "2026-12-09 02:33"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "備戰立委補選 民進黨通過徵召辦法成立協調小組",
+    "url": "https://news.cts.com.tw/cna/politics/202612/202612093110223.html",
+    "time": "2026-12-09 02:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "守住關鍵7席！民進黨成立協調小組備戰立委補選 徐國勇、邱義仁領軍",
+    "url": "https://www.mnews.tw/external/mirrordaily102982",
+    "time": "2026-12-09 02:16"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-09 18:45"
+ },
+ {
+  "id": "20261209_1145",
+  "date_str": "2026-12-09 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "國民黨 2028",
+  "headline": "KMT Faces Internal Reckoning And 2028 Strategy Debates After Local Poll Losses",
+  "what_all_sides_report": "Following losses in six cities and counties in the local elections, the Kuomintang (KMT) is facing internal debates over party reform and the 2028 presidential and legislative strategy. Party figures have discussed proposals for candidate selection and potential cooperation frameworks with the Taiwan People's Party (TPP), while party leaders maintain that returning to power is the primary goal.",
+  "missed_if_blue_only": "The analysis by Japanese scholar Koike Koichi (小笠原欣幸) regarding the strategic costs of elevating the TPP, and commentary on the structural flaws indicated by past vote shares.",
+  "missed_if_green_only": "Grassroots internal reflections calling for deep constructive policy dialogue rather than solely focusing on regaining power, alongside practical responses to upcoming local council speaker elections and legislative by-elections.",
+  "nobody_explained": "The discussions on 2028 presidential nominations and cooperation mechanisms overlooked the strict time limits set by the current KMT party charter regarding party chair terms and by-election procedures. Additionally, the power distribution among party factions regarding kingmakers versus personal runs has not been confirmed through formal internal democratic procedures, remaining largely political maneuvering by individual lawmakers and commentators.",
+  "source_trail": "The news cycle began on the morning of 8 December when Newtalk reported on the potential costs of TPP cooperation, followed by media coverage of calls for party chair Cheng Li-wun and responses from party figures throughout the day.",
+  "reliability_verdict": "The KMT's post-election review and discussions surrounding Cheng Li-wun's role and 2028 layout are confirmed facts. However, whether Lu Shiow-yen will run and the specific polling mechanisms for TPP-KMT cooperation remain political speculations and unverified talking points.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTWANT",
+     "TVBS",
+     "Storm Media",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised internal reviews, reform proposals for party chair Cheng Li-wun, and potential 2028 candidate positioning for figures such as Lu Shiow-yen and Chiang Wan-an."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk"
+    ],
+    "summary": "Emphasised external expert analyses warning of structural vulnerabilities for the KMT and the high political costs of potential cooperation with the TPP."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Focused on proposals for party restructuring, including suggestions for Cheng Li-wun to step back from running and appoint senior figures as vice chairs."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "FTNN",
+     "Z.Media"
+    ],
+    "summary": "Reported on specific reform proposals from party figures, responses from potential contenders, and external commentary regarding 2028 alignments."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "黃健豪",
+    "en": "Huang Chien-hao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳以信",
+    "en": "Chen Yi-shin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴士葆",
+    "en": "Lai Shyh-bao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "小笠原欣幸",
+    "en": "Koike Koichi",
+    "type": "person",
+    "origin": "other"
+   },
+   {
+    "zh": "林濁水",
+    "en": "Lin Cho-shui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李明璇",
+    "en": "Lee Ming-hsuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "朱蒲青",
+    "en": "Chu Pu-ching",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "顏嘉俊",
+    "en": "Yen Chia-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹惟中",
+    "en": "Chan Wei-chung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "游淑慧",
+    "en": "Yu Shu-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 21,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 17,
+    "green": 6,
+    "white": 1,
+    "neutral": 4,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "曝國民黨2028致命危機！沈富雄提「1解方」示警：不然就沒救了",
+    "url": "https://news.tvbs.com.tw/politics/4062744",
+    "time": "2026-12-09 10:18"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "秦慧珠獻藍營改革4建議 喊鄭麗文放棄戰2028：當好總教練 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/510573/",
+    "time": "2026-12-09 08:58"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "賴士葆籲鄭麗文公開承諾「不選2028」國民黨：重返執政是最高目標",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666397",
+    "time": "2026-12-08 12:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "國民黨2028藍白合付出代價恐更大！小笠原欣幸：可能要10立委選區不提人",
+    "url": "https://newtalk.tw/news/view/2026-12-08/1075860",
+    "time": "2026-12-08 10:50"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "呼籲鄭麗文放棄參選2028 秦慧珠建議納侯友宜等人任國民黨副主席",
+    "url": "https://cnews.com.tw/248261209a02/",
+    "time": "2026-12-09 00:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "被點名接國民黨副主席、2028扮何角色？侯友宜親揭現階段任務",
+    "url": "https://www.nownews.com/news/6899349",
+    "time": "2026-12-09 11:06"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "國民黨敗選掀逼宮聲浪！秦慧珠籲鄭麗文放棄2028 提4改革建議",
+    "url": "https://www.ftnn.com.tw/news/603496",
+    "time": "2026-12-08 17:17"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Koike Koichi 補上 (小笠原欣幸)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-09 11:45"
+ },
+ {
+  "id": "20261209_0745",
+  "date_str": "2026-12-09 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "普發一萬 總統府",
+  "headline": "Taiwan Ruling and Opposition Parties Clash Over Cash Handouts and Budget Deadlines",
+  "what_all_sides_report": "The governing and opposition parties are engaged in a fierce standoff over cash handouts. President Lai Ching-te urged the legislature to pass the central government budget by 5 January to allow a NT$10,000 cash handout to be distributed before the Lunar New Year. Meanwhile, Premier Cho Jung-tai refused to countersign a special bill proposed by the opposition to increase the handout to NT$20,000, citing a large fiscal gap. In response, opposition legislators filed a criminal complaint against Cho for alleged malfeasance, prompting the Presidential Office to counter that citizens are more eager to receive their NT$10,000 notification.",
+  "missed_if_blue_only": "The Executive Yuan's specific calculations that providing NT$20,000 would require up to NT$470 billion against an existing budget surplus of only NT$85.7 billion, alongside specific administrative details such as the Ministry of Finance's five collection methods and the anti-fraud hotline '111'.",
+  "missed_if_green_only": "Substantive legislative disputes raised by the opposition regarding unbudgeted pay raises for military personnel and retirement benefit replacement rates for police and firefighters, as well as the legal and procedural risks that the NT$10,000 handout depends on the timely passage of the central government budget.",
+  "nobody_explained": "If the central government budget for next year fails to pass within the statutory or negotiated deadlines in the Legislative Yuan, the legal basis and funding for the NT$10,000 handout are included in the budget, but whether it can be disbursed smoothly still depends on subsequent cross-party negotiations and actual voting results in the legislature. Presidential appeals and Cabinet schedules cannot directly replace the third reading process in parliament.",
+  "source_trail": "The story started on 2 December at 17:34 when UDN first reported President Lai Ching-te's appeal at the KMT Central Standing Committee meeting for the legislature to pass the total budget by 20 January, followed by subsequent coverage from financial media and a unified response from the Presidential Office on the evening of 8 December following a committee meeting.",
+  "reliability_verdict": "The Executive Yuan's refusal to countersign, the Presidential Office's response, and the Ministry of Finance's timeline for the NT$10,000 handout are confirmed facts. Mutual accusations between the ruling and opposition camps regarding emotional blackmail and legal complaints belong to the realm of political and legal maneuvering.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Economic Daily News",
+     "UDN",
+     "China Times",
+     "Storm Media"
+    ],
+    "summary": "Emphasised Premier Cho Jung-tai's refusal to countersign the NT$20,000 bill and subsequent legal complaints, criticising President Lai Ching-te for using the central government budget to pressure the legislature."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "SETN",
+     "FTV News",
+     "Mirror Media",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised that the NT$10,000 handout has already been included in the central government budget, criticised the opposition for stalling the budget, and highlighted the Presidential Office's response to the legal complaints."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "NOWnews",
+     "Business Today",
+     "Business Next",
+     "Radio Taiwan International (Rti)",
+     "Next TV"
+    ],
+    "summary": "Emphasised the timeline, administrative details, and five collection methods for the NT$10,000 handout while reporting the political standoff and the responses from the Presidential Office."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "翁曉玲",
+    "en": "Weng Hsiao-ling",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "郭雅慧",
+    "en": "Kuo Ya-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "許宇甄",
+    "en": "Hsu Yu-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴士葆",
+    "en": "Lai Shyh-bao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "城市學",
+    "en": "City Insight",
+    "type": "organisation",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "永豐金證券",
+    "en": "SinoPac Securities",
+    "type": "organisation",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 89,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 24,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 14,
+    "green": 6,
+    "white": 0,
+    "neutral": 8,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "普發1萬元何時領？總統府全說了",
+    "url": "https://www.chinatimes.com/realtimenews/20261208004755-260407",
+    "time": "2026-12-08 22:49"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "普發一萬元可以線上登記了？財政部公布最快領取時間，網址結尾不是「這5字」都是詐騙",
+    "url": "https://www.storm.mg/lifestyle/11187774",
+    "time": "2026-12-04 12:19"
+   },
+   {
+    "camp": "green",
+    "outlet": "FTV News",
+    "outlet_listed": true,
+    "title_zh": "「普發1萬元」入帳時間表曝！總統府：明年這天是關鍵",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdVNWYjZhZ3ctS2tmYU5rSVNxaVkwOFU5cURjaHBJZ1lZbzFOTDY4UWkwX2tJcXloNWZ3SndPR0FSMWN4UE9aVkp3LUw1Nkt3MHhGa01VUGNxbWJHM2VMUA?oc=5",
+    "time": "2026-12-09 07:15"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "翁曉玲告發卓揆不副署瀆職 總統府：比起告發狀、國人更想看到1萬元入帳通知",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xNXducF9tS0ViM19Fd2pKbFZEOEs0cmgtdWJUbEdCQkRqMEkyYWtPWEVfR1gyV0JuVWpHZGF6bEJMMlJDa09NSjdmYkFCOHNxWGZr?oc=5",
+    "time": "2026-12-08 23:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "普發1萬元何時入帳？總統府給時間表 1／5前過總預算是關鍵",
+    "url": "https://www.ettoday.net/news/20261208/3285632.htm",
+    "time": "2026-12-08 23:37"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Next TV",
+    "outlet_listed": true,
+    "title_zh": "「普發一萬」年前領？ 卓榮泰：立院明年1月5日前過總預算就發",
+    "url": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-08/2549543.html",
+    "time": "2026-12-08 17:19"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-09 07:46"
+ },
+ {
+  "id": "20261208_1845",
+  "date_str": "2026-12-08 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "核能 政策",
+  "headline": "KMT Pushes For Nuclear Policy Revision Following 7.43 Million Referendum Votes",
+  "what_all_sides_report": "Following the approval of the referendum to scrap the 'nuclear-free homeland' policy with 7.43 million votes, the Kuomintang (KMT) urged the Executive Yuan to propose legislative amendments and a nuclear energy ratio within three months. Executive Yuan Premier Cho Jung-tai stated in the Legislative Yuan that while current energy projections through 2035 do not include nuclear power, the energy mix will be adjusted if safety checks allow for the continued operation of the Second and Third Nuclear Power Plants or if new nuclear technologies become commercially viable.",
+  "missed_if_blue_only": "The Nuclear Safety Commission's timeline to complete Small Modular Reactor technical documents by 2030 and the structural challenge of the 10-year delay in establishing a final nuclear waste disposal site.",
+  "missed_if_green_only": "The KMT's industrial demands—including the assertion that energy is national security and computing power is national strength, alongside business sector calls for a 20 percent nuclear share—and the legal implications of the referendum's wording.",
+  "nobody_explained": "The missing piece no camp explained is the decade-long regulatory deadlock and local autonomy resistance regarding final high-level and low-level nuclear waste disposal sites, leaving restart efforts without a complete statutory location framework.",
+  "source_trail": "The story originated from the Central Election Commission's announcement of the referendum results and a press conference held by the Kuomintang central party headquarters on 7 to 8 December 2026, followed by reporting from The News Lens, UDN, and subsequent coverage across media outlets.",
+  "reliability_verdict": "The referendum vote counts and the Executive Yuan premier's statements in the legislature are confirmed facts, whereas political criticisms regarding amendment deadlines and policy feasibility remain political inferences and pending administrative executions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Economic Daily News",
+     "Commercial Times",
+     "Storm Media",
+     "CTWANT",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the KMT's press conference demanding swift legislative action and a clear nuclear energy ratio based on the referendum results, while highlighting the Executive Yuan's current lack of a nuclear plan for 2035."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "SETN",
+     "Mirror Media"
+    ],
+    "summary": "Emphasised the procedural timeline for new nuclear technologies such as Small Modular Reactors and reported on the opposition's political pressure on the Cabinet regarding legislative revisions."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)"
+    ],
+    "summary": "Emphasised the full context of Premier Cho Jung-tai's legislative response, detailing the specific conditions under which energy ratios would be adjusted based on safety checks for existing plants."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 13,
+    "green": 2,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 9
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰：若核二核三再運轉、新式核能可商轉 將調整能源配比",
+    "url": "https://money.udn.com/money/story/7307/9926998",
+    "time": "2026-12-08 12:40"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "政府對核能鬆口了！卓揆：核二、核三安檢確定可運轉再調整配比",
+    "url": "https://www.storm.mg/article/11188960",
+    "time": "2026-12-08 03:41"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "再喊公投同意「廢非核」 國民黨：快修法",
+    "url": "https://www.mirrormedia.mg/external/setn_1951410",
+    "time": "2026-12-08 11:43"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "核安會：預計119年完成SMR技術文件 作為政策參考",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tXzBaUWF0RDZqRHMtWVhrcEM3LVhZc2lJWnBtOGRWV2s0Z0stb0Y2OWNRU3VXUmsyU3N1VjRuUU1pTGlodWRjX9IBTEFVX3lxTE5CbkVGbnk4TXNlR3lIb04wVUlmMWQ3T1g2RzJZdmREcWlNZUhfb0hwTEJJNU42VWJuTDM0VE5GY2ViaFN4Y0c1d3FEUHg?oc=5",
+    "time": "2026-12-07 21:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "廢除非核家園公投過關 陳建仁認社會共識、允提核能人才報告",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276411",
+    "time": "2026-12-08 10:28"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "The News Lens",
+    "outlet_listed": true,
+    "title_zh": "公投過了，題目邏輯還重要嗎？拆解第22案「使用核電以廢除非核」的深層算計",
+    "url": "https://www.thenewslens.com/article/271512",
+    "time": "2026-12-07 00:00"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-08 19:46"
+ },
+ {
+  "id": "20261208_1146",
+  "date_str": "2026-12-08 11:46",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "立法院 總預算",
+  "headline": "Cabinet Refuses To Countersign NT$20,000 Cash Payout As Budget Battles Intensify",
+  "what_all_sides_report": "The Executive Yuan announced its refusal to countersign a special bill for a NT$20,000 cash payout, citing fiscal discipline. Meanwhile, the Cabinet incorporated a NT$10,000 AI dividend into the central government's general budget, urging the Legislative Yuan to complete its review so the funds can be distributed before the Lunar New Year.",
+  "missed_if_blue_only": "The Executive Yuan pointed out that the NT$20,000 cash payout would create a massive funding gap of NT$470 billion and necessitate borrowing, while an objective supervisory report by the Legislative Yuan's Budget Center noted that the final nuclear waste disposal site has remained undetermined for 10 years.",
+  "missed_if_green_only": "Opposition legislators' core criticisms that government spending is fluctuating and contradictory, such as claiming a lack of funds while substantially supplementing state-owned enterprises, along with strong pushback from local leaders like Lee Shu-chuan criticizing the move as castrating legislative powers.",
+  "nobody_explained": "Neither side detailed the specific backup administrative relief procedures or treasury dispatch details if the Legislative Yuan fails to complete the third reading of the general budget by 5 or 20 January, nor was there a cross-party public audit consensus on the specific funding allocation proportions for the NT$10,000 AI dividend.",
+  "source_trail": "The story started on 3 December when CTWANT reported on the ruling party caucus's response to calls to expedite the budget, followed by further statements from the Executive Yuan and Premier Cho Jung-tai.",
+  "reliability_verdict": "The Executive Yuan's refusal to countersign the NT$20,000 payout and its inclusion of the NT$10,000 payout in the general budget are confirmed facts. Assessments of state financial sufficiency and political rhetoric remain partisan positions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "CTWANT",
+     "CTi News",
+     "UDN"
+    ],
+    "summary": "Emphasised criticism of the Cabinet's refusal to countersign as a political calculation that strips the legislature of its powers and amounts to emotional blackmail."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised that the Cabinet's refusal protects fiscal discipline and prevents excessive borrowing, urging the legislature to pass the general budget for the Lunar New Year payout."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "EBC",
+     "MNews",
+     "NOWnews",
+     "Nextapple News",
+     "The News Lens"
+    ],
+    "summary": "Reported on the Cabinet's refusal to countersign and its three guiding principles, while documenting the budget review progress and pushback from opposition figures."
+   }
+  ],
+  "context_notes": [
+   "The Executive Yuan is Taiwan's Cabinet and is headed by the premier.",
+   "The Legislative Yuan is Taiwan's legislature."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 17,
+   "counts": {
+    "blue": 7,
+    "green": 3,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 17,
+   "note": "Full article text was read for 8 of 17 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "過年前有望領到普發1萬元？ 賴士葆曝總預算審查進度",
+    "url": "https://www.chinatimes.com/realtimenews/20261208001761-260407",
+    "time": "2026-12-08 00:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "立院趕審總預算「絕無耽誤」 賴士葆：民眾農曆年前領1萬機率高",
+    "url": "https://udn.com/news/story/6656/9926480?list_ch2_index",
+    "time": "2026-12-07 20:06"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "體重掉了體脂卻沒降 醫：多練腿CP值更高",
+    "url": "https://www.setn.com/news/1951338",
+    "time": "2026-12-07 20:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "李四川批卓榮泰不副署普發兩萬元：「立法院可以廢掉了」！卓喊立院快審總預算 春節前就能領一萬元",
+    "url": "https://www.fountmedia.io/article/451666",
+    "time": "2026-12-06 00:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "新／普發1萬可望過年前領 卓揆：明年或許增加其他福利",
+    "url": "https://news.ebc.net.tw/news/politics/584477",
+    "time": "2026-12-07 21:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "擴大國安基金規模在野憂不副署 卓榮泰：朝野談妥就沒不副署條件",
+    "url": "https://news.nextapple.com/politics/20261208/6342ECD3A40C4F1C4AB9F6634B24C1A2",
+    "time": "2026-12-07 21:20"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-08 11:46"
+ },
+ {
+  "id": "20261208_0745",
+  "date_str": "2026-12-08 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "黃國昌 藍白合",
+  "headline": "Huang Kuo-chang Proposes 2028 Blue-White Presidential Polling Mechanism",
+  "what_all_sides_report": "Taiwan People's Party (TPP) Chair Huang Kuo-chang proposed that the 2028 presidential election feature blue-white cooperation through head-to-head polling, where the winner runs for president and the loser as vice president. He also criticized Kuomintang (KMT) figures regarding election coordination. In response, KMT lawmakers expressed openness to dialogue while the Democratic Progressive Party (DPP) criticized the proposal.",
+  "missed_if_blue_only": "The debate over grassroots KMT friction regarding local elections and the observation by public media that despite KMT calls to negotiate using eight legislative seats, both parties lack concrete consensus on rules.",
+  "missed_if_green_only": "Internal KMT anxieties over 2028 opposition integration, voter expectations for political rotation, and substantive policy discussions by KMT lawmakers on establishing structured communication platforms.",
+  "nobody_explained": "That the TPP party chair election is scheduled for 19 December with Huang running unopposed, giving his 2028 proposal internal political mobilization value, and that past cooperative agreements lacked institutional constraints.",
+  "source_trail": "The story originated on 7 December at 08:47 when more-news published an interview of Huang Kuo-chang on an internet program, followed by widespread media coverage.",
+  "reliability_verdict": "Huang Kuo-chang's proposal for 2028 presidential polling and his criticism of KMT figures are confirmed facts, whereas interpretations of political motives and future cooperation prospects remain political speculation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Economic Daily News",
+     "UDN",
+     "TVBS",
+     "Storm Media",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised KMT responses welcoming structured communication and stressing the need for fair mechanisms to avoid past failures."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "FTV News",
+     "SETN"
+    ],
+    "summary": "Emphasised criticisms that the proposal resembled intimidation or political pricing, framing the cooperation as a political calculation."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's direct interview statements advocating for transparent polling rules and criticizing internal KMT rhetoric."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Nextapple News",
+     "NOWnews",
+     "Business Today",
+     "TTV",
+     "MNews",
+     "Taiwan Hot News"
+    ],
+    "summary": "Emphasised a comprehensive summary of Huang Kuo-chang's interview remarks alongside responses from KMT and DPP figures."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "廖偉翔",
+    "en": "Liao Wei-hsiang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "羅廷瑋",
+    "en": "Lo Ting-wei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "許淑華",
+    "en": "Hsu Shu-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹凌瑀",
+    "en": "Chan Ling-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "錢怡君",
+    "en": "Chien Yi-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔣季容",
+    "en": "Chiang Chi-jung",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 12,
+    "white": 1,
+    "neutral": 8,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Review News Agency",
+    "outlet_listed": true,
+    "title_zh": "且十：2028藍白合，黃國昌在開價了",
+    "url": "https://hk.crntt.com/doc/136_4711_107266239_1_1208010339.html",
+    "time": "2026-12-08 01:09"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害",
+    "url": "https://udn.com/news/story/6656/9925316",
+    "time": "2026-12-07 16:43"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "藍白合不合？黃國昌等一週沒下文 林俊憲給建議：不如先玩閉眼往後倒的信任遊戲",
+    "url": "https://www.mirrormedia.mg/story/20261207edi044",
+    "time": "2026-12-07 12:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UFgxbGhqN2xjMFAwNXRlQjlDa0JTT3ZkcWtJQndiUGhlaktBQXZQUTFLRm9IaGlOc0xwNGRNVHU2SWh3UUV3SkRWNXp3RndGalBJSmF1WFB6cVVNWWRNVtIBZkFVX3lxTE9HQ2tRT2VQZXR2bC1uSlVkT1pIT1RyejZteUhTdU1uQ00xN2lsREpqc0djZnJBQjBDLWtOOWtkN1A3VTNRU21IM3pQQlN2N3MxdXpGUFpsb0I4dlh0WXNTOTVSRVdGQQ?oc=5",
+    "time": "2026-12-08 05:30"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌拋2028總統大選藍白合「比民調」 贏的當正、 輸當副",
+    "url": "https://cnews.com.tw/250261207a03/",
+    "time": "2026-12-07 14:19"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "藍白合不能再卡竹北！蕭旭岑拋球給黃國昌：8席立委可提人選來談",
+    "url": "https://www.nownews.com/news/6898908",
+    "time": "2026-12-07 17:39"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Business Today",
+    "outlet_listed": true,
+    "title_zh": "2028藍白合怎麼合？黃國昌：派最強人選比民調「輸就當副」！轟鄭麗文投票前放火，蕭旭岑喊給一點時間檢討",
+    "url": "https://www.businesstoday.com.tw/article/category/183027/post/202612070055/",
+    "time": "2026-12-07 17:05"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-08 07:45"
+ },
+ {
+  "id": "20261207_1845",
+  "date_str": "2026-12-07 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "鄭麗文 國民黨路線",
+  "headline": "KMT Faces Internal Leadership and Cross-Strait Policy Debate After Local Elections",
+  "what_all_sides_report": "Following the loss of six governing cities and counties in the 2026 local elections, the Kuomintang (KMT) is experiencing internal leadership tensions and a debate over its cross-strait platform. Party Chair Cheng Li-wun expressed disappointment over being distanced by local leaders, while figures like Jaw Shaw-kong and Hsu Chiao-hsin called for a reassessment of party direction. Meanwhile, defenders of the leadership, such as Hsiao Hsu-tsen, maintained that the existing cross-strait stance is correct.",
+  "missed_if_blue_only": "The structural factors behind the loss of young and independent voters, as well as the direct electoral warnings from the defeat in six governing areas.",
+  "missed_if_green_only": "Challenges and policy backlash faced by the Democratic Progressive Party (DPP) in local governance and administration.",
+  "nobody_explained": "Specific policy strategies or legislative countermeasures regarding cross-strait relations leading up to the 2028 elections.",
+  "source_trail": "The story began on 4 December with reports quoting Jaw Shaw-kong's critique, followed by social media friction involving party figures on 5 and 6 December, and expanded broadly on 7 December following media interviews with Hsiao Hsu-tsen.",
+  "reliability_verdict": "The party's electoral defeat and subsequent leadership friction are confirmed facts, while debates over whether Cheng Li-wun's platform caused the defeat remain a matter of political interpretation and debate among factions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "CTi News",
+     "Storm Media",
+     "China Review News Agency",
+     "CTWANT"
+    ],
+    "summary": "Emphasised that the party should conduct a thorough platform debate rather than engage in internal conflict, framing the criticism against Cheng Li-wun as an internal power struggle and defending the party's cross-strait stance."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "Mirror Media",
+     "SETN",
+     "FTV News"
+    ],
+    "summary": "Highlighted internal division and criticism regarding the party's cross-strait direction, featuring remarks that voters fear the party is too closely aligned with Beijing."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Focused on internal personnel shifts and future opposition coordination, highlighting local leadership developments."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "蕭旭岑",
+    "en": "Hsiao Hsu-tsen"
+   },
+   {
+    "zh": "馬英九",
+    "en": "Ma Ying-jeou"
+   }
+  ],
+  "reliability": {
+   "score": 84,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 9,
+    "white": 1,
+    "neutral": 6,
+    "unclassified": 7
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "力挺鄭麗文！蕭旭岑定調「和平興台」：兩岸路線不是選擇題",
+    "url": "https://ctinews.com/news/items/JmxN2AQGx8",
+    "time": "2026-12-07 17:25"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文路線哪裡錯了",
+    "url": "https://www.chinatimes.com/newspapers/20261207000562-260109",
+    "time": "2026-12-07 04:10"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "兩岸路線成2028大選核心議題蕭旭岑：國民黨沒有路線問題| 政治",
+    "url": "https://newtalk.tw/news/view/2026-12-07/1075818",
+    "time": "2026-12-07 17:55"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "讚鄭麗文「和平興台」！蕭旭岑：國民黨兩岸路線已有答案「一定要做」",
+    "url": "https://www.setn.com/news/1950888",
+    "time": "2026-12-07 14:05"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "中午來開匯／盧秀燕是國民黨重要資產、領袖人物 蕭旭岑： 樂見她破釜沈舟",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xUC03TWttTEdlQThJdjUzRFlYWi0yRUVaRUxlYThnT3VtZkw5a0hSVm9nOGQ2NnFHbEYtcU42b2FXM3duX3RlTVVB?oc=5",
+    "time": "2026-12-07 14:04"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "自信大家會承認國民黨兩岸路線 蕭旭岑讚：鄭麗文就是和平興台",
+    "url": "https://www.ettoday.net/news/20261207/3284734.htm",
+    "time": "2026-12-07 14:32"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "徐巧芯坦言已做好2028落選準備 喊話鄭麗文：別把同志當敵人",
+    "url": "https://news.ebc.net.tw/news/politics/584332",
+    "time": "2026-12-07 01:04"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-07 18:45"
+ },
+ {
+  "id": "20261207_1145",
+  "date_str": "2026-12-07 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "蔣萬安 曠世智能",
+  "headline": "Taipei Mayor Chiang Wan-an's municipal visits and TPP's Kuang Shih Intelligence investigation proposal",
+  "what_all_sides_report": "Taipei Mayor Chiang Wan-an conducted a series of visits and online interactions, including meeting with Qin Huizhu and handling soft news topics. Meanwhile, the Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections and Huang Kuo-chang moved to establish a parliamentary investigation committee regarding the Kuang Shih Intelligence case.",
+  "missed_if_blue_only": "The ruling party's specific defenses and legal explanations regarding the case, as well as detailed verification of the actual contract contents and budget flows.",
+  "missed_if_green_only": "The broader context of municipal governance and grassroots communication from the blue camp, along with the detailed procedural content of the Legislative Yuan, Taiwan's legislature proposal.",
+  "nobody_explained": "The original contract terms, administrative review standards, and third-party verification results of specific illegal evidence regarding the Kuang Shih Intelligence case.",
+  "source_trail": "The story started on 4 December at 15:12 when UDN first reported Chiang Wan-an's visit to Qin Huizhu, with Newtalk following up later that afternoon.",
+  "reliability_verdict": "Public visits by politicians and legislative proposals are confirmed facts, while the attributions of responsibility and accusations regarding the Kuang Shih Intelligence case remain unverified political inferences.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN"
+    ],
+    "summary": "Emphasised Chiang Wan-an's grassroots connections, soft news engagement, and the procedural steps by the Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections to form a legislative investigation committee."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk"
+    ],
+    "summary": "Emphasised the resolution of political tensions between Chiang Wan-an and Qin Huizhu, as well as Huang Kuo-chang's political demands targeting Su Chiao-hui."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Legislative Yuan, Taiwan's legislature serves as the nation's lawmaking body."
+  ],
+  "names_to_check": [
+   {
+    "zh": "秦慧珠",
+    "en": "Qin Huizhu"
+   }
+  ],
+  "reliability": {
+   "score": 75,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 25,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 8,
+   "counts": {
+    "blue": 6,
+    "green": 2,
+    "white": 0,
+    "neutral": 0,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 0,
+   "total": 8,
+   "note": "No full article text was available this time; the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "洋流續航…2028掀「清」流？蔣萬安：我相信台灣人的智慧",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85alpndURuTjliWENQZy16WG52U0pITE1lSzZnRGl2X3VnZG9FVGxieW5Gc1NncTRpVnFCckttMUlORVJvT1d1OS1HT091Y0E50gFWQVVfeXFMTnV2dGlUVlRDak4wcE9BNklFZTlsOWJkQTVpVGZYbUZ2alVyTTRfNUxKdzhtU2NFUF8yNThvZEhfbjM1eEJicWtyQ19iQkktV2JFTEhKMkE?oc=5",
+    "time": "2026-12-07 10:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "黃國昌：立院提案查曠世智能、要蘇巧慧給國人交代| 政治",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cS1ENnZpaEJWX01KTTdsbHBYeC1aWnJQNjU0a2ZKWnY5QUtPNC1pMmpqeHNxamFBR0hlbDZ0TlBENGxGWHFsNUUwMHlSS0lFcGpIaEM2QmRuS0k?oc=5",
+    "time": "2026-12-07 09:20"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-07 11:45"
+ },
+ {
+  "id": "20261207_0745",
+  "date_str": "2026-12-07 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "核廢 國民黨",
+  "headline": "Taiwan Premier Cho Jung-tai Addresses 7.43 Million Anti-Nuclear Referendum Votes",
+  "what_all_sides_report": "Following the passage of a referendum to scrap the nuclear-free homeland policy with 7.43 million votes, Premier Cho Jung-tai stated that the Executive Yuan will propose legal amendments while seeking broader social consensus. The Kuomintang criticized the remarks as administrative arrogance and demanded an apology, while planning legislative changes to replace non-nuclear policies with low-carbon alternatives.",
+  "missed_if_blue_only": "The Legislative Yuan budget center report pointing out that the final nuclear waste storage site has remained undecided for ten years.",
+  "missed_if_green_only": "The Kuomintang's legislative initiatives to replace the non-nuclear policy with low-carbon alternatives and criticisms from local officials regarding how consensus will be executed.",
+  "nobody_explained": "How the government intends to solve the long-standing administrative and engineering difficulty of finding a final nuclear waste storage site.",
+  "source_trail": "The story began on 1 December 2026 when ETtoday first reported Premier Cho Jung-tai's remarks at the Legislative Yuan regarding legal amendments following the anti-nuclear referendum.",
+  "reliability_verdict": "The referendum results and the premier's statements on proposing amendments and social consensus are confirmed facts, whereas interpretations of whether the premier called the referendum redundant remain a subject of political dispute.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "Commercial Times",
+     "Economic Daily News",
+     "TVBS"
+    ],
+    "summary": "Emphasised that the premier's call for higher consensus ignores the 7.43 million referendum votes and amounts to administrative arrogance, while highlighting Kuomintang plans to amend laws to replace the non-nuclear policy."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk"
+    ],
+    "summary": "Focused on the Kuomintang's sharp response to the premier's remarks, reporting that party officials demanded a public apology from Cho Jung-tai for dismissing the referendum results."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "NOWnews",
+     "TTV",
+     "PTS News"
+    ],
+    "summary": "Reported that the Executive Yuan will propose amendments bound by the referendum, noting that restarting second and third nuclear plants and SMRs are options, and that the Cabinet accused critics of taking statements out of context."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Executive Yuan, Taiwan's Cabinet, headed by the premier."
+  ],
+  "names_to_check": [
+   {
+    "zh": "陳以信",
+    "en": "Chen Yi-shin"
+   },
+   {
+    "zh": "賴士葆",
+    "en": "Lai Shyh-bao"
+   },
+   {
+    "zh": "王育敏",
+    "en": "Wang Yu-min"
+   },
+   {
+    "zh": "游盈隆",
+    "en": "Yu Ying-lung"
+   }
+  ],
+  "reliability": {
+   "score": 84,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 15,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 21,
+   "counts": {
+    "blue": 15,
+    "green": 1,
+    "white": 0,
+    "neutral": 4,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 21,
+   "note": "Full article text was read for 6 of 21 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "政院：依法落實廢除非核家園公投內容 外界勿片面解讀",
+    "url": "https://money.udn.com/money/story/12622/9916647",
+    "time": "2026-12-07 00:44"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "新聞眼／民進黨不拆彈 廢核戰火延燒2028",
+    "url": "https://udn.com/news/story/6656/9923808",
+    "time": "2026-12-06 10:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "卓揆昨談廢非核家園公投稱多餘 國民黨要求向全國道歉",
+    "url": "https://newtalk.tw/news/view/2026-12-02/1074906",
+    "time": "2026-12-02 09:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰稱「公投多餘」？行政院批國民黨斷章取義重申三原則",
+    "url": "https://www.nownews.com/news/6897731",
+    "time": "2026-12-02 23:42"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "743萬人要廢非核家園 卓揆點2方向：行政機關受公投約束會提修法",
+    "url": "https://www.ettoday.net/news/20261201/3281535.htm",
+    "time": "2026-12-01 14:59"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-07 07:45"
+ },
+ {
+  "id": "20261206_1845",
+  "date_str": "2026-12-06 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "藍白合 黃國昌",
+  "headline": "Taiwan People's Party Chair Huang Kuo-chang criticises Kuomintang over lack of response on cooperation",
+  "what_all_sides_report": "Taiwan People's Party (TPP) Chair Huang Kuo-chang criticised the Kuomintang (KMT) for failing to respond to his calls to review inter-party cooperation regarding the 2028 election and legislative by-elections, stating he had waited a week without an answer. KMT representatives responded that reviewing cooperation takes time and does not mean rejecting the partnership. TPP figures also discussed the framework for cooperation and joint governance.",
+  "missed_if_blue_only": "Green-leaning media coverage of strong political criticisms regarding opposition infighting, alongside grassroots Kuomintang anxieties over post-election accountability.",
+  "missed_if_green_only": "Kuomintang statements emphasising that reviews take time and calls for institutionalised negotiation mechanisms, alongside TPP views on joint governance.",
+  "nobody_explained": "Neither camp explained the exact timeline or organisational procedures for the Kuomintang's formal review report, nor whether rumors of official offers for mayoral positions were substantiated.",
+  "source_trail": "The story was first reported by Mirror Daily on 5 December 2026 at 21:12 regarding Huang Kuo-chang's remarks, followed by broader media coverage after Huang's public comments on 6 December.",
+  "reliability_verdict": "Huang Kuo-chang's public criticism and the Kuomintang's official responses are confirmed facts. Rumors regarding deputy mayoral positions and the final outcome of 2028 cooperation remain political speculation and unverified claims.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Meihua News",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the Kuomintang's stance that reviewing cooperation does not equal rejecting it, highlighting party calls for institutionalised consultation and patience following the local elections."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "FTV News",
+     "TaiSounds",
+     "Newtalk",
+     "Mirror Media",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's sharp criticism of the Kuomintang for ignoring cooperation reviews, framing the situation as escalating internal tensions and friction within the pan-blue and white opposition alliance."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "MNews",
+     "Up Media",
+     "NOWnews",
+     "TTV",
+     "Taiwan Hot News"
+    ],
+    "summary": "Emphasised a comprehensive record of Huang Kuo-chang's one-week deadline complaints, Ko Wen-je's governance remarks, and the Kuomintang's response that review processes take time."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT), Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP), a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 6,
+    "green": 13,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 5,
+   "total": 30,
+   "note": "Full article text was read for 5 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Meihua News",
+    "outlet_listed": true,
+    "title_zh": "黃國昌等不到藍白合作答案 徐巧芯也喊「先問鄭麗文一下」",
+    "url": "https://www.i-meihua.com/Article/Detail/60605",
+    "time": "2026-12-06 03:30"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "黃國昌喊合作要說到做到許宇甄：彌補裂痕讓磋商機制制度化| 政治 | 要聞",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pQTRYY1ZHNlJ5YUVkWFBCUkh2VG9IODEzRE05WVpkazczS1ZWWVRSd0RrQW9TbWlzNFh5UXhpX05lRzNDT1dkN01INzNWZng4eVVXY3hB?oc=5",
+    "time": "2026-12-06 18:41"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "2028藍白合有變數？黃國昌：至今沒看到國民黨表態| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/313750",
+    "time": "2026-12-06 09:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "接新北市副市長？黃國昌反批：有人躲在背後放話",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_102295",
+    "time": "2026-12-06 00:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "黃國昌再開嗆鄭麗文！藍白合等一周沒下文 國民黨回應了",
+    "url": "https://news.ebc.net.tw/news/politics/584186",
+    "time": "2026-12-06 17:18"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "2028藍白合怎麼走？黃國昌喊檢討等1周 陳以信：檢討需要時間",
+    "url": "https://www.nownews.com/news/6898598",
+    "time": "2026-12-06 13:27"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-06 18:45"
+ },
+ {
+  "id": "20261206_1145",
+  "date_str": "2026-12-06 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "林廷翰 普發2萬",
+  "headline": "Cabinet Refuses to Countersign NT$20,000 Cash Grant as Nominee Declines Post",
+  "what_all_sides_report": "The Legislative Yuan passed a special bill proposed by the Kuomintang (KMT) caucus for a universal cash grant of NT$20,000. Executive Yuan Premier Cho Jung-tai announced that the Cabinet would not countersign the bill, citing violations of the separation of powers and fiscal discipline. Meanwhile, the Executive Yuan has budgeted a universal cash grant of NT$10,000, aiming for disbursement as early as 26 January. Additionally, following scrutiny over the planned appointment of 24-year-old Lin Ting-han as head of the Keelung City Children and Youth Department, the Taiwan People's Party (TPP) legislator Huang Kuo-chang and relevant parties announced that Lin would first complete his academic thesis and decline the invitation.",
+  "missed_if_blue_only": "The specific details that the Executive Yuan pointed out, including that the NT$20,000 grant required NT$470 billion while available accumulated fiscal surpluses were only NT$85.7 billion, and the legal and scheduling conditions under which the NT$10,000 grant is included in next year's general budget without requiring additional substantive borrowing.",
+  "missed_if_green_only": "The legislative procedure through which the bill was passed by the Legislative Yuan and the Kuomintang caucus's justification of returning tax revenues to the people, alongside the practical implementation hurdles faced by local governments regarding cash handouts.",
+  "nobody_explained": "Whether the NT$10,000 grant can still be disbursed on 26 January if the central government's general budget for next year is indefinitely delayed or sent back by the Legislative Yuan.",
+  "source_trail": "The story originated from Executive Yuan Premier Cho Jung-tai's public statements during legislative interpellation and formal remarks by Cabinet spokesperson Michelle Lee through media groups, initially reported by Mirror Media on 4 December at 04:55.",
+  "reliability_verdict": "The Executive Yuan's refusal to countersign the NT$20,000 grant and its promotion of the NT$10,000 grant in the general budget are confirmed facts. Debates concerning constitutional precedents and budget encroachment remain matters of political and legal interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised that the Cabinet's refusal to countersign sets a negative constitutional precedent, while questioning the controversy surrounding the appointment of Lin Ting-han."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "SETN"
+    ],
+    "summary": "Emphasised that the refusal to countersign aligns with generational justice and fiscal discipline, while pushing back against the opposition's perceived encroachment on budgetary powers."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "Business Weekly",
+     "Next TV",
+     "FTNN"
+    ],
+    "summary": "Emphasised detailed schedules and explanations regarding the stalled NT$20,000 grant and the conditions for the NT$10,000 grant to be disbursed as early as 26 January."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Executive Yuan is Taiwan's Cabinet, headed by the premier."
+  ],
+  "names_to_check": [
+   {
+    "zh": "林廷翰",
+    "en": "Lin Ting-han"
+   },
+   {
+    "zh": "郭國文",
+    "en": "Kuo Kuo-wen"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 14,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 4,
+   "total": 30,
+   "note": "Full article text was read for 4 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "選後內閣改組？ 郭國文：高層一直針對情勢變化有所討論| 政治 | 要聞",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UURlT2kzTnJfN2tESXZnS0NoemtVSWxicUxUNFlfX2p1MGNtLURJZG5WLXNwWWJIVl9YenBUSVpOOWhWaldtdGx4ZUdyTFJ5?oc=5",
+    "time": "2026-12-06 11:39"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "2028繼續藍白合？黃國昌等不到鄭麗文回應批：裝沒聽到",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DaXhxM0t2UTJwWXBtbHB3QkVPbnpUQzBNTmdVTS1IcTlSMlZFUS1aUUFPMzNOS0RkWUhfdHdjbk83bWtsRGVEOUM1bzN5ekx4RklN?oc=5",
+    "time": "2026-12-06 11:07"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "普發2萬確定卡關！全民紅包剩1萬？ 最快入帳時間曝光",
+    "url": "https://www.mirrormedia.mg/story/20261204-14mon-125543",
+    "time": "2026-12-04 04:55"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "林廷翰婉拒接基隆兒少處長 謝國樑發聲、舉李洋為例回應了",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ueElmLUE5R2J4TDlEbTVVWEhTNE96bW1UX1QxM1JYNDcyZW9VTllrdnpsUndrSm9RR3NqeGlUSm9SU2JwdFA2M9IBTEFVX3lxTE5NeFptclBJR0FKQ1NkbVZuV2MtZkNRTEx0aERDX3RRVWlRekI4azVvOGRISUE5SmM3clRoMTJPZjRXUU5QdVVJN3V2dkY?oc=5",
+    "time": "2026-12-06 11:36"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "普發2萬元行政院不副署！王定宇支持：總不能借錢來發紅包",
+    "url": "https://www.ftnn.com.tw/news/602718",
+    "time": "2026-12-05 17:04"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "政院不副署普發2萬！民眾既願多領 亦重財政紀律",
+    "url": "https://news.ebc.net.tw/news/politics/584016",
+    "time": "2026-12-05 13:23"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-06 11:45"
+ },
+ {
+  "id": "20261206_0745",
+  "date_str": "2026-12-06 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "奶昔大哥 入黨",
+  "headline": "Kuomintang party membership campaign using Grimace image draws copyright questions",
+  "what_all_sides_report": "The Kuomintang launched a membership recruitment campaign. Former Kuomintang spokesperson Lin Chia-hing posted promotional material on Threads using an image of the McDonald's character Grimace wearing a hard hat, which prompted online questioning over potential copyright issues.",
+  "missed_if_blue_only": "The online criticism and copyright controversy surrounding the use of the Grimace image in the party's recruitment promotion.",
+  "missed_if_green_only": "The details of public support and interactions during Lee Shu-chuan's street-sweeping tour.",
+  "nobody_explained": "Whether McDonald's official representatives would take formal legal action or issue a statement regarding the use of the image.",
+  "source_trail": "The story originated from a promotional post published on Threads by former Kuomintang spokesperson Lin Chia-hing, which was captured and posted by political figure Chou Hsuan before being picked up by media outlets on 5 December.",
+  "reliability_verdict": "The use of the Grimace image in the Kuomintang's promotional material is a confirmed fact, but whether it constitutes legal copyright infringement and the official stance of McDonald's remain unverified.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS"
+    ],
+    "summary": "Emphasised high public support for Lee Shu-chuan during a street-sweeping tour, highlighting supporters carrying Grimace-themed bags to get autographs."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "Liberty Times",
+     "Mirror Media",
+     "SETN"
+    ],
+    "summary": "Emphasised that the Kuomintang's recruitment promotional material used the Grimace image without authorization, sparking online mockery and criticism over a lack of copyright awareness."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Nextapple News"
+    ],
+    "summary": "Reported on the Kuomintang's use of Grimace for recruitment promotion and highlighted public questions regarding whether McDonald's had granted permission."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "林家興",
+    "en": "Lin Chia-hing"
+   },
+   {
+    "zh": "周軒",
+    "en": "Chou Hsuan"
+   }
+  ],
+  "reliability": {
+   "score": 70,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 10,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 30,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 1,
+    "green": 25,
+    "white": 0,
+    "neutral": 2,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "李四川謝票應援超狂！有人亮4張Ace 奶昔大哥包出動搶簽名",
+    "url": "https://news.tvbs.com.tw/politics/4059709",
+    "time": "2026-12-02 16:43"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "藍委稱遇洋流用「下流」致勝 網炸鍋狂酸",
+    "url": "https://www.mirrormedia.mg/external/setn_1950228",
+    "time": "2026-12-06 07:28"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "國民黨拿「奶昔大哥」推廣入黨！周軒怒轟：麥當勞的法務在路上了",
+    "url": "https://news.ltn.com.tw/topic/%E5%A5%B6%E6%98%94%E5%A4%A7%E5%93%A5",
+    "time": "2026-12-05 23:50"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "北市選舉「有效票袋」被扔新北街頭 選委會回應了",
+    "url": "https://news.nextapple.com/politics/20261205/A7455EDCF96EB21DDC75CB15BC02BF13",
+    "time": "2026-12-05 21:19"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "國民黨用「奶昔大哥」宣傳入黨 網：麥當勞同意嗎？",
+    "url": "https://news.nextapple.com/politics/20261205/1069B6EC80F6EFB4DE8BB29DCE3AE3EE",
+    "time": "2026-12-05 20:58"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-06 07:45"
+ },
+ {
+  "id": "20261205_1845",
+  "date_str": "2026-12-05 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "盧秀燕 鄭麗文",
+  "headline": "KMT Faces Internal Strife and 2028 Leadership Speculation After Local Election Losses",
+  "what_all_sides_report": "Following the Kuomintang's loss of 6 governing counties and cities in the local elections held on 28 November 2026, party chair Cheng Li-wun bowed and apologized, calling for unity for the 2028 elections. Meanwhile, Taichung Mayor Lu Shiow-yen stated she felt responsible and urged major reforms, while she and Cheng attended a veteran alumni event in Taichung at different times without appearing on stage together. A self-selected poll by Formosa Poll showed nearly 60% of blue-leaning respondents supported Cheng remaining in office, while 36.8% of respondents felt Lu should bear the primary responsibility for the Taichung defeat.",
+  "missed_if_blue_only": "The poll results indicating that 36.8% of respondents believe Lu Shiow-yen should bear the main responsibility for the Taichung defeat, as well as detailed accounts of internal criticism and pressure regarding party leadership.",
+  "missed_if_green_only": "The stable support from blue-leaning survey respondents, with nearly 60% supporting Cheng Li-wun's retention for review, along with deeper context regarding grassroots party dynamics.",
+  "nobody_explained": "Neither side detailed the actual baseline political leanings of the individual legislative by-election districts, nor did they clarify the specific threshold and legal procedures under current party rules for convening an extraordinary congress or triggering an early leadership election if the party underperforms.",
+  "source_trail": "The story began on 2 December 2026 when PTS News reported on Cheng Li-wun's apology at the KMT Central Standing Committee meeting, followed by interviews and coverage from UDN and TVBS on 4 December regarding Lu Shiow-yen's preparations and public events.",
+  "reliability_verdict": "Cheng Li-wun's apology, Lu Shiow-yen's calls for reform, their separate appearances at the alumni event, and the poll statistics are confirmed facts. Speculation regarding Lu Shiow-yen's definitive 2028 presidential candidacy and internal leadership challenges remains political positioning and commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "China Times",
+     "CTi News"
+    ],
+    "summary": "Emphasised Lu Shiow-yen's preparations for 2028, her criticism of attempts to promote Taiwan independence, and political commentary regarding party leadership and upcoming by-elections."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "SETN",
+     "Liberty Times",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised internal party conflicts, factional divisions, and online exchanges involving Cheng Li-wun and legislator Hsu Chiao-hsin, framing the party as facing leadership struggles."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "PTS News",
+     "ETtoday",
+     "NOWnews",
+     "CTS",
+     "MNews"
+    ],
+    "summary": "Reported on Cheng Li-wun's apology, the separate arrivals of Cheng and Lu Shiow-yen at the veterans' event, and cited survey data showing divided public opinion on responsibility and retention."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "An online poll answered by self-selected readers, which is not a representative survey."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 78,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 18,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 5,
+    "white": 0,
+    "neutral": 8,
+    "unclassified": 5
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "與鄭麗文王不見王！轟有人想借殼上市 盧秀燕喊反台獨是一生職志",
+    "url": "https://www.chinatimes.com/realtimenews/20261205002117-260407",
+    "time": "2026-12-05 15:10"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "藍委要鄭麗文徵召「五虎將」戰補選 盧秀燕笑了：我當過六屆立委",
+    "url": "https://news.tvbs.com.tw/politics/4060770",
+    "time": "2026-12-04 17:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文海巡回「您真內行」 徐巧芯嗆3字",
+    "url": "https://www.mirrormedia.mg/external/setn_1949919",
+    "time": "2026-12-05 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "造反了？鄭麗文稱讚網友貼文「內行」 徐巧芯直接留言開嗆",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DVmQ4SWFoOWhiUS0yVzl2ZkhGN3dCVkJJVFpNalBNUEFKZk9MY213cWZuUmUwMEFTYkJPZFpubkx2ZDFJQi1rN0tKUTlVLW1pX09DejhTWTVtdXNobkxnM3JTcE83d3pPWEHSAW9BVV95cUxOdWotWVFuV0ZwN3JiTXhQX1dzTWZHSHI5YUZ3YmFoWl9sb0pMTHg5Q2NYbmtNc0F4NkhFZldiZFVvWFlKMUhOeTA0UjlKTWF2anY2eHFJS05ORzJfZkFLWmxSbmhoT3ltcE5FZ1RBTUU?oc=5",
+    "time": "2026-12-05 17:20"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "一提前一遲到！ 盧秀燕.鄭麗文同場活動不同框- 政治",
+    "url": "https://news.cts.com.tw/cts/politics/202612/202612053108853.html",
+    "time": "2026-12-05 18:05"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "現身台中巧妙避開盧秀燕！鄭麗文淡定回應逼宮：榮辱得失不放心上",
+    "url": "https://www.nownews.com/news/6898439",
+    "time": "2026-12-05 15:25"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-05 18:45"
+ },
+ {
+  "id": "20261205_1145",
+  "date_str": "2026-12-05 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "蔣萬安 蔡英文",
+  "headline": "Taipei City Government Apologizes After Using Tsai Ing-wen Campaign Music at Event",
+  "what_all_sides_report": "During a Taipei City Government press conference to promote Christmas and New Year events, the entrance music used for Mayor Chiang Wan-an was identified as the 2016 campaign song associated with Tsai Ing-wen. The Taipei City Department of Information and Tourism issued an apology, stating that an outsourced vendor mistakenly used the music, and Mayor Chiang stated that the city will hold the vendor accountable according to the contract. The Democratic Progressive Party (DPP) accused the city of copyright infringement and demanded a public apology and removal of the audio.",
+  "missed_if_blue_only": "The Democratic Progressive Party's official legal evidence collection and the demand for a three-day deadline to issue a public apology and remove the audiovisual content, along with political criticism from political figures.",
+  "missed_if_green_only": "The detailed contractual procedures of the Department of Information and Tourism's internal administrative investigation regarding the outsourced vendor's operational error, as well as Mayor Chiang Wan-an's responses to other political topics.",
+  "nobody_explained": "Neither side explained the name of the winning outsourced vendor, the specific penalty clauses in the procurement contract, or whether the music file was downloaded directly from YouTube by the vendor or mistakenly inserted by internal staff.",
+  "source_trail": "The issue started when internet users noticed and posted about the music during a live stream on the evening of 4 December. UDN and CTi News reported on the incident first at 20:52 and 20:58 on 4 December, respectively.",
+  "reliability_verdict": "The unauthorized use of the 2016 entrance music during the Taipei City Government press conference, the Democratic Progressive Party's demand for an apology with threatened legal action, and the city government's apology acknowledging the vendor's mistake are confirmed facts. Whether an actual copyright violation occurred remains a matter of ongoing political and legal contention.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTi News",
+     "Economic Daily News",
+     "CTWANT"
+    ],
+    "summary": "Emphasised that the city government admitted the error and apologized immediately, framing the incident as a technical mistake by an outsourced vendor."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "SETN",
+     "FTV News",
+     "TaiSounds",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised the infringement on the Democratic Progressive Party's rights and the issuance of a three-day deadline for an apology, criticizing the city administration for a lack of legal awareness."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "Up Media",
+     "Knews",
+     "ETtoday",
+     "TTV"
+    ],
+    "summary": "Emphasised both the city government's explanation and apology alongside the specific demands made by the Democratic Progressive Party."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 16,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安耶誕活動進場樂鬧烏龍 誤播蔡英文專屬神曲北市府致歉 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/510004/",
+    "time": "2026-12-05 10:56"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場播蔡英文專屬神曲 民進黨怒批侵權擬提告",
+    "url": "https://www.chinatimes.com/realtimenews/20261205001069-260407",
+    "time": "2026-12-05 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場被抓包「竟用蔡英文專屬音樂」！爆未獲授權 北市府道歉認了：廠商誤用",
+    "url": "https://www.mirrormedia.mg/story/20261205edi011",
+    "time": "2026-12-05 10:20"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安宣傳耶誕跨年竟用蔡英文專屬音樂北市府道歉：廠商誤用- 政治",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663625",
+    "time": "2026-12-05 09:27"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場播「蔡英文競選音樂」 民進黨怒喊下架：公開道歉",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276226",
+    "time": "2026-12-05 11:24"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安進場！竟播放蔡英文專屬音樂 綠控侵權氣炸北市府回應了",
+    "url": "https://www.knews.com.tw/news/A6E60CD90B362FE1B064DBC7ACE7959B",
+    "time": "2026-12-05 10:33"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-05 11:45"
+ },
+ {
+  "id": "20261205_0745",
+  "date_str": "2026-12-05 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "普發2萬 卓榮泰",
+  "headline": "Premier Cho Jung-tai Declares Refusal to Countersign NT$20,000 Cash Distribution",
+  "what_all_sides_report": "The Legislative Yuan passed the special act on sharing economic dividends, which requires a universal cash distribution of NT$20,000. Premier Cho Jung-tai announced his decision not to countersign the legislation. The Executive Yuan cited three reasons, including violations of the separation of powers and fiscal discipline, while opposition parties strongly criticized the decision.",
+  "missed_if_blue_only": "The specific fiscal gap details showing that the NT$471.4 billion required for the NT$20,000 payout far exceeds the NT$85.7 billion accumulated fiscal surplus, as well as legal constraints regarding budgetary powers.",
+  "missed_if_green_only": "The opposition's relative deprivation arguments questioning government subsidies to state-owned enterprises, alongside internal legislative policy maneuvers within smaller opposition parties.",
+  "nobody_explained": "Whether the legislature will face constitutional litigation or specific legal deadlines for responding to the special act following the refusal to countersign.",
+  "source_trail": "Business Today first reported the preview and background analysis of the decision on 4 December at 10:34, followed by PTS News and NOWnews reporting the premier's formal statements in the legislature.",
+  "reliability_verdict": "The Executive Yuan's decision not to countersign the special act and its three stated reasons are confirmed facts. Public opinion percentages and budgetary impacts remain matters of political interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Economic Daily News",
+     "China Times",
+     "CTWANT",
+     "Meihua News"
+    ],
+    "summary": "Emphasised that the decision goes against public sentiment and criticized the premier for undermining the legislature and leaving debt for future generations."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk",
+     "SETN",
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Media"
+    ],
+    "summary": "Emphasised that the Cabinet is defending constitutional separation of powers and fiscal discipline, noting that the NT$20,000 payout requires heavy borrowing while a planned NT$10,000 payout does not."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "PTS News",
+     "Business Today",
+     "NOWnews",
+     "Business Weekly",
+     "MNews",
+     "Radio Taiwan International (Rti)"
+    ],
+    "summary": "Reported both the Cabinet's three reasons for refusing to countersign and the opposition's criticisms, while outlining the timeline for the alternative NT$10,000 distribution."
+   }
+  ],
+  "context_notes": [
+   "The Executive Yuan is Taiwan's Cabinet, headed by the premier.",
+   "The Legislative Yuan, Taiwan's legislature."
+  ],
+  "names_to_check": [
+   {
+    "zh": "翁曉玲",
+    "en": "Weng Hsiao-ling"
+   },
+   {
+    "zh": "陳以信",
+    "en": "Chen Yi-shin"
+   }
+  ],
+  "reliability": {
+   "score": 93,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 8,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰不副署普發2萬 陳以信：非要跟人民過不去",
+    "url": "https://udn.com/news/story/6656/9920973",
+    "time": "2026-12-04 19:41"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "普發2萬不副署 翁曉玲砲轟賴清德卓榮泰：和人民頭家有仇嗎？",
+    "url": "https://www.chinatimes.com/realtimenews/20261204004440-260407",
+    "time": "2026-12-04 15:05"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰擋下普發2萬 藍黨團書記長轟：站在民眾對立面",
+    "url": "https://newtalk.tw/news/view/2026-12-04/1075436",
+    "time": "2026-12-04 13:52"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "12/05 各報重點新聞一覽",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxWTBJQ0R2M0JYa01VTEpsRG13ZWtGQTlDeU9lQS1IbC1KUzF6NHdPYXNPdk9ZeE9yQTc5eF9oT3J4djE5WjRCY291Qmg0cjYzYkgyczMyVloyckxkYlk5N2l4SWbSAWpBVV95cUxPdmlfWk04WnhxUnNpTi1YWVhpX1QwQWtYMWdXOEpvTDZsamF5ZFhKX0w0TGh6OE1UalQ4TmxjaGFLYndYQmhqRUdKYkxxRmtkc0NBRVQ5RHFnYVBDN3VFNG9PNXljS2FlYnpR?oc=5",
+    "time": "2026-12-05 06:26"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "The Epoch Times",
+    "outlet_listed": true,
+    "title_zh": "普發2萬元案 卓榮泰拍板不副署",
+    "url": "https://www.epochtimes.com/b5/26/12/4/n14900995.htm",
+    "time": "2026-12-04 21:17"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "卓榮泰又不副署！普發2萬沒了 許宇甄開轟：跟9成民意作對",
+    "url": "https://news.nextapple.com/politics/20261204/0C40E3D8121E2C4D718E66BA53A6B5BE",
+    "time": "2026-12-04 14:06"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-05 07:45"
+ },
+ {
+  "id": "20261204_1845",
+  "date_str": "2026-12-04 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "國防預算",
+  "headline": "Taiwan Parliament Committee Debates Next Year Defense Budget Amid Inter-Party Clash",
+  "what_all_sides_report": "The Legislative Yuan's Foreign and National Defense Committee conducted an initial review of next year's national defense budget. Lawmakers clashed over proposed budget cuts and freezes, with cross-party disputes erupting on social media between politicians over the review figures.",
+  "missed_if_blue_only": "The specific correction data provided by a legislator regarding the budget calculation denominator, and the Cabinet premier's statement that cutting every proposed item would leave national defense hollow.",
+  "missed_if_green_only": "The specific details regarding the Apache simulator maintenance cost overrun and the response from the Ministry of National Defense regarding administrative oversights.",
+  "nobody_explained": "Neither camp explained the statutory procedures or exact impact scope for the remaining reviewed cases and secondary consultations during the initial committee review.",
+  "source_trail": "The story started on 4 December at 00:00 when online outlets published initial reports on social media remarks, followed by morning and afternoon legislative and party follow-ups.",
+  "reliability_verdict": "Initial committee budget figures and public statements by named politicians are confirmed facts, whereas the calculation methods of budget ratios and the substantive impact of cuts remain political interpretations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "Economic Daily News"
+    ],
+    "summary": "Emphasised accusations that the initial budget reduction and freeze ratios were minimal and highlighted an Apache simulator procurement cost overrun, alongside the Kuomintang (KMT)'s proposed budget cuts."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Liberty Times",
+     "SETN",
+     "FTV News",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised a Democratic Progressive Party (DPP) legislator's rebuttal that calculation denominators and numerators were incorrect, while criticising the opposition for obstructing national defense."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "FTNN",
+     "MNews",
+     "NOWnews",
+     "ETtoday"
+    ],
+    "summary": "Emphasised comprehensive reports on the legislative clashes, budget review figures, and international defense budget controversies."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency.",
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 78,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 15,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 10,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "國防預算議題槓上 沈伯洋、黃國昌交鋒",
+    "url": "https://money.udn.com/money/story/7307/9920640",
+    "time": "2026-12-04 16:36"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌與沈伯洋臉書開戰！為國防預算互控帶風向",
+    "url": "https://news.tvbs.com.tw/politics/4060616",
+    "time": "2026-12-04 12:17"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "黃國昌轟國防預算「審了個寂寞」！沈伯洋：老師你的分母和分子都錯",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5662627",
+    "time": "2026-12-04 10:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "黃國昌批立法院國防預算「審了個寂寞」 沈伯洋留言嗆：分母分子都錯",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_101974",
+    "time": "2026-12-04 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "黃國昌稱國防預算刪凍比例低 沈伯洋：分母分子都錯",
+    "url": "https://www.mnews.tw/story/20261204sot1814001",
+    "time": "2026-12-04 18:14"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "再批馬文君濫刪國防預算 民進黨：攸關飛航安全也未能倖免",
+    "url": "https://www.nownews.com/news/6898232",
+    "time": "2026-12-04 16:42"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-04 18:45"
+ },
+ {
+  "id": "20261204_1145",
+  "date_str": "2026-12-04 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "盧秀燕 補選",
+  "headline": "KMT Figures Propose By-Election Bids for Senior Politicians, Prompting Response from Lu",
+  "what_all_sides_report": "Following the local elections, KMT members proposed that figures including Taichung Mayor Lu Shiow-yen and Legislative Speaker Han Kuo-yu run in upcoming legislative by-elections. Lu responded by thanking supporters and stating that the legislature needs new blood. Taipei Mayor Chiang Wan-an stated that the party has a nomination mechanism and emphasized the need for party reform.",
+  "missed_if_blue_only": "Criticisms from smaller parties regarding internal calculations to secure a legislative majority, alongside local grassroots opposition and actual winning-odds risks.",
+  "missed_if_green_only": "Grassroots demands within the Kuomintang for sweeping party reform and the maximization of opposition strength during thank-you tours.",
+  "nobody_explained": "The specific statutory schedules, exact vacancy handover dates, or detailed election administrative plans for the eight legislative by-elections.",
+  "source_trail": "CTS first reported Lu Shiow-yen's initial response on 2 December at 18:33, followed by expanded coverage on 3 December regarding Chiang Wan-an's remarks and commentary.",
+  "reliability_verdict": "Lu Shiow-yen's public statement that the legislature needs new blood and her avoidance of a direct run are confirmed facts. Interpretations regarding strategic motives, 2028 preparations, and commentators' recommendations remain political analyses and speculations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised strategic rationales, such as commentators' suggestions that running for a by-election could help build political momentum and create a turning point for a 2028 presidential bid."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "Newtalk",
+     "SETN"
+    ],
+    "summary": "Emphasised inside accounts and political challenges, framing a potential run as an uphill battle and highlighting internal party difficulties regarding the 2028 outlook."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party, which holds the presidency."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 9,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "「五虎將」戰立委補選？盧秀燕表態了「國會應該注入新血」",
+    "url": "https://www.chinatimes.com/realtimenews/20261204001867-260407",
+    "time": "2026-12-04 10:23"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "影／國民黨立委補選有人建議她回鍋 盧秀燕：國會該注入新血",
+    "url": "https://udn.com/news/story/125082/9919619",
+    "time": "2026-12-03 20:22"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕選不選2028？陳學聖：選！不會改變",
+    "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5662570",
+    "time": "2026-12-04 01:08"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "接國民黨團總召？被點名「親征台中立委補選」 盧秀燕1理由表態了",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6bXdGbEFvSDF3OEhXblV1ZXY5SjVuMjg4d2g0R2tERzdLd0JUOHhPLVk5dS1Sb1BLWkVuaHRnVlUtMjNnZzkxTElyRHFxT3NuU1dUeFRmTXdZbmc?oc=5",
+    "time": "2026-12-04 11:37"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "國民黨立委補選布局 盧秀燕：國會應注入新血",
+    "url": "https://news.ebc.net.tw/news/politics/583843",
+    "time": "2026-12-04 11:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "拱盧秀燕補選根本「叫博士重讀大學」！江和樹揭背後盤算劍指白營",
+    "url": "https://www.nownews.com/news/6898092",
+    "time": "2026-12-04 09:55"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261204v3",
+  "generated_at": "2026-12-04 14:25"
+ }
+]
