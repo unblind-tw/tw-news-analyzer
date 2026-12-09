@@ -18,6 +18,7 @@
 | app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |
 | threads_post.py、threads_card_template.html | 晚報自動發 Threads（含圖卡） |
 | news_history.json、news_history_en.json | **報告資料，機器人每天自動推 3 次，PR 不可以改** |
+| archive/ | 每期報告的永久封存（archive/YYYYMM/<id>.json＋archive/index.json），機器人每期自動寫入；官網單期報告頁 /r/<id> 和網站地圖讀這裡。**PR 一般不要改**（12/10 第一次從 git 歷史補齊，用 scripts/backfill_archive.py） |
 | tests/ | 離線測試；tests/data 是固定的資料快照 |
 | .github/workflows/ | auto_news（早中晚報）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
 

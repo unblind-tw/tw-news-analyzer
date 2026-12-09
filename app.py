@@ -887,6 +887,13 @@ else:
         # 第一排：獨立橫幅卡片顯示本時段最大議題
         filter_note = f"・已排除 {excluded_count} 篇轉載入口" if excluded_count > 0 else "・僅計原生媒體"
         fulltext_note = f"・深度讀取 {fulltext_count} 篇跨陣營內文" if fulltext_count > 0 else ""
+        # 20261210：每期報告有獨立網頁 unblindnews.com/r/<id>（官網伺服器輸出，搜尋引擎讀得到）；儀表板嵌在官網 iframe 裡，用 _top 整頁開
+        report_id = str(current.get("id", ""))
+        page_link = (
+            f'<a class="topic-meta" href="https://unblindnews.com/r/{html.escape(report_id.replace("_", "-"))}" target="_top" '
+            f'style="display:inline-block;margin-top:6px;">📄 這期報告的獨立網頁（可分享）</a>'
+            if re.fullmatch(r"\d{8}_\d{4}", report_id) else ""
+        )
         st.markdown(f"""
         <div class="topic-banner">
             <div class="topic-label">🔥 本時段最大政治議題</div>
@@ -894,6 +901,7 @@ else:
             <span class="topic-meta">
                 📅 {html.escape(str(current.get("period", "")))}｜{html.escape(str(current.get("date_str", "")))}（跨媒體比對 {len(sources)} 篇原生報導{fulltext_note}{filter_note}）
             </span>
+            {page_link}
         </div>
         """, unsafe_allow_html=True)
 

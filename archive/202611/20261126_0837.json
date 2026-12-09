@@ -1,0 +1,251 @@
+{
+ "id": "20261126_0837",
+ "date_str": "2026-11-26 08:37",
+ "period": "早報",
+ "topic": "美301調查",
+ "article_count": 30,
+ "fulltext_count": 2,
+ "report": "### 🎯 本時段焦點政治議題：美301調查\n**【多方對照事實摘要】**：美國貿易代表署（USTR）於美東時間11月25日公布針對14個經濟體的製造業結構性產能過剩301調查報告，認定台灣相關產業政策對美國商業活動造成負擔，並提議對台灣課徵最高15%關稅。行政院隨後表示，台灣獲建議稅率為15%不疊加MFN，且不再疊加強迫勞動301關稅，與日本、韓國、歐盟等同屬最低稅率級別。此為建議措施，最終定案前仍須經公眾意見徵詢（至明年1月5日）及公聽會（1月25日起）等法定程序。\n\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍營先發點出問題，綠營隨後強調最低級別。\n\n**【當事人表態對照】**\n- 🏛️ 美國貿易代表署（USTR）：認定台灣9項產業政策具「不合理性」，損害美商業利益，提議課徵15%關稅。\n- 🏛️ 行政院 / 台美經貿工作小組：台灣建議稅率15%不疊加，屬最低級別，將持續鞏固談判結果。\n- 🏛️ 美國最高法院：2月判決對等關稅法源依據失效，導致美方啟動兩項301調查替代原法源。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 【立場分類】 | 【本次上榜媒體】\n| 【立場分類】 | 【本次上榜媒體】 | 【主打敘事框架與具體引述】\n| 【立場分類】 | 【本次上榜媒體】",
+ "sources": [
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "301調查結果出爐！美打擊產能過剩 擬對台課15% 對中加徵20%關稅 | 國際焦點 | 國際 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BREgtSHc3SnY1YVVMZ25EY2FrT0ZNc00xb3BhVzUwZHRBbVhkZnlmbUxVa2RxRy1ZQTFQel8xMUJmRXlmVjBScVZCaWZOS3RXbDNNNml1YVBTX0x4RjlvcGhxWDNBTURqMTd5N1h6cW9sV3QzMDE0?oc=5",
+   "time_str": "2026-11-25 21:37",
+   "timestamp": 1795613849.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "美301調查出爐擬對14經濟體加關稅　台灣協議稅率至少15% - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYklZTFJiZEVta3Z4U3l4Rm1NRF9EWG9DN1JWeS1wWFVicTI0OFVTZGdlVVhlRnR4TmhVdHZ1dFJXd2Izd0FIREhaOENOWXl1T1lQR1BIeWg2UFNhQlJ0b3FLMU9QNTRlTU54TC12N19DSExnT216d3UtUW1tZnRlMNIBX0FVX3lxTE9Va1lZQy1pdlUxTnFxQlF5bWFmSXNkZHY5cnRjWEh1NjVWSk9MS0FJdVRYRVc2M0hVclFQSFhQTmFQejdpNTlXWERoNUZxcjRadjdBaW8wRXp6X1BKM1Bz?oc=5",
+   "time_str": "2026-11-25 21:45",
+   "timestamp": 1795614324.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "美301調查結果出爐！將對14個經濟體加徵關稅 台灣協議稅率至少15％ - 知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44UmZJbHZsQ3RacVcxemhnb1ZRZlBwN3R0Z3g5MXdycjVoeU5PRk9rUlNnZjBVYW51WnBFREZwcmtmZVRmeFlQVGtINUJ3M3VNZldiUkFXYl9GTGhxMXFUdGtNRk1qMUZkVWlLQ05lWQ?oc=5",
+   "time_str": "2026-11-25 21:53",
+   "timestamp": 1795614780.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "美301調查點台灣9問題！認定損害美商業利益、提議課15%關稅 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/world/4056217",
+   "time_str": "2026-11-25 22:30",
+   "timestamp": 1795617000.0
+  },
+  {
+   "source": "短新聞SHOTNEWS",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "美301新關稅點名台灣 稅率上限15% - 短新聞SHOTNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YX1dJcnFZUnJfSFJ5aUNXQXJnbU12WDRORWdvZ0Zldm1pYmJySTF0dnVvY3ZsN0RZeDVycmVGN1Nid1NKdVB6bnp1OC0teFE1RFQ5eQ?oc=5",
+   "time_str": "2026-11-25 22:54",
+   "timestamp": 1795618440.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "美301調查／擬對台課15%關稅 政院今早8：30開記者會說明 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4056231",
+   "time_str": "2026-11-25 23:46",
+   "timestamp": 1795621560.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "301調查出爐 美擬對台徵最高15%關稅 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55aUVLNVllSDdSQkEyMWZZVWtzTDNRc192MHJjN1J1VWUtR2l1UHpIQi1kRzNZSXotLTQ4d19JOUxRMTZ1R3JyWlJJbFZiTVVs?oc=5",
+   "time_str": "2026-11-26 00:05",
+   "timestamp": 1795622730.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "美301調查出爐擬對台稅率最高15%、特定商品可豁免| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uem1yV2JlYjcxVWJBd0lFQkZhd1hxZE8xZmJpQ2txc3h0eHdhVldlNC1pN2tCeGhQX19Vdnh1RkFoUUE2WXpIaHRRaHhucGlLeVBsQVNIdWgxWkVxcDlB?oc=5",
+   "time_str": "2026-11-26 00:13",
+   "timestamp": 1795623180.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "301調查擬課台15%不疊加　政院：屬最低級別 將持續鞏固談判結果 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44aWxWZWtUQ29ReXdHNjNoaTdwQ0JNdEhORjM5T0dFNV9WemU3SHZRQzdSQ0l1bmZ2bHNFMXVGRndMWTRWc2NBLWFwYUJucDFp0gFWQVVfeXFMT3NrRmpUUHFUSHlmZWNENnkwTjB4MS0ydUlwaTVubHhvS3E3VXhlbHE4UEM2X1hZalY1OWNzWUZlUkpJQU5mTU95OEVLREVRZTdGTEJGUUE?oc=5",
+   "time_str": "2026-11-26 00:53",
+   "timestamp": 1795625615.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "美301開鍘擬對台課 15% 關稅 對14 個貿易夥伴加稅 對陸疊加20% - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16NE1NcHFKcnZnQzBFck1LUEpXX1FXMlN1MmFMbkFMTnVtdi1PTjVpTC1MV0JnTTdORDZJWjZCNnRuWkU4TGJxWGJzTVR4NF9VOXo1aUpwWm5IZ9IBX0FVX3lxTE1SYWFCemNYVWN6bmNtS3pGS2U0LUY0ZWZtVExhSE1scWd1V2xsXy1KRE1zMmFnN0Q1aDdhaXRyV3JTUWdlcFZ0SGVyNFZwNUJhUUF6Z2dHeGRsaDdhN05V?oc=5",
+   "time_str": "2026-11-26 01:32",
+   "timestamp": 1795627945.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "美301調查對台稅率最高15％ 政院8點半將召開記者會說明 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JYkpGcjl4MjFjRFNxZ290VUg3TjJ4UWtiREp3VHB4d3V5a2w0eHlmRWVMXzcyQzZhMHVBODJBM2NncEdPV1g5bFphUWtndV9haWpJeDZWNHRpdnRvdXFrZEZsbzlIR2dLZUs1YUdhNNIBb0FVX3lxTE9JYkpGcjl4MjFjRFNxZ290VUg3TjJ4UWtiREp3VHB4d3V5a2w0eHlmRWVMXzcyQzZhMHVBODJBM2NncEdPV1g5bFphUWtndV9haWpJeDZWNHRpdnRvdXFrZEZsbzlIR2dLZUs1YUdhNA?oc=5",
+   "time_str": "2026-11-26 01:39",
+   "timestamp": 1795628360.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "美祭301調查 政院：有信心維持15％稅率不疊加 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IRFE0UXozQzdGUXhwQTE0cEF6Z2NGQnRZcDF5MUNrQ0gtQW8wc0xtSmo2OEVpdHVMY3BXYXp0enNIaF82UHhGaFlBajhncDM40gFWQVVfeXFMTWJuRWE2YTl3S2NhMUp1OVBVM1FLLTZYaF9KVjR6ZFpnR3BGTEtYVGo4NzFPYmRQa3dTYXZIMXNTV1JaNnBjb1pEZkJsOHhCaTVCS1cxMlE?oc=5",
+   "time_str": "2026-11-26 01:42",
+   "timestamp": 1795628570.0
+  },
+  {
+   "source": "TEEPR 亮新聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "美301調查出爐「稅率最高15%」台灣半導體擬豁免 - TEEPR 亮新聞",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUUh0M1EwLWt3M0t3clRSdHMtOElmVlhQNlllaHpEdXBoNl9seUhRSGwyMnZXbFZob01uYTY4dS1MUGRjRkFyYnJuVE9YS0xaanphT3Q0SENETUJmNGRTUjNwZGYzVVR0UkhOUFowVEFSWWEwNG5CQnJsdU5LcHdlTFFiMFJmWWxGZUZaNFZlSXRoSDd5SFVmWS1zSEp6cjZOblEtcVlnWEZ1ODF0WnYzRmlsQW1ocElPNUFvNUlHOUVFMkZzMU92MUVpUGVxZlBhazl5X1dvM2k3eF9wQlo3X1BmMGJXV0E0X2FLT2xKY2k1QmFKNzhtam15QmI1U2hZRjY0dzh3andyZVBsMnhmVG15d2V1N0d4bjhKNnp1VFpObEhlVXRLcm1UNEdrSEtxVmwxT3dQaDNCeFNCdlJaN01IWjY?oc=5",
+   "time_str": "2026-11-26 01:42",
+   "timestamp": 1795628570.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "美產能過剩301稅率15％不疊加 政院：並非最終稅率 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tZThmVUMteEtOcWliYjA0MEVjOGJOWl9iLWNpaThmNWQzQmNrRVAtNHlIaENzd0NFM3lRcGt2aTY3UmJXSWg1bnJJLURRZUhl0gFWQVVfeXFMUEtzNDJGY0ZTSkEyOXpoM25vZmFqRUMwTDdzdmtJVUxsS0xPSEx0YU5aQUw5OW9YTUFFVnRBR2lTb2FFa2lWVmNUaTR4ZTFjUFJwU3I2M2c?oc=5",
+   "time_str": "2026-11-26 02:33",
+   "timestamp": 1795631606.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "美301開鍘！擬對台課15%關稅、對陸疊加20% - UDN",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wWDMtWVZsd2ZQUGUzQWdEeERHV1pkV2NqQk5tOVY5MmdNeHNhbHd5MkhQNUNhb0hBUHJOQzQxS0E5b191UXBoSWFKTVg0VGhzNExNS0tUd21qaUxNZmI4NWxpeDQ0SHBXQ0wzV1dMd3FCZw?oc=5",
+   "time_str": "2026-11-26 02:34",
+   "timestamp": 1795631695.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "美301關稅出爐》關稅15％定音符合政院預期- 日報 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lN19peS1PcmctTFg4OHlDZzdGX2FnRUpDTE50WVRHYTVVeWxLaGMtcTQ1ZkhRR3lxNTZXUXBRT1ktLWs2cUJRcVVQbm41NFZtdzhCRm8xRGkxQTlqUG00?oc=5",
+   "time_str": "2026-11-26 03:00",
+   "timestamp": 1795633200.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "美301關稅出爐》台產NB擬免加徵雙A仍看產地- 日報 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iX3dfaWdDeXdncFV4Y0ZfdUIxcjZjbS1selRIaUpfYnFMeHVMbWI5SlFaZkg0WERzeVJfbGo3dkx3LUkzNk9lb01NTlRzdUl6ZUpJS0d5eXg4V0JyYkxR?oc=5",
+   "time_str": "2026-11-26 03:00",
+   "timestamp": 1795633200.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "301調查擬課台15％不疊加 政院今早親上火線說明：持續鞏固既有談判結果 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fZlRRT1AyREtBeXFTeXhBRDNBZkQ3VFN0ZnluWUJWak9EWmtYVVdoWFZISVI0SGxHLWQ4Q2NkUGxWMkU3T2lWNE1LS2ctdlJOX1BlVGJ2Z3ZXWjE1eEJXTkdKSkRLQVVIZl9kNUJB?oc=5",
+   "time_str": "2026-11-26 05:47",
+   "timestamp": 1795643262.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "11/26國際早報｜美301擬對台灣等14經濟體加稅中國恐40%、川普稱赦免黃仁勳「始終是一個選項」、立陶宛總統要查議員訪台行程| 國際中心| 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41OFBpNlhWNzIwR084T3lEaWNBYkdQWEpNZk5lQlRhc3g4YUJoWkRUVExNZmJSTE1tSGpuUk96QWl6UWhTTnJTd3lkYWdjQQ?oc=5",
+   "time_str": "2026-11-26 06:21",
+   "timestamp": 1795645260.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "美301調查點台灣9問題！認定損害美商業利益、提議課15%關稅 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqcG5ubG0zNEhES0RoMjlCWExxVy16cjJoRUNhOGlOSmZ1b00yb0trN2hHM0VlVk5rUEJLZm1wS2ZZQWNXV0s3Z3FlVTdRVmM?oc=5",
+   "time_str": "2026-11-26 06:30",
+   "timestamp": 1795645800.0
+  },
+  {
+   "source": "鉅亨網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "美擬對14國課產能過剩關稅 台灣建議稅率15%不疊加 - 鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lODlKVC1OLTIycTBaRHhQeElzcHMzazJ0eWxPLW1wOGxrS1VuY1hTdVFZdlVBUDJRX2tkWXNFT1M0RXRiOF9UWFJmZk9WSWM?oc=5",
+   "time_str": "2026-11-26 06:41",
+   "timestamp": 1795646475.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "快訊／美公布14國301調查！台灣獲最低「15%不疊加」 - 東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oa0tobDBiVEpFOXN5SlRWR0VFQmQ1RHdodHdWeUViWDVxY25kcjdlNHlVS3BXVTBCbWwyM0tGaUJYM2pDVWE2QTRXU0ZMNEhjNmxkZ2Rfaw?oc=5",
+   "time_str": "2026-11-26 06:52",
+   "timestamp": 1795647120.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "美301調查政院：台灣建議稅率15%不疊加級別最低| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbTFVZHBOZkJpVzdfaHIwQXdRRTVOWE9jLVZPZ2xJRkIxYlZwOHZQdDhoMUFkUVhvQUFPV0VPZFFXeGkzNlJ6UlZpY1BFaHEzMU8wUEZtUnI2Zm5sZVd3?oc=5",
+   "time_str": "2026-11-26 06:59",
+   "timestamp": 1795647540.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "直播／美301調查台建議稅率15%不疊加 鄭麗君8時30分親上火線說明 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBva1oyajN3TUF6R0pJTHRzSUZrYnNNMTQ2VDYzYzJnMHVibW9tcHBSWkM3alN1c3NvRGxFbXVERlFpelBwQlRIYkZDZ3ZfM3B40gFWQVVfeXFMUGF4eGdPMXR2NmgwZS1QNHRQRkpYSTJ6UFVsYURjRkZwVEw4RS1XUXFyQVdKMzZRUVVUR3puNWVuUVNRNHpFTkxQaWNjcDgtQXdTRmRyV3c?oc=5",
+   "time_str": "2026-11-26 07:44",
+   "timestamp": 1795650298.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "早安世界》美301關稅擬對台課最高15%稅率特定商品可豁免| 生活 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XUUEyR3F0cm1BblFVRnRibFp4eVdWdkp5VEoyVThzSURMRjF4QVhrS1BHdXBoQnhHeVNUaVEwVzBiX3RWcWcwRmxKRlRsVEdoMWV3Z29KWGdaOTJYa3k4?oc=5",
+   "time_str": "2026-11-26 07:45",
+   "timestamp": 1795650300.0
+  },
+  {
+   "source": "富聯網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "《經濟》美301調查建議稅率 台灣獲最低級別15%不疊加 - 富聯網",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2JBLXoxVUxhQzIxcEpsWFNwTEJiVGRDQnVYd0Vyc0pYV2hyeDYwM2o1ZTF6dnMwSzRDZjZhRnBTTThBazNuR0JneFJUZGZiQ0prSFNqQXZUNGRlNGFCdEw1dFBPalNvVURjWnBBRDVPcTZiUVIxeTRDU1VmM3FKYXpXSTdDMHJw?oc=5",
+   "time_str": "2026-11-26 07:51",
+   "timestamp": 1795650660.0
+  },
+  {
+   "source": "鉅亨網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "iPhone、晶片暫列美301關稅豁免！台積電、輝達鬆口氣 越南製AirPods恐遭課最高35% - 鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CNmUyYlRYeUtabGJncUpjdjM0SmR0OFljeXY5clplb0gtTV9sc1ZBY3JCZjZGRFgxWVIyZVVrb1lFZlpvOFFjWHhwQTV5Zkk?oc=5",
+   "time_str": "2026-11-26 07:55",
+   "timestamp": 1795650925.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "直播》美301調查對台稅率最高15％！行政院今天早上8點半召開記者會說明| 政治 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-11-26/1073775",
+   "time_str": "2026-11-26 08:09",
+   "timestamp": 1795651742.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "感恩節前美科技股走弱301新關稅成台股變數| 證券 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43bkhucjNyWXgwQXRpOUdrcmJzcFg3TC0ySnRkS2Fza3Yzc1k5aGZXR2ZiRGM2WFYweUNHSzRwOEdBOXRKcHlMQ2ZjRG1QNnVvVnN5RllpTDBFX3NBemc?oc=5",
+   "time_str": "2026-11-26 08:10",
+   "timestamp": 1795651800.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "美301調查擬對台徵15%關稅！政院08:30記者會 鄭麗君親自說明 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfa19qbTVTd2dlaVdLb1FVamNHRDQ2eVo4OUF6ZWJRTmh1Y013MG5wMkVRWnA0X0hTdzUxQjNGX201RVI3SjMtWFdhNnI5eDh0TklhelBlUXVMV1pvOFBpYg?oc=5",
+   "time_str": "2026-11-26 08:15",
+   "timestamp": 1795652100.0
+  }
+ ]
+}

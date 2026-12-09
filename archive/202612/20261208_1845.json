@@ -1,0 +1,271 @@
+{
+ "id": "20261208_1845",
+ "date_str": "2026-12-08 18:45",
+ "period": "晚報",
+ "topic": "核能 政策",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "google": 24,
+  "bing": [
+   6,
+   11
+  ],
+  "bing_new": 14,
+  "relevant": 37,
+  "dropped": 1,
+  "relevance": "ai",
+  "fetchable": 11,
+  "tried": 9,
+  "page": 7,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：核能 政策\n**【多方對照事實摘要】**：九合一選舉合併公投第22案以743萬張同意票通過「廢除非核家園」，國民黨召開記者會要求行政院在3個月內依公投法提出修法與核能占比計畫，並質疑政院遲未動作；行政院長卓榮泰則在立法院回應，現行到2035年的能源預估雖未納入核能，但若核二、核三自主安全檢查確定可再運轉或新式核能可商轉，將重新調整能源配比。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以743萬公投同意票為據，施壓政院限期修法與提核能計畫\n**【當事人表態對照】**：\n- 🟦 國民黨文傳會主委陳以信：強調公投通過是政策改變的開始，要求政院全面盤點法規並在3個月內提具體計畫。\n- 🟦 國民黨立委王育敏：批評卓榮泰稱光電與核電是多餘議題，要求依公投法第30條與工商界期待速提核能占比。\n- 🏛️ 行政院長卓榮泰：表示2035年前能源規劃暫未納核電，但核二、核三若安檢通過或新式核能商轉將調整配比。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|經濟日報、UDN、風傳媒、聯合新聞網、工商時報、CTWANT、中國評論新聞|聚焦國民黨團「743萬票廢非核家園，促政院速提修法與核能占比」記者會，強調公投民意不容忽視，並引述卓揆稱2035年前暫不規劃核電但條件符合將調整配比之說法（見聯合新聞網、工商時報報導）。|執政黨面對743萬張公投同意票仍消極以對、且且戰且走，政府必須加速修法並明定核電占比（見聯合新聞網、風傳媒報導）。|\n|泛綠傾向|三立新聞、鏡週刊Mirror Media|三立報導核安會預計119年完成SMR技術文件作為政策參考；鏡週刊則報導國民黨召開記者會批評政院遲未提修法、喊話「政府不能夠只靠一張嘴」（見三立新聞、鏡週刊報導）。|政府正依程序穩健推進SMR等新式核能技術評估，在野黨則持續藉公投結果施壓行政院（見三立新聞、鏡週刊報導）。|\n|公媒／通訊社與商業綜合|關鍵評論網、香港01、世界新聞網、元丰傳媒、TVB、報新聞 Mega News、more-news、LIFE 生活網、上報、台灣好新聞、中央社 CNA、maygoddejia.com.tw、大紀元、VOCO News、翻爆|多方報導卓榮泰在立法院表示核二、核三若安檢確定可再運轉將調整能源配比，以及關鍵評論網探討公投第22案題目邏輯與政府執行的深層算計（見中央社、關鍵評論網報導）。|核能政策調整需視安全檢查與新式核能商轉進度而定，公投文句邏輯也將影響政府實際執行方式（見中央社、關鍵評論網報導）。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對行政院長卓榮泰關於能源配比的表態，泛藍媒體如聯合新聞網與風傳媒側重於「卓揆坦言目前到2035年未納入核電，但若核二、核三安檢可行將調整配比」（見聯合新聞網、風傳媒報導），藉此凸顯政府現行規劃與公投民意有落差；而公媒中央社與商業媒體則平實報導卓榮泰說明的完整前提，即「未來若核二、三安全檢查確定可運轉再調整能源配比」（見中央社報導）。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n本時段由泛藍陣營主導議題設定，透過召開記者會緊咬「743萬張公投同意票」的民意正當性，強力施壓行政院必須在3個月內提出修法與具體核能占比計畫；執政黨與公媒體系則以國會質詢回應為主，強調核能重啟必須建立在安全檢查與法規時程（如SMR技術文件）的前提之上。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體詳細報導國民黨團要求政院限期提修法的訴求，卻漏掉了核安會預計於119年才完成SMR（小型模結式反應器）技術文件的具體時程規劃與技術審查背景（見三立新聞報導）。同時，藍白報導也淡化了核二、核三廠重啟前必須克服的核廢料最終處置場「10年未定」的結構性難題（見UDN報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體聚焦於在野黨施壓修法的政治動作與口水攻防，卻漏掉了國民黨提出「能源即國安、算力即國力」以及工商企業界希望核能占比達到20%的具體產業訴求（見more-news報導）。此外，綠媒亦未深入探討公投第22案題目文字邏輯（「使用核電以廢除非核」）對行政機關後續法律執行的實質影響與潛在爭議（見關鍵評論網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月7日由關鍵評論網與UDN率先發布公投題目邏輯與立法院預算中心關於核廢最終處置場的深度與調查報導；隨後國民黨於當日深夜至12月8日舉行「公投同意廢除非核家園，政院不提修法藐視民意？」記者會，引發聯合新聞網、經濟日報、鏡週刊等平面與網路媒體跟進擴散；同日（12月8日）行政院長卓榮泰在立法院接受質詢時針對核二、核三安檢與能源配比的發言，則成為中央社與各大商業媒體的即時焦點。\n- **🔗 真正消息源頭判定**：本波新聞的兩大原始起點，一為中央選舉委員會公告公投第22案獲得743萬餘票過關的法定事實，二為中國國民黨中央黨部於12月8日針對公投結果舉辦的公開記者會。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭論是否應立即修法與重啟核電時，皆刻意省略或未深入交代我國高階與低階核廢料最終處置場址至今「長達10年未定」的法規僵局與地方自治條例抗拒問題，導致「重啟核電」在實務操作上仍缺乏完整的法定場址配套。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自國民黨記者會發言人、國民黨立委王育敏、行政院長卓榮泰及核安會等具名機關與首長。\n  - **跨陣營共識（22/25分）**：公投通過票數、政院對2035年能源規劃的表態及朝野對立事實，獲藍綠及公媒等多方共同報導證實。\n  - **具體數據與文本（23/25分）**：報導引述了具體的公投同意票數（743萬票）、《公投法》第30條及立法院預算中心報告。\n  - **單一來源風險控管（20/25分）**：部分政黨記者會的單方批評（如指控政院跟死魚一樣）帶有強烈政治立場，需對照行政院在立法院的正式答詢以平衡觀點。\n  - **查證結論**：公投案通過票數與行政院長在立法院的答詢內容屬於「已確認事實」，而關於修法期限的政治攻評與政策落實的可行性評估，則屬於「政黨推論與待觀察的行政執行」。",
+ "sources": [
+  {
+   "source": "關鍵評論網",
+   "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
+   "title": "公投過了，題目邏輯還重要嗎？拆解第22案「使用核電以廢除非核」的深層算計 - 關鍵評論網",
+   "link": "https://www.thenewslens.com/article/271512",
+   "time_str": "2026-12-07 00:00",
+   "timestamp": 1796572800.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立法院預算中心報告：核廢最終處置場 10年未定 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OalI5Wk5ReWNDWEpDUkM2aWx4SXJ5Z0NlUjkwR0xvZnVZcThrbUpid1RudEo3OFJoV0VEZW5DWVNTYmItVHdmYzZjWUxPbU5T0gFWQVVfeXFMUFhlNVNSTnhsejdqV1V2YWtyclNlemp4ckxMRmtBYWk3amx6RVNZVjBEVjZJUEdpTzJiLTJjbFJZVzBoamcyc211bzJQcEZleWo5VFBPbEE?oc=5",
+   "time_str": "2026-12-07 00:00",
+   "timestamp": 1796572800.0
+  },
+  {
+   "source": "香港01",
+   "bias_tag": "境外媒體／香港網路媒體（仍須依當篇用詞判讀）",
+   "title": "運輸署收緊改查冊政策 記協覆核敗訴 官指涉公眾利益毋須付訟費 - 香港01",
+   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNNnhUYlhIVUFrdUNVSWE5M004WFdsMUw0TmNORVJlaUxGWHVQaE96MlAxaWxJTnNqRzl5Rm4xWGlDS1YxZmdtQ1ZjRFloLTlJS2lWbXJKZDJJWjhXT3dxWWQ3eHFLSXBpOHZrRWxLLUhfQTZOVzJMaXpHZ1ZYaWRiSko5SzFWOHpsNk1HUHpRc2FwXzNSUXlOOURBNno1aG11UzE4OWlZM1ZjQmZlZHBFYVRic09YVElZVzlxR2pmaHFJZGRSOWhDcFY0SGJsVjg4bDZFQ2R6aDRhTGxSNzJHVXVkRURCcU5udGFkajgyRVpsSGw2UGl0cGk5aDRqNjRsckZzeHpibG50WkNqTXloYlRncF9jWWhGa2xMS0RsZGRTdlBMZUF3X05La3F6cFBRd1lKLUxISzNHdWVzUjhBTDVLQWdVWG5CejlfQUZ2RUxBMTFQS0hGUDE2MjBnY2ZubURMQmROa09pVV9jR3YwRjEtSEpGN0Qzd1dVV0ZpS29QVFpfbnp3MkplTVJ4b09tN19oLTdITEZNeXJzc3RzUnkxaC1PRTgyb09kQ2FJRGdlNC1CUmFFcWl4ZXlaeVNlOEZ3aks0TEY?oc=5",
+   "time_str": "2026-12-07 12:15",
+   "timestamp": 1796616904.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "廢非核公投過關 藍將修法以「低碳」取代非核家園 - 世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iTVZXanc3V3J0SF94OVhtYU1LSEU2VHJQR1ZLc0JGVHVkeVV1a3MxekNHNHRTMng5WEtkc1dpLU9ZMU12NlNxdFpQLXhsdWdqa1FsTGVoQUxWUTNNel9hSXNn0gFnQVVfeXFMTkFGTE1ZTkpUME0zUmJ4WWdEOWIxX01HMVBQRVk5UkViZ2E1YVI2aVNZdzdvQTR0aWJ5Qm9PYTRSQkExNzc3SXd2NWdfdWlaM0VWNGhzeVI1ZnkwTHN6aU8tcVo4cE0ydw?oc=5",
+   "time_str": "2026-12-07 14:29",
+   "timestamp": 1796624940.0
+  },
+  {
+   "source": "元丰傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "葛如鈞立委表示：核能三原則早有答案. 企業設SMR怎麼審？ - 元丰傳媒",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yLXc1alNNeUF4aExMM2h4aEx1eUNfcW0yTXZrZ1lvcGxGai1FOTlJWnBpdXVJUi0zZHZKS2pWMWFkSjFETU9QalZ4Um1WcjJqMGZ0NDUzYVNCRm56b0JWUFZ3VTBYM253V29QalZn?oc=5",
+   "time_str": "2026-12-07 17:06",
+   "timestamp": 1796634405.0
+  },
+  {
+   "source": "TVB",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "世界觀｜中方朝核政策模糊化？ - TVB",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONno0cUJ4dlpPM2hTc08xSGV1R0FYYmcyZExOWERmQmxlUW52cHBVbHFwOHB0Y1hQWHViTFNTN0Y1UHFhUVdRYTRJSmpHWUVxcGpaZlVaN3BuV3BlaG9Jd3dsdVhuNXFUdFdHQnQ4LWEwSmFFaks4bl91MEhkWFo4cE9uZ05OcW5OQ2NHU1BLSUFUS29KV3pfSnFJa1FHVFZCcE1zaDFId3ltQmcxS1RkbS0yUjY4MjBkX3ZwSFpvT2pBTUVjc3JxZzFiUzBaWVFlRTNQdG14Yw?oc=5",
+   "time_str": "2026-12-07 19:20",
+   "timestamp": 1796642400.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "核安會：預計119年完成SMR技術文件　作為政策參考 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tXzBaUWF0RDZqRHMtWVhrcEM3LVhZc2lJWnBtOGRWV2s0Z0stb0Y2OWNRU3VXUmsyU3N1VjRuUU1pTGlodWRjX9IBTEFVX3lxTE5CbkVGbnk4TXNlR3lIb04wVUlmMWQ3T1g2RzJZdmREcWlNZUhfb0hwTEJJNU42VWJuTDM0VE5GY2ViaFN4Y0c1d3FEUHg?oc=5",
+   "time_str": "2026-12-07 21:00",
+   "timestamp": 1796648400.0
+  },
+  {
+   "source": "報新聞 Mega News",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "核安會預算同編除役與再運轉 羅智強批政策矛盾 - 報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdWNSUG1uaDI2TVBfczZtbGx1bmFsNVViaGQ2eXhaWDFxbkE0MWVfUld5M2pZemY2WHZ2cUpOckZDS0U4Yks1S25QMGtvOU0zalEzRVhDR1l2aXFUazJFVTJuNTU4eTdmalhrVGZ2RjlTNDRBU205aTFkUi1ENGxWcmNlaUZkWFRqZ0NiOVQ0WkZjcThQSEJzYkVULU5makxhb1dsaEhNSTlYVHAwY2NKYm9VR0FjQzU1WnNVQlBtVjFMUnlETmZhX0liUFlpRkh1eU5MZF9KekxORWRPdVdqYXAxUVYyTzB1ZjFMQnl1Q3dFcWxKSnRuR1hpdXp6Vk1iY3haYUZET01NdFdzZ1BhWTlwb0c4WTFoLUJOSk8zNnRIemxkbjY4NnZfR0t0UXFBbkZxX1BSbnpNYmNBcXRFandyVUc2VWpNQ2VMWUpXWGZDaFJ1M3gzWW1ya1Jza3I3Q2hoSm1HQQ?oc=5",
+   "time_str": "2026-12-07 22:15",
+   "timestamp": 1796652947.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "743萬票廢除非核家園 國民黨促政院速提修法與核能占比計畫 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9927177",
+   "time_str": "2026-12-07 23:57",
+   "timestamp": 1796659020.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "核電納入發電結構？卓揆：2035年前暫不規劃 將視核二、核三再運轉進度調整 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20261208701162-430104",
+   "time_str": "2026-12-08 00:00",
+   "timestamp": 1796659200.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "743萬票廢除非核家園 國民黨促政院速提修法與核能占比計畫 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9927177",
+   "time_str": "2026-12-08 01:49",
+   "timestamp": 1796665740.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "核電要回來了？卓榮泰：核二、核三若確定可運轉，能源配比將重新調整 - 風傳媒",
+   "link": "https://www.storm.mg/article/11188902",
+   "time_str": "2026-12-08 02:24",
+   "timestamp": 1796667840.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "廢非核家園公投過關 卓榮泰坦言2035年能源規劃未納核電：符合條件將調整配比 - CTWANT",
+   "link": "https://www.ctwant.com/article/510491/",
+   "time_str": "2026-12-08 02:43",
+   "timestamp": 1796668980.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "政府對核能鬆口了！卓揆：核二、核三安檢確定可運轉再調整配比 - 風傳媒",
+   "link": "https://www.storm.mg/article/11188960",
+   "time_str": "2026-12-08 03:41",
+   "timestamp": 1796672460.0
+  },
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "公投同意廢非核家園 藍促3個月內提方案 - more-news",
+   "link": "https://more-news.tw/788092/",
+   "time_str": "2026-12-08 09:47",
+   "timestamp": 1796694420.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "核電公投通過仍編核電廠除役費 羅智強：實在矛盾 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPRGxSVFlUcFoyQUw4R012TndFV1FwdkR4V2RUY1BwUEZnd1RNWEE3VHpzSkVtNEJrMEhiVnYydkpCcTl6TVJoWWdnUVh0QzkxTFdCSC1sVnNIQlkwLTlfNDV3T2hUU09QX1RVMEkyWjNsVVhCWEJpS0lmU1hsbVd3M1NGNkJCVHFzTmdCS3BlUkNieGMtLURCV0JDX2xUQjBIY19ZRGh6ckE1Q0hhR3FackdiZkJ2Sy1RVmxvTmR4UW1SVllNN2VNdU93VUZwcWFiRi1na2xER2Z0MmpWOTRGdDJvV0tGbHIybUluc3QtTDdJeDYzYTF2UldESlJpVzE5dGVZejlCQl90VmZBZEc2SkJtRlowQlQ2QXZvakJPNml6cDJnR1ZQX1d6ZzAwWExhaHpFN1BHSDRYajU1QWY2Uk1zcnpndw?oc=5",
+   "time_str": "2026-12-08 09:54",
+   "timestamp": 1796694852.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43LXdsTkdUOEFTX3FiUkNmSW9ZVlg5VzVKR096eEFZTzdEdXB1TWVtZ0NzRF9vR3hMdGNoZGZBUEc5NlpmTmJ1S191UlIyWnVyUFNXLVpDd1pTd9IBX0FVX3lxTFA0dE1jbnFWQ2ZfdnFVLVZPSUJsUU1LT0cyVVB0aC0tQ08zVXNGZFMwZFZoYUMyNmw2UzlKQ3FFRFlKelh2N2VCNjNZNVFzXzVwRDkwNGVGOG84VXVUazdv?oc=5",
+   "time_str": "2026-12-08 10:21",
+   "timestamp": 1796696476.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "廢除非核家園公投過關 陳建仁認社會共識、允提核能人才報告 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/276411",
+   "time_str": "2026-12-08 10:28",
+   "timestamp": 1796696880.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "再喊公投同意「廢非核」 國民黨：快修法 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/setn_1951410",
+   "time_str": "2026-12-08 11:43",
+   "timestamp": 1796701380.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "743萬票廢非核家園！ 黃士修轟卓榮泰「別只出一張嘴」：修法、計畫、預算全部交出來 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNVzZ4aVlHWmVmVk5LclprTDRrOHVTYTNfQUlKTnNFV1lPa1g4ZTJHbXltdzBxdFN0VUFfVDUtWFplMHBQQkg3N1ppNk5kNFVGY2dzYXZTS2s1RjJXVm42ZU1sOGRPRXNQNTZSamMyRWJvNnFxVkV4Y0RJclY1UUhuQWpDUERuUlR3YWdNVTFoeTJjR1NwWmxDYjAyQnlsdnJNMWVja0pHa3lfRGRERThJcncxU25RRThwY3BJWkFMYXo5YVl2c3VmVjRmem9HaG03UW5CS3NlX2E1ekgtZDRDWWN3S2JSc0c5Rm9qOGVjSmZsVVYxZWtnWlpjVzV3eHpvME9kTFJUREUxV0ZZajVqUHlnTDlFdER1bnMzak53enhpOG52eUZ1SnBxOFVGVEVGOTlIWm12dW5uTnJEOUFTVXNHRFNkSVJzb0hYVy1mb2drOXV1NmdHUm5SMHJ2NzFYc3h5MWZrc3VobDhCeUNIcDNpeXhrWUwzb091bXdNUTlFUjAzbjBNamV2QVpUZkpXTEtQbEp4U0N3cng3aF9DYUlPQ1VSc2paQkZkMjlxQVJjV1h4X1RTT0pFaXJBZUF5WnBfSVRPLUswQ0w3MnJfRW5CcGFIbF9VMkQ2YkV5UVFvQUI2bnEzTEtiamRnZVhZVmhBMjdaNFQzMXVKR1ZxSFN1OUZHMlM0bm43N2lNNDBZUQ?oc=5",
+   "time_str": "2026-12-08 12:00",
+   "timestamp": 1796702442.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "卓榮泰：若核二核三再運轉、新式核能可商轉 將調整能源配比 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9926998",
+   "time_str": "2026-12-08 12:40",
+   "timestamp": 1796704852.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "743萬票廢除非核家園 國民黨促政院速提修法與核能占比計畫 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xY29BelRxMWZMa25MSDE3X1h2cGZtZHZsNUR1dVdFZ0NndElTeUR2TGhrVTVKYnlqMkhDeHBFVDAxQmJ3ZkpieG16LWxCVVAt0gFWQVVfeXFMTWFLeGtTYXhjbW9ST09aUnRacVNnNlZMaDFERjRMS2RzWjlBWnhDY05adEFyMUxPVkFoSmw0QU1GV196MngyN2k4ZmNrRzhZdThPcllKblE?oc=5",
+   "time_str": "2026-12-08 13:57",
+   "timestamp": 1796709429.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "卓榮泰：未來若核二、三安全檢查確定可運轉再調整能源配比| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtZF9wTllLV0VwaUJpMmFBcjNweWwtSzlJcFRsQlBEMDY4UUEySS1hNHp6N2tjQmJZdVNJcDdVNmxPTURxdm5yaUp5VlFIS1RuVVpRWjdHb0ZpMFNfRE1j?oc=5",
+   "time_str": "2026-12-08 14:18",
+   "timestamp": 1796710680.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "公投同意廢非核家園 藍促3個月內提方案 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMk9PT0dCczZVVk4zSGJ6R1RRZVhoRmtyU2pEaUdjY0x0bHptSzdWOFozcVBydERBVFluZTVQblhacXVtRWt5VWVNRFA2TDNRUV9XSUU4Z1FHZFgxSkg2YURjV215Z3U2ZU9zWlln?oc=5",
+   "time_str": "2026-12-08 14:25",
+   "timestamp": 1796711142.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "卓榮泰：未來若核二、三安全檢查確定可運轉　再調整能源配比 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUVB2RHNSV0hvaHJOcER2X1d0a1NBakh3am9WY3lOZ0tGeGJUbmE4VXp1TXp6SmVmWnlkYnk1QW80aFBqY2RDb3gyaE5VWExRSGNNb0VFcl92Y19yVVgw0gFfQVVfeXFMUEtRUHZEc1JXSG9ock5wRHZfV3RrU0FqSHdqb1ZjeU5nS0Z4YlRuYThVenVNenpKZWZaeWRieTVBbzRoUGpjZENveDJoTlVYTFFIY01vRUVyX3ZjX3JVWDA?oc=5",
+   "time_str": "2026-12-08 14:30",
+   "timestamp": 1796711423.0
+  },
+  {
+   "source": "maygoddejia.com.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "核安會估2030年完成SMR技術文件，小型核電廠要過哪些審查？ - maygoddejia.com.tw",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QU3IydHlGVm4zY2NISWlBYS05ajdZWk5lM3N5Q3NVNXpkLXpYY1VjdlBQWGI4U1FjT0ZCNjhsc3ZCVGdZb1RRZFBVRWNDNmREWXBVazlmdUR6eGotYmln?oc=5",
+   "time_str": "2026-12-08 15:07",
+   "timestamp": 1796713620.0
+  },
+  {
+   "source": "大紀元",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "國民黨促政院速提修法與核能占比計劃 - 大紀元",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fV0w1el9JOC1oSTFqUWx1VFdNUHR5WFQ2Smg4QjZDQmlHZUZpVnZlcFZtOVNnT0R3RHFEYkpVR2VnaE5LS25NVHlNb3FhS19QM2NvXzJXd0g4SjIxNFFUWWl3elpoQdIBZkFVX3lxTE5fV0w1el9JOC1oSTFqUWx1VFdNUHR5WFQ2Smg4QjZDQmlHZUZpVnZlcFZtOVNnT0R3RHFEYkpVR2VnaE5LS25NVHlNb3FhS19QM2NvXzJXd0g4SjIxNFFUWWl3elpoQQ?oc=5",
+   "time_str": "2026-12-08 15:29",
+   "timestamp": 1796714940.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "卓榮泰：若核2、3廠安全檢查確定可再運轉 政府將重新調整能源配比 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00ZWd6N1ZvTDB1aEg1WUxTWDA2cG90c3lGUEZGb1dGLVJXVzlESXgyd1Q3cG9fQVc2RjctaTNNelFBWUd0ZkxmX2tjNzJzZVJo0gFWQVVfeXFMTkV6YURmQ21MUkgxTFNtQXJuQzNZTXBDX09qcEdOMDVYVG85TURoOXB2UUNzV2Nlc2FjdW1MRVNlZ05ndldPSXN3d3M4MVFfR0RkYTNmM0E?oc=5",
+   "time_str": "2026-12-08 16:53",
+   "timestamp": 1796719986.0
+  },
+  {
+   "source": "VOCO News",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台灣核二核三安檢啟動！ 卓榮泰：若通過兩機組月供1GW電力 - VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPWnF6Q3EtVFZISUoxUVFSRDhEeUhhNjhjLUM2N1gtc0FpTnFXM0NGcEtYbHRFNDJvQ0xDSjBnaFB6YWYzQXQ0Vi1pV1ZTOHBvelNDdjRmLUVoMWsyWENz?oc=5",
+   "time_str": "2026-12-08 18:19",
+   "timestamp": 1796725190.0
+  },
+  {
+   "source": "翻爆",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "卓榮泰鬆口！若核二、核三安全檢查確定「可再運轉」 - 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2cTkzWGJsc2NrSERNbmVYamlIZE9yakRfY3lJcU5qZHVUSnVqaGs1bmNHOGRyTXVZWm9HRE9jdGlMRkd4S2VmRTFXQUNKWGxiRHd0aWhGbzhqY2paS2dIbzI0TW1mMnA4YUZ3cmptSU9sNzA?oc=5",
+   "time_str": "2026-12-08 18:23",
+   "timestamp": 1796725435.0
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "id": "20261208_0745",
+ "date_str": "2026-12-08 07:45",
+ "period": "早報",
+ "topic": "黃國昌 藍白合",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "google": 34,
+  "bing": [
+   7,
+   9
+  ],
+  "bing_new": 8,
+  "relevant": 42,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 12,
+  "tried": 10,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：黃國昌 藍白合\n**【多方對照事實摘要】**：民眾黨主席黃國昌於2026年12月7日受訪拋出2028年大選藍白合作構想，主張總統大選應由藍白各自推出最強人選比民調，贏的當正、輸的當副手，並批評國民黨主席鄭麗文選前放話重新檢討友黨合作模式；對此，國民黨立委廖偉翔與李彥秀表態正面看待並盼建立公平機制，民進黨立委林俊憲則諷刺黃國昌口氣宛如恐嚇、藍白合是空（見more-news、鏡週刊、聯合新聞網、自由時報報導）。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜民眾黨主動拋出總統民調比正副條件，藍綠陣營各自解讀與交鋒。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：主張2028總統藍白各自推人選比民調，贏正輸副；立委選區則分區談，挑戰綠營現區（見more-news、經濟日報報導）。\n- 🟦 廖偉翔：呼籲國民黨應正面看待黃國昌提議，後續透過兩黨正式且對等的溝通平台充分討論（見聯合新聞網報導）。\n- 🟩 林俊憲：批評黃國昌態度像恐嚇、小黨囂張，並建議藍白不如先玩閉眼往後倒的信任遊戲（見鏡週刊、自由時報報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 建立 Markdown 比較表格：\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、經濟日報、TVBS新聞網、風傳媒、中國評論新聞|聚焦於藍委如廖偉翔與李彥秀的回應，強調「合則兩立、分則兩害」，主張透過制度化溝通避免重蹈覆轍（見聯合新聞網、經濟日報報導）。|藍白合作大方向應維持，但須建立公平透明機制，不應因內部雜音破裂。|\n|泛綠傾向|自由時報、鏡週刊Mirror Media、民視新聞網、三立新聞|批評黃國昌的提議形同「開價」與「恐嚇」，並以蔣萬安選情為由分析藍白合後座力與算計（見鏡週刊、自由時報、民視新聞網報導）。|民眾黨意圖藉籌碼坐大並勒索國民黨，藍白合本質上是政治分贓與虛無空洞。|\n|泛白／第三勢力|匯流新聞網|完整直擊黃國昌專訪發言，強調「開大門走大路」比民調決定正副，並點名批評鄭麗文選前放火（見匯流新聞網報導）。|民眾黨站在國家利益推動合作，民調正副機制公平公開，國民黨應給予明確回應。|\n|公媒／通訊社與商業綜合|壹蘋新聞網、more-news、今周刊、NOWnews今日新聞、台視新聞網、鏡新聞、台灣好新聞、公視新聞網|客觀彙整黃國昌專訪談話全文，同步報導國民黨副主席蕭旭岑喊話「跳過竹北、8席立委可談」之回應（見more-news、NOWnews今日新聞報導）。|呈現黃國昌提出的具體條件及國民黨高層的相對應喊話，提供事件全貌。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n  針對黃國昌提出「2028總統比民調，贏正輸副」並批鄭麗文選前放火一事，泛白與商業媒體（如匯流新聞網、more-news）聚焦於黃國昌主張的「開大門走大路、公平比民調」；而泛綠媒體（如自由時報、民視新聞網）則將其詮釋為「黃國昌喊價」、「口氣宛如恐嚇」，強調民眾黨企圖擴大自身政治籌碼。\n\n- **📰 標題 vs. 內文落差抓包**：\n  本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆忠實摘錄黃國昌有關「民調定正副」與「檢討鄭麗文」的核心發言。\n\n- **🧭 風向總評**：\n  議題主導權目前掌握在民眾黨主席黃國昌手中，透過主動拋出 2028 總統民調與立委分區合作條件，迫使藍營必須接球回應，綠營則藉機操作在野矛盾與分化。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白陣營媒體多聚焦於黃國昌的民調方案與國民黨立委的正面回應，較少深入探討國民黨基層對竹北市長選舉破局及地方正副議長選舉的實際反彈與裂痕(見NOWnews今日新聞報導)。同時，公媒報導亦指出國民黨副主席蕭旭岑雖喊話以 8 席立委談判，但兩黨對於具體遊戲規則並無實質共識(見NOWnews今日新聞報導)。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中批判黃國昌的談話為恐嚇與政治算計，淡化了國民黨內部對於 2028 在野整合的焦慮與基層選民對政黨輪替的期待(見聯合新聞網報導)。此外，報導多將焦點放在綠委林俊憲的酸言酸語上，忽略了國民黨立委廖偉翔與羅廷瑋提出建立「制度化、常態化」溝通平台的實質政策討論面向(見鏡週刊、聯合新聞網報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  2026-12-07 08:47由 `more-news` 率先發布黃國昌接受網路節目專訪之報導；隨後 `news.nextapple`、`匯流新聞網`、`經濟日報` 等財經與綜合媒體於中午至下午陸續跟進；下午起聯合、TVBS與自由時報等陣營媒體分別刊登藍委與綠委的對應評論；隔日（12月8日）中評社及自由時報焦點評論進一步作深度的政治形勢分析。\n- **🔗 真正消息源頭判定**：\n  本新聞源自民眾黨主席黃國昌 7 日上午接受網路節目《誰來早餐》直播專訪時的公開談話。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n  藍綠雙方在口水攻防時，皆未提及民眾黨黨主席選舉將於 19 日舉行，黃國昌為同額競選連任，此時拋出 2028 藍白合條件亦具備鞏固黨內領導權的內部政治動員功能；此外，藍白雙方過去在 2024 大選及 2026 地方選舉協議中，對於民調誤差範圍及政黨協商機制已有多次破局紀錄，黃國昌所稱的「民調定正副」在沒有明確制度化約束前，仍屬政治喊話階段。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自民眾黨主席黃國昌本人專訪、國民黨立委廖偉翔、羅廷瑋、李彥秀及綠委林俊憲的具名公開發言。\n  - **具體數據與文本（22/25分）**：報導清楚記錄具體條件（總統比民調、贏正輸副、立委分區協商），並點名國民黨主席鄭麗文選前言論。\n  - **跨陣營共識（21/25分）**：事件本身（黃國昌拋出 2028 條件）獲各陣營媒體共同證實，但對其意圖解讀分歧。\n  - **單一來源風險控管（22/25分）**：源頭雖為單一專訪節目，但經各大媒體交叉求證並取得藍綠白各方回應，風險較低。\n  - **查證結論**：黃國昌拋出「2028藍白比民調」及批評鄭麗文為「已確認事實」；至於藍白未來能否成功合作及雙方算計，則屬於「政黨推論與政治角力」。",
+ "sources": [
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "黃國昌拋藍白合條件 民調決定2028正副 - more-news",
+   "link": "https://more-news.tw/787199/",
+   "time_str": "2026-12-07 08:47",
+   "timestamp": 1796604420.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "藍白合不合？黃國昌等一週沒下文 林俊憲給建議：不如先玩閉眼往後倒的信任遊戲 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20261207edi044",
+   "time_str": "2026-12-07 12:57",
+   "timestamp": 1796619420.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "黃國昌拋2028藍白合條件：總統「民調定正副」 立委選區逐一談 - news.nextapple",
+   "link": "https://news.nextapple.com/politics/20261207/592D6D7B975539C5CC7C41EC8BA590C5",
+   "time_str": "2026-12-07 13:08",
+   "timestamp": 1796620080.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "2028藍白合要重來？黃國昌：國民黨無人要為敗選負責 - news.nextapple",
+   "link": "https://news.nextapple.com/politics/20261207/DE76203E3ADFDA84DC58544CF9B9D344",
+   "time_str": "2026-12-07 13:45",
+   "timestamp": 1796622300.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "黃國昌拋2028總統大選藍白合「比民調」 贏的當正、 輸當副 - 匯流新聞網",
+   "link": "https://cnews.com.tw/250261207a03/",
+   "time_str": "2026-12-07 14:19",
+   "timestamp": 1796624369.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "黃國昌拋2028總統大選藍白比民調 白挑戰綠現任區域立委 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9925169",
+   "time_str": "2026-12-07 15:37",
+   "timestamp": 1796629020.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌拋2028藍白合方案 藍委：正面看待、盼公平機制避免重蹈覆轍 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9925197",
+   "time_str": "2026-12-07 15:51",
+   "timestamp": 1796629860.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "拋2028藍白合方案！黃國昌主張總統民調決勝「贏當正、輸當副」 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4061969",
+   "time_str": "2026-12-07 16:26",
+   "timestamp": 1796631960.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "黃國昌開轟鄭麗文！喊2028藍白比民調「贏的當正、輸的當副」 國民黨回應了 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YUHJ4ODAwMDdoczZTeGFicEpDZVBaSGFSUTNjb01DdG81a1htY3B5SDBRN2hKT2Fqd2E0WHJXNGpvRG9HMnAzcHdFSG1pY05feFFPN3FvQUNpcE0?oc=5",
+   "time_str": "2026-12-07 16:33",
+   "timestamp": 1796632380.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9925316",
+   "time_str": "2026-12-07 16:43",
+   "timestamp": 1796632980.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9udTRwT20yeDEyTlBPdFpKUS14RUZHWGNubUVwUDdBTHRzb0lERWJKZ2xRN2ItQVVmUGpvZHZMR0pQUmJURkQzV1hrdW1qR09VcEhCTlFn0gFWQVVfeXFMUDJCQndYdE94VjNxV2JFQUNIYkhOQWVZd3d2OWk3VEV0R3V1QkYycG9jM3lhN280TTVQeWdHeTNVb0JxZXl2RVZ5ZTJfbWpINktHZG92QXc?oc=5",
+   "time_str": "2026-12-07 16:43",
+   "timestamp": 1796632984.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌喊話2028「比民調分正副」！許淑華正面回應藍白合作是不變的方向 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xWVh2RmdJcGR6Z0hLZDZYRU1WcENLeWl6U21XTkJadWkzcWw4UC1CMnNMX2J1X1ZMbHprUXlta1pwenpObGZiZWV0Z00wZGVvRmM1dUszam45dlVDUFAwSkdhdG8tZUtaTWfSAW9BVV95cUxORElsM2dBOWNjWWd6cW5UWVZoUGxjUmh0czVncGZ0ZXpGTElpSmwtWVVmWDdYektvRGhkU1dEWVBUMHFQUDBZWmdYSkNzeXc3T1dFX0pmNmZrdVFtVVRJSXdTWDVMc0Vqc2dHb0tSV1E?oc=5",
+   "time_str": "2026-12-07 16:56",
+   "timestamp": 1796633790.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "2028藍白合怎麼合？黃國昌：派最強人選比民調「輸就當副」！轟鄭麗文投票前放火，蕭旭岑喊給一點時間檢討 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612070055/",
+   "time_str": "2026-12-07 17:05",
+   "timestamp": 1796634300.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "藍白合不能再卡竹北！蕭旭岑拋球給黃國昌：8席立委可提人選來談 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6898908",
+   "time_str": "2026-12-07 17:39",
+   "timestamp": 1796636340.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／黃國昌喊價了？拋2028藍白合新構想 詹凌瑀：這人把民眾黨坐大 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iNjAxeG54ZDB4MWYtSGoxWTZXQ1NEMU92blNGeEpia1hUSjBWcGZzMVpoYzQ2aWdaZ0JsTVBNTHJDenpqRmwxV2ZabU9LczI3cjJiZDc1OTdrWjFNbHZ2Sw?oc=5",
+   "time_str": "2026-12-07 17:57",
+   "timestamp": 1796637475.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "2028總統大選藍白怎麼合？ 黃國昌喊各推人選、民調定正副 - 台視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91ZnFnck55cGNfQy1DUzdyQUdHemxLSDJqUEZjNHMxQVZhUHJ1R2VyamZuNU9UNnlEX0w1RUV1ejNjR0s1eGRmNHpyUWR0LWlqemJJNGhrMA?oc=5",
+   "time_str": "2026-12-07 18:05",
+   "timestamp": 1796637915.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌拋2028藍白比民調！林俊憲：像恐嚇、小黨囂張都是蔣萬安造成 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWWhPTWxObUh4dVNaRjlXWXZES3dtVS1SNjdUYUNqajRHSjNFcF9IUU1MaEo3XzVOM3NMR2drZnVvcVdqSUxpNEw5MnVuZjh3U0pDUDJCTEdJT2o5elJoOWMxYlhCM2tkaGfSAW9BVV95cUxQbGo3NXl3ZWFnWU5TcWswU2pMMEFqOGd4U3pzZzJWOFlwSzdmOU5fS09CMmwzNC1rYnM4X3Z4Q2FpUzdNSXl2cFppOTJGYkJESy1jaEtPWHVZbzBieXFHZHgyUmRhS3N2RzBYVTNHNEE?oc=5",
+   "time_str": "2026-12-07 18:13",
+   "timestamp": 1796638395.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "黃國昌拋2028藍白合「比民調」！律師揭3大算計：隨時能翻臉 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14WlA3MWtTeWRIaERyOFcycWFtN3E3cWdPWEpDRFRYazcwdURzZ0tyRlpuNmhaM1VoRm5HMXFUZWhvNXl2M1c0SWJHa1QtSWl4bERONzNQdTNiZ3NIcTdJcw?oc=5",
+   "time_str": "2026-12-07 18:18",
+   "timestamp": 1796638737.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "蔣萬安奶大民眾黨！讓藍營得看黃國昌眼色 媒體人：藍白合後座力才正要開始 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSEttN3ZzQ0FqLWpZcFd1TmhpUjRxY2N3cURwam55eXdlcGhWVDFsTXRVT2l5NldDUXZPbkc3MWtQWGxZMnMzU0JvcHdPOHh4amRZUU1pSG1vLXM?oc=5",
+   "time_str": "2026-12-07 18:37",
+   "timestamp": 1796639820.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌拋2028總統比民調！錢怡君酸乾脆猜拳推人選 掀藍白粉互嗆！ - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUmZrM09EZG1FYktuTERuSHZkNk40OGR6Z3BWR082V2NtaWwzOE95U1dUYjN2NnlrVHcxU0J2d2swQUZiTVFIZnpKR3NIY3RBMjVyWWxkX1R3NDZ6OC03ZVF0Y0pQMEd2NHfSAW9BVV95cUxQNEVmZWlsbEotd0xYXzQ2OGwyOWZCdlN4cGlaem9nZDZMT2cyS3ctWXFjUEdhc1p5QTdxajdaUzQwNkV5bEYzZjduQTVMaWhlRFAwLTZmX3c4MHlFcGZWQmNSZmxCUFdjdmFoMFpjdlk?oc=5",
+   "time_str": "2026-12-07 18:48",
+   "timestamp": 1796640521.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "蔣萬安奶大民眾黨！讓藍營得看黃國昌眼色　媒體人：藍白合後座力才正要開始 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcC1Ia0d0UzVfSmNvOWJzYU00VkdCVEUyOTVaRkhOcDQ2XzljaVVCRUd5bllIcktndld4VDhXMXM1MkJmajJySzZfNDN0Q0FLZzc1cU9LOC0tcTY50gFcQVVfeXFMT0FwLUhrR3RTNV9KY285YnNhTTRWR0JURTI5NVpGSE5wNDZfOWNpVUJFR3luWUhyS2d2V3hUOFcxczUyQmZqMnJLNl80M3RDQUtnNzVxT0s4LS1xNjk?oc=5",
+   "time_str": "2026-12-07 19:00",
+   "timestamp": 1796641200.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "黃國昌喊「贏者正、輸者副」 林俊憲酸「恐嚇式合作」：國民黨準備買單！民眾黨帳單一張張來 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOVnBjYy1aQlpMUDctblROWjRhbW9ZOVF5TUJHR3d5b1N3enRqWHRyZVd4bl9NR0tZWW1wS2E3eWtPZzdmaGJwUzdybmNuYS1TS1NYdjBwcUlRMTVEU3BmTlI0NXdETTBRZDFGR1Y5LVFRcTFlWUZLNXpacy0tcEgzMThIS2tvTnl0bHZMRm9WMURITVdDVkVzcExzbnRRYkZiZEsyVGhjbm8yMjBJSjZjSW1hbURicTd5MGxrWmJ5QkV4eVMyUG9kN2tpbk53RDV0VWVkWllhUUVtT09OVHhLZ0hzMnRHUHZLRVVXQlZyenpmeUVpZngxa040eUQwaUg1Qy1sNVNha0JiOUI1ZVdkVWxObHZXUF9SdmpOWjdxS0gtSGxhOE1KX1lWRDJPNWJESXptdlZTbzB1SU92SUJfSGkyYWlXY1AwRzY3UmZrOHJUR1NSZDFKcjhXbTBnb3dSSl9OZzFsMXh1NlpDVlFsMVJWSnh4WnhHcmhidTJLUnZhcGJPT2ZmUDhmTmdZdFlGZHplNG52RzVIWHpkbUlQc1BqSEJDNGZ0M2RvT25qeE1jQmM4ODI0cnNPQUx5eVBXMF8xeFl3T0JuaDRKZUNNbGJvTHZuX0tQNmVZMkpuN0JrZ25ON2JJaTJibWhCSFNaZUpWeUFpcFhnQ2lYeTZTYlRNNmFINTN6dkFWQ01neFlNOEpCTkQ2TFlLTktLNFpyZEItRXRzOWpBUFRSckI1bXB3OUpJVlZfY2hMdXB6anF2aXd3ZkwzNnNn?oc=5",
+   "time_str": "2026-12-07 19:13",
+   "timestamp": 1796641994.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "黃國昌開始喊價？她揭蔣萬安做了1事：藍白合後座力正要開始 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0NGZ3R0N5Mzh1MVQwM0J5MVZDQVRoc255bnZVVEhfZ3JDOFRkMUQ5cFJNeEg2QlVnOG9ZbUViTGI3dUtzUHJHWtIBTEFVX3lxTE84M1hiTllOQlZtUWpERFl2bFBfTlByVVlaMnd6cWVJT2dJVjhIcTZJQTJGVGRxMlJvTkhVVnJDUUgxVFA1ek40NmVXOWw?oc=5",
+   "time_str": "2026-12-07 19:20",
+   "timestamp": 1796642400.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "黃國昌拋2028藍白各推總統人選 由民調決定正副 - 公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfbnZXOUhYZ182NnFWM0RSOXdHdjlaZ3R3SThRTnpVdkc1N3FsNlpKVlZZMTNncU10Z1Z6Z2xFdVMwM05xSjViSnFYN0dEcjQ?oc=5",
+   "time_str": "2026-12-07 19:40",
+   "timestamp": 1796643612.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "陳世軒參選立委？黃國昌表態力挺「但有1前提」 鬆口2028藍白合佈局 | 蔣季容 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01TUhlSzZTVEktRVY2ZUY3WEczNHNxcW1UU0w5bmNUWUpDY2xYbUZNUjBXRFp6X3dPTnF5UUlyS1JFbnJiaFRocVRxc2JIdw?oc=5",
+   "time_str": "2026-12-07 22:30",
+   "timestamp": 1796653800.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統人選 黃國昌：藍白民調決定正副 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MTFFxTjNPLXAybWowcEtwUEVPVGcyMExUM2djeTBaNEtaSmU3YjRfaTFTenZtTFczOWRVS2dHMkpwVjRsamk4NF9FWVdEMGtyN1lN0gFYQVVfeXFMTkxvM2laNHhPM21Gd2xldFdVU0xEN1RpZU9IU1RNcFlzNGpJdkJqTkVHV1Y2WTJNcjZLSjVjUld3d1JsTTRwQ1ZkRTJYTlBTd2t0WnMyQ3pzZw?oc=5",
+   "time_str": "2026-12-08 00:03",
+   "timestamp": 1796659437.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "且十：2028藍白合，黃國昌在開價了 - 中國評論新聞",
+   "link": "https://hk.crntt.com/doc/136_4711_107266239_1_1208010339.html",
+   "time_str": "2026-12-08 01:09",
+   "timestamp": 1796663389.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UFgxbGhqN2xjMFAwNXRlQjlDa0JTT3ZkcWtJQndiUGhlaktBQXZQUTFLRm9IaGlOc0xwNGRNVHU2SWh3UUV3SkRWNXp3RndGalBJSmF1WFB6cVVNWWRNVtIBZkFVX3lxTE9HQ2tRT2VQZXR2bC1uSlVkT1pIT1RyejZteUhTdU1uQ00xN2lsREpqc0djZnJBQjBDLWtOOWtkN1A3VTNRU21IM3pQQlN2N3MxdXpGUFpsb0I4dlh0WXNTOTVSRVdGQQ?oc=5",
+   "time_str": "2026-12-08 05:30",
+   "timestamp": 1796679000.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "焦點評論》藍白合就是空 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COXVwaGEwQVBaTkNFdVJoUmRGOXhmSzdwZlFrdTJpSVZYbGcxUW9oVkFaQklzYkdkTWgzN0VIdWpLUkVBM1Vqa3dZaEYtWE9QVzk2NG14blhOOFZDZVlHZtIBZkFVX3lxTE9oS3QzTWNYYkxNWkstTXdJSWNYOV9VVlQ4cEJiRm1IX3A5aUlSbmp3MWNNdUtZZ21KV1lKVlVfdE1TN0Znbk5sUTNtbzJ3eVVYNHlhNGNwU0dxS2ZKVE42aWtjaDdkUQ?oc=5",
+   "time_str": "2026-12-08 05:30",
+   "timestamp": 1796679000.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "盧鄭拔樁戰開打2／黃國昌直播首集點名出場 盧秀燕登「藍白合」置高點 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVM3Fma1hkakxXaElFMFJvUTdvcW1XcGVic25vdEU5U2t0OEtSTDlsS09lMXJFNHlKc3QyR0xBa1pEeno3Zk1tV0VmR3JCbjlCaEMwVVkwTklyQ2c?oc=5",
+   "time_str": "2026-12-08 06:28",
+   "timestamp": 1796682537.0
+  }
+ ]
+}
