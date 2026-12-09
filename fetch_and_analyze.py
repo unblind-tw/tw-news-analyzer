@@ -361,6 +361,18 @@ def topic_match(article, hot_topic):
     return False
 
 
+def topic_cooccur_titles(hot_topic, pool):
+    """選題檢查（20261209，《中文報告瑕疵交接單20261207v3》第 1 項）：
+    兩個關鍵字時，回傳標題池裡「同時含兩個關鍵字」的標題（只看標題、去掉媒體名，比對規則同 topic_match）；
+    只有一個關鍵字時回傳 None（不用檢查）。
+    回傳空清單＝沒有任何一則標題同時提到兩個詞，很可能是兩件不同的事（12/7 午報「蔣萬安 曠世智能」、
+    12/6 午報「林廷翰 普發2萬」），或關鍵字選得不好（12/8 晚報「核能 政策」抓進香港的「查冊政策」）。"""
+    words = [w for w in (hot_topic or "").split() if w]
+    if len(words) < 2:
+        return None
+    return [a for a in pool if all(topic_match({"title": a.get("title", "")}, w) for w in words)]
+
+
 def judge_relevance_ai(hot_topic, matched, unmatched):
     """請 AI 判斷標題沒有關鍵字的報導是不是同一事件。回傳 (相關的 unmatched 索引集合, 是否完成)。"""
     examples = "\n".join(f"- {a['title'].split(' - ')[0]}" for a in matched[:12]) or "（無）"
@@ -1433,28 +1445,16 @@ def period_of(dt):
     return "早報" if dt.hour < 11 else ("午報" if dt.hour < 17 else "晚報")
 
 
-def main():
-    if not API_KEY:
-        raise ValueError("找不到 GEMINI_API_KEY，請確認已在 GitHub Secrets 設定！")
+TOPIC_REPICK_NOTE = """
+【重選】你上一次回傳「{first}」，但上方清單沒有任何一則標題同時包含這兩個關鍵字，這兩個詞很可能分屬兩件不同的事，或其中一個詞太籠統。
+請重新選擇（規則 1～4 仍然適用）：兩個關鍵字必須屬於同一個新聞事件，而且清單中至少有一則標題同時包含這兩個詞；找不到這樣的兩個詞時，只回傳 1 個關鍵字。
+"""
 
-    history = load_history()
 
-    # 同一時段只產一份：cron-job.org 與 GitHub 排程都會觸發（曾每個時段各跑兩次、Gemini 費用加倍）
-    started_tw = datetime.now(TW_TZ)
-    current_period = period_of(started_tw)
-    if history and not FORCE_RUN and not DRY_RUN:
-        latest = history[0]
-        if (str(latest.get("date_str", ""))[:10] == started_tw.strftime("%Y-%m-%d")
-                and latest.get("period") == current_period):
-            print(f"⏭️ {started_tw:%Y-%m-%d} {current_period}已有報告（{latest.get('date_str')}），本次略過以免重複。"
-                  "如需重跑，請在 GitHub Actions 手動執行並勾選 force。")
-            return
-
-    recent_topics = [item["topic"] for item in history[:3]]
-    recent_topics_str = "、".join(recent_topics) if recent_topics else "無"
-    print(f"近期已分析過的議題：{recent_topics_str}")
-
-    pool = fetch_rss(BROAD_QUERY, max_items=60)
+def select_topic(pool, recent_topics_str):
+    """請 AI 選本期議題（1～2 個關鍵字），再做選題檢查：
+    兩個關鍵字卻沒有任何一則標題同時包含 → 附上原因請 AI 重選一次；重選後還是一樣，只用第一個關鍵字。
+    檢查結果記在 FETCH_STATS["topic_check"]（會存進 news_history.json 的 fetch_stats）。"""
     headlines_text = "\n".join([f"- [{a['source']}] {a['title']}" for a in pool])
 
     topic_prompt = f"""
@@ -1481,6 +1481,64 @@ def main():
         print(f"選題結果無法使用（{raw_topic[:40]!r}），重新選題一次…")
     if not hot_topic:
         raise RuntimeError("Gemini 連續兩次未回傳有效議題關鍵字，本次不更新 news_history.json")
+
+    both = topic_cooccur_titles(hot_topic, pool)
+    if both is None or both or not pool:
+        if both is not None and pool:
+            FETCH_STATS["topic_check"] = {"both": len(both)}
+        return hot_topic
+
+    first = hot_topic
+    print(f"⚠️ 選題檢查：標題池 {len(pool)} 則裡，沒有一則同時含「{first}」兩個關鍵字，請 AI 重選一次…")
+    check = {"first": first, "both": 0}
+    try:
+        raw = call_gemini(topic_prompt + TOPIC_REPICK_NOTE.format(first=first), model=TOPIC_MODEL,
+                          thinking_budget=0, max_output_tokens=TOPIC_MAX_OUTPUT_TOKENS)
+        repick = clean_topic(raw)
+    except Exception as e:  # noqa: BLE001  重選失敗不影響本期：退回第一個關鍵字
+        print(f"重選失敗（{e}），改用第一個關鍵字")
+        repick = ""
+        check["error"] = str(e)[:80]
+    check["repick"] = repick
+    repick_both = topic_cooccur_titles(repick, pool) if repick else []
+    if repick and (repick_both is None or repick_both):
+        hot_topic = repick
+        check["result"] = "repick"
+        if repick_both is not None:
+            check["repick_both"] = len(repick_both)
+    else:
+        hot_topic = (repick or first).split()[0]
+        check["result"] = "first_word"
+    check["final"] = hot_topic
+    FETCH_STATS["topic_check"] = check
+    result_name = {"repick": "改用重選結果", "first_word": "重選後仍不在同一則標題，只用第一個關鍵字"}[check["result"]]
+    write_summary([f"- 選題檢查：「{first}」沒有任何一則標題同時包含兩個詞 → 重選「{repick or '（失敗或空白）'}」→ {result_name}：「{hot_topic}」"])
+    return hot_topic
+
+
+def main():
+    if not API_KEY:
+        raise ValueError("找不到 GEMINI_API_KEY，請確認已在 GitHub Secrets 設定！")
+
+    history = load_history()
+
+    # 同一時段只產一份：cron-job.org 與 GitHub 排程都會觸發（曾每個時段各跑兩次、Gemini 費用加倍）
+    started_tw = datetime.now(TW_TZ)
+    current_period = period_of(started_tw)
+    if history and not FORCE_RUN and not DRY_RUN:
+        latest = history[0]
+        if (str(latest.get("date_str", ""))[:10] == started_tw.strftime("%Y-%m-%d")
+                and latest.get("period") == current_period):
+            print(f"⏭️ {started_tw:%Y-%m-%d} {current_period}已有報告（{latest.get('date_str')}），本次略過以免重複。"
+                  "如需重跑，請在 GitHub Actions 手動執行並勾選 force。")
+            return
+
+    recent_topics = [item["topic"] for item in history[:3]]
+    recent_topics_str = "、".join(recent_topics) if recent_topics else "無"
+    print(f"近期已分析過的議題：{recent_topics_str}")
+
+    pool = fetch_rss(BROAD_QUERY, max_items=60)
+    hot_topic = select_topic(pool, recent_topics_str)
     print(f"鎖定本時段分析議題：{hot_topic}")
 
     topic_articles = fetch_topic_articles(hot_topic, pool)
@@ -1729,6 +1787,26 @@ def diagnose_fetch(topic):
     write_summary(lines)
 
 
+def diagnose_topic():
+    """選題檢查試跑（不寫入）：抓目前的標題池、請 AI 選題（選題模型 1～2 次，不開思考），印出檢查結果。"""
+    if not API_KEY:
+        raise ValueError("找不到 GEMINI_API_KEY")
+    history = load_history()
+    recent = "、".join(item["topic"] for item in history[:3]) or "無"
+    pool = fetch_rss(BROAD_QUERY, max_items=60)
+    topic = select_topic(pool, recent)
+    both = topic_cooccur_titles(topic, pool)
+    lines = [
+        "### 選題檢查試跑（不寫入）",
+        f"- 標題池 {len(pool)} 則；近期議題：{recent}",
+        f"- 選題結果：{topic}",
+        f"- 檢查紀錄：{json.dumps(FETCH_STATS.get('topic_check', '單一關鍵字，不用檢查'), ensure_ascii=False)}",
+    ]
+    if both:
+        lines += [f"  - 同時含兩個關鍵字：[{a.get('source', '')}] {a.get('title', '')[:60]}" for a in both[:5]]
+    write_summary(lines)
+
+
 def check_entry(entry_id):
     history = load_history()
     matches = [e for e in history if e.get("id") == entry_id]
@@ -1765,6 +1843,8 @@ def check_entry(entry_id):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--diagnose":
         diagnose_fetch(" ".join(sys.argv[2:]))
+    elif len(sys.argv) > 1 and sys.argv[1] == "--topic-check":
+        diagnose_topic()
     elif len(sys.argv) > 2 and sys.argv[1] == "--check-entry":
         check_entry(sys.argv[2])
     elif len(sys.argv) > 1 and sys.argv[1] == "--dry-run":
