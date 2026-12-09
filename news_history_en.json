@@ -1,5 +1,204 @@
 [
  {
+  "id": "20261209_1845",
+  "date_str": "2026-12-09 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "立委補選",
+  "headline": "Taiwan's Major Parties Adopt Nomination Rules for Upcoming Legislative By-Elections",
+  "what_all_sides_report": "Following the local elections, the Kuomintang (KMT) and the Democratic Progressive Party (DPP) simultaneously approved nomination and recruitment methods for upcoming regional legislative by-elections. Both parties moved to establish recruitment systems and coordination mechanisms to prepare for the contests.",
+  "missed_if_blue_only": "The specific member details and factional composition of the DPP's nine-person coordination group, as well as the mechanism offering 2028 priority nomination to election winners.",
+  "missed_if_green_only": "Discussions and internal anxieties within the KMT regarding high-profile figures, alongside debate and friction in the DPP Central Executive Committee over regulations concerning councilors running for legislative seats.",
+  "nobody_explained": "The social costs and electoral burdens of potential cascading by-elections if sitting councilors run for the legislative seats, nor the actual willingness and negotiation bottom lines of other opposition parties regarding cross-party cooperation.",
+  "source_trail": "Mirror Media first reported Cheng Li-wun's announcement of the recruitment system at 00:01 on 9 December 2026, followed by morning and afternoon reports from various outlets detailing the party meetings and nomination rules.",
+  "reliability_verdict": "It is confirmed that both parties passed nomination recruitment methods and formed coordination groups during their meetings. Details concerning internal factional friction and potential cross-party cooperation remain political speculation and strategic positioning.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "TVBS",
+     "UDN",
+     "Commercial Times",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised that KMT Chair Cheng Li-wun signalled openness to cooperation with other opposition parties, while highlighting internal debates and factions within the DPP regarding primary nominations and councilor candidacies."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "SETN",
+     "Newtalk",
+     "Mirror Media",
+     "FTV News",
+     "Fount Media"
+    ],
+    "summary": "Focused on DPP Chair Lai Ching-te's orders for party unity to defend legislative seats, highlighting the creation of a coordination group and a provision guaranteeing priority nomination in 2028 for successful candidates."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "Business Today",
+     "MNews",
+     "CTS",
+     "ETtoday",
+     "Up Media"
+    ],
+    "summary": "Outlined that both major parties concurrently passed recruitment measures for the by-elections, detailing the DPP's coordination group members and the KMT's openness to cross-party cooperation."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "徐國勇",
+    "en": "Hsu Kuo-yung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林錫耀",
+    "en": "Lin Hsi-yao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "邱義仁",
+    "en": "Chiou I-jen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳以信",
+    "en": "Alex Fai",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林智鴻",
+    "en": "Lin Chih-hung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳亭妃",
+    "en": "Chen Ting-fei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳怡珍",
+    "en": "Chen Yi-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 9,
+    "green": 9,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "「想選立委當初就不該選議員」綠中常委發聲 賴清德急轉話題",
+    "url": "https://www.chinatimes.com/realtimenews/20261209003692-260407",
+    "time": "2026-12-09 08:26"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Commercial Times",
+    "outlet_listed": true,
+    "title_zh": "全黨團結一致 賴清德：打贏立委缺額補選確保議事不受影響",
+    "url": "https://www.ctee.com.tw/news/20261209701497-430101",
+    "time": "2026-12-09 02:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "盤點各地立委補選人選 國民黨：視選情與友黨合作",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_102999",
+    "time": "2026-12-09 16:59"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "台南立委補選角力 林俊憲尊重黨徵召：賴清德要考量對黨的忠誠度",
+    "url": "https://www.mirrordaily.news/story/102950",
+    "time": "2026-12-09 02:33"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "備戰立委補選 民進黨通過徵召辦法成立協調小組",
+    "url": "https://news.cts.com.tw/cna/politics/202612/202612093110223.html",
+    "time": "2026-12-09 02:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "守住關鍵7席！民進黨成立協調小組備戰立委補選 徐國勇、邱義仁領軍",
+    "url": "https://www.mnews.tw/external/mirrordaily102982",
+    "time": "2026-12-09 02:16"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261207v4",
+  "generated_at": "2026-12-09 18:45"
+ },
+ {
   "id": "20261209_1145",
   "date_str": "2026-12-09 11:45",
   "period": "午報",
