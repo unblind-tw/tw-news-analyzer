@@ -1,0 +1,274 @@
+{
+ "id": "20261209_0745",
+ "date_str": "2026-12-09 07:45",
+ "period": "早報",
+ "topic": "普發一萬 總統府",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 6,
+ "fetch_stats": {
+  "google": 38,
+  "bing": [
+   5,
+   9
+  ],
+  "bing_new": 11,
+  "relevant": 31,
+  "dropped": 18,
+  "relevance": "ai",
+  "fetchable": 11,
+  "tried": 10,
+  "page": 6,
+  "summary_only": 0,
+  "fail": {
+   "http_202": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：普發一萬 總統府\n**【多方對照事實摘要】**：朝野針對普發現金展開激烈攻防。總統賴清德籲立院於1月5日前過總預算，以利1萬元AI紅利春節前發放（見ETtoday新聞雲報導）；行政院長卓榮泰因財政缺口拒副署在野黨普發2萬元條例（見經濟日報報導）。藍委翁曉玲告發卓涉瀆職，總統府反擊國人更期待1萬元入帳（見自由時報報導）。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜執政黨以總預算绑普發一萬，在野黨則打普發兩萬與拒副署爭議。\n**【當事人表態對照】**：\n- 🏛️ 賴清德：呼籲立院速審總預算至1月5日前過關，以利春節前發放1萬元AI紅利。 (見ETtoday新聞雲報導)\n- 🏛️ 卓榮泰：拒副署普發2萬元特別條例，指財政缺口大且恐將還款責任留給下一代。 (見ETtoday新聞雲報導)\n- 🟦 許宇甄／翁曉玲：批評政院情緒勒索並告發卓揆涉瀆職，質疑普發兩萬遭拒的合理性。 (見經濟日報、ETtoday新聞雲報導)\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、中時新聞網、經濟日報、風傳媒、聯合新聞網|聚焦卓揆拒副署普發2萬、挨告瀆職，批評賴清德以總預算「情緒勒索」國會（見經濟日報、UDN報導）。|執政黨推動普發1萬是政治勒索，拒絕副署2萬元是逃避責任與違憲。|\n|泛綠傾向|三立新聞、鏡週刊Mirror Media、自由時報、鏡報、民視新聞網|強調普發1萬元已編列總預算，反擊藍營告發狀，並轉述總統府說法稱「國人更想看到1萬元入帳通知」（見自由時報、三立新聞報導）。|在野黨杯葛總預算與亂告發，耽誤民眾在農曆年前領取1萬元紅利。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、城市學、今周刊、數位時代、永豐金證券、壹電視、Rti 中央廣播電臺、ETtoday新聞雲、大紀元|平實整理普發1萬元之時程、5種領取方式與防詐提醒，並客觀報導朝野攻防與總統府回應（見今周刊、ETtoday新聞雲報導）。|普發1萬的實際時程與領取細節已底定，朝野因預算與2萬加碼案持續僵持。|\n\n- **🔍 同一事實，兩邊怎麼切？** 針對普發現金與總預算的關聯，泛藍媒體如經濟日報強調賴清德「情緒勒索，要求立法院多數黨自動放棄預算審查」；泛綠媒體如三立新聞則強調「普發一萬準備好了！民進黨點名傅崐萁、黃國昌請放下『藍白拖』」，凸顯在野黨拖延審查。\n- **📰 標題 vs. 內文落差抓包** 本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，例如經濟日報與ETtoday新聞雲的標題皆直接反映賴清德與總統府關於總預算審查期限及普發1萬時程的核心發言。\n- **🧭 風向總評** 議題主導權呈現膠著。執政黨透過釋出具體時程（1月5日前過預算、1月26日入帳）搶占民生紅利話語權；在野黨則以拒副署爭議與法律訴訟（告發卓揆瀆職）反擊行政權擴權，形成「民生利多vs.憲政程序」的雙軌攻防。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍報導多聚焦於卓榮泰拒副署2萬特別條例與挨告瀆職，較少完整提及行政院具體試算普發2萬需高達4700億元且現有歲計賸餘僅857億元的財政缺口細節 (見ETtoday新聞雲報導)。同時，對於財政部規劃的5種領取方式與防詐專線「111」等具體行政細節也較少著墨 (見風傳媒報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠報導多聚焦於批評在野黨杯葛總預算及總統府反擊告發狀的談話，較少深入探討在野黨質疑軍人加薪、警消退休所得替代率未依修法編列預算的實質法案爭議 (見經濟日報報導)。此外，對於普發1萬元必須以總預算如期通過為前提、若未過可能延遲的法律與程序風險也較少平衡報導 (見城市學報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：12月2日17:34由聯合新聞網率先報導賴清德於民進黨中常會呼籲朝野在1月20日前通過總預算以發放1萬元；同日20:02經濟日報跟進並引述藍委許宇甄批評。隨後幾天商業與財經媒體（如今周刊、城市學）補上領取時程與方式；12月8日因卓榮泰不副署與藍委翁曉玲告發事件爆發，總統府晚間透過健康台灣推動委員會會後記者會統一回應，引爆全網（ETtoday新聞雲、三立、自由等）密集擴散。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自兩大官方節點：一是總統賴清德於民進黨中常會的公開談話與黨政佈局；二是行政院針對普發2萬特別條例的不副署決定，以及總統府發言人郭雅慧於12月8日晚間記者會的統一回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方口水攻防中較少強調的是：明年度總預算案若未能在立法院法定或協商期限內通過，依憲法與預算執行法規定，普發1萬元的法源與財源雖已納入總預算，但其能否順利發放仍取決於立法院後續的朝野協商與實際表決結果，單憑總統喊話或政院時程表並不能直接取代國會三讀程序。\n- **🛡️ 消息可靠度評分**：89分\n  - **具名來源（23/25分）**：核心說法皆來自總統賴清德、行政院長卓榮泰、國民黨立委許宇甄、翁曉玲及總統府發言人郭雅慧等具名官員與民代。\n  - **跨陣營共識（22/25分）**：普發1萬元已編列總預算、2萬元特別條例遭政院不副署及藍委提告等客觀事實獲各陣營媒體共同證實。\n  - **具體數據與文本（24/25分）**：報導包含具體金額（4700億元 vs 857億元歲計賸餘）、時程（1月5日、1月20日、1月26日）及具體法條爭議。\n  - **單一來源風險控管（20/25分）**：部分政黨說詞（如情緒勒索、打假球）帶有強烈政治立場，需區分客觀數據與政治口水。\n  - **查證結論**：行政院不副署、總統府回應及財政部普發1萬時程規劃屬於「已確認事實」；而朝野互相指控對方「情緒勒索」、「政治放水」及瀆職指控則屬於「政黨政治攻防與法律訴訟」範疇。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "普發現金1萬元盼過年前發 賴總統籲朝野1月20日前過總預算 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9916119",
+   "time_str": "2026-12-02 17:34",
+   "timestamp": 1796204040.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "賴總統籲速審預算以普發一萬 許宇甄：兩萬不發 還想國會放水審查？ - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9915955",
+   "time_str": "2026-12-02 20:02",
+   "timestamp": 1796212920.0
+  },
+  {
+   "source": "城市學",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發一萬最快1/26入帳！5種領取方式差27天，春節前誰能領錢？10種人免登記拿政府紅包 - 城市學",
+   "link": "https://city.gvm.com.tw/article/135083",
+   "time_str": "2026-12-03 06:47",
+   "timestamp": 1796251620.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "普發一萬2027最新進度！最快1/26入帳、會變2萬嗎、怎麼領取一覽 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6897776",
+   "time_str": "2026-12-03 10:51",
+   "timestamp": 1796266260.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "普發一萬領取時間資格！登記入帳分流日期、ATM選誰好、10000官網？普發現金5種方式，17家ATM兩號碼搞定 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612030012/",
+   "time_str": "2026-12-04 11:00",
+   "timestamp": 1796353200.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "普發一萬元可以線上登記了？財政部公布最快領取時間，網址結尾不是「這5字」都是詐騙 - 風傳媒",
+   "link": "https://www.storm.mg/lifestyle/11187774",
+   "time_str": "2026-12-04 12:19",
+   "timestamp": 1796357940.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "普發現金2萬…卓揆又不副署 蔣萬安批憲政惡例 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MT1I1SnFjMmZTdndEWTRNTlRNNWNoWkEzdWcyWElzVGFRNmkyaDJLZk0yWFdlWUtvNWxibFhmSzVVdXo3Qk5FWmdmMVlxa0hH0gFWQVVfeXFMT3o0WjlCRHBWUEQ0eE5hcVVWd285QjRaYnp2MVNoc21vZ1ZoRExnbmpKRTNQby1IUl9pMUpVaVBNRG05SDk3RVY2QUJWRjVteUtVVGpPaXc?oc=5",
+   "time_str": "2026-12-07 00:00",
+   "timestamp": 1796572800.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "親頒一等景星勳章喊「婆婆媽媽初戀情人」！楊麗花龍袍海報簽名送總統賴清德紀錄片票房逼近900萬 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DQjF3TDVEdk41QzlVTnl2Y2RNRi1OU1VPekpQTlBrbE5HMWhmZnZTWUoxbWYwdXNjcjRsRGRaV2Jic3dOak1aWUU3SzdvQUI1Ri14YWdfVkd4M29TaTZ6ZTJ3bHc?oc=5",
+   "time_str": "2026-12-07 13:43",
+   "timestamp": 1796622180.0
+  },
+  {
+   "source": "數位時代",
+   "bias_tag": "商業綜合／科技與產業媒體",
+   "title": "普發一萬年前能領到嗎？卓榮泰喊「立院1/5前過總預算就發」，再曝：可能有其他福利 - 數位時代",
+   "link": "https://www.bnext.com.tw/article/93327/2027-10000-cash-payment-guide",
+   "time_str": "2026-12-08 03:09",
+   "timestamp": 1796670540.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立院趕審總預算「絕無耽誤」 賴士葆：民眾農曆年前領1萬機率高 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sOTNUbUhGTzJGNVY4WVh3dHNvUWVVd0owZ2ZWMmNrNGFMajFxOEZMVW5sM3BkeDZjeFlpa2twVkVXaTZKSEY2d0hNR093SGxv0gFWQVVfeXFMUDZnajlKbGZzWGF5dl9obGR4UWRqR1paRDlTRUJCQ0JOTzlqN3I5eXVkanpBTWdsUk9RNV9Ga1Zhd1hSd0l4SGNkV3gxMEJXTHllZ0I3RGc?oc=5",
+   "time_str": "2026-12-08 10:06",
+   "timestamp": 1796695609.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "普發一萬準備好了！民進黨點名傅崐萁、黃國昌請放下「藍白拖」 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVGJmTi1XODk5WjBFdUtsai1vZVNUaEZ4YnF0aUMxU3cweUNWWWtuU0t2QzBVREIxOEU3Ykp2eExHVjFhYkJYSUh0OA?oc=5",
+   "time_str": "2026-12-08 10:20",
+   "timestamp": 1796696412.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "11度不副署挨告！卓榮泰「心裡很痛苦」：若總統不同意可換院長 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FeHducmdvTGltSGhGeU5mY2JxeENKZnFQRS03NHNGWC1xUXI4N3UxOG9TemtjSUNCWjVsR1VZblg1NGd2eTRVazRwRmI0RnRoX3A1TFItYmZTLS1lTGY2amVpR0Fac245d1RfeGpn?oc=5",
+   "time_str": "2026-12-08 11:55",
+   "timestamp": 1796702119.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "普發2萬還有機會嗎？卓榮泰親曝不副署標準：11個法案都卡在這1點 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4teUVTX1pUOTk4X2FUTmFIYk1EQXhJNE1nTU85bUJ4T0VLY3RIZnFRRzdKWVlsM0ppaTZ5aWd5YVBSMmJmSXgwOVd5UjdzbS16?oc=5",
+   "time_str": "2026-12-08 12:26",
+   "timestamp": 1796703960.0
+  },
+  {
+   "source": "永豐金證券",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027 普發一萬最新進度：卓榮泰證實農曆年前入帳！5類資格、登記與領取時間懶人包｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+   "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPVHRIYTQtUldtc0VtSzdoQVBXUnA4a2Z4RGcybTNWSW1XWjl0dUZOSmtsUTZMNkMzZDVWTzdjV21EX0JWLWdDME5OQmFoS2lNSVhtNDNESllCaXpLUl84X3R0VHVodWZjRmVXRERJNXlWS0J6R0V6WWNOMG5XX3VtellMel90TW9MemJJNXh1TkcwRENqZm83V2hhY2VaZkZCYTZyVU84NC11WG1EOU1oZzNWZUJnV09tbmVTd3pRa1pLbVNWR2dGVTFvU0xTcWRRX2NTRzFXR2IwY1NMM0ZMV3otN3pJMnZsWGdVelhaMnZ4bm9wUDFDaHdJOEl1S05JNFdtUkFLMTJCNkx3SlBQU05UMlpTMmozLWk4Qk5RUGthTVBtTXN4OWY0V1l4cVV4bTNFcFFsN2ViYzVHOGRQa0NqTFFwRFdLSFdodUpvWVlqMXdoUU1kdkRFQ0tIaXQ5dlF0RUZZcVF6WmQyV1hhbDltWU1JX2R0YUVINzhhb2ZNd2lJU00weGgzbk9xQy1XNFZHUjkyWEI5Y1RqdElJTGhuNWZhY1ZHM09YbzN1U3JIVWhnZUM0S2hVUG9FVWM3VVFNMGZvZ1czU2dJZVBBaEpLV053NnljN2hCbm42RjBCQ1dfSGU4U1lDTkVkTTVaYURVOE1EeHd4NVl3WGZVcXRVME4ya0kzYnZLeWxoLVZXVDhEd1JjZko2aVo2dHp4aVR5QzN5elNwWEcxTU1sVVVxTm9ILUp5Snc?oc=5",
+   "time_str": "2026-12-08 13:19",
+   "timestamp": 1796707159.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "年關近 民進黨批藍白拖：快審總預算讓大家過好年 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10X3owMWUtRU9PaldYdGFJcTFXZTd2UUxQQWVjWDlBTzVCTFdfMnNkSk5zdGJrMlVIREVsVnhVWVBPbFRJeXF3NzVKanZwdW56dmtkNmF6YWxVWlZlM1lST1U1czFuazg4RFFMSmVn?oc=5",
+   "time_str": "2026-12-08 13:45",
+   "timestamp": 1796708706.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "2026普發一萬加碼快領！每人現金3000元 12/15截止：逾期不補發 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6898974",
+   "time_str": "2026-12-08 15:03",
+   "timestamp": 1796713380.0
+  },
+  {
+   "source": "nexttv",
+   "bias_tag": "商業綜合／電視新聞台（壹電視的網域名稱）",
+   "title": "「普發一萬」年前領？ 卓榮泰：立院明年1月5日前過總預算就發 - nexttv",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-08/2549543.html",
+   "time_str": "2026-12-08 17:19",
+   "timestamp": 1796721540.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "翁曉玲告發卓榮泰涉瀆職 總統府：國人更想看到普發1萬元簡訊通知 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MTWRORHdqS05qaG4xNmU5eGJodl9jYW5sTktxZk9Ga2JpanNIUmxyZVFlWWI1YzlZYm9WRmlfb19hSVVEbmRZRXBhSXkyZGst0gFWQVVfeXFMT2w0NlVsVUV6WGNHZ1UyMXBJaUwxanlPOU9iTWJ3R1EzbUNCMmNOMTJNbUZFdTFWY0FpUE9hSVhPWlJTSGdxVV9OUnhUbXFrbktVOTY5d2c?oc=5",
+   "time_str": "2026-12-08 21:58",
+   "timestamp": 1796738323.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "翁曉玲告卓榮泰！總統府酸：比起告發狀國人比較想看「1萬元到帳通知」 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5UkVxNG5JeXFhRkIzd3Z3ZEQ1MUFiMDM4RU1adlVjQTR2ME0yYjJReVlxUWRIRG9pUzNyYUZ0MEUyOVVlQXRFZNIBTEFVX3lxTE8yNTdYSXUzZGc2Szc0UFNBM1FWRHppcDdpS3M3cGhwQ2tmQXdoeUZRVk02bXZndHlnYTZJZUVsdTdwem0tLWZhRTEtbUs?oc=5",
+   "time_str": "2026-12-08 22:07",
+   "timestamp": 1796738820.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "翁曉玲告發卓榮泰瀆職 郭雅慧：國人更想收到1萬元入帳簡訊 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JWHlFZDdUdlRGOVhFNDZmTzNtdTBHTUt2VS10OE1hZGx5cWI2aDVoaDRCdHdRVjFyb3hTTzZhanMzR1h1bm9KdHVTUWluTmNCdV9DaXVLdU8?oc=5",
+   "time_str": "2026-12-08 22:09",
+   "timestamp": 1796738999.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統府：比起告發狀送地檢署國人更想收到「1萬元已入帳」 | 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YcDdBX01vWFl5T1FuVmZWNmUzZHdfT01SVEFEYVNLNFhLSmF1eDV4NzRKMVlpNlZwTUtaRDVIS2JlYV85VlFXbEVfbnlrNUJSUDZSUWJ3?oc=5",
+   "time_str": "2026-12-08 22:12",
+   "timestamp": 1796739130.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "翁曉玲告發卓揆瀆職！總統府反擊：國人更期待「1萬元已入帳」通知 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05LWwwdDVTU2N4OXh6dFVHNElDbmtnc0l3Um9YcDVWcFBkOXlPa2Zwc1JoOHhCWXZ2QW5nMW9GclZFRkppUnJXNGpSZGZPRkkxemY0cnR2aXM4R2hkandMUUU1Qnl3Ujk3Y1HSAW9BVV95cUxPR2x5aHRwV3VLSkRPcktfWUFTQ0pTWFdiWm1VMHJPM2ZHRi04R2luTi1OX1RiNDkyT2JwUnNpUy1TeHJmOEhlWXh6aHZpTmd4Z0JPNFcxQVZYSlgtY2N2aW1MMVRVNVo2WGtFNGFIUVk?oc=5",
+   "time_str": "2026-12-08 22:22",
+   "timestamp": 1796739759.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "健康台灣推動委員會會議開了5小時 會後談普發萬元、健康幣明年再升級 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94UTNtZVdqSWV1ZEVzbWh5MW04S25kQkYta19ad3h2N2FMRWFsRFVkSUk0Um9BSlJvU0dzTEFkbFhzTmlsM01mNkc4VlZuZlg5?oc=5",
+   "time_str": "2026-12-08 22:32",
+   "timestamp": 1796740327.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "健康台灣推動委員會會議開了5小時 會後談普發萬元、健康幣明年再升級 | 政經焦點 | 要聞 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yNFROcGdsQjU1bjYtT0RfUW1oRHFWdkMtYWREcGZUSXROZUNzV0VqY3Z0V1pHd055U3ZyRFJxYnVjZmpCZlpVWldBVXdNdEswZ0NYTHAwX2R5RVFNSlBoZkliaFRJT1FNS2lrMm1OWHNYX1o4Y3BVa05yS0k?oc=5",
+   "time_str": "2026-12-08 22:40",
+   "timestamp": 1796740813.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "普發1萬元何時領？總統府全說了 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261208004755-260407",
+   "time_str": "2026-12-08 22:49",
+   "timestamp": 1796741381.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "翁曉玲告發卓揆不副署瀆職 總統府：比起告發狀、國人更想看到1萬元入帳通知 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xNXducF9tS0ViM19Fd2pKbFZEOEs0cmgtdWJUbEdCQkRqMEkyYWtPWEVfR1gyV0JuVWpHZGF6bEJMMlJDa09NSjdmYkFCOHNxWGZr?oc=5",
+   "time_str": "2026-12-08 23:31",
+   "timestamp": 1796743860.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "普發1萬元何時入帳？總統府給時間表 1／5前過總預算是關鍵 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261208/3285632.htm",
+   "time_str": "2026-12-08 23:37",
+   "timestamp": 1796744220.0
+  },
+  {
+   "source": "大紀元",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "翁曉玲告發卓榮泰涉瀆職 總統府：國人更期待「1萬元已入帳」 - 大紀元",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13d1BwVGFlcWhsZXVRNmgwV2VuS0Z1ZVJWbGJJd3lmLURxdkxzZlFMeUxsVlNlcllfbGRveW5aajFmWWo5bHZDUkhFRl9LSFdMTTVMNDBYbjJRRU5TT3Fxa1lkRmJaQdIBZkFVX3lxTE13d1BwVGFlcWhsZXVRNmgwV2VuS0Z1ZVJWbGJJd3lmLURxdkxzZlFMeUxsVlNlcllfbGRveW5aajFmWWo5bHZDUkhFRl9LSFdMTTVMNDBYbjJRRU5TT3Fxa1lkRmJaQQ?oc=5",
+   "time_str": "2026-12-08 23:51",
+   "timestamp": 1796745060.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "過年前領1萬紅包 藍稱機率高 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jQWJwVkZpb3QwX28zSF9GbVd1WEdjNFJ6NTJoV3FvZkpRQnZLTWFYSXJkaDJib0NEWEs0YTY3Um9FUzFJRWZlWHp6ZHRVTEo3NmlaRmJpNEIxcmRKWGVOZVpVYTVUY3JSZy1j?oc=5",
+   "time_str": "2026-12-09 04:10",
+   "timestamp": 1796760600.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "「普發1萬元」入帳時間表曝！總統府：明年這天是關鍵 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdVNWYjZhZ3ctS2tmYU5rSVNxaVkwOFU5cURjaHBJZ1lZbzFOTDY4UWkwX2tJcXloNWZ3SndPR0FSMWN4UE9aVkp3LUw1Nkt3MHhGa01VUGNxbWJHM2VMUA?oc=5",
+   "time_str": "2026-12-09 07:15",
+   "timestamp": 1796771700.0
+  }
+ ]
+}

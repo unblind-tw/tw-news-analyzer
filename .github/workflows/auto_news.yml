@@ -63,6 +63,7 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "News Analyzer Bot"
           git add news_history.json
+          if [ -d archive ]; then git add archive; fi
           if [ -f news_history_en.json ]; then git add news_history_en.json; fi
           git diff --staged --quiet || (git commit -m "Auto update news analysis" && git pull --rebase origin main && git push)
 

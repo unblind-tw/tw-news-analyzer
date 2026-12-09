@@ -15,6 +15,8 @@ import requests
 API_KEY = os.environ.get("GEMINI_API_KEY")
 TW_TZ = timezone(timedelta(hours=8))
 DATA_FILE = "news_history.json"
+# 每期報告的永久封存（news_history.json 只留最新 30 期）：官網單期報告頁 /r/<id> 和網站地圖讀這裡
+ARCHIVE_DIR = "archive"
 
 # 主分析模型設定（每天僅跑 3 次；若未來想更進一步提升文筆可改為 gemini-2.5-pro）
 # 可用 GitHub Secrets／環境變數 GEMINI_MODEL 一次切換模型（換模型前請先手動跑一次 workflow 確認輸出格式）
@@ -792,6 +794,64 @@ def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_toke
                 print(f"Gemini 第 {attempt + 1} 次呼叫失敗，{wait} 秒後重試…（{e}）")
                 time.sleep(wait)
     raise last_err
+
+
+def report_summary(report_md, limit=160):
+    """事實摘要的前段（官網單期頁的 meta description、封存目錄用）。抓不到就回空字串。"""
+    # 新格式「【多方對照事實摘要】：」；11 月的舊格式是「【中立客觀事實摘要】：」或標題下第一段
+    m = re.search(r"【(?:多方對照|中立客觀)?事實摘要】\**\s*[：:]\s*\**\s*(.+)", report_md or "") or \
+        re.search(r"###\s*🎯[^\n]*\n+([^\n#【|*][^\n]*)", report_md or "")
+    if not m:
+        return ""
+    text = re.sub(r"\*\*|`", "", m.group(1))
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:limit]
+
+
+def write_archive(history, archive_dir=ARCHIVE_DIR):
+    """把 history 裡每一期寫成永久封存檔，並更新封存目錄。
+    - archive/YYYYMM/<id>.json：整期資料（和 news_history.json 的一筆相同）。內容沒變就不重寫，git 不會多出差異。
+    - archive/index.json：所有期數的目錄（新到舊），每筆 id、日期、時段、議題、摘要、報導篇數。
+    舊期數只要寫過一次就一直留著；還在最新 30 期裡的，每次執行都用清理過的版本更新（例如欄位名稱修正）。
+    回傳 (新增, 更新) 的期數。"""
+    index_path = os.path.join(archive_dir, "index.json")
+    index = {}
+    if os.path.exists(index_path):
+        with open(index_path, encoding="utf-8") as f:
+            index = {e["id"]: e for e in json.load(f) if isinstance(e, dict) and e.get("id")}
+    added = updated = 0
+    for e in history:
+        eid = str(e.get("id", ""))
+        if not re.fullmatch(r"\d{8}_\d{4}", eid):
+            continue
+        path = os.path.join(archive_dir, eid[:6], f"{eid}.json")
+        data = json.dumps(e, ensure_ascii=False, indent=1) + "\n"
+        old = None
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                old = f.read()
+        if old != data:
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path + ".tmp", "w", encoding="utf-8") as f:
+                f.write(data)
+            os.replace(path + ".tmp", path)
+            added += old is None
+            updated += old is not None
+        index[eid] = {
+            "id": eid,
+            "date_str": e.get("date_str", ""),
+            "period": e.get("period", ""),
+            "topic": e.get("topic", ""),
+            "summary": report_summary(e.get("report", "")),
+            "article_count": e.get("article_count") or len(e.get("sources") or []),
+        }
+    rows = sorted(index.values(), key=lambda r: r["id"], reverse=True)
+    os.makedirs(archive_dir, exist_ok=True)
+    with open(index_path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    os.replace(index_path + ".tmp", index_path)
+    return added, updated
 
 
 def load_history():
@@ -1750,6 +1810,12 @@ def main():
         json.dump(history, f, ensure_ascii=False, indent=2)
     os.replace(tmp_path, DATA_FILE)
     print(f"✅ 已寫入 {DATA_FILE}（共 {len(history)} 期）")
+    try:
+        added, updated = write_archive(history)
+        print(f"✅ 封存：新增 {added} 期、更新 {updated} 期（{ARCHIVE_DIR}/）")
+    except Exception as e:  # noqa: BLE001  封存失敗不影響本期報告
+        print(f"⚠️ 封存失敗：{e}")
+        write_summary([f"- ⚠️ 封存失敗：{e}"])
     write_summary([
         f"### {now_tw:%Y-%m-%d} {period}：{hot_topic}",
         f"- 報導 {len(compact_sources)} 篇；網頁內文 {page_count} 篇、只有摘要 {len(fulltext_excerpts) - page_count} 篇",

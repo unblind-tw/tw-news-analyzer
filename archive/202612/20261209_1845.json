@@ -1,0 +1,275 @@
+{
+ "id": "20261209_1845",
+ "date_str": "2026-12-09 18:45",
+ "period": "晚報",
+ "topic": "立委補選",
+ "article_count": 30,
+ "fulltext_count": 9,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "google": 34,
+  "bing": [
+   9,
+   8
+  ],
+  "bing_new": 13,
+  "relevant": 47,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 14,
+  "tried": 12,
+  "page": 9,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 1,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：立委補選\n**【多方對照事實摘要】**：九合一選舉落幕後將進行8席區域立委補選，民進黨與國民黨於2026年12月9日同步在中常會通過立委補選提名徵召辦法。民進黨成立由秘書長徐國勇與前秘書長林錫耀（或邱義仁）領軍的9人協調小組，力保7席出缺席次，並明定補選當選者2028優先提名；國民黨則由黨主席鄭麗文宣布採徵召制，並強調將高度重視無黨籍或其他在野黨意願一併考量，力拚國會過半。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍綠同步通過徵召辦法備戰八席立委補選\n\n**【當事人表態對照】**\n- 🟦 國民黨主席鄭麗文：立委補選採徵召制，將高度重視無黨籍或其他在野黨意願並一併考量。\n- 🟩 民進黨主席賴清德：成立協調小組全力守住7席出缺席次，並明定勝選者2028優先提名。\n- 🟦 民進黨中常委許智傑：建議規範議員不應參與立委初選，若要拚立委應直接辭去或不連任議員。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、TVBS新聞網、工商時報、中時新聞網、中國評論新聞|強調國民黨主席鄭麗文釋出在野合作善意，並提及民進黨內中執會因初選與議員參選問題掀起暗潮與爭議（見中時新聞網、TVBS新聞網報導）。|國民黨正積極整合在野勢力備戰，而執政黨內部則因立委補選與2028初選提名產生派系與職務矛盾。|\n|泛綠傾向|鏡週刊、Newtalk新聞、鏡報、三立新聞、民視新聞網、自由時報、放言Fount Media|聚焦民進黨主席賴清德下令團結守住7席國會戰力，並推出「勝選者2028優先提名」條款以凝聚黨內士氣（見自由時報、三立新聞報導）。|民進黨已迅速啟動戰鬥布局，透過明確的提名獎勵機制展現團結與力保國會席次的決心。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、今周刊、鏡新聞、華視新聞網、ETtoday新聞雲、上報、Rti 中央廣播電臺、翻爆、品傳媒、知新聞、美麗島電子報|客觀並陳藍綠兩黨中常會同步通過徵召辦法，詳細列出民進黨協調小組名單與國民黨釋出之藍白合作空間（見今周刊、鏡新聞報導）。|兩大黨皆已進入選戰備戰狀態，補選結果將直接牽動立法院席次版圖與後續政治生態。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對民進黨中執會討論立委補選，泛藍媒體如《中時新聞網》與《TVBS新聞網》重點放在中常委許智傑與林智鴻的黨內初選交鋒，凸顯綠營內部矛盾；泛綠媒體如《自由時報》與《三立新聞網》則聚焦於賴清德下令團結並祭出補選勝選者2028優先提名的「勝選條款」。\n- **📰 標題 vs. 內文落差抓包**：《NOWnews今日新聞》標題寫下「黃國昌快看！鄭麗文遞橄欖枝：立委補選考量他黨意願」，但內文實為鄭麗文在中常會的例行談話，並未直接點名黃國昌或民眾黨，標題帶有明顯的主觀穿鑿與情緒激化。\n- **🧭 風向總評**：本時段議題設定權由朝野兩黨中央同步發動，藍綠雙方皆以最快速度確立「徵召制」並成立協調機制，媒體焦點則分別落在在野整合可能與執政黨內規爭議。\n\n### 2. 🕳️ 同溫層盲点分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體詳細報導國民黨將視選情結合友黨，但漏掉了民進黨具體成立9人協調小組的名單細節與派系組成（見三立新聞報導）。同時，對於民進黨祭出勝選者2028優先提名的機制也較少著墨，淡化了執政黨內部針對補選的強力誘因與動員佈局（見自由時報報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體聚焦於賴清德下令團結與綠營協調小組運作，但漏掉了國民黨內針對「五虎將」等高知名度人選的討論過程與黨內焦慮（見Newtalk新聞報導）。同時，對於綠營中執會內部因議員身分參選立委而引發的黨內規章爭議與衝突，綠媒報導相對低調或一筆帶過（見中時新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：《鏡週刊》於2026-12-09 00:01率先發布鄭麗文宣布立委補選採徵召的報導；隨後聯合新聞網、NOWnews等藍綠及商業媒體於凌晨至上午陸續跟進兩黨中常會通過辦法之細節；午後各大媒體則針對民進黨協調小組名單、勝選條款及黨內中執會爭議進行深度擴散與報導。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自國、民兩大政黨於2026年12月9日同步召開的中常會／中執會公開談話，以及會後由國民黨文傳會主委陳以信與民進黨發言人吳崢的正式轉述。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方皆聚焦於提名辦法的通過與人選徵召，但皆未具體說明這8席補選若因參選者具備現職（如議員身分），後續可能引發的「連環性缺額補選」社會成本與選務負擔；亦未深入探討在野黨之間（如民眾黨）對於所謂「友黨合作」的實際意願與談判底線。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心說法皆來自國民黨主席鄭麗文、民進黨主席賴清德及兩黨官方發言人（陳以信、吳崢）之公開轉述與會議紀錄。\n  - **跨陣營共識（25/25分）**：兩黨同步召開常會通過補選辦法的核心事實，已獲跨藍、綠及公媒全面證實。\n  - **具體數據與文本（22/25分）**：報導明確指出8席缺額、選罷法第73條規定及3個月內完成投票等具體法條與期限。\n  - **單一來源風險控管（20/25分）**：部分黨內爭議細節（如中常會內的口角與暗潮）依賴匿名與會人士轉述，但大體架構有官方發言佐證。\n  - **查證結論**：兩黨通過補選提名辦法及成立協調小組為「已確認事實」；至於黨內派系角力細節與藍白合作可能性，則屬於「政黨推論與政治角力放話」。",
+ "sources": [
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "鄭麗文宣布了：立委補選採「徵召」 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1952090",
+   "time_str": "2026-12-09 00:01",
+   "timestamp": 1796745660.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立委補選提名藍擬採徵召 鄭麗文：高度重視他黨意願一併考量 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9929670",
+   "time_str": "2026-12-09 00:27",
+   "timestamp": 1796747220.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "黃國昌快看！鄭麗文遞橄欖枝：立委補選考量他黨意願 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6899435",
+   "time_str": "2026-12-09 00:30",
+   "timestamp": 1796747400.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "立委補選大戰開打，鄭麗文喊「高度重視它黨意願」、藍白合能有戲？賴清德組小組搶救7席策略曝光 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612090073/",
+   "time_str": "2026-12-09 01:39",
+   "timestamp": 1796751540.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "8立委補選7個是艱困選區 國民黨通過辦法「視選區需要與友黨、無黨合作」 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-09/1076165",
+   "time_str": "2026-12-09 02:04",
+   "timestamp": 1796753040.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立委補選提名拍板採徵召 國民黨：視各區選情結合友黨凝聚勝選力量 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9929938",
+   "time_str": "2026-12-09 02:09",
+   "timestamp": 1796753340.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "備戰立委補選！民進黨通過徵召辦法 勝選者2028優先提名 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9929940",
+   "time_str": "2026-12-09 02:11",
+   "timestamp": 1796753460.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "綠備戰立委補選！許智傑突喊禁議員選立委 他在一旁傻眼 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4063003",
+   "time_str": "2026-12-09 02:11",
+   "timestamp": 1796753460.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "守住關鍵7席！民進黨成立協調小組備戰立委補選 徐國勇、邱義仁領軍 - 鏡新聞",
+   "link": "https://www.mnews.tw/external/mirrordaily102982",
+   "time_str": "2026-12-09 02:16",
+   "timestamp": 1796753760.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "全黨團結一致 賴清德：打贏立委缺額補選確保議事不受影響 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20261209701497-430101",
+   "time_str": "2026-12-09 02:30",
+   "timestamp": 1796754600.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "備戰立委補選 民進黨通過徵召辦法成立協調小組 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612093110223.html",
+   "time_str": "2026-12-09 02:31",
+   "timestamp": 1796754660.0
+  },
+  {
+   "source": "mirrordaily",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+   "title": "台南立委補選角力 林俊憲尊重黨徵召：賴清德要考量對黨的忠誠度 - mirrordaily",
+   "link": "https://www.mirrordaily.news/story/102950",
+   "time_str": "2026-12-09 02:33",
+   "timestamp": 1796754780.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "「想選立委當初就不該選議員」綠中常委發聲 賴清德急轉話題 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261209003692-260407",
+   "time_str": "2026-12-09 08:26",
+   "timestamp": 1796775960.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "迎戰立委補選！民進黨成立9人徵召提名小組　徐國勇、邱義仁任召集人 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBydzNzQ0NPdk8zOEZnOEZkX0Z3aEhjNFBUR1dCRWpnQlQyQVk1WDZUbXJVbUhLb3hWdFNCNmg4aktNanpBd1pSX9IBTEFVX3lxTE9fVDd5YUl2VUtyTm1Ta21MbWIwRGJ6UjhsazlXZDJ2bmJvOEVNV25zREZobzVjV2pVUm0zZ3psX2pSZWdhZmRwRmlqRGk?oc=5",
+   "time_str": "2026-12-09 15:42",
+   "timestamp": 1796802120.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "搶3席就過半！國民黨立委補選徵召辦法出爐　視選情結合民眾黨 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VelJULW9xak5kUEg0Y3FqbEQtWWRNOGYxSnNUcFBMV2JybWFBU2QxQ3NYWkxOYzkxVm5ZR0dWTEdnX1BPZU1GZHNqQldUc2Z4Ymk0cjNteG9hRWV5NkHSAUtBVV95cUxQdndHR2JabUlTU1FST2xnT1JrSEZEUDQ4UktieTZpRHVhVVhXUGg2THBPTExJVVVZSE1WanhfeW9iV1ZwNWJwS2EtM1E?oc=5",
+   "time_str": "2026-12-09 15:54",
+   "timestamp": 1796802840.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／立委補選開打！綠營力保7席國會席次 協調小組大咖名單曝光 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwbXJEWGZtMTR2ODR2czdaQkdpVldjT0Y0SUNaY0tUb3lZNi1RTk5aamlzSlJiVEJUc3hVUmpQNG9IYV9ZQWlJdDFXdU1nTGEtUFJHRVRxUjVQNlREMkE5dQ?oc=5",
+   "time_str": "2026-12-09 16:04",
+   "timestamp": 1796803450.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "8立委補選7個是艱困區 國民黨通過辦法「視需要與友黨、無黨合作」 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LOFBMeldVaE85SUJpaWppQkNHLVZ6Uk5FUm5fYms2QnBtYkh2VVRqOFloM3RTQTlZY0VfZkJoMDBubnM1eXJpTy1lWTlkQkRfdVNhWXdLbUpJd3c?oc=5",
+   "time_str": "2026-12-09 16:04",
+   "timestamp": 1796803477.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "國民黨立委補選採徵召制 鄭麗文：一併考量無黨籍及其他在野黨意願 - 上報",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZRnFPbkN4cGxlQVhhOUFiU2dlM3pnVkVRc2wybngzVlpQMmVRSzRmaWFQTXA4QlM5MnlKUmVhY3dwc0xzX0ZBNnJFbC1TTHVadTJHeU5TcldsUEE?oc=5",
+   "time_str": "2026-12-09 16:06",
+   "timestamp": 1796803560.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立委補選提名拍板採徵召國民黨：視各區選情結合友黨凝聚勝選力量| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0ckswOUhsbG1BSWRMYmVDTngtcERuVEhCMkg5aDhJcHFUc0wwaUFFR0ZpNkdOLVotLU12MjJKczlIRjNNWFFJQ1dmcWQtcWc0WjBLVEl5ams?oc=5",
+   "time_str": "2026-12-09 16:09",
+   "timestamp": 1796803755.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "備戰立委補選！民進黨通過徵召辦法勝選者2028優先提名| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OY1Uwb3pZem9ldUI3Z1J2c0NVUkxockV6UzlvYkYwejlqZTBIQWNCNFRBYi1fQUlfeDdpVHF5ZU5tOTYwQndqV1BKdWhweGg0YUpyeW1R?oc=5",
+   "time_str": "2026-12-09 16:11",
+   "timestamp": 1796803864.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "民進黨立委補選協調小組出爐！8選區若當選　2028將優先提名 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JNGRoVDFWaEozSTdlY1pjVFU4ZXYtLVZoTXNPcnNZUy1tMjJJaXpMUmxueVVpMFhvcjlBTEJUdWpFZlpPWDRtdDVGRzBRX1NRcHfSAVJBVV95cUxPSTRkaFQxVmhKM0k3ZWNaY1RVOGV2LS1WaE1zT3JzWVMtbTIySWl6TFJsbnlVaTBYb3I5QUxCVHVqRWZaT1g0bXQ1RkcwUV9TUXB3?oc=5",
+   "time_str": "2026-12-09 16:13",
+   "timestamp": 1796804000.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "綠成立立委補選徵召小組 賴清德要求團結迎戰、維持國會戰力 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YTlpGMXhoeHpNOUVnSGFrWFZhWG9WTGktdGwtdExva1YxX0FiTmxnZGVqZUl1TFNVOS1pNFhNejY0MUNQWTJFVl90QUFGdjJDckJUcGktMWU?oc=5",
+   "time_str": "2026-12-09 16:22",
+   "timestamp": 1796804522.0
+  },
+  {
+   "source": "翻爆",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "綠台南立委補選 林俊憲引賴清德「尻川毛」名言暗酸1人 - 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ia2Y3d3hTT0ZWdV8yQmNrOGFMU3VsTXRTdUxsYkVQSExZQ29BNVlFVkk0S0tHdnVGMDNSM2dQYzNOYl9ZeXFfUkxVbmh3SW53Yjg4TElsNk5CVVREcmR1YXVCellRY2R3cWF4SnQ4Y1ZFTVU?oc=5",
+   "time_str": "2026-12-09 16:24",
+   "timestamp": 1796804676.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨中常會通過立委補選徵召辦法 鄭麗文：考量其他在野黨意願 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NamREekF5V0g3YjlCbHNud2dEclF5Ty1wdlVCcmU5eGtmYzA0bXNtMWp3alhUQTdoUlBkeks0WThSTU5GdFZ5NWZPYWEwa0k?oc=5",
+   "time_str": "2026-12-09 16:30",
+   "timestamp": 1796805004.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "綠立委補選協調名單公佈 許智傑建議「連任議員不選立委」被賴清德拉回正題 - 知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tOFl5c1g0cER6NXRMNkx6QjM0Y0ltRE9jcTN4UkoxRXZaWmVFQVFCWkdMVDVUYlhwWEduMmhLMUhjSmJLd25fWm9QWXY5eUxWazlVLXJrWk9MWm45MGNJRmRwOUFqWHZqSEIteDhTZw?oc=5",
+   "time_str": "2026-12-09 16:33",
+   "timestamp": 1796805180.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "民進黨“立委”補選 賴清德：成立協調小組 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oQ2ZYVVhVSE5PMTNaMExyZEdaUC12blhqeW9PUGtxeWFfZnR5ZlBhZHpZR0ZGX00yMDJNN1J5TXc5Nm1lN2pQTWZSdTBnTFRQSEZpQmJFTzZqN3BHaTZON3ZUUDlwYXpGcDc3RDFR?oc=5",
+   "time_str": "2026-12-09 16:34",
+   "timestamp": 1796805295.0
+  },
+  {
+   "source": "美麗島電子報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "賴清德籲全黨團結打贏立委補選 穩固國會戰力 - 美麗島電子報",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9odExMSjN2QzdhdVFYTGdaMDhGWXFrdHE2cmxscG9ua0xnTUZselJxc0xKbjdtMHVPeEFuVFJoR3h5NkRhdGxkd1otaEU1SnZkaE1OQktxcw?oc=5",
+   "time_str": "2026-12-09 16:55",
+   "timestamp": 1796806520.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "盤點各地立委補選人選 國民黨：視選情與友黨合作 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/mirrordaily_102999",
+   "time_str": "2026-12-09 16:59",
+   "timestamp": 1796806740.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "綠營立委補選「勝選條款」曝光 當選者優先直攻2028 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkakZCQlFMNmluWExsQktuc3pOQS15N1FGU090Ry1LVW02VlVtOU8wUERZeXZTek02eGFfaUozSFdfa2ZPN24zUkgzZTZQZ25TWGdNYzVxR05hMVNhQVlqdTRnb2hCVXlONVE?oc=5",
+   "time_str": "2026-12-09 17:19",
+   "timestamp": 1796807956.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "陳亭妃妹妹陳怡珍被拱選立委！林俊憲：賴清德會考量對黨的忠誠度民進黨中執會拍板補選勝出者2028優先提名 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qQURYcGJfbVZFVktYN2cwcWdienJ3ei0wdXNoTzEyZUVWUC1FRkJoV3JRbHpycWdHV1I4NTEyU2o2azdrdk5EQlFGZUlJNGU1Wmc?oc=5",
+   "time_str": "2026-12-09 18:10",
+   "timestamp": 1796811002.0
+  }
+ ]
+}
