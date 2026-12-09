@@ -783,6 +783,13 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
                          if is_pinyin_given(b)
                          and (a in PINYIN_SURNAMES or (a in SURNAMES and PINYIN_GIVEN_RE.search(b)))
                          and f"{a} {b}" not in people and f"{a} {b}" not in prc})
+        # v5.2：有連字號的名字也查（12/9 午報 李明璇 → Li Ming-xuan）。x、q、z、c（不接 h）開頭的音節只會出現在漢語拼音，
+        # 威妥瑪式寫成 hs、ch、ts、tz
+        pinyin += sorted({f"{a} {b}" for a, b in NAME_RE.findall(all_text)
+                          if (a in SURNAMES or a in PINYIN_SURNAMES)
+                          and all(len(s) <= 6 for s in b.split("-"))
+                          and any(re.match(r"(?:x|q|z|c(?!h))", s) for s in b.lower().split("-"))
+                          and f"{a} {b}" not in people and f"{a} {b}" not in prc})
         if pinyin:
             problems.append("台灣人名用了中國大陸拼音：" + "、".join(pinyin)
                             + "（台灣人請用威妥瑪式，例如 Chin Huei-chu；若是中國大陸人士，請在 names_not_in_glossary 標 origin: PRC）")

@@ -87,6 +87,19 @@ d = copy.deepcopy(base); d["names_not_in_glossary"] = [{"zh": "小笠原欣幸",
 ee.autofix_listed(d, gl)
 check("對照表有的人寫成身分描述：不換成人名，保留讓程式補中文名", d["names_not_in_glossary"] and d["names_not_in_glossary"][0]["en"] == "a Japanese scholar")
 
+print("\n=== 三之二、單元測試：有連字號的拼音人名（12/9 午報診斷重產：李明璇 → Li Ming-xuan） ===")
+def pinyin_hit(txt, listed=None):
+    d = copy.deepcopy(base); d["what_all_sides_report"] += " " + txt
+    d["names_not_in_glossary"] = listed or []
+    return any("拼音" in p for p in ee.validate(d, [], people))
+check("Li Ming-xuan → 擋下", pinyin_hit("Li Ming-xuan said so."))
+check("Chen Zhi-hao、Wang Ci-wei → 擋下", pinyin_hit("Chen Zhi-hao said so.") and pinyin_hit("Wang Ci-wei said so."))
+check("威妥瑪式 Lee Ming-hsuan、Tsai Tsung-hsien、Chang Chih-cheng → 放行",
+      not pinyin_hit("Lee Ming-hsuan, Tsai Tsung-hsien and Chang Chih-cheng said so."))
+check("一般英文 Taiwan Cross-strait、Pro-democracy 不會誤判", not pinyin_hit("Taiwan Cross-strait ties and Pro-democracy groups."))
+check("中國大陸人士標 PRC → 放行", not pinyin_hit("Chen Zhi-hao said so.", [{"zh": "陳志豪", "en": "Chen Zhi-hao", "type": "person", "origin": "PRC"}]))
+check("對照表有賴士葆 = Lai Shyh-bao（立法院官方英文姓名）", by_zh.get("賴士葆", {}).get("en") == "Lai Shyh-bao")
+
 print("\n=== 四、單元測試：黨務機關 ===")
 def organ(zh_report, english):
     return ee.party_organ_problems({"report": zh_report, "sources": []}, english)

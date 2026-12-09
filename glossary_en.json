@@ -1,5 +1,5 @@
 {
- "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。 v4（20261207）：背景說明改成完整句子並加短稱；新增 checks（容易寫反、寫錯的說法）與 poll_keywords。 v5（20261209）：新增小笠原欣幸、陳以信；中常會改成不分黨的寫法，另加民進黨中常會、國民黨中常會、民進黨中執會（12/9 早報把民進黨中常會寫成 KMT）；閹割＝gutting（uncertain）。",
+ "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。 v4（20261207）：背景說明改成完整句子並加短稱；新增 checks（容易寫反、寫錯的說法）與 poll_keywords。 v5（20261209）：新增小笠原欣幸、陳以信、賴士葆；中常會改成不分黨的寫法，另加民進黨中常會、國民黨中常會、民進黨中執會（12/9 早報把民進黨中常會寫成 KMT）；閹割＝gutting（uncertain）。",
  "version": "20261209v5",
  "people": [
   {
@@ -380,6 +380,14 @@
    "status": "verified",
    "source": "立法院第 10 屆委員資料（英文姓名 Chen, I-Hsin）https://www.ly.gov.tw/Pages/List.aspx?nodeid=38267",
    "note": "國民黨，前立委（2020–2024）。英文名也用 Charles Chen；12/8–12/9 AI 先後寫過 Chen Yi-shin、Alex Fai"
+  },
+  {
+   "zh": "賴士葆",
+   "en": "Lai Shyh-bao",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院第 11 屆委員資料（英文姓名 Lai, Shyh-Bao）https://www.ly.gov.tw/Pages/List.aspx?nodeid=46848",
+   "note": "國民黨立委。12/9 AI 寫過 Lai Shih-bao"
   }
  ],
  "parties": [
