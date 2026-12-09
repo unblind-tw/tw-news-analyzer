@@ -5,17 +5,19 @@ name: Analysis Diagnose
 #   consistency  對已存的某一期跑一致性檢查（呼叫 1 次 Gemini）
 #   full         完整試跑一期：抓取＋AI 分析＋檢查，結果只顯示在 Summary（呼叫 2～5 次 Gemini）
 #   english      對已存的某一期試產英文版，只顯示在 Summary（呼叫 1～2 次 Gemini）
+#   topic        選題檢查試跑：抓目前的標題池、選題，看兩個關鍵字是不是同一件事（呼叫 1～2 次選題模型，費用很低）
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "fetch＝抓取診斷（免費）；consistency＝一致性檢查；full＝完整試跑但不寫入；english＝試產英文版"
+        description: "fetch＝抓取診斷（免費）；consistency＝一致性檢查；full＝完整試跑但不寫入；english＝試產英文版；topic＝選題檢查試跑"
         type: choice
         options:
           - fetch
           - consistency
           - full
           - english
+          - topic
         default: fetch
       topic:
         description: "fetch 用：議題關鍵字（留空＝最新一期的議題）"
@@ -70,3 +72,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DIAG_ENTRY: ${{ inputs.entry_id }}
         run: python english_edition.py --entry "$DIAG_ENTRY" --dry-run
+
+      - name: 選題檢查試跑（不寫入）
+        if: inputs.mode == 'topic'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_and_analyze.py --topic-check
