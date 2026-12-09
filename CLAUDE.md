@@ -1,0 +1,52 @@
+# CLAUDE.md — tw-news-analyzer（政治解盲 早中晚報與英文版）
+
+這是公開庫。本檔和 PR、commit、流程設定，任何人都看得到：**不要寫帳號、密碼、金鑰、後台網址或內部紀錄**。
+內部紀錄、交接單、施工紀錄放私人庫 `unblind-tw/unblind-ops` 的 `docs/`。
+
+## 語言與寫法
+
+- 一律繁體中文。英文術語後面加括號附中文，例如 PR（合併請求）。
+- 不確定的事寫「不確定，需要再查證」，不要猜。數字要有出處。
+
+## 這個 repo 有什麼
+
+| 檔案 | 用途 |
+|---|---|
+| fetch_and_analyze.py | 早中晚報：選題、抓 Google／Bing 新聞、呼叫 Gemini 分析，寫入 news_history.json |
+| english_edition.py、glossary_en.json | 英文版：從中文報告產生英文版，寫入 news_history_en.json；glossary 是人名與用詞對照表 |
+| media_spectrum.json | 媒體光譜（藍／綠／白／公媒商業），官網、英文版、LINE 機器人共用 |
+| app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |
+| threads_post.py、threads_card_template.html | 晚報自動發 Threads（含圖卡） |
+| news_history.json、news_history_en.json | **報告資料，機器人每天自動推 3 次，PR 不可以改** |
+| tests/ | 離線測試；tests/data 是固定的資料快照 |
+| .github/workflows/ | auto_news（早中晚報）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
+
+## 開關（GitHub Variables，不在程式裡）
+
+- `ENGLISH_EDITION`：off／preview／on。目前 preview（只產檔、不發布）。
+- `ENGLISH_REVIEW`：沒設定＝AI 對照檢查開啟；off 關閉。
+- `THREADS_AUTOPOST`：off／preview／on。目前 on（晚報自動發）。
+
+## 工作規則（全自動上線）
+
+使用者 2026-12-09 決定：Claude 改程式後**自己合併、全自動上線**，不等使用者按合併。為了安全，一律照下面的流程：
+
+1. **開分支**：分支名稱一定要 `claude/` 開頭，例如 `claude/en-v5.2`。不要直接推 main。
+2. **改完先跑測試**：`python tests/run_tests.py`，全部通過才推。
+   - 改了行為，就補測試或更新測試；不可以為了讓測試通過而刪掉檢查。
+   - 需要真實網路或 Gemini 的驗證，用 Actions 的 **Analysis Diagnose**（手動執行）：抓取診斷、`--check-entry`、`--dry-run`、英文版 `--entry ID --dry-run`。
+3. **開 PR 到 main**：標題寫清楚改了什麼；內文寫原因、測試結果、怎麼回復。
+4. **自動合併**（claude_automerge.yml 負責，不用手動合併）：
+   - 只處理同一個 repo、`claude/` 開頭、非草稿的 PR。
+   - 改到根目錄的 news_history.json 或 news_history_en.json 就擋下。
+   - 測試全過才合併；避開報告產生時段（台灣時間 07:35–08:25、11:35–12:50、18:35–19:25），也會等正在跑的早中晚報結束。
+   - 用 squash 合併，commit 標題開頭是 `claude-automerge:`，並打 tag `vYYYYMMDD-N`。
+5. **自動還原**（claude_autorevert.yml）：合併後 24 小時內，早中晚報流程失敗、而且合併後還沒成功跑過，就自動還原最近一次 `claude-automerge:` 的合併，commit 標題開頭是 `claude-autorevert:`。
+6. **版本**：檔名固定，不加日期版號；版本靠 commit 訊息和 tag。
+7. **紀錄**：每次上線把施工紀錄寫到 unblind-ops 的 `docs/`，並通知使用者改了什麼、測試結果、怎麼回復。
+
+## 注意
+
+- 機器人推資料時會 `git pull --rebase`，所以合併不會讓它推送失敗；但正在跑的那一期用的是舊程式。
+- 金鑰、權杖只放在 GitHub Secrets；Claude 不輸入、不讀取、不經手。
+- 英文版改 `on`（公開發布）、Threads 開關，屬於對外發布的變更；照使用者決定可以自動做，但改之前要在紀錄中寫明原因。

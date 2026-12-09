@@ -1,0 +1,74 @@
+name: Claude Auto Revert
+
+# 早中晚報（auto_news.yml）失敗時，如果最近 24 小時內有 Claude 自動合併的改動、
+# 而且合併之後早中晚報還沒成功跑過，就自動還原那一次合併，讓下一期用回上一版。
+on:
+  workflow_run:
+    workflows: ["Daily Political News Analyzer"]
+    types: [completed]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: claude-autorevert
+  cancel-in-progress: false
+
+jobs:
+  revert:
+    if: github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      FAILED_SHA: ${{ github.event.workflow_run.head_sha }}
+      FAILED_URL: ${{ github.event.workflow_run.html_url }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 200
+
+      - name: 找出要還原的合併並還原
+        run: |
+          set -e
+          git fetch -q origin "$FAILED_SHA" --depth=200 || true
+          now=$(date +%s)
+          # 失敗那次執行用到的程式裡，最近一次 claude-automerge
+          line=$(git log "$FAILED_SHA" -n 200 --format='%H %ct %s' 2>/dev/null | grep -m1 ' claude-automerge:' || true)
+          if [ -z "$line" ]; then echo "失敗的那次沒有 Claude 自動合併的改動，不處理"; exit 0; fi
+          sha=$(echo "$line" | cut -d' ' -f1); ts=$(echo "$line" | cut -d' ' -f2)
+          if [ $((now - ts)) -gt 86400 ]; then echo "最近一次自動合併 $sha 已超過 24 小時，不處理"; exit 0; fi
+          if git log origin/main -n 200 --format='%s%n%b' | grep -q "claude-autorevert: .*$sha"; then
+            echo "$sha 已經還原過，不處理"; exit 0
+          fi
+          # 合併之後，早中晚報有沒有成功過
+          merged_iso=$(date -u -d "@$ts" +%Y-%m-%dT%H:%M:%SZ)
+          ok=$(gh run list -R "$REPO" --workflow auto_news.yml --status success -L 30 --json createdAt \
+                 -q "[.[] | select(.createdAt > \"$merged_iso\")] | length")
+          if [ "${ok:-0}" -gt 0 ]; then echo "合併 $sha 之後早中晚報成功過，判斷不是這次改動造成，不處理"; exit 0; fi
+
+          subject=$(git log -1 --format=%s "$sha")
+          git config user.name "Claude Auto Revert"
+          git config user.email "action@github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if ! git revert --no-edit "$sha"; then
+              git revert --abort || true
+              echo "::error::還原 $sha 時有衝突，需要人工處理"; exit 1
+            fi
+            git commit --amend -q -m "claude-autorevert: $subject" -m "早中晚報執行失敗（$FAILED_URL），自動還原 $sha。"
+            if git push origin HEAD:main; then
+              {
+                echo "### ↩️ 已自動還原 $sha"
+                echo "- 原合併：$subject"
+                echo "- 失敗的執行：$FAILED_URL"
+              } >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::推送還原失敗"; exit 1

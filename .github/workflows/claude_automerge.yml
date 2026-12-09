@@ -1,0 +1,101 @@
+name: Claude Auto Merge
+
+# Claude 開的 PR：檢查通過就自己合併（使用者 2026-12-09 決定全自動上線）。
+# 只處理同一個 repo、claude/ 開頭、非草稿的 PR；別人 fork 來的 PR 一律不碰。
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+concurrency:
+  group: claude-automerge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check-and-merge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'claude/') &&
+      github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    # 最多會等報告時段 75 分鐘，加上測試
+    timeout-minutes: 100
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+
+      - name: 檢查改動的檔案（不可以改報告資料）
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          changed=$(git diff --name-only "$BASE"..."$HEAD")
+          echo "改動的檔案："; echo "$changed"
+          if echo "$changed" | grep -qxE 'news_history(_en)?\.json'; then
+            echo "::error::PR 不可以改根目錄的 news_history.json／news_history_en.json（機器人每天自動更新）"
+            exit 1
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: 測試（離線，不呼叫 Gemini）
+        run: python tests/run_tests.py
+
+      - name: 等報告時段過去、早中晚報跑完
+        run: |
+          busy_window() {
+            local hm=$((10#$(TZ=Asia/Taipei date +%H%M)))
+            (( (hm >= 735 && hm < 825) || (hm >= 1135 && hm < 1250) || (hm >= 1835 && hm < 1925) ))
+          }
+          news_running() {
+            n=$(gh run list -R "$REPO" --workflow auto_news.yml --json status \
+                  -q '[.[] | select(.status != "completed")] | length' 2>/dev/null || echo 0)
+            [ "${n:-0}" -gt 0 ]
+          }
+          for i in $(seq 1 18); do
+            if busy_window || news_running; then
+              echo "報告時段或早中晚報執行中（台灣 $(TZ=Asia/Taipei date +%H:%M)），5 分鐘後再看"
+              sleep 300
+            else
+              echo "可以合併（台灣 $(TZ=Asia/Taipei date +%H:%M)）"; exit 0
+            fi
+          done
+          echo "::error::等了 90 分鐘還在報告時段或執行中，這次不合併；推新 commit 或重跑這個流程即可再試"
+          exit 1
+
+      - name: 合併（squash）並打 tag
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          gh pr merge "$PR" -R "$REPO" --squash --delete-branch \
+            --match-head-commit "$HEAD_SHA" \
+            --subject "claude-automerge: ${TITLE} (#${PR})"
+          sha=$(gh pr view "$PR" -R "$REPO" --json mergeCommit -q .mergeCommit.oid)
+          d=$(TZ=Asia/Taipei date +%Y%m%d); n=1
+          while gh api "repos/$REPO/git/ref/tags/v$d-$n" >/dev/null 2>&1; do n=$((n+1)); done
+          gh api "repos/$REPO/git/refs" -f ref="refs/tags/v$d-$n" -f sha="$sha" >/dev/null
+          echo "已合併 $sha，tag v$d-$n"
+          {
+            echo "### ✅ 已自動合併 #$PR"
+            echo "- commit：$sha"
+            echo "- tag：v$d-$n"
+            echo "- 回復：git revert $sha，或等 claude_autorevert 在早中晚報失敗時自動還原"
+          } >> "$GITHUB_STEP_SUMMARY"
