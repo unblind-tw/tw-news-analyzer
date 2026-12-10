@@ -28,9 +28,9 @@
 - `ENGLISH_EDITION`：off／preview／on。目前 preview（只產檔、不發布）。
 - `ENGLISH_REVIEW`：沒設定＝AI 對照檢查開啟；off 關閉。
 - `THREADS_AUTOPOST`：off／preview／on。目前 on（晚報自動發）。
-- `BLUESKY_AUTOPOST`：off／preview／on。**沒設定＝preview**（只產生草稿、不發文；會登入檢查並在個人檔案加 bot 自我標籤）。
-- `EN_NEWSLETTER`：off／preview／on。**沒設定＝preview**（每晚只在 Buttondown 建草稿、不寄出）。
-- 這兩個改成 on 是正式公開（真的發文、寄信），**要使用者在營運對話同意後才改**，不適用一般程式變更的全自動上線。
+- `BLUESKY_AUTOPOST`：off／preview／on。**沒設定＝on**（英文版正式公開後：每期真的發一則）。preview＝只產生草稿、不發文。
+- `EN_NEWSLETTER`：off／preview／on。**沒設定＝on**（每晚真的寄給訂閱者）。preview＝只建草稿、不寄出。
+- 這兩個是對外發布：2026-12-10 使用者同意 S09-3 試跑達標當天改成 on（正式公開）。之後要暫停就把 Variables 設 off。
 - en-outbox 分支在公開庫，任何人都看得到（貼文草稿、信件主旨、訂閱數）。不要在紀錄裡寫帳號名稱、金鑰或後台網址。
 
 ## 工作規則（全自動上線）
