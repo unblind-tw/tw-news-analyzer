@@ -1,0 +1,66 @@
+name: English Distribution
+
+# 英文版發送：每次早中晚報流程（Daily Political News Analyzer）跑完後接著執行
+#   1. Bluesky：最新一期能在 /en 顯示就發一則（preview 只產生草稿、不發文）
+#   2. 電子報：台灣 18:00 以後，把當天能顯示的英文期別合成一封信（preview 只建 Buttondown 草稿、不寄出）
+# 開關（Variables）：BLUESKY_AUTOPOST、EN_NEWSLETTER = off／preview／on；沒設定時當成 preview。
+#   改 on（真的發文、寄信）是公開內容，要使用者同意後才改。
+# 紀錄寫在 en-outbox 分支（posted_en.json、newsletter_en.json），不改 main。
+# 這個流程失敗不會影響早中晚報，也不會觸發自動還原（自動還原只看早中晚報流程）。
+on:
+  workflow_run:
+    workflows: ["Daily Political News Analyzer"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      newsletter_date:
+        description: "電子報：指定日期 YYYY-MM-DD（不受 18:00 限制；留空＝照平常規則）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: en-outbox
+  cancel-in-progress: false
+
+jobs:
+  distribute:
+    # 早中晚報被取消時不跑；失敗時照跑（失敗可能發生在 Threads，英文版資料仍已更新），由程式判斷要不要發
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Bluesky
+        env:
+          BLUESKY_AUTOPOST: ${{ vars.BLUESKY_AUTOPOST || 'preview' }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python en_distribution.py bluesky
+
+      - name: 電子報（Buttondown）
+        if: always()
+        env:
+          EN_NEWSLETTER: ${{ vars.EN_NEWSLETTER || 'preview' }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          NEWSLETTER_DATE: ${{ github.event.inputs.newsletter_date }}
+        run: |
+          if [ -n "$NEWSLETTER_DATE" ]; then
+            python en_distribution.py newsletter --date "$NEWSLETTER_DATE"
+          else
+            python en_distribution.py newsletter
+          fi

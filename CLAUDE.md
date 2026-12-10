@@ -17,16 +17,21 @@
 | media_spectrum.json | 媒體光譜（藍／綠／白／公媒商業），官網、英文版、LINE 機器人共用 |
 | app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |
 | threads_post.py、threads_card_template.html | 晚報自動發 Threads（含圖卡） |
+| en_distribution.py | 英文版發送：Bluesky 每期一則、Buttondown 電子報每晚一封、每週追蹤訂閱數和追蹤者數。紀錄寫在 **en-outbox 分支**（posted_en.json、newsletter_en.json、weekly_en.json），不改 main |
 | news_history.json、news_history_en.json | **報告資料，機器人每天自動推 3 次，PR 不可以改** |
 | archive/ | 每期報告的永久封存（archive/YYYYMM/<id>.json＋archive/index.json），機器人每期自動寫入；官網單期報告頁 /r/<id> 和網站地圖讀這裡。**PR 一般不要改**（12/10 第一次從 git 歷史補齊，用 scripts/backfill_archive.py） |
 | tests/ | 離線測試；tests/data 是固定的資料快照 |
-| .github/workflows/ | auto_news（早中晚報）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
+| .github/workflows/ | auto_news（早中晚報）、english_distribution（早中晚報跑完後接著發英文版）、english_weekly（每週一 10:17 追蹤）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
 
 ## 開關（GitHub Variables，不在程式裡）
 
 - `ENGLISH_EDITION`：off／preview／on。目前 preview（只產檔、不發布）。
 - `ENGLISH_REVIEW`：沒設定＝AI 對照檢查開啟；off 關閉。
 - `THREADS_AUTOPOST`：off／preview／on。目前 on（晚報自動發）。
+- `BLUESKY_AUTOPOST`：off／preview／on。**沒設定＝preview**（只產生草稿、不發文；會登入檢查並在個人檔案加 bot 自我標籤）。
+- `EN_NEWSLETTER`：off／preview／on。**沒設定＝preview**（每晚只在 Buttondown 建草稿、不寄出）。
+- 這兩個改成 on 是正式公開（真的發文、寄信），**要使用者在營運對話同意後才改**，不適用一般程式變更的全自動上線。
+- en-outbox 分支在公開庫，任何人都看得到（貼文草稿、信件主旨、訂閱數）。不要在紀錄裡寫帳號名稱、金鑰或後台網址。
 
 ## 工作規則（全自動上線）
 

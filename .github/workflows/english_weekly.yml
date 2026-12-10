@@ -1,0 +1,39 @@
+name: English Weekly
+
+# 英文版每週追蹤：電子報訂閱數（Buttondown，唯讀）、Bluesky 追蹤者數（公開 getProfile，不用登入）
+# 寫進 en-outbox 分支的 weekly_en.json，營運的成效檢查讀這個檔。
+# 訂閱數到 80 人會標記 alert_80（免費方案上限 100 人）。
+on:
+  schedule:
+    # 台灣時間每週一 10:17（UTC 週一 02:17）：避開早中晚報、週一 09:47 的 Threads 權杖刷新
+    - cron: '17 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: en-outbox
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: 記錄訂閱數和追蹤者數
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+        run: python en_distribution.py weekly
