@@ -1,0 +1,26 @@
+{
+ "emails": [
+  {
+   "date": "2026-12-10",
+   "mode": "preview",
+   "status": "draft",
+   "email_id": "em_3djk8qnj1b89qtb5tpx3mb4k33",
+   "subject": "Dec 10: Cabinet Proposes Scrapping Nuclear-Free Homeland After Referendum (+1 more)",
+   "editions": [
+    "20261210_0745",
+    "20261210_1145"
+   ],
+   "at": "2026-12-10 16:24",
+   "chars": 3710
+  }
+ ],
+ "subscribers": [
+  {
+   "at": "2026-12-10 16:24",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  }
+ ]
+}
