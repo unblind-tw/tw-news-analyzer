@@ -1,5 +1,188 @@
 [
  {
+  "id": "20261210_1845",
+  "date_str": "2026-12-10 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "2028 總統大選",
+  "headline": "Taiwan Parties Shape 2028 Presidential Race Strategy",
+  "what_all_sides_report": "Following the 2026 local elections, political parties and figures have begun preparations for the 2028 presidential election. KMT Chair Cheng Li-wun stated she will approach the integration of opposition forces with an unselfish stance. Meanwhile, several KMT legislators and councilors have urged the party leadership to accelerate the nomination schedule and determine candidates before the Lunar New Year.",
+  "missed_if_blue_only": "DPP legislator Puma Shen stating he will not run in 2028 and objective data analyses by the green camp calculating vote tallies for opposition integration.",
+  "missed_if_green_only": "KMT Chair Cheng Li-wun clearly stating her intention to promote blue-white cooperation from an unselfish standpoint with specific party management plans.",
+  "nobody_explained": "Neither side touched upon the statutory dates for formal presidential and vice-presidential candidacy registration under the Presidential and Vice Presidential Election and Recall Act, nor did they explain the specific amendment timelines for internal primary rules.",
+  "source_trail": "The story started on 10 December at 00:00 when UDN and Mirror Media released reports on Cheng Li-wun discussing the 2028 outlook and the trajectories of key KMT figures.",
+  "reliability_verdict": "KMT Chair Cheng Li-wun's pledge to integrate the opposition and KMT lawmakers' calls to accelerate nominations are confirmed facts. Assessments of potential 2028 outcomes and candidate win rates remain political speculation and rhetoric.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "Storm Media",
+     "CTWANT",
+     "CTi News"
+    ],
+    "summary": "Emphasised KMT Chair Cheng Li-wun's commitment to prioritizing victory through opposition integration, alongside urgent calls from KMT lawmakers for the party to expedite its nomination timeline."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "SETN",
+     "FTV News",
+     "Newtalk",
+     "Mirror Media",
+     "Liberty Times"
+    ],
+    "summary": "Emphasised internal anxieties and perceived chaos within the KMT following the elections, highlighting warnings about structural challenges and potential frictions in potential blue-white cooperation."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "廖偉翔",
+    "en": "Liao Wei-hsiang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "凌濤",
+    "en": "Ling Tao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林濁水",
+    "en": "Lin Cho-shui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃暐瀚",
+    "en": "Huang Wei-han",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳崑玉",
+    "en": "Wu Kun-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳子嘉",
+    "en": "Wu Tzu-chia",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔣季容",
+    "en": "Chiang Chi-jung",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 83,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 6,
+    "green": 13,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "別讓支持者苦等大咖表態 凌濤籲藍加速2028整合布局",
+    "url": "https://www.chinatimes.com/realtimenews/20261210004302-260407",
+    "time": "2026-12-10 09:56"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "范斯參選2028總統大選突喊卡？自曝「有拖延症」還沒想好",
+    "url": "https://ctinews.com/news/items/6BalMzK3xQ",
+    "time": "2026-12-10 05:33"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "2028總統大選誰出線？藍營3巨頭走向曝光",
+    "url": "https://www.mirrormedia.mg/external/setn_1952517",
+    "time": "2026-12-10 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "記者追問2028選總統？ 盧秀燕只回「這句」",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pYjZlXzRENy1OM2VGakswRUFOeXJaU0hyN1JraXhIWU9oSlc5WDhNcUVSMnF4QWxxWGN2eWpkYm1wNGdwdDhMSDZ5bDdDd290ZUxvbm5PdDFreXFUS2FpRWhwazV2djF6SWfSAW9BVV95cUxOc2htSzUxRGV2OUFKMjJZdHlaQWtfcW80bFk0LWF2TE1VaGFEUktzQl95LXMtQUd4c0JuTlFEUWJkNVdDMEI5TzNlQkhNeXgwMml6WUhjRW42NmZaV01TcE5KRFdNbnRoY2pFNV96NFE?oc=5",
+    "time": "2026-12-10 18:25"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "2028鄭麗文當造王者？想選總統早表態別等坐轎？ 藍委心聲大公開",
+    "url": "https://www.ettoday.net/news/20261210/3286673.htm",
+    "time": "2026-12-10 17:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "The News Lens",
+    "outlet_listed": true,
+    "title_zh": "進步派明星AOC放棄2028總統大選！民主黨溫和派鬆一口氣，共和黨范斯也不再是篤定接班人",
+    "url": "https://www.thenewslens.com/article/271640",
+    "time": "2026-12-10 14:08"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-10 20:22"
+ },
+ {
   "id": "20261210_1145",
   "date_str": "2026-12-10 11:45",
   "period": "午報",
