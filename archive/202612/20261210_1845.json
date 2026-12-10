@@ -1,0 +1,274 @@
+{
+ "id": "20261210_1845",
+ "date_str": "2026-12-10 18:45",
+ "period": "晚報",
+ "topic": "2028 總統大選",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 1
+  },
+  "google": 34,
+  "bing": [
+   4,
+   9
+  ],
+  "bing_new": 7,
+  "relevant": 41,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 10,
+  "tried": 9,
+  "page": 7,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：2028 總統大選\n**【多方對照事實摘要】**：2026九合一選舉落幕後，藍綠白各陣營提前布局2028總統大選。國民黨主席鄭麗文首度表態將以無私立場整合在野與藍白合作，黨內立委如廖偉翔、徐巧芯與桃園市議員凌濤則紛紛喊話要求黨中央在農曆年前加速確定提名時程與人選；同時，台中市長盧秀燕亦示警若不改革將影響2028立委選舉，而民進黨與民眾黨則持續針對在野整合的潛在矛盾與民調機制展開攻防。\n**【議題主導陣營】**：🟦 藍營主導戰場｜藍營內部針對2028大選時程與整合密集喊話\n**【當事人表態對照】**：\n- 🟦 鄭麗文：將以無私立場負責國民黨與在野力量整合，以勝選為最高指導原則。\n- 🟦 盧秀燕：直言若國民黨不大刀闊斧改革，2028立委選舉將面臨危機。\n- 🟦 凌濤：呼籲黨中央儘速確定總統候選人，以整合藍白合作與兩岸路線。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中天新聞網、中時新聞網、UDN、風傳媒、CTWANT|聚焦黨主席鄭麗文的整合表態及藍委對時程的急迫呼籲，如凌濤指「距離2028僅剩13個月，呼籲黨中央加速整合布局」（見中時新聞網報導）。|國民黨必須加快腳步整合在野並提早確定人選，避免重蹈覆轍。|\n|泛綠傾向|三立新聞、民視新聞網、Newtalk新聞、鏡週刊、自由時報|強調藍營內部的焦慮與亂象，如林濁水預言「藍營無路可走，差距恐比以往更大」（見三立新聞報導）及藍白合的內耗。|國民黨內部矛盾深重且2028面臨嚴峻挑戰，藍白合各懷鬼胎。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、壹蘋新聞網、娛樂星聞、TNL The News Lens 關鍵評論網、Rti 中央廣播電臺、震傳媒、ETtoday新聞雲、新華報導|綜合報導藍委心聲與塔羅牌政治解析，如ETtoday整理4大核心問題詢問藍委對鄭麗文「造王者」及大咖表態的看法（見ETtoday新聞雲報導）。|客觀呈現政壇各界對2028布局的多元討論與基層焦慮。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對國民黨主席鄭麗文談2028布局，泛藍媒體如聯合新聞網聚焦於「以勝選為最高指導原則，負責整合藍白合作與最強候選人」（見聯合新聞網報導）；泛綠媒體如三立新聞與民視新聞網則連結九合一選舉席次減少與黨內檢討聲浪，強調黨內大咖如盧秀燕的警示與內部焦慮（見民視新聞網報導）。\n**📰 標題 vs. 落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：本時段議題主導權由泛藍陣營內部檢討與基層催促表態所帶動，泛綠陣營則藉由藍營席次減少與內耗切入，放大藍白合的困境與在野隱憂。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體詳細報導黨內立委要求農曆年前確定人選的訴求，卻漏掉了民進黨立委沈伯洋表態不選2028及綠營對在野整合票數試算的客觀數據分析(見Newtalk新聞報導)。同時，報導多聚焦於藍營內部大咖的動向與基層焦慮，淡化了實際民調數據顯示國務卿盧比歐在美國共和黨內領先或具體政策白皮書的細節(見中天新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中報導藍營選後亂象與林濁水對藍營無路可走的預言，卻忽略了國民黨主席鄭麗文已明確表態將以無私立場推動藍白合作的具體黨務規劃(見聯合新聞網報導)。此外，報導多強調藍白合的矛盾與內耗，未充分平衡檢視執政黨自身在2028面臨的民意考驗與政策挑戰(見風傳媒報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-10零時由聯合新聞網與鏡週刊率先發布鄭麗文談2028與藍營3巨頭走向報導；隨後清晨至上午，中天新聞網、壹蘋新聞網、中時新聞網與NOWnews接力報導范斯動態、塔羅牌政治解析及藍委要求春節前確定人選；午後泛綠與商業媒體大量跟進凌濤發言、黃暐瀚分析與藍白合賽局討論。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自國民黨主席鄭麗文於中常會後的公開談話、桃園市議員凌濤的臉書公開貼文，以及藍營立委針對九合一敗選後的公開受訪與呼籲。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在討論2028總統大選布局與時日時，皆未觸及《總統副總統選舉罷免法》關於正式登記參選的法定日期與政黨推薦門檻，亦未說明各政黨內部初選辦法的具體修法時程。\n- **🛡️ 消息可靠度評分**：83分\n  - **具名來源（22/25分）**：核心說法多來自鄭麗文、凌濤、江啟臣及具名藍委的公開受訪與臉書發言。\n  - **跨陣營共識（20/25分）**：九合一選舉結果與藍營內部檢討方向獲各陣營媒體共同證實，但對2028提名時程的解讀具黨派立場差異。\n  - **具體數據與文本（21/25分）**：報導引用了具體的時間點、臉書貼文內容及立委發言原話，但部分命理塔羅分析屬於軟性內容。\n  - **單一來源風險控管（20/25分）**：部分關於命理分析與內幕解讀較依賴單一網路媒體或獨家傳聞。\n  - **查證結論**：國民黨主席鄭麗文表態整合及藍委要求加速提名屬於「已確認事實」；關於2028藍白合能否成功及各人選的勝率則屬於「政黨推論與政治喊話」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "首談2028總統大選 鄭麗文：整合出最強候選人 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9930858",
+   "time_str": "2026-12-10 00:00",
+   "timestamp": 1796832000.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "2028總統大選誰出線？藍營3巨頭走向曝光 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1952517",
+   "time_str": "2026-12-10 00:00",
+   "timestamp": 1796832000.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "范斯參選2028總統大選突喊卡？自曝「有拖延症」還沒想好 - 中天新聞網",
+   "link": "https://ctinews.com/news/items/6BalMzK3xQ",
+   "time_str": "2026-12-10 05:33",
+   "timestamp": 1796851980.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "獨家｜2028總統大選誰出線？ 盧秀燕、鄭麗文、蔣萬安命格曝 - news.nextapple",
+   "link": "https://news.nextapple.com/entertainment/20261210/0061E4654A8B5E549DE165492AF165D0",
+   "time_str": "2026-12-10 08:00",
+   "timestamp": 1796860800.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "獨家｜沈伯洋有沒有總統命？塔羅牌揭2028政治走向 - news.nextapple",
+   "link": "https://news.nextapple.com/entertainment/20261210/4A12E919CBC5FD5510C3DDA2D5733474",
+   "time_str": "2026-12-10 08:30",
+   "timestamp": 1796862600.0
+  },
+  {
+   "source": "娛樂星聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "沈伯洋有沒有總統命？塔羅牌揭2028驚人走向 命理師點他「關鍵弱點」 - 娛樂星聞",
+   "link": "https://star.setn.com/news/1952505",
+   "time_str": "2026-12-10 08:58",
+   "timestamp": 1796864280.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "別讓支持者苦等大咖表態 凌濤籲藍加速2028整合布局 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261210004302-260407",
+   "time_str": "2026-12-10 09:56",
+   "timestamp": 1796867760.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "2028總統人選不能再拖！藍委喊話黨中央：農曆年前就要確定 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6899691",
+   "time_str": "2026-12-10 12:32",
+   "timestamp": 1796877156.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "2028藍白合各懷鬼胎？她揭殘酷真相：民眾黨被夾殺「人財兩失」 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIZVF5R1RQY1FrWklTU2NSSV9YaGtadi1RSkppLWpXT3BQaEkySUljeXFwX0ZjQ3JQak9CQU8ybGtLQ3VreklvY3hpeFPSAVJBVV95cUxPWGJpTmdjQVBtR3dUVlpMZWp4OEM2SnBOSHV3OTFDMGpMaWdoNzRyeXRYcWJTSUlsU0c2WTJoZUlfeUxWZHpxZEFISVBWN1luZ3pB?oc=5",
+   "time_str": "2026-12-10 13:07",
+   "timestamp": 1796879263.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "預言2028藍營無路可走！林濁水點破1慣例：差距恐比以往更大 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkbS1lUUY3YkdLX0Y3cm9nRXVYOUdNVDZaZlFRQ0JhUXVZLThGanBmaDFvZVc4Z0ozSlROVXBGYWR3U3lmYXVvV9IBTEFVX3lxTFBLYzBPODdPaFBPQWIzUldPeGtZOWkySjgwdUR6eC1TTjRTQVlab0NMdFhkM244cnBIT2MwWnpQc3ltaVd2Smg4MVZRRkI?oc=5",
+   "time_str": "2026-12-10 13:11",
+   "timestamp": 1796879460.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "盧秀燕子弟兵急了？喊2028大選「這時間前確定人選」 內容全曝光 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ybGNNMmNHNWJYRXd2Q2w5MjNSWmJUT19JMTJqY2dHVmNlbjBrY1UzRW1FczNQR0ZlNllsS3RZOVRCT2drLTJ2MU5sRkxaaVZhRWdpdnk3eFVKREtXN0FzeQ?oc=5",
+   "time_str": "2026-12-10 13:16",
+   "timestamp": 1796879765.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "子弟兵披露盧秀燕有意選2028總統？江啟臣喊尊重她個人規劃| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42MHZkcEhEeWhNLUFnOWRYeE53QjNFR3MtVE1VQURPR05ldFkwVzktNFlPNGRQLTNYaFBFZGJzWGY3bnpzZXkydkRzVHJjc1V5bmowWG1JVjg?oc=5",
+   "time_str": "2026-12-10 13:55",
+   "timestamp": 1796882133.0
+  },
+  {
+   "source": "TNL The News Lens 關鍵評論網",
+   "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
+   "title": "進步派明星AOC放棄2028總統大選！民主黨溫和派鬆一口氣，共和黨范斯也不再是篤定接班人 - TNL The News Lens 關鍵評論網",
+   "link": "https://www.thenewslens.com/article/271640",
+   "time_str": "2026-12-10 14:08",
+   "timestamp": 1796882880.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "藍白合2028穩贏？獨盟拿2026選票試算：相加仍少綠營9.2萬票| 政治 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CampFWm1kWnZzV3pIaTczVEx4R21pRmN0cFk3ZDl4X1UtUFZhZFlwVzhWU2d4STRPNVEyWnoyS2NrRW1kcFk0WWFWUWdjTzZFNGFDeHpZZzdIbTA?oc=5",
+   "time_str": "2026-12-10 14:20",
+   "timestamp": 1796883600.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "2028總統大選藍營誰出線？塔羅解析鄭麗文、蔣萬安、盧秀燕3人走向 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pS05NWmQydEw1dGl6bG5jaVpfR2ZHUThOSmRzMFV2WlVhRUMwdTRwcE5yQU9pSDhsclRfTUo2b0RRa25MZHI0T9IBTEFVX3lxTFB3UDZraVlveU54V1laVVV6YjMtbXJaLVFwWElxWVk4SEFXdHRBSVlZY1o2Mm1GWUNPZmxzWjUtRHIxaXFrNnU1Wnc4OHE?oc=5",
+   "time_str": "2026-12-10 14:26",
+   "timestamp": 1796883960.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "總統大選何時提名？ 藍委建議春節前確定提名辦法 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VckV6T3Rla2tTR0FIOGtOTkYzUW5kal90LXpRWlFtYVE0RFZfejdONk5JUm9UaUdoOGVDZ1hNSG9mUGh2SXhEVUtvendselNFQVBzcHV4MjM?oc=5",
+   "time_str": "2026-12-10 14:31",
+   "timestamp": 1796884313.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "專訪／黃國昌拋2028藍白總統人選比民調！逼藍表態？吳崑玉：在算2026的帳 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFQ2VZMzRLa2ZBTVdGZm9rMDh5UC1ZRlk0bXI4ajJLZU1UblF5OFNnY012WVo2ZGdBc2RCWUJKSHN0Zlk3aUtrLWVVZDkyT01Qb1lQTi01UTFrV1k?oc=5",
+   "time_str": "2026-12-10 14:56",
+   "timestamp": 1796885775.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "國民黨2028沒戲唱？林濁水揭2大致命傷：北北基桃只是迴光返照 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HN2NDTEJFYnkxX3lWdUhUaWZYVXdsTEc3NmtSc3BUQy04UFIzVFg1QUg5RUlIM0p3XzhucDVwQmdkREFZZnM4V2R4TjTSAVJBVV95cUxQRUFMWGJwc3EzdXZrekZ1MEdXZ3NsVmxvRVFHVnp3Umx4QW5qbHZZNFdKTU5qNHdrOWJNUnNqUEJJcnpJVEtKT1lDMmlfTHZkWmFB?oc=5",
+   "time_str": "2026-12-10 15:04",
+   "timestamp": 1796886277.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "總統票能合、政黨票難分！她揭2028藍白合各懷鬼胎的「膽小鬼」賽局| 政治 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MVHBwaDNTUnppTkZ5aEpEZmFBMzZmMW5MR1dFRzI4WnNUdnJKOE56bzRac1VpeWRwOGhsUUJzbngtcmhjbGc4X3NTUjNoT2c2QmhJYnNzUGs2VUk?oc=5",
+   "time_str": "2026-12-10 15:24",
+   "timestamp": 1796887485.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "提前備戰2028總統大選！凌濤斷言：國民黨「這人」參選意願趨近100% - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QY000S3UyTXFOazhyYjlUUkhVTzNNMVh3VHM3OXBBYjlNSHZqVkFBcGk5OHduMzJveTNWNGduVEdSazh5aEVlStIBTEFVX3lxTE1TVmZvWjV4Qk9EZkhuRzROellOS3JWVzgxMnVFM3VxMU5RX0ZFYWFJMC1qQy05LWVLVUVwdkpmVnlJMFZHRmVMbzVXM3c?oc=5",
+   "time_str": "2026-12-10 15:29",
+   "timestamp": 1796887740.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "藍營2028誰出戰？塔羅揭「3熱門人選」走向 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RTnQ0MFZ6ZlVhX2dxcENpRDJjSjd6eURxdk95NTF0aWlpdkRGQUlTTnBTOWI5dUN2eV9aRDR5STg3ZnRPemxEYy1RaHZGX05UT216bGNiU3NGSlJraG9GbA?oc=5",
+   "time_str": "2026-12-10 15:36",
+   "timestamp": 1796888192.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "黃暐瀚曝國民黨選後三亂 「2028藍白沒有任何優勢可言」 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySk9xZE1saXdWYXlnTGkwTlpHY3c3ekUzQkJqRWNkTkdWcU95dXFfc3BacjBPakJLRkJqMGZOcVNjM25SLWwwbkROaC1kTjdxeUk3RjAxVzM4MDg?oc=5",
+   "time_str": "2026-12-10 15:58",
+   "timestamp": 1796889500.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "盧秀燕會承擔重？江啟臣：尊重個人規劃 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wWTNYU0FYUG5Sa1pBbGtJRl8wdVhGNVM5LU9Pa2I3MmtXVXJZY3Q5cVhyTnF4V2s5dXhoWDUtVzNJS01tZlA2WWNld3ZBMUtNcEFKMVFiTlVTZ3Vq?oc=5",
+   "time_str": "2026-12-10 16:00",
+   "timestamp": 1796889600.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／國民黨立委急了？喊農曆年前確認2028總統人選 盧秀燕態度曝光 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yU19lbVJWT1J2anpTek1NakhJZjR1YlY2TlNvTzhiY0tkaVJCZUdTbDJXei1zQnhERy1TSWdKcE1ReC1TQmdEbEJCWG1BQ0FlZm54WkxEblpTM1o1bGpfSg?oc=5",
+   "time_str": "2026-12-10 16:45",
+   "timestamp": 1796892340.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "2028鄭麗文當造王者？想選總統早表態別等坐轎？　藍委心聲大公開 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261210/3286673.htm",
+   "time_str": "2026-12-10 17:01",
+   "timestamp": 1796893260.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "洋流為何無法轉為「清流」？吳子嘉示警賴清德：2028民進黨麻煩大了 | 蔣季容 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xYkRkaUFqejBZbHBEdS01Nlg4RWlVQ2Zyb2N6YzlrS19WWUlvc1djOGd4LUpwQXJ5ckNYcEMwcHRlc2NOLXBmcmhvb2ZIUQ?oc=5",
+   "time_str": "2026-12-10 17:35",
+   "timestamp": 1796895300.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "凌濤喊話國民黨儘速確定2028總統人選 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRdXpVMzctRWYtZF83cS15ZlN5LTJhTkNiZXJ0TFRBQXdnMTZ6Z0VxZHZQQUxBR2xpeWk4WWZ5bkdMUVgyM3RwOVkwLWZOX3ZycVlyaWlOYnNQamhwVXdfUFVRdFNyYkI5bGfSAW9BVV95cUxQclREMkZHX0xDMnpWZ0dtb1VXdGM5eW1VWjZNdmRna01VSTVCOFU1SmxTSGVzb0JnT1I1Q2xHdTlCT09maVMzWmhxT3FIeThUSE14UjcwMnh3YnpqRlBFR1JxUllURDc3elZaNTVuQXM?oc=5",
+   "time_str": "2026-12-10 17:43",
+   "timestamp": 1796895838.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "憂2028重演九合一苦戰！凌濤籲黨內加速整合：支持者都在等 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53c2piUXdhbDFNS2tIUEMzWWc4dEdlUXZoUy02bUY5enc0ZDZKM3NxX3doOFZpNXdneEJQVnFVVFROQ29PZUlwN0J2c0JfLWfSAVRBVV95cUxQQTBoeEZhM2U0M3dnT2E1M3Q4aGtWd1hRQXRuUjlLbWZuT21oUDdKanhuMF9ocHVJTUt2Nnl5Y1dkS1ZqVHB5U1dRSktLc3pROEUwU2k?oc=5",
+   "time_str": "2026-12-10 18:10",
+   "timestamp": 1796897402.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "記者追問2028選總統？ 盧秀燕只回「這句」 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pYjZlXzRENy1OM2VGakswRUFOeXJaU0hyN1JraXhIWU9oSlc5WDhNcUVSMnF4QWxxWGN2eWpkYm1wNGdwdDhMSDZ5bDdDd290ZUxvbm5PdDFreXFUS2FpRWhwazV2djF6SWfSAW9BVV95cUxOc2htSzUxRGV2OUFKMjJZdHlaQWtfcW80bFk0LWF2TE1VaGFEUktzQl95LXMtQUd4c0JuTlFEUWJkNVdDMEI5TzNlQkhNeXgwMml6WUhjRW42NmZaV01TcE5KRFdNbnRoY2pFNV96NFE?oc=5",
+   "time_str": "2026-12-10 18:25",
+   "timestamp": 1796898309.0
+  },
+  {
+   "source": "新華報導",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕近100%、蔣萬安0%只是起點 藍營2028布局難題浮上檯面 - 新華報導",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZkdMOHpLMGlLQXBEUk90RFNIanIzNXY5X2FrVVlWaFhzc21MUjRFb2xnWFF5dzZ6bUt2aldqczQ0Y1djb1AtOTZ5YkZjZExBenNWRElyUG1NVERDVTZvUQ?oc=5",
+   "time_str": "2026-12-10 18:30",
+   "timestamp": 1796898600.0
+  }
+ ]
+}
