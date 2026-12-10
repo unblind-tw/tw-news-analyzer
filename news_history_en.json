@@ -1,5 +1,167 @@
 [
  {
+  "id": "20261210_1145",
+  "date_str": "2026-12-10 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "非核家園",
+  "headline": "Cabinet Proposes Scrapping Nuclear-Free Homeland After Referendum",
+  "what_all_sides_report": "Following the approval of a referendum with 7.43 million votes to scrap the nuclear-free homeland policy, the Cabinet approved draft amendments to the Environmental Basic Act and the Climate Change Response Act. The amendments remove the nuclear-free homeland target, replace it with greenhouse gas net-zero emissions, and codify three nuclear safety principles.",
+  "missed_if_blue_only": "The Ministry of Environment's specific draft amendment details and energy efficiency improvement plans, alongside the legislative committee review dynamics for alternative opposition versions.",
+  "missed_if_green_only": "Specific criticisms from opposition legislators alleging incremental responses to public opinion, along with concerns over nuclear waste disposal, social consensus definitions, and the impact of high coal and gas ratios on carbon emissions and export industries.",
+  "nobody_explained": "The exact legislative timeline and statutory procedures required for the Environmental Basic Act amendments to pass through committee review and cross-caucus consultations in the legislature.",
+  "source_trail": "The story originated from a Ministry of Economic Affairs official outlining restart plans on 9 December, followed by the Cabinet officially reviewing and approving the draft amendments on 10 December.",
+  "reliability_verdict": "The Cabinet's approval of the legislative amendments is a confirmed fact, whereas political interpretations regarding whether the process constitutes deliberate delay remain a matter of partisan debate.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "Economic Daily News",
+     "Commercial Times",
+     "Storm Media",
+     "CTWANT"
+    ],
+    "summary": "Emphasised that incorporating the three nuclear safety principles into law is a stalling tactic and a legal barrier that undermines the referendum results."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "TaiSounds",
+     "Mirror Media",
+     "Newtalk",
+     "Liberty Times"
+    ],
+    "summary": "Emphasised the Cabinet's swift response to respect public opinion and the referendum results through structured legal amendments."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Legislative Yuan is Taiwan's legislature."
+  ],
+  "names_to_check": [
+   {
+    "zh": "許宇甄",
+    "en": "Hsu Yu-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳菁徽",
+    "en": "Chen Ching-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "洪毓祥",
+    "en": "Hung Yu-hsiang",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 19,
+    "green": 5,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "廢非核家園公投通過 行政院推修法刪除非核家園目標 核安3原則擬入法 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/510734/",
+    "time": "2026-12-10 10:10"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "核安三原則入法！廢除非核家園公投過關 政院提修法改以「淨零排放」為目標 | 中央社 | 新聞",
+    "url": "https://www.storm.mg/article/11189504",
+    "time": "2026-12-10 10:03"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "因應公投通過環境基本法刪「非核家園」字樣並納核安三原則| 政治",
+    "url": "https://newtalk.tw/news/view/2026-12-10/1076272",
+    "time": "2026-12-10 10:37"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "回應廢除非核家園公投結果 政院今修法",
+    "url": "https://www.mirrormedia.mg/external/setn_1952529",
+    "time": "2026-12-10 09:55"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "尊重公投結果！行政院提案修法刪「非核家園」、納核安三原則",
+    "url": "https://www.nownews.com/news/6899658",
+    "time": "2026-12-10 11:23"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "配合公投結果 行政院提修法刪「非核家園」、納核安三原則",
+    "url": "https://www.ettoday.net/news/20261210/3286420.htm",
+    "time": "2026-12-10 10:43"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-10 11:45"
+ },
+ {
   "id": "20261210_0745",
   "date_str": "2026-12-10 07:45",
   "period": "早報",

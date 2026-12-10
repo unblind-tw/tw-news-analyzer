@@ -1,5 +1,279 @@
 [
   {
+    "id": "20261210_1145",
+    "date_str": "2026-12-10 11:45",
+    "period": "午報",
+    "topic": "非核家園",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "google": 27,
+      "bing": [
+        7,
+        10
+      ],
+      "bing_new": 8,
+      "relevant": 34,
+      "dropped": 1,
+      "relevance": "ai",
+      "fetchable": 15,
+      "tried": 10,
+      "page": 7,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：非核家園\n**【多方對照事實摘要】**：針對「廢除非核家園」公投獲743萬同意票通過，行政院會於12月10日通過《環境基本法》與《氣候變遷因應法》修法草案，刪除條文中的非核家園目標，改以溫室氣體淨零排放為目標，並將核安無虞、核廢有解、社會共識三原則入法。藍營批評此舉是築高牆玩文字遊戲，民眾黨則主張改列低碳家園即可，質疑政院藉此拖延核電重啟。\n**【議題主導陣營】**：🏛️ 行政院／執政黨主導議程｜回應743萬公投結果提出修法與核安入法\n**【當事人表態對照】**：\n- 🏛️ 行政院（卓榮泰／環境部）：提出《環境基本法》與《氣候變遷因應法》修法，刪除非核家園並將核安三原則入法（見ETtoday、聯合新聞網報導）。\n- 🟦 國民黨立法院黨團（許宇甄／陳菁徽）：批評政院修法將核安三原則入法形同「築高牆」，質疑是玩文字遊戲且擠牙膏式回應民意（見聯合新聞網報導）。\n- ⬜ 民眾黨立法院黨團（洪毓祥）：主張修法將「非核家園」改為「低碳家園」即可，質疑核安三原則入法是為拖延核二、核三重啟（見中時新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、經濟日報、中時新聞網、工商時報、風傳媒、CTWANT、梅花新聞網|強調政院雖配合公投修法刪除字眼，但把核安三原則入法是「拆一道圍籬又建三道高牆」（許宇甄語），質疑是玩文字遊戲（見聯合新聞網報導）。|行政院表面順應743萬公投民意，實際上透過法律程序疊床架屋、拖延核電重啟。|\n|泛綠傾向|太報 TaiSounds、鏡週刊Mirror Media、Newtalk新聞、自由時報|平實報導行政院因應公投結果提出《環境基本法》及《氣候變遷因應法》修正草案，將淨零排放與核安三原則納入（見鏡週刊、Newtalk新聞報導）。|行政院依法行政、尊重公投民意，並在確保安全與社會共識前提下穩健規劃能源轉型。|\n|公媒／通訊社與商業綜合|CMoney、新新聞、ETtoday新聞雲、震傳媒、NOWnews今日新聞、TEEPR 亮新聞|客觀匯報政院臨時院會新增議程內容，指出修法刪除「非核家園」並納入核安三原則（見ETtoday、NOWnews今日新聞報導）。|聚焦行政立法部門因應公投結果的具體法規調整與時程，提供即時中立資訊。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：泛藍媒體（如聯合新聞網、中時新聞網）聚焦於國民黨立委許宇甄與民眾黨團的批評，將修法納入「核安三原則」解讀為行政院設下法律高牆、玩文字遊戲以拖延核電重啟；泛綠媒體（如鏡週刊、Newtalk新聞）則聚焦於政院「尊重公投結果、回應民意」，依序說明環境部提案修正《環境基本法》第23條及《氣候變遷因應法》具體條文內容。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆精確對應行政院會通過修法與刪除「非核家園」改列淨零目標之事實。\n- **🧭 風向總評**：議題設定權由行政院主導，透過臨時院會迅速端出修法草案回應公投結果；但在野陣營（藍白）隨即透過批評「核安三原則入法是設高牆、拖延重啟」搶佔輿論批判高點，形成行政部門交出法案、在野黨質疑誠意的新一輪攻防。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於批評行政院將核安三原則入法是「築高牆」與拖延重啟，卻漏掉了環境部擬具的具體修法條文細節與能源效率提升規劃 (見聯合新聞網、中時新聞網報導)。同時，也較少深入探討在野黨各自主張的版本（如民眾黨主張改為低碳家園）在立法院委員會審議時可能面臨的朝野角力與法案競合脈絡 (見聯合新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多著墨於政院配合公投結果修法的明快態度與法條調整，卻漏掉了在野黨立委質疑政院「擠牙膏式回應民意」以及核廢料處置與社會共識定義不明的具體批評 (見Newtalk新聞、鏡週刊報導)。同時，也忽略了產業界與在野黨擔憂燃煤、燃氣比例過高對碳排與外銷產業造成的實質衝擊與急迫性評估 (見中時新聞網報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-09 18:37由UDN率先發布龔明鑫鬆口將提核二再運轉計畫之報導；隨後聯合新聞網於當晚與次日持續跟進行政院將修法刪除非核家園；12月10日早報與各大網路媒體（如工商時報、中時、太報、鏡週刊、ETtoday等）同步跟進行政院會正式審議通過《環境基本法》與《氣候變遷因應法》修正草案。\n- **🔗 真正消息源頭判定**：本波新聞的原始起點為「行政院會於12月10日臨時新增議程，審議環境部提出的《環境基本法》與《氣候變遷因應法》修正草案」之官方決策與記者會說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯核安三原則是否為「高牆」時，均未詳細說明修法後送入立法院，勢必得經過委員會審查與朝野協商，而現行《環境基本法》修正案從提案到三讀所需之法定程序與時間表，行政院與朝野黨團皆未給出確切的立法完成期限。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自行政院會決議、環境部提案以及具名立委（許宇甄、陳菁徽、洪毓祥）的公開發言。\n  - **跨陣營共識（25/25分）**：行政院會通過修法、公投獲743萬票通過等客觀事實獲得藍綠各家媒體共同證實。\n  - **具體數據與文本（22/25分）**：明確指出公投同意票數（743萬4,677票）、投票率（62.79%）及具體修正法條（《環境基本法》第23條、《氣候變遷因應法》第2、5、8條）。\n  - **單一來源風險控管（18/25分）**：部分細節依據「據了解」的政院內部知情人士說法，略帶揣測性質。\n  - **查證結論**：行政院會正式通過修法刪除「非核家園」改列淨零目標與納入核安三原則為「已確認事實」；至於修法是否構成刁難或拖延，則屬於「各政黨的政治解讀與攻防」。",
+    "sources": [
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "回應廢除非核家園公投 龔明鑫首度鬆口：今年底提核二再運轉計畫 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52T0FoMjJ3Z1oySVlpNXRqN092Y0N1MnItWktpMHY4S1BzbEdCMU9qT25UTzZ2c3pzNXhZaU1TaFNhS3gzQVd5TmVRREdjNGJSb1hHZk1qWEjSAVhBVV95cUxOdk9BaDIyd2daMklZaTV0ajdPdmNDdTJyLVpLaTB2OEtQc2xHQjFPak9uVE82dnN6czV4WWlNU2hTYUt4M0FXeU5lUURHYzRiUm9YR2ZNalhI?oc=5",
+        "time_str": "2026-12-09 18:37",
+        "timestamp": 1796812668.0
+      },
+      {
+        "source": "CMoney",
+        "bias_tag": "商業綜合／投資理財網站",
+        "title": "回應廢除非核家園公投……經長首度鬆口：今年底提核二再運轉計畫- 股市爆料同學會 - CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JWUFoQnZwOTlZQjNNSk1oaGpzaG1qb2pzOWtEZ3V0VHVEU2ZGbmJ0RS1vRmZpUjhmdWg2dmcxSUp2VkFzd01MS2NaVHh4cmIzUUFVQkhJSmo?oc=5",
+        "time_str": "2026-12-09 19:01",
+        "timestamp": 1796814061.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "回應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/314449",
+        "time_str": "2026-12-09 19:46",
+        "timestamp": 1796816760.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "因應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/70/314449",
+        "time_str": "2026-12-09 19:46",
+        "timestamp": 1796816760.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9931305",
+        "time_str": "2026-12-09 20:05",
+        "timestamp": 1796817900.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9931381",
+        "time_str": "2026-12-09 20:31",
+        "timestamp": 1796819460.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9931569",
+        "time_str": "2026-12-09 21:17",
+        "timestamp": 1796822220.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院修法刪非核家園 卓榮泰：AI帶動電力需求 要求環境部強化社會對話 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7314/9931641",
+        "time_str": "2026-12-09 21:36",
+        "timestamp": 1796823360.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "政院今提修法納核安3原則 民眾黨團：改低碳家園即可 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261210002316-260407",
+        "time_str": "2026-12-10 00:00",
+        "timestamp": 1796832000.0
+      },
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "回應核電公投廢除非核家園 行政院今提修法 - 工商時報",
+        "link": "https://www.ctee.com.tw/news/20261210700660-430101",
+        "time_str": "2026-12-10 00:00",
+        "timestamp": 1796832000.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "經長鬆口 核二再運轉計畫年底提出、核三安檢二年內完成 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTRZR3JKVE42cDBVU3F4c19SRjlpdUxGNk41RU1Lb1VhUThUNzhOLTNUY3NpMDVlYVhPZWluOUcyZGt3c0NDeDAyc0tldGJrQlRwTmZPeGtCZk1uNmlqYU1jZzkwR0U1SXdEbWVJNk5aVkNYaDJLYVNtVWRXUnl5Ukt30gFfQVVfeXFMUDQ0SUFHbTJSV3Z3VGJKcXdmSjZHMldGV1dhdlZxRVVYR2FjcmNnOVNYWDdFVWRBMmVfSzNsdl8tYTJPQzF4emJRNUljellzQzg2OTFaM3A4d1dIZUkwd0U?oc=5",
+        "time_str": "2026-12-10 03:15",
+        "timestamp": 1796843757.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43LXdsTkdUOEFTX3FiUkNmSW9ZVlg5VzVKR096eEFZTzdEdXB1TWVtZ0NzRF9vR3hMdGNoZGZBUEc5NlpmTmJ1S191UlIyWnVyUFNXLVpDd1pTd9IBX0FVX3lxTFA0dE1jbnFWQ2ZfdnFVLVZPSUJsUU1LT0cyVVB0aC0tQ08zVXNGZFMwZFZoYUMyNmw2UzlKQ3FFRFlKelh2N2VCNjNZNVFzXzVwRDkwNGVGOG84VXVUazdv?oc=5",
+        "time_str": "2026-12-10 06:19",
+        "timestamp": 1796854764.0
+      },
+      {
+        "source": "新新聞",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "【新新聞】「核電廠何時能重啟」 廢除非核家園公投獲壓倒性支持 行政院、核安會表態 - 新新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MdnlHcDZyWGdfc1BpT3R4dmlTekpFYUNCTEptbE5mNmlBRmtzRnVfRy1rOVBPTDlmb0lITE1hc0lISWs3NWZKS19iQW1YZw?oc=5",
+        "time_str": "2026-12-10 08:50",
+        "timestamp": 1796863801.0
+      },
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "回應核電公投廢除非核家園行政院今提修法- 要聞 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GWE1nZ1Jud1ZxbXRpZ3BMMk0xMERrc2tYSDV3OEd4aWVlSVc0RkYtYk5lZVJJU0tGZ1p5VmZkaVV5Z2pXdXR6QldtV3AwLWJGQTBIVldJdHhEV0Z4bG84?oc=5",
+        "time_str": "2026-12-10 09:27",
+        "timestamp": 1796866020.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "政院配合公投結果提修法　納核安三原則目標淨零排放 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IUjM0NHlXVE9jcEVCSHRUUGdSbXB3a2xBU1cxdk9lVWhmalJkRFRtLUgtbnJZcnJ3TVI4LVNkaHhtZ3BsblVuZDlaYU9tV0c4a2RFdjloSmg3NGp5cUhJ0gFfQVVfeXFMTkhSMzQ0eVdUT2NwRUJIdFRQZ1JtcHdrbEFTVzF2T2VVaGZqUmREVG0tSC1ucllycndNUjgtU2RoeG1ncGxuVW5kOVphT21XRzhrZEV2OWhKaDc0anlxSEk?oc=5",
+        "time_str": "2026-12-10 09:36",
+        "timestamp": 1796866600.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "回應廢除非核家園公投結果 政院今修法 - 鏡週刊Mirror Media",
+        "link": "https://www.mirrormedia.mg/external/setn_1952529",
+        "time_str": "2026-12-10 09:55",
+        "timestamp": 1796867700.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "743萬票終結非核家園！政院今提修法 改以淨零排放為目標 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261210001769-260407",
+        "time_str": "2026-12-10 09:59",
+        "timestamp": 1796867975.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "核安三原則入法！廢除非核家園公投過關 政院提修法改以「淨零排放」為目標 | 中央社 | 新聞 - 風傳媒",
+        "link": "https://www.storm.mg/article/11189504",
+        "time_str": "2026-12-10 10:03",
+        "timestamp": 1796868180.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pc2ZvSHM5cTYxRzZ5OEhBRFFKakd4d3hUU0JyQkQ0d0tiei1KN2hJVnR4bXRYRnlfRHVWTnJIZEpIa3ZMX3ZnMUJJVnFCMGMz0gFWQVVfeXFMT2JCei1rajViSnZhQ1EtcEpEekc3RlhtajVsY3BIQXJyX1VuZmJBYmQxUjN1UElmNzVCcjVic3NGdHRMeHFkS3JONDV0QVlhaHQxUW5wWVE?oc=5",
+        "time_str": "2026-12-10 10:06",
+        "timestamp": 1796868368.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "廢非核家園公投通過　行政院推修法刪除非核家園目標　核安3原則擬入法 | 政治 | CTWANT - CTWANT",
+        "link": "https://www.ctwant.com/article/510734/",
+        "time_str": "2026-12-10 10:10",
+        "timestamp": 1796868612.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aSjhwaElJdzdPZ29yT2k5R3JTVHNVSmR6RW1vSTc4eHI1TjRKRE1kM2RtYUtJX0xVLTNGWU50a2JHRm55LU1FOGpqRHl1UGdwMUloZ0Z30gFWQVVfeXFMT3h4TmRPanl4amZGeVZPQXlDR0ZfaFVDQk5LaVBmbkt0TDVBLTNxdmx5bXBrU0kyVDEyS2tIRnJsOGJCckFsdElQLXo2SVhqMndVZlZDRWc?oc=5",
+        "time_str": "2026-12-10 10:31",
+        "timestamp": 1796869885.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "因應公投通過環境基本法刪「非核家園」字樣並納核安三原則| 政治 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-10/1076272",
+        "time_str": "2026-12-10 10:37",
+        "timestamp": 1796870267.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "配合公投結果　行政院提修法刪「非核家園」、納核安三原則 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261210/3286420.htm",
+        "time_str": "2026-12-10 10:43",
+        "timestamp": 1796870580.0
+      },
+      {
+        "source": "梅花新聞網",
+        "bias_tag": "泛藍傾向",
+        "title": "回應核電公投 政院推修法「刪非核家園、納入核安3原則」 藍營：拆一道圍籬又建三道高牆 - 梅花新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ekV3RGNSYlRadkgxTFRIS3o3VjlZLWRnWDZ2UmpWWGtUN0pKaDVLbHNmR3RmNnpFZEtVdjdPVFVkTDJRZ1owRGZHVTBqak5LYW0zZS1QTlg?oc=5",
+        "time_str": "2026-12-10 10:48",
+        "timestamp": 1796870880.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "因應核電公投結果 政院今審議《環境基本法》等兩法修正草案 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bm1WeThkTWNHRVRWNGxCY19MRl9abVFucUh2UHIxOTdpZV9zQW1GT0Nld1BsWk9sVlptUDVWaktzOVBESnFmbUlhSXc2R1Y4MjdKWml4Vk1pZW8?oc=5",
+        "time_str": "2026-12-10 10:52",
+        "timestamp": 1796871132.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fWTZ5dElKMU9GM1E5R2xnNHNOVFhLQzJkR3Fsakx2bXJtcURlUm9rM0hUUS1rb29zMmEwaHllVGNwUHhfRm5zX0h0dU4wRXVu0gFWQVVfeXFMUHgwb00zdFpvZ0g3eU9xR3NzSVNxMHBjOHZhbXNrQXRnVmJlcWVHZm10TkFRenJBWHNxQ1pxbnZTbzJwSzF6alZQOFpHOHU5X2FHb1ItaVE?oc=5",
+        "time_str": "2026-12-10 11:17",
+        "timestamp": 1796872656.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "尊重公投結果！行政院提案修法刪「非核家園」、納核安三原則 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6899658",
+        "time_str": "2026-12-10 11:23",
+        "timestamp": 1796872995.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "配合公投結果 行政院拍板修法刪除「非核家園」 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRzVvRkdZR2FSYUZ1dUQ1ck9BRExsSVFPMnFGSmk5Tm5yY0tuT0tLNVE3eENYc0pRM0JyaFpZRFZ2OHc4OGVxVnRYM3hkemtmc2dzSVhWRno5NS0xNXpCTjE0dmMxRTNlc1HSAW9BVV95cUxQUDdNdlJUVzdJUEh0S241cGZ6djdDd3lzWUt6SnNrNm8tNVE3cnVrSUtrQ3hIQktCTFE0b2F0ZV9ISHZZNDhBRWRET1htcnA4Yk9mcDVGZzNCeFV3NGNNZU5pck5BbGlSdXVCM25MMVk?oc=5",
+        "time_str": "2026-12-10 11:27",
+        "timestamp": 1796873262.0
+      },
+      {
+        "source": "TEEPR 亮新聞",
+        "bias_tag": "商業綜合／網路內容媒體",
+        "title": "「非核家園」要從法律刪除！政院修法改「淨零」核安3原則入法 - TEEPR 亮新聞",
+        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdWRSOWJ6RG1tdk5HRjdMZDVMdXFJVVlDWkYzdmd6R1pCUlRfTU56WmZvSHdybnJkdDAwWGxpclRNMjFMcm16SWVEbWVMSHlaZ2JQRnRkXzJGSEpISWJhUEZYM29taEFsUVpmX1RNc0l5aDIxelJqWENHVWZ0U2tPVTdVeTZYMWpaRWl3TWRpdkhnWnU3SkdGWlNuYzJmNFRIUXNaVUgyc0JDaVhrN2U2NHhYTl9mYkFTdmZjTDU3SFlUaUI4dzB1dGhDbXlQTWszakVrbTlHZzdxTnJGQ2N6T2FIQ0MtbnB6TGJ4QjBhS25mZjhra0NxVXZZems5TmpkVFBEX3A0QWNEUHVEQTZqVXBtMkl1eTVyUGwxQ3RVbUpCWlVEUGM4NkE1SWRMbF96b01DY3ZVcG1MSHl5TDFTSUtLeTFlV3lRUFVTdEY5UXYzV2xEenc?oc=5",
+        "time_str": "2026-12-10 11:29",
+        "timestamp": 1796873382.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院修法刪非核家園卓榮泰：AI帶動電力需求要求環境部強化社會對話| 綜合 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ETE4wanZlN1E3c3FISlRDZm9PNll2QTFyVkxlWTJPa1ByR19RWkdINFg1c21KcUJwNTlJd3JGQk12NkxSalRsTkYxYVJONDdD?oc=5",
+        "time_str": "2026-12-10 11:36",
+        "timestamp": 1796873818.0
+      }
+    ]
+  },
+  {
     "id": "20261210_0745",
     "date_str": "2026-12-10 07:45",
     "period": "早報",
@@ -7242,257 +7516,6 @@
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HcU9IbGxySWVjXzQtVHB6eFhZTklZVFd5UzJwc2ZLenJLc2lsNVlPT1M2bVBnXzMycEhkSUdJc2Z1WnpIclR1U0lGR1JXOUtxaDhLcg?oc=5",
         "time_str": "2026-11-30 18:30",
         "timestamp": 1796034600.0
-      }
-    ]
-  },
-  {
-    "id": "20261130_1146",
-    "date_str": "2026-11-30 11:46",
-    "period": "午報",
-    "topic": "普發現金",
-    "article_count": 30,
-    "fulltext_count": 5,
-    "report": "### 🎯 本時段焦點政治議題：普發現金\n台中市長當選人何欣純承諾上任後盤點財政，並將普發現金政見提追加預算送議會審查，強調不舉債發錢，但未明確承諾金額 (見聯合新聞網、NOWnews今日新聞報導)。同時，立法院三讀通過由在野黨團推動的全國普發現金2萬元特別條例，已於11月26日送達行政院 (見風傳媒、FTNN新聞網報導)。行政院秘書長張惇涵表示，將在10天期限內，依「不增加舉債、不排擠其他政策、合法合憲」三原則決定是否副署或提出覆議，最晚12月6日前須有決定 (見FTNN新聞網、Newtalk新聞報導)。台中市民對普發5萬元有期待，部分藍營社團則傳出「不發就罷免」的討論，何欣純陣營斥為假消息 (見NOWnews今日新聞報導)。\n\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜中央與地方普發現金皆面臨兌現壓力與程序審查。\n**【當事人表態對照】**：\n- 🟩 何欣純：上任後將盤點財政，於議會第一會期提追加預算兌現普發現金，強調不舉債發錢，未承諾具體金額 (見聯合新聞網、NOWnews今日新聞報導)。\n- 🏛️ 行政院：秘書長張惇涵表示，將依「不增加舉債、不排擠其他政策、合法合憲」三原則，於12月6日前決定是否副署全國普發2萬元條例 (見FTNN新聞網、Newtalk新聞報導)。\n- 🟦 台中市議會國民黨團：若何欣純找得出錢，將全力支持普發現金，但質疑能否兌現選前承諾的5萬元，並提醒財政紀律重要 (見聯合新聞網報導)。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 【立場分類】 | 【本次上榜媒體】 | 【主打敘事框架與具體引述】 | 【試圖引導受眾相信的結論】 |\n|---|---|---|---|\n| 泛綠傾向 | 三立新聞、自由時報、鏡報、太報 TaiSounds、Newtalk新聞 | 強調何欣純對普發現金的承諾與兌現路徑，如「上任後盤點財政」、「議會通過就可期待」；中央普發則聚焦行政院的審慎原則與時程 (見自由時報、Newtalk新聞報導)。 | 何欣純將負責任地推動政見，中央政府則會基於穩健原則審慎處理普發現金案。 |\n| 泛藍傾向 | UDN、中天新聞網、風傳媒、聯合新聞網、梅花新聞網、經濟日報、TVBS新聞、中時新聞網 | 聚焦市民對台中普發5萬的期待與「沒發就罷免」的壓力；中央普發則強調在野黨推動的2萬元法案進度與行政院的「三原則」回應 (見UDN、聯合新聞網、風傳媒報導)。 | 何欣純面臨兌現5萬承諾的壓力，中央政府對普發2萬的態度則顯得保守或拖延。 |\n| 公媒／通訊社與商業綜合 | ETtoday新聞雲、東森新聞、Taiwan News、TEEPR 亮新聞、上報Up Media、壹蘋新聞網、中華新聞雲／中華日報、Rti 中央廣播電臺、今周刊、FTNN 新聞網、NOWnews今日新聞、城市學、知新聞、Storm.mg、中國評論新聞 | 平實報導何欣純的承諾、盤點財政與議會程序，同時也提及市民對5萬的期待及「罷免」聲浪；中央普發則引述張惇涵的三原則與10天期限 (見ETtoday新聞雲、東森新聞、FTNN新聞網、NOWnews今日新聞報導)。 | 呈現多方觀點，包括政治人物的表態、政策推動的程序、以及社會輿論的反應，力求客觀呈現事件全貌。 |\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**\n    - **何欣純的「盤點財政」與「議會程序」：**\n - 泛綠傾向 (自由時報 2026-11-30 10:21) 標題「何欣純被追問「普發現金保底金額」 回覆財政有剩餘「我一定發」」，內文強調「財政有剩餘，一定會依法普發現金」，聚焦其兌現承諾的決心。\n - 泛藍傾向 (聯合新聞網 2026-11-30 00:00) 標題「謝票車掃 何欣純：普發現金值得期待」，內文引述何欣純「上任後第一件事盤點財政，提追加預算，只要議會同意，大家就可以期待普發現金」，但隨即引述國民黨團質疑「如果最後發不出錢，就是選前騙票」，將焦點轉向承諾兌現的難度與潛在跳票風險。\n    - **行政院對全國普發2萬的態度：**\n - 泛綠傾向 (Newtalk新聞 2026-11-30 11:29) 標題「12/6決定全民能否拿到普發現金兩萬！張惇涵重申三原則| 政治」，導言明確指出「行政院須於12月5日前決定是否提出覆議，若未提出覆議，則須在12月6日前決定是否副署」，強調決策時程與行政院的審慎態度。\n - 泛藍傾向 (風傳媒 2026-11-29 21:13) 標題「全國普發現金最高可領 3 萬元？行政院最新回應曝光！普發2萬何時副署一次看」，導言提及「行政院如何接招成為政壇焦點」，內文雖引述張惇涵三原則，但標題以「最高可領3萬元？」的問句，暗示中央普發可能存在更多變數或期待落差，並將行政院定位為「接招」方。\n\n- **📰 標題 vs. 內文落差抓包**\n    - NOWnews今日新聞 (2026-11-29 21:31) 標題「藍狂傳「不普發5萬就罷免」！何欣純陣營斥假消息：絕不舉債發錢」。標題直接點出「藍狂傳」與「假消息」，情緒較為激化。內文則相對平實地引述何欣純「財政盤點後有剩餘，一定會依法普發現金」，但「未承諾具體金額」，並引述競總「絕不舉債發錢」的澄清，同時也提及「藍營支持者社團瘋傳『不發5萬就發動罷免』的圖卡與討論」，內文提供了更多背景資訊，標題則直接定調為「假消息」並指向特定陣營。\n    - 風傳媒 (2026-11-29 21:13) 與 Storm.mg (2026-11-30 11:13) 標題皆為「全國普發現金最高可領 3 萬元？行政院最新回應曝光！普發2萬何時副署一次看」。內文雖提及總統賴清德8月宣布的「2027年普發1萬元」與立法院通過的「普發2萬元」，並說明「能否合計領取3萬元一次看」，但標題直接以「最高可領3萬元？」的問句，可能讓讀者誤以為3萬元是已確定的選項，而忽略了這兩筆款項的來源、時程與法定程序皆不同，且中央普發2萬元尚待行政院決定。\n\n- **🧭 風向總評**\n    目前議題設定權主要由在野黨團推動的中央普發現金2萬元法案，以及台中市長當選人何欣純的政見兌現壓力所共同掌握。實質攻防焦點則圍繞在行政院對中央普發案的「三原則」審議，以及何欣純如何盤點財政並在議會推動台中市普發現金的具體進度與金額。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n\n- **只看泛藍／泛白媒體的受眾盲點**：\n    泛藍媒體在報導台中市普發現金議題時，多聚焦於市民對「5萬元」的期待與「沒發就罷免」的輿論壓力，但較少提及何欣純陣營已明確斥責「不普發5萬就罷免」為假消息，並強調「絕不舉債發錢」的財政紀律原則 (見NOWnews今日新聞報導)。此外，對於全國普發2萬元，泛藍媒體雖報導行政院的三原則，但較少強調行政院秘書長張惇涵已明確指出12月6日前為行政院決定是否副署的最後期限，且若不副署則無法公告施行 (見Newtalk新聞報導)。\n\n- **只看泛綠媒體的受眾盲點**：\n    泛綠媒體在報導台中市普發現金議題時，多強調何欣純將「盤點財政」並「提追加預算」的負責態度，但較少直接呈現台中市議會國民黨團與民眾黨議員對其能否兌現「5萬元」承諾的質疑，以及若無法兌現可能被視為「選前騙票」的批評 (見聯合新聞網報導)。對於全國普發2萬元，泛綠媒體雖報導行政院的三原則，但較少提及在野黨團推動此法案的背景，以及行政院「接招」的被動角色 (見風傳媒報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n\n- **🕒 傳播時間軸還原**：\n    第一篇報導由 ETtoday新聞雲 於 2026-11-29 12:00 率先發布，標題為「普發現金有譜？網友瘋敲碗！何欣純：通過議會程序大家就能期待」。隨後，東森新聞 (12:03)、Taiwan News (12:25)、三立新聞 (12:44)、UDN (12:59) 等媒體迅速跟進，主要聚焦何欣純對台中普發現金的回應。至當日晚間，風傳媒 (21:13) 與 FTNN 新聞網 (21:16) 開始報導行政院秘書長張惇涵對全國普發2萬元的回應，將議題擴展至中央層級。隔日，聯合新聞網 (00:00) 等泛藍媒體持續追蹤何欣純的承諾，而自由時報 (10:21) 等泛綠媒體則強調其財政盤點的立場，同時各陣營媒體也持續更新行政院對全國普發案的進度。\n\n- **🔗 真正消息源頭判定**：\n    這波新聞的原始起點主要有兩個：\n    1.  **台中市普發現金：** 源於台中市長當選人何欣純在勝選隔天謝票車掃時，對其競選政見「普發現金」的公開回應與表態 (見ETtoday新聞雲、東森新聞、聯合新聞網等報導)。\n    2.  **全國普發現金2萬元：** 源於立法院日前三讀通過由在野黨團推動的《全民共享經濟成果及穩定民生特別條例》，以及行政院秘書長張惇涵在立法院內政委員會備詢前，對該法案進度與行政院態度的公開受訪說明 (見風傳媒、FTNN新聞網、Newtalk新聞等報導)。\n\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n    各陣營在討論台中市普發現金時，都未明確說明何欣純所指的「盤點財政」具體將盤點哪些項目、預計耗時多久，以及台中市目前可動用的「剩餘財源」具體規模為何，導致市民對普發金額與時程的期待仍缺乏明確依據。此外，對於全國普發2萬元，報導雖提及行政院的三原則，但未詳細說明該特別條例的具體預算規模、資金來源，以及若行政院提出覆議，立法院需獲得全體立法委員二分之一以上（至少57票）贊成才能維持原決議的憲法增修條文規定，使得公眾難以全面評估其可行性與潛在阻力 (見風傳媒報導)。\n\n- **🛡️ 消息可靠度評分**：88分\n    - **具名來源（25/25分）**：核心說法皆來自具名的政治人物（何欣純、張惇涵）或政府機關（行政院、台中市議會黨團）的公開表態或受訪內容。\n    - **跨陣營共識（23/25分）**：何欣純承諾盤點財政並提追加預算，以及行政院對全國普發2萬元的三原則與期限，這些核心事件本身獲得跨陣營媒體與公媒的共同報導與證實。部分輿論壓力（如「罷免」）則在不同陣營報導中有不同詮釋。\n    - **具體數據與文本（20/25分）**：報導中提及了「2萬元」、「5萬元」等金額，以及「10天期限」、「12月6日」等時間點，並引述了「不增加舉債、不排擠其他政策、合法合憲」等原則，但何欣純尚未承諾具體普發金額，且台中市財政盤點的具體數據仍待公布。\n    - **單一來源風險控管（20/25分）**：多數報導內容為多方交叉引述，但部分標題（如「最高可領3萬元？」）或特定陣營的輿論傳播（如「不普發5萬就罷免」）存在單一推論或未經證實的風險，雖內文有澄清，但標題可能造成誤導。\n    - **查證結論**：何欣純將盤點財政並提追加預算以兌現普發現金政見，以及行政院將依三原則決定全國普發2萬元條例的副署與否，這些屬於已確認事實。至於台中市普發的具體金額、時程，以及全國普發2萬元最終能否實施，則屬於政黨推論或待查證的政策進度。",
-    "sources": [
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "普發現金有譜？網友瘋敲碗！何欣純：通過議會程序大家就能期待 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUVc2OTFBR3lENUhRS1dqdGl3Nnc2RHNKeExvWEdIVnc4RWo5MUtab3JBdXp0ZUgxdV9WSGpVV1RKRUtyNFVOUjJ2QUhCUmNVbnV0N04xUXVzTGc5VnfSAUtBVV95cUxQZmIzNS1ZdlpieEwtWFR5UFFIbU5GZkpnNlYzVmo2VTRZTkZNNjZ4blVNaElyd29jSzJ2ZENtcWR3V3JQY0JhS3oxamM?oc=5",
-        "time_str": "2026-11-29 12:00",
-        "timestamp": 1795924800.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台中人何時領5萬？網喊「沒發就罷免」何欣純回應了 - 東森新聞",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YXzU0czYtVHQwbkpCUTk1Tkt1aGc1cnJONFdDVnE5dVZWc2VRY0JjdE52M1VSejhaZXMtRU5ON29VcUFxYTJCVWY5OUVlMmVFQWR4SWgwSQ?oc=5",
-        "time_str": "2026-11-29 12:03",
-        "timestamp": 1795924980.0
-      },
-      {
-        "source": "Taiwan News",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "何欣純台中勝選隔天謝票車掃 承諾上任先盤點財政、推動普發現金 - Taiwan News",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TX1I5Zmh5RUpQTVZEUndTVzgtLXpuakhLa1ZxcGgxNmF3UVFRTGcySGxQSGtnRlB5OUQxMUpSeEJ2NXBwVloxWU1idHYzXzZUUFpyQ2tnb0g?oc=5",
-        "time_str": "2026-11-29 12:25",
-        "timestamp": 1795926339.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "台中市普發現金有望？何欣純喊「上任後盤點財政」：議會通過就可期待 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TbF9DU3BMY0EyTTRNNUZqTGR0QVlITVJRdzdKSnp4MXBPUlg5aUNidWdrd3BGejNscUN2VEFqNk5idEw0UC15S9IBTEFVX3lxTE5FcURzbUlkRUtPVmN1dUV5akkyQTJaRnpBSC12RzFsUkxweEZZQWFFNGh0X3pIRk91MHZZNkhsNF9mYVpjQ0IzTGh3NFg?oc=5",
-        "time_str": "2026-11-29 12:44",
-        "timestamp": 1795927440.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "台中重回綠營懷抱！網喊「沒發5萬就罷免」 何欣純最新回應 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZTVA1TjJXRms0NzF6YUZUX2NiRXpWTDcwQUo5UXJMcmc2cmxFa2JBc0ZSSExTRzdTaFpZcUVaLVBFUXA0WEpvd3FiVGtVRFd6d19N0gFYQVVfeXFMTU95NFFkT1RJN2cyTnpJRnRGYXFLZHM0bGhETWFPWlRaQUZQVjBpNmlVZlBtUjZXM1hZS1dlUXgxa1R2VkpwYmNwZ040YzMzX1FuOTlHZ3ZvaQ?oc=5",
-        "time_str": "2026-11-29 12:59",
-        "timestamp": 1795928389.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "當選市長「普發現金」何時領？ 何欣純給出答案 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZek1PMFlsb3VJZDNWSXZ5MGxfMXY4a0N6U3ExN0RVYWVOMjZUS3h0WUJjcWxQTU1WakoxWXpIYklXWU15UnVrSXh2N3hqRmNFLTIwOUFMQ1k0SVhZWC1JdTZmU0hQSVJ4WGfSAW9BVV95cUxNRUlYaGZaTjhWU3BITlp4TUpES2paZlVpa250clpFb1FLTW1XakVadjZtem10bXBoT2FIM1dGTmlVOUJGNVFRTmxNSkNucVE3bTNNNko3aHRtaEdNQXRjUFMyd3pDTnBmcmFtODYwVTQ?oc=5",
-        "time_str": "2026-11-29 13:04",
-        "timestamp": 1795928697.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "當選市長「普發現金」何時領？何欣純給答案：先過這一關 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQci00RDdZbXllblBwYS15TEc4ajJvSUFNUVA5alVjd1NsaC1LcEV5dk1vbzFiQmc3Q05iQXM0Q0NDUkZhTDZjdDBkLWdsWHk2bUVHYUxwX2MxR00zalI2Z2VJOE1xSzJLN001VTNBdVdEUkRkUG1pcl9BR2ZNemllTVBhZmFyZU9NZ1JKMXNSaEhVaDJ4eHBMc180eE0zV01TZXNIMWhhYUZTT0VWWTVDeW4xOTBHOTRrbW1zYk9sdHVabEZlaXJuVnplN2ViaEUya3JLdEdDWkhhenByUmdTbDctZWg4N2xzMG9CcXBHRGZSZDAyNFNzeVN6djV6VmVhY09JSHdxbTlOVXZFam1NcUs0d29vOWFiWFZWZHlCbVVrTW5CeFdjbDk5el9oVGEycVY2YnhJREQzY1QwSjdBZ0RWRl9rbHNpaWc?oc=5",
-        "time_str": "2026-11-29 13:33",
-        "timestamp": 1795930408.0
-      },
-      {
-        "source": "上報Up Media",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "當選台中市長普發現金5萬？ 何欣純曝「1前提」：請大家期待 - 上報Up Media",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRUczYXplWVN5MGZGRGZJZHA2djIyQlJBQ1VvUHVDRWpNLUdiMjk0ek1lNUtvNkJBanpWeXQ2akN1dWs1d0dNLXlsRWt5MlFMdU1CelJ2MDJMT1A1Rmc3MG5B?oc=5",
-        "time_str": "2026-11-29 14:20",
-        "timestamp": 1795933200.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "何欣純成功翻轉台中！市民卻喊「普發現金跳票就罷免」...本人承諾了 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfOTB6aFpwd3V3MzBpLUdSTkgzRmJwbnJTRVRPMnl5bTZja3VJS0dMaFdVaHJXR0NhZlhSdnRVN1FRVEVxZHdkOU45MWsyT0lxcGRB?oc=5",
-        "time_str": "2026-11-29 14:45",
-        "timestamp": 1795934738.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "台中變天！網喊「沒普發5萬就罷免」 何欣純：勝選喜悅只有1天 - 壹蘋新聞網",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0p3T1dNWEEzcTR2SDh5UlZLd3h1X3pLal9MYmlDSVN5ZmpyclpJNDRDOEt1cG5oclFvNm03OWg5Z2Rib3lKa0Uxb0JGZ2tsWGo2SWxMZmRITHZYeUVNcjhFZHo2UjBWenFmeHFURkJQbGNQMnhkQmpwQ3ZaemFlU1RURQ?oc=5",
-        "time_str": "2026-11-29 15:07",
-        "timestamp": 1795936020.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "台中有望普發5萬元？市民敲碗何欣純：大家可以期待| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4Y3IxLTkzREZnMkVTdTJyVjYwbnZvZUJ4VjZSbElJR00yclhRdWIzSzNDdzJYLTZiaEJFeFBuVnUwcDJKNGo4ZVUyRHB2cElDenlpUllnSVdsSTdo?oc=5",
-        "time_str": "2026-11-29 15:22",
-        "timestamp": 1795936956.0
-      },
-      {
-        "source": "中華新聞雲／中華日報",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "何欣純謝票承諾盤點財政 推追加預算兌現普發現金 - 中華新聞雲／中華日報",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02YlBVUEdHeHRLdDZYcW1mR1M2enBXOVJtT3Z3ZjRRY3FBYjZySmYxRzNUUmRtNjdPbmphLXc4Z1NsMGZIZ2ZGcXdBdDRESnF4aWc?oc=5",
-        "time_str": "2026-11-29 17:30",
-        "timestamp": 1795944639.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "上任盤點財政 何欣純：市民可期待普發現金政見兌現 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2YV9OSUZYWkRmTHlpN3FmTzI5YzhDSmxUWGRkWGRCNUx0REpWNHJVRm5PYmJ2UHZkUHl1OE9QMVJnRFVrSlpNZ001U3J3amxiLTZz?oc=5",
-        "time_str": "2026-11-29 17:40",
-        "timestamp": 1795945201.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "台中市長選後 江啟臣檢討敗選 何欣純將兌現普發現金承諾 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52N0FDa29nVEdXcGtEMWRlSEhYZ01GSHp0eXlkd2RwaV9adjhZZGVZTXU2LWs2VTNiR3d2ZjdOU0s2cFlSWVg1cldSNGhrNmNJcFpiN1I3Tlk?oc=5",
-        "time_str": "2026-11-29 17:45",
-        "timestamp": 1795945521.0
-      },
-      {
-        "source": "今周刊",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "普發5萬不是空頭支票！何欣純上任喊盤點「財庫有多少」…台中286萬人要發1433億：第一會期就追加預算 - 今周刊",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONTZ1YTJTYXNhUHhuc2NCUElUeFRGLURpQnhla1g3OHQyT3UyN0pYQmtUTXdaM1JSSHhEajVCWXhJallvcV9WUS1vSHdmaHV5MUJWU1h5dWZEdFI3bHAwZ1JfODZQMFV0S1EzX1BRSTNsRXhEaWw4SDh6WmpJUUtlcw?oc=5",
-        "time_str": "2026-11-29 17:47",
-        "timestamp": 1795945620.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "全國普發現金最高可領 3 萬元？行政院最新回應曝光！普發2萬何時副署一次看 - 風傳媒",
-        "link": "https://www.storm.mg/lifestyle/11186282",
-        "time_str": "2026-11-29 21:13",
-        "timestamp": 1795957980.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "普發現金2萬新進度？ 張惇涵曝行政院3原則：未滿10天期限 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/601042",
-        "time_str": "2026-11-29 21:16",
-        "timestamp": 1795958160.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "藍狂傳「不普發5萬就罷免」！何欣純陣營斥假消息：絕不舉債發錢 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6896850",
-        "time_str": "2026-11-29 21:31",
-        "timestamp": 1795959060.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "謝票車掃何欣純：普發現金值得期待| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Tc1prYTNKY0hBTnpyTjg3dkE1bFBQdl9iSnNjN2JxUDRtXzY4X1pYaGlXeUxsS211OHBYYXFkdFJSckhUNF9XajVKbGZSRGFCdU9jTXhiSDE?oc=5",
-        "time_str": "2026-11-30 00:00",
-        "timestamp": 1795968000.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "謝票車掃 何欣純：普發現金值得期待 - 聯合新聞網",
-        "link": "https://udn.com/news/story/124652/9909625",
-        "time_str": "2026-11-30 00:00",
-        "timestamp": 1795968000.0
-      },
-      {
-        "source": "城市學",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台中普發5萬何時領？何欣純「沒發就罷免」約1433億＝近4年社福預算，1700億三大財源哪來？ - 城市學",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43aUhGUVZZeEp6cDc1ellhR3dDWXAwc0lDZ25vWUlMNHVfWWpSWWRGSnNEeURKTWlxTHhrZGZpWWF1RDJUOTZ5WEU3OXhVMU0?oc=5",
-        "time_str": "2026-11-30 00:03",
-        "timestamp": 1795968180.0
-      },
-      {
-        "source": "梅花新聞網",
-        "bias_tag": "泛藍傾向",
-        "title": "綠議員昔喊「台中值得普發5萬」 網敲碗「欣市府」：沒發就罷掉 - 梅花新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yR196UWxJdlNSTEJHOXdoRnBqRGMzeG1ZbmNQXzFyR0hlajlQaEROamRzcU4wMUZVY203N0wxazNqZEllMTZySHBwVGNTbjlHT1JJX19FckY?oc=5",
-        "time_str": "2026-11-30 09:20",
-        "timestamp": 1796001600.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "普發現金有望增至兩萬？ 行政院回應了 - 經濟日報",
-        "link": "https://money.udn.com/money/story/7307/9910043",
-        "time_str": "2026-11-30 09:43",
-        "timestamp": 1796002988.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "普發兩萬特別條例何時副署？張惇涵稱三原則：期限還沒到 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1WjBhTE81Y3ZFNFcxc3Rqc2p2eGI5SmxJZ1pIMHhUTGpic1FCSThhdmxYaXJWbTVpTEs3NFBPY1NzNVlCRW9wRG9XNzhBdG1MRi1z?oc=5",
-        "time_str": "2026-11-30 09:53",
-        "timestamp": 1796003580.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "何欣純被追問「普發現金保底金額」 回覆財政有剩餘「我一定發」 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fRHczOHhQb0ljNGR4b3AtdTVXSFRrWmkxSnlCNWIzeTgtNTFNTE9GUTU5TkE0RjFnSVpvZUZDeHBPQzB5VGpfNU5wYjZ2Zk5wRjVqZWs2bEFUVnFxWUZiMWRVZGdFNC1qZ3fSAW9BVV95cUxPM3JLZVppVG5JeGhyNFIweHByWE5fRkoxWnBiYlNuY1owbC1KQzJHcTZWd203dUJBRHlkSFFVT20yMDNTSmxKMUUxVGstTC1icEx1TjdpS0x3ZUZLSWhQeEhWOU9WdGxzVm1wanVJQ1E?oc=5",
-        "time_str": "2026-11-30 10:21",
-        "timestamp": 1796005269.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "普發現金2萬？行政院基於3原則決定 張惇涵：還未滿10天期限 - 知新聞",
-        "link": "https://www.knews.com.tw/news/8A5D1CEF5973CF6319A3A132EF1B7CF7",
-        "time_str": "2026-11-30 10:35",
-        "timestamp": 1796006100.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "選後有望迎來普發現金2萬？ 行政院最新回應曝光！ - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JS0wyYnBFRS1XdlN1LTVYU0NtSXRaRmVaMC1BRFhTcXlZeVpmNUQ4MnRBZHQ0MERtVVQzejY0em0waEZCankwc0cybGFGc19JVUhkcWhmeU9hUEdHbWxqX3p0VUVJZHg3N0JXUHhB?oc=5",
-        "time_str": "2026-11-30 10:41",
-        "timestamp": 1796006494.0
-      },
-      {
-        "source": "Storm.mg",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "全國普發現金最高可領 3 萬元？行政院最新回應曝光！普發2 萬何時副署一次看 - Storm.mg",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rRndHWUFLZnJzUkFWUlVlQ1lwM0QzYjM2eXBaYm1tTkZ2U1RGQWZvMnBPMVVVZFNZaW1ObVFPT25XVDcycUpudjltOVdONkdI?oc=5",
-        "time_str": "2026-11-30 11:13",
-        "timestamp": 1796008380.0
-      },
-      {
-        "source": "中國評論新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "上任後發5萬元？何欣純稱須盤點、不談額度 - 中國評論新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XU3ZBS1pqaG5URmtMd1llMW96c3VRMVBkNEZrY2JwY21BLUNhRWQ0WW90WUpaSHJVdTRhNzlBajBhY3ZXRko1b1dYWFRmdTlOT0FKcldTWkotRm9nVFZKQWRzdlJGQ3c?oc=5",
-        "time_str": "2026-11-30 11:27",
-        "timestamp": 1796009231.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "12/6決定全民能否拿到普發現金兩萬！張惇涵重申三原則| 政治 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-11-30/1074568",
-        "time_str": "2026-11-30 11:29",
-        "timestamp": 1796009382.0
       }
     ]
   }

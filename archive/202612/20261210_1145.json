@@ -1,0 +1,274 @@
+{
+ "id": "20261210_1145",
+ "date_str": "2026-12-10 11:45",
+ "period": "午報",
+ "topic": "非核家園",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "google": 27,
+  "bing": [
+   7,
+   10
+  ],
+  "bing_new": 8,
+  "relevant": 34,
+  "dropped": 1,
+  "relevance": "ai",
+  "fetchable": 15,
+  "tried": 10,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：非核家園\n**【多方對照事實摘要】**：針對「廢除非核家園」公投獲743萬同意票通過，行政院會於12月10日通過《環境基本法》與《氣候變遷因應法》修法草案，刪除條文中的非核家園目標，改以溫室氣體淨零排放為目標，並將核安無虞、核廢有解、社會共識三原則入法。藍營批評此舉是築高牆玩文字遊戲，民眾黨則主張改列低碳家園即可，質疑政院藉此拖延核電重啟。\n**【議題主導陣營】**：🏛️ 行政院／執政黨主導議程｜回應743萬公投結果提出修法與核安入法\n**【當事人表態對照】**：\n- 🏛️ 行政院（卓榮泰／環境部）：提出《環境基本法》與《氣候變遷因應法》修法，刪除非核家園並將核安三原則入法（見ETtoday、聯合新聞網報導）。\n- 🟦 國民黨立法院黨團（許宇甄／陳菁徽）：批評政院修法將核安三原則入法形同「築高牆」，質疑是玩文字遊戲且擠牙膏式回應民意（見聯合新聞網報導）。\n- ⬜ 民眾黨立法院黨團（洪毓祥）：主張修法將「非核家園」改為「低碳家園」即可，質疑核安三原則入法是為拖延核二、核三重啟（見中時新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、經濟日報、中時新聞網、工商時報、風傳媒、CTWANT、梅花新聞網|強調政院雖配合公投修法刪除字眼，但把核安三原則入法是「拆一道圍籬又建三道高牆」（許宇甄語），質疑是玩文字遊戲（見聯合新聞網報導）。|行政院表面順應743萬公投民意，實際上透過法律程序疊床架屋、拖延核電重啟。|\n|泛綠傾向|太報 TaiSounds、鏡週刊Mirror Media、Newtalk新聞、自由時報|平實報導行政院因應公投結果提出《環境基本法》及《氣候變遷因應法》修正草案，將淨零排放與核安三原則納入（見鏡週刊、Newtalk新聞報導）。|行政院依法行政、尊重公投民意，並在確保安全與社會共識前提下穩健規劃能源轉型。|\n|公媒／通訊社與商業綜合|CMoney、新新聞、ETtoday新聞雲、震傳媒、NOWnews今日新聞、TEEPR 亮新聞|客觀匯報政院臨時院會新增議程內容，指出修法刪除「非核家園」並納入核安三原則（見ETtoday、NOWnews今日新聞報導）。|聚焦行政立法部門因應公投結果的具體法規調整與時程，提供即時中立資訊。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：泛藍媒體（如聯合新聞網、中時新聞網）聚焦於國民黨立委許宇甄與民眾黨團的批評，將修法納入「核安三原則」解讀為行政院設下法律高牆、玩文字遊戲以拖延核電重啟；泛綠媒體（如鏡週刊、Newtalk新聞）則聚焦於政院「尊重公投結果、回應民意」，依序說明環境部提案修正《環境基本法》第23條及《氣候變遷因應法》具體條文內容。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆精確對應行政院會通過修法與刪除「非核家園」改列淨零目標之事實。\n- **🧭 風向總評**：議題設定權由行政院主導，透過臨時院會迅速端出修法草案回應公投結果；但在野陣營（藍白）隨即透過批評「核安三原則入法是設高牆、拖延重啟」搶佔輿論批判高點，形成行政部門交出法案、在野黨質疑誠意的新一輪攻防。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於批評行政院將核安三原則入法是「築高牆」與拖延重啟，卻漏掉了環境部擬具的具體修法條文細節與能源效率提升規劃 (見聯合新聞網、中時新聞網報導)。同時，也較少深入探討在野黨各自主張的版本（如民眾黨主張改為低碳家園）在立法院委員會審議時可能面臨的朝野角力與法案競合脈絡 (見聯合新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多著墨於政院配合公投結果修法的明快態度與法條調整，卻漏掉了在野黨立委質疑政院「擠牙膏式回應民意」以及核廢料處置與社會共識定義不明的具體批評 (見Newtalk新聞、鏡週刊報導)。同時，也忽略了產業界與在野黨擔憂燃煤、燃氣比例過高對碳排與外銷產業造成的實質衝擊與急迫性評估 (見中時新聞網報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-09 18:37由UDN率先發布龔明鑫鬆口將提核二再運轉計畫之報導；隨後聯合新聞網於當晚與次日持續跟進行政院將修法刪除非核家園；12月10日早報與各大網路媒體（如工商時報、中時、太報、鏡週刊、ETtoday等）同步跟進行政院會正式審議通過《環境基本法》與《氣候變遷因應法》修正草案。\n- **🔗 真正消息源頭判定**：本波新聞的原始起點為「行政院會於12月10日臨時新增議程，審議環境部提出的《環境基本法》與《氣候變遷因應法》修正草案」之官方決策與記者會說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯核安三原則是否為「高牆」時，均未詳細說明修法後送入立法院，勢必得經過委員會審查與朝野協商，而現行《環境基本法》修正案從提案到三讀所需之法定程序與時間表，行政院與朝野黨團皆未給出確切的立法完成期限。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自行政院會決議、環境部提案以及具名立委（許宇甄、陳菁徽、洪毓祥）的公開發言。\n  - **跨陣營共識（25/25分）**：行政院會通過修法、公投獲743萬票通過等客觀事實獲得藍綠各家媒體共同證實。\n  - **具體數據與文本（22/25分）**：明確指出公投同意票數（743萬4,677票）、投票率（62.79%）及具體修正法條（《環境基本法》第23條、《氣候變遷因應法》第2、5、8條）。\n  - **單一來源風險控管（18/25分）**：部分細節依據「據了解」的政院內部知情人士說法，略帶揣測性質。\n  - **查證結論**：行政院會正式通過修法刪除「非核家園」改列淨零目標與納入核安三原則為「已確認事實」；至於修法是否構成刁難或拖延，則屬於「各政黨的政治解讀與攻防」。",
+ "sources": [
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "回應廢除非核家園公投 龔明鑫首度鬆口：今年底提核二再運轉計畫 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52T0FoMjJ3Z1oySVlpNXRqN092Y0N1MnItWktpMHY4S1BzbEdCMU9qT25UTzZ2c3pzNXhZaU1TaFNhS3gzQVd5TmVRREdjNGJSb1hHZk1qWEjSAVhBVV95cUxOdk9BaDIyd2daMklZaTV0ajdPdmNDdTJyLVpLaTB2OEtQc2xHQjFPak9uVE82dnN6czV4WWlNU2hTYUt4M0FXeU5lUURHYzRiUm9YR2ZNalhI?oc=5",
+   "time_str": "2026-12-09 18:37",
+   "timestamp": 1796812668.0
+  },
+  {
+   "source": "CMoney",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "回應廢除非核家園公投……經長首度鬆口：今年底提核二再運轉計畫- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JWUFoQnZwOTlZQjNNSk1oaGpzaG1qb2pzOWtEZ3V0VHVEU2ZGbmJ0RS1vRmZpUjhmdWg2dmcxSUp2VkFzd01MS2NaVHh4cmIzUUFVQkhJSmo?oc=5",
+   "time_str": "2026-12-09 19:01",
+   "timestamp": 1796814061.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "回應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/314449",
+   "time_str": "2026-12-09 19:46",
+   "timestamp": 1796816760.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "因應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/70/314449",
+   "time_str": "2026-12-09 19:46",
+   "timestamp": 1796816760.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9931305",
+   "time_str": "2026-12-09 20:05",
+   "timestamp": 1796817900.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9931381",
+   "time_str": "2026-12-09 20:31",
+   "timestamp": 1796819460.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9931569",
+   "time_str": "2026-12-09 21:17",
+   "timestamp": 1796822220.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院修法刪非核家園 卓榮泰：AI帶動電力需求 要求環境部強化社會對話 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7314/9931641",
+   "time_str": "2026-12-09 21:36",
+   "timestamp": 1796823360.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "政院今提修法納核安3原則 民眾黨團：改低碳家園即可 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261210002316-260407",
+   "time_str": "2026-12-10 00:00",
+   "timestamp": 1796832000.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "回應核電公投廢除非核家園 行政院今提修法 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20261210700660-430101",
+   "time_str": "2026-12-10 00:00",
+   "timestamp": 1796832000.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "經長鬆口 核二再運轉計畫年底提出、核三安檢二年內完成 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTRZR3JKVE42cDBVU3F4c19SRjlpdUxGNk41RU1Lb1VhUThUNzhOLTNUY3NpMDVlYVhPZWluOUcyZGt3c0NDeDAyc0tldGJrQlRwTmZPeGtCZk1uNmlqYU1jZzkwR0U1SXdEbWVJNk5aVkNYaDJLYVNtVWRXUnl5Ukt30gFfQVVfeXFMUDQ0SUFHbTJSV3Z3VGJKcXdmSjZHMldGV1dhdlZxRVVYR2FjcmNnOVNYWDdFVWRBMmVfSzNsdl8tYTJPQzF4emJRNUljellzQzg2OTFaM3A4d1dIZUkwd0U?oc=5",
+   "time_str": "2026-12-10 03:15",
+   "timestamp": 1796843757.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43LXdsTkdUOEFTX3FiUkNmSW9ZVlg5VzVKR096eEFZTzdEdXB1TWVtZ0NzRF9vR3hMdGNoZGZBUEc5NlpmTmJ1S191UlIyWnVyUFNXLVpDd1pTd9IBX0FVX3lxTFA0dE1jbnFWQ2ZfdnFVLVZPSUJsUU1LT0cyVVB0aC0tQ08zVXNGZFMwZFZoYUMyNmw2UzlKQ3FFRFlKelh2N2VCNjNZNVFzXzVwRDkwNGVGOG84VXVUazdv?oc=5",
+   "time_str": "2026-12-10 06:19",
+   "timestamp": 1796854764.0
+  },
+  {
+   "source": "新新聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "【新新聞】「核電廠何時能重啟」 廢除非核家園公投獲壓倒性支持 行政院、核安會表態 - 新新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MdnlHcDZyWGdfc1BpT3R4dmlTekpFYUNCTEptbE5mNmlBRmtzRnVfRy1rOVBPTDlmb0lITE1hc0lISWs3NWZKS19iQW1YZw?oc=5",
+   "time_str": "2026-12-10 08:50",
+   "timestamp": 1796863801.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "回應核電公投廢除非核家園行政院今提修法- 要聞 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GWE1nZ1Jud1ZxbXRpZ3BMMk0xMERrc2tYSDV3OEd4aWVlSVc0RkYtYk5lZVJJU0tGZ1p5VmZkaVV5Z2pXdXR6QldtV3AwLWJGQTBIVldJdHhEV0Z4bG84?oc=5",
+   "time_str": "2026-12-10 09:27",
+   "timestamp": 1796866020.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "政院配合公投結果提修法　納核安三原則目標淨零排放 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IUjM0NHlXVE9jcEVCSHRUUGdSbXB3a2xBU1cxdk9lVWhmalJkRFRtLUgtbnJZcnJ3TVI4LVNkaHhtZ3BsblVuZDlaYU9tV0c4a2RFdjloSmg3NGp5cUhJ0gFfQVVfeXFMTkhSMzQ0eVdUT2NwRUJIdFRQZ1JtcHdrbEFTVzF2T2VVaGZqUmREVG0tSC1ucllycndNUjgtU2RoeG1ncGxuVW5kOVphT21XRzhrZEV2OWhKaDc0anlxSEk?oc=5",
+   "time_str": "2026-12-10 09:36",
+   "timestamp": 1796866600.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "回應廢除非核家園公投結果 政院今修法 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/setn_1952529",
+   "time_str": "2026-12-10 09:55",
+   "timestamp": 1796867700.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "743萬票終結非核家園！政院今提修法 改以淨零排放為目標 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261210001769-260407",
+   "time_str": "2026-12-10 09:59",
+   "timestamp": 1796867975.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "核安三原則入法！廢除非核家園公投過關 政院提修法改以「淨零排放」為目標 | 中央社 | 新聞 - 風傳媒",
+   "link": "https://www.storm.mg/article/11189504",
+   "time_str": "2026-12-10 10:03",
+   "timestamp": 1796868180.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pc2ZvSHM5cTYxRzZ5OEhBRFFKakd4d3hUU0JyQkQ0d0tiei1KN2hJVnR4bXRYRnlfRHVWTnJIZEpIa3ZMX3ZnMUJJVnFCMGMz0gFWQVVfeXFMT2JCei1rajViSnZhQ1EtcEpEekc3RlhtajVsY3BIQXJyX1VuZmJBYmQxUjN1UElmNzVCcjVic3NGdHRMeHFkS3JONDV0QVlhaHQxUW5wWVE?oc=5",
+   "time_str": "2026-12-10 10:06",
+   "timestamp": 1796868368.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "廢非核家園公投通過　行政院推修法刪除非核家園目標　核安3原則擬入法 | 政治 | CTWANT - CTWANT",
+   "link": "https://www.ctwant.com/article/510734/",
+   "time_str": "2026-12-10 10:10",
+   "timestamp": 1796868612.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aSjhwaElJdzdPZ29yT2k5R3JTVHNVSmR6RW1vSTc4eHI1TjRKRE1kM2RtYUtJX0xVLTNGWU50a2JHRm55LU1FOGpqRHl1UGdwMUloZ0Z30gFWQVVfeXFMT3h4TmRPanl4amZGeVZPQXlDR0ZfaFVDQk5LaVBmbkt0TDVBLTNxdmx5bXBrU0kyVDEyS2tIRnJsOGJCckFsdElQLXo2SVhqMndVZlZDRWc?oc=5",
+   "time_str": "2026-12-10 10:31",
+   "timestamp": 1796869885.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "因應公投通過環境基本法刪「非核家園」字樣並納核安三原則| 政治 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-10/1076272",
+   "time_str": "2026-12-10 10:37",
+   "timestamp": 1796870267.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "配合公投結果　行政院提修法刪「非核家園」、納核安三原則 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261210/3286420.htm",
+   "time_str": "2026-12-10 10:43",
+   "timestamp": 1796870580.0
+  },
+  {
+   "source": "梅花新聞網",
+   "bias_tag": "泛藍傾向",
+   "title": "回應核電公投 政院推修法「刪非核家園、納入核安3原則」 藍營：拆一道圍籬又建三道高牆 - 梅花新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ekV3RGNSYlRadkgxTFRIS3o3VjlZLWRnWDZ2UmpWWGtUN0pKaDVLbHNmR3RmNnpFZEtVdjdPVFVkTDJRZ1owRGZHVTBqak5LYW0zZS1QTlg?oc=5",
+   "time_str": "2026-12-10 10:48",
+   "timestamp": 1796870880.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "因應核電公投結果 政院今審議《環境基本法》等兩法修正草案 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bm1WeThkTWNHRVRWNGxCY19MRl9abVFucUh2UHIxOTdpZV9zQW1GT0Nld1BsWk9sVlptUDVWaktzOVBESnFmbUlhSXc2R1Y4MjdKWml4Vk1pZW8?oc=5",
+   "time_str": "2026-12-10 10:52",
+   "timestamp": 1796871132.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fWTZ5dElKMU9GM1E5R2xnNHNOVFhLQzJkR3Fsakx2bXJtcURlUm9rM0hUUS1rb29zMmEwaHllVGNwUHhfRm5zX0h0dU4wRXVu0gFWQVVfeXFMUHgwb00zdFpvZ0g3eU9xR3NzSVNxMHBjOHZhbXNrQXRnVmJlcWVHZm10TkFRenJBWHNxQ1pxbnZTbzJwSzF6alZQOFpHOHU5X2FHb1ItaVE?oc=5",
+   "time_str": "2026-12-10 11:17",
+   "timestamp": 1796872656.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "尊重公投結果！行政院提案修法刪「非核家園」、納核安三原則 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6899658",
+   "time_str": "2026-12-10 11:23",
+   "timestamp": 1796872995.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "配合公投結果 行政院拍板修法刪除「非核家園」 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRzVvRkdZR2FSYUZ1dUQ1ck9BRExsSVFPMnFGSmk5Tm5yY0tuT0tLNVE3eENYc0pRM0JyaFpZRFZ2OHc4OGVxVnRYM3hkemtmc2dzSVhWRno5NS0xNXpCTjE0dmMxRTNlc1HSAW9BVV95cUxQUDdNdlJUVzdJUEh0S241cGZ6djdDd3lzWUt6SnNrNm8tNVE3cnVrSUtrQ3hIQktCTFE0b2F0ZV9ISHZZNDhBRWRET1htcnA4Yk9mcDVGZzNCeFV3NGNNZU5pck5BbGlSdXVCM25MMVk?oc=5",
+   "time_str": "2026-12-10 11:27",
+   "timestamp": 1796873262.0
+  },
+  {
+   "source": "TEEPR 亮新聞",
+   "bias_tag": "商業綜合／網路內容媒體",
+   "title": "「非核家園」要從法律刪除！政院修法改「淨零」核安3原則入法 - TEEPR 亮新聞",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdWRSOWJ6RG1tdk5HRjdMZDVMdXFJVVlDWkYzdmd6R1pCUlRfTU56WmZvSHdybnJkdDAwWGxpclRNMjFMcm16SWVEbWVMSHlaZ2JQRnRkXzJGSEpISWJhUEZYM29taEFsUVpmX1RNc0l5aDIxelJqWENHVWZ0U2tPVTdVeTZYMWpaRWl3TWRpdkhnWnU3SkdGWlNuYzJmNFRIUXNaVUgyc0JDaVhrN2U2NHhYTl9mYkFTdmZjTDU3SFlUaUI4dzB1dGhDbXlQTWszakVrbTlHZzdxTnJGQ2N6T2FIQ0MtbnB6TGJ4QjBhS25mZjhra0NxVXZZems5TmpkVFBEX3A0QWNEUHVEQTZqVXBtMkl1eTVyUGwxQ3RVbUpCWlVEUGM4NkE1SWRMbF96b01DY3ZVcG1MSHl5TDFTSUtLeTFlV3lRUFVTdEY5UXYzV2xEenc?oc=5",
+   "time_str": "2026-12-10 11:29",
+   "timestamp": 1796873382.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院修法刪非核家園卓榮泰：AI帶動電力需求要求環境部強化社會對話| 綜合 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ETE4wanZlN1E3c3FISlRDZm9PNll2QTFyVkxlWTJPa1ByR19RWkdINFg1c21KcUJwNTlJd3JGQk12NkxSalRsTkYxYVJONDdD?oc=5",
+   "time_str": "2026-12-10 11:36",
+   "timestamp": 1796873818.0
+  }
+ ]
+}
