@@ -1,5 +1,155 @@
 [
  {
+  "id": "20261211_0745",
+  "date_str": "2026-12-11 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "行政院",
+  "headline": "Taiwan Cabinet Approves Amendments to Drop Nuclear-Free Homeland Goal",
+  "what_all_sides_report": "Premier Cho Jung-tai refused to countersign the special act for a universal NT$20,000 cash payment, citing potential debt limit violations, while the Executive Yuan urged the legislature to swiftly pass the central government budget so a NT$10,000 payment can be distributed before the Lunar New Year. Additionally, the Cabinet approved amendments to remove the nuclear-free homeland target from the Basic Environment Act and the Climate Change Response Act, incorporating three nuclear safety principles into law to address referendum results. Outgoing New Taipei Mayor Hou Yu-ih attended the Executive Yuan meeting to request accelerated reviews for major local infrastructure projects.",
+  "missed_if_blue_only": "The Executive Yuan concurrently passing a new national human rights action plan incorporating AI digital surveillance and privacy, alongside Premier Cho Jung-tai presenting a national defense technology contribution award to the Chung-Shan Institute of Science and Technology's Sky Sword project team.",
+  "missed_if_green_only": "Questions raised by opposition legislators and the Chinese National Federation of Industries regarding undefined definitions of nuclear waste solutions within the three nuclear safety principles, alongside New Taipei Mayor Hou Yu-ih's specific appeals at the Executive Yuan meeting for reviews of transport and administrative park projects.",
+  "nobody_explained": "The missing piece no camp explained is the specific details of the crowding-out effects on livelihood and AI infrastructure funding if the central government's general budget fails to pass its third reading by 5 January next year.",
+  "source_trail": "The story began on 9 December at 11:21 when Commercial Times and CTWANT reported remarks by Executive Yuan Spokesperson Michelle Lee regarding the refusal to countersign the NT$20,000 special act, followed by major outlets covering the Cabinet's nuclear amendment and Mayor Hou Yu-ih's meeting attendance on 10 December.",
+  "reliability_verdict": "The Executive Yuan's refusal to countersign the payment act and the Cabinet's approval of amendments to remove the nuclear-free homeland goal are confirmed policy facts, whereas political interpretations regarding fiscal and energy impacts remain partisan arguments.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Commercial Times",
+     "Economic Daily News",
+     "CTWANT",
+     "United Daily News",
+     "China Times"
+    ],
+    "summary": "Emphasised Premier Cho Jung-tai's refusal to countersign the cash payment bill due to debt concerns and highlighted the energy policy shift as the ruling party abandoning its long-held nuclear-free policy under pressure."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk",
+     "Liberty Times"
+    ],
+    "summary": "Emphasised national defense science and technology achievements, including Premier Cho Jung-tai presenting awards to the Sky Sword project team, alongside regulatory updates to political donations."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "ETtoday",
+     "EBC"
+    ],
+    "summary": "Plainly reported New Taipei Mayor Hou Yu-ih's requests for infrastructure project reviews at the Cabinet meeting alongside official policy updates on human rights plans and nuclear safety principles."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Executive Yuan is Taiwan's Cabinet and is headed by the premier."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 3,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 8
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "United Daily News",
+    "outlet_listed": true,
+    "title_zh": "能源政策大轉彎？圖解政院修法內容 非核家園走入歷史",
+    "url": "https://vip.udn.com/vip/story/122664/9933150",
+    "time": "2026-12-10 15:50"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "政院回應公投 「非核家園」走入歷史",
+    "url": "https://udn.com/news/story/7314/9933252",
+    "time": "2026-12-10 10:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "自由軍武頻道",
+    "outlet_listed": false,
+    "title_zh": "榮獲政院國防科技貢獻獎 「天劍計畫」三位神秘功臣首度公開亮相",
+    "url": "https://def.ltn.com.tw/article/breakingnews/5668466",
+    "time": "2026-12-10 09:13"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "政治獻金法修正 抖內收境外資金擬納管",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WME0zNXVGazBMQkQ3MlRvb0hzcUl1aHNVRnFZdnhXaTQtX0o1UG5weFg2RnAyU3gtTFppaU5zVFB1MFZEM3BrSFJiLUFIc1hSVkZpVVFZNi1DcVdoR1E4SdIBZkFVX3lxTE5PTnczRXAtUW05ek5PaEVETDRLaDczX3JTdnNJN1VjVzE0MlNITVZIQ0dJWGdFSTN1aWpUaVVyTFNpY0ROTVcyMVZnd0pJRzV1X1YyTU1selR0eUlJdV9hN2dGSXBfUQ?oc=5",
+    "time": "2026-12-11 05:30"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "政院通過新版國家人權行動計畫 納AI數位監控與隱私",
+    "url": "https://news.cts.com.tw/cna/politics/202612/202612103110584.html",
+    "time": "2026-12-10 14:56"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "侯友宜赴行政院會 爭取新北重大建設加速核定",
+    "url": "https://www.cna.com.tw/news/aloc/202612100130.aspx",
+    "time": "2026-12-10 13:43"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-11 07:45"
+ },
+ {
   "id": "20261210_1845",
   "date_str": "2026-12-10 18:45",
   "period": "晚報",

@@ -1,0 +1,281 @@
+{
+ "id": "20261211_0745",
+ "date_str": "2026-12-11 07:45",
+ "period": "早報",
+ "topic": "行政院",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "first": "黨產 敗訴",
+   "both": 0,
+   "repick": "行政院 能源",
+   "result": "first_word",
+   "final": "行政院"
+  },
+  "google": 35,
+  "bing": [
+   8,
+   12
+  ],
+  "bing_new": 20,
+  "relevant": 55,
+  "dropped": 0,
+  "relevance": "ai",
+  "fetchable": 15,
+  "tried": 14,
+  "page": 7,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：行政院\n**【多方對照事實摘要】**：行政院長卓榮泰因普發2萬元特別條例恐致舉債超限而不予副署，並呼籲立法院速審總預算；同時行政院會通過修法刪除環境基本法與氣候變遷因應法中之「非核家園」目標，將核安三原則入法以回應公投結果，此外新北市長侯友宜則於卸任前出席院會爭取捷運四環八線等重大建設審議。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜雙方針對普發預算違憲、能源政策轉彎與地方建設交鋒。\n**【當事人表態對照】**\n- 🏛️ 行政院長卓榮泰：不副署普發2萬特別條例恐致舉債超限，並推動修法回應非核家園公投結果。\n- 🏛️ 行政院發言人李慧芝：普發2萬恐違法，籲總預算1月5日前三讀讓1萬元春節前發放。\n- 🟦 新北市長侯友宜：出席行政院會感謝中央支持，並爭取加速審議捷運四環八線與行政園區。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|工商時報、經濟日報、UDN、CTWANT、聯合新聞網、聯合報、中時新聞網、風傳媒|聚焦卓榮泰不副署普發2萬元涉舉債違法爭議，以及政院修法刪除「非核家園」使能源政策大轉彎（見聯合新聞網報導）。|執政黨因應公投與AI電力需求被迫放棄神主牌，且普發爭議凸顯財政與程序衝突。|\n|泛綠傾向|自由軍武頻道、Newtalk新聞、自由時報|強調行政院長卓榮泰頒發國防科技貢獻獎肯定中科院天劍計畫，以及政院推動政治獻金法修正納管境外資金（見自由時報報導）。|執政團隊持續深化國防自主科研成果，並積極推動各項法制作為與毒品防制。|\n|公媒／通訊社與商業綜合|華視新聞網、中央社、天津日报数字报纸、ETtoday新聞雲、東森新聞、Maeil Business Newspaper、大纪元、大紀元、焦點事件、中華新聞雲／中華日報、云南网、環境資訊中心、maygoddejia.com.tw|平實報導新北市長侯友宜赴行政院會爭取重大建設，以及政院通過新版國家人權行動計畫與核安三原則入法（見中央社報導）。|呈現地方建設訴求與行政院各項政策推動之官方與客觀進展。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對行政院會通過修法刪除「非核家園」目標並將核安三原則入法一事，泛藍媒體如聯合新聞網強調民進黨從過去堅持非核家園的立場，如今在公投民意與AI電力需求雙重壓力下迎來重大轉折，並引用立委說法稱「是時候拿下非核家園這塊神主牌」（見聯合新聞網報導）；公媒與中立媒體如華視新聞網則側重於行政院長卓榮泰表示此舉是為回應公投結果及產業帶動的電力需求，政府將持續穩健推動低碳轉型與核安管制（見華視新聞網報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由泛藍陣營主導議題設定權，透過能源政策轉彎與普發預算爭議持續監督執政黨，而公媒與地方首長互動則適度平衡了建設議題的能見度。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（藍白媒體聚焦於普發2萬違法爭議與非核家園政策轉變，卻漏掉了行政院同時通過新版國家人權行動計畫納入AI數位監控與隱私的具體細節，見華視新聞網報導）。（同時亦淡化了行政院長卓榮泰頒發國防科技貢獻獎給中科院天劍計畫團隊的科研成果脈絡，見自由軍武頻道報導）。\n- **只看泛綠媒體的受眾盲點**：（綠營媒體多著墨於國防科技獎項與政治獻金法修法，卻忽略了在野黨立委及工總對於核安三原則入法中「核廢有解」定義不明的質疑，見聯合新聞網報導）。（且未充分報導新北市長侯友宜在卸任前赴行政院會具體爭取捷運四環八線與行政園區審議的訴求，見中央社報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月9日上午由工商時報與CTWANT率先發布行政院發言人李慧芝說明卓榮泰不副署普發2萬特別條例之報導；隨後12月10日各大媒體跟進行政院會通過廢除「非核家園」修法及新北市長侯友宜出席院會爭取建設之相關訊息。\n- **🔗 真正消息源頭判定**：源自行政院發言人李慧芝的受訪說明、行政院會後記者會之官方新聞稿，以及新北市政府針對市長出席院會發布的新聞稿。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯普發預算與非核家園修法時，皆未深入探討若中央政府總預算未能在明年1月5日前三讀，具體各項民生與AI基礎建設經費遭受實質影響的排擠效應細節。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（23/25分）**：核心說法皆來自行政院長卓榮泰、行政院發言人李慧芝及新北市長侯友宜等具名官員與首長。\n  - **跨陣營共識（22/25分）**：行政院會通過修法與新北市長出席院會等客觀事件獲各陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含公投同意票數743萬餘票、法條名稱與具體建設項目等數據。\n  - **單一來源風險控管（18/25分）**：部分政黨立委評論與政策解讀仍帶有立場推論，需搭配客觀法條交叉比對。\n  - **查證結論**：行政院不副署普發與修法刪除「非核家園」屬已確認之政策事實，而各政黨對其衍生之財政與能源影響則屬於政治攻防推論。",
+ "sources": [
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "普發2萬不副署 1萬元何時能領？政院喊春節前發放 關鍵期限曝光 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20261209700905-430101",
+   "time_str": "2026-12-09 11:21",
+   "timestamp": 1796786460.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "卓榮泰不副署普發2萬元 政院：恐舉債超過法定上限 籲立院速審1萬元預算 - CTWANT",
+   "link": "https://www.ctwant.com/article/510600/",
+   "time_str": "2026-12-09 12:20",
+   "timestamp": 1796790000.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "出席院會爭取建設 侯友宜籲中央加速捷運四環八線、行政園區都計審議 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9931647",
+   "time_str": "2026-12-10 00:00",
+   "timestamp": 1796832000.0
+  },
+  {
+   "source": "天津日报数字报纸",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "《中华人民共和国政府和国际调解院关于在中华人民共和国香港特别行政区设立国际调解院总部的东道国协议》 - 天津日报数字报纸",
+   "link": "https://epaper.tianjinwe.com/tjrb/html/2026-12/10/content_143084_4093766.htm",
+   "time_str": "2026-12-10 00:00",
+   "timestamp": 1796832000.0
+  },
+  {
+   "source": "自由軍武頻道",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "榮獲政院國防科技貢獻獎 「天劍計畫」三位神秘功臣首度公開亮相 - 自由軍武頻道",
+   "link": "https://def.ltn.com.tw/article/breakingnews/5668466",
+   "time_str": "2026-12-10 09:13",
+   "timestamp": 1796865180.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "政院提修法回應公投 卓榮泰：續推低碳轉型核安管制 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612103110490.html",
+   "time_str": "2026-12-10 09:26",
+   "timestamp": 1796865960.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院回應公投 「非核家園」走入歷史 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7314/9933252",
+   "time_str": "2026-12-10 10:00",
+   "timestamp": 1796868000.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "卸任倒數！侯友宜今赴行政院會 感謝中央8年對新北支持 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261210/3286483.htm",
+   "time_str": "2026-12-10 11:40",
+   "timestamp": 1796874000.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "卸任前赴行政院！侯友宜拋2大請託 喊話中央地方並肩作戰 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/584855",
+   "time_str": "2026-12-10 11:47",
+   "timestamp": 1796874420.0
+  },
+  {
+   "source": "中央社",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "侯友宜赴行政院會 爭取新北重大建設加速核定 - 中央社",
+   "link": "https://www.cna.com.tw/news/aloc/202612100130.aspx",
+   "time_str": "2026-12-10 13:43",
+   "timestamp": 1796881380.0
+  },
+  {
+   "source": "Maeil Business Newspaper",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "監査院、行政機関の監査活動を評価したところ…公捜処・人権委・性平等部などに「落第点」 - Maeil Business Newspaper",
+   "link": "https://www.mk.co.kr/jp/economy/12230948",
+   "time_str": "2026-12-10 14:27",
+   "timestamp": 1796884020.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "政院通過新版國家人權行動計畫 納AI數位監控與隱私 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612103110584.html",
+   "time_str": "2026-12-10 14:56",
+   "timestamp": 1796885760.0
+  },
+  {
+   "source": "聯合報",
+   "bias_tag": "泛藍傾向（傳統四大報，偏重在野監督與體制穩定）",
+   "title": "能源政策大轉彎？圖解政院修法內容 非核家園走入歷史 - 聯合報",
+   "link": "https://vip.udn.com/vip/story/122664/9933150",
+   "time_str": "2026-12-10 15:50",
+   "timestamp": 1796889000.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "核安3原則將入法行政院：根據科學數據做專業判斷| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WNWJUQTd2LU9ES2Q0TVBmQ3UzR1BsWWNRaVFuSnJjYlhNeC1lOGJFU1ZjUjdBb3RPY0twbzlna0hlSUJrcEhtbmt2WEFGaUx5T0dIdG92dHFLT1R3SjRv?oc=5",
+   "time_str": "2026-12-10 17:09",
+   "timestamp": 1796893740.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "行政院拍板環境基本法等修正草案經濟部：支持核電三原則入法- 要聞 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HQ3M0V25CVUVLMHFRNUF1X2wtVS1vbzdjb2ZkSUhBV3JPYUdLRktCS2pKTW5NOVQyRG94YmU2M3lVeEVNaHRIcU1iZHFDeDBZTVl1NUtPR3JKdzFiTFBF?oc=5",
+   "time_str": "2026-12-10 18:35",
+   "timestamp": 1796898900.0
+  },
+  {
+   "source": "大纪元",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "黄仁勋来台不愿见台湾官员？行政院：欢迎企业负责人跟政府交流 - 大纪元",
+   "link": "https://www.epochtimes.com/gb/26/12/10/n14904535.htm",
+   "time_str": "2026-12-10 19:07",
+   "timestamp": 1796900820.0
+  },
+  {
+   "source": "大紀元",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "黃仁勳來台不願見台灣官員？行政院：歡迎企業負責人跟政府交流 - 大紀元",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pVjVXNVdSZ25hbGc1WGFyVnlSckxaUXZyU1RZS3RvSzVObHMtU1A3b3NNcXFXUmEyOGVRZXc5X0lLQTMyOF81ZE5zNTlxeV9TUHhqRXpEbURod0xPcTd3alZn0gFnQVVfeXFMTjBqZ0dNYlphOXFMTU0zVU1qUnNuNmNFRlQ1ZE9jZVZocFZ1aERPeWd3Vk5mdFA1bzhqeGdLYmlmNG5WSUsyMzlRS29SZEJrdGlTMXlJNm5yZ3RDLTdzUWx4S2Rmb3Q3Zw?oc=5",
+   "time_str": "2026-12-10 19:07",
+   "timestamp": 1796900820.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "行政院第40次毒品防制會報 卓榮泰要求六大系統「向上溯源、向下刨根」 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qcVowNFRrSXVDbjNDQXM2bTF6VWQtUWJrRHVQQ2o2ZTJQV284MjNXSEVveHp0UEpUS3dFYU9wWVVIejVlZV82ejNDejJkOUF2alpweUVRWXNvVjg?oc=5",
+   "time_str": "2026-12-10 19:10",
+   "timestamp": 1796901013.0
+  },
+  {
+   "source": "焦點事件",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "行政院提修法 核能IN 非核家園OUT - 焦點事件",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tR2FkbGF5ZlNxOWJrUXJLV09MN2RmNEN3Nmk4U21uLXRGUUFEdEtuTUhjQnpvX081WE9TVWEzX3h0ZnVUWlJYZDJtLWozdXNfWlNGLQ?oc=5",
+   "time_str": "2026-12-10 20:00",
+   "timestamp": 1796904000.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "終結非核家園行政院會拍板 核電重啟3原則入法 - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yS0hRME1JZkhSUl83MW0zb0tYM0F3eWdxNTdwZ3JlVnhscmdFd0RuanZWLWRFdFRGZUFCRHR1ZTZWOFRoei1iVW5KRDFOZk9zd2c?oc=5",
+   "time_str": "2026-12-10 21:41",
+   "timestamp": 1796910085.0
+  },
+  {
+   "source": "云南网",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "强化检察机关法律监督 促进行政争议法治化实质性化解 省检察院召开专题新闻发布会 - 云南网",
+   "link": "https://yn.yunnan.cn/system/2026/12/10/034215596.shtml",
+   "time_str": "2026-12-10 21:48",
+   "timestamp": 1796910480.0
+  },
+  {
+   "source": "環境資訊中心",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "回應公投 政院拍板刪除「非核家園」、環基法納三原則 環團：遺憾和反對 - 環境資訊中心",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05N096Tk8xSXQtb09oaVFNVnFrazZ3TWdrbGhTV0lhcEFiYlhRZFlBZTdGeFF4ZXdaekRMY1lWOS1EbnBBVTVUMWU1VGpPZw?oc=5",
+   "time_str": "2026-12-10 22:18",
+   "timestamp": 1796912330.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院回應公投 「非核家園」走入歷史 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11cXRKMGdDMDB1N0Z6bTVhcGxnb3lla1RrNnZTOXhSZURoVFlkSzFnVk9MdnhNNmw1UGtDTi1sQndzNXZidFRtdmplV3VGTzBs0gFWQVVfeXFMUDJ2bEwtUjBiNVYtU2pSbFFxRF9tQUpQVFhjT01mQ3pWQW1MalZSa3A0R2pOdDd2X2RJYk1FZVFhSXdFUXJ2LVBHU01Ja05KYl9GSE5KUWc?oc=5",
+   "time_str": "2026-12-11 00:00",
+   "timestamp": 1796918400.0
+  },
+  {
+   "source": "maygoddejia.com.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "行政院會 - maygoddejia.com.tw",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnSVlBcjh1QmN5MDRveGtMZlZMZDNhTmJaVllMUXpUaGRaRlBUQW5CdDNBYWJEeXBEdDhlOEhqS00zc3k3QlJPUXVvSFg0NExWZ3ljai1CZ1JPQ2RIYjZOTXdOMkROVW52RWtJU2lnTTFwRDAzM1hF?oc=5",
+   "time_str": "2026-12-11 01:01",
+   "timestamp": 1796922100.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "政院提修法刪非核家園- 日報 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOejl3Z1BwQTJNVnZCSHlXWndWei1YSmFZWUpoQUJrWlc1VGRPTFBDNDM2MDhlZWRETnhVdS11ZFluT0RzRi10MlNua1ZkeGltVkFDblU1VUgyTVEwUmhF?oc=5",
+   "time_str": "2026-12-11 03:00",
+   "timestamp": 1796929200.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "政院修法刪除非核家園…將重啟核電三原則入法 持續推動相關配套 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0RUNFcU50SS1UaHJ3WS1rRXk4a0VwUkVXWno2dEU0ZXJRU3FfVExvWTlOdXZYNXBKWks5bTdiUFNGT2V1OGtmdjZrc05aRVc00gFWQVVfeXFMTzYtV1dxVHZtc3dHbFdZMU8yNTI3bXU2Zk9YTEtNN2RaOUlwZFdyci10WjV0UTYzVHdjQ19nVDhQbENFT3F3VnBxdUo4X1BUWjJCMjRlOXc?oc=5",
+   "time_str": "2026-12-11 03:28",
+   "timestamp": 1796930902.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "政院修法 刪除非核家園 將重啟核電三原則入法 持續推動相關配套 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVQi1lbWExNDJiY0Fhd2U2QWlNWDdkaDhHd3daSEhkbE1rV2xjc1FncEdTOE1hYloxUi1vS2Q5c1pBcG8wYm0xM0tBLTFGc2oteFhaZ2hhaEt3LTg1VDNCdjE1Q2IzeXhUWnA4Y05MYzdvUEFvSFHSAV9BVV95cUxQV2Q0VjMwWHp6ZXo3WXlocEh2bklsWVlJQ2tfVy1ySFBhZlpTc3FiUGROUWVTYjlUTVNIN1FxZFJVdkZLdWdIYjFSTndmRzVseVdLWXlrMjQwTk94UjhVOA?oc=5",
+   "time_str": "2026-12-11 03:28",
+   "timestamp": 1796930902.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "任內最後行政院會 侯友宜拋2請託 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Ul9QcXh3M2ZlODlXbEczbWpBTjhwMUpjeTFIY2ZFb0UxZ2FLejRmcm5pVTZ6RnJFc0xYb05JeXROY3poNkx6OG5rbUNRaUlLTnBva2thUU1TbnYtYmp3Nnh6VnBYV1dPNmdF?oc=5",
+   "time_str": "2026-12-11 04:10",
+   "timestamp": 1796933400.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "政治獻金法修正 抖內收境外資金擬納管 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WME0zNXVGazBMQkQ3MlRvb0hzcUl1aHNVRnFZdnhXaTQtX0o1UG5weFg2RnAyU3gtTFppaU5zVFB1MFZEM3BrSFJiLUFIc1hSVkZpVVFZNi1DcVdoR1E4SdIBZkFVX3lxTE5PTnczRXAtUW05ek5PaEVETDRLaDczX3JTdnNJN1VjVzE0MlNITVZIQ0dJWGdFSTN1aWpUaVVyTFNpY0ROTVcyMVZnd0pJRzV1X1YyTU1selR0eUlJdV9hN2dGSXBfUQ?oc=5",
+   "time_str": "2026-12-11 05:30",
+   "timestamp": 1796938200.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "觀點投書：卓揆認了「總統接受不副署」 坐實賴清德就是影武者 | 彭士剛 | 評論 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EaTRnZmxWTzIycGg2VWxKZk0zV0xPLVAzU2dyN0JqTlZ4T01LdENCdzFrb1E2bUNaSkxZRVRMVjZ4ZFJDTHlraDhhdHp1UQ?oc=5",
+   "time_str": "2026-12-11 05:50",
+   "timestamp": 1796939400.0
+  }
+ ]
+}
