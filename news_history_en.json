@@ -1,5 +1,197 @@
 [
  {
+  "id": "20261211_1145",
+  "date_str": "2026-12-11 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "政治獻金 抖內",
+  "headline": "Interior Ministry Considers Banning Online Donations for Politicians Following Puma Shen Streaming Controversy",
+  "what_all_sides_report": "The governing Democratic Progressive Party (DPP) legislator Puma Shen received over NT$2 million in online streaming donations, prompting the Ministry of the Interior to hold 13 cross-agency meetings. Officials stated that because cash flows are difficult to trace and raise concerns about foreign funding, the ministry is considering revising the Political Donations Act to ban online platform donations and crypto assets.",
+  "missed_if_blue_only": "The fact that green-leaning outlets accused KMT legislators Hsu Chiao-hsin and Yeh Yuan-chih of also accepting platform donations or membership fees long-term, alongside the legal loopholes and audit blind spots regarding the Political Donations Act currently only regulating prospective candidates rather than all political figures.",
+  "missed_if_green_only": "The substantive administrative dilemma stated by the Ministry of the Interior that online platform donations present high difficulty in retrieval and auditing and could become a loophole for foreign funds, as well as the opposition's questioning of the negative demonstration effect on electoral fairness when specific ruling party legislators receive massive sponsorships quickly.",
+  "nobody_explained": "The current Political Donations Act vests jurisdiction and penal powers in the Control Yuan, but the Control Yuan lacks clear legal authority during non-election periods or for non-candidate online streaming donations to issue administrative penalties or enforce cross-border platform financial data requests, meaning a ban alone risks creating an enforceable loophole.",
+  "source_trail": "The story was first broken by Mirror Media on 10 December 2026 at 02:15, reporting on the Ministry of the Interior's deliberation of revisions regarding streaming donations.",
+  "reliability_verdict": "The Ministry of the Interior's deliberations on revising the law and Puma Shen receiving donations are confirmed facts, while whether the donations violated the law and mutual accusations of double standards remain partisan political disputes.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "Economic Daily News",
+     "TVBS"
+    ],
+    "summary": "Emphasised that Puma Shen's large streaming donations raised regulatory compliance concerns and highlighted the Interior Ministry's admission that cash flows are difficult to trace and audit."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "TaiSounds",
+     "Newtalk",
+     "SETN",
+     "FTV News"
+    ],
+    "summary": "Emphasised that the Ministry of the Interior's proposed revisions will regulate foreign and crypto assets, highlighted that KMT legislator Hsu Chiao-hsin also received donations, and quoted Puma Shen stating he has no issue with comprehensive regulations."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency.",
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "劉世芳",
+    "en": "Liu Shih-fang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "鄭英弘",
+    "en": "Cheng Ying-hung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蕭敬嚴",
+    "en": "Hsiao Ching-yen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳智菡",
+    "en": "Chen Chih-han",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "石明謹",
+    "en": "Shih Ming-chin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴中強",
+    "en": "Lai Chung-chiang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "尋夢園聊天室",
+    "en": "Dream Chatroom",
+    "type": "organisation",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "鏡報",
+    "en": "Mirror Daily",
+    "type": "organisation",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 14,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Meihua News",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋直播收逾200萬元抖內 內政部擬修法禁止網路平台捐款",
+    "url": "https://i-meihua.com/Article/Detail/60854",
+    "time": "2026-12-10 19:33"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋直播收200萬掀政治獻金爭議 內政部：擬修法禁網路平台收抖內",
+    "url": "https://udn.com/news/story/6656/9932766",
+    "time": "2026-12-10 18:45"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "幫沈伯洋解套？徐巧芯稱「抖內不算政治獻金」 蕭敬嚴神回10字",
+    "url": "https://www.taisounds.com/news/content/71/314685",
+    "time": "2026-12-11 11:17"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "徐巧芯稱「抖內算所得」舉雙手贊成修法 蕭敬嚴酸「遇到錢就理性」",
+    "url": "https://www.mirrormedia.mg/external/mnews_20261211nm004",
+    "time": "2026-12-11 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "沈伯洋收「抖內」引《政治獻金法》修法議論 內政部：「朝禁止方向」較能透明化",
+    "url": "https://www.ftnn.com.tw/news/604222",
+    "time": "2026-12-10 19:43"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "政治獻金修法方向曝 「直播收抖內」恐遭禁",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276692",
+    "time": "2026-12-10 19:37"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-11 11:45"
+ },
+ {
   "id": "20261211_0745",
   "date_str": "2026-12-11 07:45",
   "period": "早報",
