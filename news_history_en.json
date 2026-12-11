@@ -1,5 +1,221 @@
 [
  {
+  "id": "20261212_0745",
+  "date_str": "2026-12-12 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "非核家園",
+  "headline": "Executive Yuan Proposes Removing 'Nuclear-Free Homeland' Following Referendum",
+  "what_all_sides_report": "Following the passage of the referendum to scrap the 'nuclear-free homeland' policy with 7.43 million votes, the Executive Yuan approved amendments to the Environment Basic Act and the Climate Change Response Act to remove the phrase and incorporate three nuclear safety principles. Premier Cho Jung-tai stated the Cabinet would respond in accordance with the Referendum Act and communicate with society, while environmental groups criticized the draft and called for its withdrawal.",
+  "missed_if_blue_only": "Economic Minister Kung Ming-hsin (龔明鑫)'s emphasis that 25 new natural gas generator units will come online over the next decade, increasing power generation by 10% with sufficient electricity supply, and environmental lawyer Ting Chun-ho (丁俊和)'s point that the referendum is not a legislative veto and the Cabinet has no immediate legal obligation to amend the law.",
+  "missed_if_green_only": "KMT legislator Hung Meng-kai (洪孟楷) citing Morris Chang (張忠謀) on Taiwan's power shortages and questioning the Ministry of Economic Affairs, along with former Fourth Nuclear Power Plant director Wang Po-hui (王伯輝)'s call to restart the plant and address aging talent.",
+  "nobody_explained": "Neither side detailed the ongoing siting dilemma regarding high-level radioactive waste final disposal facilities, which still lacks any willing host county, nor the actual time and legislative details required for the Legislative Yuan to review nuclear plant extensions or new construction bills.",
+  "source_trail": "PTS News first reported the Executive Yuan's amendments on 11 December 2026 at 12:34, followed by wire services and commercial outlets expanding on political reactions and environmental protests.",
+  "reliability_verdict": "The Executive Yuan's approval of amendments to remove the 'nuclear-free homeland' wording and incorporate three principles, alongside environmental protests and legislative clashes, are confirmed facts. Whether Taiwan faces power shortages and whether the amendments constitute legal maneuvering remain matters of political interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "CTi News"
+    ],
+    "summary": "Emphasised the 7.43 million votes backing the referendum, with KMT figures criticizing the government over energy shortages and demanding the restart of all nuclear plants."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "Newtalk",
+     "Taiwan News",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised the Ministry of Economic Affairs' clarifications regarding electricity supply and highlighted environmental groups' concerns over post-referendum supporting measures."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "PTS News",
+     "CTS",
+     "Nextapple News",
+     "EBC",
+     "Up Media"
+    ],
+    "summary": "Emphasised reporting both the Cabinet's draft amendments and the four demands raised by the National Abolish Nuclear Action Platform (全國廢核行動平台), detailing legal opinions from lawyers."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "龔明鑫",
+    "en": "Kung Ming-hsin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "丁俊和",
+    "en": "Ting Chun-ho",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "洪孟楷",
+    "en": "Hung Meng-kai",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張忠謀",
+    "en": "Morris Chang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "王伯輝",
+    "en": "Wang Po-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "葉宗洸",
+    "en": "Yeh Tsung-kuang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "崔愫欣",
+    "en": "Tsui Su-shin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "全國廢核行動平台",
+    "en": "National Abolish Nuclear Action Platform",
+    "type": "organisation",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "環境法律人協會",
+    "en": "Environmental Jurists Association",
+    "type": "organisation",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 13,
+    "green": 7,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "政院刪非核家園！葉宗洸籲核一至核四全啟",
+    "url": "https://ctinews.com/news/items/kRxAdJm4aD",
+    "time": "2026-12-12 07:35"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "廢除非核家園公投過關 核四前廠長問：為什麼核四就不能重啓？",
+    "url": "https://udn.com/news/story/6656/9935301",
+    "time": "2026-12-11 23:05"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "政院擬修法刪「非核家園」！廢核平台提4訴求喊話：立即撤回草案| 環保",
+    "url": "https://newtalk.tw/news/view/2026-12-11/1076472",
+    "time": "2026-12-11 19:58"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "政院拍板刪非核家園 反核團體批違背黨綱",
+    "url": "https://www.mirrormedia.mg/external/setn_1953190",
+    "time": "2026-12-11 19:07"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "政院擬刪「非核家園」條款 環團轟草率修法：公投不等於法律義務",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276750",
+    "time": "2026-12-11 19:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "政院修法刪非核家園 鄭麗文籲建立長期國家能源戰略",
+    "url": "https://www.cna.com.tw/news/aipl/202612110232.aspx",
+    "time": "2026-12-11 18:45"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Kung Ming-hsin 補上 (龔明鑫)",
+   "Ting Chun-ho 補上 (丁俊和)",
+   "Hung Meng-kai 補上 (洪孟楷)",
+   "Morris Chang 補上 (張忠謀)",
+   "Wang Po-hui 補上 (王伯輝)",
+   "National Abolish Nuclear Action Platform 補上 (全國廢核行動平台)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-12 07:45"
+ },
+ {
   "id": "20261211_1845",
   "date_str": "2026-12-11 18:45",
   "period": "晚報",
