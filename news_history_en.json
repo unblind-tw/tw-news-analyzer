@@ -1,5 +1,185 @@
 [
  {
+  "id": "20261211_1845",
+  "date_str": "2026-12-11 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "國民黨 滿意度",
+  "headline": "TVBS Poll Shows Ruling DPP Leading in Post-Election Party Approval as KMT Falls to Last",
+  "what_all_sides_report": "A TVBS poll released after the 2026 local elections showed a reshuffling of party approval ratings. The governing Democratic Progressive Party (DPP) led at 40%, followed by the opposition Taiwan People's Party (TPP) at 31%, while the Kuomintang (KMT) fell to last place at 29% with dissatisfaction exceeding 56%. KMT legislator Hsu Yu-jen (許宇甄) stated the party would deeply review and correct its mistakes.",
+  "missed_if_blue_only": "Pan-blue and pan-white media gave less in-depth analysis of how the TPP's rise to 31% approval impacts the legislative opposition cooperation mechanism, or the voter structure shift behind the DPP's 40% approval rating.",
+  "missed_if_green_only": "Pan-green media focused on criticising the KMT and highlighting the TPP, omitting the objective data that the DPP itself still held a 46% dissatisfaction rate higher than its approval, and lacked the balanced reporting found in public media regarding internal reviews of policies.",
+  "nobody_explained": "Each camp focused on party approval ratings and political rhetoric without detailing the margin of error for specific issues under the poll's landline and mobile dual-frame sampling, nor examining the actual public opinion flow behind the 28% of neutral voters with no opinion.",
+  "source_trail": "The story started on 10 December 2026 at 17:59 when TVBS released the post-election party image and approval survey.",
+  "reliability_verdict": "The poll data and political party statements are confirmed facts, while politicians' interpretations of the election outcome and 2028 political layouts are political inferences.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "Storm Media",
+     "CTWANT",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the poll data showing the KMT's low approval and the party's commitment to self-reflection and correction, while tracking discussions on upcoming party chair elections and legislative by-elections."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "SETN",
+     "FTV News",
+     "Mirror Media",
+     "TaiSounds",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised criticisms of the KMT's ranking as a regression and questioned the future implications for the 2028 potential KMT-TPP cooperation and political dynamics."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Emphasised the KMT's approval dropping significantly and highlighted the potential political crisis and its impact on the 2028 elections."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "ETtoday",
+     "NOWnews",
+     "MNews",
+     "Next TV",
+     "EBC"
+    ],
+    "summary": "Emphasised reporting the poll figures alongside responses from various political figures, tracking discussions on the KMT chair succession and Hou Yu-ih's movements."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "許宇甄",
+    "en": "Hsu Yu-jen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 10,
+    "white": 1,
+    "neutral": 9,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "國民黨滿意度慘墊底！侯友宜示警要反省 被拱接黨主席秒喊這句",
+    "url": "https://news.tvbs.com.tw/politics/4063942",
+    "time": "2026-12-11 16:15"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "國民黨、民進黨、民眾黨...哪個政黨滿意度最高？最新民調洗牌了：1政黨不滿意度飆破56%",
+    "url": "https://www.storm.mg/lifestyle/11189920",
+    "time": "2026-12-11 11:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "史上最累志工再升級？沈伯洋出戰2030留伏筆！ 王義川有意願回鄉戰補選？賴南巡引布局聯想！ 免費午餐爆鼠害疑雲！蔣的政績、家長的焦慮？ 國民黨滿意度剩29％！藍白合反遭民眾黨超車！",
+    "url": "https://www.mirrormedia.mg/external/mnews_20261211nm018",
+    "time": "2026-12-11 15:42"
+   },
+   {
+    "camp": "green",
+    "outlet": "Taiwan News",
+    "outlet_listed": true,
+    "title_zh": "TVBS最新民調 綠白政黨滿意度各上升5% 國民黨墊底",
+    "url": "https://www.taiwannews.com.tw/zh/news/6487527",
+    "time": "2026-12-10 22:24"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "【CNEWS】國民黨1年滿意度「腰斬」！林家興喊「18%黨」：2028 挑戰史上樓地板",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQXVhZ2xwT1Fib1NFaVR2QzhUU3BJY0lQWDlIX2pKM3RZcUw4cUdHWm1UcGkwUkJObk9YY2R3S3hTaHR2cDhiRG85VGpkbjdQRzdiRlF3blQwSk9zbzIwN3k2M0NrbDlKQTJHa01yZHpfemxaNWRkdzZZaUN1YS1nOHNtNmRHblFiaDB1RmRUOERLRmhHZE9RMjkxaTV1UzN6eHpRYUVpeURIZEJaX3dQdXpjREJxdDFGbWdDRV9iOTdNMVp0MV9sdHNyRkN0V1BPc1E1OVBOc2FYSHRXR0lTeFRaa0pLdXJEQWZsQ0hjdmpwUnljQXBqbFBNU0NSWWRFYVlDeWMwSUkxa2lkaXFOMUd1VDFQbVJCeUtreGtUOGhwaXVSQmdLRkxsWFJHWHg2UWVkN0Fn?oc=5",
+    "time": "2026-12-11 16:42"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Next TV",
+    "outlet_listed": true,
+    "title_zh": "政黨滿意度！ 國民黨26%墊底、民眾黨31%第二 恐牽動2028布局",
+    "url": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-11/2552460.html",
+    "time": "2026-12-11 14:54"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "民調拱接國民黨主席居冠！侯友宜曝現階段最重要任務",
+    "url": "https://www.nownews.com/news/6900017",
+    "time": "2026-12-11 13:38"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Hsu Yu-jen 補上 (許宇甄)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261209v5",
+  "generated_at": "2026-12-11 18:45"
+ },
+ {
   "id": "20261211_1145",
   "date_str": "2026-12-11 11:45",
   "period": "午報",
