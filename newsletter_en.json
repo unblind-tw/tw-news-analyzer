@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-11",
+   "mode": "preview",
+   "status": "draft",
+   "email_id": "em_1zf5ks2dhx8ndt7d7a202vk713",
+   "subject": "Dec 11: TVBS Poll Shows Ruling DPP Leading in Post-Election Party Approval as KMT Falls to Last (+2 more)",
+   "editions": [
+    "20261211_0745",
+    "20261211_1145",
+    "20261211_1845"
+   ],
+   "at": "2026-12-11 18:47",
+   "chars": 6917
+  },
+  {
    "date": "2026-12-10",
    "mode": "preview",
    "status": "draft",
@@ -16,6 +30,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-11 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-10 20:22",
    "count": 0,
