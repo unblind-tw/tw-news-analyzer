@@ -1,0 +1,280 @@
+{
+ "id": "20261212_1845",
+ "date_str": "2026-12-12 18:45",
+ "period": "晚報",
+ "topic": "鄭麗文 2028",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 7
+  },
+  "google": 22,
+  "bing": [
+   8,
+   9
+  ],
+  "bing_new": 9,
+  "relevant": 31,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 12,
+  "tried": 10,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "flagged",
+  "ai_checked": true,
+  "issues": [
+   "「候選人」同一人「候選人」在報告中被寫成不同職稱：副總統（1 處）、總統（1 處）"
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：鄭麗文 2028\n**【多方對照事實摘要】**：國民黨主席鄭麗文面臨2026九合一選舉後黨內檢討與逼宮聲浪，針對2028總統大選布局，她強調自身責任是無私整合最強正副總統候選人並促成藍白合（見Newtalk新聞報導）。藍營內部如賴士葆呼籲其公開承諾「不選2028」以擔任造王者（見自由時報報導），秦慧珠則憂心盧秀燕提名變數（見CTWANT報導）。鄭麗文赴基隆感恩茶會時呼籲黨內停止網內互打與和稀泥（見ETtoday新聞雲報導），民眾黨則要求藍營提出具體整合民調機制（見鏡新聞報導）。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜內部逼宮與2028接班布局引發藍綠交鋒\n**【當事人表態對照】**：\n- 🟦 鄭麗文：強調無私心整合最強候選人並促成藍白合，呼籲黨內停止網內互打（見ETtoday新聞雲報導）。\n- 🟦 賴士葆：喊話鄭麗文公開承諾「不選2028」專心當造王者，認為國民黨才有希望（見自由時報報導）。\n- 🏛️ 黃國昌：針對2028藍白合批未收到藍營消息，強調民眾黨將自行布局（見鏡新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、TVBS新聞、CTWANT、聯合影音、經濟日報|聚焦鄭麗文喊話團結及基層檢討，強調「國民黨不能再網內互打、和稀泥」（見TVBS新聞報導），並轉述黨內對2028整合最強人選的期盼（見聯合新聞網報導）。|國民黨應儘速整合、避免內耗，透過制度推出最強人選以完成政黨輪替。|\n|泛綠傾向|自由時報、鏡週刊Mirror Media、Newtalk新聞、民視新聞網|突顯黨內對鄭麗文「疑似對總統大位有念想」的憂慮（見Newtalk新聞報導），並藉賴士葆與秦慧珠等藍營人士說詞，質疑其親中形象與領導正當性（見自由時報報導）。|國民黨內部矛盾深重且面臨逼宮危機，鄭麗文動向將成為2028最大變數。|\n|公媒／通訊社與商業綜合|壹蘋新聞網、世界新聞網、LIFE 生活網、華視新聞網、尋夢園聊天室、NOWnews今日新聞、CMoney、ETtoday新聞雲、中央社 CNA、鏡新聞|以即時快訊與現場採訪為主，如記錄鄭麗文被問及2028藍白合時快步離開（見壹蘋新聞網報導），並平衡報導黨內檢討與命理點名等多元觀點。|事件具高度政治爭議與不確定性，各方勢力仍在試探與交鋒中。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對鄭麗文在基隆感恩茶會上的發言，泛藍媒體（如《TVBS新聞》）聚焦於「不忍了！鄭麗文重話喊『國民黨不能網內互打』」，強調其整頓黨紀與凝聚共識的決心；泛綠媒體（如《鏡週刊》）則將其與「鄭盧內戰相持不下」及2028提名爭奪戰連結，側重於黨內逼宮與路線衝突未解的困境。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：綠營與藍營內部反對派透過「逼宮說」與「不選承諾」主導議題設定，迫使黨主席鄭麗文疲於奔命防守；鄭麗文則以「整合最強人選」與「嚴禁網內互打」作為戰略防線，試圖奪回2028布局的主導權。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體較少深入探討黨內本土派與非主流陣營對鄭麗文親中形象可能衝擊大選的實質疑慮，忽略了「換柱」歷史經驗對選民心理造成的陰影（見自由時報報導）。同時，對於民眾黨主席黃國昌公開批評未收到藍營整合消息並強調自行布局的態勢，藍媒亦較少著墨其對藍白合的實質阻礙（見鏡新聞報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中放大黨內逼宮與「換柱重演」的焦慮，淡化了鄭麗文實際下鄉基層傾聽、記錄選務檢討十大重點並關心基層官司壓力的務實政務運作（見ETtoday新聞雲報導）。此外，報導亦忽略了南投縣長許淑華等地方執政團隊成功經驗被黨中央納為全台參考範本的正面組織動能（見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《自由時報》於 2026-12-08 12:57 報導立委賴士葆喊話鄭麗文公開承諾不選2028；隨後《Newtalk新聞》於 12月9日跟進報導黨內對鄭麗文總統大位企圖心的憂慮；接著《聯合新聞網》於 12月10日報導鄭麗文首度在臉書談2028整合；12月11日至12日隨著鄭麗文赴基隆出席感恩茶會，各陣營媒體大規模接力報導其「不要再網內互打」之談話與現場反應。\n- **🔗 真正消息源頭判定**：這波新聞的原始起點為國民黨立委賴士葆在政論節目上的公開喊話，以及國民黨主席鄭麗文隨後透過臉書發文與公開行程受訪時的正式回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭論鄭麗文動向與2028提名權時，皆未具體說明國民黨現行黨章中對於總統候選人提名的確切時程規範與民調初選細節，亦未釐清黨主席是否具備直接指定候選人的法理權限。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（25/25分）**：核心說法皆來自具名立委賴士葆、議員秦慧珠、黨中央文傳會主委陳以信及黨主席鄭麗文本人之公開發言與臉書貼文。\n  - **跨陣營共識（20/25分）**：鄭麗文喊話團結與黨內有反對檢討聲浪為雙方共同證實，但對其個人動向與藍白合進度的解讀存在陣營分歧。\n  - **具體數據與文本（20/25分）**：報導引用了具體時間、地點（如基隆感恩茶會）及談話原話，但缺乏具體的黨內提名時程表。\n  - **單一來源風險控管（20/25分）**：部分政黨內部憂慮與「換柱」聯想多來自匿名或特定黨內人士評估，具一定的主觀推論色彩。\n  - **查證結論**：鄭麗文呼籲團結與拒絕提前表態為「已確認事實」；黨內逼宮聲浪及2028是否形成雙頭馬車則屬於「政黨推論與政治角力放話」。",
+ "sources": [
+  {
+   "source": "自由時報電子報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "賴士葆籲鄭麗文公開承諾「不選2028」國民黨：重返執政是最高目標 - 自由時報電子報",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5666397",
+   "time_str": "2026-12-08 12:57",
+   "timestamp": 1796705820.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "不選2028說不出口？鄭麗文：我的責任一定是負責幫國民黨提名最強候選人 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-09/1076228",
+   "time_str": "2026-12-09 23:42",
+   "timestamp": 1796830920.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "鄭麗文談2028整合最強人選 游顥：尊重提名機制 落實主席交付任務 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9931153",
+   "time_str": "2026-12-10 08:47",
+   "timestamp": 1796863620.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "韓國瑜民調領先藍營黨主席人選？栗正傑表態挺鄭麗文留任黃敬平喊話：2027第一季應定總統人選 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOSGN5dWhGcy16eHBfbmRjRjdKQm45cXh4MUdLWjB5dGxPcUFPczJjN2RJQzBudU0yUWlWM1o1MUMzRXNPOHZPbmxKVHlWSXhaN2lYa3pRQ3BZS2pIVkFMRWg4eFZoakhMcmM3bjZGZ3JFQmdiMDU5dXlmNmdYQkFIUkhZTUw1QmpTSWJ5QkRuSVpSSkRIbUpYMXhjQlNoVmJoRWc4c3VJdHlEcnZEcGEtSDZtUEhkQ1pYNUF2T3BEMFZ2R1RrUEVNSTBkcHBzMkhGVFZlSmNDbVdRWDJIREY0YmNacWxVS0ZHTFJ1U0dXY3JkMXRIQ0JmU2dyWVBaQnBQU281dTlCT2JLY1NRYkZpZkVFYm93Wmd0RHBHdkwxdWRxbUNKMGIzaDZlNlFWQUZ1LUVLTmhmT28xV0JPd1dGcENEbGJXT281Z1RkOXluSndXNjNUVGo0bVB3b0pSODFJQ1Mya0dlUVFKUDRzbVBjVWEzMmlxTHdvU3RWcmZueGJlZGM2c2Q4ZTVDcVp0SVM0NzYxRFkzRVpEQQ?oc=5",
+   "time_str": "2026-12-11 20:11",
+   "timestamp": 1796991078.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "2028總統大選藍白合進度？鄭麗文被問這樣反應 - news.nextapple",
+   "link": "https://news.nextapple.com/politics/20261212/2A807580B7A74ECD3B2C4C30BF2E4E20",
+   "time_str": "2026-12-11 22:50",
+   "timestamp": 1797000600.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9936182",
+   "time_str": "2026-12-11 23:09",
+   "timestamp": 1797001740.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "挺鄭麗文續任國民黨主席？王金平：「呵呵呵」 - news.nextapple",
+   "link": "https://news.nextapple.com/politics/20261212/2E34ED29CA7EAB9752DC969E44C17755",
+   "time_str": "2026-12-12 02:02",
+   "timestamp": 1797012120.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "鄭麗文：為2028年政黨輪替 國民黨要團結一致 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612123111339.html",
+   "time_str": "2026-12-12 02:05",
+   "timestamp": 1797012300.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "時事焦點／鄭盧內戰相持不下 藍本土派另拱蔣萬安解套 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOQUJjQW9PQVRpb3lhMUdmaDZKbVpGZmNTRGRtY2dzNDRRTTJBZy1uajZJNGp6T08wV0pWQnZpbXEtNXVNTEhfaGZfaEFpNXlsQ2lGN3prQ2dVeUE?oc=5",
+   "time_str": "2026-12-12 06:28",
+   "timestamp": 1797028139.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥 - 世界新聞網",
+   "link": "https://www.worldjournal.com/wj/story/121218/9936212",
+   "time_str": "2026-12-12 07:38",
+   "timestamp": 1797032280.0
+  },
+  {
+   "source": "尋夢園聊天室",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2028藍營正副總統人選怎麼配？詹惟中點名「盧秀燕搭柯志恩」：南北互補- 尋夢新聞 - 尋夢園聊天室",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNWowWlhoMFZxVVB5TUY4clVQbHJ0NHZ5Yk05eU1IamE4U05RZjN0a2ttSHpDWEZ3eUFkVnRSekxQcE5KTDZiMEdCanhnRjh1a0l6RDVMWE9kQQ?oc=5",
+   "time_str": "2026-12-12 09:14",
+   "timestamp": 1797038040.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／鄭麗文被問總統大選如何藍白合這樣回應 將出席謝國樑感恩茶會 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83SlFpRHpNRW56X3k2ejd4RUM3aXFVNmNkbE9VbVN5a2xldHI2OXdCN0pQdWM0NDEweURvTDRpNVQ4bmp0WUJrOFF4UGY2bURzajRLdzhjNEMtekhXQ3J3V3F1RGjSAVZBVV95cUxNemFpT0lBRk5HVHBhY2hlV1J6YTRoT0dCSG1SRFpNbDBONW9kQUVkcUctcGI4REpwZVV3OXVQeHZwUzRUWUE1MFZqX1NON3lSSVBLVTdFUQ?oc=5",
+   "time_str": "2026-12-12 09:59",
+   "timestamp": 1797040790.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "盧秀燕危險了！難選2028？37年交情老友認：黨內初選未必第一 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FZVN3SnV0Ui11TTM5VUFMU0NHRl9LVi1IbVQtSjRHU09HSGRPaUl3eXVEXzdXNVVGUy1WQ2ZqVi1KbHlUYkVYOVY1TGnSAVJBVV95cUxQd3ZrWXNkMTVBNmh0c2ltcC1QMmlMTGY0WXd5bHVEemhLUk9CRzh1cHZVSnZVQ2hka0tXTDlybWJhNkZDM193cjY2a0Jxc3BMdGdR?oc=5",
+   "time_str": "2026-12-12 11:25",
+   "timestamp": 1797045916.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "2028總統大選如何藍白合？ 鄭麗文這樣回應 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBldkk3elBueUhiR1pNUzh3Y0xCLXRKZFFUWlZnWndzSjRpSE5wcVRWWUpfcWpFYTV4ZTZrQzZiR2llcGZwOFNEU3kxbV9ZOWgyZnNLcFlCb3BtdzdsamR5eWZsc1Zyd0pFeUHSAW9BVV95cUxQUnpOWlJnMnF3RldWampYTUZaemx3QVhuOGpmN083MlU4emhCcDJuTTFyZW5WZ0tGY05Ea19mWk8zb1NiZVdCbkl0WndBRzFSeUtmTUsyeEQ3VnJLWU94VjZuTFNSd2JZc0FWTGhLTkk?oc=5",
+   "time_str": "2026-12-12 11:25",
+   "timestamp": 1797045927.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "國民黨誰選2028？命理師點名最強組合「盧秀燕+這人」 太陰化祿大加分 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51SlhENGpEdWJGdlJwdVM0YWVhQlk3WUk2b1dobVJ6SU5uSWlJM1JhdE11MVRzNGs2aEE3RDJFWnphM2V0ZzRDMHBxdlFxeW9OMDNRamdfdy1pUQ?oc=5",
+   "time_str": "2026-12-12 11:55",
+   "timestamp": 1797047700.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "與盧秀燕37年交情也難掩憂心秦慧珠點破問鼎2028的3道難關| 政治 - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nQm8tVVY0ZlNfeTB3SzR5RGoyUWNwMExUTDlVZUp4bXNJUGlSYzZXRlFYdm5lc2hlWUdWWXBFRnRZandhZ2Fybkk3VGk2QQ?oc=5",
+   "time_str": "2026-12-12 12:00",
+   "timestamp": 1797048044.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "鄭麗文親中形象恐衝擊2028選戰 藍營人士：「換柱」事件殷鑑不遠 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CblNtejcwRTFoalVqLWs2NEhHZW1xcFoyVHI3TmdaWU1BWDZBS2E2RmVPNTd5ckZpd2FQMU5WWmhWNVRIUW5Yam1kU1g4YUJCZWNyWXFfRDI2Nkx4eVlIaFMwMnNXMlBRNUHSAW9BVV95cUxOcm5LVnRXRmFQMWlVcnJVak1LaFV4ZkZHY0tyRUJqTVFKcjFRZDE3Y2xEZ3JWSnZHQjJsU2JoVDBqQTNqNVFQb1paR0lhb05vUUZWN1B2YWhGTHppTG95NU5DUXlxeFd0enJabFBwVzA?oc=5",
+   "time_str": "2026-12-12 12:23",
+   "timestamp": 1797049425.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "遭問2028總統藍白合 鄭麗文快步離開畫面曝｜#頭家來開講 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0ZkpFTUZSNTloamtqUEpZZ0kyTlk0WFBsNmJYRDlCZHpOMjRxTS1wbjhSaFB0TkZhX3l6a3p1eWxMUGROTUVXQkpidDd1cUlqQllJS3pPRkdlNUdLcDBQNjN6TFFMMjA?oc=5",
+   "time_str": "2026-12-12 12:32",
+   "timestamp": 1797049928.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "2028總統大選藍白合進度？鄭麗文被問竟這樣回應 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObE9jUTJadmZaMmdNYVJTMndrS1R4dUZNcnY0Y0l3TGMwWmdUbXBuMGhTSDhBRHgtM2phajljSmxIUTNmOVNlTVhweHlRdlh2cEtEM1hxMkJNY011ZEptQVFnQS12MVRhQWhaLWM1LXU5NDRDSXZhQVV0WFVsSkFEZDNWZw?oc=5",
+   "time_str": "2026-12-12 12:50",
+   "timestamp": 1797051000.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfQ1RoTWpNVXhFeGFLSWhFRnAxcU1OMXA2dmNwTWNWdEFGVTR6c2pPV01ISWtkbzZvTlNvZ1JUTDJqbEpOZTdWSGlWNE82bU1q0gFWQVVfeXFMTzRPUS1TYlhkdUxoODRTSUtIeWVwZVNyYzBHLTJDaGp2Y3VGeGFMMnpRdVFRQ3RiaXJkZmJTN0pBUUtwc3dTQ0tyU1VCalViVGQxSC1oRnc?oc=5",
+   "time_str": "2026-12-12 13:10",
+   "timestamp": 1797052241.0
+  },
+  {
+   "source": "CMoney",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "影／為2028年政黨輪替鄭麗文喊團結：國民黨不能再網內互打、和稀泥- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tam5HSWZ6ZUZyb2h3OS1yY0NYUlJ5OHBneDM1N0xia2FLT2JpeGlnQ05GWlluN2ptZ3dBSjJ6RFpNeHprcGJTYVgtTkdiWTJHMFViSmNTRXg?oc=5",
+   "time_str": "2026-12-12 13:24",
+   "timestamp": 1797053057.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "鄭麗文呼籲國民黨「不要再網內互打」 團結備戰2028 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqV3JvM0JNcUlCVTlXQVV3NHhfYkhrWmkweEE2bWFzbmppbmV6X2J6d1YtLWUxQ3ItYlY3bDhzbWdrelVmMlpSVDVCdjVsczc2c3F3UnRHZTBYc1ozZDU3SDUycTlNOFJNS1HSAW9BVV95cUxNc1hLRGZ4Vzd4WS0xaTVhelpXQ1NUQk5nX1BTMU10M040TXdPOFF1QXRkbTZMc2xqLTZ0eGo4eDRNMnNOWFJIaC01TzJhSXh2ek5TQmpodU1UclJzMjZjazB1bUVIeFgwdWo0ZS1BZ00?oc=5",
+   "time_str": "2026-12-12 14:14",
+   "timestamp": 1797056075.0
+  },
+  {
+   "source": "聯合影音",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "喊2028年政黨輪替鄭麗文喊：國民黨不能再網內互打| 生活 - 聯合影音",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBcFRoTFJFaGt3M3RFUzhOZ05qX21YRDBZckt5VW1XLUJUWDdxSTFYUnZRZWE2S21EazNtMjUtTF9ocHJ3b2J4S2pB?oc=5",
+   "time_str": "2026-12-12 14:22",
+   "timestamp": 1797056520.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "鄭麗文喊話藍營團結：別再網內互打　否則怎麼完成2028政黨輪替 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261212/3287648.htm",
+   "time_str": "2026-12-12 14:34",
+   "timestamp": 1797057240.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕2028選總統？37年老友秦慧珠揭三大優勢、劣勢 - 世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoYzZUUklPakZoVTViNU1zU0dOVXl5dVdvcnhXOElnSHZKSUVBTTdqMjdWMzFpaUhIeVlRRVNBOTFfcEl0em9RcWQ2elRoUUpoSUVtV2dQZnp5NmZFQWFHU1FB0gFnQVVfeXFMTjBpd0ZSaEdlWk5TcElELTZCenBIM0lXemhXNFJxVHJWcnZ4cVZNaHF0c1R1MXJBNXJ2RXQzMUZpVXpndkhNbXlSZUp1V1doUmFUb21Qekh3MGEzUTlpbDZmVUVkS19rcw?oc=5",
+   "time_str": "2026-12-12 14:48",
+   "timestamp": 1797058120.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "「不要再網內互打」鄭麗文喊話藍營團結 加快腳步備戰2028 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/mnews_20261212nm005",
+   "time_str": "2026-12-12 16:02",
+   "timestamp": 1797062520.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "鄭麗文：為2028年政黨輪替國民黨要團結一致| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13V2xzYllfd2JqbzhmLU1YcU1fR3NzMDFwNWd1VlJBQnBtRGZTNFNCXzJfVVE4YlFSMUxsR0k5R29ya21DZHNmb25FVnpsUWtJOTQ5dTRzNENOeGJwVDhZ?oc=5",
+   "time_str": "2026-12-12 16:05",
+   "timestamp": 1797062700.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "鄭麗文：為2028年政黨輪替　國民黨要團結一致 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FYUNzUkd6R2tsRUc0QnNPaGhyVkh6TWlBWHdrNnhMeGExbXlzSGIzX0lXUXpIUEdnWDVfRHEzWm1VYlZSdzE4bTN1ZDhJQTBiNXljUGQ0WFVSa29UUXhObUEtdjktdXh2U3hhMHphbEVhb09sa1VF0gFfQVVfeXFMT3VpamQyOUVjeVFOX0dpYmhzT2dsWk1oZXFDR3pnQlZJeHFRdGEzYXlKX0lQNHF4Si0xbFR4cVZaVlFmM1kzQjhmeUxFc2dzZXdzY0ZqQVFPSzlGNThtbms?oc=5",
+   "time_str": "2026-12-12 16:12",
+   "timestamp": 1797063162.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "不忍了！鄭麗文重話喊「國民黨不能網內互打」：不團結怎拚2028 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4064366",
+   "time_str": "2026-12-12 16:54",
+   "timestamp": 1797065640.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "鄭麗文親中形象敗票？ 憂候選人意見相左「換柱」恐重演 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261212sot1821001",
+   "time_str": "2026-12-12 18:21",
+   "timestamp": 1797070860.0
+  }
+ ]
+}

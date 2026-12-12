@@ -1,5 +1,164 @@
 [
  {
+  "id": "20261212_1845",
+  "date_str": "2026-12-12 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "鄭麗文 2028",
+  "headline": "KMT Chair Cheng Li-wun Urges Party Unity for 2028 as Internal Debate Grows",
+  "what_all_sides_report": "Kuomintang Chair Cheng Li-wun called for party unity and an end to internal conflict during a tea party in Keelung, emphasizing the goal of achieving a party rotation in power for the 2028 presidential election. Lawmaker Lai Shyh-bao publicly called on Cheng to commit to not running in 2028 to act as a kingmaker, while city councilor Chin Huei-chu raised concerns regarding nomination variables for Taichung Mayor Lu Shiow-yen. Meanwhile, Taiwan People's Party chair Huang Kuo-chang stated that the TPP has not received integration updates from the KMT and will proceed with its own preparations.",
+  "missed_if_blue_only": "Concerns regarding how Cheng Li-wun's pro-China image could impact the general election and the historical shadow of the 2015 candidate replacement controversy. It also omitted Taiwan People's Party chair Huang Kuo-chang's public criticism that he received no integration news from the KMT and that his party would pursue its own layout.",
+  "missed_if_green_only": "Cheng Li-wun's grassroots visits to review election outcomes and listen to local concerns, alongside the positive organizational momentum of Nantou County Magistrate Hsu Shu-hua (許淑華)'s successful governance experience being adopted as a statewide reference model.",
+  "nobody_explained": "Neither side specified the exact schedule and primary polling rules for presidential nominations under the Kuomintang's current party charter, nor did they clarify whether the party chair holds the direct authority to appoint a candidate.",
+  "source_trail": "The story originated on 8 December 2026 at 12:57 when Liberty Times reported legislator Lai Shyh-bao's public call for Cheng Li-wun to promise not to run in 2028.",
+  "reliability_verdict": "Cheng Li-wun's call for unity and refusal to make an early declaration are confirmed facts. Claims of internal maneuvering and potential 2028 rivalry remain political speculation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS",
+     "UDN",
+     "CTWANT",
+     "Economic Daily News"
+    ],
+    "summary": "Emphasised Cheng Li-wun's calls to halt internal friction and unite behind the strongest candidate to secure a party rotation in power."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "Newtalk",
+     "FTV News"
+    ],
+    "summary": "Highlighted internal party anxiety over Cheng Li-wun's leadership and potential ambitions for 2028, questioning her pro-China image."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "ETtoday",
+     "MNews",
+     "Nextapple News",
+     "NOWnews",
+     "CTS"
+    ],
+    "summary": "Reported on Cheng Li-wun's public remarks urging unity at the Keelung event, her departure when questioned about 2028 integration, and various perspectives on party nominations."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "許淑華",
+    "en": "Hsu Shu-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 9,
+    "green": 8,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "不忍了！鄭麗文重話喊「國民黨不能網內互打」：不團結怎拚2028",
+    "url": "https://news.tvbs.com.tw/politics/4064366",
+    "time": "2026-12-12 16:54"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "影／為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥",
+    "url": "https://udn.com/news/story/6656/9936182",
+    "time": "2026-12-11 23:09"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "「不要再網內互打」鄭麗文喊話藍營團結 加快腳步備戰2028",
+    "url": "https://www.mirrormedia.mg/external/mnews_20261212nm005",
+    "time": "2026-12-12 16:02"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "不選2028說不出口？鄭麗文：我的責任一定是負責幫國民黨提名最強候選人",
+    "url": "https://newtalk.tw/news/view/2026-12-09/1076228",
+    "time": "2026-12-09 23:42"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文親中形象敗票？ 憂候選人意見相左「換柱」恐重演",
+    "url": "https://www.mnews.tw/story/20261212sot1821001",
+    "time": "2026-12-12 18:21"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文喊話藍營團結：別再網內互打 否則怎麼完成2028政黨輪替",
+    "url": "https://www.ettoday.net/news/20261212/3287648.htm",
+    "time": "2026-12-12 14:34"
+   }
+  ],
+  "caution": "Our automated check flagged a possible inconsistency in who said what in the underlying analysis; treat attributed remarks with care.",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Hsu Shu-hua 補上 (許淑華)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-12 18:45"
+ },
+ {
   "id": "20261212_1145",
   "date_str": "2026-12-12 11:45",
   "period": "午報",
