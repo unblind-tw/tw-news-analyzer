@@ -67,11 +67,13 @@ print("\n=== 二、單元測試 ===")
 base = as_ai_output(en["20261207_1845"])
 d = copy.deepcopy(base); d["what_all_sides_report"] += " Councilor Wang Xiaoming spoke."
 d["names_not_in_glossary"] = [{"zh": "王小明", "en": "Wang Xiaoming", "type": "person", "origin": "Taiwan"}]
-check("台灣人用拼音（標 Taiwan）→ 擋下", any("拼音" in p for p in ee.validate(d, [], people)))
+# v5.4（使用者 12/12 放寬人名拼音審查）：拼音人名不再退回，改成提醒；人名後面一律補中文名
+check("台灣人用拼音（標 Taiwan）→ v5.4 不退回", not any("拼音" in p for p in ee.validate(d, [], people)))
+check("台灣人用拼音（標 Taiwan）→ 列為人名提醒", any("拼音" in w and "Wang Xiaoming" in w for w in ee.name_warnings(d, people)))
 d["names_not_in_glossary"][0]["origin"] = "PRC"
-check("中國大陸人士用拼音（標 PRC）→ 放行", not any("拼音" in p for p in ee.validate(d, [], people)))
+check("中國大陸人士用拼音（標 PRC）→ 不提醒", not ee.pinyin_names(d, people))
 d = copy.deepcopy(base); d["headline"] = "Huang Quits Party Post as Ko Criticises Leadership"
-check("英文單字不會被當成拼音人名（Huang Quits、Ko Criticises）", not any("拼音" in p for p in ee.validate(d, [], people)))
+check("英文單字不會被當成拼音人名（Huang Quits、Ko Criticises）", not ee.pinyin_names(d, people))
 
 d = copy.deepcopy(base)
 d["source_trail"] = "Commentator Chou Hsuan posted first. Later Chou Hsuan added more."
