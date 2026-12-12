@@ -1,6 +1,6 @@
 {
- "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。 v4（20261207）：背景說明改成完整句子並加短稱；新增 checks（容易寫反、寫錯的說法）與 poll_keywords。 v5（20261209）：新增小笠原欣幸、陳以信、賴士葆；中常會改成不分黨的寫法，另加民進黨中常會、國民黨中常會、民進黨中執會（12/9 早報把民進黨中常會寫成 KMT）；閹割＝gutting（uncertain）。",
- "version": "20261209v5",
+ "_說明": "政治解盲英文版譯名對照表。english_edition.py 會把當期出現的條目交給 AI，要求照這裡的譯法寫。status：verified＝查到官方或主要英文媒體的寫法（source 欄是依據）；common＝依慣用拼法，沒有逐一查證；uncertain＝不確定，需要再查證。修改時另存新版號。 v4（20261207）：背景說明改成完整句子並加短稱；新增 checks（容易寫反、寫錯的說法）與 poll_keywords。 v5（20261209）：新增小笠原欣幸、陳以信、賴士葆；中常會改成不分黨的寫法，另加民進黨中常會、國民黨中常會、民進黨中執會（12/9 早報把民進黨中常會寫成 KMT）；閹割＝gutting（uncertain）。 v6（20261212）：第11屆立委（含已卸任）依立法院英文網站名單加入官方英文名；加前立委許毓仁（和許宇甄區分）；加常見美國政治人物與習近平（origin 欄標 US、PRC）；加環境基本法、氣候變遷因應法、執法空窗期、倒行逆施（uncertain）。",
+ "version": "20261212v6",
  "people": [
   {
    "zh": "賴清德",
@@ -90,7 +90,8 @@
    "zh": "王世堅",
    "en": "Wang Shih-chien",
    "party": "DPP",
-   "status": "common"
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）"
   },
   {
    "zh": "莊瑞雄",
@@ -280,7 +281,8 @@
    "zh": "葉元之",
    "en": "Yeh Yuan-chih",
    "party": "KMT",
-   "status": "common"
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）"
   },
   {
    "zh": "朱立倫",
@@ -388,6 +390,886 @@
    "status": "verified",
    "source": "立法院第 11 屆委員資料（英文姓名 Lai, Shyh-Bao）https://www.ly.gov.tw/Pages/List.aspx?nodeid=46848",
    "note": "國民黨立委。12/9 AI 寫過 Lai Shih-bao"
+  },
+  {
+   "zh": "丁學忠",
+   "en": "Ting Hsueh-chung",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "牛煦庭",
+   "en": "Niu Hsu-ting",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "王育敏",
+   "en": "Wang Yu-min",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "王定宇",
+   "en": "Wang Ting-yu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "王美惠",
+   "en": "Wang Mei-hui",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "伍麗華",
+   "en": "Wu Li-hua",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "吳宗憲",
+   "en": "Wu Tsung-hsien",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "吳秉叡",
+   "en": "Wu Ping-jui",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "吳春城",
+   "en": "Wu Chun-cheng",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "吳琪銘",
+   "en": "Wu Chi-ming",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "呂玉玲",
+   "en": "Lu Yu-ling",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "李坤城",
+   "en": "Lee Kuen-cheng",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "李昆澤",
+   "en": "Lee Kun-tse",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "李柏毅",
+   "en": "Lee Po-yi",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "沈發惠",
+   "en": "Shen Fa-hui",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林月琴",
+   "en": "Lin Yueh-chin",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林沛祥",
+   "en": "Lin Pei-hsiang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林宜瑾",
+   "en": "Lin I-chin",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林岱樺",
+   "en": "Lin Dai-hua",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林思銘",
+   "en": "Lin Szu-ming",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林倩綺",
+   "en": "Lin Chien-chi",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林國成",
+   "en": "Lin Kuo-chen",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "林淑芬",
+   "en": "Lin Shu-fen",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林德福",
+   "en": "Lin Te-fu",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "林憶君",
+   "en": "Lin Yi-chun",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "邱志偉",
+   "en": "Chiu Chih-wei",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "邱若華",
+   "en": "Chiu Jo-hua",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "邱鎮軍",
+   "en": "Chiu Cheng-chun",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "邱議瑩",
+   "en": "Chiu Yi-ying",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "柯志恩",
+   "en": "Ko Chih-en",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "洪申翰",
+   "en": "Hung Sun-han",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "洪孟楷",
+   "en": "Hung Mong-kai",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "范雲",
+   "en": "Fan Yun",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "徐欣瑩",
+   "en": "Hsu Hsin-ying",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "徐富癸",
+   "en": "Hsu Fu-kuei",
+   "party": "DPP",
+   "status": "uncertain",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委。立法院英文名單寫成 Hsu, Fu-KueiI（看起來多打一個 I），不確定，需要再查證"
+  },
+  {
+   "zh": "涂權吉",
+   "en": "Tu Chuan-chi",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "翁曉玲",
+   "en": "Weng Hsiao-ling",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "馬文君",
+   "en": "Ma Wen-chun",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "高金素梅",
+   "en": "Kao Chin Su-mei",
+   "party": "",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "張宏陸",
+   "en": "Chang Hung-lu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "張啓楷",
+   "en": "Chang Chi-kai",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "張智倫",
+   "en": "Chang Chih-lun",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "張雅琳",
+   "en": "Ngalim Tiunn",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委。英文名以立法院個人英文頁為準"
+  },
+  {
+   "zh": "張嘉郡",
+   "en": "Alice Chang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委。英文名以立法院個人英文頁為準"
+  },
+  {
+   "zh": "許宇甄",
+   "en": "Hsu Yu-chen",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委。不要和前立委許毓仁（Hsu Yu-jen）混淆（12/11 晚報寫錯）"
+  },
+  {
+   "zh": "許智傑",
+   "en": "Hsu Chih-chieh",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "郭昱晴",
+   "en": "Kuo Yu-ching",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "郭國文",
+   "en": "Kuo Kuo-wen",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳永康",
+   "en": "Chen Yeong-kang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳秀寳",
+   "en": "Chen Hsiu-pao",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳亭妃",
+   "en": "Chen Ting-fei",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳俊宇",
+   "en": "Chen Chun-yu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳冠廷",
+   "en": "Chen Kuan-ting",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳昭姿",
+   "en": "Chen Gau-tzu",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳素月",
+   "en": "Chen Su-yueh",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳培瑜",
+   "en": "Chen Pei-yu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳雪生",
+   "en": "Chen Hsuen-sheng",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳菁徽",
+   "en": "Chen Ching-hui",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳超明",
+   "en": "Chen Chao-ming",
+   "party": "",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳瑩",
+   "en": "Chen Ying",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "麥玉珍",
+   "en": "Mai Yu-chen",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "游錫堃",
+   "en": "You Si-kun",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "游顥",
+   "en": "Yu Hao",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "黃仁",
+   "en": "Huang Jen",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "黃秀芳",
+   "en": "Huang Shiou-fang",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "黃建賓",
+   "en": "Huang Chien-pin",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "黃健豪",
+   "en": "Huang Chien-hao",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "黃捷",
+   "en": "Huang Jie",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "楊曜",
+   "en": "Yang Yao",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "楊瓊瓔",
+   "en": "Yang Chiung-ying",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "萬美玲",
+   "en": "Wan Mei-ling",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "葛如鈞",
+   "en": "Ko Ju-chun",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "廖先翔",
+   "en": "Liao Hsien-hsiang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "廖偉翔",
+   "en": "Liao Wei-hsiang",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "劉建國",
+   "en": "Liu Chien-kuo",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "蔡其昌",
+   "en": "Tsai Chi-chang",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "蔡易餘",
+   "en": "Tsai Yi-yu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "鄭天財",
+   "en": "Jeng Tian-tsair",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "鄭正鈐",
+   "en": "Cheng Cheng-chien",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "魯明哲",
+   "en": "Lu Ming-che",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "盧縣一",
+   "en": "Lu Hsien-yi",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "賴惠員",
+   "en": "Lai Hui-yuan",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "賴瑞隆",
+   "en": "Lai Jui-lung",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "謝衣鳯",
+   "en": "Hsieh Yi-fong",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "謝龍介",
+   "en": "Hsieh Lung-chieh",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "鍾佳濱",
+   "en": "Chung Chia-pin",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "顏寬恒",
+   "en": "Yen Kuan-heng",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "羅廷瑋",
+   "en": "Lo Ting-wei",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "羅美玲",
+   "en": "Loh Mei-ling",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "蘇清泉",
+   "en": "Su Ching-chuan",
+   "party": "KMT",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "王正旭",
+   "en": "Wang Cheng-hsu",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "王義川",
+   "en": "Wang Yi-chuan",
+   "party": "DPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "劉書彬",
+   "en": "Liu Shu-pin",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "洪毓祥",
+   "en": "Hung Yu-shiang",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "蔡春綢",
+   "en": "Tsai Chun-chou",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "王安祥",
+   "en": "Wang An-hsiang",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "邱慧洳",
+   "en": "Chiu Hui-ju",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "陳清龍",
+   "en": "Chen Ching-lung",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "李貞秀",
+   "en": "Li Chen-hsiu",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委（已卸任）"
+  },
+  {
+   "zh": "許忠信",
+   "en": "Hsu Chung-hsin",
+   "party": "TPP",
+   "status": "verified",
+   "source": "立法院英文網站第11屆委員名單 ly.gov.tw/EngPages/List.aspx?nodeid=37104，中文名單 nodeid=109 對照（2026-12-12 查）",
+   "note": "第11屆立委"
+  },
+  {
+   "zh": "許毓仁",
+   "en": "Hsu Yu-jen",
+   "party": "KMT",
+   "status": "common",
+   "source": "依威妥瑪式拼法；英文媒體常寫 Jason Hsu",
+   "note": "前國民黨立委。收錄是為了和現任立委許宇甄（Hsu Yu-chen）區分"
+  },
+  {
+   "zh": "川普",
+   "en": "Donald Trump",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國總統",
+   "origin": "US"
+  },
+  {
+   "zh": "范斯",
+   "en": "JD Vance",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國副總統；台灣媒體也寫萬斯",
+   "origin": "US"
+  },
+  {
+   "zh": "萬斯",
+   "en": "JD Vance",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國副總統；同范斯",
+   "origin": "US"
+  },
+  {
+   "zh": "盧比歐",
+   "en": "Marco Rubio",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國國務卿；台灣媒體也寫魯比歐",
+   "origin": "US"
+  },
+  {
+   "zh": "魯比歐",
+   "en": "Marco Rubio",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國國務卿；同盧比歐",
+   "origin": "US"
+  },
+  {
+   "zh": "拜登",
+   "en": "Joe Biden",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國前總統",
+   "origin": "US"
+  },
+  {
+   "zh": "賀錦麗",
+   "en": "Kamala Harris",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "美國前副總統",
+   "origin": "US"
+  },
+  {
+   "zh": "習近平",
+   "en": "Xi Jinping",
+   "party": "",
+   "status": "common",
+   "source": "英文媒體慣用寫法",
+   "note": "中國國家主席",
+   "origin": "PRC"
   }
  ],
  "parties": [
@@ -717,6 +1599,31 @@
    "en": "gutting (for example, gutting the legislature's powers)",
    "status": "uncertain",
    "note": "不確定，需要再查證：沒查到官方或主要英文媒體對「閹割立法權」的固定譯法。Taipei Times 2024-06-03 社論用 gutting 形容大砍預算（https://taipeitimes.com/News/editorials/archives/2024/06/03/2003818773），這裡依此意譯"
+  },
+  {
+   "zh": "環境基本法",
+   "en": "Basic Environment Act",
+   "status": "verified",
+   "source": "Taipei Times 2024-06-11、2025-04-09",
+   "note": "全國法規資料庫的英文名稱可能是 Environmental Basic Act，沒讀到該頁，不確定"
+  },
+  {
+   "zh": "氣候變遷因應法",
+   "en": "Climate Change Response Act",
+   "status": "verified",
+   "source": "IEA Policies database、climate-laws.org"
+  },
+  {
+   "zh": "執法空窗期",
+   "en": "enforcement gap (a period in which a rule cannot yet be enforced)",
+   "status": "common",
+   "source": "依字義意譯"
+  },
+  {
+   "zh": "倒行逆施",
+   "en": "acting against the public will",
+   "status": "uncertain",
+   "source": "依字義意譯，不確定，需要再查證"
   }
  ],
  "background": {

@@ -37,7 +37,8 @@ def run_checks(i, glossary=gl):
     return d, fixes, ee.validate(d, ee.number_table(e), ppl, e, glossary)
 
 print("=== 一、對照表 v5 ===")
-check("對照表版本是 v5", gl["version"].endswith("v5"), gl["version"])
+# v5.3 起對照表升到 v6；這裡只確認不低於 v5
+check("對照表版本是 v5 以上", int(gl["version"].split("v")[-1]) >= 5, gl["version"])
 by_zh = {p["zh"]: p for p in gl["people"]}
 check("小笠原欣幸 = Yoshiyuki Ogasawara，有出處", by_zh.get("小笠原欣幸", {}).get("en") == "Yoshiyuki Ogasawara" and by_zh["小笠原欣幸"].get("source"))
 check("陳以信 = Chen I-hsin，有出處", by_zh.get("陳以信", {}).get("en") == "Chen I-hsin" and by_zh["陳以信"].get("source"))
