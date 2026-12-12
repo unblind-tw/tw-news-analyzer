@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-12",
+   "mode": "preview",
+   "status": "draft",
+   "email_id": "em_4k7j94tg6h9a0rwnznq8nmhvy6",
+   "subject": "Dec 12: KMT Chair Cheng Li-wun Urges Party Unity for 2028 as Internal Debate Grows (+2 more)",
+   "editions": [
+    "20261212_0745",
+    "20261212_1145",
+    "20261212_1845"
+   ],
+   "at": "2026-12-12 18:46",
+   "chars": 6737
+  },
+  {
    "date": "2026-12-11",
    "mode": "preview",
    "status": "draft",
@@ -30,6 +44,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-12 18:46",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-11 18:47",
    "count": 0,
