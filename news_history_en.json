@@ -1,5 +1,189 @@
 [
  {
+  "id": "20261213_0745",
+  "date_str": "2026-12-13 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "高雄立委補選",
+  "headline": "Kaohsiung Legislator By-Election Triggers Early Party Maneuvering",
+  "what_all_sides_report": "Following the election of Lai Jui-lung (賴瑞隆) as Kaohsiung mayor, his former legislative seat must be filled through a by-election. Both the blue and green camps are actively preparing for the race and discussing potential candidates.",
+  "missed_if_blue_only": "The detailed internal rules of the green camp regarding the nomination mechanism for the by-election, the actual mobilization capacity of local councilors, and Lin Yu-kai's clarification that nobody had contacted him.",
+  "missed_if_green_only": "The Kuomintang's specific threat assessment following the expansion of its grassroots strength in the constituency, and the potential electoral variables and local integration difficulties the non-green camp would face if it pursued blue-white cooperation.",
+  "nobody_explained": "The Central Election Commission's official statutory deadlines and exact voting dates for the legislative by-election, and the fact that the KMT's recruitment of Tsai Wu-hong (蔡武宏) still awaited formal approval by the party central committee.",
+  "source_trail": "ETtoday first published an analysis of the green candidates and KMT strategy on 6 December 2026, followed by reports from China Times on 7 December regarding Ko Chih-en (柯志恩)'s vote growth.",
+  "reliability_verdict": "It is confirmed that Lai Jui-lung's election as mayor requires a by-election for his legislative seat. However, the final party nominees and any potential blue-white cooperation remain in the stage of political signaling and assessment.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "CTi News"
+    ],
+    "summary": "Emphasised Ko Chih-en's increased vote count in the constituency and reported that the KMT plans to recruit Tsai Wu-hong to run."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "TaiSounds",
+     "Mirror Daily",
+     "FTV News"
+    ],
+    "summary": "Focused on strong local contenders like Kao Min-lin (高閔琳) and Cheng Guang-feng (鄭光峰), while noting discussions of a potential blue-white cooperation involving Lin Yu-kai (林于凱)."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "ETtoday"
+    ],
+    "summary": "Reported on the emerging candidates from the green camp alongside the KMT's preparations, while noting Lin Yu-kai's statement that he had not been consulted."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "蔡武宏",
+    "en": "Tsai Wu-hong",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "高閔琳",
+    "en": "Kao Min-lin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "鄭光峰",
+    "en": "Cheng Guang-feng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林于凱",
+    "en": "Lin Yu-kai",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳其邁",
+    "en": "Chen Chi-mai",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 26,
+   "counts": {
+    "blue": 15,
+    "green": 6,
+    "white": 0,
+    "neutral": 3,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 4,
+   "total": 26,
+   "note": "Full article text was read for 4 of 26 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "高雄立委補選藍擬徵召蔡武宏！本人反應曝光：當仁不讓",
+    "url": "https://ctinews.com/news/items/89xpXbOLxe",
+    "time": "2026-12-12 17:38"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "獨／高雄立委補選藍營徵召蔡武宏出戰 綠營待點將",
+    "url": "https://udn.com/news/story/125082/9936263",
+    "time": "2026-12-12 14:22"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "高雄立委補選綠營高閔琳呼聲高 陳其邁尊重這2人看法：黨有黨的機制",
+    "url": "https://www.mirrordaily.news/story/102649",
+    "time": "2026-12-08 10:37"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "高雄立委補選傳藍白合！林于凱被點名跨區出戰 綠營接棒人選也曝光",
+    "url": "https://www.taisounds.com/news/content/71/313917",
+    "time": "2026-12-07 12:51"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "高雄立委補選藍白合？ 民眾黨林于凱：未獲徵詢",
+    "url": "https://news.cts.com.tw/cts/politics/202612/202612073109453.html",
+    "time": "2026-12-07 19:30"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "分析／高雄立委補選誰披戰甲？綠營三雄浮檯面 藍營醞釀推奇兵",
+    "url": "https://www.ettoday.net/news/20261206/3284160.htm",
+    "time": "2026-12-06 10:50"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Tsai Wu-hong 補上 (蔡武宏)",
+   "Kao Min-lin 補上 (高閔琳)",
+   "Cheng Guang-feng 補上 (鄭光峰)",
+   "Lin Yu-kai 補上 (林于凱)",
+   "Ko Chih-en 補上 (柯志恩)",
+   "Lai Jui-lung 補上 (賴瑞隆)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-13 07:45"
+ },
+ {
   "id": "20261212_1845",
   "date_str": "2026-12-12 18:45",
   "period": "晚報",
