@@ -1,0 +1,274 @@
+{
+ "id": "20261212_1145",
+ "date_str": "2026-12-12 11:45",
+ "period": "午報",
+ "topic": "黃國昌 議長選舉",
+ "article_count": 30,
+ "fulltext_count": 4,
+ "excerpt_count": 4,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 4
+  },
+  "google": 32,
+  "bing": [
+   7,
+   10
+  ],
+  "bing_new": 11,
+  "relevant": 38,
+  "dropped": 5,
+  "relevance": "ai",
+  "fetchable": 7,
+  "tried": 5,
+  "page": 4,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：黃國昌 議長選舉\n**【多方對照事實摘要】**：民眾黨主席黃國昌表示，九合一選後正副議長選舉藍白溝通僅限地方（如雙北），未見國民黨中央參與；且台中民眾黨議員候選人選前遭欺負，國民黨中央與市黨部迄今未給交代，致目前無談判基礎；國民黨北市議員陳炳甫則表態參選議長並將拜會民眾黨爭取支持（見經濟日報、三立新聞報導）。\n**【議題主導陣營】**：⬜ 泛白／第三勢力主導戰場｜藉掌握地方關鍵席次要求國民黨中央給交代並主導談判條件\n**【當事人表態對照】**：\n- ⬜ 黃國昌：正副議長藍白溝通僅限地方且未見國民黨中央參與，台中選局恩怨未獲交代前無談判基礎（見經濟日報報導）。\n- 🟦 陳炳甫：表態參選台北市議長並將拜訪民眾黨主席黃國昌與創黨主席柯文哲爭取跨黨派支持（見聯合新聞網報導）。\n- 🟦 許宇甄：認為藍白合是勝選基礎，對於各形式合作皆可討論（見自由時報報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|🟦 泛藍傾向|聯合新聞網、UDN、風傳媒、經濟日報、中國評論新聞、TVBS新聞、中時新聞網|強調黃國昌提出藍白合條件並指出國民黨中央窗口歇業，但點出地方如雙北已有接觸（見經濟日報、聯合新聞網報導）。|藍白中央溝通雖停滯，但地方議長選舉仍有合作空間，國民黨中央應積極修補裂痕。|\n|🟩 泛綠傾向|自由時報、鏡週刊Mirror Media、太報 TaiSounds、民視新聞網、三立新聞|聚焦黃國昌與國民黨因台中選舉恩怨與窗口歇業導致藍白合破局或面臨變數（見自由時報、三立新聞報導）。|藍白陣營因利益分配與地方恩怨難解，合作充滿裂痕且互信不足。|\n|🏛️ 公媒／通訊社與商業綜合|LIFE 生活網、世界新聞網、震傳媒、尋夢園聊天室、記者爆料網、ETtoday新聞雲、中央社 CNA|平實引述黃國昌發言，指出正副議長選舉未見國民黨中央參與，且台中恩怨未解無談判基礎（見中央社 CNA、ETtoday新聞雲報導）。|客觀還原民眾黨對議長選舉之立場及國民黨地方與中央互動之落差。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌指控國民黨中央窗口「歇業中」，泛藍媒體如《中國評論新聞》與《中時新聞網》偏向將其解讀為黨務人事異動與交接期的暫時狀態；泛綠媒體如《民視新聞網》與《自由時報》則強調藍白立委補選與議長合作已經破局、裂痕浮現（見中國評論新聞、民視新聞網報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題設定權由民眾黨主席黃國昌掌握，透過公開設定「台中選舉恩怨交代」與「藍白中央無溝通」等前提，將議長選舉合作的主動權與壓力轉嫁給國民黨中央。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（藍白陣營報導多聚焦於黃國昌對國民黨中央未參與溝通的批評，卻淡化了民眾黨自身在地方議員席次仍屬少數的現實限制，見經濟日報報導。同時也較少深入探討地方派系在議長選舉中各自為政、非黨中央能全盤掌控的結構性問題，見風傳媒報導。）\n- **只看泛綠媒體的受眾盲點**：（綠營媒體多著墨於藍白合破局與互批歇業的政治摩擦，卻忽略了藍營基層如北市議員陳炳甫仍積極表態拜會黃國昌尋求跨黨派合作的實質進展，見三立新聞報導。同時也未充分評估民進黨自身在各地方議會面對正副議長改選的實際布局與困境，見中央社 CNA報導。）\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月10日下午由《自由時報》與《世界新聞網》率先報導新北市議員陳世軒與黃國昌對選舉布局之說法；隨後《風傳媒》於11日清晨刊出專欄分析；11日白天至晚間，隨著民眾黨在新竹舉辦民代共識營，黃國昌受訪明確指出國民黨中央窗口歇業與台中恩怨，各家泛藍、泛綠與公媒隨即全面跟進擴散相關談話與陳炳甫之參選表態（見自由時報、風傳媒、經濟日報、中央社 CNA報導）。\n- **🔗 真正消息源頭判定**：這波新聞的最原始起點為台灣民眾黨於2026年12月11日在新竹舉辦的「2026台灣民眾黨民代培訓共識營」會後聯訪，由黨主席黃國昌公開發言及媒體提問所帶動（見經濟日報、聯合新聞網報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水攻防中，皆未深入探討各縣市議會正副議長選舉的實際投票規定（如記名投票制度對跑票的影響）、無黨籍及地方派系議員在其中扮演的關鍵關鍵籌碼，以及民眾黨各地方黨部是否擁有自主決策權以致中央與地方口徑未必一致的現實落差（見風傳媒、經濟日報報導）。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（25/25分）**：核心說法皆來自民眾黨主席黃國昌、創黨主席柯文哲及表態參選的市議員陳炳甫等當事人具名發言。\n  - **跨陣營共識（22/25分）**：黃國昌針對國民黨中央未參與溝通及台中恩怨之發言，獲藍綠各媒體一致報導，基本事實獲得證實。\n  - **具體數據與文本（21/25分）**：報導明確指出民眾黨全台拿下34席議員、佔全台919席之3.7%等具體數據，但部分細節如台中受委屈之具體指控則缺乏公開的對話紀錄文本。\n  - **單一來源風險控管（20/25分）**：資訊多源自公開聯訪與黨政記者會，未過度依賴單一匿名放話，但對國民黨中央窗口回應的說法仍多為單方表述。\n  - **查證結論**：黃國昌關於「藍白中央無溝通」與「需先解決台中恩怨」為已確認之公開發言事實；至於藍白合是否全面破局或僅為議價過程，則屬於各陣營之政治解讀與推論。",
+ "sources": [
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "新北藍白合不合？國民黨今喬議長選舉 陳世軒：民眾黨團不設限 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQnZlaTNUd2YwSFctMFFpWE9rdzNBb0JXdmJRVlJvSjh6bXZvMHV2RVVuZXlsR2pTS1VOcUdrZ01IeEtEM1RqNnEzYzhJTHZwODdfcUhycUxMUmN3bGh5Y3BVVE1vMWZ0MHMyUkgwd9IBb0FVX3lxTFBTQnZlaTNUd2YwSFctMFFpWE9rdzNBb0JXdmJRVlJvSjh6bXZvMHV2RVVuZXlsR2pTS1VOcUdrZ01IeEtEM1RqNnEzYzhJTHZwODdfcUhycUxMUmN3bGh5Y3BVVE1vMWZ0MHMyUkgwdw?oc=5",
+   "time_str": "2026-12-10 13:55",
+   "timestamp": 1796882112.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "「須獨立思考」 黃國昌：下周說明選舉布局 - 世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90SVcxMmh0OHdFX1A5V1FwdHR1T3FEcVNRUUcxNmdMR3d6bXo2MlJyR0VHT2xRRlJVOGlfZVQzY2FMVXBaLVV0MG5SaWwzaTVIdTdJa2JlNjBqaTEzSjYyQm9yZE0zY1XSAWdBVV95cUxPdElXMTJodDh3RV9QOVdRcHR0dU9xRHFTUVFHMTZnTEd3em16NjJSckdFR09sUUZSVThpX2VUM2NhTFVwWi1VdDBuUmlsM2k1SHU3SWtiZTYwamkxM0o2MkJvcmRNM2NV?oc=5",
+   "time_str": "2026-12-10 14:19",
+   "timestamp": 1796883540.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "專訪／黃國昌拋2028藍白總統人選比民調！逼藍表態？吳崑玉：在算2026的帳 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFQ2VZMzRLa2ZBTVdGZm9rMDh5UC1ZRlk0bXI4ajJLZU1UblF5OFNnY012WVo2ZGdBc2RCWUJKSHN0Zlk3aUtrLWVVZDkyT01Qb1lQTi01UTFrV1k?oc=5",
+   "time_str": "2026-12-10 14:57",
+   "timestamp": 1796885827.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "夏珍專欄：黃國昌的「算盤」，鄭麗文必須看懂三件事 | 夏珍 | 評論 - 風傳媒",
+   "link": "https://www.storm.mg/article/11189847",
+   "time_str": "2026-12-11 06:10",
+   "timestamp": 1796940600.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌17日將談2028規劃被解讀不等藍營 許宇甄：相信藍白合是勝選基礎 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Cd2RPVmRyN2p6MGgtM1JYV2xIQUxSQTVBNm1lcHpYREtqdUFPSUs3Yl95NW5NazBTMkV5WDhKSWJJYmFpamtYZHROM3BpaUJpV3FEQV9KS2w5UHFoenFYY1cyWU9ENldkcjN6VGgxd9IBb0FVX3lxTE9Cd2RPVmRyN2p6MGgtM1JYV2xIQUxSQTVBNm1lcHpYREtqdUFPSUs3Yl95NW5NazBTMkV5WDhKSWJJYmFpamtYZHROM3BpaUJpV3FEQV9KS2w5UHFoenFYY1cyWU9ENldkcjN6VGgxdw?oc=5",
+   "time_str": "2026-12-11 11:02",
+   "timestamp": 1796958171.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "藍營恐丟台中市議長！民眾黨稱「被欺負」要鄭麗文給交代 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Wk1CUGVfRzZOS0d0NTF5Z2FvWkllTGR2OW51WENNVExmQlpNLXJlVGxLRGpYZUthLVNadHM2TXdkcnZwb1pVdm1DWTV0cE9hODZVUS1PMzc0MGpVdEM1SkZsbVJnSlpHNFJ3WNIBbEFVX3lxTE04Wk1CUGVfRzZOS0d0NTF5Z2FvWkllTGR2OW51WENNVExmQlpNLXJlVGxLRGpYZUthLVNadHM2TXdkcnZwb1pVdm1DWTV0cE9hODZVUS1PMzc0MGpVdEM1SkZsbVJnSlpHNFJ3WA?oc=5",
+   "time_str": "2026-12-11 17:59",
+   "timestamp": 1796983176.0
+  },
+  {
+   "source": "尋夢園聊天室",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍營恐丟台中市議長！民眾黨稱「被欺負」要鄭麗文給交代- 尋夢新聞 - 尋夢園聊天室",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZVpXYUFrUVpiOFJPTjhid21Dd2djazNQdEx0ZllHeVdjN2RFYUZlTlBXQ2FUUWF0TWt0R3lHQVpJdTRYaG1mYk5YZXJ1YTZabXY4NFlKVE1vQQ?oc=5",
+   "time_str": "2026-12-11 17:59",
+   "timestamp": 1796983176.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民眾黨新竹辦民代共識營 黃國昌：當選高興一晚就好、延續認真文化 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7324/9935714",
+   "time_str": "2026-12-11 19:21",
+   "timestamp": 1796988060.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "戴錫欽宣布：不爭取北市議長連任 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FNThQZTZFSUhUMklQZjI4dlNkcHppeVhIR3BvUkhXYXE3VjM1M2F1V0dXdS10Nkw5aEtzenFfa3pibmdabWo3YWJYZkh4YzVFd0sxUV9QWlpYRTBY?oc=5",
+   "time_str": "2026-12-11 19:21",
+   "timestamp": 1796988060.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "2028先等2026結案！柯文哲定調善後 黃國昌：藍白中央目前無溝通 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9935767",
+   "time_str": "2026-12-11 20:01",
+   "timestamp": 1796990460.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台中立委補選「藍白怎麼合」 江和樹批國民黨：完全不鳥我們 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPaFduV2JMSk80X1lrbEYyZlpkY0pjZ1M3eTA1UnlrRklOUjUxNFRzSlBBYWNOUGx5cnhram5VaFpYWFdNMkEtRWFFcU9sWS0zWHRNTXMxMFNFWWdUcUNWN3phSGJCYlNLWXhNaXNUclZGaDR4bW9RWFB4MDExZnNRT2RXY1hCeENmczN0bmUyNDBtdzBsYTluczVub2FsOGRFZWJQOGVoUzBNa3VtbFh3bDl0REJKUkFqUk13RzNrdUxMWXMtSDhwV19HU19kdU1rVG1YaEhldU5YUWpUZ250WWtrT1F5SlA5bFJVSjRKSUxrMnQzQWJVUTYxaUZtd29qNXFYM09jdTZUVFdGdmE4alp1LVNvNGM2ck5UOVlNZG5Mbkwwa1d6RmRtemRUN25nSWZCSi1GSVhVcmI4MXFyWU53U0RBOXVKUWNlOHRsOUtfM2E0NHZaUWFvRDZXZlp1TmpZSXdrUDZFeGM?oc=5",
+   "time_str": "2026-12-11 20:54",
+   "timestamp": 1796993640.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "戴錫欽不爭取議長連任！曝有同志願挺身擔重任 小黨結盟將成關鍵 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXd1NOOE0wMnMtdjNDTUFESHlhMDRJd3kwNVJ3aThZd0ZYWjRJNFNic2VLdkZUX0pnb2V1WlFha0tuN1hqbWxSVmw1WGwtTU41RFB2UklwNi03a3diZkJCb3ZzanBfUQ?oc=5",
+   "time_str": "2026-12-11 21:16",
+   "timestamp": 1796994960.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "陳炳甫表態參選北市議長爭取友黨合作 要見柯文哲和黃國昌、新黨主席 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7323/9935972",
+   "time_str": "2026-12-11 21:28",
+   "timestamp": 1796995680.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "談議長選舉藍白合 黃國昌：未見國民黨中央參與 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9935978",
+   "time_str": "2026-12-11 21:31",
+   "timestamp": 1796995860.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "藍白合裂痕？黃國昌批國民黨窗口歇業中 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1954575",
+   "time_str": "2026-12-11 23:59",
+   "timestamp": 1797004740.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "關注：雙北議長選舉推藍白配 大選試金石 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QbXQ2NHBTbUtPdUx4Rk1nOFItMWtncGYwcFJvNm02Q25CWElaemdKVkNscGh3VmtBUDBWM055ZDktSUE3eEVNZFlVZ3Q2Rmw4WVYzV2xaSS1mYVJrbFc2SG1zQWNOZ0U?oc=5",
+   "time_str": "2026-12-12 00:21",
+   "timestamp": 1797006117.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民眾黨新竹辦民代共識營黃國昌：當選高興一晚就好、延續認真文化| 桃竹苗| 地方 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vcFBfY2JGbnVIQVFLRDdZUE9YbHc2ekMwcC0yRlJkLTRzbVRaeVM4a2xIUXdDS3lZT0pmdG9tUDJYWlFmSlU1TFdSenBnOHZJ?oc=5",
+   "time_str": "2026-12-12 09:21",
+   "timestamp": 1797038501.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "議長選舉藍白合有變數黃國昌要求交代台中選舉恩怨：否則沒有談判基礎| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vTGl0aEVDV1VNZkdOOExpYVJXS2hYVGNvY1dKaGtCQzFkNVBBdTZRakpKMTJUVjlxelBDbjRSVW9GZFRKMWV6YnlLZ255N3FNT3VuVW84WGpQQU9y?oc=5",
+   "time_str": "2026-12-12 09:31",
+   "timestamp": 1797039087.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／立委補選藍白合破局？黃國昌透露「選後沒溝通」 更曝藍營處1狀態 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xbGNXcmYtaFZNRjRVMUZmOW45SnIxU1RITk9EZThWZ1VPeVZGR0NnT2lETGVLNDk1a21RZTFvM1JQNmRDSFNqZjlnTkYtSGJYa1d0T1k1ZF9NQWppa1pvMQ?oc=5",
+   "time_str": "2026-12-12 09:59",
+   "timestamp": 1797040793.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "2028先等2026結案！柯文哲定調善後 黃國昌：藍白中央目前無溝通 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90Z215Q3FSeXM2YmQzeFNhMnpLRnF6YzNJaEhxdThQMXE3NEZuNUN4QnZVOVltWS0xVWRwNGlmMGVCVFA2eHRYOTVlelZvY01T0gFWQVVfeXFMTWpTUVJjcjdHdVNDUFlHSWNuMG1abk5aLWdaeUtyQWt5X3hTaGlhanU3ejU2eVRybVdZREtnWmFSVmU0WUU5dVRsdzdHanlxeFhvTHdDdmc?oc=5",
+   "time_str": "2026-12-12 10:01",
+   "timestamp": 1797040880.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "不見鄭麗文黨中央扮演角色！黃國昌談議長藍白合 點台中先交代清楚 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4064197",
+   "time_str": "2026-12-12 10:10",
+   "timestamp": 1797041400.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "兩黨斷線？民眾黨酸國民黨窗口請辭待命 處於歇業狀態 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hbFUzM0ZxUnhFLWFGUFp6ZThXSmNSUDd2RFR1VjZPWlVVT3A2M2xyTk5VQ0h3S1oxM0NaTHNyQmZrRmV1OGEtOUZlc1hnZjRWdmc5eDBJTXpmUDFaTVdwVFFlLXFBeE5UQ2xTZHdR?oc=5",
+   "time_str": "2026-12-12 10:23",
+   "timestamp": 1797042188.0
+  },
+  {
+   "source": "記者爆料網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台中市議會正副議長選舉「藍白合」傳變數？江和樹：國民黨至今未表態、民眾黨3席將同進退 - 記者爆料網",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sVXNNbHBscng3Mm9rX0JhWmRBcHhIX1VGbHp5OUIwZlNIT3daY0FKbmFZVzlJeHdDdnYzMlcwUjJ0OGZGdHhBZHIzNGlDdw?oc=5",
+   "time_str": "2026-12-12 10:45",
+   "timestamp": 1797043500.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台中市議會正副議長選舉「藍白合」傳變數？江和樹：國民黨至今未表態、民眾黨3席將同進退 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQN2luSUlJNnZkekJhOHYwRk5MQ2VYZ0JZU2YxcTc2bnNnS2xnWHZ1a2RUNnZnc1M3a2hLbkRJVW5vSERjYURxSTdBQ29FM2lWMmRRWldhMFVDRGhobkozSnYyczl4MUJxRUJ3cGo2YVBJWDB3YndLQm5XWHNZazI0ajRBV01mRENmS3cxSHBCRDdaUE9RUzdNcUJyY2JyWkJ2OWhsU2NGMExFQnFNM0ladTlvY1VNaGNfLWxGU0htc2tBRHMxdUEtMmJnTURRRUxKdEJwMHozYWRvTlQzUXcyaWczN3NtMTI4NzM1WWlTX0JqSWIwM3BwNjlkS2dYOFk5N3c0WnQ4dnBOU2xpd1k4bTVka2s0VWxmUkZpRjhMWEE0WDRRYjNOWXkwRy1pakY1YlNYZGNuRmtuZjRESU04Qm1lZU5zc0c3UnMteFBZeFlCUDRqbVJPTW9UaVY4WUNrVEFuRVRMUVZHd3dkeW1uUTduSVlxbFl6LW5MdG5pbDBaRDUt?oc=5",
+   "time_str": "2026-12-12 10:45",
+   "timestamp": 1797043500.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "參選「趨近於零」被疑 黃國昌轟賴清德：你叫林俊憲管這麼寬的嗎？ - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LTVB5VDY2RTgydzA1d3VkXzNXa2dYLTF5bURMQUFfSEZYTHdUVXh1MGlULU44M2hCNnNzNWNHb3hnRXUtRVBKVDlGLTdrMFFkWk43eWRGMXktQ0s2R3ZYd0NLWXNROHR4QWfSAW9BVV95cUxNYTJYaU0ycjFZS3FfTnpoWC1IZ1ZLV2stMVdMNV83ZGxPZHV6YXQ4YV9BbWpuQ2pLSXlPdGV5Wjh2S2lRRl9NRGtDdDRFY3JqLVNpX01BM3o4Z0g5bERVblFvckZjQjJBNGF5eXBDelU?oc=5",
+   "time_str": "2026-12-12 10:47",
+   "timestamp": 1797043671.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "立委補選、議長選舉未與國民黨溝通 黃國昌：藍白窗口歇業 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94Z2hIcFhLNU5KbmVzckVPaHVtS1ZmeEVwVzJmME8zMC1vR1RXV005MG96b2cxNXpPcFdLbUVrLUpWUU5qNThGSkNPbnlkcDBSSFFqZHAyTFkwQ1RvM0FJdXFSRk94MURpS2fSAW9BVV95cUxOTnBiUjJtWE5zd01TcFVUSzduVHhxMXhOQWFOY3p3dE5pRUk4X1oybHM5d0E4UGhKR2RYR0xySFB3amFHb1NLTFRIUVYtM2R3VnJzRXZsM3FlMjR6a3lEeGNjZlN0cmRKV2lxUVFtTzg?oc=5",
+   "time_str": "2026-12-12 10:55",
+   "timestamp": 1797044113.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "爭取參選北市議長　陳炳甫擬拜會柯文哲、黃國昌等尋求跨黨支持 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oVWJQb1YwMnJKVm9McnNab0t2Q3U5UU1VZkV5QmhpdnJGUmFNTHpyMDRBaDNLZEpidFRXNm5SNkFjdFRRc3lkTVF2QlBIT1lWbC1wdExxVXhiR0NhT3fSAUtBVV95cUxNZjRkYnFIdTh4cGw3cXF2QWVBbl9IeXNpbWRiRFNTb1RfN3Z3TTFCRm9JQkxrQWRVWjh5MGtRRTN4b1VfeTEyNUtFaHc?oc=5",
+   "time_str": "2026-12-12 10:57",
+   "timestamp": 1797044220.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "談議長選舉藍白合黃國昌：未見國民黨中央參與| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEaDJEeTBYdWlWY0c1RkJobFhnM2FXM0NCQjRtTVVoZE01X3NLWEJnaGlnS3RpZ3U0MFNvZ1dHVG93RGM2bmxITVlRd2pPVDNVazVRNnQxTDVMbzN4Zmpv?oc=5",
+   "time_str": "2026-12-12 11:16",
+   "timestamp": 1797045360.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "陳炳甫表態參選北市議長爭取友黨合作 要見柯文哲和黃國昌、新黨主席 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wQ0FCdVZhcE96eHNreGNWQ3BLVWRaSEpjZ2t6ODhaQWd6bmRITlFyX3ljYW1nNWlVRm84bm5JbXIxSFU3VU11U3I0aXFEWjhD0gFWQVVfeXFMUFVOU0dDZ0R1WXZhVVRSMlJ3SWFRM0NuMzJyY2tkSUMxVG1aaVZBUEpXYzVYTmE3ZXNPQjNqeW9hVXRsSUJxV3BJamZUSldKWFBDZGdYRGc?oc=5",
+   "time_str": "2026-12-12 11:28",
+   "timestamp": 1797046125.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "戴錫欽不連任！藍議員陳炳甫15日登記選議長：一定要爭取民眾黨支持| 政治 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yZHlNTnItVkNSVndmajFKX3JBam00bGtjOHVwLVlTWEZvRmlTSzdsOVhGVlNUMUxET2hWeXViZHJIb0E4bnNqTQ?oc=5",
+   "time_str": "2026-12-12 11:42",
+   "timestamp": 1797046920.0
+  }
+ ]
+}

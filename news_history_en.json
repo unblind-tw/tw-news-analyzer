@@ -1,5 +1,192 @@
 [
  {
+  "id": "20261212_1145",
+  "date_str": "2026-12-12 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "黃國昌 議長選舉",
+  "headline": "Taiwan People's Party Chair Huang Kuo-chang Demands Answers from KMT over Speaker Races",
+  "what_all_sides_report": "Taiwan People's Party Chair Huang Kuo-chang stated that communications regarding local legislative speaker and deputy speaker elections have been limited to local levels without involvement from the KMT central party. Huang added that there is no basis for negotiations until grievances from the Taichung elections are addressed. Meanwhile, KMT city councilor Chen Ping-fu (陳炳甫) expressed his intention to run for Taipei City council speaker and seek cross-party support by meeting with TPP figures.",
+  "missed_if_blue_only": "The reality that the TPP holds a minority of local council seats, as well as the structural issue where local factions in speaker elections act independently and cannot be fully controlled by party central leadership.",
+  "missed_if_green_only": "Concrete progress such as KMT grassroots figures like Taipei City councilor Chen Ping-fu actively seeking meetings with Huang Kuo-chang for cross-party cooperation, alongside the DPP's own internal positioning and challenges in local council speaker elections.",
+  "nobody_explained": "The actual voting rules in various city and county council speaker elections—such as the impact of open ballot systems on vote-switching—the key leverage held by independent and local faction councilors, and the gap between local TPP branches and central leadership.",
+  "source_trail": "The story originated on 10 December 2026 with reports by the Liberty Times and World Journal regarding New Taipei City councilor Chen Shih-hsiung (陳世軒) and Huang Kuo-chang, followed by an expanded press interaction by Huang Kuo-chang at a TPP legislator seminar in Hsinchu on 11 December.",
+  "reliability_verdict": "Huang Kuo-chang's public statements regarding the lack of central KMT communication and unresolved Taichung grievances are confirmed public facts. Whether KMT-TPP cooperation has completely broken down remains a matter of political interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Economic Daily News",
+     "UDN",
+     "Storm Media",
+     "China Review News Agency",
+     "TVBS",
+     "China Times"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's conditions for KMT-TPP cooperation while noting that local contacts exist in areas like Taipei and New Taipei, suggesting room for cooperation in local speaker elections despite central stagnation."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "TaiSounds",
+     "FTV News",
+     "SETN"
+    ],
+    "summary": "Focused on political friction, reported that KMT-TPP cooperation has faced setbacks or friction over Taichung election grievances, and highlighted mutual criticism regarding central party communication channels."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "ETtoday",
+     "Z.Media"
+    ],
+    "summary": "Reported on Huang Kuo-chang's remarks regarding the absence of KMT central party participation in speaker election talks and the lack of a negotiating basis over Taichung grievances, alongside KMT councilor Chen Ping-fu's plans to seek cross-party support."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "陳炳甫",
+    "en": "Chen Ping-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳世軒",
+    "en": "Chen Shih-hsiung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "江和樹",
+    "en": "Chiang Ho-shu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "戴錫欽",
+    "en": "Tai Hsi-chin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳崑玉",
+    "en": "Wu Kun-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 11,
+    "white": 0,
+    "neutral": 3,
+    "unclassified": 5
+   }
+  },
+  "basis": {
+   "fulltext": 4,
+   "total": 30,
+   "note": "Full article text was read for 4 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "不見鄭麗文黨中央扮演角色！黃國昌談議長藍白合 點台中先交代清楚",
+    "url": "https://news.tvbs.com.tw/politics/4064197",
+    "time": "2026-12-12 10:10"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "談議長選舉藍白合 黃國昌：未見國民黨中央參與",
+    "url": "https://money.udn.com/money/story/7307/9935978",
+    "time": "2026-12-11 21:31"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "藍白合裂痕？黃國昌批國民黨窗口歇業中",
+    "url": "https://www.mirrormedia.mg/external/setn_1954575",
+    "time": "2026-12-11 23:59"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "戴錫欽不連任！藍議員陳炳甫15日登記選議長：一定要爭取民眾黨支持| 政治",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yZHlNTnItVkNSVndmajFKX3JBam00bGtjOHVwLVlTWEZvRmlTSzdsOVhGVlNUMUxET2hWeXViZHJIb0E4bnNqTQ?oc=5",
+    "time": "2026-12-12 11:42"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "談議長選舉藍白合黃國昌：未見國民黨中央參與| 政治",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEaDJEeTBYdWlWY0c1RkJobFhnM2FXM0NCQjRtTVVoZE01X3NLWEJnaGlnS3RpZ3U0MFNvZ1dHVG93RGM2bmxITVlRd2pPVDNVazVRNnQxTDVMbzN4Zmpv?oc=5",
+    "time": "2026-12-12 11:16"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "爭取參選北市議長 陳炳甫擬拜會柯文哲、黃國昌等尋求跨黨支持",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oVWJQb1YwMnJKVm9McnNab0t2Q3U5UU1VZkV5QmhpdnJGUmFNTHpyMDRBaDNLZEpidFRXNm5SNkFjdFRRc3lkTVF2QlBIT1lWbC1wdExxVXhiR0NhT3fSAUtBVV95cUxNZjRkYnFIdTh4cGw3cXF2QWVBbl9IeXNpbWRiRFNTb1RfN3Z3TTFCRm9JQkxrQWRVWjh5MGtRRTN4b1VfeTEyNUtFaHc?oc=5",
+    "time": "2026-12-12 10:57"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chen Ping-fu 補上 (陳炳甫)",
+   "Chen Shih-hsiung 補上 (陳世軒)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-12 11:45"
+ },
+ {
   "id": "20261212_0745",
   "date_str": "2026-12-12 07:45",
   "period": "早報",
