@@ -176,6 +176,20 @@ r = ee.build_review_prompt(zh["20261211_1145"], as_ai_output(en["20261211_1145"]
 check("第 10 項：中文沒講的因果、先後", "10. A cause, purpose or time order" in r and "prompting" in r)
 check("第 8 項：逐一核對所有人名（含美國、歐洲）", "Check every name in the English one by one" in r and "American and European" in r)
 
+print("\n=== 七、v5.3.1 特殊字母（12/11 午報試產：Yeh Yuan-c\u210eih） ===")
+d = copy.deepcopy(as_ai_output(en["20261211_1145"]))
+d["missed_if_blue_only"] = "KMT legislators Hsu Chiao-hsin and Yeh Yuan-c\u210eih also collected donations."
+d["names_not_in_glossary"] = list(d.get("names_not_in_glossary") or []) + [{"zh": "測試", "en": "\uff21bc Def", "type": "person", "origin": "Taiwan"}]
+fx = ee.normalize_letters(d)
+check("ℎ → h：Yeh Yuan-chih", "Yeh Yuan-chih" in d["missed_if_blue_only"] and fx, str(fx))
+check("全形 Ａ → A（names_not_in_glossary 也換）", d["names_not_in_glossary"][-1]["en"] == "Abc Def")
+check("重音字母（é、ü）與中文不動", ee.normalize_letters({"what_all_sides_report": "Café Müller 中文"}) == [])
+check("odd_letters：俄文、希臘字母要抓", ee.odd_letters("Y\u0435h Yuan-chih \u03b1") == ["\u03b1", "\u0435"])
+check("odd_letters：一般英文、重音字母、中文不抓", ee.odd_letters("Café Müller 沈伯洋 NT$2 million — “quoted”") == [])
+d = copy.deepcopy(as_ai_output(en["20261211_1145"]))
+d["what_all_sides_report"] += " Y\u0435h Yuan-chih said so."
+check("validate：換不掉的特殊字母 → 退回", any("特殊字母" in p for p in ee.validate(d, None, people, zh["20261211_1145"], gl)))
+
 print(f"\n=== {sum(results)}/{len(results)} 通過 ===")
 shutil.rmtree(tmp, ignore_errors=True)
 sys.exit(0 if all(results) else 1)

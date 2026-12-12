@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 v5.3（20261212）
+政治解盲英文版（Unblind Taiwan）產出步驟 v5.3.1（20261212）
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -35,6 +35,8 @@ v5.2（20261209，依 12/8–12/9 再試跑抽查）：
     逐一核對黨務機關與外國人名
   - 對照表 v5：小笠原欣幸、陳以信、各黨中常會與中執會
 
+v5.3.1（20261212）：英文裡混進長得像英文字母的特殊符號（12/11 午報試產：Yeh Yuan-cℎih，ℎ 是物理符號），
+  程式先換回一般英文字母；換不掉的（例如俄文、希臘字母）退回重寫。
 v5.3（20261212，依 12/10–12/11 試跑抽查）：
   - 因果連結：英文用 prompting、led to、in response to 等因果字眼連起兩件事，中文卻沒有在同一句講出這個因果，就退回
     （12/11 午報把「沈伯洋收逾 200 萬抖內」寫成「促使內政部開 13 次跨部會會議」，中文只說內政部已開 13 次會議）
@@ -58,6 +60,7 @@ import sys
 import json
 import time
 import difflib
+import unicodedata
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -640,6 +643,37 @@ def autofix(data, present_people, people, listed=None):
     return fixes
 
 
+def _plain_letter(c):
+    """長得像英文字母的特殊符號（ℎ、全形Ａ、數學粗體字母）→ 一般英文字母；其他字元不動。"""
+    if ord(c) < 128 or not unicodedata.category(c).startswith("L"):
+        return c
+    n = unicodedata.normalize("NFKC", c)
+    return n if n.isascii() and n.isalpha() else c
+
+
+def normalize_letters(data):
+    """v5.3.1：把英文欄位裡長得像英文字母的特殊符號換回一般字母（12/11 午報試產：Yeh Yuan-cℎih）。"""
+    if not isinstance(data, dict):
+        return []
+    changed = set()
+
+    def fix(t):
+        out = "".join(_plain_letter(c) for c in t)
+        changed.update(a for a, b in zip(t, out) if a != b)
+        return out
+    _walk_strings(data, fix)
+    for n in data.get("names_not_in_glossary") or []:
+        if isinstance(n, dict) and isinstance(n.get("en"), str):
+            n["en"] = fix(n["en"])
+    return ["特殊字母換回一般英文字母：" + "、".join(sorted(changed))] if changed else []
+
+
+def odd_letters(text):
+    """英文欄位裡不該出現的字母：不是英文、不是歐洲語言常見的重音字母、也不是中文（中文另外檢查）。"""
+    return sorted({c for c in text if ord(c) > 0x24F and unicodedata.category(c).startswith("L")
+                   and not CJK_RE.match(c)})
+
+
 def parse_json_loose(text):
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip())
     try:
@@ -951,6 +985,10 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
     found = sorted(set(CJK_RE.findall(strip_allowed_zh("".join(english_parts[1:]), data) + english_parts[0])))
     if found:
         problems.append("英文欄位出現中文字：" + "".join(found[:20]))
+    odd = odd_letters(strip_allowed_zh(" ".join(english_parts), data))
+    if odd:
+        problems.append("英文欄位出現特殊字母（不是一般英文字母，可能是拼錯的人名）：" + "".join(odd[:20])
+                        + "（請全部用一般英文字母 a–z 重寫）")
 
     all_text = " ".join(english_parts)
     if numbers is not None:
@@ -1245,7 +1283,7 @@ def generate(entry, glossary, outlets):
         log["tokens_out"] += int(usage.get("candidatesTokenCount") or 0) + int(usage.get("thoughtsTokenCount") or 0)
         try:
             data = parse_json_loose(raw)
-            fixes = autofix_listed(data, glossary) + autofix(data, present, people)
+            fixes = normalize_letters(data) + autofix_listed(data, glossary) + autofix(data, present, people)
             if fixes:
                 log["autofix"] += fixes
                 print("🔧 自動修正：" + "；".join(fixes))
