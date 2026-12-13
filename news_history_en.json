@@ -1,5 +1,201 @@
 [
  {
+  "id": "20261213_1145",
+  "date_str": "2026-12-13 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "台中議長",
+  "headline": "Taichung City Council Speakership Race Strains Blue-White Cooperation",
+  "what_all_sides_report": "The race for the Taichung City Council speakership has intensified as both the Kuomintang (KMT) and the Democratic Progressive Party (DPP) seek support from the Taiwan People's Party (TPP) and independent councilors. While the DPP holds 29 seats, it lacks a majority, and both major parties need additional votes to reach the majority threshold. TPP chairman Huang Kuo-chang (黃國昌) stated that negotiations require resolving local grievances, while TPP city councilor Chiang Ho-shuh (江和樹) complained of a lack of contact from the KMT regarding legislative by-elections and council leadership.",
+  "missed_if_blue_only": "The substantive operational process by which the DPP intends to court independent and TPP councilors on the basis of its 29 seats, alongside deeper analysis of internal KMT challenges such as Li Chung (李中) publicly questioning the TPP's stance.",
+  "missed_if_green_only": "The difficult consolidation reality facing the DPP, which also lacks a majority and must secure at least 4 additional votes to pass, as well as the specific policy demands and autonomy of key independent councilors such as Wu Pei-yun (吳佩芸) and Chen Ting-hsiu (陳廷秀).",
+  "nobody_explained": "The precise run-off voting risks and the legal boundaries of open ballot display or backroom negotiations if the third force chooses equal-distance neutrality or separate voting.",
+  "source_trail": "The story began on 11 December at 12:26 when Fen Po and UDN first reported independent councilor positioning and Chiang Ho-shuh's complaints, followed by formal remarks from TPP chairman Huang Kuo-chang on 12 December.",
+  "reliability_verdict": "The seat distributions and the public remarks of Huang Kuo-chang, Chiang Ho-shuh, Wu Pei-yun, and Chen Ting-hsiu are confirmed facts. Whether the KMT and TPP can successfully integrate and how independent councilors will move remain ongoing political negotiations and unverified projections.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "Storm Media",
+     "TVBS",
+     "UDN"
+    ],
+    "summary": "Emphasised the KMT's efforts to retain the incumbent speaker and deputy speaker positions while highlighting the role of the TPP and independent councilors in deciding the outcome, with Storm Media citing independent councilor Wu Pei-yun's intention to reference TPP voting directions."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Daily",
+     "Mirror Media",
+     "Newtalk",
+     "TaiSounds"
+    ],
+    "summary": "Focused on the breakdown of cooperation between the KMT and the TPP, reporting Huang Kuo-chang's demands for accountability over past local grievances and KMT councilor Li Chung's questioning of the TPP's political alignment."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Knews",
+     "NOWnews",
+     "Nextapple News",
+     "Up Media"
+    ],
+    "summary": "Highlighted the close legislative seat distributions, noting that the DPP holds 29 seats without a majority and must negotiate with independent and TPP councilors to secure enough votes."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "江和樹",
+    "en": "Chiang Ho-shuh",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李中",
+    "en": "Li Chung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳佩芸",
+    "en": "Wu Pei-yun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳廷秀",
+    "en": "Chen Ting-hsiu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張清照",
+    "en": "Chang Ching-chao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "顏莉敏",
+    "en": "Yen Li-min",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 28,
+   "counts": {
+    "blue": 10,
+    "green": 9,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 4,
+   "total": 28,
+   "note": "Full article text was read for 4 of 28 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "中市議長爭出頭 民眾黨證實接觸過藍綠這兩人",
+    "url": "https://udn.com/news/story/125082/9937106",
+    "time": "2026-12-12 21:05"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "北、中議長選舉 柯文哲：民眾黨投票團進團出",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MNzZzX1JwT2lvYzRudnhPQUNrR3pvSUllaTBQRERabkpieWZlVW0zVmJNWjN1QUhZQ1l0N0RaRXF5MzYxcldfbDlNenU4V2hTWE1hNnRyN0xnRnpoV195aUJDRDBYMTRZLXp0cmpn?oc=5",
+    "time": "2026-12-13 10:47"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "議長選舉藍白合有變數黃國昌要求交代台中選舉恩怨：否則沒有談判基礎| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/314840",
+    "time": "2026-12-12 09:31"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "江和樹披白袍補選大里立委？柯文哲曝：今將與周榆修密談| 政治",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LX1pKODVudkk5dm1lTDNrZDZBOVJVbUFzcFRLbjdOS2lDTk5KcmhWbVpTZ3Z4SllqUXRrZlZRSV82WEotRmt6cTNObFprczBCR0NxZ3A1TFZqWkk?oc=5",
+    "time": "2026-12-13 09:49"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "台中議長之爭藍綠「只差1席」！民進黨16日定總召 副議長留合作空間",
+    "url": "https://news.nextapple.com/politics/20261213/154ACF04D3F0A692ADCF4A9A4B5F5F37",
+    "time": "2026-12-13 11:30"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "藍白合變藍白角力？台中議長選舉掀波 無黨美女議員成最關鍵票",
+    "url": "https://www.nownews.com/news/6900234",
+    "time": "2026-12-12 12:15"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chiang Ho-shuh 補上 (江和樹)",
+   "Li Chung 補上 (李中)",
+   "Wu Pei-yun 補上 (吳佩芸)",
+   "Chen Ting-hsiu 補上 (陳廷秀)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-13 11:45"
+ },
+ {
   "id": "20261213_0745",
   "date_str": "2026-12-13 07:45",
   "period": "早報",

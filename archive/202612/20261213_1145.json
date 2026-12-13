@@ -1,0 +1,265 @@
+{
+ "id": "20261213_1145",
+ "date_str": "2026-12-13 11:45",
+ "period": "午報",
+ "topic": "台中議長",
+ "article_count": 28,
+ "fulltext_count": 4,
+ "excerpt_count": 5,
+ "fetch_stats": {
+  "topic_check": {
+   "first": "台中 議長選舉",
+   "both": 0,
+   "repick": "台中議長",
+   "result": "repick",
+   "final": "台中議長"
+  },
+  "google": 48,
+  "bing": [
+   7,
+   8
+  ],
+  "bing_new": 6,
+  "relevant": 28,
+  "dropped": 26,
+  "relevance": "ai",
+  "fetchable": 6,
+  "tried": 5,
+  "page": 4,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：台中議長\n**【多方對照事實摘要】**：下屆台中市議會龍頭之爭暗潮洶湧，民進黨席次雖增至29席但未過半，國民黨力保現任正副議長張清照、顏莉敏組合，藍綠皆須爭取3席民眾黨與5席無黨籍議員支持。因民眾黨主席黃國昌不滿地方選舉恩怨未獲藍營交代，加上立委補選合作生變，使「藍白合」出現變數，無黨籍關鍵議員如吳佩芸與陳廷秀動向亦成勝負關鍵。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍綠不過半爭奪第三勢力，白營藉關鍵席次要求藍營給交代。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：國民黨席次未過半卻無談判誠意，台中選舉恩怨未交代前沒有談判基礎。\n- 🟦 江和樹：國民黨完全不理會民眾黨，3席將聽從黨中央指令團進團出。\n- 🟦 李中：質問民眾黨在議長選舉中究竟是要當在野黨還是執政黨。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、中時新聞網、TVBS新聞、風傳媒|強調藍營力保現任正副議長張清照、顏莉敏，並點出藍綠皆須拉攏無黨與民眾黨，風傳媒引述吳佩芸表示將參考白營投票意向（見聯合新聞網、風傳媒報導）。|議長勝負取決於無黨籍與民眾黨的態度，藍營正積極固票與尋求第三勢力合作。|\n|泛綠傾向|自由時報、鏡報、放言Fount Media、太報 TaiSounds、鏡週刊Mirror Media、Newtalk新聞|聚焦藍白合破局與黃國昌要求藍營交代，自由時報報導李中質問民眾黨要當在野黨還是執政黨（見自由時報、太報 TaiSounds報導）。|藍白因立委補選與地方恩怨心結難解，國民黨恐因此丟掉台中市議長寶座。|\n|公媒／通訊社與商業綜合|翻爆、上報、記者爆料網、NOWnews今日新聞、知新聞、鏡新聞、手机新浪网、新華報導、壹蘋新聞網|以議席結構為核心，上報與壹蘋新聞網指出民進黨雖為最大黨但29席未過半，需爭取至少33票才能翻盤（見上報、壹蘋新聞網報導）。|議會席次僅差一席，朝野必須透過協商爭取無黨籍與民眾黨的支持。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌表態藍白合有變數一事，泛綠媒體如太報 TaiSounds 強調黃國昌要求國民黨「交代台中選舉恩怨，否則沒有談判基礎」（見太報 TaiSounds報導）；泛藍媒體如TVBS新聞則側重「不見鄭麗文黨中央扮演角色！黃國昌談議長藍白合點台中先交代清楚」（見TVBS新聞報導），藉此凸顯黨中央溝通協調的問題。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題設定權由第三勢力民眾黨及其主席黃國昌掌握，透過公開喊話主導藍白合的談判籌碼與輿論節奏。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於黃國昌與江和樹對於藍營不接觸的抱怨與立委補選心結，淡化了民進黨在29席次基礎下如何具體拉攏無黨籍與民眾黨的實質運作過程(見聯合新聞網報導)。同時，對於藍營內部議員如李中公開質問民眾黨立場的挑戰也較少深入剖析(見自由時報報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多著墨於藍白合破局與國民黨恐丟掉議長寶座的危機，忽略了民進黨自身席次未過半、必須爭取至少4票才能過半的艱困整合現實(見壹蘋新聞網報導)。同時，對於無黨籍關鍵議員如吳佩芸、陳廷秀的自主性與實際投票意向多一筆帶過，未詳述其政策訴求(見聯合新聞網報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月11日中午由翻爆與UDN率先報導無黨籍議員表態與江和樹抱怨藍營不接觸；隨後自由時報與上報於傍晚跟進藍白合作歧見；12月12日民眾黨主席黃國昌正式公開談話要求藍營交代，引發各大媒體全面跟進與擴散。\n- **🔗 真正消息源頭判定**：本新聞源頭主要來自民眾黨主席黃國昌的公開受訪談話、民眾黨台中市議員江和樹的受訪抱怨，以及無黨籍議員吳佩芸與陳廷秀的公開表態。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭奪正副議長時，皆未具體說明若第三勢力選擇「等距開放」或各自投票，確切的跑票風險與亮票／密室協商的合法性界線為何。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自黃國昌、江和樹、吳佩芸、陳廷秀等具名政治人物之公開發言。\n  - **跨陣營共識（23/25分）**：藍綠白各陣營均證實席次未過半及需要第三勢力支持的客觀事實。\n  - **具體數據與文本（22/25分）**：報導明確指出各黨席次（民進黨29席、國民黨28席、民眾黨3席、無黨籍5席）及過半門檻33票。\n  - **單一來源風險控管（20/25分）**：部分立委補選密談細節仍屬政黨人士說法，尚待最終提名底定。\n  - **查證結論**：各黨席次分布與黃國昌、江和樹的公開表態屬於「已確認事實」，至於藍白最終能否整合成功與無黨籍動向則屬於「政黨角力與待觀察的政治推論」。",
+ "sources": [
+  {
+   "source": "翻爆",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "中市議長戰火點燃！無黨北屯班長表態挺藍 美女議員成關鍵 - 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzMDh2WkJ0SDBYRUtaUncyd2FMaHIwa3RMSXlqOU13UGs1WE1yVHhsRGdPLXNTdWdYMFAxMGppZkNabl9tdlpVSU9TU2w3UDFYZy0wbzhLOUNGSjFUaDdKdUd5T05VMXBMak1DcjRVckNEdlk?oc=5",
+   "time_str": "2026-12-11 12:26",
+   "timestamp": 1796963193.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／台中市立委補選 江和樹抱怨國民黨不接觸 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15MFNlTzFGSGFiSHc2cTk1dXp5S3l0VmwzT2ZNMHFmR3dTNmJfblFJdmdiMDlDRXF0VHpZVDV4eW9zaEd0RGtvcUotNUVPaU5tcHlz0gFYQVVfeXFMTmpqeDREZWJLUlZOd3B1QndqYTNSN1hTcS0zMGVwb1NiNmhXc3lxYWpnUWxpc3ZYSTUxbzJkLXJCZi02YVVWTDlXeVp2elBlcE94bzY1b2tyRw?oc=5",
+   "time_str": "2026-12-11 14:15",
+   "timestamp": 1796969725.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "台中藍白合生變？江和樹喊話合作怨「藍營不接觸」 正副議長、立委補選都卡關 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EVkxYZElYM3dySXdvdzRiTEQ3RTFpZzFZNjNWR2xERkpRUFRaRFphM09icVBCS0NseWtaYnpERG9iM3pNeXluc3Y5QnZZcDV2ejhR?oc=5",
+   "time_str": "2026-12-11 15:10",
+   "timestamp": 1796973054.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "何欣純留下台中立委席次藍白補選合作出現歧見！江和樹抱怨國民黨不接觸正副議長選舉也有變數 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4eWk0bW9iUDJsTVk3SXZKSWhua1BmNGZ4cy1NM3NXVkNhWjlBTHRkX0xHS2Y4U2FRSzdPX1UtMFZQMDNLQ0kzN3UwZmZOSTBJX0E?oc=5",
+   "time_str": "2026-12-11 17:35",
+   "timestamp": 1796981750.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "藍營恐丟台中市議長！民眾黨稱「被欺負」要鄭麗文給交代 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qaDg0LV9DMUZCUUZHTG5LaFZ3eXUyLVF6N0JFSmRtZG5fZWdpWWpsdmw5UnQ5U3VtRVRpVUctcUk4cEtCTnhGRnhzdkZuaEI0MmhuaFM0VGhYNDJsQTJNRGpubjFPTVBrZUHSAW9BVV95cUxOd3BUZGxHV2ZOR213QUpkdTFkekV3SEdhWjNHT1V4V2F6dVRZek9oX2JKSUx5bjFLV2pSX0MzT0dwVnhlM1d4UGpxQUxZSEFmNXN1RVgtQ2pwY0dmby05QTFzOVl1NFFySkxIbnFVLUE?oc=5",
+   "time_str": "2026-12-11 17:59",
+   "timestamp": 1796983176.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台中議員候選人298票落選、票距0.26％ 法院驗票結果出爐 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iMGNxREJRUF8yeGhicWRtcTI5YUNWNFU4dVR6ajlnQUtkc0REak5XRWt0QTV2M2VLMkJIdmFBQVg0ejhIQlJYY3NDcXJmSlhP0gFWQVVfeXFMTk0tc3o5cnpUa3lkWHQwZXBjaFl2OVZoT1ltSTY5OG4wUWtKSC1nSV96dEQyMkRwRFN5TlJhZHA1Wmp4R3R0eEN4YUMyM2xWbENGY3VsYXc?oc=5",
+   "time_str": "2026-12-11 19:55",
+   "timestamp": 1796990101.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "台中立委補選「藍白怎麼合」 江和樹批國民黨：完全不鳥我們 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/276752",
+   "time_str": "2026-12-11 20:28",
+   "timestamp": 1796992080.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台中市議會龍頭之爭「關鍵少數」 無黨美女議員表態了 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mcFY0TVlNN1g5clJEUjBFRWJITFpjeFV6S0xTVF9jUkd4WURGQUdvUmZEazQ3S093djU2Ym1YSVNHNWhpcUlUMzEwblpHZDdQNFNmVUdjalFleVZMVDZ1bVVfd3JMMHRVYlHSAW9BVV95cUxQTTl4ODk0T280ZnV4QVFCMEJRenlXdGxsUWtYelhBSkVKZDg5X3JNOU5reFRzT082NU90elNwYmFGRlRaYk5UM0J2akc5a3kyTmtqb21teDR3dW84VTJKNTBCSTBWYWRaR3FoWWlVM3M?oc=5",
+   "time_str": "2026-12-11 21:56",
+   "timestamp": 1796997392.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台中議長之爭暗潮洶湧 白營將牽動勝負 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7325/9935298",
+   "time_str": "2026-12-11 23:59",
+   "timestamp": 1797004740.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台中議長之爭暗潮洶湧 白營將牽動勝負 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMC1EYUJMRlpWWVg3OGxobXpSN1oxZlFUNEVueHc0cGRJQ25fY3Rmd3VnX3Jja1N0c1Nzc3R5WHRpb2FudkVnaTVWaGtfdTkt0gFWQVVfeXFMT0RhTEtRRkVOVHlLOFc5Q092bmVTN0hkRDR1UXJwWlRnM0EycVFLTDRtVzVfNjBaZDNVeEhPM243YXJJbXN5cFFJam5iNUNsSFpMRDJic3c?oc=5",
+   "time_str": "2026-12-12 00:00",
+   "timestamp": 1797004800.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "台中議長之戰 第三勢力成關鍵 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCWUhsQ3NsT25ZUzV1dExGVXhSYU4wVlhjbG1lZmh0bFoyOGkyLVpnLXJvNDlLY3NBOFNIOTM2YnJDT0hZMml5SFhKc202RnFnMUZydDBCUXg5N3hVY2RZTWoyZ1ZhTTA5VmFZ?oc=5",
+   "time_str": "2026-12-12 04:10",
+   "timestamp": 1797019800.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "議長選舉藍白合有變數黃國昌要求交代台中選舉恩怨：否則沒有談判基礎| 政治焦點 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/314840",
+   "time_str": "2026-12-12 09:31",
+   "timestamp": 1797039087.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "不見鄭麗文黨中央扮演角色！黃國昌談議長藍白合 點台中先交代清楚 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03T1RIREE4QjVObkFOeGgySGV1dUhoZWIxYnlOazBNV1JILVBIbzNSQ3dVZXFRSjJYZnJ3TklGeEVZSHZLTkN3aDBVMDlQUWpjNWdz?oc=5",
+   "time_str": "2026-12-12 10:10",
+   "timestamp": 1797041400.0
+  },
+  {
+   "source": "記者爆料網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台中市議會正副議長選舉「藍白合」傳變數？江和樹：國民黨至今未表態、民眾黨3席將同進退 - 記者爆料網",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sVXNNbHBscng3Mm9rX0JhWmRBcHhIX1VGbHp5OUIwZlNIT3daY0FKbmFZVzlJeHdDdnYzMlcwUjJ0OGZGdHhBZHIzNGlDdw?oc=5",
+   "time_str": "2026-12-12 10:45",
+   "timestamp": 1797043500.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "藍白合變藍白角力？台中議長選舉掀波　無黨美女議員成最關鍵票 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6900234",
+   "time_str": "2026-12-12 12:15",
+   "timestamp": 1797048909.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "藍白溝通斷線！黃國昌酸窗口歇業 嗆台中問題沒解決「有何談的基礎？」 - 知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tZUtSRTgycjRfRWxMdTIydHpJZHo2SFlnNWUtdTdabzN5dmliVDFzYjlZVXBzbXFNSnFmYVNDUXY4RmUwODZpMnZ4aE1OaEJzdmtmOG5BVzVwcjNGemowNEJUbFVwVXZCWDZERl9fOA?oc=5",
+   "time_str": "2026-12-12 12:55",
+   "timestamp": 1797051300.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "議長爭奪戰！北市震撼彈 中市暗潮洶湧2／台中「藍白合」心結難解！ 藍營恐丟台中市議長寶座 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OM2ZReVpVcmRmZnRWbGFiajZmTExvQkpxUS0zZVdTTUJXaTl4RF9xVTllQTVqZXd1WnBRbExZRmpPcHZxSU01cFFLaVJMVUtjc0tsUzhOd2E?oc=5",
+   "time_str": "2026-12-12 12:59",
+   "timestamp": 1797051540.0
+  },
+  {
+   "source": "手机新浪网",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "地方議會藍白合？黃國昌：前提問題不解決，談何合作|黃國昌|國民黨|民眾黨|鄭麗文|藍白合_新浪新闻 - 手机新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PMnJzOFR3WVFvUTRDVFJGRUFJd2owWUFDVXNsMlFHbXk5V1h6RWY3THQtcnp2Tl9Fel80YTBUcmFWcDVmSWlGaDctZ25MT0VoQU1UQkpSMXFqM1B6QWVzUUdrSQ?oc=5",
+   "time_str": "2026-12-12 20:08",
+   "timestamp": 1797077280.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "中市議長爭出頭 民眾黨證實接觸過藍綠這兩人 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9937106",
+   "time_str": "2026-12-12 21:05",
+   "timestamp": 1797080700.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "台中議長戰藍綠各握32票！民眾黨嗆「沒義務支持國民黨」 關鍵1票吳佩芸：參考白營投票意向| 蕭宥宸 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14T05hNVBLVVIxNHk3Qk1FeGpPRjQ1NUNBZ1NkSExhTjRDMnFPbVhqeFVwRUxrN1pxV2NtSkE0dEc5TEprWmpsRy1ZNUJZQQ?oc=5",
+   "time_str": "2026-12-12 21:57",
+   "timestamp": 1797083820.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台中議長之爭藍白合卡關 李中問民眾黨：要當在野黨還是執政黨？ - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUTdNSVZEME93VjBqNjNHZ3dtQUdTYlFiRzAwZ2M4dUNXRHhCV2ZlcnowNEFGNGRWcTF0ZU1FVmtKdE95cG1fVWxFZlNYdm96U01zVjJKUy1LeXFMM0ZCTkoyYndpRElmeGfSAW9BVV95cUxNWHM2ZTRGdzlPUVhvdjhTNDhTZ1dMTTBtOVZkYzV3QzU1YzdXZERfMW5aVk1ldE5Wd0w1VGVKNE9QQVFNSnNhdC1NSmxmTS1obFZKTDRueEFMdE0wenYxUHZtckJzTG5fSmdlT19WdFU?oc=5",
+   "time_str": "2026-12-13 06:08",
+   "timestamp": 1797113316.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "中市民進黨黨團16日召開黨團會議 為搶正副議長任何機會都不放棄 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RTG8yTlNKdmFBZ3cyZUcwSWtFeGw4dmkyblNFbXVDa0JOZi1wYnA3UlljT0hHTks4U3JBcnViUXd0U0Q4Qk1tWEJ0andsZjk0c0FVaDRRNmtKVGF1YnpnQjR0TzFrVWdOU0dWd0xua9IBb0FVX3lxTE5RTG8yTlNKdmFBZ3cyZUcwSWtFeGw4dmkyblNFbXVDa0JOZi1wYnA3UlljT0hHTks4U3JBcnViUXd0U0Q4Qk1tWEJ0andsZjk0c0FVaDRRNmtKVGF1YnpnQjR0TzFrVWdOU0dWd0xuaw?oc=5",
+   "time_str": "2026-12-13 06:42",
+   "timestamp": 1797115344.0
+  },
+  {
+   "source": "新華報導",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍白裂痕延燒台中議會：國民黨少一席後，正副議長成為政治清算場 - 新華報導",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2YXgwX0Fvb2VCU2YxOURsM1V0c1E3MXJTcTJPWnlob3NJRmZPZDhhMS1xRkE2WjVfNFU2Xy1QMTk4eURFdmprUXBtX2syY05Pc3hzRldpS0RNdjdvZTdJQXNJZi1pNk0?oc=5",
+   "time_str": "2026-12-13 08:34",
+   "timestamp": 1797122040.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "柯文哲爆周榆修將密談江和樹台中立委補選 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLLWh0Y0xLZzlsbnA3WS1hM1ZQWEc5eFF2OHZqYzBNU1p6d05ERUVOUzQ1N0dJamt5VFhOVHE1ZTBHb0stYW5iMUJFWG5tcGxjNzloWGJjdDZYenZF?oc=5",
+   "time_str": "2026-12-13 09:48",
+   "timestamp": 1797126480.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "江和樹披白袍補選大里立委？柯文哲曝：今將與周榆修密談| 政治 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LX1pKODVudkk5dm1lTDNrZDZBOVJVbUFzcFRLbjdOS2lDTk5KcmhWbVpTZ3Z4SllqUXRrZlZRSV82WEotRmt6cTNObFprczBCR0NxZ3A1TFZqWkk?oc=5",
+   "time_str": "2026-12-13 09:49",
+   "timestamp": 1797126581.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "北、中議長選舉 柯文哲：民眾黨投票團進團出 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MNzZzX1JwT2lvYzRudnhPQUNrR3pvSUllaTBQRERabkpieWZlVW0zVmJNWjN1QUhZQ1l0N0RaRXF5MzYxcldfbDlNenU4V2hTWE1hNnRyN0xnRnpoV195aUJDRDBYMTRZLXp0cmpn?oc=5",
+   "time_str": "2026-12-13 10:47",
+   "timestamp": 1797130025.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "中市議長爭出頭民眾黨證實接觸過藍綠這兩人| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CaG1ZTXlBd3F0MThoa2JDdU13R2tDWnBrNFVhYTJfVzV6eEJQRk90WTlPX2ZVZmhaNWlfSmI1UFl2WHR5ZWdDWVR3UTR4UTdyYk92eUxxbl8?oc=5",
+   "time_str": "2026-12-13 11:05",
+   "timestamp": 1797131100.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "台中議長之爭藍綠「只差1席」！民進黨16日定總召 副議長留合作空間 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261213/154ACF04D3F0A692ADCF4A9A4B5F5F37",
+   "time_str": "2026-12-13 11:30",
+   "timestamp": 1797132600.0
+  }
+ ]
+}

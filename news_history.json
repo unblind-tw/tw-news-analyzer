@@ -1,5 +1,270 @@
 [
   {
+    "id": "20261213_1145",
+    "date_str": "2026-12-13 11:45",
+    "period": "午報",
+    "topic": "台中議長",
+    "article_count": 28,
+    "fulltext_count": 4,
+    "excerpt_count": 5,
+    "fetch_stats": {
+      "topic_check": {
+        "first": "台中 議長選舉",
+        "both": 0,
+        "repick": "台中議長",
+        "result": "repick",
+        "final": "台中議長"
+      },
+      "google": 48,
+      "bing": [
+        7,
+        8
+      ],
+      "bing_new": 6,
+      "relevant": 28,
+      "dropped": 26,
+      "relevance": "ai",
+      "fetchable": 6,
+      "tried": 5,
+      "page": 4,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：台中議長\n**【多方對照事實摘要】**：下屆台中市議會龍頭之爭暗潮洶湧，民進黨席次雖增至29席但未過半，國民黨力保現任正副議長張清照、顏莉敏組合，藍綠皆須爭取3席民眾黨與5席無黨籍議員支持。因民眾黨主席黃國昌不滿地方選舉恩怨未獲藍營交代，加上立委補選合作生變，使「藍白合」出現變數，無黨籍關鍵議員如吳佩芸與陳廷秀動向亦成勝負關鍵。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍綠不過半爭奪第三勢力，白營藉關鍵席次要求藍營給交代。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：國民黨席次未過半卻無談判誠意，台中選舉恩怨未交代前沒有談判基礎。\n- 🟦 江和樹：國民黨完全不理會民眾黨，3席將聽從黨中央指令團進團出。\n- 🟦 李中：質問民眾黨在議長選舉中究竟是要當在野黨還是執政黨。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、中時新聞網、TVBS新聞、風傳媒|強調藍營力保現任正副議長張清照、顏莉敏，並點出藍綠皆須拉攏無黨與民眾黨，風傳媒引述吳佩芸表示將參考白營投票意向（見聯合新聞網、風傳媒報導）。|議長勝負取決於無黨籍與民眾黨的態度，藍營正積極固票與尋求第三勢力合作。|\n|泛綠傾向|自由時報、鏡報、放言Fount Media、太報 TaiSounds、鏡週刊Mirror Media、Newtalk新聞|聚焦藍白合破局與黃國昌要求藍營交代，自由時報報導李中質問民眾黨要當在野黨還是執政黨（見自由時報、太報 TaiSounds報導）。|藍白因立委補選與地方恩怨心結難解，國民黨恐因此丟掉台中市議長寶座。|\n|公媒／通訊社與商業綜合|翻爆、上報、記者爆料網、NOWnews今日新聞、知新聞、鏡新聞、手机新浪网、新華報導、壹蘋新聞網|以議席結構為核心，上報與壹蘋新聞網指出民進黨雖為最大黨但29席未過半，需爭取至少33票才能翻盤（見上報、壹蘋新聞網報導）。|議會席次僅差一席，朝野必須透過協商爭取無黨籍與民眾黨的支持。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌表態藍白合有變數一事，泛綠媒體如太報 TaiSounds 強調黃國昌要求國民黨「交代台中選舉恩怨，否則沒有談判基礎」（見太報 TaiSounds報導）；泛藍媒體如TVBS新聞則側重「不見鄭麗文黨中央扮演角色！黃國昌談議長藍白合點台中先交代清楚」（見TVBS新聞報導），藉此凸顯黨中央溝通協調的問題。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題設定權由第三勢力民眾黨及其主席黃國昌掌握，透過公開喊話主導藍白合的談判籌碼與輿論節奏。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於黃國昌與江和樹對於藍營不接觸的抱怨與立委補選心結，淡化了民進黨在29席次基礎下如何具體拉攏無黨籍與民眾黨的實質運作過程(見聯合新聞網報導)。同時，對於藍營內部議員如李中公開質問民眾黨立場的挑戰也較少深入剖析(見自由時報報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多著墨於藍白合破局與國民黨恐丟掉議長寶座的危機，忽略了民進黨自身席次未過半、必須爭取至少4票才能過半的艱困整合現實(見壹蘋新聞網報導)。同時，對於無黨籍關鍵議員如吳佩芸、陳廷秀的自主性與實際投票意向多一筆帶過，未詳述其政策訴求(見聯合新聞網報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月11日中午由翻爆與UDN率先報導無黨籍議員表態與江和樹抱怨藍營不接觸；隨後自由時報與上報於傍晚跟進藍白合作歧見；12月12日民眾黨主席黃國昌正式公開談話要求藍營交代，引發各大媒體全面跟進與擴散。\n- **🔗 真正消息源頭判定**：本新聞源頭主要來自民眾黨主席黃國昌的公開受訪談話、民眾黨台中市議員江和樹的受訪抱怨，以及無黨籍議員吳佩芸與陳廷秀的公開表態。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭奪正副議長時，皆未具體說明若第三勢力選擇「等距開放」或各自投票，確切的跑票風險與亮票／密室協商的合法性界線為何。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自黃國昌、江和樹、吳佩芸、陳廷秀等具名政治人物之公開發言。\n  - **跨陣營共識（23/25分）**：藍綠白各陣營均證實席次未過半及需要第三勢力支持的客觀事實。\n  - **具體數據與文本（22/25分）**：報導明確指出各黨席次（民進黨29席、國民黨28席、民眾黨3席、無黨籍5席）及過半門檻33票。\n  - **單一來源風險控管（20/25分）**：部分立委補選密談細節仍屬政黨人士說法，尚待最終提名底定。\n  - **查證結論**：各黨席次分布與黃國昌、江和樹的公開表態屬於「已確認事實」，至於藍白最終能否整合成功與無黨籍動向則屬於「政黨角力與待觀察的政治推論」。",
+    "sources": [
+      {
+        "source": "翻爆",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "中市議長戰火點燃！無黨北屯班長表態挺藍 美女議員成關鍵 - 翻爆",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzMDh2WkJ0SDBYRUtaUncyd2FMaHIwa3RMSXlqOU13UGs1WE1yVHhsRGdPLXNTdWdYMFAxMGppZkNabl9tdlpVSU9TU2w3UDFYZy0wbzhLOUNGSjFUaDdKdUd5T05VMXBMak1DcjRVckNEdlk?oc=5",
+        "time_str": "2026-12-11 12:26",
+        "timestamp": 1796963193.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／台中市立委補選 江和樹抱怨國民黨不接觸 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15MFNlTzFGSGFiSHc2cTk1dXp5S3l0VmwzT2ZNMHFmR3dTNmJfblFJdmdiMDlDRXF0VHpZVDV4eW9zaEd0RGtvcUotNUVPaU5tcHlz0gFYQVVfeXFMTmpqeDREZWJLUlZOd3B1QndqYTNSN1hTcS0zMGVwb1NiNmhXc3lxYWpnUWxpc3ZYSTUxbzJkLXJCZi02YVVWTDlXeVp2elBlcE94bzY1b2tyRw?oc=5",
+        "time_str": "2026-12-11 14:15",
+        "timestamp": 1796969725.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "台中藍白合生變？江和樹喊話合作怨「藍營不接觸」 正副議長、立委補選都卡關 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EVkxYZElYM3dySXdvdzRiTEQ3RTFpZzFZNjNWR2xERkpRUFRaRFphM09icVBCS0NseWtaYnpERG9iM3pNeXluc3Y5QnZZcDV2ejhR?oc=5",
+        "time_str": "2026-12-11 15:10",
+        "timestamp": 1796973054.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "何欣純留下台中立委席次藍白補選合作出現歧見！江和樹抱怨國民黨不接觸正副議長選舉也有變數 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4eWk0bW9iUDJsTVk3SXZKSWhua1BmNGZ4cy1NM3NXVkNhWjlBTHRkX0xHS2Y4U2FRSzdPX1UtMFZQMDNLQ0kzN3UwZmZOSTBJX0E?oc=5",
+        "time_str": "2026-12-11 17:35",
+        "timestamp": 1796981750.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "藍營恐丟台中市議長！民眾黨稱「被欺負」要鄭麗文給交代 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qaDg0LV9DMUZCUUZHTG5LaFZ3eXUyLVF6N0JFSmRtZG5fZWdpWWpsdmw5UnQ5U3VtRVRpVUctcUk4cEtCTnhGRnhzdkZuaEI0MmhuaFM0VGhYNDJsQTJNRGpubjFPTVBrZUHSAW9BVV95cUxOd3BUZGxHV2ZOR213QUpkdTFkekV3SEdhWjNHT1V4V2F6dVRZek9oX2JKSUx5bjFLV2pSX0MzT0dwVnhlM1d4UGpxQUxZSEFmNXN1RVgtQ2pwY0dmby05QTFzOVl1NFFySkxIbnFVLUE?oc=5",
+        "time_str": "2026-12-11 17:59",
+        "timestamp": 1796983176.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "台中議員候選人298票落選、票距0.26％ 法院驗票結果出爐 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iMGNxREJRUF8yeGhicWRtcTI5YUNWNFU4dVR6ajlnQUtkc0REak5XRWt0QTV2M2VLMkJIdmFBQVg0ejhIQlJYY3NDcXJmSlhP0gFWQVVfeXFMTk0tc3o5cnpUa3lkWHQwZXBjaFl2OVZoT1ltSTY5OG4wUWtKSC1nSV96dEQyMkRwRFN5TlJhZHA1Wmp4R3R0eEN4YUMyM2xWbENGY3VsYXc?oc=5",
+        "time_str": "2026-12-11 19:55",
+        "timestamp": 1796990101.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "台中立委補選「藍白怎麼合」 江和樹批國民黨：完全不鳥我們 - 上報",
+        "link": "https://www.upmedia.mg/tw/focus/politics/276752",
+        "time_str": "2026-12-11 20:28",
+        "timestamp": 1796992080.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "台中市議會龍頭之爭「關鍵少數」 無黨美女議員表態了 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mcFY0TVlNN1g5clJEUjBFRWJITFpjeFV6S0xTVF9jUkd4WURGQUdvUmZEazQ3S093djU2Ym1YSVNHNWhpcUlUMzEwblpHZDdQNFNmVUdjalFleVZMVDZ1bVVfd3JMMHRVYlHSAW9BVV95cUxQTTl4ODk0T280ZnV4QVFCMEJRenlXdGxsUWtYelhBSkVKZDg5X3JNOU5reFRzT082NU90elNwYmFGRlRaYk5UM0J2akc5a3kyTmtqb21teDR3dW84VTJKNTBCSTBWYWRaR3FoWWlVM3M?oc=5",
+        "time_str": "2026-12-11 21:56",
+        "timestamp": 1796997392.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "台中議長之爭暗潮洶湧 白營將牽動勝負 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7325/9935298",
+        "time_str": "2026-12-11 23:59",
+        "timestamp": 1797004740.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "台中議長之爭暗潮洶湧 白營將牽動勝負 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMC1EYUJMRlpWWVg3OGxobXpSN1oxZlFUNEVueHc0cGRJQ25fY3Rmd3VnX3Jja1N0c1Nzc3R5WHRpb2FudkVnaTVWaGtfdTkt0gFWQVVfeXFMT0RhTEtRRkVOVHlLOFc5Q092bmVTN0hkRDR1UXJwWlRnM0EycVFLTDRtVzVfNjBaZDNVeEhPM243YXJJbXN5cFFJam5iNUNsSFpMRDJic3c?oc=5",
+        "time_str": "2026-12-12 00:00",
+        "timestamp": 1797004800.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "台中議長之戰 第三勢力成關鍵 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCWUhsQ3NsT25ZUzV1dExGVXhSYU4wVlhjbG1lZmh0bFoyOGkyLVpnLXJvNDlLY3NBOFNIOTM2YnJDT0hZMml5SFhKc202RnFnMUZydDBCUXg5N3hVY2RZTWoyZ1ZhTTA5VmFZ?oc=5",
+        "time_str": "2026-12-12 04:10",
+        "timestamp": 1797019800.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "議長選舉藍白合有變數黃國昌要求交代台中選舉恩怨：否則沒有談判基礎| 政治焦點 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/314840",
+        "time_str": "2026-12-12 09:31",
+        "timestamp": 1797039087.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "不見鄭麗文黨中央扮演角色！黃國昌談議長藍白合 點台中先交代清楚 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03T1RIREE4QjVObkFOeGgySGV1dUhoZWIxYnlOazBNV1JILVBIbzNSQ3dVZXFRSjJYZnJ3TklGeEVZSHZLTkN3aDBVMDlQUWpjNWdz?oc=5",
+        "time_str": "2026-12-12 10:10",
+        "timestamp": 1797041400.0
+      },
+      {
+        "source": "記者爆料網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台中市議會正副議長選舉「藍白合」傳變數？江和樹：國民黨至今未表態、民眾黨3席將同進退 - 記者爆料網",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sVXNNbHBscng3Mm9rX0JhWmRBcHhIX1VGbHp5OUIwZlNIT3daY0FKbmFZVzlJeHdDdnYzMlcwUjJ0OGZGdHhBZHIzNGlDdw?oc=5",
+        "time_str": "2026-12-12 10:45",
+        "timestamp": 1797043500.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "藍白合變藍白角力？台中議長選舉掀波　無黨美女議員成最關鍵票 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6900234",
+        "time_str": "2026-12-12 12:15",
+        "timestamp": 1797048909.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "藍白溝通斷線！黃國昌酸窗口歇業 嗆台中問題沒解決「有何談的基礎？」 - 知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tZUtSRTgycjRfRWxMdTIydHpJZHo2SFlnNWUtdTdabzN5dmliVDFzYjlZVXBzbXFNSnFmYVNDUXY4RmUwODZpMnZ4aE1OaEJzdmtmOG5BVzVwcjNGemowNEJUbFVwVXZCWDZERl9fOA?oc=5",
+        "time_str": "2026-12-12 12:55",
+        "timestamp": 1797051300.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "議長爭奪戰！北市震撼彈 中市暗潮洶湧2／台中「藍白合」心結難解！ 藍營恐丟台中市議長寶座 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OM2ZReVpVcmRmZnRWbGFiajZmTExvQkpxUS0zZVdTTUJXaTl4RF9xVTllQTVqZXd1WnBRbExZRmpPcHZxSU01cFFLaVJMVUtjc0tsUzhOd2E?oc=5",
+        "time_str": "2026-12-12 12:59",
+        "timestamp": 1797051540.0
+      },
+      {
+        "source": "手机新浪网",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "地方議會藍白合？黃國昌：前提問題不解決，談何合作|黃國昌|國民黨|民眾黨|鄭麗文|藍白合_新浪新闻 - 手机新浪网",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PMnJzOFR3WVFvUTRDVFJGRUFJd2owWUFDVXNsMlFHbXk5V1h6RWY3THQtcnp2Tl9Fel80YTBUcmFWcDVmSWlGaDctZ25MT0VoQU1UQkpSMXFqM1B6QWVzUUdrSQ?oc=5",
+        "time_str": "2026-12-12 20:08",
+        "timestamp": 1797077280.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "中市議長爭出頭 民眾黨證實接觸過藍綠這兩人 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9937106",
+        "time_str": "2026-12-12 21:05",
+        "timestamp": 1797080700.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "台中議長戰藍綠各握32票！民眾黨嗆「沒義務支持國民黨」 關鍵1票吳佩芸：參考白營投票意向| 蕭宥宸 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14T05hNVBLVVIxNHk3Qk1FeGpPRjQ1NUNBZ1NkSExhTjRDMnFPbVhqeFVwRUxrN1pxV2NtSkE0dEc5TEprWmpsRy1ZNUJZQQ?oc=5",
+        "time_str": "2026-12-12 21:57",
+        "timestamp": 1797083820.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "台中議長之爭藍白合卡關 李中問民眾黨：要當在野黨還是執政黨？ - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUTdNSVZEME93VjBqNjNHZ3dtQUdTYlFiRzAwZ2M4dUNXRHhCV2ZlcnowNEFGNGRWcTF0ZU1FVmtKdE95cG1fVWxFZlNYdm96U01zVjJKUy1LeXFMM0ZCTkoyYndpRElmeGfSAW9BVV95cUxNWHM2ZTRGdzlPUVhvdjhTNDhTZ1dMTTBtOVZkYzV3QzU1YzdXZERfMW5aVk1ldE5Wd0w1VGVKNE9QQVFNSnNhdC1NSmxmTS1obFZKTDRueEFMdE0wenYxUHZtckJzTG5fSmdlT19WdFU?oc=5",
+        "time_str": "2026-12-13 06:08",
+        "timestamp": 1797113316.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "中市民進黨黨團16日召開黨團會議 為搶正副議長任何機會都不放棄 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RTG8yTlNKdmFBZ3cyZUcwSWtFeGw4dmkyblNFbXVDa0JOZi1wYnA3UlljT0hHTks4U3JBcnViUXd0U0Q4Qk1tWEJ0andsZjk0c0FVaDRRNmtKVGF1YnpnQjR0TzFrVWdOU0dWd0xua9IBb0FVX3lxTE5RTG8yTlNKdmFBZ3cyZUcwSWtFeGw4dmkyblNFbXVDa0JOZi1wYnA3UlljT0hHTks4U3JBcnViUXd0U0Q4Qk1tWEJ0andsZjk0c0FVaDRRNmtKVGF1YnpnQjR0TzFrVWdOU0dWd0xuaw?oc=5",
+        "time_str": "2026-12-13 06:42",
+        "timestamp": 1797115344.0
+      },
+      {
+        "source": "新華報導",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "藍白裂痕延燒台中議會：國民黨少一席後，正副議長成為政治清算場 - 新華報導",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2YXgwX0Fvb2VCU2YxOURsM1V0c1E3MXJTcTJPWnlob3NJRmZPZDhhMS1xRkE2WjVfNFU2Xy1QMTk4eURFdmprUXBtX2syY05Pc3hzRldpS0RNdjdvZTdJQXNJZi1pNk0?oc=5",
+        "time_str": "2026-12-13 08:34",
+        "timestamp": 1797122040.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "柯文哲爆周榆修將密談江和樹台中立委補選 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLLWh0Y0xLZzlsbnA3WS1hM1ZQWEc5eFF2OHZqYzBNU1p6d05ERUVOUzQ1N0dJamt5VFhOVHE1ZTBHb0stYW5iMUJFWG5tcGxjNzloWGJjdDZYenZF?oc=5",
+        "time_str": "2026-12-13 09:48",
+        "timestamp": 1797126480.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "江和樹披白袍補選大里立委？柯文哲曝：今將與周榆修密談| 政治 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LX1pKODVudkk5dm1lTDNrZDZBOVJVbUFzcFRLbjdOS2lDTk5KcmhWbVpTZ3Z4SllqUXRrZlZRSV82WEotRmt6cTNObFprczBCR0NxZ3A1TFZqWkk?oc=5",
+        "time_str": "2026-12-13 09:49",
+        "timestamp": 1797126581.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "北、中議長選舉 柯文哲：民眾黨投票團進團出 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MNzZzX1JwT2lvYzRudnhPQUNrR3pvSUllaTBQRERabkpieWZlVW0zVmJNWjN1QUhZQ1l0N0RaRXF5MzYxcldfbDlNenU4V2hTWE1hNnRyN0xnRnpoV195aUJDRDBYMTRZLXp0cmpn?oc=5",
+        "time_str": "2026-12-13 10:47",
+        "timestamp": 1797130025.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "中市議長爭出頭民眾黨證實接觸過藍綠這兩人| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CaG1ZTXlBd3F0MThoa2JDdU13R2tDWnBrNFVhYTJfVzV6eEJQRk90WTlPX2ZVZmhaNWlfSmI1UFl2WHR5ZWdDWVR3UTR4UTdyYk92eUxxbl8?oc=5",
+        "time_str": "2026-12-13 11:05",
+        "timestamp": 1797131100.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "台中議長之爭藍綠「只差1席」！民進黨16日定總召 副議長留合作空間 - 壹蘋新聞網",
+        "link": "https://news.nextapple.com/politics/20261213/154ACF04D3F0A692ADCF4A9A4B5F5F37",
+        "time_str": "2026-12-13 11:30",
+        "timestamp": 1797132600.0
+      }
+    ]
+  },
+  {
     "id": "20261213_0745",
     "date_str": "2026-12-13 07:45",
     "period": "早報",
@@ -7486,257 +7751,6 @@
         "link": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNci1YZERraXEzbHI4RWo0eVI0ZmtJZ0hyV2RPY0Vydkp2dzlOYll2ZFBPdE1scGpSQlBBRE9UR3R4bFFrUkNfQ2hSR1JzN2lLdG9aYS14UWlsY0dTUnR3TTBFbGx0d05Ca1ZOTnB1SXhhNWFReGVVd040VjNmelJQN0JRQU1wM0wyS0p4dHd0X3dMVzJ4TnNmX2IzY2ZFS1lWd2k1akZobWJ4c05YdVZMeGJ0bE9TV29KUERZeTlwdVZCekpmbDdPR1lJWFNabTNIeGFZOGRYUWVCXy1BaDdKOTY1YXNiMmg5QlQ4SU92Z1JFTDh3YTl1czVsb3pRYkpxQlNNRU80TDVlME1USFhqOG14ZDZYbnlLWjNteVFyQzdUUVZVUUJKbi1CTnVqVG5Lc0JEOFVPOEN5WXFGc3dqRVdPWU80SEMzeXk1bVJOR2ZsVHRsY0pXOGtNZ1Y5bGVjLUloMEtHYklWT0taWjJUbkdDdWpxSENCcllNRHJ0MDhMaVdlTGZIZVBpN216VnFyaUYyZlJtcGVZMHZ1aGlRYXpTeXVuMVNJWVAzTGVFYnFzSmsxX3BLTUtCVXgyNV9aNEFBMGtpTVdQZmJVNURmaE1RdTN2WjdIdmZSU2FnZldLTFlWUzFrcGo1bGhXbTVueWFTR0wwWEx2bm9WYTlXZ0JEbmhrMHhpNld6a2xwLURldDhyOFV0MkxQMDctR2hOLXJQQjJLLVItYTMwcWdVRHBlcDYxMno2ZzYyd05HRldqc2l0bkRUYlI1N25MMTloRC10WXdPdy1uVnVEOEgzTg?oc=5",
         "time_str": "2026-12-03 18:27",
         "timestamp": 1796293661.0
-      }
-    ]
-  },
-  {
-    "id": "20261203_1145",
-    "date_str": "2026-12-03 11:45",
-    "period": "午報",
-    "topic": "鄭麗文 下台",
-    "article_count": 30,
-    "fulltext_count": 4,
-    "report": "### 🎯 本時段焦點政治議題：鄭麗文 下台\n**【多方對照事實摘要】**：國民黨於2026九合一選舉中丟失台中市、新竹縣與彰化縣等6縣市執政權，黨主席鄭麗文雖在中常會率一級幹部鞠躬道歉，但未提辭職引發黨內逼宮聲浪。網路上出現「老K天崩開局重生清黨鄭麗文下台」連署網站要求補選，黨務人士則回擊批匿名搞內鬥；另有藍委陳學聖建議鄭麗文應「御駕親征」參選台中立委補選來驗證領導能力與兩岸路線。\n**【議題主導陣營】**：🟦 泛綠陣營主導戰場｜透過網路連署與民調放大藍營敗選逼宮危機。\n**【當事人表態對照】**：\n- 🟦 鄭麗文：九合一選舉結果未如預期，在中常會率一級幹部鞠躬道歉，但個人去留未鬆口（見TVBS新聞、信傳媒報導）。\n- 🟦 陳學聖：反對徵召韓盧補選是「白日做夢吃豆腐」，主張鄭麗文應御駕親征台中補選證明能力（見UDN、TVBS新聞報導）。\n- 🟦 國民黨黨務人士：批評「老K天崩開局」連署網站是躲在匿名背後搞內鬥，呼籲全黨團結再起（見自由時報電子報報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|TVBS新聞、信傳媒、梅花新聞網、UDN等|聚焦黨內補選策略與立委陳學聖主張「鄭麗文御駕親征台中立委補選」，批羅明才提議徵召韓盧是吃豆腐（見TVBS新聞、UDN報導）。|敗選不急著讓黨主席下台，應透過立委補選證明領導力與檢驗兩岸路線。|\n|泛綠傾向|自由時報、Newtalk新聞、三立新聞等|強調鄭麗文「拒絕辭職」、網路出現「老K天崩開局」連署逼宮，並引用民調指近7成民眾認該辭（見自由時報、Newtalk新聞報導）。|國民黨敗選內鬥劇烈、基層與網路強烈不滿，鄭麗文戀棧權力無法改革。|\n|公媒／通訊社與商業綜合|華視新聞網、鏡新聞、NOWnews今日新聞、BBC等|客觀播報鄭麗文於中常會鞠躬道歉但未提辭職，並報導中常委餐敘及綠委稱「殺人誅心」的多元聲音（見華視新聞網、NOWnews今日新聞報導）。|國民黨面臨敗選檢討與逼宮壓力，黨內對主席去留意見分歧。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黨內傳出逼宮與網路連署事件，泛綠媒體《自由時報》與《Newtalk新聞》強調網現「老K天崩開局鄭麗文下台」連署並搭配高達6成7的網路民調，凸顯基層要求下台的強烈聲浪；而泛藍媒體則強調國民黨黨務人士回擊「躲在匿名網站背後搞內鬥」，並轉引藍委批評外界逼宮是「殺人誅心」與「吃大將豆腐」（見自由時報、TVBS新聞報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：泛綠陣營透過網路連署與民調數據成功主導「逼宮與內部矛盾」的議題設定；泛藍陣營則試圖轉移焦點至補選策略與反擊匿名內鬥，雙方在主席去留與黨內責任歸屬上展開強烈輿論交鋒。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體多聚焦於陳學聖對補選策略的建言及黨內基層力挺，漏掉了外部網路連署迅速累積近500則連署及《壹蘋新聞網》民調顯示高達67.4%參與者認為鄭麗文該辭職的民意反撲數據（見Newtalk新聞、自由時報報導）。同時也較少深入探討國民黨在台中市、新竹縣與彰化縣等6縣市失守的結構性敗選原因（見TVBS新聞、UDN報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中報導逼宮聲浪與匿名連署網站，漏掉了國民黨中常委餐敘及黨中央收到的未屬名支持盆栽等黨內穩固派的實際動態（見NOWnews今日新聞、Newtalk新聞報導）。同時也忽略了部分藍委認為將敗選全數歸咎於黨主席是「殺人誅心」的內部公平性質疑（見NOWnews今日新聞、TVBS新聞報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月02日中午由《NOWnews今日新聞》率先報導李乾龍宴請中常委談及下台與否，隨後《自由時報》、《TVBS新聞》等媒體於下午陸續跟進鄭麗文在中常會鞠躬道歉但未提辭職；晚間至次日（3日）則擴散至網路上出現「老K天崩開局」連署網站、陳學聖受訪建議御駕親征及各家網路民調出爐（見NOWnews今日新聞、自由時報、TVBS新聞報導）。\n- **🔗 真正消息源頭判定**：本新聞源頭主要來自國民黨中常會後的公開露面與談話、中常委餐敘後的轉述、藍委陳學聖在立法院的公開受訪，以及匿名人士架設的「老K天崩開局 重生清黨 鄭麗文下台」網路連署網站（見NOWnews今日新聞、TVBS新聞網、自由時報電子報報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方陣營聚焦於主席去留與黨內權力鬥爭時，皆未具體說明此次九合一敗選在各地方縣市議員席次與具體得票數上的細部消長，亦未釐清國民黨黨章中關於黨主席主動辭職與補選的確切法定程序與時限規定。\n- **🛡️ 消息可靠度評分**：82分\n  - **具名來源（20/25分）**：核心當事人鄭麗文鞠躬道歉、藍委陳學聖公開受訪及黨務人士發言皆具名，但部分逼宮與餐敘內容仍依賴「與會中常委轉述」與匿名放話。\n  - **跨陣營共識（22/25分）**：鄭麗文未辭職、失守6縣市及黨內出現檢討與挺鄭兩派聲音，獲藍綠公媒跨陣營共同證實。\n  - **具體數據與文本（20/25分）**：報導包含執政縣市從15席縮減至11席、網路民調2,669人參與及67.4%支持辭職等具體數據。\n  - **單一來源風險控管（20/25分）**：雖有匿名連署網站與部分傳聞，但主流媒體多方交叉求證黨政高層與立委說法，風險控制尚可。\n  - **查證結論**：國民黨敗選後鄭麗文未辭職、黨內面臨逼宮與力保聲浪為「已確認事實」；至於具體是否有30位藍委逼宮或匿名連署網站背後運作細節，則屬於「政黨內部派系角力與待查證放話」。",
-    "sources": [
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "2026敗選 鄭麗文鞠躬道歉了！仍未提辭職 強調要擬定2028方針 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZN0ZmMlZBRjdHdmYwZUVrclNGLVRMaGlHX2ZwbjBsM25GQzFxTkdpZVZYZjU2eThrZjFnX1BpRVVpd0ZDWnVlSEJIU2xvNllaVE1rUzdtNWRvN1BTcTA2SkxSWjM0eWlNN3fSAW9BVV95cUxNVzZIMnpORXBUdlFBTEdwYWdnVVo1cnl0OHdOeE10ZndVRGoybnF4OXQyc3BOSGNVblpBaUN5MERZZG9FTjdHc2NwTEE4aEM1YUJMbzFZZDJWamJHQXZKTXZmUzVYUngxS2xGWFRFeE0?oc=5",
-        "time_str": "2026-12-02 14:32",
-        "timestamp": 1796193147.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "鄭麗文面臨黨內逼宮！藍丟4縣市王金平喊話：說大敗也不至於| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EUHo3VjZ2MzNzM2VtVmpYUGYyc0lieERTeGw3SEd1SkpSS2NRd1pDcTNzc3lua1ZRd3B0a1JsMmNJc2tTWU9CT3BwM2tuRjQydFVTdXV2NUNMQjQ?oc=5",
-        "time_str": "2026-12-02 15:04",
-        "timestamp": 1796195082.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "鄭麗文主席請辭死線曝！中常委鬆口：餐敘確實有談到要不要下台 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6897591",
-        "time_str": "2026-12-02 15:05",
-        "timestamp": 1796195101.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "藍營版圖大縮水她不提下台！鄭麗文為選舉失利「鞠躬道歉」 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TS2lIVUhuQ2hkQlJ1Q21PWDhxaXBvbnNrUHhEMzVjSFZiRkRKdms5Qk44ZHd3Z25BS3Jydl8tLUN0SGRhSzBhODN4RVVJNkZCM3ZV?oc=5",
-        "time_str": "2026-12-02 15:12",
-        "timestamp": 1796195520.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "ETtoday新聞雲. . 【國民黨掉6縣市】鄭麗文鞠躬道歉了！　「九合一選舉結果未符合大家預期」 - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZFgxb1RDa0FyMVRIUm1KbVgwQ2k1bUFhSFRwYVVGRElIMmZMSG1QU29tRTN5U3N5bC1FcTJZMnJOMHUxZWo4RkN3c2ZEY2xMa3NETnBRQ1E1WmktWWlBcmtNdnlYQXRxcnkzeF9RNDQ3QUhCRlZ6eVpEU3pLSnJoQUFWTHRyYjVzOVVMYkszc193eXo5dXgtV1lkX041bm1JVDhXS2ZmZVA4eXlTMXJyRTNXR2lEeFl2Q1dvVkdXaFc3d3doLTc4azZ0WG54OFNaSnhJN0JpQ2xMeUxMQ0hvdm1PQndPVXQwdjlrbWsyNDJjei1GUDNNSzg5Xzl6dFBaS19tb3UySU0zR0FWZmNnVkZUU1VOa0I0Tzc2UGZfYW5QanhjazE3aW5lbzIyVDJ3dDZCOUVfN0JFazFNc3FkcGlBcm0ySVJGUDNOSGlFcE9fRlhfVnBoSWZvNXdWdXVUeFZsSHNyRkk5N0tqUG9GbWdhX09Vb2wzM3plbmpjUjZ5WWNlZTZxVHJqZ3pIWTV5a1l3SWtWSGpVMVpRV2dFb1h4RzB4Zl83ZHRtbWY1eUpWVmlNakQzLTF2VVg?oc=5",
-        "time_str": "2026-12-02 15:12",
-        "timestamp": 1796195567.0
-      },
-      {
-        "source": "信傳媒",
-        "bias_tag": "商業綜合／財經與政壇觀察導向",
-        "title": "鄭麗文在國民黨中常會率高層鞠躬致歉 是否下台仍未鬆口 - 信傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MRWs5LVNlRTVKMWJuSnVPWmZ5NTFEUFNtZjRtSU0zaW02TUdmWmp1eU1kYjVGUXRWX09yYldEOUxSRnBkQ2lPMWp6R2FTYmlOS05TYVRpb21PQQ?oc=5",
-        "time_str": "2026-12-02 15:30",
-        "timestamp": 1796196600.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "國民黨選舉失利 鄭麗文鞠躬道歉「未提辭職」 - 華視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jVkl2TFB1ZkFBeGhOakVsT0QybnIzekNGaEtSYVgtTmdVRkxBckNycTJjV2JGRXktRmRWNE9SdmVUTk0tVkk5Vjdwd0JWTXRRTFA0TUZ1Q1VmZ2lSbkNsQ1BMTi04dWw0MmJDdDY5LThvZw?oc=5",
-        "time_str": "2026-12-02 17:15",
-        "timestamp": 1796202900.0
-      },
-      {
-        "source": "BBC",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職 - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WbjNYc19QSVQ4M0tRZDJwZS1NUXpySjEtWkpvQ01ocGxSV09yNmM1aXFzU1hadFlXY3lEdzJrRXFlaDZ2VXp2TmFON2ZjMDlhSXV3WTZCNG9HX1ZhUDVySS1hd21BQWPSAWxBVV95cUxOcjNKaWNjTjM0SXZxc3diLW5lRW1tMWRrVGs0SnJEbkNNRVkzNE9xT1NubWE5NDBCNXVUbmRhc29HZGFvZ1k3ekVHWWFQQjR0WWM1UFl2Yjg3cnNaQXlhbXl3c2VJUHZ5WFJuYWo?oc=5",
-        "time_str": "2026-12-02 17:54",
-        "timestamp": 1796205282.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "藍營敗選鄭麗文鞠躬道歉 絕口不提下台反指賄選嚴重 網：爆破自己人 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40eEs0RjhJem4yai1XZnlFaWczeUtUTThpZnhkLWFLVFpwWmdzU3dJWXFFaV9EWTRTWkltZW5ldUZrdU5oYUQ2aVh3QnNkeC1jdE1UWEhndEEwN1p3b2Z5eTZqalpOVjUzNE5OSmswVdIBb0FVX3lxTE40eEs0RjhJem4yai1XZnlFaWczeUtUTThpZnhkLWFLVFpwWmdzU3dJWXFFaV9EWTRTWkltZW5ldUZrdU5oYUQ2aVh3QnNkeC1jdE1UWEhndEEwN1p3b2Z5eTZqalpOVjUzNE5OSmswVQ?oc=5",
-        "time_str": "2026-12-02 17:55",
-        "timestamp": 1796205320.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "黨內逼宮聲浪未歇！ 鄭麗文率一級幹部鞠躬致歉- 政治 - 華視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82Y1k3ejEwaTZFdGJzajhFdHd0YnhlcjRIWnl0VzZydFB1Yk5sVWJWVVpUOXR6QzhsQlNoYUJBUldvUFRmUU5uMW1UbTI5cFc4V2djbVpGMU41Q1ROSmFWOHByLWJsWHBhbzA1UFg5amZDZw?oc=5",
-        "time_str": "2026-12-02 18:15",
-        "timestamp": 1796206500.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "鄭麗文道歉堅不下台　拋盧韓補選清路障？2／選後首度中常會　鄭麗文鞠躬道歉！個人去留未鬆口 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ueHMxX2V4aWdEUm82LW5pUDkzcVRDQk5NMlowS1NfTThOTTFpeWJ2Q2FYc3V0d0QxN3Q3SFdTN3ZlN1I0SFZPSlFVWUozVFAtTTJZeXhNaGjSAV5BVV95cUxQaXBmcF9CTW1BdlotOV92bVZZWDVxYmVoOTNWdE5abEEwaXF2dzdWUTduSHMzQlFqMjZXUXJ2aTdwdTh3YURKMDN6QjVscUo3SUg3dUFNc3pMM2FCN0Z3?oc=5",
-        "time_str": "2026-12-02 18:23",
-        "timestamp": 1796206980.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "黨內逼宮！綠委替鄭麗文喊冤：站台不多卻要一人扛殺人誅心 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qYnJGLS1mSURzTm01NGlXY2dqX2ctM1F0Q1ZJNERyWS1wUEdGQnZaSG1Ldm1pbE91UkdpRjhoUTdRYzlnSG1BTDRtVknSAVJBVV95cUxQbUNEa3dRT1cxTm1xdDJMU1pvWk1vRjhCWjEzYWtyWlBoY3J2eGtmeWM2SjlSRWNKaHZ6UG9QbV9rQ0U3VXdhUDNublhTcXdYaldB?oc=5",
-        "time_str": "2026-12-02 18:55",
-        "timestamp": 1796208955.0
-      },
-      {
-        "source": "台灣好新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "盧秀燕、韓國瑜被點名補選！ 藍營人士：首推鄭麗文御駕親征台中 - 台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOTzJhcmhPLTJzaUV6TWNiZE53T2kwdEFWYU1UeGEyUE8zb1kzMlkxVXhmYjdka0RlMWdOTTFrR0dtU1VqRTB4SG1ZV1Z3ZWE4X3BMWUdfX0ZZc0pxQlkyaTdFSi03QlVVVUE3ZE1iT012aDN3ajBKT2FaZEdlTExuWU5Gd1ZvSWJyS3BRQ3B3OHJQLVNIZ3BiekgtdVRzMUNXd2NZczdveFBlR1ZrWTY2WWZKSTdFRjkyZVNhY0h4R2hORVUwdXBGd2drWXlJUDlFS25GeU9KbFZ5SW1WVE9fTEtGUDdoRU91OERKaTRYZms1RFZiWkpmanpIMC1tNzFHY1puN0tTeTVlSE91N2pUSENfN2NCOWx0X0Q5UzFCVS1XSUJXb3d3Q0RQSmVpeU5YSXpkTVpaZ2hma21td2xBeTBQeDZjUWNUOFMxTGZ0NHJtU0JsdHQ0Tk5SV18wMTNmY2ZaeTdudU82SURnMnJsRXAyRzVhU1dnQ1hRbHMwSUd3RGNWbTE3OERMZG1hRkNLMHFicmRUaTU1SXhvZERRVFVXX21FNU9oNG5Ebml3?oc=5",
-        "time_str": "2026-12-02 19:53",
-        "timestamp": 1796212407.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "鄭麗文遭逼宮！林俊憲喊「絕對不能辭職」：這條路恐怕難走了 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uUHZ2bmNySmNRVHNUZ3dPRnNmRjZ2WlFBYkl4eGE1ZmN0aXNFcnBJUTRIOUlVTHBOTFNieVhUYmJEeHVwdXd2V2VLSElFNWFaWVBGSUJ5aUFmT1Z4T2VOelBxZFVSSGpYYUHSAW9BVV95cUxPWUtMVTNQbU85OHF5dmdERHdKVVhNYW9SX0xOWnZsZlM2XzNreXBlRDJsWThXcnhwS1VoQTk1OEJ3ckVYTXJ3aEhubUJXWHBJMTlWcHVjbkpmLVZEeUtuUUtocDJFYVlaTFFQMUp0cms?oc=5",
-        "time_str": "2026-12-02 20:30",
-        "timestamp": 1796214637.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "批「五虎將」名單吃大將豆腐 陳學聖：鄭麗文應親征台中 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4060003",
-        "time_str": "2026-12-02 20:32",
-        "timestamp": 1796214720.0
-      },
-      {
-        "source": "自由時報電子報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "網連署鄭麗文下台 國民黨嗆：躲在匿名網站背後搞內鬥 - 自由時報電子報",
-        "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5661560",
-        "time_str": "2026-12-02 21:01",
-        "timestamp": 1796216460.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "傳30藍委擬逼宮鄭麗文？黃暐瀚揭「這2大咖」沒表態根本逼不下台 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85N1A5MDNsNjBwdTJBUUEzTmtQREFvclVENzR6Z2FZQjc5Rko3MU4wbzAyenhlVWZPSHc1dDRYMkFwaFZEOFlyddIBTEFVX3lxTE8yU00xSlRsbkNDUzdvWFRyeEZLRE5BRFQxTGhld1cteVpUVmxyQ1ExaDY3d0pXZFotZC1nTVFYOVlaVzd3TXlPaXFqUnA?oc=5",
-        "time_str": "2026-12-02 21:57",
-        "timestamp": 1796219820.0
-      },
-      {
-        "source": "自由評論網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "自由廣場》鄭麗文下台負責 國民黨團結再戰的起點 - 自由評論網",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Fb0tWZHo4ODQ2Vi1YTGU5ZFY4NkxqOG5hVVpHWjdXY09sY2JSYkpaUDZFc2Zia1VwSVlNdjBjckE2LUM1bjY4Vk0wLVVzX3kzTFNLemZPMUvSAV5BVV95cUxQb2NCVGNieHNfQjljaE5qcWdHaktld2NwR0dOVjAtTnd5aTJWWEc1cTE4Nk0zck9zNkZYMHVvSlFuT1ZXRTBaZkdyOUN5NjJwVlJ1YWhCc1ZlSDYzcWV3?oc=5",
-        "time_str": "2026-12-03 05:30",
-        "timestamp": 1796247000.0
-      },
-      {
-        "source": "梅花新聞網",
-        "bias_tag": "泛藍傾向",
-        "title": "鄭麗文下台連署上線！「老K天崩開局重生清黨」網站要求啟動主席補選 - 梅花新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uQThJQlFhMkRiNEdMOVBwcjFpUDcyVUJwT21jSzlWQUJxU3FZQWszZlFmVjVqMlFmdExtRURaZHBfMXViRWNJM29DbUVQRXo5WnVlOWdid0c?oc=5",
-        "time_str": "2026-12-03 08:16",
-        "timestamp": 1796256960.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "逆風挺鄭麗文！立委嘆「聯合倒鄭不公平」表態：殺人誅心 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XTEttemtYRjlaYWN1TWRKRTlSTE9vV25NTFZ0VU5RSG1fZDdrSEZIR3p3c2tSbUt6bDZTaHluX0hSdUlCcUpnLWI0Vk1mMVhSMEhz?oc=5",
-        "time_str": "2026-12-03 08:36",
-        "timestamp": 1796258160.0
-      },
-      {
-        "source": "Facebook",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【鄭麗文被藍委逼宮 中常委們力保：放下成見！現在不該找戰犯】\n雖然黨內有逼宮的聲音，但力挺鄭麗文的也大有人在！  （#豬頭皮） - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMixAVBVV95cUxOejQ1RkZPcWs0dTUyaTNOZTJHQ1dpNTBGV3NET2ZzSjJmbTRPMzQxNUl1aEdCQjJYQVlkN1hqWVM5c0pPemZ6UFl4clVFaUdsQmxYSTZYN25mWDNMenhZX2pIQ2d5UW1NU2xhQko5azQwY2ZqN1RGRHpXa05HaDZtT2ZCTG5WME8ycFM0LUhsZzVoQ0x6OUpyWmZzM052Vm4xbFlQRTlISnZjTXpSby1KVnlBV0NWQndHT3FKS0xKUk9YRmZTOVpjeHZaSkVTcFpObFJvWlhsZW1Jak9QZVQyTHN6WXFHVU5hbUttNmpqckRscU9oRlJlVFAxZVJTNGpUREpRYmdCVUh3NHREaVN3WnJUNFhhTklPLXY0ZU5JOHd2S2Zya3pLekJlaGk2bDd1bFZ4cUlCbzRqUWZ6MUk1anFITWgyWUIycGVVMGdZdTBITk9SZHd1dW5lSFVXaUpvc3FydEZUOW4taXVKNWtaSTBDb2o0OWhhODVsaXJuQlBETm5sSjczVWpOX1lfdWRnY1N4YVNaNzZoUGxDQmhwOWtwUTFhRWx0UHczaXdNNmg5VHNTdEZydlc2YkRFaUd3UXZULTZsYjVLMnQ5c2lQbkkzVk9sLXUtcXQ4YlQ2ZWc3MXJ4ZlFDOGtoRHhsLTZYS255UzkxR0hoemh2Z1UzcUZJdEFoY05ucWpSc3NWRUZrbFBSYmU1N1AyRHNXVEdkVGxneUItbkVxX2JEdmRya0RoWDREYWxiVEhCczUxdTlPYWNrUlNkXy0wWVd3SW9EdGZOOUl0V1hJSjZ5WDNmLW14VldqN3hTQlhQamx4UWVpWHlPOXUzR1l0RF81WjFfTF8wVGNnWjh6Tmw4YmVUZHRLLVVYNkZXQks4a3E0aXh4eUpkbmdxTzllY1dWcXliUlk5T2RTakNYMUFINko4S0xOdjk?oc=5",
-        "time_str": "2026-12-03 08:43",
-        "timestamp": 1796258603.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "慘丟6縣市不請辭！驚現「鄭麗文下台」連署網站：老K天崩開局重生清黨 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lSnhwVVEteU1OZ0xWYnZRU0xfMmlzUzkxWmlfSS1hMFZYYy0tUG8yQmZsQ0Y5MmgtWDdrNkFMYWxIRFBkWlo0WtIBTEFVX3lxTE9JUFZPMVR5dmFkbEY4OFVrYnZPSzFER2JUTGhaVzNWMTc3NjVoUTRxbGJNaGxFRU1HcExUdkFlTEd3YkVHeUZWSnN6QVQ?oc=5",
-        "time_str": "2026-12-03 08:44",
-        "timestamp": 1796258640.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "喊話鄭麗文下台！神秘網站累積近500則連署 他嘆：國民黨內腥風血雨 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02YkFub1owckw2Z3JDX1MzX0ZleTBrQ2dCNWpmZTV1cXZNYUpUYUdKdXJ0MnpqMHJyY19RUmxHTVlFdXNyM3FSdWpObWotYTl2RWo2U0NqLWdxWnM4aDJ3ZlozbmUwakstMUHSAW9BVV95cUxPUm85alZJVTBDRExXMmwtTVpoYkUyZWpUdHdManV2ZXdpdC0yMXN2eC1RSWJ5TFVTTXdTSWpUaUJjTDVOTkl3QnlpRU45a0JaQ3ZoUklDamx4YjRLcWdBUkEwTU5XNTVockJHSzFBTjg?oc=5",
-        "time_str": "2026-12-03 09:05",
-        "timestamp": 1796259944.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "藍營敗選鄭麗文該辭黨主席負責？ 最新調查「這選項」竟佔近7成.... - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-03/1075126",
-        "time_str": "2026-12-03 09:20",
-        "timestamp": 1796260839.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "網現「老K天崩開局重生清黨鄭麗文下台」連署喊話絕不接受赤化、紅統| 政治 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-03/1075160",
-        "time_str": "2026-12-03 10:16",
-        "timestamp": 1796264211.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "批「五虎將」名單吃大將豆腐 陳學聖：鄭麗文應親征台中 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43RC1fN0dOSnBabGZtU0N3U2djcDE0dWZYaTJCTFlJSWdfWTQ0Y3VIMi05cUIwUE1MWXpfMkRKdjdPTTZhaE5mYWlubkNMNTlZY2c?oc=5",
-        "time_str": "2026-12-03 10:32",
-        "timestamp": 1796265120.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "稱推韓、盧補選立委白日做夢陳學聖：鄭麗文御駕親征勝選證明能力| 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiSm1vWV9YVG51M1ktQWplMTNXX19CTG01NXFpTXpRS2RlMHM3V1ExUllRd1ZZS2Nuc2pTckFKTGwwREpSUnVmMTJjTW1xci1S?oc=5",
-        "time_str": "2026-12-03 10:50",
-        "timestamp": 1796266231.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "網連署鄭麗文下台 國民黨嗆：躲在匿名網站背後搞內鬥 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fNm5VaWl3Y2N2UzZ0RDlhN3Eta1FPQkRnQTBoRUZ1YmtCRjVVa1RRc2xzU016RU1EcFZEdTNuRVpEWkluci1KV19HcUZtTFhLRTVDUWt1TlVRakFtWlZZaTY0V2RLWjZEbmfSAW9BVV95cUxOQ0pDNmpxVVpzV0NPWDBOUkdlaEZRWTRYaVowVTJnbktGWTJDM2dnUFpnWUJrSTBjcWJZNGM4WGo0MlQ1VzJmMm9GdmxXX1Z5dkRVZ1MzSzlaWEVzYUc4NHU3TEd5M2poaDJHWUxnMFk?oc=5",
-        "time_str": "2026-12-03 11:01",
-        "timestamp": 1796266863.0
-      },
-      {
-        "source": "台灣中評網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "陳學聖： 鄭麗文應親征補選驗證兩岸路線 - 台灣中評網",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uWUJDNC1UQTYwODR5ZXdWWTREc3ZxUjUxeURwNVBwRUR2RnZJZTZaMk56TW5NbEYxd3ZIZHlwcU12d3hCRHNuT0JMc0x3Wm1JaWNMX2loT3YwazFLR05WMjlsU3pLMGJnelM4czJEMXM5OEx4MkJwLVVEd1NCdw?oc=5",
-        "time_str": "2026-12-03 11:31",
-        "timestamp": 1796268663.0
-      },
-      {
-        "source": "梅花新聞網",
-        "bias_tag": "泛藍傾向",
-        "title": "林俊憲聲援鄭麗文喊「戰到底」 網批：鄭無法藍白合、DPP當然挺 - 梅花新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tcVhDWllnVlYwdzFRaXQ2NlU5SzY5LWU2RFhXT3hHaTNxMzRoMkhvVmxvaWN0ekltSkhEeUxHaWtFRy1JeDRhaEJBbTZnaUtiVkZ4Q3pQTXA?oc=5",
-        "time_str": "2026-12-03 11:35",
-        "timestamp": 1796268900.0
       }
     ]
   }
