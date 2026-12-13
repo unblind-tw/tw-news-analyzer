@@ -1,5 +1,176 @@
 [
  {
+  "id": "20261213_1845",
+  "date_str": "2026-12-13 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "賴清德 落選人",
+  "headline": "Taiwan President Lai Hosts Dinner for Local Election Candidates",
+  "what_all_sides_report": "Following the local elections, President and Democratic Progressive Party (DPP) Chair Lai Ching-te (賴清德) hosted a dinner at the Grand Hotel on 13 December for 19 defeated county magistrate, mayoral and township mayoral candidates, out of 21 who were invited. Premier Cho Jung-tai (卓榮泰) also attended the event to encourage the candidates.",
+  "missed_if_blue_only": "The Democratic Progressive Party central party's concrete organizational regrouping plans, such as post-election strategy camps, and cross-party talent consultations, as well as detailed analysis of vote structures and local service energy transformations for defeated candidates in difficult districts.",
+  "missed_if_green_only": "Deep internal reviews of defeated regions and factional balance issues, as well as objective assessments of opposition criticisms regarding potential early preparations for the 2030 elections and consolidation of power.",
+  "nobody_explained": "How many of the 21 invited defeated candidates will receive substantive financial, policy, or organizational subsidies from the central party, or whether they have any obligation to contest upcoming legislative by-elections or local party branch elections.",
+  "source_trail": "ETtoday first reported on the post-election regrouping and planned dinner on 12 December at 09:09, with Nextapple News following up at 11:01, and extensive reporting by multiple outlets during the event on 13 December.",
+  "reliability_verdict": "President Lai Ching-te hosting the dinner and Puma Shen (沈伯洋)'s remarks on his next steps are confirmed facts, whereas speculations about early preparations for 2030 or cabinet appointments remain political inferences and media interpretations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Storm Media",
+     "UDN",
+     "CTi News"
+    ],
+    "summary": "Emphasised legislator Puma Shen's responses regarding a potential cabinet position and contesting the 2030 elections, alongside Premier Cho Jung-tai's remarks on ambitions."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk"
+    ],
+    "summary": "Emphasised President Lai Ching-te's gratitude and encouragement for the candidates to continue cultivating local support with party backing."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "Nextapple News",
+     "FTNN",
+     "NOWnews"
+    ],
+    "summary": "Reported detailed attendance figures, noting that 21 people were invited while Su Chiao-hui (蘇巧慧) took leave and Liang Yu-tzu (梁育慈) went abroad, alongside party post-election planning."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "梁育慈",
+    "en": "Liang Yu-tzu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "温世政",
+    "en": "Wen Shih-cheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "羅立邦",
+    "en": "Lo Li-pang",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 18,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 6,
+    "green": 15,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "賴清德宴請黨內落選人 親揭民進黨縣市長席次翻倍關鍵",
+    "url": "https://news.tvbs.com.tw/politics/4064708",
+    "time": "2026-12-13 18:05"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "宴請沈伯洋等縣市長落選人 賴清德：黨中央會協助他們深耕地方 | 羅立邦 | 新聞",
+    "url": "https://www.storm.mg/article/11190472",
+    "time": "2026-12-13 17:38"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "賴清德宴請19名落選戰將 會前曝這期許",
+    "url": "https://www.mirrormedia.mg/external/setn_1955120",
+    "time": "2026-12-13 17:39"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "落選戰將齊聚圓山 賴清德喊話：深耕地方、黨中央相挺",
+    "url": "https://newtalk.tw/news/view/2026-12-13/1076751",
+    "time": "2026-12-13 03:47"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "選輸仍要致謝！賴清德宴請落選19戰將：凝聚黨內向心力",
+    "url": "https://news.nextapple.com/politics/20261213/D01F9604A6F2FA421737BE8936BD3351",
+    "time": "2026-12-13 18:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "宴請九合一選戰遺珠 賴清德：黨將助未來爭取鄉親支持、給予建設地方機會",
+    "url": "https://www.ftnn.com.tw/news/604845",
+    "time": "2026-12-13 04:32"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Liang Yu-tzu 補上 (梁育慈)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Cho Jung-tai 補上 (卓榮泰)",
+   "Puma Shen 補上 (沈伯洋)",
+   "Su Chiao-hui 補上 (蘇巧慧)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-13 18:45"
+ },
+ {
   "id": "20261213_1145",
   "date_str": "2026-12-13 11:45",
   "period": "午報",
