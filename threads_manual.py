@@ -15,6 +15,11 @@
   每筆：request_id、類型、時間、dry_run、狀態、主文與第 2 則的 ID／連結／發佈後讀回的全文是否一致、錯誤原因。
   不記權杖。這個分支在公開庫，任何人都看得到（內容本來就是公開貼文）。
 
+每週成效（python threads_manual.py insights，GitHub Actions「Threads Insights」每週一 10:27 台北）：
+  用官方洞察 API（threads_manage_insights，12/13 dry-run 確認讀得到）讀晚報（threads-cards/posted.json）和手動貼文
+  （manual_posts.json）每篇的瀏覽、讚、回覆、轉發、引用，加上帳號的粉絲數和過去 7 天瀏覽，
+  存到 threads-manual 分支的 insights.json（保留最近 26 次）。營運不用再開 Threads 網頁查。
+
 本機測試：python tests/run_tests.py（tests/test_threads_manual.py，用假的 Threads API）
 """
 import hashlib
@@ -34,6 +39,9 @@ RECORD_FILE = "manual_posts.json"
 MAX_WEIGHT = 500          # Threads 官方上限 500 字元（emoji 以 UTF-8 位元組計，算法同 threads_post.text_weight）
 MAX_RECORDS = 200
 INSIGHT_METRICS = "views,likes,replies,reposts,quotes"
+INSIGHTS_FILE = "insights.json"
+MAX_SNAPSHOTS = 26
+ACCOUNT_METRICS = "views,likes,replies,reposts,quotes,followers_count"
 
 
 # ==========================================
@@ -109,8 +117,11 @@ class Records:
 
     def save(self, posts, message):
         data = (json.dumps({"posts": posts[:MAX_RECORDS]}, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+        return self.save_file(RECORD_FILE, data, message)
+
+    def save_file(self, name, data, message):
         tree = dict(self.tree)
-        tree[RECORD_FILE] = git("hash-object", "-w", "--stdin", data=data).decode().strip()
+        tree[name] = git("hash-object", "-w", "--stdin", data=data).decode().strip()
         listing = "".join(f"100644 blob {s}\t{n}\n" for n, s in sorted(tree.items()))
         tree_sha = git("mktree", data=listing.encode()).decode().strip()
         args = ["commit-tree", tree_sha, "-m", message] + (["-p", self.parent] if self.parent else [])
@@ -249,7 +260,81 @@ def run(req, api, wait, records, token, expected_username="unblindnews", sample_
 
 
 
+def metric_values(body):
+    """洞察 API 回傳 → {名稱: 數字}。時間序列（values）加總；總數（total_value）直接取。"""
+    out = {}
+    for d in (body or {}).get("data", []):
+        name = d.get("name")
+        if "total_value" in d:
+            out[name] = (d.get("total_value") or {}).get("value")
+        else:
+            vals = [v.get("value") for v in d.get("values") or [] if isinstance(v.get("value"), (int, float))]
+            out[name] = sum(vals) if vals else None
+    return out
+
+
+def collect_insights(api, token, uid, evening_posts, manual_posts, now=None):
+    """讀每篇洞察和帳號洞察，回傳一次快照。單篇讀不到就記錯誤、繼續下一篇（唯讀，不影響任何貼文）。"""
+    now = now or datetime.now(TW_TZ)
+    posts = [{"kind": "晚報", "id": p.get("id"), "media_id": p.get("media_id"), "posted_at": p.get("posted_at"),
+              "permalink": p.get("permalink"), "topic_tag": p.get("topic_tag"), "tag_group": p.get("tag_group")}
+             for p in evening_posts if p.get("media_id")]
+    posts += [{"kind": r.get("kind") or "手動", "id": r.get("request_id"), "media_id": r.get("main", {}).get("id"),
+               "posted_at": r.get("at"), "permalink": r.get("main", {}).get("permalink"), "topic_tag": r.get("topic_tag")}
+              for r in manual_posts if not r.get("dry_run") and r.get("main", {}).get("id")]
+    errors = 0
+    for p in posts:
+        try:
+            p.update(metric_values(api("GET", f"{p['media_id']}/insights", token, metric=INSIGHT_METRICS)))
+        except Exception as e:
+            p["error"] = str(e)[:200]
+            errors += 1
+    account = {}
+    try:
+        until = int(now.timestamp())
+        account = metric_values(api("GET", f"{uid}/threads_insights", token, metric=ACCOUNT_METRICS,
+                                    since=until - 7 * 24 * 3600, until=until))
+    except Exception as e:
+        account = {"error": str(e)[:200]}
+    return {"at": now.strftime("%Y-%m-%d %H:%M"), "account_7d": account, "posts": posts, "errors": errors}
+
+
+def insights_main():
+    token = os.environ.get("THREADS_ACCESS_TOKEN", "").strip()
+    if not token:
+        sys.exit("找不到 THREADS_ACCESS_TOKEN（GitHub Secrets）")
+    me = tp.api("GET", "me", token, fields="id,username")
+    if me.get("username") != tp.EXPECTED_USERNAME:
+        sys.exit(f"權杖帳號是 @{me.get('username')}，不是 @{tp.EXPECTED_USERNAME}，停止")
+    store = Records()
+    evening = tp.load_state().get("posted", [])
+    snap = collect_insights(tp.api, token, me["id"], evening, store.load())
+    old = []
+    sha = store.tree.get(INSIGHTS_FILE)
+    if sha:
+        try:
+            old = json.loads(git("cat-file", "blob", sha).decode("utf-8")).get("snapshots", [])
+        except (RuntimeError, ValueError, AttributeError):
+            old = []
+    data = (json.dumps({"snapshots": ([snap] + old)[:MAX_SNAPSHOTS]}, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+    store.save_file(INSIGHTS_FILE, data, f"insights {snap['at']}")
+    a = snap["account_7d"]
+    lines = [f"### Threads 每週成效（{snap['at']}）",
+             f"- 帳號：粉絲 {a.get('followers_count')}｜過去 7 天瀏覽 {a.get('views')}、讚 {a.get('likes')}、回覆 {a.get('replies')}"
+             + (f"｜⚠️ {a['error']}" if a.get("error") else ""),
+             f"- 讀了 {len(snap['posts'])} 篇，{snap['errors']} 篇讀不到",
+             "", "| 類型 | 期別／編號 | 發文時間 | 瀏覽 | 讚 | 回覆 | 標籤 |", "|---|---|---|---|---|---|---|"]
+    for p in snap["posts"][:30]:
+        lines.append(f"| {p['kind']} | {p.get('id')} | {p.get('posted_at')} | {p.get('views', '－')} | {p.get('likes', '－')} "
+                     f"| {p.get('replies', '－')} | {p.get('topic_tag') or ''} |")
+    lines.append(f"\n- 紀錄：https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'unblind-tw/tw-news-analyzer')}"
+                 f"/{BRANCH}/{INSIGHTS_FILE}")
+    tp.summary(lines)
+
+
 def main():
+    if sys.argv[1:2] == ["insights"]:
+        return insights_main()
     req = {
         "text": os.environ.get("MANUAL_TEXT", ""),
         "reply": os.environ.get("MANUAL_REPLY", ""),

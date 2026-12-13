@@ -171,5 +171,53 @@ check("輸入經環境變數傳入，不直接放進指令", "MANUAL_TEXT: ${{ i
       and "${{ inputs.text }}" not in wf.split("run: |")[-1])
 check("紀錄分支和晚報分開", tm.BRANCH != "threads-cards" and tm.RECORD_FILE != "posted.json")
 
+print("\n=== 七、每週成效（洞察） ===")
+
+
+class InsightAPI:
+    def __init__(self):
+        self.calls = []
+
+    def __call__(self, method, path, token, **params):
+        self.calls.append((method, path, dict(params)))
+        assert method == "GET", "洞察只可以讀"
+        if path == "BAD/insights":
+            raise RuntimeError("Threads API GET insights 失敗：HTTP 400｜media not found｜code 100")
+        if path.endswith("/threads_insights"):
+            return {"data": [{"name": "views", "period": "day", "values": [{"value": 100}, {"value": 50}, {"value": 7}]},
+                             {"name": "followers_count", "period": "day", "total_value": {"value": 3}},
+                             {"name": "likes", "period": "day", "total_value": {"value": 4}}]}
+        if path.endswith("/insights"):
+            n = int(path.split("/")[0][1:] or 0)
+            return {"data": [{"name": "views", "period": "lifetime", "values": [{"value": 10 * n}]},
+                             {"name": "likes", "period": "lifetime", "values": [{"value": n}]},
+                             {"name": "replies", "period": "lifetime", "values": [{"value": 0}]}]}
+        raise AssertionError(path)
+
+
+evening = [{"id": "20261212_1845", "media_id": "M5", "posted_at": "2026-12-12 19:20", "permalink": "p5", "topic_tag": "政治", "tag_group": "broad"},
+           {"id": "20261211_1845", "media_id": "BAD", "posted_at": "2026-12-11 18:59", "permalink": "pb", "topic_tag": "國民黨", "tag_group": "topic"},
+           {"id": "20261210_1845", "media_id": "", "posted_at": "x"}]
+manual = [{"request_id": "S04-20261219", "kind": "幕後文", "at": "2026-12-19 10:20", "dry_run": False, "main": {"id": "M7", "permalink": "p7"}, "topic_tag": "SideProject"},
+          {"request_id": "test", "kind": "測試", "at": "2026-12-13 09:07", "dry_run": True, "main": {}}]
+iapi = InsightAPI()
+snap = tm.collect_insights(iapi, TOKEN, "U1", evening, manual, now=NOW)
+by = {p["id"]: p for p in snap["posts"]}
+check("晚報和幕後文都讀；dry-run 和沒有 media_id 的不讀", set(by) == {"20261212_1845", "20261211_1845", "S04-20261219"}, str(list(by)))
+check("單篇數字：瀏覽、讚、回覆", by["20261212_1845"]["views"] == 50 and by["20261212_1845"]["likes"] == 5
+      and by["S04-20261219"]["views"] == 70, json.dumps(by["20261212_1845"], ensure_ascii=False))
+check("單篇讀不到：記錯誤、繼續讀下一篇", "error" in by["20261211_1845"] and snap["errors"] == 1 and "views" in by["S04-20261219"])
+check("類型分開記（晚報／幕後文）、晚報保留標籤組別", by["20261212_1845"]["kind"] == "晚報" and by["S04-20261219"]["kind"] == "幕後文"
+      and by["20261212_1845"]["tag_group"] == "broad")
+check("帳號：時間序列加總（過去 7 天瀏覽 157）、粉絲數取總數", snap["account_7d"]["views"] == 157 and snap["account_7d"]["followers_count"] == 3,
+      json.dumps(snap["account_7d"]))
+acct = [c for c in iapi.calls if c[1].endswith("threads_insights")][0][2]
+check("帳號洞察查過去 7 天（since／until）", acct["until"] - acct["since"] == 7 * 24 * 3600)
+check("全部都是 GET（唯讀）", all(c[0] == "GET" for c in iapi.calls))
+check("快照不含權杖", TOKEN not in json.dumps(snap, ensure_ascii=False))
+wf2 = open(os.path.join(SRC, ".github", "workflows", "threads_insights.yml"), encoding="utf-8").read()
+check("每週一台灣 10:27（UTC 02:27）、可手動執行", "cron: '27 2 * * 1'" in wf2 and "workflow_dispatch:" in wf2)
+check("和手動貼文同一個 concurrency（都寫 threads-manual 分支）", "group: threads-manual" in wf2 and "group: threads-manual" in wf)
+
 print(f"\n=== {sum(results)}/{len(results)} 通過 ===")
 sys.exit(0 if all(results) else 1)
