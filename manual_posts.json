@@ -1,0 +1,21 @@
+{
+ "posts": [
+  {
+   "request_id": "test-20261213-1",
+   "kind": "測試",
+   "at": "2026-12-13 09:07",
+   "dry_run": true,
+   "text_sha": "bf8fd0aef2101fb4",
+   "topic_tag": "SideProject",
+   "weight": {
+    "main": 45,
+    "reply": 37
+   },
+   "status": "dry_run_ok",
+   "main": {},
+   "reply": {},
+   "errors": [],
+   "insights": "可以讀：views=50、likes=0、replies=1、reposts=0、quotes=0"
+  }
+ ]
+}
