@@ -1,5 +1,220 @@
 [
  {
+  "id": "20261214_0745",
+  "date_str": "2026-12-14 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "國民黨 兩岸路線",
+  "headline": "KMT Faces Cross-Strait Policy Debate and Leadership Strife After Local Elections",
+  "what_all_sides_report": "Following the local elections, the Kuomintang (KMT) experienced a cross-Strait policy debate and leadership controversy. KMT Vice Chairman Chang Jung-kung (張榮恭) visited Beijing and met with China's Taiwan Affairs Office (TAO) Director Song Tao (宋濤) the day after the elections. This trip and party figures' responses sparked discussions on the party's future direction.",
+  "missed_if_blue_only": "The political effects of the Beijing visit and warnings that another defeat could narrow cross-Strait buffers.",
+  "missed_if_green_only": "Arguments for a concrete peace platform and calls for institutional rebuilding to reclaim cross-Strait discourse.",
+  "nobody_explained": "Neither side detailed the actual party reorganisation schedule after the elections nor the legal limits of peace proposals under current regulations.",
+  "source_trail": "Newtalk published a commentary on 10 December 2026 detailing the post-election trip to Beijing and internal reactions, followed by broader media coverage.",
+  "reliability_verdict": "The post-election cross-Strait policy debate within the Kuomintang (KMT) is a confirmed fact, whereas internal power struggles and future election predictions remain political commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "China Review News Agency",
+     "Meihua News",
+     "Storm Media"
+    ],
+    "summary": "Emphasised the need for the Kuomintang (KMT) to build concrete peace and end-state cross-Strait discourse, while arguing that internal opposition to party figures mirrors past factional disputes."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk"
+    ],
+    "summary": "Focused on the trip to Beijing the day after the elections and criticised the cross-Strait approach, warning that it would impact future presidential elections."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Highlighted warnings from commentators about deep institutional and strategic crises facing the Kuomintang (KMT)."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "張榮恭",
+    "en": "Chang Jung-kung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "胡幼偉",
+    "en": "Hu Yu-wei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張雅屏",
+    "en": "Chang Ya-ping",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "杜聖聰",
+    "en": "Tu Sheng-tsung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "邱毅",
+    "en": "Chiu Yi",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張亞中",
+    "en": "Chang Ya-chung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "朱蒲青",
+    "en": "Chu Pu-ching",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "何啟聖",
+    "en": "Ho Chi-sheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳國祥",
+    "en": "Chen Kuo-hsiang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李光儀",
+    "en": "Lee Kuang-yi",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 76,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 18,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 15,
+    "green": 4,
+    "white": 1,
+    "neutral": 2,
+    "unclassified": 8
+   }
+  },
+  "basis": {
+   "fulltext": 5,
+   "total": 30,
+   "note": "Full article text was read for 5 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "陳國祥觀點：國民黨必須奪回兩岸政策的話語權 | 陳國祥 | 評論",
+    "url": "https://www.storm.mg/article/11190471",
+    "time": "2026-12-14 05:40"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "禾流論壇》國民黨必須奪回兩岸政策的話語權（陳國祥）",
+    "url": "https://www.chinatimes.com/opinion/20261213002536-262104",
+    "time": "2026-12-13 19:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "朱蒲青觀點》選後第二天就奔北京 盧秀燕子弟兵開炮揭2028路線之爭",
+    "url": "https://newtalk.tw/news/view/2026-12-10/1076258",
+    "time": "2026-12-10 10:24"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "藍委：兩岸路線辯論 爭取民意認同",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BZWlNdTh5QU5rY3k5WXZhaFIzSmUxM3VrRmJzc3F3VnV5MW1SQ2h3YW83MzdCZWkxMk1IWFFoeWlZLU5oY25YQUZobWFFcGhjNHdOM3JlVWk2c1ZfaXdGQ9IBZkFVX3lxTE0tM1BHVVZuR0M3aFBkM3VsU1NVeXRHR3lZb2FDTFVzemNvUktmaGVEaXVjT3o3NDR5eEJMN3k3dF9jWl9rc3V3SFNoWkpPcWhiUG5ZaXRjREk5U0J2akFleklVcTQzQQ?oc=5",
+    "time": "2026-12-14 05:30"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "國民黨將面臨比「換柱」更難危機 杜聖聰點出5 大警訊",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnUVVTZ1dfTTQ0RVBmbkNZQ2ZzN3VDdWEwTWIzWVNUVlotS3U3Qm5RNFZmZk16dWdiQzRNZm8tN2RGU0EwZVJsTmV3?oc=5",
+    "time": "2026-12-13 11:24"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "國民黨內鬥再起？邱毅曝「倒鄭」內幕：選贏選輸都要她下台",
+    "url": "https://www.upmedia.mg/tw/focus/politics/276819",
+    "time": "2026-12-13 13:22"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文成敗在兩岸路線💥？王義川：這樣講沒錯吧~~【政治讀新術】精彩速看⚡20261210",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBReVRqYTJ0ODNWZXNscUV3MlhESHkzZ0ZPbnhGOWZ0a080NjgxVUtzTHZMa1A3UHNjUUQ4MG52YzZiVVo1SnVaUEZnNDdialp4V0pxLW82TGE?oc=5",
+    "time": "2026-12-12 18:20"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chang Jung-kung 補上 (張榮恭)",
+   "Song Tao 補上 (宋濤)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-14 07:45"
+ },
+ {
   "id": "20261213_1845",
   "date_str": "2026-12-13 18:45",
   "period": "晚報",

@@ -1,0 +1,274 @@
+{
+ "id": "20261214_0745",
+ "date_str": "2026-12-14 07:45",
+ "period": "早報",
+ "topic": "國民黨 兩岸路線",
+ "article_count": 30,
+ "fulltext_count": 5,
+ "excerpt_count": 5,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 2
+  },
+  "google": 41,
+  "bing": [
+   5,
+   11
+  ],
+  "bing_new": 11,
+  "relevant": 37,
+  "dropped": 15,
+  "relevance": "ai",
+  "fetchable": 7,
+  "tried": 5,
+  "page": 5,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：國民黨 兩岸路線\n**【多方對照事實摘要】**：國民黨於九合一選舉落幕後爆發兩岸路線之爭，副主席張榮恭選後第二天赴北京會見國台辦主任宋濤，引發黨內世代對立與主席去留爭議，黃健豪等青壯派公開質疑鄭麗文的兩岸路線恐衝擊2028大選，黨內則面臨是否需建構具體和平與安全終局論述的路線辯論。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍營內部檢討兩岸路線與綠營質疑親中路線交織\n\n**【當事人表態對照】**：\n- 🟦 張榮恭：以國民黨副主席身分赴北京會見宋濤，重申政策目標並主張推進國共兩黨交流機制。\n- 🟦 黃健豪：公開質疑鄭麗文兩岸路線並警告若舉行鄭習會將衝擊2028大選。\n- 🟦 胡幼偉：主張國民黨兩岸路線辯論不能避談終局，應增添和平保台或國家安全訴求。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n----|---|---|---\n- 泛藍傾向 | 中時新聞網、中國評論新聞、梅花新聞網、風傳媒 | 強調國民黨應建構具體終局與和平保台論述（如胡幼偉主張增添安全訴求），並指責倒鄭與換柱是同一批人（張雅屏說法）。 | 國民黨需奪回兩岸話語權並重建制度，化解親中疑慮以利2028勝選。\n- 泛綠傾向 | 自由時報、Newtalk新聞、自由評論網 |聚焦鄭麗文親中形象與選後第二天赴北京之爭議，批評其兩岸路線為反民主放棄國家主權的投降主義（自由評論網）。 | 國民黨親中路線與北京目標一致，將嚴重衝擊2028選情並引發內部路線之爭。\n- 泛白／第三勢力 | 匯流新聞網 | 引用杜聖聰說法點出國民黨將面臨比換柱更難危機的5大警訊（見匯流新聞網報導）。 | 國民黨正面臨制度失靈與路線模糊的深層危機。\n- 公媒／通訊社與商業綜合 | LIFE 生活網、taiwanreports、FTNN 新聞網、鉅聞天下、上報、翻爆、報新聞 Mega News、中華新聞雲／中華日報 | 探討國民黨若輸2028兩岸緩衝空間將縮小（taiwanreports社論），並報導邱毅指選贏選輸都要鄭麗文下台的內幕（上報報導）。 | 國民黨內部權力鬥爭與兩岸路線萎縮將對台灣政局造成深遠衝擊。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對張榮恭選後第二天赴北京會見宋濤一事，泛綠媒體《Newtalk新聞》解讀為黨內2028路線之爭的導火線，質疑為何事前安排該時間點並引發黃健豪開炮（見Newtalk新聞報導）；泛藍媒體《中國評論新聞》則將焦點放在張榮恭闡述國民黨兩岸路線的主張與實踐，強調其政策延續性（見台灣中評網報導）。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n本時段議題設定權由泛綠陣營與國民黨內部青壯派共同主導，透過捕捉副主席赴京與黨內大老示警，迅速將敗選檢討導向2028兩岸路線之爭；泛藍陣營則試圖透過學者投書轉移焦點至建構「和平保台」與終局論述，化解外界對親中路線的疑慮。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體多聚焦於黨內大老與學者對於「和平興台」應增添安全訴求的建言，卻淡化了選後第二天赴北京會見國台辦主任宋濤所引發的實質政治效應與社會疑慮 (見Newtalk新聞報導)。同時，對於地方首長如鍾東錦憂心2028若再敗將使兩岸緩衝空間縮小的警訊，多數藍媒未深入探討其對基層選情造成的實質衝擊 (見taiwanreports報導)。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中火力批判鄭麗文與張榮恭的親中路線為投降主義並放大黨內內鬥傳聞，卻忽略了藍營內部如張亞中等人主張以具體和平路線區隔民進黨的論述脈絡 (見中時新聞網報導)。此外，對於國民黨基層及學者提出的制度重建與奪回兩岸話語權之呼籲，綠媒亦未多加著墨 (見中時新聞網報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12-10 10:24由《Newtalk新聞》率先發布朱蒲青觀點，揭露選後第二天張榮恭赴北京及黃健豪開炮之內幕；隨後《taiwanreports》於12-11發表社論探討2028緩衝空間；12-12至12-14期間，中時新聞網、自由時報、風傳媒等藍綠媒體大量跟進，針對鄭麗文路線、「倒鄭」內幕與兩岸終局辯論展開跨陣營輿論交鋒。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自國民黨副主席張榮恭選後赴北京會見國台辦主任宋濤的公開行程，以及國民黨立委黃健豪等黨內人士對外公開的發言與政論投書。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭論兩岸路線與黨主席去留的同時，皆未明確交代國民黨中央在九合一敗選後的實際黨務改組時程表，亦未具體說明所謂「和平興台」論述在現行黨章與兩岸條例規範下的具體實踐法理限制。\n- **🛡️ 消息可靠度評分**：76分\n  - **具名來源（20/25分）**：核心說法包含黃健豪、張榮恭、邱毅、胡幼偉等具名政治人物與學者發言。\n  - **具體數據與文本（18/25分）**：引用了黨章政策綱領與具體專欄文章，但對於赴京行程的細節多為媒體詮釋。\n  - **跨陣營共識（20/25分）**：國民黨選後爆發兩岸路線之爭與黨內檢討為跨陣營共同確認的事實。\n  - **單一來源風險控管（18/25分）**：部分內鬥傳聞（如邱毅曝料）較依賴特定名嘴說法，存在單一來源風險。\n  - **查證結論**：國民黨選後因副主席赴京引發兩岸路線辯論為「已確認事實」，至於黨內權力鬥爭與2028勝敗預測則屬於「政黨推論與評論」。",
+ "sources": [
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "朱蒲青觀點》選後第二天就奔北京 盧秀燕子弟兵開炮揭2028路線之爭 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-10/1076258",
+   "time_str": "2026-12-10 10:24",
+   "timestamp": 1796869440.0
+  },
+  {
+   "source": "taiwanreports",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "社論 / 國民黨若輸2028 兩岸緩衝空間將進一步縮小 - taiwanreports",
+   "link": "https://taiwanreports.com/archives/1032215",
+   "time_str": "2026-12-11 11:01",
+   "timestamp": 1796958060.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "「換柱」與「倒鄭」是同一批人？藍考紀會主委揭10年來勝敗關鍵- 政治 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUa3VpTHBDcnd0T0NDbE4yenNxN0VaV1dPRS1DN1pXSUtubGZMWEtPVHoxNF9DaWhHUXZuenpEay1FZFVJeEoyQWFnTEhzbFRObDQ4RFAtV2Z6d3dUcmVETnBOZHNwVUZtWFh2Mk1B?oc=5",
+   "time_str": "2026-12-12 10:54",
+   "timestamp": 1797044050.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "鄭麗文親中形象恐衝擊2028選戰 藍營人士：「換柱」事件殷鑑不遠 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ybktWdFdGYVAxaVVyclVqTUtoVXhmRkdjS3JFQmpNUUpyMVFkMTdjbERnclZKdkdCMmxTYmhUMGpBM2o1UVBvWlpHSWFvTm9RRlY3UHZhaEZMemlMb3k1TkNReXF4V3R6clpsUHBXMNIBb0FVX3lxTE5ybktWdFdGYVAxaVVyclVqTUtoVXhmRkdjS3JFQmpNUUpyMVFkMTdjbERnclZKdkdCMmxTYmhUMGpBM2o1UVBvWlpHSWFvTm9RRlY3UHZhaEZMemlMb3k1TkNReXF4V3R6clpsUHBXMA?oc=5",
+   "time_str": "2026-12-12 12:23",
+   "timestamp": 1797049425.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "細數藍營近10年大選勝敗 張雅屏：國民黨不應妄想1事 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNOUQ0cFh0LU0zYWZHN3lJYWJ4ZUpjQUt6Z212R2s1MXVXaXkxTXlYeXVfeXJCU3d6cDJ3SkVrVVNNZkRjb3ZKNTBpdThfLTNBbEVPU2RyRExNNWlGbHplV1JSa3RLLUNNc3dqSURMZEFiMlNfMjF0WVFRN3pOU19IR2JwZnNFM0d0TGdrUU10WTgzdHc4U0VVUm1DQ29jTVBaMWxhODFXcWhOb21aNmYzdHIydGtUVUlZUlQyZE8yOEZidkMxMTBoOHdZRzNvQXU2NmJDdnhNT0xQV3I4YUlyRkxZZ3hIaVZfRjlfR05QZURVNUtjNHJ2bENRTXZzeUd4dXhoSnJlZ3VJOVlSaE1NMTl6emVaZ21zcFpqM19NS1pINzVlTGtObDVvc0NpNVV0eTcweWtSd1RmTFAtempXcE53NHVmUGNsZkE?oc=5",
+   "time_str": "2026-12-12 14:16",
+   "timestamp": 1797056160.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "張雅屏：倒鄭與換柱是相同的政治集團 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wNUZMM0tGTDRzOHp4Wkp5MndDbUF5cEVGNHJVYkh3UGhmV2t1eTF5SE9udXJLdVg5U1lzUGxrMDF5Z1VxTXo3cDZUd0RVQlNwQzNlUndDdjZlYjVHUDZLbW8yaWJZQWZpVWdINk1n?oc=5",
+   "time_str": "2026-12-12 15:51",
+   "timestamp": 1797061910.0
+  },
+  {
+   "source": "梅花新聞網",
+   "bias_tag": "泛藍傾向",
+   "title": "記者編輯部| 【梅花社論】決戰2028 突破民進黨兩岸議題認知戰 - 梅花新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yVjZwdkhhTzVzTzJ4c0RnazU1V3Nsdm9oV2hlTWplN0t4M29hOW9DUTFjbzIzbzhwY1J3MHdyTlp1NXJaZVluRnlXQkxQcFQ1WEVjU0FETzQ?oc=5",
+   "time_str": "2026-12-12 16:20",
+   "timestamp": 1797063600.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "鄭麗文成敗在兩岸路線💥？王義川：這樣講沒錯吧~~【政治讀新術】精彩速看⚡20261210 - FTNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBReVRqYTJ0ODNWZXNscUV3MlhESHkzZ0ZPbnhGOWZ0a080NjgxVUtzTHZMa1A3UHNjUUQ4MG52YzZiVVo1SnVaUEZnNDdialp4V0pxLW82TGE?oc=5",
+   "time_str": "2026-12-12 18:20",
+   "timestamp": 1797070804.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "時論廣場》兩岸路線辯論 不能避談終局（胡幼偉） - 中時新聞網",
+   "link": "https://www.chinatimes.com/opinion/20261212002699-262104",
+   "time_str": "2026-12-12 19:52",
+   "timestamp": 1797076327.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "中時社論》藍退綠進趨勢 國民黨要覺醒 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54NzZXLUpTWDFQQ3ZSWXpWd2pqX3BCRjlHbDVYZ1I1aUxoOUpBT3NDNkxwTEJ6RkFzSlVDa09zNngwZHZMblZfMUtNVFNGRkI4ZzZYbFh6Qi1FRFFnR2xBazItY1EyYU0?oc=5",
+   "time_str": "2026-12-12 22:00",
+   "timestamp": 1797084030.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "兩岸路線辯論 不能避談終局 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4V2Z3V0VKUG01Sk1RTnotUlBReGV5bl9RSEdsOGxVa3RUQ0RnallpMGltdzJOOWxWMl9VREVHcUI4WU1nVWc4S05iYVNkT2VJWnRsVGM2eEtrSE01M3Bsc29SMTh5REhLdVNN?oc=5",
+   "time_str": "2026-12-13 04:10",
+   "timestamp": 1797106200.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "國民黨比2016年更難救？學者揭5大警訊：2028恐重演慘劇- 政治 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LZEtua1lHQmlFRkh2c1AyMGVRSFNmTjNtVGFaMWNaME5BODdiMEFqVDI3UmFlc01aWW5pMnNzNC1KdnVWa0o3THpPVHQ3TmpmMDBEa202NEVnaTZueldXR2tfWTVRY1oxQk5hU1pB?oc=5",
+   "time_str": "2026-12-13 07:26",
+   "timestamp": 1797117970.0
+  },
+  {
+   "source": "鉅聞天下",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "候選人躲著主席還是輸：國民黨的黨牌已經比2016年更難救？ - 鉅聞天下",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tYTRJcWs3WTlTRG1CTHROY0x4a19FUWZMdGZ3eXMxOHJTc1ZsVzhETVJvdXo2OGRFMlZGVllaSzZNRE5BU1lud0V5RXZHZnR6NG01cnRjeTM2b1BnalE?oc=5",
+   "time_str": "2026-12-13 07:56",
+   "timestamp": 1797119760.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "國民黨比2016年更難救？學者揭5大警訊 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRnloYmdSSjduVFdGMlhSblNJQ3lzcWtPOUhtTHV6Z0kzcUxwLTBkVkZRNGs4Q2dLaXUtejBkUzl5QlhDaFM3WDEwQkU2UGVjNWlpNS01bVBycDR1RU5kZVlTXzRfQ2M?oc=5",
+   "time_str": "2026-12-13 10:37",
+   "timestamp": 1797129453.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "國民黨將面臨比「換柱」更難危機 杜聖聰點出5 大警訊 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnUVVTZ1dfTTQ0RVBmbkNZQ2ZzN3VDdWEwTWIzWVNUVlotS3U3Qm5RNFZmZk16dWdiQzRNZm8tN2RGU0EwZVJsTmV3?oc=5",
+   "time_str": "2026-12-13 11:24",
+   "timestamp": 1797132273.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "張亞中專欄》和平具體路線 國民黨的勝選途徑 - 中時新聞網",
+   "link": "https://www.chinatimes.com/opinion/20261213002401-262104",
+   "time_str": "2026-12-13 11:32",
+   "timestamp": 1797132720.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "國民黨內鬥再起？邱毅曝「倒鄭」內幕：選贏選輸都要她下台 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/276819",
+   "time_str": "2026-12-13 13:22",
+   "timestamp": 1797139320.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨內鬥再起？邱毅曝「倒鄭」內幕：選贏選輸都要她下台 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUUhuUFlMS0t4MVVJSzM3SVJQc1E4ZmJGSXdkYjREOVVraW9UeUhTMU5PcWltazF3US0zM1pWcHB1dzVJcVpLeWJJTUVVNWh3YlFZdXhOWndqenVrUy10VVVXV3hOX1Bpd1ZHU2dob1JzaEJ5SXZVODBxellJbDNNeXF2YXdSb3hpVGJOQWxJOHFPLTRPdWQyakljX2ZGYVdBaEJ4RkstMC1LbkNvWnFFSEZuSndFb1hOVENIZjZhaHZTS2pVLWRld0lfa2VRNTlDaFhwTFlYdThtS2ZmTERFMUY0RjZJdGdLTkUwMENCUnVraUdwWHdIRlF5RjhsQ29sdGFqZ3huYmhQZVpTUzh4VlcwV2FOdVBlaTFfQl82SzRNQTFpSDlqOGFud3lTZmFRTElMV1ljM1pHNzkzVWtadUQ3aXYwbkdQVUFYLVhMdlAwOXVFM3BLZVRsMnl0Um0x?oc=5",
+   "time_str": "2026-12-13 14:20",
+   "timestamp": 1797142800.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "海納百川》國民黨的出路在重建制度（何啟聖） - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PSjJsY1prZzhwVkRXTW9ibGJkQ0RDZmQxcC1QYk9FdEdCM3RmSjRqQ0lrUDFoX1ZkRmk1TEJ0M21SRGFkWkFTaXBNYy1mSkY2R21GOWxiU3U1dDhxWWZwMjNGRzlOVjA?oc=5",
+   "time_str": "2026-12-13 16:24",
+   "timestamp": 1797150262.0
+  },
+  {
+   "source": "自由評論網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "自由開講》鄭麗文的兩岸路線是反民主放棄國家主權的投降主義 - 自由評論網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5SkxKRk5tZWZHcjJ3emNBYWd6MVRneDdVOXlsa2FISXZJOHNSNEp1YmJNT3FSMldCYjBQYzdRcC1MdHhVUm9EbXoyUVlkR2pSWTFYalNmUU9QS2phaHRLLTJB0gFnQVVfeXFMT05kc3hpYlhNUlNNWGN6dHdkREJmdHNIR21DaHFwOHhSbTZhS0EwbE5Fc0ZXcWFZMFVUMkswcGlEZXVoVXI1QWhZaXhLcUdOc05feUtjZEdxRWJDNTUxcXNjU3FmSVpzRQ?oc=5",
+   "time_str": "2026-12-13 18:00",
+   "timestamp": 1797156000.0
+  },
+  {
+   "source": "翻爆",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "社論／藍退綠進趨勢 國民黨要覺醒 - 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DbEdRV3RXMFRKNjRTbmlncDc5WWJ3UDlta1Y4Yng0T1JMWV9xVkp4TDhXNmtsWE5hVE5EQzBpdGRmSnZRbU04MmJlNnFheTA?oc=5",
+   "time_str": "2026-12-13 18:02",
+   "timestamp": 1797156130.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨2028還有救？李光儀點名韓國瑜、侯友宜、李四川：藍營不能只靠一個人！ - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPWDhzVUVBRDhFVlJDa1pyRE0xWVdyOXE0NjFnUkNXeENBS3hBamZnU01DOHhWSzdZS1F5RWFma0FaSkowS0RLVlQ2R2t6LTJHRmZmZWhtSjBGVnVoZFJpeFB6WFE3NzZSMDdGT2VoVHdyT2tJb1NVSmtZMmd1TUxNZnlidjk5Y1N6dUtGQVdUVWRCM1VnTF9uS0dYNDA2dlVURm1LbERray12eHloRG9KZENzc0k4RkNQN0ZTRXh5V3JjSUU3YWRoT280Z21HVjBaN0hQZzduRDg1Rl80ZkVmVWpFSndicWtzME1sbTZNQ0hUMlU1OUw2TTNBclhFVzFpT0VfTHc0NGU5OTRteEtYel84MzZLcFNHVW9UN3luV3IxY3l0RmNic3RTUWlKOW1VWndPYlhlME8wZjB5Wm4xRnl3eXJpQWJyVGdXdjFhU0hLUXhlLVdIYTl3?oc=5",
+   "time_str": "2026-12-13 18:22",
+   "timestamp": 1797157360.0
+  },
+  {
+   "source": "報新聞 Mega News",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍退綠進不只是選舉警訊？ 國民黨真正的危機，是制度失靈、路線模糊與世代斷層 - 報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBeTdqdzBSSGktNUVyMkdVck54YlJqLWpCNVVyQVJUaXI4emh6OUxvRDcwWGY4Z1IzOS0tc09PbW0tXy1rOEF0bVBoaHBQSFNqdzRVRmt6TldRNjZLZkhHNkZsQmhzamNzeFE?oc=5",
+   "time_str": "2026-12-13 19:25",
+   "timestamp": 1797161124.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "禾流論壇》國民黨必須奪回兩岸政策的話語權（陳國祥） - 中時新聞網",
+   "link": "https://www.chinatimes.com/opinion/20261213002536-262104",
+   "time_str": "2026-12-13 19:30",
+   "timestamp": 1797161409.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "張亞中專欄》和平具體路線國民黨的勝選途徑- 時論廣場- 言論 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4UHNFRjZpZF8waC04Umg2bUpBMmlmX3F6RVlhQ2ZRYUgyS1A4OVVPQlhNWjJUUmMxRkNPa1RpSEhYa1R4YWhmSUF2TUcydzlMVDFMM21yaGF2T2l5STB4MnpCcGRBd28?oc=5",
+   "time_str": "2026-12-13 19:32",
+   "timestamp": 1797161558.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "〈社論〉雙城論壇：民進黨真心希望兩岸往來？ - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCcEI5bGhzWkJaY2xqdGxuUmMxVXdzSjRyNEV1MFUxa295U3VJU1VzSExkVEFGNDAtSHJ1bUR5eHljYUVVbWZFZnJTakZvX0gzT2c?oc=5",
+   "time_str": "2026-12-13 20:44",
+   "timestamp": 1797165889.0
+  },
+  {
+   "source": "台灣中評網",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+   "title": "關注：蔣萬安挾新民意辦雙城論壇 別具意義 - 台灣中評網",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JcV8tbHF2M0RXaVR4cm5qMENicG5YeGxIZnotaXY3RnlqcEtlRHR2WVN4aV9Cc3lCRTE1M2tEYU1nSzQxbG1Zdjd0dmVMSHVvNUk3U2FfeUdIaUZRVG5pWmFCaHRlV3Z2d2tmNnNDRmF6cW9wTVRxaVF0ZUJsZw?oc=5",
+   "time_str": "2026-12-14 00:19",
+   "timestamp": 1797178799.0
+  },
+  {
+   "source": "台灣中評網",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+   "title": "張榮恭： 國民黨兩岸路線的主張與實踐 - 台灣中評網",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yTGlTZjlDMV9rQXRMck5iRDRKcldONEw2dUNNOGZHckMxcG55Ukp1X2RQQzZfY3RGLUprN2otMGo5WWY1Q01OaVRKeW5KNlRld2Z5WUJaV3NfTjJOV0tqY2RNZE5Nc3czcXZzU2dfQXlRRVJBWVlkRG03WFk?oc=5",
+   "time_str": "2026-12-14 00:43",
+   "timestamp": 1797180195.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "藍委：兩岸路線辯論 爭取民意認同 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BZWlNdTh5QU5rY3k5WXZhaFIzSmUxM3VrRmJzc3F3VnV5MW1SQ2h3YW83MzdCZWkxMk1IWFFoeWlZLU5oY25YQUZobWFFcGhjNHdOM3JlVWk2c1ZfaXdGQ9IBZkFVX3lxTE0tM1BHVVZuR0M3aFBkM3VsU1NVeXRHR3lZb2FDTFVzemNvUktmaGVEaXVjT3o3NDR5eEJMN3k3dF9jWl9rc3V3SFNoWkpPcWhiUG5ZaXRjREk5U0J2akFleklVcTQzQQ?oc=5",
+   "time_str": "2026-12-14 05:30",
+   "timestamp": 1797197400.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "陳國祥觀點：國民黨必須奪回兩岸政策的話語權 | 陳國祥 | 評論 - 風傳媒",
+   "link": "https://www.storm.mg/article/11190471",
+   "time_str": "2026-12-14 05:40",
+   "timestamp": 1797198000.0
+  }
+ ]
+}
