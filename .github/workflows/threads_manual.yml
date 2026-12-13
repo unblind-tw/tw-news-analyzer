@@ -1,0 +1,75 @@
+name: Threads Manual Post
+
+# Threads 手動貼文（每週幕後文等）：用官方 Threads API 發，不用瀏覽器（《程式維護交接單20261213v1》第二節）。
+# 只能手動執行（workflow_dispatch）。排程 S04 在使用者於對話中回「發」之後，用 GitHub API 觸發這個流程。
+# dry_run 預設 true：只檢查字數、話題標籤、權杖帳號、發文額度，試讀洞察權限，不發文。
+# 失敗就停，不重試。紀錄在 threads-manual 分支的 manual_posts.json（和晚報的 threads-cards 分開）。
+run-name: "Threads 手動貼文 ${{ inputs.kind }} ${{ inputs.request_id }} dry_run=${{ inputs.dry_run }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "主文（最多 500 字，emoji 以 UTF-8 位元組計）"
+        required: true
+      reply:
+        description: "第 2 則（掛在主文底下；可留空）"
+        required: false
+        default: ""
+      topic_tag:
+        description: "話題標籤（1–50 字，不可含 . & 空白；可留空）"
+        required: false
+        default: ""
+      kind:
+        description: "類型（紀錄用）"
+        required: false
+        default: "幕後文"
+      dry_run:
+        description: "true＝只檢查、不發文"
+        type: boolean
+        required: false
+        default: true
+      request_id:
+        description: "對應用的編號（例如 S04-20261219）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads-manual
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      # 輸入一律經環境變數傳給程式，不直接放進指令，避免文字裡的符號被當成指令
+      - name: 手動貼文
+        env:
+          MANUAL_TEXT: ${{ inputs.text }}
+          MANUAL_REPLY: ${{ inputs.reply }}
+          MANUAL_TOPIC_TAG: ${{ inputs.topic_tag }}
+          MANUAL_KIND: ${{ inputs.kind }}
+          MANUAL_DRY_RUN: ${{ inputs.dry_run }}
+          MANUAL_REQUEST_ID: ${{ inputs.request_id }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "News Analyzer Bot"
+          python threads_manual.py

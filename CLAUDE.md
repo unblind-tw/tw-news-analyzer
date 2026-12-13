@@ -17,11 +17,12 @@
 | media_spectrum.json | 媒體光譜（藍／綠／白／公媒商業），官網、英文版、LINE 機器人共用 |
 | app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |
 | threads_post.py、threads_card_template.html | 晚報自動發 Threads（含圖卡） |
+| threads_manual.py | Threads 手動貼文（每週幕後文）：官方 API 發主文＋第 2 則，只能手動執行「Threads Manual Post」（dry_run 預設 true）；失敗不重試；紀錄在 **threads-manual 分支**的 manual_posts.json。**Threads 上不再用任何瀏覽器自動化**（使用者 12/13 決定） |
 | en_distribution.py | 英文版發送：Bluesky 每期一則、Buttondown 電子報每晚一封、每週追蹤訂閱數和追蹤者數。紀錄寫在 **en-outbox 分支**（posted_en.json、newsletter_en.json、weekly_en.json），不改 main |
 | news_history.json、news_history_en.json | **報告資料，機器人每天自動推 3 次，PR 不可以改** |
 | archive/ | 每期報告的永久封存（archive/YYYYMM/<id>.json＋archive/index.json），機器人每期自動寫入；官網單期報告頁 /r/<id> 和網站地圖讀這裡。**PR 一般不要改**（12/10 第一次從 git 歷史補齊，用 scripts/backfill_archive.py） |
 | tests/ | 離線測試；tests/data 是固定的資料快照 |
-| .github/workflows/ | auto_news（早中晚報）、english_distribution（早中晚報跑完後接著發英文版）、english_weekly（每週一 10:17 追蹤）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
+| .github/workflows/ | auto_news（早中晚報）、english_distribution（早中晚報跑完後接著發英文版）、english_weekly（每週一 10:17 追蹤）、threads_manual（手動貼文）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
 
 ## 開關（GitHub Variables，不在程式裡）
 
