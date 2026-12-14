@@ -1,5 +1,165 @@
 [
  {
+  "id": "20261215_0745",
+  "date_str": "2026-12-15 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "盧秀燕 2028",
+  "headline": "Lu Shiow-yen Discusses 2028 Bid as Lee Shu-chuan Confirms Meeting",
+  "what_all_sides_report": "Taichung Mayor Lu Shiow-yen (盧秀燕) is scheduled to leave office on 25 December and has reportedly held private meetings with key political figures, including Han Kuo-yu (韓國瑜) and Lee Shu-chuan (李四川), regarding a potential 2028 presidential run. Lee Shu-chuan confirmed that he and Lu met to discuss election matters. Meanwhile, the opposition Taiwan People's Party (TPP) chair Ko Wen-je (柯文哲) stated that Lu is a suitable candidate and suggested she consult TPP chair Huang Kuo-chang (黃國昌) if she decides to run.",
+  "missed_if_blue_only": "The negative impact of the Kuomintang losing six governing local jurisdictions and its Taichung stronghold in the 2026 local elections on Lu Shiow-yen's 2028 presidential bid.",
+  "missed_if_green_only": "The specific details emphasised by Lee Shu-chuan that the meeting was primarily to thank him for helping with the elections and to express hope that the Kuomintang would unite to win the race.",
+  "nobody_explained": "Lu Shiow-yen did not explicitly confirm or deny her intention to run when questioned by reporters, calling instead for a focus on municipal governance. All claims of an official announcement before New Year or Lunar New Year remain internal evaluations and speculation by political camps and media without confirmation from Lu herself.",
+  "source_trail": "The discussion began with an analysis by UDN on 12 December, followed by reports on Ko Wen-je's remarks on 13 December. On 14 December, New Taipei City Mayor-elect Lee Shu-chuan confirmed the meetings during a tea party.",
+  "reliability_verdict": "It is a confirmed fact that Lu Shiow-yen met with Lee Shu-chuan to discuss the 2028 election. However, the exact timeline of any announcement and potential joint tickets remain in the realm of political speculation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTi News",
+     "CTWANT",
+     "China Review News Agency",
+     "TVBS"
+    ],
+    "summary": "Emphasised Lu Shiow-yen's active preparations for 2028, highlighting Lee Shu-chuan's confirmation of their meeting and calls for party unity."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "FTV News",
+     "TaiSounds",
+     "Newtalk",
+     "SETN",
+     "Liberty Times"
+    ],
+    "summary": "Focused on Lu Shiow-yen's political movements and internal party power dynamics, analysing Ko Wen-je's remarks regarding the opposition."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "Z.Media",
+     "MNews",
+     "ETtoday",
+     "CTS",
+     "Nextapple News"
+    ],
+    "summary": "Reported on Lee Shu-chuan confirming the meeting with Lu Shiow-yen to discuss electoral affairs and 2028 planning, alongside analyst commentary on pan-blue and pan-white interactions."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 7,
+    "white": 0,
+    "neutral": 13,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "備戰2028！李四川證實盧秀燕北上私下拜會 盼國民黨團結勝選",
+    "url": "https://news.tvbs.com.tw/politics/4065065",
+    "time": "2026-12-14 14:46"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "證實盧秀燕北上拜會談2028！ 李四川：希望國民黨團結打贏選戰 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/511287/",
+    "time": "2026-12-14 13:01"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "柯要盧秀燕選2028先找黃國昌 他揭3算計",
+    "url": "https://www.mirrormedia.mg/external/setn_1955797",
+    "time": "2026-12-15 06:35"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "迎戰2028》賴士葆：再拖就不用選了",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10eTN4SWY1QWRQd1hoU0twR2lVdXZsZy04RlhEcVRDbk5QQlJscmxfcFJuM1VaY3l2X0Z1ZmpGWHhyaDFrczU4WGJaUWYwOFl0WFZTZ0hydzE4NHFaOEd1WtIBZkFVX3lxTE8zZThGUHZvcHBLQjBZQThGemM5ZVpxcTRHNG1fQXFaMzN1S3BFendya1BvSmtKZHFTNVpuZFVNRmlPdUl2YzB6Zl9tTEIzakM0cDR0TC1LR3lZVDJ4TkwxbV9VWEozUQ?oc=5",
+    "time": "2026-12-15 05:30"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕北上拜會 李四川證實針對2028交換意見",
+    "url": "https://www.nownews.com/news/6900764",
+    "time": "2026-12-14 18:11"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "證實盧秀燕北上拜會 李四川：交換對2028意見",
+    "url": "https://news.nextapple.com/politics/20261214/9B91E179A34E8D0C9CC6DE9B6630DAB6",
+    "time": "2026-12-14 18:10"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Han Kuo-yu 補上 (韓國瑜)",
+   "Lu Shiow-yen 補上 (盧秀燕)",
+   "Lee Shu-chuan 補上 (李四川)",
+   "Huang Kuo-chang 補上 (黃國昌)",
+   "Ko Wen-je 補上 (柯文哲)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-15 07:45"
+ },
+ {
   "id": "20261214_1845",
   "date_str": "2026-12-14 18:45",
   "period": "晚報",
