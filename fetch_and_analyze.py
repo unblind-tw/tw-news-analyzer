@@ -896,6 +896,22 @@ def fix_leaks_and_labels(text):
     return text
 
 
+BLIND_WRAP_RE = re.compile(r"^(\s*[-*]\s*\**只看泛[藍綠][^：:\n]*?[：:]\**\s*)（(.+)）\s*$", re.M)
+
+
+def unwrap_blindspot_parens(text):
+    """盲點整段被包在全形括號裡（照抄提示詞的「（寫…，附出處）」格式，12/14 試跑發生過）：拿掉最外層括號。
+    只在最外層括號真的包住整段時才拿（中間括號不會先歸零）。"""
+    def repl(m):
+        inner, depth = m.group(2), 0
+        for ch in inner:
+            depth += (ch == "（") - (ch == "）")
+            if depth < 0:
+                return m.group(0)
+        return m.group(1) + inner if depth == 0 else m.group(0)
+    return BLIND_WRAP_RE.sub(repl, text)
+
+
 def sanitize_report(text):
     """清除 AI 暴衝輸出的連續空白（曾單期塞入 200 萬個空白，官網資料膨脹到 11MB），並去除行尾空白。"""
     text = re.sub(r"[ \t　]{8,}", " ", text or "")
@@ -904,6 +920,7 @@ def sanitize_report(text):
     # AI 偶爾照抄提示詞裡的「第一句具體指出」「第二句補充」寫作指示（12/2 晚報發生過），這裡拿掉
     text = re.sub(r"第[一二三]句(?=具體|指出|補充|說明|[：:])(?:具體)?(?:指出|補充|說明)?[：:，,]?", "", text)
     text = fix_leaks_and_labels(text)
+    text = unwrap_blindspot_parens(text)
     return text.strip()
 
 
@@ -1275,7 +1292,7 @@ def find_blindspot_citation_problems(report_md):
                     bad.append(key)
         if bad:
             issues.append({"quote": label, "by": "rule", "kind": "blindspot", "source_says": "",
-                           "problem": f"「{label}」的出處寫了{'、'.join(bad)}，這些是同陣營媒體；同陣營媒體有報，就不能說這個陣營的受眾看不到"})
+                           "problem": f"的出處寫了{'、'.join(bad)}，這些是同陣營媒體；同陣營媒體有報，就不能說這個陣營的受眾看不到"})
     return issues
 
 
@@ -1538,7 +1555,7 @@ def build_feedback(missing, issues):
             continue
         if kind == "blindspot":
             lines.append(
-                f"- 盲點寫錯：{it['problem']}。盲點只能寫該陣營報導（資料一的標題與導言、資料二的摘錄）都沒提到的內容，"
+                f"- 盲點寫錯：「{it['quote']}」{it['problem']}。盲點只能寫該陣營報導（資料一的標題與導言、資料二的摘錄）都沒提到的內容，"
                 "出處括號要寫「其他陣營」有報導這件事的媒體；不能確定時改寫成「本次收集到的○○報導較少提到」，"
                 "找不到真正的落差就寫「本期兩邊報導重點相近，未見明顯資訊落差。」"
             )

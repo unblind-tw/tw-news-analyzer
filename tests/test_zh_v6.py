@@ -7,7 +7,7 @@
 2. 提示詞用的人物清單：現任職務、卸任者、黨籍符號。
 3. 當事人表態 🟦🟩⬜ 照黨籍改正：只改符號、不動 🏛️、一行兩人或不認識的人不改、只改當事人表態那一段。
 4. 「職位＋別人的名字」「卸任者＋現任職稱」抓得到，「前／創黨／時任」不誤判；最後手段加「前」。
-5. 盲點出處引同陣營媒體抓得到（含中時、三立等簡稱），引其他陣營或公媒不算。
+5. 盲點出處引同陣營媒體抓得到（含中時、三立等簡稱），引其他陣營或公媒不算；整段包在括號裡會拿掉最外層。
 6. 30 期快照：新檢查不會出錯；改符號前後除了符號一字不差；「未見明顯資訊落差」的寫法通過必要欄位檢查。
 7. 提示詞有新規則（第 9～11 條、資料三、人物對照），舊的「公媒查證細節」寫法拿掉了。
 """
@@ -110,7 +110,7 @@ def probs(blue, green):
 
 
 check("盲點：藍白盲點引中時 → 抓到", len(probs("政院說明補助（見中時、自由時報報導）。", "國民黨質疑（見聯合報報導）。")) == 1)
-check("盲點：藍白盲點引泛白媒體 → 抓到", any("只看泛藍" in p["problem"] for p in probs("x（見中央社、上報報導）。", "y（見TVBS報導）。"))
+check("盲點：藍白盲點引泛白媒體 → 抓到", any("只看泛藍" in p["quote"] for p in probs("x（見中央社、上報報導）。", "y（見TVBS報導）。"))
                                      == ("white" == fx.MEDIA_RULES["media"]["上報"]["camp"]))
 check("盲點：綠營盲點引三立 → 抓到", [p["quote"] for p in probs("x（見自由時報報導）。", "國民黨質疑（見三立等報導）。")]
       == ["只看泛綠媒體的受眾盲點"])
@@ -119,6 +119,16 @@ check("盲點：引其他陣營和公媒 → 沒問題", not probs("政院說明
 check("盲點：沒有出處 → 不判斷", not probs("本期兩邊報導重點相近，未見明顯資訊落差。", "本期兩邊報導重點相近，未見明顯資訊落差。"))
 check("盲點：問題種類是 blindspot", all(p["kind"] == "blindspot" for p in probs("x（見中時報導）。", "y（見民視報導）。")))
 check("盲點：簡稱都對得到光譜", all(fx.SHORT_OUTLETS[k] in fx.MEDIA_RULES["media"] for k in fx.SHORT_OUTLETS))
+
+# 盲點整段包在全形括號裡（照抄提示詞格式）→ 拿掉最外層括號
+W = "- **只看泛藍／泛白媒體的受眾盲點**：（綠營報導細節。（見上報、三立新聞報導）另一事較少呈現。（見more-news報導））"
+check("括號：整段包住 → 拿掉最外層", fx.unwrap_blindspot_parens(W)
+      == "- **只看泛藍／泛白媒體的受眾盲點**：綠營報導細節。（見上報、三立新聞報導）另一事較少呈現。（見more-news報導）")
+for keep in ["- **只看泛綠媒體的受眾盲點**：國民黨說明（見聯合報報導）。另一事（見TVBS報導）。",
+             "- **只看泛綠媒體的受眾盲點**：（見聯合報報導）中間（見TVBS報導）",
+             "- **事實**：（整段括號但不是盲點）"]:
+    check("括號：沒有整段包住就不動", fx.unwrap_blindspot_parens(keep) == keep, keep[:30])
+check("括號：sanitize_report 會處理", "：（綠營" not in fx.sanitize_report(W))
 
 fb = fx.build_feedback([], fx.find_role_problems("民眾黨主席柯文哲") + probs("x（見中時報導）。", "y（見TVBS報導）。"))
 check("退回說明：職稱、盲點都有寫", "職稱寫錯" in fb and "盲點寫錯" in fb and "未見明顯資訊落差" in fb)
@@ -135,6 +145,8 @@ for e in history:
     emoji_hits += n
     if EMOJI_RE.sub("", new) != EMOJI_RE.sub("", rep) or len(new) != len(rep):
         emoji_text_changed.append(e.get("id"))
+check("快照：括號處理不改任何一期（快照沒有整段包住的盲點）",
+      all(fx.unwrap_blindspot_parens(e["report"]) == e["report"] for e in history))
 print(f"   快照 30 期：職務問題 {role_hits}、盲點引同陣營 {blind_hits}、陣營符號改正 {emoji_hits}")
 check("快照：改符號只動符號", not emoji_text_changed, "、".join(emoji_text_changed))
 sample = history[0]["report"]
