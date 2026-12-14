@@ -1,5 +1,183 @@
 [
  {
+  "id": "20261214_1845",
+  "date_str": "2026-12-14 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "黃國昌 鄭麗文",
+  "headline": "Taiwan People's Party Chair Huang Kuo-chang Blasts KMT's Cheng Li-wun in Hot-Mic Remark",
+  "what_all_sides_report": "Taiwan People's Party (TPP) chair Huang Kuo-chang (黃國昌) criticized the Kuomintang (KMT) during a radio interview, accusing the party of stalling communication and failing to align cross-strait policy views. During a commercial break, an open microphone captured Huang alleging that KMT chair Cheng Li-wun (鄭麗文) was busy hiring internet trolls and key opinion leaders to spin messages. The remarks sparked widespread political reactions across media outlets.",
+  "missed_if_blue_only": "The downstream political impact of KMT vice-chair Lee Chien-lung (李乾龍) and deputy secretary-general Li Che-hua (李哲華) offering their resignations pending deployment, which was downplayed in some reports to protect the party's image.",
+  "missed_if_green_only": "That Huang Kuo-chang mentioned during the interview that internal divisions and strong dissenting voices remain within the TPP regarding cooperation with the KMT for the 2028 elections.",
+  "nobody_explained": "First, the statutory reorganisation procedures for KMT central party officials following their defeat in the local elections have not yet been completed. Second, Huang Kuo-chang's accusation regarding internet trolls and key opinion leaders constitutes a political claim without objective third-party evidence such as financial flows or contracts.",
+  "source_trail": "The story began on 14 December 2026 at 01:01 when FTNN first published an online report detailing the interview, followed by widespread coverage and the broadcast of the open-microphone clip during the afternoon.",
+  "reliability_verdict": "Huang Kuo-chang's public statements during the interview and commercial break are confirmed facts. However, the allegation that Cheng Li-wun hired internet trolls after the election remains an unverified political accusation and single-party claim.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's criticism of the KMT's communication window closing, the need for cross-strait policy consensus, and highlighted the awkward moment when the host reminded Huang that his remarks during the commercial break were being broadcast."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "TaiSounds",
+     "Newtalk",
+     "Liberty Times",
+     "Mirror Media",
+     "Mirror Daily",
+     "SETN"
+    ],
+    "summary": "Amplify Huang Kuo-chang's unscripted hot-mic comments about Cheng Li-wun hiring internet trolls, criticising him for turning on his allies and political betrayal."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "NOWnews",
+     "Z.Media",
+     "FTNN",
+     "CM Media",
+     "Up Media"
+    ],
+    "summary": "Detailed the verbatim transcript of the interview and the sudden commercial break incident, while noting the stalled state of local grassroots and party operations within the KMT."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "尹乃菁",
+    "en": "Yin Nai-ching",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李哲華",
+    "en": "Li Che-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹凌瑀",
+    "en": "Chan Ling-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 28,
+   "counts": {
+    "blue": 6,
+    "green": 11,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 28,
+   "note": "Full article text was read for 7 of 28 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌專訪廣告時間「大搖頭」狂噴鄭麗文：選完忙找網軍洗訊息",
+    "url": "https://news.tvbs.com.tw/politics/4065108",
+    "time": "2026-12-14 16:37"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "批藍聯繫窗口歇業 白主席突爆：鄭麗文現在忙找網軍洗訊息",
+    "url": "https://www.chinatimes.com/realtimenews/20261214002788-260407",
+    "time": "2026-12-14 14:12"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "黃國昌學姊叫得多甜、刀就捅得多深！詹凌瑀狠批：燈是他送的、關燈的也是他，廣告時間那句才是真心話",
+    "url": "https://www.fountmedia.io/article/454255",
+    "time": "2026-12-14 18:20"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "黃國昌脫口：鄭麗文選後忙找KOL、網軍洗訊息 嗆問「有何理由相信她？」",
+    "url": "https://www.taisounds.com/news/content/71/315142",
+    "time": "2026-12-14 18:03"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌廣告時間突脫口嗆鄭麗文「忙找網軍洗訊息」 尹乃菁急出聲提醒- 政治",
+    "url": "https://news.cts.com.tw/cts/politics/202612/202612143111866.html",
+    "time": "2026-12-14 17:16"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "黃國昌廣告時間突開嗆！ 「鄭麗文最忙的是找網軍洗訊息」",
+    "url": "https://www.ettoday.net/news/20261214/3288535.htm",
+    "time": "2026-12-14 15:25"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Li Che-hua 補上 (李哲華)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Lee Chien-lung 補上 (李乾龍)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-14 18:45"
+ },
+ {
   "id": "20261214_1145",
   "date_str": "2026-12-14 11:45",
   "period": "午報",
