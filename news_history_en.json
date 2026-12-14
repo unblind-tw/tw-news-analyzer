@@ -1,5 +1,181 @@
 [
  {
+  "id": "20261214_1145",
+  "date_str": "2026-12-14 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "台中市立委補選",
+  "headline": "Taiwan People's Party Figures Eye Taichung Legislative By-Election",
+  "what_all_sides_report": "Following the local elections, the Taichung City 7th district legislative seat is vacant after Ho Hsin-chun (何欣純) was elected mayor. Taiwan People's Party city councilor Chiang Ho-shuh (江和樹) expressed willingness to accept party nomination for the by-election and called for the blue and white camps to use polling to determine a single candidate, while the governing Democratic Progressive Party (DPP) emphasized full support for its candidate.",
+  "missed_if_blue_only": "An online commentator reviving past controversies involving Chiang Ho-shuh and warning of potential internet challenges, alongside the organizational mobilization pressure expressed by Democratic Progressive Party member-elect Ho Hsin-chun to fully support the green camp's candidate.",
+  "missed_if_green_only": "The organizational details of a private discussion between Taiwan People's Party Secretary-General Chou Yu-hsiu (周榆修) and Chiang Ho-shuh, alongside the specific strategic division within the party regarding blue-white cooperation. It also omitted the Kuomintang's practical difficulties regarding internal reviews and nomination hurdles for the Taichung legislative by-election.",
+  "nobody_explained": "The formal legal schedule and voting date for the legislative by-election left vacant by Ho Hsin-chun's election as mayor, nor did they provide any official response from the local Kuomintang branch regarding whether it has an established nominee or comparison polling for the constituency.",
+  "source_trail": "The story originated from TVBS, which reported on 13 December at 11:19 that Ko Wen-je (柯文哲) named Chiang Ho-shuh and disclosed a private discussion during a party training camp.",
+  "reliability_verdict": "Chiang Ho-shuh's expression of intent to run and the Taiwan People's Party consultations are confirmed facts. Whether blue-white polling can proceed smoothly and the final Kuomintang nomination remain unconfirmed party speculations and pending subsequent negotiations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS",
+     "UDN",
+     "China Times",
+     "Storm Media",
+     "CTi News"
+    ],
+    "summary": "Emphasised the Taiwan People's Party moves toward the by-election, focusing on discussions between party figures and Chiang Ho-shuh's call for opposition polling and support."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "SETN",
+     "Liberty Times",
+     "Newtalk",
+     "Mirror Media",
+     "FTV News"
+    ],
+    "summary": "Emphasised Chiang Ho-shuh's readiness to run and call for polling alongside reactions from an online commentator regarding potential controversy."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Up Media",
+     "CTS",
+     "TEEPR"
+    ],
+    "summary": "Reported on internal Kuomintang discussions concerning by-election candidate names and the Taiwan People's Party by-election dynamics."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "江和樹",
+    "en": "Chiang Ho-shuh",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "周榆修",
+    "en": "Chou Yu-hsiu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "小商人",
+    "en": "Hsiao Shang-jen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 21,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 9,
+    "green": 12,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 4,
+   "total": 30,
+   "note": "Full article text was read for 4 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "江和樹點頭參戰台中區域立委補選 不排除用民調與國民黨決定最強人選",
+    "url": "https://udn.com/news/story/125082/9938375",
+    "time": "2026-12-13 19:53"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "台中立委補選誰上陣？柯文哲當場點名江和樹還爆「今天密談」",
+    "url": "https://news.tvbs.com.tw/politics/4064533",
+    "time": "2026-12-13 11:19"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "證實江和樹願投入立委補選 陳清龍喊話藍營：用民調決定最強候選人",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_103782",
+    "time": "2026-12-14 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "江和樹擬戰台中立委補選！小商人翻舊帳嗆「來亂一下」：看到機會了| 政治",
+    "url": "https://newtalk.tw/news/view/2026-12-13/1076767",
+    "time": "2026-12-13 22:08"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "傳被藍營推薦補選台中立委Cheap立刻提「20項有感政見」回應了- 政治",
+    "url": "https://news.cts.com.tw/cts/politics/202612/202612143111680.html",
+    "time": "2026-12-14 11:12"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "TEEPR",
+    "outlet_listed": true,
+    "title_zh": "台中立委補選江和樹還沒上場，小商人先放話「來亂一下」",
+    "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPdUEyMWttU3JlMENMY0pDX0s3YUVwbnRZMWhmQ2ZkeUhOWHp2b2NIRmFtYW5kNlVhakdYZGpjdlQ5Y054eVBuSEdYczNuLTZWWkxnUGg2bGJ6NUVMVUhtRXZ5aWlxeU9CQVV6aVVhWlNzdW1BY0dVV2g1bFhrcWxORllNUkRoMGs4cjN4OGhTWmU0WTJLUFBpYkRwUWZFVlpaVzB0WXhOMURhTndObGtyc2M1di1CTXoyQTFLaDgxWmtvZ0ZFQWhxLXJmX1VndnlGel9kU0lfMjdJUEd3R3hvTkpMNHZJRzF6VnpFRUMzaDdobkZBZnNCVzdnRjdNZDJiQW5ramUwbzBQRE5WUDR1bkV4dW5qM3lVN2E4UERQT3IzVFVPV3dTSUNXR1FjVm4zb1BqWDBfRDM0WWdxLXktQjg3WHFRQTJ6bFZUODV0YXZTazlJRVE?oc=5",
+    "time": "2026-12-14 09:02"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chiang Ho-shuh 補上 (江和樹)",
+   "Chou Yu-hsiu 補上 (周榆修)",
+   "Ho Hsin-chun 補上 (何欣純)",
+   "Ko Wen-je 補上 (柯文哲)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-14 11:45"
+ },
+ {
   "id": "20261214_0745",
   "date_str": "2026-12-14 07:45",
   "period": "早報",
