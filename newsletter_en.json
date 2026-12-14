@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-14",
+   "mode": "preview",
+   "status": "draft",
+   "email_id": "em_1d6xbp48eb9ntvsy95hkh3cf3n",
+   "subject": "Dec 14: Taiwan People's Party Chair Huang Kuo-chang Blasts KMT's Cheng Li-wun in Hot-Mic Remark (+2 more)",
+   "editions": [
+    "20261214_0745",
+    "20261214_1145",
+    "20261214_1845"
+   ],
+   "at": "2026-12-14 18:47",
+   "chars": 5866
+  },
+  {
    "date": "2026-12-13",
    "mode": "preview",
    "status": "draft",
@@ -58,6 +72,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-14 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-13 18:47",
    "count": 0,
