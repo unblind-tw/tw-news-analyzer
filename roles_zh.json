@@ -1,0 +1,17 @@
+{
+ "_說明": "中文報告的人物現任職務表（fetch_and_analyze.py 用）。positions：獨一無二的職位和現任者，報告寫「職位＋別人的名字」會退回重寫；過了 review_by 那天就不檢查，Summary 會提醒更新。former：已經卸任、常被寫錯成現任的人。黨籍不在這裡，用 glossary_en.json 的 people.party（KMT／DPP／TPP）。資料來源寫在 source；改這個檔要附出處。",
+ "version": "20261214v1",
+ "positions": [
+  {"position": "總統", "holder": "賴清德", "aliases": [], "review_by": "2027-05-20", "source": "glossary_en.json（Focus Taiwan 2026-11-29）"},
+  {"position": "副總統", "holder": "蕭美琴", "aliases": [], "review_by": "2027-05-20", "source": "glossary_en.json（CIA World Leaders）"},
+  {"position": "行政院長", "holder": "卓榮泰", "aliases": ["閣揆"], "review_by": "2026-12-31", "source": "glossary_en.json（Focus Taiwan 2026-11-26）；選後可能改組內閣，到期前要重查"},
+  {"position": "行政院發言人", "holder": "李慧芝", "aliases": ["政院發言人"], "review_by": "2026-12-31", "source": "glossary_en.json（Focus Taiwan 2026-10-29）"},
+  {"position": "立法院長", "holder": "韓國瑜", "aliases": [], "review_by": "2027-02-01", "source": "glossary_en.json（CIA World Leaders）"},
+  {"position": "國民黨主席", "holder": "鄭麗文", "aliases": ["國民黨黨主席"], "review_by": "2027-02-01", "source": "glossary_en.json（Focus Taiwan 2026-11-29）"},
+  {"position": "民眾黨主席", "holder": "黃國昌", "aliases": ["民眾黨黨主席"], "review_by": "2027-02-01", "source": "glossary_en.json（Focus Taiwan 2026-10-10）"},
+  {"position": "國民黨團總召", "holder": "傅崐萁", "aliases": ["國民黨立法院黨團總召", "國民黨黨團總召"], "review_by": "2027-02-01", "source": "glossary_en.json（Taiwan News）"}
+ ],
+ "former": [
+  {"name": "柯文哲", "now": "民眾黨創黨主席（前主席）；現任民眾黨主席是黃國昌", "wrong_titles": ["民眾黨主席", "民眾黨黨主席", "黨主席", "主席"], "source": "TVBS 2026-11-29〈黃國昌續任黨魁無懸念？〉：民眾黨創黨主席柯文哲與現任黨主席黃國昌；聯合報 2026-12：黃國昌同額競選第三屆黨主席（12/19 投票）"}
+ ]
+}

@@ -1096,6 +1096,189 @@ def parse_scores(report_md):
     return total, subs
 
 
+# ==========================================
+# 20261214 新增（《中文報告全面稽核20261214v1》第四節第 1、2 項）
+# 112 期稽核：A 類最多的是職稱、黨籍、說話的人寫錯；盲點每期平均 2.1 個被挑出問題（該陣營其實有報）。
+# - 人物現任職務表 roles_zh.json＋英文版對照表 glossary_en.json 的黨籍 → 放進提示詞，並用程式檢查
+# - 當事人表態的 🟦🟩⬜ 和黨籍不合 → 程式直接改正（12/13 午報江和樹、12/14 晚報黃國昌被標成藍營）
+# - 「職位＋別人的名字」（例：民眾黨主席柯文哲）→ 退回重寫
+# - 盲點的出處括號寫了同陣營媒體（例：12/10 早報藍營盲點引中時）→ 退回重寫
+# ==========================================
+ROLES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "roles_zh.json")
+GLOSSARY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "glossary_en.json")
+PARTY_EMOJI = {"KMT": "🟦", "DPP": "🟩", "TPP": "⬜"}
+PARTY_ZH = {"KMT": "國民黨", "DPP": "民進黨", "TPP": "民眾黨"}
+
+
+def _load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError) as e:
+        print(f"⚠️ 讀不到 {os.path.basename(path)}（{e}），這項檢查略過")
+        return default
+
+
+ROLES = _load_json(ROLES_FILE, {"positions": [], "former": []})
+PEOPLE_PARTY = {p["zh"]: p.get("party", "") for p in _load_json(GLOSSARY_FILE, {"people": []}).get("people", [])
+                if p.get("zh") and p.get("party") in PARTY_EMOJI}
+
+
+def active_positions(today=None):
+    """過了 review_by 的職位不檢查（可能已經換人），由 Summary 提醒更新 roles_zh.json。回傳 (有效, 過期)。"""
+    today = today or datetime.now(TW_TZ).strftime("%Y-%m-%d")
+    act, stale = [], []
+    for p in ROLES.get("positions", []):
+        (act if str(p.get("review_by", "9999")) >= today else stale).append(p)
+    return act, stale
+
+
+def roles_context(text, today=None):
+    """資料（標題、導言、摘錄）裡出現的人物 → 提示詞用的「職務；黨籍（表態符號）」清單，最多 40 人。"""
+    text = text or ""
+    act, _ = active_positions(today)
+    role = {p["holder"]: f"現任{p['position']}" for p in act}
+    role.update({f["name"]: f["now"] for f in ROLES.get("former", [])})
+    names = [n for n in list(role) + list(PEOPLE_PARTY) if n in text]
+    out, seen = [], set()
+    for n in names:
+        if n in seen:
+            continue
+        seen.add(n)
+        parts = [role[n]] if n in role else []
+        if n in PEOPLE_PARTY:
+            party = PEOPLE_PARTY[n]
+            parts.append(f"{PARTY_ZH[party]}（當事人表態用 {PARTY_EMOJI[party]}）")
+        out.append(f"- {n}：{'；'.join(parts)}")
+    return "\n".join(out[:40]) if out else "（本期資料沒有對照表裡的人物）"
+
+
+STANCE_LINE_RE = re.compile(r"^(\s*[-*]\s*)(🟦|🟩|⬜|🏛️|🏛)(\s*)([^：:\n]{1,40})([：:])", re.M)
+
+
+def fix_party_emoji(report_md):
+    """當事人表態那一段：人名在對照表、黨籍確定，標示和黨籍不合就改正。🏛️（機關）不動。回傳 (新報告, 改了幾處, 說明)。"""
+    text = report_md or ""
+    m = re.search(r"【當事人表態對照】[\s\S]*?(?=\n---|\n###|\Z)", text)
+    if not m:
+        return text, 0, []
+    block = m.group(0)
+    notes = []
+
+    def repl(mm):
+        emoji, who = mm.group(2), mm.group(4)
+        if emoji.startswith("🏛"):
+            return mm.group(0)
+        hits = [n for n in PEOPLE_PARTY if n in who]
+        if len(hits) != 1:  # 一行寫了兩個人、或對照表沒有這個人：不判斷
+            return mm.group(0)
+        want = PARTY_EMOJI[PEOPLE_PARTY[hits[0]]]
+        if emoji == want:
+            return mm.group(0)
+        notes.append(f"{hits[0]} {emoji}→{want}")
+        return f"{mm.group(1)}{want}{mm.group(3)}{who}{mm.group(5)}"
+
+    new_block = STANCE_LINE_RE.sub(repl, block)
+    return text[:m.start()] + new_block + text[m.end():], len(notes), notes
+
+
+def find_role_problems(report_md, today=None):
+    """「現任職位＋別人的名字」或「已卸任者＋現任職稱」就列為問題（程式確定，不必問 AI）。"""
+    text = report_md or ""
+    act, _ = active_positions(today)
+    issues, seen = [], set()
+    for p in act:
+        for pos in [p["position"]] + list(p.get("aliases", [])):
+            for mm in re.finditer(r"(?<!前)(?<!副)(?<!代理)(?<!時任)(?<!曾任)(?<!卸任)" + re.escape(pos) + r"([一-鿿]{2,3})", text):
+                name = mm.group(1)
+                cand = [n for n in PEOPLE_PARTY if name.startswith(n) or n.startswith(name)]
+                if not cand or any(c == p["holder"] or p["holder"].startswith(c) for c in cand):
+                    continue
+                key = (pos, cand[0])
+                if key in seen:
+                    continue
+                seen.add(key)
+                issues.append({"quote": f"{pos}{cand[0]}", "by": "rule", "kind": "role", "source_says": p["holder"],
+                               "problem": f"報告寫「{pos}{cand[0]}」，但現任{p['position']}是{p['holder']}（roles_zh.json，{p.get('source', '')}）"})
+    for f in ROLES.get("former", []):
+        titles = sorted(f.get("wrong_titles", []), key=len, reverse=True)  # 長的先比，「前民眾黨主席」不會被「黨主席」誤判
+        for mm in re.finditer(re.escape(f["name"]), text):
+            before = text[max(0, mm.start() - 12):mm.start()]
+            t = next((t for t in titles if before.endswith(t)), None)
+            if not t or before[:-len(t)].endswith(FORMER_OK_PREFIX):
+                continue
+            key = (t, f["name"])
+            if key in seen or any(k[1] == f["name"] and k[0].endswith(t) for k in seen):
+                continue
+            seen.add(key)
+            issues.append({"quote": f"{t}{f['name']}", "by": "rule", "kind": "role", "source_says": f["now"],
+                           "problem": f"報告寫「{t}{f['name']}」，但{f['name']}是{f['now']}"})
+    return issues
+
+
+FORMER_OK_PREFIX = ("前", "前任", "創", "榮譽", "代理", "時任", "曾任", "卸任")
+
+
+CITE_RE = re.compile(r"見([^（）()。\n]{2,60}?)(?:等)?報導")
+BLUE_BLIND_RE = re.compile(r"只看泛藍[^：:\n]*?[：:]\**\s*(.+)")
+GREEN_BLIND_RE = re.compile(r"只看泛綠[^：:\n]*?[：:]\**\s*(.+)")
+
+
+# 報告出處括號常用的簡稱（光譜表只有全名）
+SHORT_OUTLETS = {"中時": "中時新聞網", "三立": "三立新聞網", "民視": "民視新聞網", "中天": "中天新聞",
+                 "聯合": "聯合報", "自由": "自由時報", "公視": "公視新聞網", "壹蘋": "壹蘋新聞網", "匯流": "匯流新聞網"}
+_CITE_KEYS = sorted([k for k in list(MEDIA_RULES["media"]) + list(SHORT_OUTLETS)
+                     if SHORT_OUTLETS.get(k, k) in MEDIA_RULES["media"]], key=len, reverse=True)
+
+
+def _media_in(name_text):
+    """一段媒體名稱文字 → [(媒體名稱, 陣營)]，同一位置長名稱優先。"""
+    out, rest = [], name_text
+    while rest:
+        hit = None
+        for key in _CITE_KEYS:
+            i = rest.find(key)
+            if i >= 0 and (hit is None or i < hit[0]):
+                hit = (i, key)
+        if not hit:
+            break
+        out.append((hit[1], MEDIA_RULES["media"][SHORT_OUTLETS.get(hit[1], hit[1])]["camp"]))
+        rest = rest[hit[0] + len(hit[1]):]
+    return out
+
+
+def fix_former_titles(report_md, issues):
+    """重寫後仍把卸任者寫成現任職稱（例：民眾黨主席柯文哲）：在職稱前加「前」。只處理 roles_zh.json former 的人。"""
+    text = report_md or ""
+    formers = {f["name"] for f in ROLES.get("former", [])}
+    for it in issues:
+        q = it.get("quote", "")
+        if it.get("kind") == "role" and any(q.endswith(n) for n in formers):
+            text = re.sub(r"(?<!前)(?<!創黨)" + re.escape(q), "前" + q, text)
+    return text
+
+
+def find_blindspot_citation_problems(report_md):
+    """盲點的出處括號應該是「其他陣營有報這件事」的媒體。藍白盲點引泛藍／泛白媒體、綠營盲點引泛綠媒體，
+    等於拿同陣營有報的證據說同陣營漏掉，列為問題。"""
+    sec2 = _report_section(report_md, 2)
+    issues = []
+    for label, rx, own in (("只看泛藍／泛白媒體的受眾盲點", BLUE_BLIND_RE, {"blue", "white"}),
+                           ("只看泛綠媒體的受眾盲點", GREEN_BLIND_RE, {"green"})):
+        m = rx.search(sec2)
+        if not m:
+            continue
+        bad = []
+        for c in CITE_RE.finditer(m.group(1)):
+            for key, camp in _media_in(c.group(1)):
+                if camp in own and key not in bad:
+                    bad.append(key)
+        if bad:
+            issues.append({"quote": label, "by": "rule", "kind": "blindspot", "source_says": "",
+                           "problem": f"「{label}」的出處寫了{'、'.join(bad)}，這些是同陣營媒體；同陣營媒體有報，就不能說這個陣營的受眾看不到"})
+    return issues
+
+
 def find_score_problems(report_md):
     """每個分項不能超過 25 分，四項加總要等於總分。四項沒寫齊時不判斷（格式由其他檢查負責）。"""
     total, subs = parse_scores(report_md)
@@ -1316,6 +1499,8 @@ def run_consistency(report_md, timeline_text, excerpts_text):
     suspects = find_quote_conflicts(report_md) + find_title_conflicts(report_md)
     camp_issues = find_camp_label_mismatches(report_md)  # 依媒體光譜判斷，結果確定，不必再問 AI
     camp_issues += find_score_problems(report_md)          # 評分分項超過 25 或加總不符，也是程式就能確定
+    camp_issues += find_role_problems(report_md)           # 20261214：現任職位寫成別人、卸任者寫成現任
+    camp_issues += find_blindspot_citation_problems(report_md)  # 20261214：盲點引同陣營媒體當證據
     if not CONSISTENCY_CHECK_AI or not API_KEY:
         return suspects + camp_issues, False
     ai_issues, ok = check_consistency_ai(report_md, timeline_text, excerpts_text, suspects)
@@ -1343,6 +1528,19 @@ def build_feedback(missing, issues):
             lines.append(
                 f"- 消息可靠度評分有誤：{it['problem']}。四個分項每項最高 25 分，請依給分說明重新評分，"
                 "總分必須等於四項加總。"
+            )
+            continue
+        if kind == "role":
+            lines.append(
+                f"- 職稱寫錯：{it['problem']}。請照上方【人物現任職務與黨籍】和資料一、資料二的寫法；"
+                "已卸任的人要寫「前○○」，不要寫成現任。"
+            )
+            continue
+        if kind == "blindspot":
+            lines.append(
+                f"- 盲點寫錯：{it['problem']}。盲點只能寫該陣營報導（資料一的標題與導言、資料二的摘錄）都沒提到的內容，"
+                "出處括號要寫「其他陣營」有報導這件事的媒體；不能確定時改寫成「本次收集到的○○報導較少提到」，"
+                "找不到真正的落差就寫「本期兩邊報導重點相近，未見明顯資訊落差。」"
             )
             continue
         if kind == "camp":
@@ -1467,6 +1665,19 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
             report_md = fixed
             issues = [it for it in issues if it.get("kind") != "score"]
             info["score_fixed"] = True
+    if any(it.get("kind") == "role" for it in issues):
+        fixed = fix_former_titles(report_md, issues)
+        if fixed != report_md and not validate_report(fixed):
+            left = {it["quote"] for it in find_role_problems(fixed)}
+            print("重寫後仍把卸任者寫成現任職稱，已在職稱前加「前」")
+            report_md = fixed
+            issues = [it for it in issues if it.get("kind") != "role" or it["quote"] in left]
+            info["former_title_fixed"] = True
+    # 當事人表態的 🟦🟩⬜ 照黨籍改正（程式確定，不必重寫）
+    report_md, n_emoji, emoji_notes = fix_party_emoji(report_md)
+    if n_emoji:
+        print(f"當事人表態有 {n_emoji} 處陣營符號和黨籍不合，已改正：{'、'.join(emoji_notes)}")
+        info["party_emoji_fixed"] = emoji_notes
     if rewritten:
         info["status"] = "rewritten" if not issues and not missing else "flagged"
     elif issues or missing:
@@ -1655,6 +1866,16 @@ def main():
     else:
         excerpts_text = "（本時段未能取得額外內文，請嚴格依據上方清單標題與導言進行分析，切勿腦補未出現的數字或細節。）"
 
+    # 20261214：盲點要有根據——把各陣營自己的標題列在一起，AI 寫「某陣營漏掉」前先對照
+    camp_title_lines = []
+    for camp_key, label in CAMP_LABELS.items():
+        titles = [a["title"] for a in topic_articles
+                  if CAMP_KEY_BY_LABEL.get(classify_camp_bucket(a.get("source", ""))) == camp_key][:15]
+        if titles:
+            camp_title_lines.append(f"〈{label}〉" + "／".join(t.split(" - ")[0][:40] for t in titles))
+    camp_titles_text = "\n".join(camp_title_lines) or "（無）"
+    roles_text = roles_context(timeline_text + "\n" + excerpts_text)
+
     if page_count > 0:
         headline_rule = (
             "- **📰 標題 vs. 內文落差抓包**：比對資料二中標示「內文摘錄」的報導與資料一標題，點出是否有「標題情緒激化或斷章取義，"
@@ -1679,6 +1900,12 @@ def main():
 【資料二：跨陣營代表性報導摘錄（共 {len(fulltext_excerpts)} 篇，其中網頁內文 {page_count} 篇，其餘只有導言摘要）】
 {excerpts_text}
 
+【資料三：各陣營本期報導標題（寫盲點前先對照：某陣營自己的標題或摘錄已經提到的事，就不是它的盲點）】
+{camp_titles_text}
+
+【人物現任職務與黨籍（程式對照表，2026-12 查證；資料一、資料二寫法不同時以資料為準，資料沒寫職稱時才用這裡）】
+{roles_text}
+
 【核心寫作鐵律（務必嚴格遵守，否則報告不合格）】
 1. **零空話原則**：禁止寫出「藍媒強調在野監督、綠媒強調執政說明」這類套話。每一項盲點、框架對照都必須盡可能引用上述資料中的**具體數字、法條／預算名稱、人名原話或時間點**。
 2. **禁止腦補原則**：所有數據與引述必須來自上方資料一或資料二；資料中未提及的細節不得自行編造。
@@ -1687,7 +1914,14 @@ def main():
 5. **引述與發言者前後一致**：同一句引述在全篇只能歸給同一位發言者或同一個陣營；資料無法確認發言者屬於哪個陣營時，寫「有立委」「有黨內人士」等不指明陣營的說法，不要自行推測。
 6. **欄位名稱逐字保留**：下方格式中的粗體欄位名稱（例如【多方對照事實摘要】、「只看泛藍／泛白媒體的受眾盲點」、「🧭 風向總評」、「🔗 真正消息源頭判定」、各陣營都沒講的「缺失拼圖」）必須一字不改地寫出來，網站靠這些名稱顯示內容。
 7. **媒體陣營與光譜一致**：全文任何地方提到某家媒體屬於哪個陣營（例如「泛綠媒體如…」），都必須和上方「預設背景光譜」以及第 1 段表格的分類一致；公媒、通訊社或商業綜合媒體（例如公視、中央社、東森、ETtoday）請寫「公媒」或「中立媒體」，不要歸進藍、綠、白。
-8. **人物職稱前後一致**：同一人在全篇只能用同一個職稱，並以資料一、資料二的寫法為準；資料沒寫職稱就只寫姓名，不要自行加上或改寫職稱。
+8. **人物職稱前後一致**：同一人在全篇只能用同一個職稱，並以資料一、資料二的寫法為準；資料沒寫職稱就只寫姓名，或用上方【人物現任職務與黨籍】的職稱，不要自己推測。已卸任的人一律寫「前○○」（例：柯文哲是民眾黨創黨主席、前主席，現任民眾黨主席是黃國昌）。
+9. **說話的人要寫對**：引述只能歸給資料中明確寫出的發言者；發言人代表機關說的話，要寫「總統府發言人○○表示」「行政院發言人○○說」，不要寫成總統或院長本人說的。資料看不出是誰說的，就寫「府方」「政院」「有立委」，不要猜。
+10. **當事人陣營符號看黨籍，不看立場**：🟦＝國民黨、🟩＝民進黨、⬜＝民眾黨（含第三勢力政黨）、🏛️＝政府機關、無黨籍或民間團體。民眾黨的人即使和國民黨同一陣線，也標 ⬜；上方【人物現任職務與黨籍】有寫的人，照那裡的符號。
+11. **盲點要有根據（第 2 段）**：
+   - 只有在某陣營的報導（資料三的標題、資料一的導言、資料二的摘錄）**都沒提到**時，才能說它的受眾看不到；該陣營任何一家有提到，就換別的事實寫。
+   - 出處括號要寫「其他陣營或公媒」有報導這件事的媒體，**不可以**拿同陣營媒體當出處（藍白盲點不引泛藍／泛白媒體，綠營盲點不引泛綠媒體）。
+   - 我們只看得到標題、導言和少數摘錄，看不到全文：沒把握時寫「本次收集到的○○報導較少提到…」，不要寫成「完全沒報」。資料沒有寫出查證過程，就不要寫「公媒查證」「經查證」。
+   - 找不到真正的落差，就直接寫「本期兩邊報導重點相近，未見明顯資訊落差。」，不要硬湊。
 
 請嚴格依照以下標題與格式輸出繁體中文 Markdown 報告（不要在開頭加任何問候語）：
 
@@ -1710,9 +1944,9 @@ def main():
 - **🧭 風向總評**：2～3 句總結目前是哪一方掌握議題設定權（Agenda Setting）與實質攻防焦點。
 
 ### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）
-交叉比對不同陣營報導的「資訊覆蓋差」，揪出選擇性揭露的具體事實（**格式鐵律**：請務必嚴格保留以下兩個粗體子標題，且每個盲點請寫成 **同一行內 2～3 句具體事實，以句號「。」分隔**，每句皆須帶具體內容與 `(見OO媒體報導)` 出處括號，不要再另開次層換行清單；冒號後面括號裡是寫作說明，**請直接寫內容，不要照抄括號裡的說明**）：
-- **只看泛藍／泛白媒體的受眾盲點**：（寫藍白報導漏掉的執政方數據、法理依據或完整原話，附出處；再補一項被淡化的脈絡或公媒查證細節，附出處）
-- **只看泛綠媒體的受眾盲點**：（寫綠營報導漏掉的在野黨核心質疑、預算／程序細節或民間反彈依據，附出處；再補第三勢力或中立機構的不同觀點，附出處）
+交叉比對不同陣營報導的「資訊覆蓋差」，揪出選擇性揭露的具體事實（**格式鐵律**：請務必嚴格保留以下兩個粗體子標題，每個盲點寫成 **同一行內 1～2 句具體事實，以句號「。」分隔**，每句都帶 `（見OO媒體報導）` 出處括號，不要另開次層換行清單；冒號後面括號裡是寫作說明，**請直接寫內容，不要照抄括號裡的說明**）。
+- **只看泛藍／泛白媒體的受眾盲點**：（寫綠營或公媒有報、但藍白報導沒提到的執政方數據、法理依據或完整原話，附出處）
+- **只看泛綠媒體的受眾盲點**：（寫藍白或公媒有報、但綠營報導沒提到的在野黨質疑、預算／程序細節或民間反彈依據，附出處）
 
 ### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核
 - **🕒 傳播時間軸還原**：哪一家原生媒體在幾點幾分率先發布第一篇報導？隨後各陣營媒體如何接力擴散、改寫標題或發動反擊？
@@ -1777,6 +2011,10 @@ def main():
         + ("｜⚠️ 相關報導不到 3 篇，改用綜合政治新聞池" if FETCH_STATS.get("fallback") == "pool" else "")
     )
 
+    _, stale_roles = active_positions()
+    roles_line = ("- ⚠️ roles_zh.json 有職位過了檢查日期、本期不檢查，請查證後更新："
+                  + "、".join(f"{p['position']}（{p['review_by']}）" for p in stale_roles)) if stale_roles else ""
+
     if DRY_RUN:
         write_summary([
             f"### 🧪 試跑（不寫入 news_history.json）：{hot_topic}",
@@ -1785,6 +2023,7 @@ def main():
             f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
             f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
             f"- 表格上榜媒體依光譜改寫：{table_note}",
+            roles_line,
             f"- 缺少的必要欄位：{'、'.join(find_missing_markers(report_md)) or '無'}",
             f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
             "",
@@ -1823,6 +2062,7 @@ def main():
         f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
         f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
         f"- 表格上榜媒體依光譜改寫：{table_note}",
+        roles_line,
         f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
     ])
 
@@ -1888,10 +2128,12 @@ def check_entry(entry_id):
              f"- AI 檢查：{'已完成' if ai_done else '未執行（沒有金鑰或已關閉）'}",
              f"- 缺少的必要欄位：{'、'.join(find_missing_markers(entry.get('report', ''))) or '無'}"]
     if issues:
-        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營", "score": "評分"}
+        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營", "score": "評分", "role": "現任職務", "blindspot": "盲點出處"}
         lines += [f"- ⚠️（{it['by']}／{kind_name.get(it.get('kind', 'quote'), '引述')}）「{it['quote']}」{it['problem']}｜資料顯示：{it.get('source_says') or '—'}" for it in issues]
     else:
-        lines.append("- 沒有發現引述、職稱、媒體陣營或評分的問題")
+        lines.append("- 沒有發現引述、職稱、現任職務、媒體陣營、盲點出處或評分的問題")
+    _, emoji_notes = fix_party_emoji(entry.get("report", ""))[1:]
+    lines.append(f"- 當事人表態陣營符號和黨籍不合：{'、'.join(emoji_notes) or '無'}")
     lines.append(f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(entry.get('report', ''))) or '無'}")
     # 試算來源相關性（不改資料）：這一期如果用新的篩選規則，會篩掉哪些報導
     srcs = [dict(a) for a in entry.get("sources", [])]
