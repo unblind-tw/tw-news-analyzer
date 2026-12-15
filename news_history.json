@@ -1,5 +1,286 @@
 [
   {
+    "id": "20261216_0745",
+    "date_str": "2026-12-16 07:45",
+    "period": "早報",
+    "topic": "鄭麗文",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "topic_check": {
+        "first": "黃國昌 藍白合",
+        "both": 0,
+        "repick": "鄭麗文 融資",
+        "result": "first_word",
+        "final": "鄭麗文"
+      },
+      "google": 35,
+      "bing": [
+        9,
+        11
+      ],
+      "bing_new": 10,
+      "relevant": 45,
+      "dropped": 0,
+      "relevance": "kept_few",
+      "fetchable": 14,
+      "tried": 8,
+      "page": 7,
+      "summary_only": 0,
+      "fail": {
+        "http_403": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：鄭麗文\n**【多方對照事實摘要】**：國民黨主席鄭麗文近期因九合一大選敗選面臨黨內檢討，除南下高雄感恩茶會遭里長當面嗆聲「換掉主席」外，黨中央更爆發12月薪水發不出的財務危機，傳出鄭麗文擬以自有房屋抵押貸款2500萬元應急；同時，政壇高度關注其是否將與台中市長盧秀燕會面，並牽動2028藍白合與總統提名布局。\n**【議題主導陣營】**：⚔️ 泛綠與媒體主導｜透過敗選檢討與財務危機放大黨內矛盾\n**【當事人表態對照】**：\n- 🟦 鄭麗文：呼籲黨內「不要再網內互打」，並面對九合一敗選與財務挑戰積極尋求解方。\n- 🟦 盧秀燕（透過鄭照新）：強調藍白合核心要「海枯石爛」，應由雙方各自提出人選再討論搭配。\n- 🟦 許淑華：認為地方選舉要靠基層努力，將敗選歸咎於鄭麗文一人並不公平。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、TVBS新聞、中國評論、UDN|強調敗選檢討與整合必要，如鄭照新稱藍白合要「海枯石爛」（見聯合新聞網報導），並指歸咎主席不公（見中評網報導）。|黨內雖有雜音，但核心在於前瞻2028與路線調整，非個人責任。|\n|泛綠傾向|自由時報、Newtalk新聞、三立新聞、鏡週刊、太報 TaiSounds、民視運動網|聚焦黨務財務危機與內部宮廷鬥爭，如黃光芹爆料鄭麗文擬明年4月訪中（見鏡週刊報導）及抵押房產籌薪（見自由時報報導）。|國民黨陷入財務與領導危機，2028布局與藍白合充滿變數。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、鏡新聞、FTNN 新聞網、華視新聞網、震傳媒、東森新聞、追光者 Pulse HK News、壹電視|客觀記錄高雄里長嗆聲與黨高層證實抵押房產借錢（見NOWnews報導），以及許宇甄提2028三大勝選方程式（見FTNN報導）。|黨內基層不滿與財務窘境已浮上檯面，亟需確立提名時程與整合。|\n\n- **🔍 同一事實，兩邊怎麼切？** 關於鄭麗文擬抵押房產借2500萬發薪水一事，泛綠媒體（如自由時報、三立新聞）強調柯志恩坦言「國民黨所有人都覺得很丟臉」，藉此突顯黨庫枯竭與領導威信受損；而商業綜合與公媒（如NOWnews、壹電視）則側重黨高層證實慘況與開銷細節。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：綠營與商業媒體透過敗選檢討與財務危機成功設定議題，使「倒鄭」與黨內茶壺風暴成為焦點；藍營則試圖藉由盧秀燕等大咖的路線檢討與藍白合論述轉移焦點。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：未深入報導國民黨中央因「黃復興升格」等因素導致一個月開銷高達2700萬的具體財務結構細節（見自由時報報導），亦未詳加追問黃光芹所爆料之明年4月訪中對黨內提名的確切時序衝擊（見鏡週刊報導）。\n- **只看泛綠媒體的受眾盲點**：較少完整報導藍營基層如南投縣長許淑華力挺鄭麗文、認為將敗選歸咎一人並不公平的平衡說法（見聯合新聞網、台灣中評網報導），以及立委許宇甄對2028提出的具體勝選方程式與農曆年前確定提名的建言（見FTNN新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：TVBS新聞於2026-12-15 08:49率先報導鄭麗文南下高雄挨轟與里長開嗆；隨後聯合新聞網於10:00報導盧秀燕將會鄭麗文檢討路線；鏡週刊於10:36揭露黃光芹爆料；14:49起NOWnews與自由時報等媒體接力爆出鄭麗文抵押房產貸款2500萬發薪水。\n- **🔗 真正消息源頭判定**：高雄里長嗆聲來自公開感恩茶會現場；財務危機則源自黨內高層向媒體證實之消息；訪中傳聞源自資深媒體人黃光芹於政論節目中的爆料。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在爭論黨主席去留與財務窘境時，皆未具體說明國民黨現行黨章中對於主席罷免與黨費、政治獻金法的實際規範限制，亦未公布黨產遭凍結後的具體解套法源依據。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：包含許淑華、鄭照新、許宇甄及柯志恩等政要皆具名發言，但財務危機部分仍多依賴「黨高層」匿名證實。\n  - **跨陣營共識（25/25分）**：里長嗆聲與抵押房產借錢發薪等核心事實，獲各陣營媒體共同報導確認。\n  - **具體數據與文本（20/25分）**：報導包含明確金額（貸款2500萬、月開銷2700萬）與具體時間點。\n  - **單一來源風險控管（20/25分）**：部分政壇內鬥細節與訪中傳聞仍屬政論節目爆料，尚待進一步證實。\n  - **查證結論**：高雄里長抗議與抵押房產籌薪為「已確認事實」；至於黨內人事鬥爭傳聞與2028布局則屬「政黨推論或待查證放話」。",
+    "sources": [
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "鄭麗文南下高雄挨轟！里長茶會突開嗆：換掉主席「全國都當選」 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4065338",
+        "time_str": "2026-12-15 08:49",
+        "timestamp": 1797295740.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "備戰大選…盧秀燕將會鄭麗文 檢討藍營路線 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9942305",
+        "time_str": "2026-12-15 10:00",
+        "timestamp": 1797300000.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "黃光芹爆「傳鄭麗文明年4月再訪中」時機巧妙 盧秀燕已問韓國瑜參選意願 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/mnews_20261215nm030",
+        "time_str": "2026-12-15 10:36",
+        "timestamp": 1797302160.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "許宇甄對鄭麗文提2028「三大勝選方程式」：農曆年前確定總統候選人、提前部署藍白合作 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/605251",
+        "time_str": "2026-12-15 11:16",
+        "timestamp": 1797304560.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "【台語新聞】國民黨主席鄭麗文南下高雄檢討 基層開轟喊換主席 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cts/local/202612/202612153112251.html",
+        "time_str": "2026-12-15 12:30",
+        "timestamp": 1797309000.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "高雄里長當面嗆鄭麗文「換掉」！柯志恩緩頰：她都有聽進意見 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6900948",
+        "time_str": "2026-12-15 14:05",
+        "timestamp": 1797314700.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "鄉民監察院／挺過敗選究責風波！黃揚明：明年三月鄭麗文可能民調最高 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/605322",
+        "time_str": "2026-12-15 14:23",
+        "timestamp": 1797315780.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "國民黨發不出黨工薪資？鄭麗文押房貸款2500萬 黨高層曝慘況 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6900972",
+        "time_str": "2026-12-15 14:49",
+        "timestamp": 1797317340.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "鄭麗文遭砲轟檢討 許淑華說重話：地方靠自己、要她一人承擔不公平 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9941447",
+        "time_str": "2026-12-15 14:53",
+        "timestamp": 1797317580.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "凌濤爆遭封殺提名！陳揮文質疑：鄭麗文有這麼蠢？預言藍兩個太陽2028不利 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-15/1077104",
+        "time_str": "2026-12-15 16:02",
+        "timestamp": 1797321759.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "鄭麗文明年又要訪中？ 鄭照新：目前都是假設性問題 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-15/1077131",
+        "time_str": "2026-12-15 17:01",
+        "timestamp": 1797325289.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "沈伯洋週二冬粉日補償川哥！汪志冰七連霸後遭搜索！蔣萬安小內閣總辭、市府B1獻「水舞秀」？雙北再爆團膳鼠患！黃國昌拋總統綁 ... - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261215nm031",
+        "time_str": "2026-12-15 17:09",
+        "timestamp": 1797325740.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "鄭麗文擬抵押房產貸款2500萬發薪水 黨內人士：黃復興升格增開銷 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMlBXWVQ5OEZ0UHRmMXl5bE8xNWdKbXpyQmQ3aDFoTHFVeEpNcW84blA4NTM5NVQ5RlhxZzdkVFNoTEFXcy1CX1lEMkRjeFFXWmVUQWtMOS1pVWU5QjJzRW5BZVVBbEhUVWfSAW9BVV95cUxPYm54RXpnNDJPZklWWERGc3U4MnlZOTBiZzkwVUpwM3ExdUFEWWFOb3dBZzhOQ09GanlkX2ZUTFlVbVA3N29iZ1hkNkh5c3cxS3lTQ1dGZTV2Z2dQSmt6MzFYRUlfTUNaWUJzZmZ3eDQ?oc=5",
+        "time_str": "2026-12-15 17:49",
+        "timestamp": 1797328166.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "鄭麗文發不出12月黨工薪水！擬抵押自宅籌2500萬國民黨證實了| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xbEJkUzZXS0hxZi05UU5DeU1UdW5DcmVZSWhWQmtPYVUxQVFOMGluSFRlY3hEZi15WEJ2NHprMkJtd1d1UnJleWVKWTJZUXd1MUZSQmZqNG9yMjV5?oc=5",
+        "time_str": "2026-12-15 17:57",
+        "timestamp": 1797328667.0
+      },
+      {
+        "source": "台灣中評網",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+        "title": "許淑華： 國民黨敗選歸咎鄭麗文並不公平 - 台灣中評網",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BbW9WODJVak90R2pRRlhFcXU2eEt4dFZYNFU4ZFdEejRfdDItUUtqbjg1ODhmQXgteFFaQUtWdmp5YjZWOGVpNkFtMnRXUGZDSld4STQ0ZmlsX0s5VDRMM3JILW82SnphdDduaVNpcHFHa0pEZVZFdEp0ekJYUQ?oc=5",
+        "time_str": "2026-12-15 17:59",
+        "timestamp": 1797328757.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "藍委再喊話鄭麗文！ 2028藍白合別等到立委補選後動作 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261215sot1828001",
+        "time_str": "2026-12-15 18:28",
+        "timestamp": 1797330480.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "黃光芹爆「傳鄭麗文明年4月再訪中」時機巧妙 盧秀燕已問韓國瑜參選意願 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwVWFwSzNmSWVNMHpDMjdXMDhscGRFV3ZHcEZJX05tbUktVU9VMXpzZWdLMzg1dXRVYVRhbFhJUGstUVZGb19salIwSFgyVnd5cGc?oc=5",
+        "time_str": "2026-12-15 18:36",
+        "timestamp": 1797330960.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "2藍茶壺風暴！傳盧秀燕、鄭麗文將會面「先安內」 - 東森新聞",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56M3R3bXVVWDNVX3NpTndibmUyb01DdXRmQWxMc0tDdHZMbHB2UlJ2MVhOeDd6VVpGSXFlSGp4OVJEMlRJd2U2Q0lLYWdfbHJqdTlDT2ZMWQ?oc=5",
+        "time_str": "2026-12-15 19:00",
+        "timestamp": 1797332400.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "鄭麗文南下高雄選後檢討！ 遭在地里長轟：換主席- 政治 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cts/politics/202612/202612153112315.html",
+        "time_str": "2026-12-15 19:20",
+        "timestamp": 1797333600.0
+      },
+      {
+        "source": "追光者 Pulse HK News",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "選舉結束黨無錢 國民黨主席鄭麗文按樓借錢出糧予黨工 - 追光者 Pulse HK News",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWUwxdGh2bU5KX0l5S1N1bDB6T0pDeUpUdWVvU1pPVEs0UlRxaFJYMWxPWk9SRDV1anh0X2lhZEFsWUtBM0VtaVRlRktmaFJDVV84LVc3d0JpUDRWVldmUXlRS3Y?oc=5",
+        "time_str": "2026-12-15 19:23",
+        "timestamp": 1797333785.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "鄭麗文押房貸款2500萬救急？他秒想起「這大咖」：賣房也在所不惜 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpVGtvZmJRcDZGLUtKY1N6bjZKV2NNMS1CM2lMSDZGWF91bVhub25nODJUQm5EOVlBTFVQN2hhZTdqaXFxRWttTzdDZHbSAVJBVV95cUxNYy01N1p6ZFd1OGZkd084VlZyMHpqa3ZtT1NGakxIb2tiT0tERjVBN0V6NVR0Ry1sZVJUM0JjUkF1bWJyNWpZcnJpQ0ttNS1OZFln?oc=5",
+        "time_str": "2026-12-15 19:43",
+        "timestamp": 1797335035.0
+      },
+      {
+        "source": "壹電視",
+        "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+        "title": "國民黨12月薪水發不出來？ 傳鄭麗文抵押房產貸款2500萬應急 - 壹電視",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWlJRHhhMEVzNWFINldCcGRqZjl4V2RlTXA2aEJHeDFhU0VnYWxfOUlkeC1xZlJYOEwxNlAzSjBQdE5vQnM0RnJnZUcxR0tvbkFScUppa1lZcWRhS3NNQmJ4NGh2OUtrOEhqU1lEOFdvbURCVTJzT29NVElFNkRuTEpRYw?oc=5",
+        "time_str": "2026-12-15 20:11",
+        "timestamp": 1797336708.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "鄭麗文抵押房子借錢？柯志恩：國民黨所有人都覺得很丟臉 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wdkRnZ004VlBKNkNBRHNCOTFuMHE3bUdldjFxQUF4Z0l5RFJmdWpjWW9EQUJaUTlyUlJaZzhzVV9TbEF3UFV2RkdGS0tsa1Z1VlNLVTJjblVFOWdHWkFyTkdwVXp3TGhVc1HSAW9BVV95cUxPdW5MWWxjeWs0cERTUWh1T0JFejJ3aklfd3BMWW9Ycl9ZcEQ5ZGpJX0FJU2N3eGhKOXNpeHAtUHZUOUQ4bUtIbVJaRnZjZmpiSjdySjRoMk1hWEdXWTFwdklnM09xa1haNWRmaE1wUmc?oc=5",
+        "time_str": "2026-12-15 21:36",
+        "timestamp": 1797341786.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "瞄準2028先安內再攘外？傳鄭麗文、盧秀燕近期見面 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMkpVdnBraklHNkk0RktMUV8weTFjYWF4QlFOMGxwVVhkZzRDRDlHME10WjZGMlkzYU8wTkpPdzBRNTRGamdfN1dJZEfSAUxBVV95cUxNSzJKVXZwa2pJRzZJNEZLTFFfMHkxY2FheEJRTjBscFVYZGc0Q0Q5RzBNdFo2RjJZM2FPME5KT3cwUTU0RmpnXzdXSWRH?oc=5",
+        "time_str": "2026-12-15 22:08",
+        "timestamp": 1797343680.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "傳鄭麗文抵押房子籌薪水！柯志恩：國民黨所有人都覺得很丟臉 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaRXRSVkJSN2lIdHRVeTlzS3BMWmVjMElmSDhoRkQyaDlUVjRMR0xzOUZOT1E4bFFLSTRCbTV2MkF2UDAxbEZvZ9IBTEFVX3lxTE9QX1RTWHFJNlYtOUFzU1FOamhKRDBwSXl0MWpuR0JXdGhMY3p3ekZQN25wcUliTGNIa002aXlNSjc0X2ZkRF9URmV0LXk?oc=5",
+        "time_str": "2026-12-15 22:24",
+        "timestamp": 1797344640.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "備戰大選…盧秀燕將會鄭麗文 檢討藍營路線 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyQWtEUGo2NGRrbW11THFqQWtuZTlxc3ctUDhzeEwtSDZkZEtKYWMwbmJzd1NyaXFuNjlSZXVDcEh3dVltamFObHlab0RISG9PVFVJ0gFYQVVfeXFMT2dnaFhoaXBEVlhUNS0yTHhEWXM5LVNyNlh1Tk5nZDJzV092cGtBQWNNb2wzZnFWbGtMcUtjZnpjRkVPbGJLZG10b3Fybkx3MFRkbF81cWxuZQ?oc=5",
+        "time_str": "2026-12-16 00:00",
+        "timestamp": 1797350400.0
+      },
+      {
+        "source": "民視運動網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "快新聞／黃國昌爆選後急找網軍！鄭麗文親曝「有SOP」：國民黨不能再毫無設防 - 民視運動網",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ak15SmJhaEhJdms5N3lFb2o3eU1KMGhnN083YTU2ZUFEcnlsYkViajNINXVpX295YjB4VjJjWjBxWFBiYXg4S3g2QjBvZVJxeW00MVlWdlVfRndNZUJVaEJIOA?oc=5",
+        "time_str": "2026-12-16 02:49",
+        "timestamp": 1797360550.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "專訪／立委補選牽動2028？藍營內鬥浮上檯面 陳敏鳳這樣說 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBud2VYYXZQUkExMDB5RG9tbENNa0otVDA0cV8yMlg4UEVZNVJvV2Y3aHRUSEVFLW5QNzBxeXB0VnpwbUxLTV9RT3g4Mmt5Y1hzODBNYTgzd3ZuRTA?oc=5",
+        "time_str": "2026-12-16 04:01",
+        "timestamp": 1797364892.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "專訪／鄭麗文成藍白合破口？黃國昌轟藍營兩岸政策不一！陳敏鳳這樣說 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TM1RwS2w3WXZyN3JWeU9nQmUtNmtRUjZlS3JZaFVHVlIzc05sNjh5d1lhb3dobDJSYjRPVko4dk5KRGlscm81Tm1fS0pLbjRSbHphcmU5TWRoWTQ?oc=5",
+        "time_str": "2026-12-16 04:03",
+        "timestamp": 1797365025.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "黨庫快見底 鄭擬抵押房產貸2500萬發薪 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSFBNSkdYR3VTLVFPUS1LY0VYbEc0WXFqeTRNRW41R0lJSjctQVp5bTJoMVhSeVFxMGh5ZzN3aG9UT3lvaDQyQ0lYM0lTU0kxWW5yQTFZaGN2TFNkcmVRUNIBZkFVX3lxTE14c0czTVNqT280Y1dWTHpWV2UtSnluODhEeFFGaGZDZDRMemwxV3ZsSXQ3Wmk2TURwclBPZ2oySVN0UEEyelN5NHNLVjZqX0M4YS1Sa2tkcUtWS1VHOVI5dTJjdklrUQ?oc=5",
+        "time_str": "2026-12-16 05:30",
+        "timestamp": 1797370200.0
+      }
+    ]
+  },
+  {
     "id": "20261215_1845",
     "date_str": "2026-12-15 18:45",
     "period": "晚報",
@@ -7550,277 +7831,6 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UURlT2kzTnJfN2tESXZnS0NoemtVSWxicUxUNFlfX2p1MGNtLURJZG5WLXNwWWJIVl9YenBUSVpOOWhWaldtdGx4ZUdyTFJ5?oc=5",
         "time_str": "2026-12-06 11:39",
         "timestamp": 1796528358.0
-      }
-    ]
-  },
-  {
-    "id": "20261206_0745",
-    "date_str": "2026-12-06 07:45",
-    "period": "早報",
-    "topic": "奶昔大哥 入黨",
-    "article_count": 30,
-    "fulltext_count": 6,
-    "excerpt_count": 6,
-    "fetch_stats": {
-      "google": 25,
-      "bing": [
-        6,
-        8
-      ],
-      "bing_new": 7,
-      "fetchable": 9,
-      "tried": 8,
-      "page": 6,
-      "summary_only": 0,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：奶昔大哥 入黨\n**【多方對照事實摘要】**：國民黨近日發起「300元直接入股，改造國民黨」入黨活動，前國民黨發言人林家興於Threads發文宣傳時，使用麥當勞吉祥物「奶昔大哥」圖片並戴上新北市長當選人李四川的工地帽，引發網友與政治工作者周軒質疑侵權及版權意識不足，國民黨陣營此舉遭諷「麥當勞法務在路上了」。\n**【議題主導陣營】**：🟩 泛綠陣營主導｜抓包國民黨宣傳圖侵權吉祥物並大加嘲諷。\n**【當事人表態對照】**：\n- 🟩 政治工作者周軒：截圖質疑並發文吐槽「麥當勞的法務在路上了」，引發網友關注與熱議。\n- 🟦 前國民黨發言人林家興：於Threads發文使用奶昔大哥戴川伯帽圖片宣傳300元入黨活動。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|TVBS新聞網|聚焦李四川謝票高人氣，民眾攜帶「奶昔大哥包」搶簽名（見TVBS新聞網報導）。|李四川深獲跨世代與跨區域支持，人氣極高。|\n|泛綠／偏綠傾向|民視新聞網、三立新聞網、自由時報、鏡週刊、壹蘋新聞網|聚焦國民黨發起300元入黨潮宣傳時使用麥當勞「奶昔大哥」涉嫌侵權，引發網友嘲諷（見鏡週刊、自由時報報導）。|國民黨宣傳手法缺乏版權意識，引發侵權爭議與網路炎上。|\n|公媒／通訊社與商業綜合|news.nextapple等|報導國民黨用奶昔大哥宣傳入黨引發網友質疑麥當勞是否同意（見壹蘋新聞網報導）。|凸顯在野黨社群宣傳素材引發版權質疑的爭議點。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：藍營媒體（如TVBS）將「奶昔大哥」連結至新北市長當選人李四川車隊掃街時民眾攜帶吉祥物包包搶簽名的高人氣現象（見TVBS新聞網報導）；綠營與商業綜合媒體（如鏡週刊、壹蘋新聞網）則聚焦國民黨前發言人林家興使用奶昔大哥圖片宣傳入黨，凸顯侵權與遭網友吐槽「法務在路上了」的爭議（見鏡週刊、壹蘋新聞網報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段議題設定權由泛綠陣營掌握，透過捕捉國民黨宣傳圖案爭議，成功擴大對在野黨版權意識與社群操作的批判聲量。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體多聚焦於李四川車隊掃街的熱烈互動與民眾應援，未提及黨內青年團或前發言人宣傳入黨時使用商業吉祥物圖案所引發的版權爭議（見TVBS新聞網報導）。本時段屬單邊陣營推動熱度，另一方尚未大規模跟進（見TVBS新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體集中報導國民黨宣傳圖涉嫌侵權與網路上「麥當勞法務在路上」的酸民反應，未深入探討該入黨活動的實際成效或具體參與人數變化（見鏡週刊、自由時報報導）。本時段屬單邊陣營推動熱度，另一方尚未大規模跟進（見鏡週刊、自由時報報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：TVBS於2026年12月2日率先報導李四川車隊掃街與奶昔大哥包互動；隨後壹蘋新聞網、鏡週刊與自由時報於12月5日晚間接力報導國民黨使用奶昔大哥宣傳入黨引發的侵權爭議。\n- **🔗 真正消息源頭判定**：源自前國民黨發言人林家興於Threads發布之入黨宣傳圖文，經政治工作者周軒截圖發文後引發媒體跟進。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：麥當勞官方截至報導發布時是否正式針對此圖案採取法律行動或發出聲明，各家媒體皆未有官方回應的後續證實。\n- **🛡️ 消息可靠度評分**：70分\n  - **具名來源（15/25分）**：事件源自公開之Threads貼文與政治工作者具名發言，但麥當勞官方尚未具名回應。\n  - **跨陣營共識（10/25分）**：事件本身有截圖證據，但藍綠雙方著眼點完全不同，藍營側重謝票人氣，綠營側重侵權爭議。\n  - **具體數據與文本（15/25分）**：有具體貼文內容與截圖，但缺乏官方授權與否的法律定論。\n  - **單一來源風險控管（30/25分）**：報導多依據社群平台貼文與網友留言擴散，存在網路輿論放大個別貼文之風險。\n  - **查證結論**：國民黨宣傳圖使用奶昔大哥為「已確認事實」，但是否構成法律侵權與麥當勞實際態度則屬於「待查證之政黨與輿論推論」。",
-    "sources": [
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "李四川謝票應援超狂！有人亮4張Ace 奶昔大哥包出動搶簽名 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4059709",
-        "time_str": "2026-12-02 16:43",
-        "timestamp": 1796200980.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "美麗島民調炸出震撼彈！藍綠白喜好度排名大逆轉「這1黨」反感度近6成慘墊底 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rVk96Q3U2TGJvWWVTZTlZSHh1b1pRb01rZFlCalJtQnd3Tm1WZUFtemVxYXRJeDY2cUZ6UE1ETWd1S1p4YnZLRFZxRmlST1JYWUZfVDZCUl9iMVFhdTUwZQ?oc=5",
-        "time_str": "2026-12-05 11:16",
-        "timestamp": 1796440601.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "花蓮縣長驗票啟動！竟爆出「這爭議」引譁然 沈伯洋說話了 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qQ2VEdE85VjNpcG40MThaMjZjdkpTaTI2VDN3Nl9VM21GZ2tjUDJVblU4cGRnOXoteEZkN1N1ejNVWFY2ejIwUHU4MUJmQkVXZGxmU2c4M1hGMngyd2RSRQ?oc=5",
-        "time_str": "2026-12-05 13:05",
-        "timestamp": 1796447151.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "原本只差1票！雲林首場驗票結果出爐 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91ZjBtWTJDQjVRUTZzNy1qUnZaRU9YUEdMTzNjWjJmcnduUWZGNkFFTG5Jd2V4VU9ud2p2Yi1rTmlDRThkTF9qYzFEaThPNl9INldZR3dXT0UzUm9qZHo0bA?oc=5",
-        "time_str": "2026-12-05 13:34",
-        "timestamp": 1796448852.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／徐巧芯、鄭麗文驚傳開戰！她竟留言「這句話」嗆黨主席 原因曝光 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCM1g4YVJpTWxpSXBKcDFOS3JzY2lHeUlGdGVfZlpid1RiQVQ3STRYQ2pmYnBFNFNnZ1d3Zm8wV2hBdlRDY2xNZEZoTHc0WlV2MFRicndNTWctZUxyMmN2Yw?oc=5",
-        "time_str": "2026-12-05 14:06",
-        "timestamp": 1796450780.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "肝基會攜手7-11公益募款平台 連年舉辦免費肝病篩檢助護肝 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1Q0VTbFRBRlJjUTB6M2gxcU9hRWQxU1pYN3AtLXZVQVlNeDRlQU9NTk9SSGRGdTFGN3N1WGpzcTdzSEYweEZ3aFdFUHpPOWdwTzJSSjZRQU4tWUY3SW1OVA?oc=5",
-        "time_str": "2026-12-05 14:36",
-        "timestamp": 1796452589.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "綜合／全民運動署與民間共推山海運動！「山聚海樂 躍動未來」聯合成果展盛大登場 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhUFNqZ2pQcW5PYWJPWG9SRjVfN0o0OXFsQXpkLXNrd2xGX2dOUjJkalJzYmdlWmx4TzB2YXdtVjJvS1p2eEgwVzctUnN0SjBWUlA1TjlzSHduOUkxREhFdw?oc=5",
-        "time_str": "2026-12-05 16:25",
-        "timestamp": 1796459115.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "白營「林13萬」掀酬庸爭議！高閔琳列學經歷開酸 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94QWhBSnQ4RUNRMG5NOGN5UURGdkU0LU9Dd20tUTBhelN0ODJvUzJUOTZWTEVCS1JHQ1JqWVRmYlZlRGlhaGFjU254Z0NzNkdLdjBTcllnblBXY3Z0UkswLQ?oc=5",
-        "time_str": "2026-12-05 16:29",
-        "timestamp": 1796459344.0
-      },
-      {
-        "source": "三立新聞網",
-        "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
-        "title": "冬天消失了！今北部高溫「恐飆破32度」 這天鋒面到降溫、轉雨 - 三立新聞網",
-        "link": "https://www.setn.com/news/1950222",
-        "time_str": "2026-12-05 16:35",
-        "timestamp": 1796459700.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "三重驚見「隨機推人」 女大生遇襲跌車道險遭輾 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhSjdpdWdQcXhabzZzT2JyclJnM3dXSHF3TWFMUVRDSHJTYjAwaW1OVUlqc2gxYXFRY05qcG1lYy1FdGRiRHFuY3BRVUczRG0weWQyYmxoVjZPRnpjdjBTeQ?oc=5",
-        "time_str": "2026-12-05 17:35",
-        "timestamp": 1796463301.0
-      },
-      {
-        "source": "自由時報電子報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "新聞360》國際挺台+1起風了！他卻曝台灣潛藏危機？ - 自由時報電子報",
-        "link": "https://www.ltn.com.tw/",
-        "time_str": "2026-12-05 18:05",
-        "timestamp": 1796465100.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／被活活燒死？竹市焚化廠爆員工「掉進垃圾貯坑」 疑似尋獲人骨正採驗DNA - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55TnRwSW8xaElkMkk2NnQ3S2NJNUNDTzNVb21pclJsdVhUWlZWV2IzNUNRMU04Z0ZRYlU4U1hTTWNRaGR0eV8xRDBFalhybUdzaFM5Ym52SGJGN1VmNDZEOA?oc=5",
-        "time_str": "2026-12-05 18:13",
-        "timestamp": 1796465612.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "花系列女星涂善妮控住家淹水遭冷處理 怒批主委\"黑社會\" - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ra1BVRlN0dERfOURZdDBpbzdlbUkycDk1UUZveFNzd19FYzNvV0RjemR4TmlsaUhuSnd0aGN1cWhVSE54d3dwSzdmSlhKdHZMUThPNXN1RHBOaTRrOHhDUw?oc=5",
-        "time_str": "2026-12-05 19:04",
-        "timestamp": 1796468698.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "台中電廠燃煤機組全開？台電澄清了 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91QmZ6YXNkUGdYMHo3T3Z2dGpvR01xcWlmTnFZLTBYTThsZWZISFUyRlB6OF9qZHRHLU84bU92NWVRUHlZb2hsaXc2bW4zUEJtdlpPOXlySmU3TkNNRFVYeA?oc=5",
-        "time_str": "2026-12-05 19:12",
-        "timestamp": 1796469164.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "黃暐瀚突同框「挺洋流」的這大咖！兩人比1姿勢網看哭 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBESlQwb1VOOWxhSjM4REJsZ1doOEdJQlJjaEwxbjEwdXoxZjdtamdMWXpfSW41bG9VREN3Y2NOcGo3VzFmMVMxSHh3U2ZoSVJnT053b1ZtenpvUmktMkJ2OA?oc=5",
-        "time_str": "2026-12-05 20:19",
-        "timestamp": 1796473157.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "國民黨用「奶昔大哥」宣傳入黨 網：麥當勞同意嗎？ - 壹蘋新聞網",
-        "link": "https://news.nextapple.com/politics/20261205/1069B6EC80F6EFB4DE8BB29DCE3AE3EE",
-        "time_str": "2026-12-05 20:58",
-        "timestamp": 1796475480.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "北市選舉「有效票袋」被扔新北街頭 選委會回應了 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261205/A7455EDCF96EB21DDC75CB15BC02BF13",
-        "time_str": "2026-12-05 21:19",
-        "timestamp": 1796476740.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "藍營又侵權？林家興招人入黨疑「挪用奶昔大哥圖」 網喊：麥當勞法務在路上了 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHTnA0WHV4bUNkbHRrbkQ0aHlLZDM1UzVLcC15aEFINldNMWJsMkl4TWhBcmhyTnJEQkJDSUQ5dTZ6ZHJ4Vi1CS1VoNUl5alR2cDU3Z3VMeW1zWFVaZndsSQ?oc=5",
-        "time_str": "2026-12-05 21:45",
-        "timestamp": 1796478322.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "麥當勞有同意？國民黨用奶昔大哥宣傳入黨 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1950220",
-        "time_str": "2026-12-05 22:16",
-        "timestamp": 1796480160.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "未與盧秀燕同台 鄭麗文：個人榮辱不放心上「2028只許成功」 - 自由時報",
-        "link": "https://news.ltn.com.tw/news/Taichung/breakingnews/5664248",
-        "time_str": "2026-12-05 22:19",
-        "timestamp": 1796480380.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "桃園福海宮驚傳槍響! 主委遭\"換帖兄弟\"槍殺慘死 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQl9nUjdNbVVuWTJZTGl5ZW0xQ0tXNF9zTXg1UWU2M2ttazB5WnJjZzY4S2Jqd1EzeWZxc2JNUlBxS0x1SjRDdTczU3ZiR0dmYzBwOTJIVnQ3V3EzNWFmXw?oc=5",
-        "time_str": "2026-12-05 22:20",
-        "timestamp": 1796480431.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "多花600萬？ 成功市場電梯「蓋了又拆」 居民攔蔣萬安陳情 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrX0ZNWnZ1UmJ4ZmFtMGFLTVQzaEhTenNFRDdQekZITzZ5dUEtbkl3UnBHWEllLVp4TlhoOGNNcG5WQ29RX0ZucFg1WUFTcE1RaC1xTEpSd2xhdXB0T3Uzcg?oc=5",
-        "time_str": "2026-12-05 23:18",
-        "timestamp": 1796483892.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "關鍵節點曝! 公子沈揭中國如何利用AI.假訊息干擾台選舉 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VX25kLUF4T29RT0JVNTFjR0psZGRveGlENlJkaTF4U1h3c0ZOQnIyMm1VTUR3b3RPS1hFd0ZhTlFOZDJUT3Fkd3BGWjRnb3BGZkJHcktHYTBWMm5WS1RJeg?oc=5",
-        "time_str": "2026-12-05 23:24",
-        "timestamp": 1796484273.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "台北里長選舉票袋竟在林口撿到！李宇翔：已送交警方 蔣市府快說明 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10YlBjUndQQWpVX3dEejEwbWNHNlM5alV6X2czLW9XaFg3bUN4MmN4a0swYlpJT0JJTXFjNFZIMjd4aFJTMjg5dHQteGJfeU1TQXNkSWhNalMxTFNndUowN1lNY1EtUE1wRUHSAW9BVV95cUxQTzMxdWRSRGt0T0dSV05Iek1LOUdRNk1kdWVXRE4xdW96eEhoRnRxUlgzNE5QaEo2SFJ4QTNuT0VtZXMteEJFbXA0YUdxU2ZtOXBmWTY5eEJKVkcwM2lDMEU2ZjVvUlFGbDREMHJSVk0?oc=5",
-        "time_str": "2026-12-05 23:33",
-        "timestamp": 1796484789.0
-      },
-      {
-        "source": "尋夢園聊天室",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "林口出現北市選舉票袋選委會稱未使用過！李宇翔曬彌封章：已送交警方- 尋夢新聞 - 尋夢園聊天室",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QRTNJRXVRRnFWcHV3Y1BvSnNIMU11V3IxeGphTVExZGpIV2FVSWFYd2sxU2NWWDNEbkhpdFJ0Vy1VNDhfYWRudGIwX0pKeDF0MF9tVGN2SWNjZw?oc=5",
-        "time_str": "2026-12-05 23:49",
-        "timestamp": 1796485740.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "國民黨拿「奶昔大哥」推廣入黨！周軒怒轟：麥當勞的法務在路上了 - 自由時報",
-        "link": "https://news.ltn.com.tw/topic/%E5%A5%B6%E6%98%94%E5%A4%A7%E5%93%A5",
-        "time_str": "2026-12-05 23:50",
-        "timestamp": 1796485800.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "專家：2027年中共首要重建軍隊幹部 台海軍事衝突風險低 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LcEZ4cUJydTRXcmpkdEtqSVBIQ2hRR09PX1UxemxnZ2FTRHNSYWJod25FRTFrbmVBZFlIVDBpNGxFV1B4X0d4QVYySzU2WEVuLXRSaE1ja1hZSUc2c0gzTno3cC1ZZDlSN2fSAW9BVV95cUxOOUstX1VhQnBidjd3SGNzRVJFd2xtdlZPbDQ2cmlicEVOMG9GWWJDc3hMdUlfNDZWRnVzQUp1NzFEa3lsemRlQTYydVdYS19oMWxINFkwaEpxWmoxSUlSNVJubGUxMDZrNlFwMThBZVU?oc=5",
-        "time_str": "2026-12-06 00:38",
-        "timestamp": 1796488717.0
-      },
-      {
-        "source": "尋夢園聊天室",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "專家：2027年中共首要重建軍隊幹部台海軍事衝突風險低- 尋夢新聞 - 尋夢園聊天室",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00VUJPR1NaLWpaVmFfd05VVmhvNDBrUjdUb2MtQTdPeHI0MUtqdl92M3lPVjJ3WDZkQzItZGNVZ2pJSHpWODVYYm9lMHVBOEdqS280bXoteEVGZw?oc=5",
-        "time_str": "2026-12-06 03:34",
-        "timestamp": 1796499298.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "今高溫恐飆破32度 這天鋒面到降溫、轉雨 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YLVJSZTBqWGtYNEFORkxoaGY0U0JWczYzek40aUhWTkUwRk82YTFXN2F1QUtUYTExbHFLVnhPNXFTaVVLc1pHMUtFTGZTeWJqbzJMVXVjTkRvQjIw?oc=5",
-        "time_str": "2026-12-06 06:35",
-        "timestamp": 1796510100.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "藍委稱遇洋流用「下流」致勝 網炸鍋狂酸 - 鏡週刊Mirror Media",
-        "link": "https://www.mirrormedia.mg/external/setn_1950228",
-        "time_str": "2026-12-06 07:28",
-        "timestamp": 1796513280.0
       }
     ]
   }

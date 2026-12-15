@@ -1,5 +1,211 @@
 [
  {
+  "id": "20261216_0745",
+  "date_str": "2026-12-16 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "鄭麗文",
+  "headline": "KMT Chair Cheng Li-wun Faces Leadership Pressure and Financial Crisis",
+  "what_all_sides_report": "KMT chair Cheng Li-wun (鄭麗文) faced calls to step down from a local official during an event in Kaohsiung following the local elections. Party high-level sources confirmed that the party faced a financial crisis regarding December salaries, and Cheng planned to mortgage her property for a loan of NT$25 million.",
+  "missed_if_blue_only": "Specific financial structural details regarding monthly expenses reaching NT$27 million due to factors such as the upgrading of the Huang Fuxing branch, and detailed inquiries into the impact of a reported April visit to China on internal party nominations.",
+  "missed_if_green_only": "Balanced remarks from grassroots figures such as Nantou County Magistrate Hsu Shu-hua (許淑華) supporting Cheng Li-wun and stating that blaming her alone for the defeat was unfair, as well as legislator Hsu Yu-chen (許宇甄)'s specific winning formula for 2028 and proposals to finalise nominations before the Lunar New Year.",
+  "nobody_explained": "The practical regulatory restrictions within the current KMT charter regarding chair recalls, party dues, and the Political Donations Act, nor did they disclose the specific legal basis for resolving financial issues after party assets were frozen.",
+  "source_trail": "TVBS first reported on Cheng Li-wun facing protests in Kaohsiung on 15 December at 08:49, followed by UDN reporting on Lu Shiow-yen (盧秀燕) meeting Cheng at 10:00, and Mirror Media reporting on a planned visit to China at 10:36.",
+  "reliability_verdict": "Protests by a Kaohsiung local official and the mortgage plan to pay salaries are confirmed facts. Rumors regarding internal party power struggles and 2028 election strategies remain political speculations or unverified leaks.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised post-election reviews, party integration, and the necessity of route adjustments, noting that blaming Cheng alone was unfair."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "SETN",
+     "Mirror Media",
+     "TaiSounds"
+    ],
+    "summary": "Focused on the party financial crisis, internal struggles, and reports surrounding Cheng's potential visit to China."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "MNews",
+     "FTNN",
+     "CTS",
+     "Z.Media",
+     "EBC"
+    ],
+    "summary": "Reported on the grassroots dissatisfaction in Kaohsiung, the party high-level confirmation of the mortgage plan, and proposals for the 2028 election strategy."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "鄭照新",
+    "en": "Cheng Chao-hsin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "許淑華",
+    "en": "Hsu Shu-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃光芹",
+    "en": "Huang Kuang-chin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃揚明",
+    "en": "Huang Yang-ming",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "凌濤",
+    "en": "Ling Tao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳揮文",
+    "en": "Chen Hui-wen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "汪志冰",
+    "en": "Wang Chih-ping",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳敏鳳",
+    "en": "Chen Min-feng",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 5,
+    "green": 10,
+    "white": 0,
+    "neutral": 14,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文遭砲轟檢討 許淑華說重話：地方靠自己、要她一人承擔不公平",
+    "url": "https://udn.com/news/story/125082/9941447",
+    "time": "2026-12-15 14:53"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文南下高雄挨轟！里長茶會突開嗆：換掉主席「全國都當選」",
+    "url": "https://news.tvbs.com.tw/politics/4065338",
+    "time": "2026-12-15 08:49"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文明年又要訪中？ 鄭照新：目前都是假設性問題",
+    "url": "https://newtalk.tw/news/view/2026-12-15/1077131",
+    "time": "2026-12-15 17:01"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "黃光芹爆「傳鄭麗文明年4月再訪中」時機巧妙 盧秀燕已問韓國瑜參選意願",
+    "url": "https://www.mirrormedia.mg/external/mnews_20261215nm030",
+    "time": "2026-12-15 10:36"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文南下高雄選後檢討！ 遭在地里長轟：換主席- 政治",
+    "url": "https://news.cts.com.tw/cts/politics/202612/202612153112315.html",
+    "time": "2026-12-15 19:20"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "藍委再喊話鄭麗文！ 2028藍白合別等到立委補選後動作",
+    "url": "https://www.mnews.tw/story/20261215sot1828001",
+    "time": "2026-12-15 18:28"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Hsu Shu-hua 補上 (許淑華)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Lu Shiow-yen 補上 (盧秀燕)",
+   "Hsu Yu-chen 補上 (許宇甄)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-16 07:45"
+ },
+ {
   "id": "20261215_1845",
   "date_str": "2026-12-15 18:45",
   "period": "晚報",
