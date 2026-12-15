@@ -1,5 +1,282 @@
 [
   {
+    "id": "20261215_1145",
+    "date_str": "2026-12-15 11:45",
+    "period": "午報",
+    "topic": "汪志冰 搜索",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 12
+      },
+      "google": 26,
+      "bing": [
+        10,
+        10
+      ],
+      "bing_new": 6,
+      "relevant": 32,
+      "dropped": 0,
+      "relevance": "kept_few",
+      "fetchable": 13,
+      "tried": 11,
+      "page": 7,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 2
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：汪志冰 搜索\n**【多方對照事實摘要】**：國民黨台北市士林北投區7連霸市議員汪志冰驚傳遭到士林地檢署指揮調查局搜索，檢調於15日上午前往其北市議會辦公室進行搜索約談，目前案件持續進行中，士林地檢署對外表示因案件仍在進行中，不便對外說明確切案由與細節。\n**【議題主導陣營】**：⚔️ 司法檢調主導｜檢調突襲搜索市議員辦公室引發媒體關注\n**【當事人表態對照】**：\n- 🏛️ 士林地檢署：案件目前仍在進行中，基於偵查不公開原則，不便對外說明案情與確切案由。\n- 🟦 汪志冰辦公室團隊：截至目前為止尚未對外做出正式回應，辦公室大門緊閉。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、中天新聞網、TVBS新聞、中時新聞網、中國評論|強調選後不到一個月即遭突襲搜索，並聚焦士檢「案件進行中不便說明」之回應（見聯合新聞網、中時新聞網報導）。|資深藍營民代突遭檢調動作，時機敏感且案情不明。|\n|泛綠傾向|自由時報電子報、Newtalk新聞、三立新聞、民視新聞網、太報 TaiSounds、鏡報、鏡週刊Mirror Media|突出其為「7連霸資深議員」身分，報導檢調直搗議會辦公室搜索約談（見自由時報、鏡報報導）。|司法調查不分黨派與連霸屆數，資深民代涉案備受檢視。|\n|公媒／通訊社與商業綜合|東森新聞、中央社、台視新聞網、鏡新聞、美麗島電子報、ETtoday新聞雲、壹蘋新聞網、FTNN 新聞網、聚財網、知新聞、品傳媒、TEEPR 亮新聞、遠見雜誌|客觀報導士林地檢署指揮調查局前往議會搜索，多數以快訊及案情待釐清處理（見ETtoday新聞雲、FTNN新聞網報導）。|司法機關執行搜索，詳細案由仍待檢調進一步說明。|\n\n- **🔍 同一事實，兩邊怎麼切？**：藍綠媒體對於汪志冰遭搜索一事，皆引用士林地檢署「案件仍在進行中，不便對外說明」之說法；但泛藍媒體如聯合新聞網特別強調「選後不到一個月」的時間點與辦公室大門緊閉之現場狀況（見聯合新聞網報導），泛綠媒體如自由時報與鏡報則鮮明點出其「7連霸」之資深政治資歷（見自由時報、鏡報報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體多以快訊形式如實轉述檢調搜索與士檢不便說明的回應。\n- **🧭 風向總評**：本期議題由突發司法行動主導，各陣營媒體主要依循檢調證實與現場狀況進行事實報導，尚未出現高度政治口水戰，焦點集中於案情發展與檢方後續說明。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（本次報導中各陣營與公媒對此突發司法案件皆以基本事實與士檢回應為主，未見顯著資訊覆蓋落差）。\n- **只看泛綠媒體的受眾盲點**：（本次報導中各陣營與公媒對此突發司法案件皆以基本事實與士檢回應為主，未見顯著資訊覆蓋落差）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：自由時報電子報於2026-12-14 20:55率先發布「國民黨北市7連霸議員汪志冰遭調查 檢調今早搜索議會辦公室」報導（見自由時報電子報報導），隨後聯合新聞網於20:56跟進（見聯合新聞網報導），15日上午各大商業與政黨傾向媒體全面跟進快訊與後續現場狀況。\n- **🔗 真正消息源頭判定**：士林地檢署指揮法務部調查局台北市調查處執行搜索之官方動態，以及士林地檢署對外之簡短回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：檢調搜索的具體案由（例如涉及何種法規或標案、補助款爭議）、是否帶回相關證人或嫌疑人進行筆錄，以及確切的涉案金額或檢舉事由，目前檢方皆以偵查不公開為由未對外透露。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：核心說法來自士林地檢署低調證實與執行搜索之司法機關動作，具備官方實質證實。\n  - **跨陣營共識（25/25分）**：事件本身獲藍綠及各大商業媒體共同報導證實，無基本事實爭議。\n  - **具體數據與文本（15/25分）**：雖有明確時間與議員身分，但因檢方偵查不公開，具體案由與涉案金額等細節尚未公布。\n  - **單一來源風險控管（25/25分）**：有多家媒體赴現場查證並獲得檢調行動之共同確認，非依賴單一匿名爆料。\n  - **查證結論**：屬於「檢調搜索與約談動作已獲證實」之已確認事實，但具體涉案案由與法律指控仍屬「檢調偵辦中、尚待官方後續說明」之未公開細節。",
+    "sources": [
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "國民黨北市7連霸議員汪志冰遭調查 檢調今早搜索議會辦公室 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/society/breakingnews/5673042",
+        "time_str": "2026-12-14 20:55",
+        "timestamp": 1797252900.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "北市議員汪志冰議會辦公室傳遭檢調搜索 士檢：案件進行中不便說明 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7321/9940734",
+        "time_str": "2026-12-14 20:56",
+        "timestamp": 1797252960.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "國民黨資深北市議員汪志冰涉案 議員辦公室遭搜索 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-15/1077034",
+        "time_str": "2026-12-14 21:11",
+        "timestamp": 1797253860.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "選後不到一個月...北市資深議員汪志冰今早驚傳遭搜索 辦公室大門緊閉 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9940810",
+        "time_str": "2026-12-14 21:18",
+        "timestamp": 1797254280.0
+      },
+      {
+        "source": "中央社",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲 - 中央社",
+        "link": "https://www.cna.com.tw/news/ait/202612150076.aspx",
+        "time_str": "2026-12-14 21:24",
+        "timestamp": 1797254640.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "Apple重大宣布！iCloud+升級不漲價「3神級服務」免費送 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/living/585626",
+        "time_str": "2026-12-14 21:32",
+        "timestamp": 1797255120.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "國民黨台北市議員汪志冰涉案 遭檢調搜索 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5na29WNXpkejB4ZUdXdUxaUkJGbi1Gd1kzWUxYaXJ5cVZjVzNEQTA4QmRRSnU2UDdIZmlvclhvQl9CR3JLZnlxUWVIN2QyRXBHbzdn?oc=5",
+        "time_str": "2026-12-15 10:32",
+        "timestamp": 1797301928.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "快訊／國民黨台北市議員汪志冰遭調查 市議會辦公室也被搜 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51OUt0amctOVFmLTJiRmJnNmFLYlNEd0lnUkN4eXRaLS1ZaGhxVlFBemYtdmJTemRHZlV2MXVGdVQ3NVZaZGVjSDBRZHd2dVE?oc=5",
+        "time_str": "2026-12-15 10:33",
+        "timestamp": 1797301980.0
+      },
+      {
+        "source": "台視新聞網",
+        "bias_tag": "商業綜合／傳統老三台",
+        "title": "國民黨資深議員汪志冰涉案 檢調搜索北市議會辦公室 - 台視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XWm5uZFB2MVJVNm5DcTJxaEt3M3A0cXRiWXBwREtMN2Qxb09LbmExSnlKQnZTX1B2Vm1aNlI2cHFRc1JnV3R4NG5TQjJHd2pLQ3dYLWhqTQ?oc=5",
+        "time_str": "2026-12-15 10:33",
+        "timestamp": 1797302030.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "國民黨台北市議員汪志冰涉案　遭檢調搜索 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QQ1RiOVFOcHJQSkU2Z3VmSjRySFQ1dmlLN25oSXpaR2xoTG5IeHJqN2ZHdFlNdVYxcnJFNXNlUTVtSmJ0S2tlSdIBTEFVX3lxTE1NNm5kQjR0MVF3Q3BhOEhhMVBjRkE2TndobEQ1Tnl1cTV0SnprQ09MZGJwdFJhZ2M2SDZ3MTdudUU5bktjejF3c216UWo?oc=5",
+        "time_str": "2026-12-15 10:35",
+        "timestamp": 1797302100.0
+      },
+      {
+        "source": "民視新聞網",
+        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+        "title": "國民黨台北市議員汪志冰出事了！驚傳涉案 檢調搜索辦公室 - 民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04d3Jsa1dVYzFtTWtDUnlzXzd2dFZvYXRjbjdzNzRRZm9sMjVRZ19UWEVHc1Z1eHBha1BzYkRjdzlLVnl6THFzSHdXbmVTcGt3VDgwYnRtdDlQZmU3SjMwMQ?oc=5",
+        "time_str": "2026-12-15 10:36",
+        "timestamp": 1797302196.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "國民黨台北市議員汪志冰遭約談 士檢仍搜索中 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qaWthSndyc1ZKcVZkTWhNS2E3YkZhYUZJWE5QdDZHT080MTBIYmlhSjJYckxiTURYeTlCcU4tWlo4blc2UUhxOWNBZ2pCWGItQ2lqQk9mUnE?oc=5",
+        "time_str": "2026-12-15 10:38",
+        "timestamp": 1797302280.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "北市議員汪志冰辦公室遭搜索 士檢暫不說明案情 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWVk1xWW8xMXA1aTloNXNPcWJpUlZFMGl2MGNKeVNqejNkdVE0dDhpbHlZa1RwVV96ZnU5QVRFMzFpTjItcWRqMjh1c2VzOTV4b01ZcEp6LTNSUXM5VWxqZVZKMUg3dEp2TEN2b05sak40Unh4aHE1NWNB?oc=5",
+        "time_str": "2026-12-15 10:44",
+        "timestamp": 1797302686.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "快訊／國民黨北市議員汪志冰遭搜索！　檢調還在議會辦公室 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261215/3288941.htm",
+        "time_str": "2026-12-15 10:46",
+        "timestamp": 1797302760.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "北市議員汪志冰遭搜索！士林地檢署回應了 - 壹蘋新聞網",
+        "link": "https://news.nextapple.com/politics/20261215/E582ACB1E4F00EF0B1845F1D26958674",
+        "time_str": "2026-12-15 10:54",
+        "timestamp": 1797303240.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "國民黨7連霸台北市議員汪志冰被查 檢調今早搜索議會辦公室 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fNnpqQ3IwcTQxVkM5bGRDSmxlclRGT05iRnhfYUY5bDRYQjJHMUtmX1ZXVnFIUzFNaXlhdVlWUElOekZxbXYtd2ZodE8yV0ZBYzl1YmNWOWN2RWxIaTFxdTFvN2R0UzJoQVHSAW9BVV95cUxQUG80MEZKcTMzZzFxcGpjcE1EcmtKX0ppUXAtT1JuUi1nLWNBRHB2Z1gxalhST1dsUW96dThmWlg5aVlIZ0MtbU03NzVIX2RQYjQzX2RmRnMtNFNhZnljdkdfcXVhenN0ME1kTzNjVzQ?oc=5",
+        "time_str": "2026-12-15 10:55",
+        "timestamp": 1797303347.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "北市議員汪志冰議會辦公室傳遭檢調搜索士檢：案件進行中不便說明| 法律前線| 社會 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM2tuUTVtUWtwWW1PY3lzVmRDb29hYkstTFRKbXI3VHotSDB1c1J0QXFMSkdjNnJxQjlPcnJqQTA0VTF2UmtVaXJRZmdRV1Bu?oc=5",
+        "time_str": "2026-12-15 10:56",
+        "timestamp": 1797303387.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "快訊／國民黨北市議員汪志冰遭檢調搜索！士檢今早出動 案情待釐清 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/605231",
+        "time_str": "2026-12-15 10:57",
+        "timestamp": 1797303420.0
+      },
+      {
+        "source": "聚財網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "國民黨資深議員汪志冰涉案 檢調搜索北市議會辦公室 - 聚財網",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuVnVaODFoaGV6R3kwZExfa0lHcGhvekpWekxIcE1VcVV5bno2ZjJ5dzhCa2tJb1d5REpCbnEyQlhQREt4YjY2dUhSYk4?oc=5",
+        "time_str": "2026-12-15 10:57",
+        "timestamp": 1797303448.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "國民黨北市資深議員汪志冰遭搜索！士林地檢署：調查進行中| 政治焦點 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/315278",
+        "time_str": "2026-12-15 11:01",
+        "timestamp": 1797303679.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "快訊／國民黨北市議員汪志冰遭搜索！檢調今早直搗議會辦公室 - 鏡報",
+        "link": "https://www.mirrordaily.news/story/104022",
+        "time_str": "2026-12-15 11:06",
+        "timestamp": 1797303960.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "快訊／國民黨北市議員汪志冰遭檢調搜索！ - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/585623",
+        "time_str": "2026-12-15 11:07",
+        "timestamp": 1797304020.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "國民黨七連霸議員汪志冰遭搜索！ 檢調赴辦公室蒐證中 - 知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IY2dxQWd2Wl9hUHEzUTExclZsRlM4OVRmeUZhNXRmOVR2d01IcWRraXA4Q29MOXFZc1lyeDl0MzBnWHVYXzBOVnRCX2o3ZlZzT0hMRW5jUU1DakFhWm9DenVqNHpHdS1HcEYzS1p0UQ?oc=5",
+        "time_str": "2026-12-15 11:11",
+        "timestamp": 1797304260.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "檢調突襲台北市議會 資深議員汪志冰辦公室遭搜索 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261215002140-260402",
+        "time_str": "2026-12-15 11:15",
+        "timestamp": 1797304542.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "選後不到一個月...北市資深議員汪志冰今早驚傳遭搜索辦公室大門緊閉| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dkR6Qm1HXzd1dkUwN0VadDJ5VllzcHJRLXJvV09iTWJiSFdXbTBnbXprMjlobmxSd3JBUjlWQVAyd3BlaW41SmFPeG1mbjh4OUVEc3ZIUWo?oc=5",
+        "time_str": "2026-12-15 11:18",
+        "timestamp": 1797304680.0
+      },
+      {
+        "source": "品傳媒",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "北市議員汪志冰議會辦公室遭搜索 士林地檢署稱案件進行中不便說明 - 品傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IOThSeWZUTnp5MlNCbV9GcHZ1Rm5FSy1OV3k1SGpkbHNHMzN5aXZ1RkVUN0xVNzdKQ19hMlliV0tkbnJuR1lHUFVybTVxcDg?oc=5",
+        "time_str": "2026-12-15 11:22",
+        "timestamp": 1797304939.0
+      },
+      {
+        "source": "台灣中評網",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+        "title": "資深藍議員汪志冰遭檢調搜索北市議會辦公室 - 台灣中評網",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03QnBuOTlTdnV3Y2pWT1FYd0JnVVI3alhjMTQ5VUVBN0ZZOEl5OWhrdzR2bGR2SUcxamVIZUg2Yy1NZ1llM2ppd25Bd3lxY0s3V2VZUXJPLVU1NDhRWlk0QmpPZWJhNWFFc1EwekZWalIxQ0IwN3pVS2Nyc2MtQQ?oc=5",
+        "time_str": "2026-12-15 11:25",
+        "timestamp": 1797305119.0
+      },
+      {
+        "source": "TEEPR 亮新聞",
+        "bias_tag": "商業綜合／網路內容媒體",
+        "title": "汪志冰議會辦公室遭搜索！士林地檢署只說「偵辦中」 - TEEPR 亮新聞",
+        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbW90YTVwSjB0VWZoMnNTV0EzVDZ4bTU4SFV3cmp4VldJd3ItMG02dG9IRFpvZEYzVzJ2bGV5YTdlaHJKbldJU3JTQ0V2V0Y4OFBldng3WFV1NEpIMXRFdkpWZDF0aFFfVnRtMGxHMDFjX0ZMamZKZnlIOG5rY0sxUS14emVfbTNvUHNuZ2xTeV81c3pleE9FQlA2c1p5d0ZZU0ZBdEFUdzRMNDdUZmRyblJPYlVEYTcwb3hKclVHRFRsNGQ5Y2psWUpCWFRONjZNdnRXdFVicml0d3h0cUIwQWw3MHlKNl8wbWd3OGppamkzTlh3QjZNdXdKUFFMc3ljMlowRXFoTW9pU3FMbkl1aVczdkZ0dlZBUGRrcS13bDFPNDNqbzJNdEpPZzVGQk9oYTF1eDZpX3ZJWkwzZ0RFbkotVEY4WXRFNXhCcTRLeVBSbzYtNGc?oc=5",
+        "time_str": "2026-12-15 11:26",
+        "timestamp": 1797305185.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "才剛成功連任！ 國民黨北市資深議員汪志冰驚傳辦公室遭搜索 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVGZpSW14bTdTTmhScWozYXBXSElQamVjM3N0LVQtVHplODRrSW5OUlBjY3RJWDRvc0h6WFAwbkc4NEJxTXFncXczcmpBS19rNlN0ZHRWc25SU3c?oc=5",
+        "time_str": "2026-12-15 11:35",
+        "timestamp": 1797305700.0
+      },
+      {
+        "source": "遠見雜誌",
+        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+        "title": "國民黨台北市議員汪志冰疑涉案，辦公室遭檢調搜索 - 遠見雜誌",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LWFhXQk84UjNHMzhOZ0I0eC1tSUpVYVBSWERNd1lwWjR5Tm9BbWhweWUwQTZvUlY0YUNBUEt6cW5tTDQxVmI0OGo4T2xvZw?oc=5",
+        "time_str": "2026-12-15 11:37",
+        "timestamp": 1797305820.0
+      }
+    ]
+  },
+  {
     "id": "20261215_0745",
     "date_str": "2026-12-15 07:45",
     "period": "早報",
@@ -7538,274 +7815,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1WHNIMWt4c2lvTG1EcHlKbHIwcnlhSnNHTHJuT0xYeFJYUG9MUEJQMWVjSmtCVEtaZXhEc0Q2UHd0MGVkdVc1NHFpNklUNU5fckNlYzJRdUnSAV5BVV95cUxQNUVxQ2xWUVEtY3NnNzVYXzVPbk10NnJUR1JoZ2FJUFpRS2pkTGc0UXNPOWpsb3Z6UVNZWF83NVI1UFV6TXN0UTlKLVJjT3NMdmh3TVNlM3A0SG1OUzZ3?oc=5",
         "time_str": "2026-12-05 18:20",
         "timestamp": 1796466000.0
-      }
-    ]
-  },
-  {
-    "id": "20261205_1145",
-    "date_str": "2026-12-05 11:45",
-    "period": "午報",
-    "topic": "蔣萬安 蔡英文",
-    "article_count": 30,
-    "fulltext_count": 9,
-    "excerpt_count": 9,
-    "fetch_stats": {
-      "google": 34,
-      "bing": [
-        7,
-        8
-      ],
-      "bing_new": 5,
-      "fetchable": 11,
-      "tried": 10,
-      "page": 9,
-      "summary_only": 0
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：蔣萬安 蔡英文\n**【多方對照事實摘要】**：台北市政府舉辦耶誕跨年宣傳記者會，市長蔣萬安進場音樂遭網友及民進黨抓包誤用民進黨2016年蔡英文專屬進場樂〈ViVa Taiwan〉。民進黨指控未獲授權涉嫌侵權，要求3日內公開道歉並下架。北市府及觀傳局隨即致歉，坦承係外包廠商誤用，蔣萬安回應將依合約追究廠商相關責任。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜綠營抓包侵權限期要求道歉，北市府認錯將依約究責。\n**【當事人表態對照】**：\n- 🟦 蔣萬安：強調係外包廠商誤用音樂，觀傳局已對外致歉並將依合約追究責任。\n- 🟩 吳崢：指控北市府未獲授權涉侵權，要求3日內說明、公開道歉並下架相關影音。\n- 🏛️ 台北市觀傳局：坦承廠商誤用音樂並向著作權人表達歉意，將依契約條款處置。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中時新聞網、中天新聞網、經濟日報等|強調市府第一時間已坦承疏失並致歉，定調為「外包廠商誤用」（見聯合新聞網、中天新聞網報導）。|爭議屬於技術性疏失與外包廠商責任，北市府處置明快。|\n|泛綠傾向|自由時報、鏡週刊、民視新聞網、放言等|聚焦民進黨權益受侵害與下達「限3天道歉」通牒，批評北市府缺乏版權概念（見自由時報、鏡週刊報導）。|北市府行政螺絲鬆動，蔣萬安市府團隊缺乏法治觀念。|\n|公媒／通訊社與商業綜合|NOWnews、上報、知新聞、ETtoday、台視等|並列北市府致歉說明與民進黨「限3天內道歉、下架並委請律師蒐證」之具體訴求（見上報、知新聞報導）。|事件屬於著作權爭議與合約究責範疇，呈現雙方攻防。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對「進場音樂誤用」，泛藍媒體如中天新聞網強調「蔣萬安：承包廠商誤用、觀傳局也道歉，後續會依合約追究責任」；泛綠媒體如自由時報與民視新聞網則聚焦「北市宣傳耶誕跨年用蔡英文進場曲挨批侵權，綠營轟限3天內道歉擬提告」。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：綠營透過黨發言人吳崢發動「限期3天道歉與提告」成功主導議題設定，泛藍媒體則以「外包廠商疏失、市府已致歉並依約究責」進行防守。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白報導漏掉民進黨已委請律師正式蒐證並提出「3日內公開道歉與下架影音」之強硬期限（見上報、鏡週刊報導）。泛綠陣營政治工作者痛批蔣萬安才剛連任就開始飄了的政治批判（見鏡週刊、放言報導）。\n- **只看泛綠媒體的受眾盲點**：綠營報導較少深入探討外包廠商實際作業疏失的契約細節與觀傳局內部行政調查程序（見聯合新聞網、中天新聞網報導）。蔣萬安在同場聯訪中針對其他政治議題（如館長抖音影片與黨內提名機制）的回應脈絡（見聯合新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月4日晚間北市府舉辦跨年宣傳記者會後，網友於網路發文質疑進場音樂；同日20:52聯合新聞網與20:58中天新聞網率先發布蔣萬安受訪回應外包廠商誤用；隨後12月5日上午民進黨發言人吳崢正式召開記者會或發布新聞稿提出3點要求，各家泛綠與綜合媒體隨即跟進擴大報導。\n- **🔗 真正消息源頭判定**：起點為民眾／網友於網路直播中發現並發文質疑，隨後經民進黨官方（發言人吳崢）正式發布聲明追究，並透過台北市長蔣萬安上午公開受訪及北市觀傳局書面說明定調。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方皆未進一步公開該場記者會之得標外包廠商名稱、採購合約具體罰則條款，以及該段音樂究竟是由廠商直接從YouTube下載還是內部工作人員誤植的技術細節。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心說法皆來自台北市長蔣萬安本人公開受訪、民進黨發言人吳崢及台北市政府觀傳局正式回應。\n  - **跨陣營共識（25/25分）**：音樂誤用事實與雙方發言內容獲各大跨陣營媒體共同報導證實。\n  - **具體數據與文本（22/25分）**：報導明確指出音樂名稱〈2016蔡英文主席進場樂-ViVa Taiwan〉與民進黨3點要求，惟合約具體罰則金額未明。\n  - **單一來源風險控管（20/25分）**：事件具備公開影音與雙方官方說法，無過度依賴匿名放話之虞。\n  - **查證結論**：北市府記者會誤播民進黨2016年蔡英文進場樂、民進黨要求道歉擬提告、北市府坦承廠商誤用並致歉，均屬已確認之事實；至於是否構成侵權及後續法律責任，則屬後續待觀察之政黨攻防。",
-    "sources": [
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "宣傳耶誕跨年記者會誤用蔡英文進場樂 蔣萬安：觀傳局已經道歉 - 聯合新聞網",
-        "link": "https://udn.com/news/story/7323/9921744",
-        "time_str": "2026-12-04 20:52",
-        "timestamp": 1796388720.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "進場播蔡英文專屬神曲挨批侵權！蔣萬安：廠商誤用、觀傳局也道歉 - 中天新聞網",
-        "link": "https://ctinews.com/news/items/4bnbgp7EWP",
-        "time_str": "2026-12-04 20:58",
-        "timestamp": 1796389080.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "蔣萬安出場播「蔡英文專屬進場樂」涉侵權 民進黨要求道歉擬提告 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/mirrordaily_102135",
-        "time_str": "2026-12-05 00:00",
-        "timestamp": 1796400000.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "蔣萬安進場播蔡英文專屬神曲 民進黨怒批侵權擬提告 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261205001069-260407",
-        "time_str": "2026-12-05 00:00",
-        "timestamp": 1796400000.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "蔣萬安播小英出場樂 他轟：開始飄了 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1949849",
-        "time_str": "2026-12-05 00:00",
-        "timestamp": 1796400000.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "蔣萬安宣傳耶誕跨年竟用蔡英文專屬音樂北市府道歉：廠商誤用- 政治 - 自由時報",
-        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5663625",
-        "time_str": "2026-12-05 09:27",
-        "timestamp": 1796434028.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "蔣萬安主持耶誕跨年啟動儀式，怎麼響起蔡英文進場樂？網友追問授權周軒批「才剛剛僥倖連任，蔣萬安就開始飄了是嗎？」 - 放言Fount Media",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nWjBMaFI0Uks2eHl6TWNadlpOZjREUnh2RlFNSnRDOFg4VGQ0QkpWQ1p2UlZRT0lCemt6cFZhNXFjQWtqbUhsT1NLVnVIVE5BSWc?oc=5",
-        "time_str": "2026-12-05 09:29",
-        "timestamp": 1796434167.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "蔣萬安活動竟播蔡英文競選音樂！北市府致歉：廠商將依契約處置 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6898350",
-        "time_str": "2026-12-05 09:37",
-        "timestamp": 1796434664.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "侵權！蔣萬安進場播「蔡英文出場樂」　觀傳局表達歉意：廠商誤用 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sWnVETUhrUkpzSk91Q09Ma3g1WEhoZzJ6Q2phV3ZWbDM1UUpORGtGVVNsNjh6X2ZSVVl6bDZtci1PaldSMTJmONIBTEFVX3lxTE1IVFlJZjJYQl9XVnBSV0VyZHJ2MkxsWXdhenVyN2VsNVVPS1lNY25TWXhEek5mLUdFeUlhOVE1cDlFSEdOX1J3bDBGdFQ?oc=5",
-        "time_str": "2026-12-05 09:43",
-        "timestamp": 1796434980.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "蔣萬安進場使用蔡英文出場樂　民進黨要求市府3點：已涉嫌侵權 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5SnB5Z045X0hKYU1keFdWSjBZUS1IaEs5S3VMUFZiZzV0S3B6b1hLZnc3cTJlbzBfMHlEa0c2aWFNT1ZvOTZkNlZDVnTSAVJBVV95cUxQVENIYmRpZWVMOWxzY0t4SF9QTDFSbGtrLVJtMHljcWhPSE5YRTBpS0pSa1V3R1NzWDdVZm5FQmQwSHk2Q1JlN1U0YVg4d3IwZ0hB?oc=5",
-        "time_str": "2026-12-05 09:50",
-        "timestamp": 1796435455.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "抓包！蔣萬安出席活動「竟播蔡英文出場樂」 綠營轟侵權限3天內道歉 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iQmYxbVhySEpOamcwVENiNi1aUkMybGM5bkJMV3JyTGk4aW9uNF83MzNLNzhXZGtGY1hpZlhJbmVkZGY5UDlENV9ESWdoOUlPSmhoRGM3OWZvSkZ6VUx6Rw?oc=5",
-        "time_str": "2026-12-05 10:06",
-        "timestamp": 1796436365.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "北市府耶誕記者會誤用蔡英文進場樂蔣萬安：依合約向廠商追究責任| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nLVVveGE3VjdHZ1RmR2J5dU9HcVhVMGx2Ylcwem1YLXFqY2htUlVuRjhOV3dGbDBHVG1nc1k2N3IyZ0o0cjRQdWcwSVpCTDFhcVItUFVCZWN2Uzlv?oc=5",
-        "time_str": "2026-12-05 10:10",
-        "timestamp": 1796436646.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／蔣萬安進場音樂「抄襲蔡英文」！民進黨限3天道歉 本人回應了 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iNnJDWXp1NFJzcmVKMnE5dV9KeTlPcW9oUTBWc0xFQVVjWHZsbnJabzVoWVhFRlVLZTBDQVpLUm1PR1pCRGpCeE51TjFOakNmZXB0U0hXZmNWSVBlZExzOGZqSGJ5aFE?oc=5",
-        "time_str": "2026-12-05 10:15",
-        "timestamp": 1796436913.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "記者會用「蔡英文進場」音樂遭綠轟侵權！蔣萬安：外包廠商誤用 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQWjZjNl9QemxreWJhU21HR3lxZ01kWlB5MlhCc2dXaXlCR0dUS054Ymg4em5aMnlCWUY0N2hLTzNNNS1JOFZJZ1k1RXc3TzN1Ty0w?oc=5",
-        "time_str": "2026-12-05 10:16",
-        "timestamp": 1796436988.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "蔣萬安出場播「蔡英文專屬進場樂」涉侵權 民進黨要求道歉擬提告 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VSTE5Wm85cjQwdEJDaHBLcm9rSkNQckpVYnhrYVI5Y1M4clNfZHNydllNZmJTdVVtclk5SkM5M05yRXNybmswUHBYNlFFZjB5aFJF?oc=5",
-        "time_str": "2026-12-05 10:18",
-        "timestamp": 1796437133.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "蔣萬安進場被抓包「竟用蔡英文專屬音樂」！爆未獲授權 北市府道歉認了：廠商誤用 - 鏡週刊Mirror Media",
-        "link": "https://www.mirrormedia.mg/story/20261205edi011",
-        "time_str": "2026-12-05 10:20",
-        "timestamp": 1796437200.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "蔣萬安出場竟播蔡英文「專屬音樂」！他酸：連任就開始飄了 背後原因網友神預言 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLc2YyMTU5N2p1UWF4NGZUNDhHajBxWnVkcFFjbzZ0Vms1MlBib0QzaTVRX3ZRZlZCTzNjTnlCNl9lWGd0a05XM3lHVUFSOWcwd1djTkp3RER1QzVZTjdJYWs0akE?oc=5",
-        "time_str": "2026-12-05 10:25",
-        "timestamp": 1796437500.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "蔣萬安出場竟播蔡英文「專屬音樂」！他酸：連任就開始飄了 背後原因網友神預言 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNFd3aW1FT01RMFdMWGt0Nmx5RkUxY0ZYcXhZQzRkTmMwaXpERU9MQWpHTmJaVXBVTllpbkYtaEFlUmNqcXQwOHF6eFp5NnYtZVBF?oc=5",
-        "time_str": "2026-12-05 10:26",
-        "timestamp": 1796437580.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "北市府誤用蔡英文進場曲 民進黨怒控侵權！觀傳局致歉回應了 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kTXNWc09QVnV3ZmJvU3dDd1lZS2RvT2NEVjRIX2xrdmlmYTZKZ2RHbkFtaEMwNzZUMUdWY08taHpkVE9JMm9oY3Zrd09nZU8tSkxz?oc=5",
-        "time_str": "2026-12-05 10:27",
-        "timestamp": 1796437633.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "蔣萬安進場！竟播放蔡英文專屬音樂 綠控侵權氣炸北市府回應了 - 知新聞",
-        "link": "https://www.knews.com.tw/news/A6E60CD90B362FE1B064DBC7ACE7959B",
-        "time_str": "2026-12-05 10:33",
-        "timestamp": 1796437980.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "進場播蔡英文專屬音樂民進黨擬提告 蔣萬安回應了 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91MmV1TEhFQTJuTXNTX0RNOHNpWm5vZDMwOVljTVM1QU10dFNIYkV0ajlUN2doRXFuN19hRXd5VlVsTlVjVlVYVlhELU5uUzV1MEIza2VZT3hZb3hDWmJfdS1lNTZMRVFSRkhMWmNn?oc=5",
-        "time_str": "2026-12-05 10:36",
-        "timestamp": 1796438208.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "鄭麗文也被點名投入立委補選！蔣萬安：黨有自己提名機制 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MQmEtVUR3Vm5xM19mbEplcDNXLURsU2Y5ckVIMkVWN0xkX3FSdmNmOEpKeDVBS01sVWJYcTQwY2pOQVNneVBKVUNOMV93M2JvdzMw?oc=5",
-        "time_str": "2026-12-05 10:37",
-        "timestamp": 1796438220.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "蔣萬安進場配樂涉侵權　北市府致歉：廠商誤用將依約處置 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90T2FRRkFPZ1JVQkU4a2FTS2JUdS11elhjaV9TRThmYThDcm9sWXVCdXRrTVJUOUJPZUpaV1VLZVloOWxJS1NhTmoxNUxLZWNucXJVQ25yMHY0QdIBX0FVX3lxTE1HelVpOXdycWM2RWNvM2pDeDBfY1VNMUduZDd2aXJJTEJQZkR3NnhYdjhNLUNocDhPN0Y2SktsbjJQdkhvLU1xMTJtRFczVHJ3bmZKSWhINnhSQU0xcTRN?oc=5",
-        "time_str": "2026-12-05 10:45",
-        "timestamp": 1796438729.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "小內閣人事有望「藍白合」？蔣萬安：不分黨派、有共同理念都會考慮 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHb29NSGJiVnBuVEppZEIybTVsak5Sajdnc2YtT2JoSW5QUFdyR3gydUgwVjhRTTVfZDVYQzlxR09UczBfbkRGTDExQzFLZFB6eGI4MWwzcnVocDB0b0V5M0kzWVo?oc=5",
-        "time_str": "2026-12-05 10:52",
-        "timestamp": 1796439120.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "宣傳耶誕跨年記者會誤用蔡英文進場樂蔣萬安：觀傳局已經道歉| 大台北| 地方 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LM2xRU0hmbUF1Mnlia2pUZWoybWlpM19adVh6TFBfVENLeklRN2E2RG1yUW9NeUtDb2lpcUdJMzNqT3RRVlFLUXFac1JPM0lHUERmbDNB?oc=5",
-        "time_str": "2026-12-05 10:52",
-        "timestamp": 1796439126.0
-      },
-      {
-        "source": "CTWANT",
-        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
-        "title": "蔣萬安耶誕活動進場樂鬧烏龍　誤播蔡英文專屬神曲北市府致歉 | 政治 | CTWANT - CTWANT",
-        "link": "https://www.ctwant.com/article/510004/",
-        "time_str": "2026-12-05 10:56",
-        "timestamp": 1796439398.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "北市府用蔡英文進場樂！綠營控侵權擬提告 蔣萬安：觀傳局已道歉 - 台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuam9WYzFqM242d2VheVZzM05NTHQ2ZzdpSy1UYng0S0FxLWpyZHJpX1ltcEdYMVMwOExoQm1JN2dnUkl4Y1ZnM1VkbU9xc1Q5c1V5aldfRQ?oc=5",
-        "time_str": "2026-12-05 10:57",
-        "timestamp": 1796439463.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "宣傳耶誕跨年記者會誤用蔡英文進場樂　蔣萬安：承包廠商誤用 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uT0ZtSXV2Ry04S0NJelNkNlJQQVNxSzM0VDRMbmZQN2hra3BsZkNuR2RVMmhjZ1ZjQ2lNcktiTVRSSnJlTS1idTU3NlVqYTFhUjdIRmlrWk1IMnNkdUHSAUtBVV95cUxNaEhTVHlLWEVvdlBuUHpLZWlYTUhRUmdwODRES0FBampaRlVmdnhtcjdmZHdBLU10Nk5obXVoM0k3akVpZmF6cXhtalU?oc=5",
-        "time_str": "2026-12-05 11:00",
-        "timestamp": 1796439600.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "北市宣傳耶誕跨年用「蔡英文進場曲」挨批 蔣萬安：廠商誤用將咎責 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aExzNnd6ZGVJUzlkRm9hamU5VkQzRmlwNm02aTFBRm11TndSWHBrME9QOWVSeTV1aDFiNFByY0liUTk0NDJockNxdVFoMW5aNHZSZzliRnNhbGt0ZkUxYk9rRjhrV3NyZ0HSAW9BVV95cUxNeDRRemN3UEtza2NXekZHeW9IRldPMThxMkVxZmhvVHJfQWRQUENEejMwektDODZkeVRldks2NldJQ3NtQV9RdDVicUFweTFndGFHN0hxZEt3YkVKN3FuWVB4SGk3RHBrZEdpMVpvcWs?oc=5",
-        "time_str": "2026-12-05 11:10",
-        "timestamp": 1796440252.0
-      },
-      {
-        "source": "上報Up Media",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "蔣萬安進場播「蔡英文競選音樂」 民進黨怒喊下架：公開道歉 - 上報Up Media",
-        "link": "https://www.upmedia.mg/tw/focus/politics/276226",
-        "time_str": "2026-12-05 11:24",
-        "timestamp": 1796441040.0
       }
     ]
   }

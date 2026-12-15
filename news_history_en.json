@@ -1,5 +1,167 @@
 [
  {
+  "id": "20261215_1145",
+  "date_str": "2026-12-15 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "汪志冰 搜索",
+  "headline": "Prosecutors Search Office of Taipei City Councilor Wang Chih-ping",
+  "what_all_sides_report": "Prosecutors from the Shilin District Prosecutors Office directed the Investigation Bureau to search the Taipei City Council office of Kuomintang city councilor Wang Chih-ping (汪志冰). The Shilin District Prosecutors Office stated that it could not disclose details or specific reasons for the case because it is still under investigation.",
+  "missed_if_blue_only": "This story had no significant information gap across camps as all outlets reported the basic facts and the prosecutors' response.",
+  "missed_if_green_only": "This story had no significant information gap across camps as all outlets reported the basic facts and the prosecutors' response.",
+  "nobody_explained": "The specific reasons for the prosecutors' search, such as the regulations, bidding projects, or subsidy disputes involved, whether witnesses or suspects were brought in for questioning, and the exact amount of money involved or the reasons for the report, have not been disclosed by prosecutors citing the principle of non-disclosure of ongoing investigations.",
+  "source_trail": "Liberty Times published the first report at 20:55 on 14 December, followed by UDN at 20:56, with other commercial and politically oriented media following up with breaking news and subsequent on-site coverage on the morning of 15 December.",
+  "reliability_verdict": "The search and questioning actions by prosecutors and investigators are confirmed facts based on official actions and low-key confirmation from the Shilin District Prosecutors Office. However, the specific allegations and legal charges remain unverified details pending further official explanation while the investigation is ongoing.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "TVBS",
+     "CTi News",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised that the search occurred less than a month after the elections and focused on the prosecutors' response that the case is ongoing and details cannot be explained."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "SETN",
+     "FTV News",
+     "TaiSounds",
+     "Mirror Daily"
+    ],
+    "summary": "Highlighted Wang Chih-ping's status as a seven-term senior councilor and reported that investigators went directly to the council office to conduct a search and questioning."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "ETtoday",
+     "FTNN",
+     "MNews",
+     "Nextapple News",
+     "TTV"
+    ],
+    "summary": "Reported that the Shilin District Prosecutors Office directed the Investigation Bureau to conduct a search at the city council, noting that the case details await further clarification."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "汪志冰",
+    "en": "Wang Chih-ping",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 25,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 8,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "檢調突襲台北市議會 資深議員汪志冰辦公室遭搜索",
+    "url": "https://www.chinatimes.com/realtimenews/20261215002140-260402",
+    "time": "2026-12-15 11:15"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "選後不到一個月...北市資深議員汪志冰今早驚傳遭搜索 辦公室大門緊閉",
+    "url": "https://udn.com/news/story/125082/9940810",
+    "time": "2026-12-14 21:18"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "快訊／國民黨北市議員汪志冰遭搜索！檢調今早直搗議會辦公室",
+    "url": "https://www.mirrordaily.news/story/104022",
+    "time": "2026-12-15 11:06"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "國民黨北市資深議員汪志冰遭搜索！士林地檢署：調查進行中| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/315278",
+    "time": "2026-12-15 11:01"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "快訊／國民黨北市議員汪志冰遭檢調搜索！",
+    "url": "https://news.ebc.net.tw/news/politics/585623",
+    "time": "2026-12-15 11:07"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "快訊／國民黨北市議員汪志冰遭檢調搜索！士檢今早出動 案情待釐清",
+    "url": "https://www.ftnn.com.tw/news/605231",
+    "time": "2026-12-15 10:57"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Wang Chih-ping 補上 (汪志冰)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-15 11:45"
+ },
+ {
   "id": "20261215_0745",
   "date_str": "2026-12-15 07:45",
   "period": "早報",
