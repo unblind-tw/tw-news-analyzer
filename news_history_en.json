@@ -1,5 +1,223 @@
 [
  {
+  "id": "20261215_1845",
+  "date_str": "2026-12-15 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "台南 議長",
+  "headline": "DPP Tainan City Council Primary Sparks Walkout and Expulsion Warning",
+  "what_all_sides_report": "The Democratic Progressive Party Tainan City Council caucus held a primary vote for speaker and deputy speaker on the afternoon of 15 December. Incumbent Speaker Qiu Li-li (邱莉莉) and City Councilor Yu Zhu-qing (余柷青) won the respective nominations. Thirteen councilors aligned with the faction supporting Deputy Speaker Lin Zhi-zhan (林志展) staged a walkout and refused to participate, protesting the inclusion of independent allies. DPP Central Committee Deputy Secretary-General He Bo-wen (何博文) warned that any party member who defects during the formal election on 25 December will be expelled from the party.",
+  "missed_if_blue_only": "This report paid less attention to the detailed democratic procedural steps regarding registration, coordination, and voting explained by Caucus Convener Chen Qiu-hong (陳秋宏), and omitted the full procedural flow of how the caucus generated candidates through democratic mechanisms.",
+  "missed_if_green_only": "This report contained fewer details on the specific grievances raised by Lin Zhi-zhan's camp, such as allegations that the party center failed to establish a fair and consistent voting standard and did not include past allies like Li Wen-jun (李文俊), Huang Li-zhao (黃麗招), and Shih Yu-hsing (施余興望), pointing to asymmetric rights and obligations.",
+  "nobody_explained": "Neither side detailed how the exact seat distribution among the blue, green, and independent camps within the total of 57 seats in the Tainan City Council affects the final voting threshold of a majority of 29 seats, nor did they explain the formal party regulations governing independent allies joining caucus operations.",
+  "source_trail": "The story originated from the Democratic Progressive Party Tainan City Council caucus primary held on the afternoon of 15 December, with UDN first reporting on the inner details of Lin Zhi-zhan denouncing procedural unfairness and 13 members withdrawing at 02:09 on 15 December.",
+  "reliability_verdict": "The primary results, the 13-member walkout, and the party center's disciplinary threat are confirmed facts. Claims regarding procedural fairness and factional motives remain political interpretations and defensive rhetoric from the respective camps.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Storm Media",
+     "UDN",
+     "TVBS",
+     "China Times",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised severe internal division within the ruling party and focused on a confrontation during the meeting where City Councilor Zhou Jia-wei (周嘉韋) was reprimanded by He Bo-wen, highlighting the party center's heavy-handed intervention against local backlash."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "FTV News",
+     "SETN",
+     "Newtalk",
+     "TaiSounds",
+     "Mirror Daily"
+    ],
+    "summary": "Emphasised that the caucus primary results are official and prominently featured the party center's disciplinary stance that defection from the official nominees will result in immediate expulsion."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Knews",
+     "EBC",
+     "Up Media",
+     "Nextapple News",
+     "ETtoday",
+     "NOWnews"
+    ],
+    "summary": "Reported the primary results alongside the walkout of thirteen councilors in protest over the candidate eligibility rules, recording the conflicting claims from both sides."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "陳秋宏",
+    "en": "Chen Qiu-hong",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "余柷青",
+    "en": "Yu Zhu-qing",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林志展",
+    "en": "Lin Zhi-zhan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "何博文",
+    "en": "He Bo-wen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "周嘉韋",
+    "en": "Zhou Jia-wei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "邱莉莉",
+    "en": "Qiu Li-li",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李文俊",
+    "en": "Li Wen-jun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃麗招",
+    "en": "Huang Li-zhao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "施余興望",
+    "en": "Shih Yu-hsing",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 9,
+    "green": 8,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "民進黨台南議長內鬥！妃系議員被何博文喝斥「注意言行」 他怒問賴清德：黨團說話還要中央同意？ | 黃信維 | 新聞",
+    "url": "https://www.storm.mg/article/11191254",
+    "time": "2026-12-15 17:57"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "綠台南議長假投票爆內訌！妃系13人集體退席 民進黨撂重話",
+    "url": "https://news.tvbs.com.tw/politics/4065709",
+    "time": "2026-12-15 17:47"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "台南議長爭霸炸鍋！外卡「關鍵3票」引爆綠營內鬨 13議員退席拒認邱莉莉勝出",
+    "url": "https://www.mirrordaily.news/story/104153",
+    "time": "2026-12-15 18:28"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "台南民進黨議長假投票爆盟友認定爭議 「妃派」林志展等13人拒投",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673564",
+    "time": "2026-12-15 16:56"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "民進黨台南正副議長人選出爐！ 邱莉莉、余柷青獲過半支援",
+    "url": "https://www.ettoday.net/news/20261215/3289269.htm",
+    "time": "2026-12-15 17:19"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "台南議長選舉喬不攏！ 陳亭妃離場後爆爭執 13議員拒絕假投票",
+    "url": "https://news.nextapple.com/politics/20261215/768EABEFE7B6A59FA06B2810E0D4320B",
+    "time": "2026-12-15 16:00"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chen Qiu-hong 補上 (陳秋宏)",
+   "Yu Zhu-qing 補上 (余柷青)",
+   "Lin Zhi-zhan 補上 (林志展)",
+   "He Bo-wen 補上 (何博文)",
+   "Zhou Jia-wei 補上 (周嘉韋)",
+   "Qiu Li-li 補上 (邱莉莉)",
+   "Li Wen-jun 補上 (李文俊)",
+   "Huang Li-zhao 補上 (黃麗招)",
+   "Shih Yu-hsing 補上 (施余興望)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-15 18:45"
+ },
+ {
   "id": "20261215_1145",
   "date_str": "2026-12-15 11:45",
   "period": "午報",
