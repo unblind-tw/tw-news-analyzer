@@ -51,7 +51,7 @@ def v53_only(d, e):
 
 
 print("=== 一、對照表 v6 ===")
-check("對照表版本是 v6", gl["version"].endswith("v6"), gl["version"])
+check("對照表版本是 v6 以後（v6 的內容都還在）", int(gl["version"].rsplit("v", 1)[1]) >= 6, gl["version"])
 check("許宇甄 = Hsu Yu-chen（立法院英文名單 Hsu, Yu-Chen），有出處",
       by_zh.get("許宇甄", {}).get("en") == "Hsu Yu-chen" and by_zh["許宇甄"].get("source"))
 check("許毓仁 = Hsu Yu-jen（用來擋同音不同人）", by_zh.get("許毓仁", {}).get("en") == "Hsu Yu-jen")

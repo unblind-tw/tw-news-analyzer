@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 v5.4（20261212）
+政治解盲英文版（Unblind Taiwan）產出步驟 v5.5（20261215）
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -35,6 +35,10 @@ v5.2（20261209，依 12/8–12/9 再試跑抽查）：
     逐一核對黨務機關與外國人名
   - 對照表 v5：小笠原欣幸、陳以信、各黨中常會與中執會
 
+v5.5（20261215，S11 試跑：12/15 早報把柯文哲寫成 TPP chair，A 類；使用者 12/15 09:49 選「修好後看 3 期」）：
+  - 提示詞加 CURRENT ROLES（讀中文 v6 的 roles_zh.json：現任職位＋卸任者），第 22 條規定職稱照表、卸任者寫 former
+  - 程式檢查 role_problems_en：「現任職稱＋別人名字」（例：TPP chair Ko Wen-je）退回重寫；前面有 former、founding 等不算
+  - AI 對照檢查也拿到 CURRENT ROLES
 v5.4（20261212，使用者 12/12 20:52：「放寬人名拼音的審查，並且在人名後面放括號＋中文名」）：
   - 每個人名（對照表有的人也一樣）在正文第一次出現時，程式在後面補上中文名，例 Cho Jung-tai (卓榮泰)；標題不加
   - 人名拼法不再退回重寫，改成 Summary 的「人名提醒」：台灣人用了中國大陸拼音、英文名和對照表上另一個人一樣
@@ -76,6 +80,7 @@ DATA_FILE = os.path.join(HERE, "news_history.json")
 EN_FILE = os.path.join(HERE, "news_history_en.json")
 RULES_FILE = os.path.join(HERE, "media_spectrum.json")
 GLOSSARY_FILE = os.path.join(HERE, "glossary_en.json")
+ROLES_FILE = os.path.join(HERE, "roles_zh.json")  # v5.5：中文 v6 的人物現任職務表（同一份，英文版只讀）
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
@@ -352,6 +357,85 @@ def glossary_for(entry, glossary, outlets):
     return "\n".join(lines)
 
 
+# ==========================================
+# v5.5 人物職務（2026-12-15，S11 試跑：12/15 早報把柯文哲寫成 TPP chair，A 類）
+# - 中文 v6 的 roles_zh.json（現任職位＋卸任者）照抄進提示詞的 CURRENT ROLES
+# - 程式檢查：「現任職位的英文職稱＋別人的名字」就退回重寫（和中文 find_role_problems 同一套想法）
+# - 職位過了 review_by 就不檢查（可能已換人），由中文流程的 Summary 提醒更新 roles_zh.json
+# ==========================================
+_PARTY_CHAIR = r"(?:chair|chairman|chairwoman|chairperson|leader)"
+ROLE_EN = {
+    # 中文職位：(英文職稱寫法, 比對用的英文職稱 regex)
+    "總統": ("President", r"(?<![Vv]ice )(?<![Vv]ice-)President"),
+    "副總統": ("Vice President", r"Vice[ -]President"),
+    "行政院長": ("Premier", r"Premier"),
+    "行政院發言人": ("Executive Yuan spokesperson", r"(?:Executive Yuan|Cabinet) spokes(?:person|woman|man)"),
+    "立法院長": ("Legislative Speaker", r"(?:Legislative(?: Yuan)? Speaker|Speaker of the Legislative Yuan)"),
+    "國民黨主席": ("KMT chair", r"(?:KMT|Kuomintang(?: \(KMT\))?) " + _PARTY_CHAIR),
+    "民眾黨主席": ("TPP chair", r"(?:TPP|Taiwan People's Party(?: \(TPP\))?) " + _PARTY_CHAIR),
+    "國民黨團總召": ("KMT caucus whip", r"(?:KMT|Kuomintang(?: \(KMT\))?) (?:legislative )?caucus (?:whip|convener|leader)"),
+}
+# 卸任者的英文寫法（roles_zh.json former 的 name）
+FORMER_EN = {
+    "柯文哲": "Taiwan People's Party (TPP) founder and former chair",
+}
+_FORMER_OK = re.compile(r"(?:former|ex-|founding|founder|honorary|then|late)[\s-]*(?:and\s+)?$", re.I)
+
+
+def load_roles():
+    return load_json(ROLES_FILE, {"positions": [], "former": []}) or {"positions": [], "former": []}
+
+
+def _today():
+    return datetime.now(TW_TZ).strftime("%Y-%m-%d")
+
+
+def active_roles(roles, today=None):
+    today = today or _today()
+    return [p for p in roles.get("positions", []) if p.get("position") in ROLE_EN and str(p.get("review_by", "9999")) >= today]
+
+
+def roles_context_en(entry, glossary, roles, today=None):
+    """CURRENT ROLES：本期中文出現的人，照 roles_zh.json 寫現任職稱或「former」。"""
+    zh_all = zh_text(entry)
+    by_zh = glossary_people_by_zh(glossary)
+    lines = []
+    for p in active_roles(roles, today):
+        en = by_zh.get(p["holder"])
+        if en and p["holder"] in zh_all:
+            lines.append(f"- {en}: current {ROLE_EN[p['position']][0]}")
+    for f in roles.get("former", []):
+        en = by_zh.get(f["name"])
+        if en and f["name"] in zh_all and f["name"] in FORMER_EN:
+            lines.append(f"- {en}: {FORMER_EN[f['name']]} — NOT the current holder of that office")
+    return "\n".join(lines) or "- (none of the listed office holders appear in this story)"
+
+
+def role_problems_en(text, glossary, roles, today=None):
+    """英文裡「現任職稱＋人名」的人名不是現任者（而且是對照表上的人）就是問題。前面有 former、founding 等就不算。"""
+    by_zh = glossary_people_by_zh(glossary)
+    names = sorted({en for en in by_zh.values() if en}, key=len, reverse=True)
+    problems, seen = [], set()
+    for p in active_roles(roles, today):
+        holder_en = by_zh.get(p["holder"])
+        if not holder_en:
+            continue
+        title, pat = ROLE_EN[p["position"]]
+        for m in re.finditer(r"\b(?:the\s+)?" + pat + r",?\s+(" + "|".join(re.escape(n) for n in names) + r")\b", text, re.I):
+            who = m.group(1)
+            if who.lower() == holder_en.lower():
+                continue
+            if _FORMER_OK.search(text[max(0, m.start() - 25):m.start()]):
+                continue
+            key = (title, who)
+            if key in seen:
+                continue
+            seen.add(key)
+            problems.append(f"職稱寫錯：「{m.group(0).strip()}」——現任 {title} 是 {holder_en}；"
+                            f"{who} 不是。照 CURRENT ROLES 寫，已卸任的人要寫 former")
+    return problems
+
+
 def zh_text(entry):
     """中文報告加上標題（檢查「中文有沒有寫」時用）。"""
     return (entry.get("report") or "") + "\n" + "\n".join(a.get("title", "") for a in entry.get("sources", []))
@@ -456,6 +540,7 @@ STRICT RULES
 19. Keep separate criticisms separate: do not merge criticisms made by different people, or aimed at different targets or issues, into one sentence or one claim.
 20. Party bodies: write the party exactly as the Chinese does (民進黨中常會 = DPP Central Standing Committee, 國民黨中常會 = KMT Central Standing Committee, 民進黨中執會 = DPP Central Executive Committee); never move a meeting, caucus or spokesperson to another party.
 21. Cause and sequence: do not link two facts with words such as "prompting", "led to", "resulting in", "in response to", "because of", "sparked" or "after" unless the Chinese analysis itself states that link in the same sentence. If the Chinese simply lists two facts, write them as two separate facts.
+22. Job titles: follow CURRENT ROLES below. Only the person listed as the current holder may be given that title; a person who no longer holds an office is written as "former ..." (for example "TPP founder and former chair Ko Wen-je"). Never give two different people the same single office (such as two TPP chairs).
 
 OUTPUT: a single JSON object with exactly these keys:
 {{
@@ -474,6 +559,9 @@ OUTPUT: a single JSON object with exactly these keys:
 
 GLOSSARY (Chinese = English)
 {glossary_for(entry, glossary, outlets)}
+
+CURRENT ROLES (verified office holders; use these titles)
+{roles_context_en(entry, glossary, load_roles())}
 
 ALLOWED OUTLET NAMES
 {outlet_text}
@@ -1084,6 +1172,7 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
         problems += framing_camp_problems(data, entry)
         problems += homonym_problems(data, entry, glossary)
         problems += causal_problems(data, entry, glossary)
+        problems += role_problems_en(all_text, glossary, load_roles())
     romanized = sorted({w for w in ROMANIZED_RE.findall(all_text) if w not in ENGLISH_HYPHEN_OK})
     if romanized:
         problems.append("看起來是把中文詞音譯：" + "、".join(romanized) + "（請意譯；對照表有的照對照表寫）")
@@ -1278,6 +1367,9 @@ List ONLY material errors in the English:
 Do NOT report: omitted minor details, style, word choice, the romanisation or spelling of Chinese names (Wade-Giles, pinyin or anything else), or anything you are unsure about.
 "english" must be an exact quote from the English brief.
 Return JSON: {{"issues": [{{"field": "...", "english": "exact quote", "problem": "short explanation"}}]}}. Return {{"issues": []}} if there are no material errors.
+
+VERIFIED CURRENT ROLES (a title in the English that conflicts with this list is an error of type 2, for example calling a former party chair the current chair)
+{roles_context_en(entry, load_json(GLOSSARY_FILE, {}) or {}, load_roles())}
 
 CHINESE SOURCE PARAGRAPHS FOR THE THREE FIELDS
 {json.dumps(src, ensure_ascii=False, indent=1)}

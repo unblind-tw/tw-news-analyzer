@@ -1,0 +1,440 @@
+{
+ "_說明": "英文版 v5.5 測試用：12/15 早報中文報告（v6）和英文版（v5.4，把柯文哲寫成 TPP chair）。",
+ "zh": {
+  "id": "20261215_0745",
+  "date_str": "2026-12-15 07:45",
+  "period": "早報",
+  "topic": "盧秀燕 2028",
+  "article_count": 30,
+  "fulltext_count": 8,
+  "excerpt_count": 8,
+  "fetch_stats": {
+   "topic_check": {
+    "both": 3
+   },
+   "google": 34,
+   "bing": [
+    10,
+    10
+   ],
+   "bing_new": 8,
+   "relevant": 42,
+   "dropped": 0,
+   "relevance": "all_match",
+   "fetchable": 12,
+   "tried": 10,
+   "page": 8,
+   "summary_only": 0,
+   "fail": {
+    "http_403": 1
+   }
+  },
+  "consistency": {
+   "status": "rewritten",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：盧秀燕 2028\n**【多方對照事實摘要】**：台中市長盧秀燕將於12月25日卸任，近期傳出她密集拜會藍營要角韓國瑜、李四川等人並表達參選2028總統意願，李四川已證實雙方曾就選舉事務交換意見，而民眾黨前主席柯文哲則表態盧是適當人選之一，並建議若確定參選應直接找民眾黨主席黃國昌商量。\n**【議題主導陣營】**：🟦 藍營主導戰場｜藍營要角密集密會布局2028，引發各界高度關注\n**【當事人表態對照】**：\n- 🟦 盧秀燕：未正面否認參選傳聞，呼籲外界聚焦市政論壇與城市發展。\n- 🟦 李四川：證實盧秀燕北上拜會並交換2028與黨務意見，期盼國民黨團結打贏選戰。\n- ⬜ 柯文哲：認為盧秀燕是適當人選之一，並稱盧若有意參選應直接找黃國昌商量。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|🟦 泛藍傾向|聯合新聞網、中時新聞網、中天新聞網、CTWANT、中國評論、TVBS新聞|強調盧秀燕積極布局備戰2028，並透過秦慧珠分析其優勢與劣勢，李四川證實密會談及團結勝選（見聯合新聞網、TVBS新聞報導）。|塑造盧秀燕為藍營最具潛力的領導人選，呼籲黨內必須團結迎戰2028。|\n|🟩 泛綠傾向|鏡週刊、民視新聞網、太報 TaiSounds、Newtalk新聞、三立新聞、自由時報|聚焦盧秀燕的參選動向與黨內權力競合，並藉學者分析柯文哲言論背後對國民黨的算計（見鏡週刊、三立新聞報導）。|突顯在野陣營內部角力與矛盾，藉此削弱盧秀燕參選的正當性與氣勢。|\n|🏛️ 公媒／通訊社與商業綜合|NOWnews今日新聞、震傳媒、鏡新聞、美麗島電子報、娛樂星聞、ETtoday新聞雲、華視新聞網、壹蘋新聞網、台灣好新聞、上報、美洲台灣日報|客觀報導李四川證實盧秀燕北上拜會、商討選務與2028布局，並引用學者剖析民眾黨對藍營的政治喊話（見ETtoday新聞雲、華視新聞網報導）。|提供事件多元視角，平衡呈現藍白互動與國民黨內部的備戰動態。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對盧秀燕北上拜會李四川一事，泛藍媒體（如TVBS新聞、中天新聞網）聚焦於「李四川證實雙方商討選務，期盼國民黨團結打贏2028選戰」；泛綠媒體與公媒（如自由時報、ETtoday新聞雲）則進一步結合國民黨近期在九合一大選失利、台中本命區失守的背景，強調此舉凸顯藍營內部對2028布局的焦慮與暗潮洶湧。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，例如聯合新聞網與ETtoday新聞雲的標題皆直接點出李四川證實盧秀燕拜會並交換2028意見，內文引述亦與標題相符。\n- **🧭 風向總評**：本時段由泛藍與商業媒體主導議題設定，透過盧秀燕卸任前的密集拜會動作，成功凝聚藍營支持者對2028大選的討論熱度，而白營與綠營則各自從政黨競合與選戰失利角度進行側面解讀。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次收集到的泛藍與泛白報導較少深入提及國民黨在2026九合一大選中失守6個執政縣市及台中本命區失守對盧秀燕問鼎大位的實質負面衝擊，見自由時報、ETtoday新聞雲報導。\n- **只看泛綠媒體的受眾盲點**：本次收集到的泛綠報導較少提及李四川強調雙方會面主要是為了感謝選舉幫忙並期盼國民黨團結打贏選戰的具體細節，見TVBS新聞、ETtoday新聞雲報導。\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早於2026年12月12日由聯合新聞網（秦慧珠分析）揭開盧秀燕2028討論序幕；隨後中時新聞網於13日報導柯文哲表態；14日隨著李四川受訪證實北上密會，各大商業、泛藍與泛綠媒體全面跟進擴散，並延伸出學者分析與黨內幕後傳聞。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自新北市長當選人李四川於14日出席感恩茶會受訪時，公開證實台中市長盧秀燕近期曾北上拜會並交換2028選戰與黨務意見。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：盧秀燕本人面對媒體追問時均未正面承認或否認參選意願，僅以呼籲外界聚焦市政回應，目前所有關於「元旦或春節前正式宣布」的說法皆屬政黨陣營與媒體的沙盤推演與內部評估，尚未獲得當事人公開證實。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：核心說法來自當事人李四川親口證實，且有北市議員秦慧珠與民眾黨前主席柯文哲具名發言。\n  - **跨陣營共識（22/25分）**：密會與交換意見一事已獲藍綠白各陣營媒體共同報導並獲得當事人證實。\n  - **具體數據與文本（21/25分）**：報導包含具體時間點與民調數據（如TVBS民調數據），但參選時程仍缺乏當事人親口確定的公文或聲明。\n  - **單一來源風險控管（22/25分）**：有多家商業與跨陣營媒體同步查證跟進，未過度依賴單一匿名獨家。\n  - **查證結論**：「盧秀燕北上拜會李四川並交換2028選戰意見」為已確認事實；至於「何時正式宣布參選」及「藍白合正副搭配」則屬於政黨推論與各界政治角力的放話階段。",
+  "sources": [
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "盧秀燕2028選總統？37年老友秦慧珠揭三大優勢、劣勢 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9935674",
+    "time_str": "2026-12-12 08:44",
+    "timestamp": 1797036240.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "盧秀燕會是2028總統好人選嗎？柯文哲表態了 - 中時新聞網",
+    "link": "https://www.chinatimes.com/realtimenews/20261213001031-260407",
+    "time_str": "2026-12-13 02:10",
+    "timestamp": 1797099000.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "證實盧秀燕拜會談2028 李四川：盼國民黨團結打贏選戰 - 聯合新聞網",
+    "link": "https://udn.com/news/story/125082/9938666",
+    "time_str": "2026-12-14 11:34",
+    "timestamp": 1797219240.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "想選2028先找黃國昌談？學者揭柯文哲「3大算計」：吃盧秀燕豆腐 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6900642",
+    "time_str": "2026-12-14 12:34",
+    "timestamp": 1797222873.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "藍盧鄭之爭補選內鬨賴宴落選戰將凝聚向心力1／盧秀燕轟中央缺電回應掩耳盜鈴藍委要黨2028規則快定 - 鏡新聞",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40NGxkZ1ZlTklpRnFjSkpmaENGaDJmbmhhSlhOZUhuaHo4aExwMWhaZzg3djV4QVVjR0RRUWFMX0RkWUctZy1Ud1BXSTZVVWpwXzRsWmU0c00?oc=5",
+    "time_str": "2026-12-14 12:36",
+    "timestamp": 1797222960.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "盧秀燕驚傳拜會談2028？李四川出面證實了 詳細內容全脫出 - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxZ2F2TElhZXdEWEhzNDFSUDlBTC04V3hGWmZvdDFUWU5vN2NMd3dVQThDSlhNeUQwckI4X1VHRWFTWUcyQ1lSOUpiM0FPQ3lYaFR1RVdwZ19fM01wcFd2UQ?oc=5",
+    "time_str": "2026-12-14 12:45",
+    "timestamp": 1797223544.0
+   },
+   {
+    "source": "中天新聞網",
+    "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+    "title": "盧秀燕拜會談2028？李四川證實了 曝會談內容：盼團結打勝仗 - 中天新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WdzF0bFNPSjFMZXZDZ2xxQ3ZON3JOckdJUkRnRFdhOXdiRWx5WVdFdUpIT3lsSGRqRHc1MFZFT0RyZ0tiSzhFeEI4SVRQclBWcFdz?oc=5",
+    "time_str": "2026-12-14 12:55",
+    "timestamp": 1797224129.0
+   },
+   {
+    "source": "CTWANT",
+    "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+    "title": "證實盧秀燕北上拜會談2028！　李四川：希望國民黨團結打贏選戰 | 政治 | CTWANT - CTWANT",
+    "link": "https://www.ctwant.com/article/511287/",
+    "time_str": "2026-12-14 13:01",
+    "timestamp": 1797224477.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "李四川證實盧秀燕北上密會談2028：盼國民黨團結打贏選戰| 政治焦點 - 太報 TaiSounds",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PV1VqU1ZXREdITDVlOWMtdW9zcjVacHVvc3c3azFqYXh0OVZqVzkxSmZ5X0ZHS3BRQ3FyNTEzeTMzeVJtM0FUZU9UZldzUEVrQWFkN0d4c3FTRGFB?oc=5",
+    "time_str": "2026-12-14 13:15",
+    "timestamp": 1797225345.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "2028副手絕不能是黃國昌！國師警告1大致命傷：推高對手投票率 - NOWnews今日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZNFJTeVRJQmw3Ml81Wkx2d2lHN2NQQXRobExfbC1McDZaRzIwcUNGWFZySEVNTFpHSDM5NENEb0lLZmc5NkhKc28tWk93YVV1MEHSAVJBVV95cUxPWTRSU3lUSUJsNzJfNVpMdndpRzdjUEF0aGxMX2wtTHA2WkcyMHFDRlhWckhFTUxaR0gzOTRDRG9JS2ZnOTZISnNvLVpPd2FVdTBB?oc=5",
+    "time_str": "2026-12-14 14:01",
+    "timestamp": 1797228082.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "藍4大太陽2028誰出線？ 他押「這人」90% 直言其他人「全部被綁死」 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aOGFya1prdFplVTExYjBYR2ExQVFOVi1EdkRib3c3OFJBZU9mNEFmalZDTHpwX3BwQWdJTWZwMHhXRVRqVzI1WGlFbGNEZGVwVDJTLUtHNlQxRU0?oc=5",
+    "time_str": "2026-12-14 14:19",
+    "timestamp": 1797229183.0
+   },
+   {
+    "source": "台灣中評網",
+    "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+    "title": "李四川證實盧秀燕拜會 談到2028 - 台灣中評網",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56MmcxNG9mVE1oTndmNlhhVDFIWWV5dzA1WU45bzQyUXR5OWZ0SXBpZlgxMkIySlJ6WFhQYUtEMjRKczBvdUk4ZFY0bm03NDQzRGJJX0pKR2lwQzVsZjgxT29NcHBQeGhBMkYyTVlncGVCdWxxc0FxZV94UVp0Qm8?oc=5",
+    "time_str": "2026-12-14 14:33",
+    "timestamp": 1797229999.0
+   },
+   {
+    "source": "美麗島電子報",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "盧秀燕傳有意角逐2028 李四川證實交換選戰意見 - 美麗島電子報",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WbzhKZDVKaVNBZm9VWUZWZ2ppbVJ0bmd0YnhMeWVXcmNadHI4MV9Wc1VBeFZJTTR2X3JqTmZQN0UycWxCVk9jdi1iR0xBT0NBZ3BiVWV0MFRZX2plRl9zQzhFUjhuNjVQT1VqU1FVdzFFLS1WRl9felln?oc=5",
+    "time_str": "2026-12-14 14:38",
+    "timestamp": 1797230318.0
+   },
+   {
+    "source": "TVBS新聞",
+    "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+    "title": "備戰2028！李四川證實盧秀燕北上私下拜會 盼國民黨團結勝選 - TVBS新聞",
+    "link": "https://news.tvbs.com.tw/politics/4065065",
+    "time_str": "2026-12-14 14:46",
+    "timestamp": 1797230760.0
+   },
+   {
+    "source": "娛樂星聞",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "2028國民黨正副手誰選？命理師點名「盧秀燕搭檔他」：太陰化祿大加分 - 娛樂星聞",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZalFHLUFnSDd1NDNwOVZfY0w4Zkpsbzg3SEc4a2NSanprTnhzZXZXeU9ObWhSQ1VTUEQ3S0pzbXVWSUkzcURZNmJ30gFfQVVfeXFMTThnN2E5TWRjYVNxTmxTQUptS1FQWlR4Tkw1Q0lVV01KbkxBYjNWeDZoNlJfeDQySWFiWXVZXzZoRjFDTlAtWnhWUG0taExkX0NDWmNqOWRYRTNuRHZibzg?oc=5",
+    "time_str": "2026-12-14 15:23",
+    "timestamp": 1797233011.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "證實盧秀燕北上拜會　李四川：我們交換2028、國民黨選務的意見 - ETtoday新聞雲",
+    "link": "https://www.ettoday.net/news/20261214/3288600.htm",
+    "time_str": "2026-12-14 16:28",
+    "timestamp": 1797236880.0
+   },
+   {
+    "source": "震傳媒",
+    "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+    "title": "遭點名「2028立委不一定被提名」？盧秀燕子弟兵：希望只是謠言 - 震傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCdVFvbEdxU3V2TkJaYVl4MmN1NEctUDVyb3c2OFRMT2U5SlRmV2VYVlF1cFNYdXdZX0RtVklTRHo4TTZkQlBVOUIyaHA4amZEcHlQNVJjTkhjRWs?oc=5",
+    "time_str": "2026-12-14 17:02",
+    "timestamp": 1797238929.0
+   },
+   {
+    "source": "華視新聞網",
+    "bias_tag": "公媒／公共化媒體",
+    "title": "劍指2028？ 傳盧秀燕密會韓國瑜探詢選總統意願- 政治 - 華視新聞網",
+    "link": "https://news.cts.com.tw/cts/politics/202612/202612143111889.html",
+    "time_str": "2026-12-14 18:00",
+    "timestamp": 1797242400.0
+   },
+   {
+    "source": "news.nextapple",
+    "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+    "title": "證實盧秀燕北上拜會 李四川：交換對2028意見 - news.nextapple",
+    "link": "https://news.nextapple.com/politics/20261214/9B91E179A34E8D0C9CC6DE9B6630DAB6",
+    "time_str": "2026-12-14 18:10",
+    "timestamp": 1797243000.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "盧秀燕北上拜會　李四川證實針對2028交換意見 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6900764",
+    "time_str": "2026-12-14 18:11",
+    "timestamp": 1797243090.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "內鬥風暴擴！鄭喊不要網內互打2028盧媽出線？2／盧開戰中央缺電掩耳盜鈴國科會：電力規劃無虞 - 鏡新聞",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fVEd6NzRjYkd2c0o0aFR1eUdpdzZVRDJHVzJkcDV0SXlCb3M1aGpWRWxtMFV0S3ktOG95OTBqNnFkUWFhYUFjaUVXUjRRLVNkSi1WdkVxcHI?oc=5",
+    "time_str": "2026-12-14 18:19",
+    "timestamp": 1797243540.0
+   },
+   {
+    "source": "台灣好新聞",
+    "bias_tag": "商業綜合／地方新聞網路媒體",
+    "title": "國民黨2028誰出線？ 沈富雄鐵口直斷「90％是盧秀燕」：其他人都被綁死 - 台灣好新聞",
+    "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPdFNNeXh4M1B1QmlzUUtHZmNYaXYxZnNNdjdxZEM5b041U2drR0NDY3FyUHV5d2thbkcxLVpFZzU2elpIX3pTemkyM3YwRWg0LVRjQ0c1cnJrLTVCU0ljeDlPNTQ0N0VwQlFUU29Mc2Y4UDlXWDdkeG02c25laWc2dDR2RGRoc0d5TnVqWVpSNnl5MG9JaWwwWnB1SjlyWGVTSUxZS2RNRkxzQ294R1JucHQyZ3J6THNIdnQzc3dZci02Vy04S2JHVDVuQUoyUTlyZmh1THQ0TllHdHZjejBWNGN4bzFLdC1Od1AyQWp3ZWh0aURUQnNrcTNXcmQxc0wzS1Y4bzNwVGpvU29UTzdKWFJCeUJSeENOd3BCcEV6d2RLMWN6U3NTVGQwLUY1SlVWR2JSZk0ycDVMUzBLNFAwOWU5NGRmSHNIMHF6Q3hfbDliVl9XTC1IQWI0YlRBZnZ0cEhWVmRkR2xZSERaSGs1Vm1tWFpqUHdrMXIwRGhUTFRuaTNrbl94WEpSbGxrd3dzYS0xWk54LTFaVWU5TVVVM0lhUWY1c2tWSDN1VU15V0ZiRjJkQmc?oc=5",
+    "time_str": "2026-12-14 19:12",
+    "timestamp": 1797246722.0
+   },
+   {
+    "source": "上報",
+    "bias_tag": "商業綜合／政經幕後與國安評論導向",
+    "title": "【內幕】先「安內」化解對立及誤會 盧秀燕、鄭麗文相約近日會面 - 上報",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51UzJaLVlYd285c3N4SjlETEVabnFmV0k3TXAyUm1GWE1wcU5yZXZQaFFiNWNXSDlkMXdaQlNOc2RaamVXX2NmLWpPdkhJNHRvcUF6V2wzUjJUdXQxMzFyLXgtM09ZQQ?oc=5",
+    "time_str": "2026-12-14 19:13",
+    "timestamp": 1797246780.0
+   },
+   {
+    "source": "震傳媒",
+    "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+    "title": "專訪／盧秀燕傳密會藍大咖談2028？李明賢：應直接宣布是否參選 - 震傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLNHpLV2lKcDhIbFROeTFJVGFNd3JwRXR0dUFJNlVKQlNsMEd5NVNkdHJTLXotVkU2TjNZODQ0NFdmUlQ4Szk0M09lWFBjTlpsVjF6dGFGNkxLNnc?oc=5",
+    "time_str": "2026-12-14 20:57",
+    "timestamp": 1797253037.0
+   },
+   {
+    "source": "美洲台灣日報",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "年代向錢看-盧秀燕密訪諸侯布局2028 -1214 - 美洲台灣日報",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxb2RKYnFxSmtUaklBNm1aVTlwREotVTBvZjUwQjVQSFczcG1BeVVndVcyb1FqdTJ4UmhKV2RhSmVsQ2c4dThDN2NQQ0xuYXhWaU5RNjZseGhMSlRFbGN4cFNjbHRkclU5bzFMc1JLMzYxUWtObzdF?oc=5",
+    "time_str": "2026-12-14 21:08",
+    "timestamp": 1797253716.0
+   },
+   {
+    "source": "鏡週刊",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "傳盧秀燕表態選2028！本人回應了 - 鏡週刊",
+    "link": "https://www.mirrormedia.mg/external/setn_1955784",
+    "time_str": "2026-12-14 21:23",
+    "timestamp": 1797254580.0
+   },
+   {
+    "source": "震傳媒",
+    "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+    "title": "遭傳密會黨內大咖表態選2028 盧秀燕今避答相關提問 - 震傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zXzZVMVEyblRwbDdZOTRPN0kyQ2NLaTZoZXJrX28yZzFJVmxKRDVnNkY3a0FGNGt5MFpkZGVCS1FsUGxwUWF2VDEtU3JIWjhLOS1TS1F1aXVZZ1k?oc=5",
+    "time_str": "2026-12-14 22:02",
+    "timestamp": 1797256938.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "傳直球問韓「選不選2028」？盧秀燕親回應了 柯P點名找他談 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuemt0VDkxR3piX3Nidy1ycFkzNGFFVlE4X3FaUm9sY0VsbGVEODVwbHQwSmM0OVZRckFMMWtuUXJ5YXZBdmsxYdIBTEFVX3lxTE1NTjd0SVRMWDhpV09uTVUwcG0ybk5PaTZ6TjFjVXNMRjRxZ1ExRWNVN2N6cU41QU82Um96SjdBMmFtMWViTF9SY193Tk8?oc=5",
+    "time_str": "2026-12-15 05:23",
+    "timestamp": 1797283380.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "迎戰2028》賴士葆：再拖就不用選了 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10eTN4SWY1QWRQd1hoU0twR2lVdXZsZy04RlhEcVRDbk5QQlJscmxfcFJuM1VaY3l2X0Z1ZmpGWHhyaDFrczU4WGJaUWYwOFl0WFZTZ0hydzE4NHFaOEd1WtIBZkFVX3lxTE8zZThGUHZvcHBLQjBZQThGemM5ZVpxcTRHNG1fQXFaMzN1S3BFendya1BvSmtKZHFTNVpuZFVNRmlPdUl2YzB6Zl9tTEIzakM0cDR0TC1LR3lZVDJ4TkwxbV9VWEozUQ?oc=5",
+    "time_str": "2026-12-15 05:30",
+    "timestamp": 1797283800.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "柯要盧秀燕選2028先找黃國昌 他揭3算計 - 鏡週刊Mirror Media",
+    "link": "https://www.mirrormedia.mg/external/setn_1955797",
+    "time_str": "2026-12-15 06:35",
+    "timestamp": 1797287700.0
+   }
+  ]
+ },
+ "en": {
+  "id": "20261215_0745",
+  "date_str": "2026-12-15 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "盧秀燕 2028",
+  "headline": "Lu Shiow-yen Discusses 2028 Bid as Lee Shu-chuan Confirms Meeting",
+  "what_all_sides_report": "Taichung Mayor Lu Shiow-yen (盧秀燕) is scheduled to leave office on 25 December and has reportedly held private meetings with key political figures, including Han Kuo-yu (韓國瑜) and Lee Shu-chuan (李四川), regarding a potential 2028 presidential run. Lee Shu-chuan confirmed that he and Lu met to discuss election matters. Meanwhile, the opposition Taiwan People's Party (TPP) chair Ko Wen-je (柯文哲) stated that Lu is a suitable candidate and suggested she consult TPP chair Huang Kuo-chang (黃國昌) if she decides to run.",
+  "missed_if_blue_only": "The negative impact of the Kuomintang losing six governing local jurisdictions and its Taichung stronghold in the 2026 local elections on Lu Shiow-yen's 2028 presidential bid.",
+  "missed_if_green_only": "The specific details emphasised by Lee Shu-chuan that the meeting was primarily to thank him for helping with the elections and to express hope that the Kuomintang would unite to win the race.",
+  "nobody_explained": "Lu Shiow-yen did not explicitly confirm or deny her intention to run when questioned by reporters, calling instead for a focus on municipal governance. All claims of an official announcement before New Year or Lunar New Year remain internal evaluations and speculation by political camps and media without confirmation from Lu herself.",
+  "source_trail": "The discussion began with an analysis by UDN on 12 December, followed by reports on Ko Wen-je's remarks on 13 December. On 14 December, New Taipei City Mayor-elect Lee Shu-chuan confirmed the meetings during a tea party.",
+  "reliability_verdict": "It is a confirmed fact that Lu Shiow-yen met with Lee Shu-chuan to discuss the 2028 election. However, the exact timeline of any announcement and potential joint tickets remain in the realm of political speculation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTi News",
+     "CTWANT",
+     "China Review News Agency",
+     "TVBS"
+    ],
+    "summary": "Emphasised Lu Shiow-yen's active preparations for 2028, highlighting Lee Shu-chuan's confirmation of their meeting and calls for party unity."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "FTV News",
+     "TaiSounds",
+     "Newtalk",
+     "SETN",
+     "Liberty Times"
+    ],
+    "summary": "Focused on Lu Shiow-yen's political movements and internal party power dynamics, analysing Ko Wen-je's remarks regarding the opposition."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "Z.Media",
+     "MNews",
+     "ETtoday",
+     "CTS",
+     "Nextapple News"
+    ],
+    "summary": "Reported on Lee Shu-chuan confirming the meeting with Lu Shiow-yen to discuss electoral affairs and 2028 planning, alongside analyst commentary on pan-blue and pan-white interactions."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 7,
+    "white": 0,
+    "neutral": 13,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "備戰2028！李四川證實盧秀燕北上私下拜會 盼國民黨團結勝選",
+    "url": "https://news.tvbs.com.tw/politics/4065065",
+    "time": "2026-12-14 14:46"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "證實盧秀燕北上拜會談2028！ 李四川：希望國民黨團結打贏選戰 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/511287/",
+    "time": "2026-12-14 13:01"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "柯要盧秀燕選2028先找黃國昌 他揭3算計",
+    "url": "https://www.mirrormedia.mg/external/setn_1955797",
+    "time": "2026-12-15 06:35"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "迎戰2028》賴士葆：再拖就不用選了",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10eTN4SWY1QWRQd1hoU0twR2lVdXZsZy04RlhEcVRDbk5QQlJscmxfcFJuM1VaY3l2X0Z1ZmpGWHhyaDFrczU4WGJaUWYwOFl0WFZTZ0hydzE4NHFaOEd1WtIBZkFVX3lxTE8zZThGUHZvcHBLQjBZQThGemM5ZVpxcTRHNG1fQXFaMzN1S3BFendya1BvSmtKZHFTNVpuZFVNRmlPdUl2YzB6Zl9tTEIzakM0cDR0TC1LR3lZVDJ4TkwxbV9VWEozUQ?oc=5",
+    "time": "2026-12-15 05:30"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕北上拜會 李四川證實針對2028交換意見",
+    "url": "https://www.nownews.com/news/6900764",
+    "time": "2026-12-14 18:11"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "證實盧秀燕北上拜會 李四川：交換對2028意見",
+    "url": "https://news.nextapple.com/politics/20261214/9B91E179A34E8D0C9CC6DE9B6630DAB6",
+    "time": "2026-12-14 18:10"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Han Kuo-yu 補上 (韓國瑜)",
+   "Lu Shiow-yen 補上 (盧秀燕)",
+   "Lee Shu-chuan 補上 (李四川)",
+   "Huang Kuo-chang 補上 (黃國昌)",
+   "Ko Wen-je 補上 (柯文哲)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261212v6",
+  "generated_at": "2026-12-15 07:45"
+ }
+}
