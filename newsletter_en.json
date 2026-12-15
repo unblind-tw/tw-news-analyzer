@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-15",
+   "mode": "preview",
+   "status": "draft",
+   "email_id": "em_4vjjvvwvqf83dt56bw3sqndp1a",
+   "subject": "Dec 15: DPP Tainan City Council Primary Sparks Walkout and Expulsion Warning (+2 more)",
+   "editions": [
+    "20261215_0745",
+    "20261215_1145",
+    "20261215_1845"
+   ],
+   "at": "2026-12-15 18:47",
+   "chars": 6064
+  },
+  {
    "date": "2026-12-14",
    "mode": "preview",
    "status": "draft",
@@ -72,6 +86,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-15 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-14 18:47",
    "count": 0,
