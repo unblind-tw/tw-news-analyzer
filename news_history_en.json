@@ -1,5 +1,176 @@
 [
  {
+  "id": "20261216_1145",
+  "date_str": "2026-12-16 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "教召新制",
+  "headline": "Taiwan Announces New Reserve Training System with 14-Day Annual Call-ups",
+  "what_all_sides_report": "The Ministry of National Defense announced that starting in 2027, the military education call-up system will be adjusted to fixed groupings lasting 14 days annually for four consecutive years. The Executive Yuan and the Ministry of National Defense addressed public concerns by outlining compensation allowances and deferment mechanisms for key defense industry workers such as TSMC employees. Premier Cho Jung-tai (卓榮泰) instructed that selection should follow a fair random mechanism with advance notification.",
+  "missed_if_blue_only": "Noted the Ministry of Defense's cleared data showing that call-ups twice within six months accounted for only zero point six three percent, nor did they fully list the DPP caucus's professional assessment comparing international standing forces and call-up days.",
+  "missed_if_green_only": "Noted opposition legislator Chen I-hsin (陳以信)'s strong political criticism accusing the government of treating young people's lives as a policy experiment, nor did they include public suggestions reported by CTi News to change the system to voluntary service.",
+  "nobody_explained": "Both sides largely focused on the impact and compensation allowances of the 14-day and four-year terms, with little in-depth discussion on whether the military's existing mobilization core capacity is sufficient to sustain the annual large-scale fixed grouping live-training load.",
+  "source_trail": "Storm Media first published a graphic breakdown and analysis of the new system on 14 December at 00:00, followed by China Times reporting on public grievances and Defense Minister Ku Li-hsiung's response.",
+  "reliability_verdict": "The Ministry of National Defense's implementation of the new reserve training system starting in 2027, the maintenance of three unchanging rules, and the deliberation of compensation allowances are confirmed facts. The substantive impact on youth careers and political criticisms remain matters of partisan interpretation and public reaction.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "CTWANT",
+     "CTi News",
+     "CTV",
+     "Meihua News",
+     "Storm Media"
+    ],
+    "summary": "Emphasised that the new reserve training system sparked public anger and criticised the government for impacting young people's careers and treating their lives as policy experiments."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "People News"
+    ],
+    "summary": "Emphasised national defense needs and institutional improvements, highlighting the premier's instructions for fair random selection and advance notification alongside government support measures."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Emphasised strict oversight of the ruling party's responsibilities, highlighting calls for officials to bear political responsibility for public grievances caused by the policy."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Business Today",
+     "FTNN",
+     "Global Views Monthly",
+     "MNews",
+     "PTS News",
+     "The Epoch Times"
+    ],
+    "summary": "Reported on the Ministry of National Defense's press conference detailing the three unchanging principles, deferment mechanisms, and compensation plans for the upcoming reserve training system."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 10,
+    "green": 4,
+    "white": 1,
+    "neutral": 11,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "14天新制教召抽籤又中？退役少將曝「這群人」選中機率大",
+    "url": "https://news.tvbs.com.tw/politics/4065374",
+    "time": "2026-12-15 10:06"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "教召新制改每年1召、1次14天引爆民怨 顧立雄最新回應曝",
+    "url": "https://www.chinatimes.com/realtimenews/20261214001578-260407",
+    "time": "2026-12-14 01:47"
+   },
+   {
+    "camp": "green",
+    "outlet": "自由軍武頻道",
+    "outlet_listed": false,
+    "title_zh": "國軍教召一年一次新規引民怨 卓榮泰下這些指示",
+    "url": "https://def.ltn.com.tw/article/breakingnews/5672960",
+    "time": "2026-12-15 10:17"
+   },
+   {
+    "camp": "green",
+    "outlet": "People News",
+    "outlet_listed": true,
+    "title_zh": "2027教召新制》1年1召、連訓4年！選員、台積電員工能否免召一次看",
+    "url": "https://www.peoplenews.tw/articles/lifestyle/73496",
+    "time": "2026-12-15 08:07"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "教召新制惹民怨 陳以信要求顧立雄負政治責任",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RVUN3NmQycW9TMEZIdUlMNmtvM21TdkR3TktyMDNmMWJDOHJSUnhKZmJ1YlV3azYta1JVVGt5alhvUTFzanNERU9B?oc=5",
+    "time": "2026-12-16 09:53"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Business Today",
+    "outlet_listed": true,
+    "title_zh": "2027教召新制！14天教召連4年固定編組、操課內容曝光…台積電員工能免召？跨縣市離島交通補助一次看",
+    "url": "https://www.businesstoday.com.tw/article/category/183027/post/202612150026/",
+    "time": "2026-12-15 17:40"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "PTS News",
+    "outlet_listed": true,
+    "title_zh": "2027起教召改每年1召、每次14天 各項實施細節一次看",
+    "url": "https://news.pts.org.tw/article/840096",
+    "time": "2026-12-15 15:38"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Cho Jung-tai 補上 (卓榮泰)",
+   "Chen I-hsin 補上 (陳以信)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-16 11:45"
+ },
+ {
   "id": "20261216_0745",
   "date_str": "2026-12-16 07:45",
   "period": "早報",

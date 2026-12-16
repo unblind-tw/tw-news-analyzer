@@ -1,0 +1,274 @@
+{
+ "id": "20261216_1145",
+ "date_str": "2026-12-16 11:45",
+ "period": "午報",
+ "topic": "教召新制",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "google": 34,
+  "bing": [
+   9,
+   11
+  ],
+  "bing_new": 15,
+  "relevant": 49,
+  "dropped": 0,
+  "relevance": "ai",
+  "fetchable": 12,
+  "tried": 11,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：教召新制\n**【多方對照事實摘要】**：國防部宣布2027年起教召制度調整為固定編組、連續4年、每年1次、每次14天，引發影響職涯與民怨反彈。行政院長卓榮泰要求國防部在公平隨機機制下預先告知，國防部強調召訓天數、次數與年限維持三不變，並研議依部隊類別發給第一至第三類加給津貼，同時證實軍需工業人員如台積電員工設有緩召機制。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜在野質疑新制衝擊青年職涯與選員公平性，行政院與國防部則出面說明與研議補償津貼。\n**【當事人表態對照】**：\n- 🏛️ 國防部長顧立雄：強調後備戰力是關鍵，針對各方回饋意見將與相關部會全面檢討，並研議雇主與召員補償機制。（見中時新聞網報導）\n- 🟩 行政院長卓榮泰：要求國防部應在公平隨機機制下讓國民有均等機會，並提前預先告知以利生活與工作規劃。（見自由軍武頻道報導）\n- 🟦 立委徐巧芯：質疑過去七天就能完成訓練，為何要延長至14天增加對退役者生活的衝擊。（見大纪元報導）\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|CTWANT、風傳媒、中時新聞網、TVBS新聞網、TVBS新聞、中視全球資訊網、中天新聞網、UDN、梅花新聞網|聚焦教召新制引爆民怨，並質疑選員機制與青年職涯影響，如中時報導「教召新制改每年1召、1次14天引爆民怨 顧立雄最新回應曝」、陳以信批評「不能把青年人生當政策實驗品」（見梅花新聞網報導）。|政府政策未顧及基層民意與配套，將青年人生當作政策實驗品。|\n|泛綠傾向|民報 Taiwan People News、自由軍武頻道、民視新聞網、自由評論網|強調國防需求與制度精進，並說明行政院長卓榮泰指示公平隨機與提前告知，如民報報導「2027教召新制》1年1召、連訓4年！選員、台積電員工能否免召一次看」。|教召新制為應對敵情威脅之必要防衛作為，政府正積極研議配套與補償。|\n|泛白／第三勢力|匯流新聞網|強力監督執政黨責任，如匯流新聞網報導「教召新制惹民怨 陳以信要求顧立雄負政治責任」。|執政黨政策失當導致民怨，閣員應負起政治責任。|\n|公媒／通訊社與商業綜合|大纪元、公視新聞網、震傳媒、厦门广电网、鏡新聞、上報、軍事新聞通訊社、今周刊、台視新聞網、大紀元新聞網、遠見雜誌、FTNN 新聞網|客觀報導國防部記者會說明之三不變原則、緩召機制與補償研議，如公視新聞報導「2027起教召改每年1召、每次14天 各項實施細節一次看」。|教召新制具其國防戰備脈絡，官方已針對外界質疑提出實施細節與補償研議。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對教召新制公告後引發的民怨，藍白媒體（如中時新聞網、梅花新聞網）聚焦於「引爆民怨、批評青年人生變政策實驗品」；綠營與公媒（如民報、公視新聞）則聚焦於國防部說明「維持三不變、固定編組與研議戰鬥加給補償」的政策說明。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家皆如實反映國防部記者會內容與在野黨立委之質疑。\n- **🧭 風向總評**：本時段由泛藍與在野陣營率先掌握議題設定權，透過民怨與質疑「青年人生變實驗品」主導輿論焦點；執政方與公媒隨後透過國防部記者會說明與政院指示進行平衡與政策防守。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：未提及國防部針對半年內被教召2次僅占0.63%之清查數據，亦未完整列出民進黨團引用國際常備與教召天數進行比較之專業評估說法。（見民報、大纪元報導）\n- **只看泛綠媒體的受眾盲點**：未提及在野黨立委陳以信批評政府「把青年人生當作政策實驗品」之強烈政治批判，亦未收錄中天新聞網建議改為自願制的民間聲音。（見梅花新聞網、中天新聞網報導）\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：風傳媒於 2026-12-14 00:00 率先發布圖解與新制解析，中時新聞網隨於 01:47 報導民怨與顧立雄回應；隨後國防部於 12 月 15 日召開記者會說明細節，各大商業綜合、公媒與政論媒體陸續跟進報導立委質評與政院指示。\n- **🔗 真正消息源頭判定**：源自國防部日前公布並於 2026-12-15 召開「116年國軍教育召集訓練政策說明」記者會，針對 2027 年教召新制進行官方政策說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方多聚焦於 14 天與 4 年之衝擊及補償津貼，較少深入探討國軍現有動員基幹能量是否足以支撐每年大規模固定編組的實兵訓量負荷。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法皆來自國防部長顧立雄、行政院長卓榮泰、國防部發言人孫立方及全民防衛動員署副總長吳來益等具名官員。\n  - **跨陣營共識（20/25分）**：教召新制改為 1 年 1 召、每次 14 天及固定編組為各方共識事實，但在民怨解讀與補償方案上存在政黨立場分歧。\n  - **具體數據與文本（25/25分）**：報導附有明確的 4 年、14 天、受影響比例 0.63% 等具體數據與法規依據。\n  - **單一來源風險控管（20/25分）**：多數報導基於國防部公開記者會與立法院質詢，資訊來源多元且具官方對照。\n  - **查證結論**：國防部自 2027 年推動教召新制、維持三不變及研議補償津貼為「已確認事實」；新制對青年職涯的實質衝擊與政治口水攻防則屬於「政黨解讀與民意反應」。",
+ "sources": [
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "圖解》2027年教召制度大改！不是退伍滿8年就不用去，召集資格、津貼、免召條件一次看 - 風傳媒",
+   "link": "https://www.storm.mg/lifestyle/11190621",
+   "time_str": "2026-12-14 00:00",
+   "timestamp": 1797177600.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "教召新制改每年1召、1次14天引爆民怨 顧立雄最新回應曝 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261214001578-260407",
+   "time_str": "2026-12-14 01:47",
+   "timestamp": 1797184020.0
+  },
+  {
+   "source": "大纪元",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "教召新制 绿：制度可以精进 - 大纪元",
+   "link": "https://www.epochtimes.com/gb/26/12/14/n14906790.htm",
+   "time_str": "2026-12-14 19:16",
+   "timestamp": 1797246960.0
+  },
+  {
+   "source": "厦门广电网",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台军“教召”新制争议大 台防务部门难消民怨 - 厦门广电网",
+   "link": "https://www.xmtv.cn/xmtv/2026-12-15/05f2cf177935cb8d.html",
+   "time_str": "2026-12-15 00:00",
+   "timestamp": 1797264000.0
+  },
+  {
+   "source": "民報 Taiwan People News",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "2027教召新制》1年1召、連訓4年！選員、台積電員工能否免召一次看 - 民報 Taiwan People News",
+   "link": "https://www.peoplenews.tw/articles/lifestyle/73496",
+   "time_str": "2026-12-15 08:07",
+   "timestamp": 1797293220.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "14天新制教召抽籤又中？退役少將曝「這群人」選中機率大 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4065374",
+   "time_str": "2026-12-15 10:06",
+   "timestamp": 1797300360.0
+  },
+  {
+   "source": "自由軍武頻道",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國軍教召一年一次新規引民怨 卓榮泰下這些指示 - 自由軍武頻道",
+   "link": "https://def.ltn.com.tw/article/breakingnews/5672960",
+   "time_str": "2026-12-15 10:17",
+   "timestamp": 1797301020.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "明年教召改一年一召惹民怨 國防部今說明新制 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261215sot1240002",
+   "time_str": "2026-12-15 12:40",
+   "timestamp": 1797309600.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "台積電員工免教召？ 國防部揭「緩召機制」：軍需工業人員優先安排 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/276984",
+   "time_str": "2026-12-15 13:30",
+   "timestamp": 1797312600.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "2027起教召改每年1召、每次14天 各項實施細節一次看 - 公視新聞",
+   "link": "https://news.pts.org.tw/article/840096",
+   "time_str": "2026-12-15 15:38",
+   "timestamp": 1797320325.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "國防部諾檢討教召新制 卓榮泰：機制應公平隨機 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDdm9XT25Mc3hLcXJrVTZSM2VzSmh0UnZCZUFvbzVOV2ltQnZoSjdXN2htU0dwTmV3RU5nbFE0UU1IMDBPVXBueFFuU3RLalNzWTZhRGFmODRNQWs?oc=5",
+   "time_str": "2026-12-15 16:48",
+   "timestamp": 1797324525.0
+  },
+  {
+   "source": "軍事新聞通訊社",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國防部說明116年國軍教育召集訓練政策 共同維護國家整體安全 - 軍事新聞通訊社",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXpqbnE2d1NiU1BzUFpRRUUtSWVsMFJPdkhPb2hocHNDenNlcGpUZUdmV01qalpDb2s1UnlLeE5xSzhmOVhycWl1T0xscHR4UTVDX0xURG42dWpHbDN4ZzZJZHVuYlRTSS1aNE5VQl9IamFXaDc5bkd0WDF6dzNwRFVlc21nNWc?oc=5",
+   "time_str": "2026-12-15 16:56",
+   "timestamp": 1797325003.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "2027教召新制！14天教召連4年固定編組、操課內容曝光…台積電員工能免召？跨縣市離島交通補助一次看 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612150026/",
+   "time_str": "2026-12-15 17:40",
+   "timestamp": 1797327600.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "台積電員工不易被教召？ 國防部證實有「緩召機制」 - 台視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40cGY0VTNsaUgyNTNmRTRpdTc5NzZESXo3YW5VbV92WEtvRzhEMlBGYURsbzNsV3JEb2ZacGZ4SkZMQjltOGJMZ2FadEtpOUdLSVJSSVk5MA?oc=5",
+   "time_str": "2026-12-15 18:05",
+   "timestamp": 1797329134.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "影音／教召連訓4年惹議！ 孫立方：攸關國安存亡 軍方保證：目前無再增天數次數 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNb1gzNFpScmduUTNjYVUxa2Ria0Y5cENfQjRyM25WUVBER2E5Y3VqbEZRbW5fdnpSbXNKMkZtTks0clo0S1ZpSGVnRTh1cGZfamw0?oc=5",
+   "time_str": "2026-12-15 18:37",
+   "timestamp": 1797331020.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "教召改1年1召、連續4年　台積電員工有「免死金牌」？國防部證實了 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zR1BsWlZTR2dQVEVDR21vck9TaXl3clpXTl9YRVlDa1o5YmJhM2hmVGptS21pOXdXZHhKTVVZUkptT1JCZnU2V0VPcVozbknSAVRBVV95cUxNZXNQUzVBYlBCdGF5OVM4bVZjR0ZyR0VfclMwMUxGSWJ5VndVNnBWSEFpVlVEclRjSllXVVhsTHgyUUppTUFoX0hjbmNLVzFQbmFkTmE?oc=5",
+   "time_str": "2026-12-15 18:43",
+   "timestamp": 1797331389.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "1年1召! 教召新制\"電腦公平選員\" 國防部:研議戰鬥加給－民視新聞- 民視新聞網 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZFVvUlBvYXZsYnc2QnVaYjVNUXFsNDBidS1DN2VrS0FuVFJHQzg4X0VnT1hlSDRBT2FsdVp3ektsZXZtOVFUZTlvbFlKdVZVNGtSRk5FbXdldWRRSTJHei16dHFrV28?oc=5",
+   "time_str": "2026-12-15 18:59",
+   "timestamp": 1797332380.0
+  },
+  {
+   "source": "中視全球資訊網",
+   "bias_tag": "泛藍傾向（旺中集團旗下老三台）",
+   "title": "教召新制民怨爆棚-軍方研議-補償機制-網怒-誰用嘴保台-新庶民大頭家-完整版-20261215-王鴻薇-張啓楷-翁曉玲-殷瑋-chinatvnews - 中視全球資訊網",
+   "link": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxONTgzVE5YeGpia2hSc3JKdmlwakl6TGlSbWpJSFdLTHJVeEpxc2d4b2dKOWczWFBJUUJaSGpDb3ppcjlrdFR0c1dUVzhJdkVkQUI4Zmk3d2x5TUlfb3RXaUt6LTFHRUJpaXVEMVJPbkFVTHVBN0FyZmtTNzBhc3EwNG9kLV9OeG1FNVhENWMyZ1l5dlJtMVRhWU92UkRSdWdndWV0bGh1VmRIYkFWTDNBdmh2VnVfbDJYbFJiVnNidzVydk5SYk5VY2FKa2pJRUFaR0VwVWFCR0ZoZzhsQ1JfRmJFZU5qUEdzVXVwT0NMTFdzeW1yR05lRG5VUFF5MDlCaVI3TF9USmI3NVJneGJEU09xUFlOS2ZDaUhHU0tPNEFwQWcwRFlTWDRPb0xQV1pzXzVUVUZqbHRCUWpOUVhBUnhMNFEzTW01Wk5fZmUtVUVqMGpsdTRmSHZfc1pzYzZXb0pTWTlwRFZxU25IeUZ3TDZCa3hnZzVCVnpXaFBFbmpIQlR5cUIwZXdIb2VHX0lobk1qcURWbUlyNXBfZzlPcV9lX3pTV3FOdzB2LUZGTGtaWU5td3Y3RTQ3dTU0bWRMNjBtaERkZVdsYlNTV3VqSDNIR0JuSkJJMndrWFZkN29YVkZhcmQ4bXA4b0xjRzdSRkNmT2Exem5lbVVaRF9WMlhNSEhnbmg3bWktQlZhX0Izd0RHU0Vjb21oM09DdFpRZ25XM0pjMmdROTBPYXRkVjM2YXBvNnNxUnRJeHVIRUZXMkswUnN6TU5Ja3V4UDBvNTNzSFhPV1ByUXVFWjJGTXA0cjNZT1JheGxwQmREVEtGX1d0?oc=5",
+   "time_str": "2026-12-15 20:00",
+   "timestamp": 1797336000.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "台積電等科技業員工免教召？ 國防部：軍需工業人員優先緩召 - 公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GbmdvbGd5NVJ2WktFN1RpSFBEZlZBVWwtMTBDUk1KZEpUX3dRZ1l6clNLUDFrSkZPdy1DQkYzYXVpQklRYXBPTFlIM3hTM0E?oc=5",
+   "time_str": "2026-12-15 20:43",
+   "timestamp": 1797338633.0
+  },
+  {
+   "source": "大纪元",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "国防部研议教召新制补偿 拟依部队类别发津贴 - 大纪元",
+   "link": "https://www.epochtimes.com/gb/26/12/15/n14907672.htm",
+   "time_str": "2026-12-15 22:21",
+   "timestamp": 1797344460.0
+  },
+  {
+   "source": "大紀元新聞網",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "國防部研議教召新制補償 擬依部隊類別發津貼 - 大紀元新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84MFVzcUpEenc2cUFndThUUFNHQTdycWRMa3hDLUZBYkE2RjlhWmM5Tm9kazZmekxVNXVJMHdzOEFVOVdFUHVQLUZNVTN6cXA3eXd0ZWpoV0hFU0RJNlBJMHNB0gFnQVVfeXFMTUZwWGctbHNnU201LWJ1UGdmbVFqN3ExZUVQTHlBZEJRZEh6UW5iU3liOG5ObTVRQVVDdW8wYTllUjYtQ3l4R2pYa2UtX3FqR1BFU1BQMXlxdXJwQzhkZ19HYUN3M3VGZw?oc=5",
+   "time_str": "2026-12-15 22:21",
+   "timestamp": 1797344460.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "教召改14天惹民怨！作家建議「改自願制」、號召洋流當表率 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTMXRMVG0xTjl5N1d6dXc2RXVJY1BkV1MtWHFocGYybEdZNXN6TW8wZU9rSnRwdjRGMmFfQnBNck9kZzNXTTJoNi1BUmJxQUtQaXJn?oc=5",
+   "time_str": "2026-12-15 22:35",
+   "timestamp": 1797345359.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "新制惹民怨 卓揆：教召應公平隨機 軍方研議津貼 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xMEFIb3YxZWhCdEplRUdRWGV5RENCS1hlblo2RmJCcXZRQVlCVzZJTlA3dks2Tlc3WmlzY0RDU1MzQWZRZmM2YzhFeDdqWGFLcDBRdDc2cmdHcFYzVnlaZVl0eG9zcnhhQ2liMU9FV2VOd2_SAVdBVV95cUxQdzM2akYwSFhOaUVwZloxb1dKY2RTV0hsZ0dTY0lZakpfdEN5N2ktczRGOFVVVUZDNk1Fb19SMGw2MlpxX3hrancwUHRIMVRVNlZkNUlXaXM?oc=5",
+   "time_str": "2026-12-16 00:00",
+   "timestamp": 1797350400.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "親上火線說明教召新制 國防部：延續訓練成果、將維持「三不變」 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fV3FzRThPQnlDRnFnRUZvMTJ5YklGalNmb0x4c2d4S3kzNXFMT0VSbkdrTXRkRTRuVGZsSG80NzFiZzhCblFvdXQ1NHM1QUthVVJXaHFKM3ZBNnc?oc=5",
+   "time_str": "2026-12-16 03:30",
+   "timestamp": 1797363000.0
+  },
+  {
+   "source": "遠見雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "2027教召新制一年一召！14天操課菜單曝光，國防部：天數、次數、年限維持不變 - 遠見雜誌",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtREtlbXNRTlk1WncyN1Q0cnpxdDc5Z0h2ZURYbUZHLW9BVWhnLVZ4YXpnNW5JQ0w0aUNYTFZaTEJIZWVWSU5VZjhQUXBaUQ?oc=5",
+   "time_str": "2026-12-16 03:59",
+   "timestamp": 1797364749.0
+  },
+  {
+   "source": "自由評論網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "自由廣場》教召改革不能只算天數 更要衡量戰力 - 自由評論網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SbUp3UzNKOFQySE95ZktCRHdnbW12MWRLWWdBRmVacXpMRDJDbDNISm5OeGpQQ1lGYTlETHd1NUVSTWNreU9HQjY1NW5oNnpZTGFnWnh4MFfSAV5BVV95cUxQamVIbjdsMVpla3JkRlF5MF9OUnQtU0V0SC05SkNwVDEzbFBrYTZVMDA1TXJ3RXhiTmw1cW9Ja1dRWWx4M2ZDLVFSR0hJRlhuYkhyamRyYnhrM2NoQVN3?oc=5",
+   "time_str": "2026-12-16 05:30",
+   "timestamp": 1797370200.0
+  },
+  {
+   "source": "梅花新聞網",
+   "bias_tag": "泛藍傾向",
+   "title": "教召之亂！政院、國防部各說各話 陳以信：青年人生是政府實驗品？ - 梅花新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4VkowSEI4Qzlodnp3NjVyNExEc3pnYjFWYWFLSV9ROE92d0ZlTHdyeUNOODRPbFA0aGttUUtBR0wyQXpGZng2QUw1QTdhUjFTQWV4THpCS2E?oc=5",
+   "time_str": "2026-12-16 08:13",
+   "timestamp": 1797379980.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "教召新制惹民怨 陳以信要求顧立雄負政治責任 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RVUN3NmQycW9TMEZIdUlMNmtvM21TdkR3TktyMDNmMWJDOHJSUnhKZmJ1YlV3azYta1JVVGt5alhvUTFzanNERU9B?oc=5",
+   "time_str": "2026-12-16 09:53",
+   "timestamp": 1797385992.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "教召政策先宣布配套再研議　陳以信：不能把青年人生當政策實驗品 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JQWU0aTlTbWtuQzJfNVpPNGVMOE5peEw2TG5Xa1FlcWc1WGZ3WGdRamFOUEphNHlSSXNmTUlYRXVUeWxRWFFxWmpTbGN0QTjSAVRBVV95cUxQWk5IUG5ZNm5KZE1TY3FlcTJqbHZybEpwNkZ0Y1ZHX044VnRkbHFNRVJ5LTVMLVc5YndOaXRBLWdlMjdCZTcxY0R4TVV0UVU0QjBrY1I?oc=5",
+   "time_str": "2026-12-16 10:27",
+   "timestamp": 1797388066.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "教召改「一年一召連召四年」陳以信批卓榮泰不懂教召、顧立雄亂搞把青年人生當實驗 - FTNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BZ1ZGV3RGUUIwWTlsMFpadEIyR1lPa0ZkVkNvRkp2THZpVm92ek5heHlMWlU4cDlOVzN0TEl4OWlQejNRM0FBUUp1Yw?oc=5",
+   "time_str": "2026-12-16 11:20",
+   "timestamp": 1797391200.0
+  }
+ ]
+}
