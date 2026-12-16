@@ -4,7 +4,7 @@ name: English Distribution
 #   1. Bluesky：最新一期能在 /en 顯示就發一則（preview 只產生草稿、不發文）
 #   2. 電子報：台灣 18:00 以後，把當天能顯示的英文期別合成一封信（preview 只建 Buttondown 草稿、不寄出）
 # 開關（Variables）：BLUESKY_AUTOPOST、EN_NEWSLETTER = off／preview／on；沒設定時當成 on（英文版正式公開後）。
-#   要暫停就把 Variables 設成 off（或 preview＝只做草稿）。使用者 2026-12-10 同意：S09-3 試跑達標當天正式公開。
+#   要暫停就把 Variables 設成 off（或 preview＝只做草稿）。使用者 2026-12-10 同意：試跑達標當天正式公開（2026-12-16 英文版 v5.5 三期抽查達標）。
 # 紀錄寫在 en-outbox 分支（posted_en.json、newsletter_en.json），不改 main。
 # 這個流程失敗不會影響早中晚報，也不會觸發自動還原（自動還原只看早中晚報流程）。
 on:
