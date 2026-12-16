@@ -1,0 +1,277 @@
+{
+ "id": "20261215_1845",
+ "date_str": "2026-12-15 18:45",
+ "period": "晚報",
+ "topic": "台南 議長",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 5
+  },
+  "google": 34,
+  "bing": [
+   9,
+   8
+  ],
+  "bing_new": 5,
+  "relevant": 38,
+  "dropped": 1,
+  "relevance": "ai",
+  "fetchable": 13,
+  "tried": 10,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：台南 議長\n**【多方對照事實摘要】**：民進黨台南市議會黨團15日下午舉行正副議長人選假投票，現任議長邱莉莉與市議員余柷青分別勝出。因黨中央與督導小組同意納入無黨籍等「外卡」盟友參與假投票，引發支持現任副議長林志展的「妃系」13名議員強烈不滿，痛批程序不正義並集體退席拒投；黨中央副秘書長何博文則強勢表態，強調正式選舉跑票將一律開除黨籍。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜綠營內部因假投票資格與程序爆發嚴重分裂\n\n**【當事人表態對照】**：\n- 🟩 林志展：質疑黨中央選擇性納入無黨籍盟友卻排除過去夥伴，程序不公，宣布拒絕參與並對假投票結果不予承認。\n- 🟩 何博文：強調假投票過程合法合規、公開透明，並嚴正警告黨團成員於12月25日正式選舉必須一致投票，違者一律開除黨籍。\n- 🟩 周嘉韋：指控黨中央在資格未釐清前強行投票，且在會中提出程序質疑時遭何博文喝斥注意言行。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 風傳媒、聯合新聞網、TVBS新聞、中時新聞網、中國評論 | 強調綠營內部因「賴妃」對立而嚴重分裂，並聚焦周嘉韋遭何博文喝斥的衝突場面。 | 綠營基層與派系內鬥白熱化，黨中央強力介入恐壓不住地方反彈。 |\n| 泛綠傾向 | 自由時報、民視新聞網、三立新聞、Newtalk新聞、太報 TaiSounds、鏡報 | 強調黨團假投票結果已出爐，並大篇幅引述黨中央「跑票一律開除黨籍」的紀律訴求。 | 黨內提名程序已合法完成，全黨必須團結一致對外防堵跑票。 |\n| 公媒／通訊社與商業綜合 | 知新聞、東森新聞、上報、壹蘋新聞網、美麗島電子報、ETtoday新聞雲、記者爆料網、NOWnews今日新聞、台灣好新聞 | 客觀報導假投票結果及13人退席抗議的對立事實，同時記錄雙方說詞。 | 議長選舉因盟友資格認定引發程序爭議，後續正式投票充滿變數。 |\n\n**🔍 同一事實，兩邊怎麼切？**\n- **同一事件**：民進黨台南市議會黨團假投票結果與13人退席抗議。\n- **泛藍媒體（如風傳媒、TVBS新聞）**：聚焦於「賴妃分裂」與派系內鬥，特別放大周嘉韋遭何博文喝斥「注意言行」的衝突，凸顯黨中央壓制地方的反彈力道。\n- **泛綠媒體（如自由時報、民視新聞網）**：淡化派系衝突，重點放在黨中央副秘書長何博文重申「跑票一律開除黨籍」的紀律底線，強調提名結果具正當性。\n\n**📰 標題 vs. 內文落差抓包**\n- 本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家皆如實報導「13人退席拒投」與「中央祭出開除黨籍處分」的核心事實。\n\n**🧭 風-向總評**\n本時段由泛藍與商業媒體共同主導議題設定，透過放大民進黨內「賴妃對決」與13人退席的派系分裂畫面，凸顯綠營地方整合危機；綠營媒體則試圖透過強調黨紀與中央決策來定調團結，但基層反彈與程序爭議已成為焦點。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（本次泛藍報導對於黨團總召陳秋宏說明的登記、協調及投票民主程序細節著墨較少，較忽略黨團依民主機制產生人選的完整流程說明，見ETtoday新聞雲報導）。\n- **只看泛綠媒體的受眾盲點**：（本次泛綠報導較少詳細深入報導林志展陣營質疑黨中央未建立公平一致投票標準、未納入過去盟友李文俊、黃麗招、施余興望等人的具體細節與權利義務不對等質疑，見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  - 2026-12-15 02:09｜聯合新聞網率先發布林志展批程序不公、13人退出假投票之內幕。\n  - 2026-12-15 02:55至03:58｜聯合新聞網、東森新聞、上報陸續接力報導邱莉莉勝出及何博文祭出開除黨籍警告。\n  - 2026-12-15 下午（13:13至18:38）｜各家網路與電視媒體全面跟進假投票過程、陳亭妃發言、周嘉韋遭喝斥等後續發展。\n- **🔗 真正消息源頭判定**：事件源自民進黨台南市議會黨團於當日（15日）下午舉行的正副議長假投票現場，由參選雙方陣營、退席議員之公開發言，以及民進黨中央黨部副秘書長何博文的現場回應與黨團新聞稿為主要源頭。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在口水攻防中，皆未詳細說明本屆台南市議會總席次57席中，藍綠及無黨籍的確切席次板塊分布如何影響最終投票門檻（過半數29席），以及無黨籍盟友加入黨團運作的正式黨內規章依據為何。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自黨中央副秘書長何博文、市議員林志展、周嘉韋、李宗翰等當事人具名發言。\n  - **跨陣營共識（23/25分）**：13人退席抗議與邱莉莉勝出的基本事實獲各陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導明確指出得票數（各獲16票）、退席人數（13人）及黨紀處分條件。\n  - **單一來源風險控管（20/25分）**：部分細節（如口角衝突爭執過程）依賴個別議員臉書發文，尚待更多畫面佐證。\n  - **查證結論**：假投票結果、13人退席及黨中央祭出黨紀均屬「已確認事實」；至於程序正義與否及派系角力動機，則屬於「各陣營政治解讀與攻防論述」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台南議長綠營分裂！林志展批程序不公 13人退出拒認假投票結果 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9941625",
+   "time_str": "2026-12-15 02:09",
+   "timestamp": 1797271740.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民進黨台南議長假投票邱莉莉勝出 何博文：跑票一律開除黨籍 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9941728",
+   "time_str": "2026-12-15 02:55",
+   "timestamp": 1797274500.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "民進黨台南正副議長人選出爐 何博文：違反決議開除黨籍 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/585677",
+   "time_str": "2026-12-15 03:49",
+   "timestamp": 1797277740.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "綠台南議長假投票爆內訌！林志展13議員退席拒投 猛批黨中央介入開惡例 - 知新聞",
+   "link": "https://www.knews.com.tw/news/43CD61BE2B05BBCC8572CC0D8923DE5E",
+   "time_str": "2026-12-15 03:51",
+   "timestamp": 1797277860.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "綠台南議長「妃系」13人退場拒投 何博文：正式選舉跑票一律開除黨籍 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277027",
+   "time_str": "2026-12-15 03:58",
+   "timestamp": 1797278280.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "綠台南議長下午假投票！陳亭妃批無黨籍參與「史無前例」 喊話：別做成這麼難看 - 知新聞",
+   "link": "https://www.knews.com.tw/news/BB6B84AC64F1BE4A4E1C8808840B29B9",
+   "time_str": "2026-12-15 13:13",
+   "timestamp": 1797311580.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "台南議長選舉喬不攏！ 陳亭妃離場後爆爭執 13議員拒絕假投票 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261215/768EABEFE7B6A59FA06B2810E0D4320B",
+   "time_str": "2026-12-15 16:00",
+   "timestamp": 1797321600.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台南民進黨議長假投票爆盟友認定爭議 「妃派」林志展等13人拒投 - 自由時報",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5673564",
+   "time_str": "2026-12-15 16:56",
+   "timestamp": 1797325012.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "綠營南市正副議長人選出爐 邱莉莉、余柷青勝出 黨中央祭黨紀防跑票 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04M2ludHNhOHd2R1dvZmZQSkJla1dpT0lrR1J6ZGtzU3BORXVuNm9XLUNCdExXd2g5MXJQSHc4SWg3b0JxM3ROOGJJV09ESXkwYm5razhFNkRzeklnbkJwRW94SVR6MVcwc053NGdn?oc=5",
+   "time_str": "2026-12-15 17:02",
+   "timestamp": 1797325352.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "南市民進黨團正副議長人選出爐何博文：25日跑票一律開除黨籍- 政治 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lTG9OdExRZzByT2ZacnFvSVczRlhza1d3aEY4OG1yVzdPazNoSXJIUmRuWEYyWTF3Y2I4cEQ3TjFKcXdVWEN1YlU1OTZYejNVNDhBVzgyWDJwbTRaaDVjUWJXekttMG5YMmc?oc=5",
+   "time_str": "2026-12-15 17:06",
+   "timestamp": 1797325560.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "快訊／「賴系、妃系」對決！假投票13人拒投　綠營台南市議長結果出爐 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pSVJHQXI0WXQ5cklZLXQ0U0N1Q2lPN2pTRGRWYXYwQkY2SWw3bll3eld0QS0wRldPWnNJYXg0TzhhNnNFcjNGX9IBTEFVX3lxTE5Qb01aVUpIbF90V1hsSWpQOGM1dGFuV3VjVEw3c1p3QWZHUV9HTElST1pmbHRKLWQzRnhaRmVWRV9JT3JVU0NVYzBieHU?oc=5",
+   "time_str": "2026-12-15 17:10",
+   "timestamp": 1797325800.0
+  },
+  {
+   "source": "美麗島電子報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "南市議長假投票邱莉莉勝出 妃系13人退席抗議 - 美麗島電子報",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tUms3YktRdU4yUkRGUmw1djIzVTVCV2h0Y3kzSmhZekVOQzhJa3NnYlpvMG1fR25wYUZSNFJ3V2ZmVGVJNHB0NG1DYXg0ZU9HRXhwem5ZbEpQWjFtdHotZFY3aDMzNzBrMlJIam9Iek5RTGQ1dXFhOXVB?oc=5",
+   "time_str": "2026-12-15 17:11",
+   "timestamp": 1797325874.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "民進黨台南正副議長人選出爐！　邱莉莉、余柷青獲過半支援 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261215/3289269.htm",
+   "time_str": "2026-12-15 17:19",
+   "timestamp": 1797326340.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "綠營台南正副議長人選出爐！邱莉莉、余柷青出線黨中央撂重話：跑票一律開除黨籍| 張庭維 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RWhoT0RVcmxoYXZfXzhVWmt5LVF6Mm1DRFJmYW84OTlydF9WZ3UwZVZqZlM2cGNlbU1TaWFQS3JGdXJubVlSOTgzZlAtUQ?oc=5",
+   "time_str": "2026-12-15 17:25",
+   "timestamp": 1797326700.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "陳亭妃協調未果黨團假投票選邱莉莉余柷青參選正副議長林志展批程序不公13人退出拒認假投票結果 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IeUVtbTVST2tjNmlXa2F1RWdJRVFmV2Z3UUYxZE5IT1VwOVB4VVFreW1MTmg3MVN6d19vdlRrTUxEVm5LaDdhRzFuVjlxblZJSVZJX19SNlJMRUU?oc=5",
+   "time_str": "2026-12-15 17:25",
+   "timestamp": 1797326744.0
+  },
+  {
+   "source": "記者爆料網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台南議長之爭撕破臉！林志展率12人拒假投票 何博文放話：違紀一律開除黨籍 - 記者爆料網",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kTlBCOFFXZG42V0JaNzFYR2VXeWI0U3JfZ0dod1dHMmJ4b1ZKaVdzajZZaHJGMFpqQXJzNnF3Q0hncDlMTVRtLUFHeURtZw?oc=5",
+   "time_str": "2026-12-15 17:35",
+   "timestamp": 1797327300.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "綠營台南議長初選「賴妃」分裂！13妃系議員集體退席拒投票 為這事怒槓黨中央 | 張大任 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90RnVJa294dlh5UkU3SGZEOFJCNXN6Q29jSnIxaHhiRnZJTW9ZZEh3X0IwN0M1Rzdjb21UeEJaZVVsYTlPRWt5NlY3bDJpZw?oc=5",
+   "time_str": "2026-12-15 17:35",
+   "timestamp": 1797327300.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "綠營南市議長假投票爆分裂 妃系13人拒投、賴系邱莉莉出線 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4065706",
+   "time_str": "2026-12-15 17:36",
+   "timestamp": 1797327360.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "綠台南議長假投票爆內訌！妃系13人集體退席 民進黨撂重話 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4065709",
+   "time_str": "2026-12-15 17:47",
+   "timestamp": 1797328020.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "人選出爐！ 民進黨重大宣布 - 東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zWWEwYnc4NGdTQW4yOE5oR0d6YzkwRXVtemlkbDk4dTZwbzM4MHEyWWZfWm5odm5TakctZ21adkNETnZIb3ZIWU13a3o5SmU4RWt3QlFYSQ?oc=5",
+   "time_str": "2026-12-15 17:49",
+   "timestamp": 1797328140.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "綠台南議長假投票爆內訌！13議員退席拒投 猛批黨中央介入開惡例 - 知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10ZmlnUjllS2RNd3lfRlVoSk9ROW5XM2ZXbGhxTUJXTm90dzlYRGZ1QWxsWXFlcTZGWHFvX3RXZVJxcnYyLWFvTXZuTzlDSVZlWVBpc0lpZUk3M2wta05YX25rRjZPNWJsdXI0WlppNA?oc=5",
+   "time_str": "2026-12-15 17:51",
+   "timestamp": 1797328260.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "不甩黨中央督軍！綠拿台南議長添變數　副議長率12人拒假投票　 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WSTFYQjF2Wm5GQm5iZEFMRE5qSmlWTFhNT1VQZmVmS0YwT25sdlNkM2F1X1RFUm9fSVc0UUVfTTdGZ1NjcEdmMms5T0jSAVJBVV95cUxObDRqQmY0cUp5LTZoeFhNbWRRRXphb3VHWDBvRFVKWmtBVzFSM1RjSWRrcXRwVmhQcV9RZ2phRG1oSHRrZUs5WmNVSmpfV1FrXzB3?oc=5",
+   "time_str": "2026-12-15 17:52",
+   "timestamp": 1797328336.0
+  },
+  {
+   "source": "台灣中評網",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
+   "title": "南市議長假投票內鬨！何博文： 違反黨紀開除 - 台灣中評網",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVVTlsUUxHNzJISXF0c0RlVE4zdFlFQkIzR3I1MjhqUEk0ejh3dmhPcTNjd2djTUdOS1FuT3NDcjVGS2JTcG5MRjZrVXJPVUE4dDUwNF9TNnRHbmx1VGZWOHFwbzRsN0d1T3FtV0xGNGhSNnlQM2hocEI1Yi1jVWM?oc=5",
+   "time_str": "2026-12-15 17:53",
+   "timestamp": 1797328394.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "民進黨台南議長內鬥！妃系議員被何博文喝斥「注意言行」 他怒問賴清德：黨團說話還要中央同意？ | 黃信維 | 新聞 - 風傳媒",
+   "link": "https://www.storm.mg/article/11191254",
+   "time_str": "2026-12-15 17:57",
+   "timestamp": 1797328620.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "台南議長假投票爆內鬨！13人集體「拒投退席抗議」何博文撂重話：違規一律開除 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02U2ItUkZaU1ZrbXc4RFZwRUVSMzRtNC1XbGlZc3c4S3RKejNKeDF5d0hWWGQ1cVZOLWFhYWhyemptUDFwU0NsUjVuQkE4MlhkRzhfUEZRMU1mcWJzRkZYaQ?oc=5",
+   "time_str": "2026-12-15 18:00",
+   "timestamp": 1797328810.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "民進黨台南議長「妃系」13人退場拒投 何博文：正式選舉跑票一律開除黨籍 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mRk1FZ0dKelYtb3c0anFDR3htd2J1Y2ZQUEZOZXpfQzBPaDM0MVlPVjFrUTJIekc0aFQtX05YRTEwUF9FTE51NEE1dzVrNGpOdlJhYjF0X1I4ZWM?oc=5",
+   "time_str": "2026-12-15 18:04",
+   "timestamp": 1797329040.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "民進黨南市議會龍頭之爭 邱莉莉獲16票勝出 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNSlZlSTR5dDdQY0tXaTE1WjdwZnFVWVpRcGR5U0NFT012aDEycXB4V0g1OGcwSWRDbks5R0hsMGQ1aFZCbnlfRC11Ujh6N1JIOGN5Z08wbjJoVno2NVgxQkt4cGtCaG9SVW9RbzJnMUpHOEMtNTZ0QWRGRnUzX3hGSHRCcm1GUnFHMGJYdFlOeE1jMXRUdkxLN1JRTzZ3REdFcWo5STdidW9QVTBTQ0F6UEhwajZ6OG5CZDBkY3lkOG9lM0hmOE9hZDhaOXl5cUpTa3VnNTZnNjBDVl9pYUhyR2JLWHE0cjlaMTNWa2xHMEY1OC1fTUhoNjRxaFItc2NIZElyWU1mNnVtMGZtQ01vUzJVYW5NLUhSR3BUSmR5b0ZWQVk0cUdLUXFTLUs?oc=5",
+   "time_str": "2026-12-15 18:08",
+   "timestamp": 1797329296.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "台南正副議長人選是她們！民進黨假投票結果出爐何博文：跑票一律開除黨籍| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FWkR5bndOS0ZDbkFvSnhlU2xCelNocERaM29ZZDFnRktJVnZpZ21GSmhFN2lxZVVvcVFNeVBQMUVxWG92dEFIMFlIZ29CTDc1YXRLSmI0V1FRaHl4?oc=5",
+   "time_str": "2026-12-15 18:18",
+   "timestamp": 1797329926.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "台南議長爭霸炸鍋！外卡「關鍵3票」引爆綠營內鬨 13議員退席拒認邱莉莉勝出 - 鏡報",
+   "link": "https://www.mirrordaily.news/story/104153",
+   "time_str": "2026-12-15 18:28",
+   "timestamp": 1797330517.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "民進黨台南議長選戰喬不攏 妃系13議員拒絕投票 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80bDJrNFFyLVdDMFh6anRjaXF1b0RaWi0zQ25tWUZEQlVSbVZJc1BCd081b2djb2JCcWlKOVRVVTdCVzE3eFQ3YmowUlc1UFRpVkdSaUZVZkd5Zm4yc3RSVw?oc=5",
+   "time_str": "2026-12-15 18:38",
+   "timestamp": 1797331091.0
+  }
+ ]
+}

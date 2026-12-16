@@ -37,7 +37,8 @@ def run_checks(i, glossary=gl):
     return d, fixes, ee.validate(d, ee.number_table(e), ppl, e, glossary)
 
 print("=== 一、對照表 v5 ===")
-check("對照表版本是 v5", gl["version"].endswith("v5"), gl["version"])
+# v5.3 起對照表升到 v6；這裡只確認不低於 v5
+check("對照表版本是 v5 以上", int(gl["version"].split("v")[-1]) >= 5, gl["version"])
 by_zh = {p["zh"]: p for p in gl["people"]}
 check("小笠原欣幸 = Yoshiyuki Ogasawara，有出處", by_zh.get("小笠原欣幸", {}).get("en") == "Yoshiyuki Ogasawara" and by_zh["小笠原欣幸"].get("source"))
 check("陳以信 = Chen I-hsin，有出處", by_zh.get("陳以信", {}).get("en") == "Chen I-hsin" and by_zh["陳以信"].get("source"))
@@ -91,9 +92,11 @@ print("\n=== 三之二、單元測試：有連字號的拼音人名（12/9 午�
 def pinyin_hit(txt, listed=None):
     d = copy.deepcopy(base); d["what_all_sides_report"] += " " + txt
     d["names_not_in_glossary"] = listed or []
-    return any("拼音" in p for p in ee.validate(d, [], people))
-check("Li Ming-xuan → 擋下", pinyin_hit("Li Ming-xuan said so."))
-check("Chen Zhi-hao、Wang Ci-wei → 擋下", pinyin_hit("Chen Zhi-hao said so.") and pinyin_hit("Wang Ci-wei said so."))
+    # v5.4：拼音人名改成提醒（pinyin_names），不再讓 validate 退回
+    assert not any("拼音" in p for p in ee.validate(d, [], people))
+    return bool(ee.pinyin_names(d, people))
+check("Li Ming-xuan → 列為提醒", pinyin_hit("Li Ming-xuan said so."))
+check("Chen Zhi-hao、Wang Ci-wei → 列為提醒", pinyin_hit("Chen Zhi-hao said so.") and pinyin_hit("Wang Ci-wei said so."))
 check("威妥瑪式 Lee Ming-hsuan、Tsai Tsung-hsien、Chang Chih-cheng → 放行",
       not pinyin_hit("Lee Ming-hsuan, Tsai Tsung-hsien and Chang Chih-cheng said so."))
 check("一般英文 Taiwan Cross-strait、Pro-democracy 不會誤判", not pinyin_hit("Taiwan Cross-strait ties and Pro-democracy groups."))
@@ -127,7 +130,9 @@ check("產生提示詞有 B 類規則（個人說法、批評合併、提出者�
 check("產生提示詞有黨務機關規則與外國人名規則", "Party bodies" in p and "a Japanese scholar" in p)
 r = ee.build_review_prompt(zh["20261209_0745"], as_ai_output(en["20261209_0745"]))
 check("AI 對照檢查要逐一核對黨務機關、外國人名、B 類", "party body" in r and "non-Taiwanese person" in r and "merged into one" in r)
-check("AI 對照檢查只排除台灣人名拼法", "spellings of Taiwanese names" in r)
+# v5.4：拼法不報的範圍放寬到所有中文人名（台灣、中國大陸），日韓與歐美人名仍要逐一核對
+check("AI 對照檢查只排除中文人名拼法，外國人名仍要查",
+      "romanisation or spelling of Chinese names" in r and "including American and European names" in r)
 
 print(f"\n=== {sum(results)}/{len(results)} 通過 ===")
 shutil.rmtree(tmp, ignore_errors=True)

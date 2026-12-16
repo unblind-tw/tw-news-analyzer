@@ -51,7 +51,8 @@ unused = [p["zh"] for p in gl["people"] if p["zh"] not in txt14]
 gsec = pr.split("GLOSSARY")[1].split("BACKGROUND")[0]
 check("沒有用到的人名不放進對照表", unused and not any(f"\n{zh}" in "\n" + gsec for zh in unused), f"未出現的 {len(unused)} 人都沒放進去")
 check("連結不含未分類媒體、標題沒有換行", all(l["camp"] != "unclassified" and "\n" not in l["title_zh"] for x in hist for l in ee.pick_links(x, O)))
-check("提示詞長度合理（< 16k 字元）", len(pr) < 16000, f"{len(pr)} 字元")
+# v5.3：加了第 21 條（因果）、中立組與外國人名規則，上限由 16k 調到 17.5k
+check("提示詞長度合理（< 17.5k 字元）", len(pr) < 17500, f"{len(pr)} 字元")
 pr_c = ee.build_prompt(by_id["20261204_1145"], gl, O, b_new, s, True)
 check("一致性被標記時，提示詞加上提醒", "引述與發言者可能不一致" in pr_c and "引述與發言者可能不一致" not in pr)
 
@@ -60,7 +61,9 @@ GOOD = {
   "headline": "KMT figures float drafting Lu Shiow-yen for legislative by-election",
   "what_all_sides_report": "After the 28 November local elections, eight legislative seats need by-elections. Some KMT Central Standing Committee members proposed drafting outgoing Taichung mayor Lu Shiow-yen.",
   "framing": [{"camp": "blue", "outlets": ["China Times", "UDN"], "summary": "Framed the idea as a strategic opening for 2028."},
-              {"camp": "green", "outlets": ["Liberty Times", "SETN"], "summary": "Focused on internal rivalry and doubts about Lu's prospects."}],
+              {"camp": "green", "outlets": ["Liberty Times", "SETN"], "summary": "Focused on internal rivalry and doubts about Lu's prospects."},
+              # v5.3：中文表格有中立組，合格輸出也要有
+              {"camp": "neutral", "outlets": ["CTS"], "summary": "Quoted Lu's own reply that the KMT must carry out sweeping reform."}],
   "missed_if_blue_only": "Criticism from a TPP official who called the plan a calculation aimed at an outright KMT majority.",
   "missed_if_green_only": "Grassroots KMT calls for party reform and stronger opposition cooperation.",
   "nobody_explained": "The legal timetable for the eight by-elections and when the seats formally fall vacant.",
@@ -187,6 +190,8 @@ def run(argv, env):
     os.environ["ENGLISH_EDITION"] = env
     importlib.reload(ee)
     ee.call_gemini = Fake([json.dumps(GOOD), json.dumps(GOOD)])
+    # 這一段只測開關與寫檔。GOOD 是 12/4 午報的內容，v5.3 起會被其他期的檢查擋下（人名、陣營對不上），所以這裡跳過內容檢查
+    ee.validate = lambda *a, **k: []
     return ee.run(argv)
 EN = os.path.join(tmp, "news_history_en.json")
 run([], "off")

@@ -1,0 +1,42 @@
+name: Threads Insights
+
+# Threads 每週成效：用官方洞察 API 讀晚報和手動貼文每篇的瀏覽、讚、回覆，加上帳號粉絲數和過去 7 天瀏覽。
+# 只讀不寫貼文；紀錄存到 threads-manual 分支的 insights.json（保留最近 26 次）。不用瀏覽器。
+# 每週一台灣 10:27（UTC 02:27），也可以手動執行。
+on:
+  schedule:
+    - cron: '27 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: threads-manual
+  cancel-in-progress: false
+
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: 讀洞察
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "News Analyzer Bot"
+          python threads_manual.py insights

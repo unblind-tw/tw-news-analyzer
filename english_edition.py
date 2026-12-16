@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-政治解盲英文版（Unblind Taiwan）產出步驟 v5.2（20261209）
+政治解盲英文版（Unblind Taiwan）產出步驟 v5.5（20261215）
 
 接在 fetch_and_analyze.py 後面執行：讀 news_history.json 最新一期的中文報告，
 請 AI 改寫成英文簡報，存到 news_history_en.json。這一步只產檔、不發布。
@@ -35,6 +35,29 @@ v5.2（20261209，依 12/8–12/9 再試跑抽查）：
     逐一核對黨務機關與外國人名
   - 對照表 v5：小笠原欣幸、陳以信、各黨中常會與中執會
 
+v5.5（20261215，S11 試跑：12/15 早報把柯文哲寫成 TPP chair，A 類；使用者 12/15 09:49 選「修好後看 3 期」）：
+  - 提示詞加 CURRENT ROLES（讀中文 v6 的 roles_zh.json：現任職位＋卸任者），第 22 條規定職稱照表、卸任者寫 former
+  - 程式檢查 role_problems_en：「現任職稱＋別人名字」（例：TPP chair Ko Wen-je）退回重寫；前面有 former、founding 等不算
+  - AI 對照檢查也拿到 CURRENT ROLES
+v5.4（20261212，使用者 12/12 20:52：「放寬人名拼音的審查，並且在人名後面放括號＋中文名」）：
+  - 每個人名（對照表有的人也一樣）在正文第一次出現時，程式在後面補上中文名，例 Cho Jung-tai (卓榮泰)；標題不加
+  - 人名拼法不再退回重寫，改成 Summary 的「人名提醒」：台灣人用了中國大陸拼音、英文名和對照表上另一個人一樣
+  - 仍會退回的：英文寫了中文沒有的人（對錯人）、日韓等外國人名自己拼、對照表沒有的人沒列進 names_not_in_glossary
+    （要列進去，程式才知道要補哪個中文名）
+v5.3.1（20261212）：英文裡混進長得像英文字母的特殊符號（12/11 午報試產：Yeh Yuan-cℎih，ℎ 是物理符號），
+  程式先換回一般英文字母；換不掉的（例如俄文、希臘字母）退回重寫。
+v5.3（20261212，依 12/10–12/11 試跑抽查）：
+  - 因果連結：英文用 prompting、led to、in response to 等因果字眼連起兩件事，中文卻沒有在同一句講出這個因果，就退回
+    （12/11 午報把「沈伯洋收逾 200 萬抖內」寫成「促使內政部開 13 次跨部會會議」，中文只說內政部已開 13 次會議）
+  - 同音不同人：英文出現對照表上某人的英文名，中文卻沒有這個人，就退回；對照表加第 11 屆立委官方英文名與前立委許毓仁
+    （12/11 晚報把許宇甄寫成前立委許毓仁的 Hsu Yu-jen）
+  - 中立組（公媒／通訊社與商業綜合）：中文表格有哪些陣營，英文 framing 就要有哪些陣營，少了就退回；
+    提示詞不再寫「通常只有藍綠」（12/10 三期、12/11 午報漏掉中立組）
+  - 外國人名：母語用拉丁字母拼寫的人（美國、歐洲等，origin: Western）可以寫英文原名，交給 AI 對照檢查核對；
+    日本、韓國等仍不准自己拼（12/10 晚報因 Vance、Rubio 被擋三次而沒產出）；對照表加常見美國政治人物
+  - AI 對照檢查加第 10 項：中文沒講的因果、先後關係
+  - 對照表 v6
+
 設計原則：
   - 英文版只改寫中文報告，不另外分析，避免中英文說法不一致。
   - 篇數、立場分布、全文比例、可靠度分數由程式計算或從中文報告抽出，不交給 AI。
@@ -46,6 +69,7 @@ import sys
 import json
 import time
 import difflib
+import unicodedata
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -56,6 +80,7 @@ DATA_FILE = os.path.join(HERE, "news_history.json")
 EN_FILE = os.path.join(HERE, "news_history_en.json")
 RULES_FILE = os.path.join(HERE, "media_spectrum.json")
 GLOSSARY_FILE = os.path.join(HERE, "glossary_en.json")
+ROLES_FILE = os.path.join(HERE, "roles_zh.json")  # v5.5：中文 v6 的人物現任職務表（同一份，英文版只讀）
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
@@ -332,6 +357,85 @@ def glossary_for(entry, glossary, outlets):
     return "\n".join(lines)
 
 
+# ==========================================
+# v5.5 人物職務（2026-12-15，S11 試跑：12/15 早報把柯文哲寫成 TPP chair，A 類）
+# - 中文 v6 的 roles_zh.json（現任職位＋卸任者）照抄進提示詞的 CURRENT ROLES
+# - 程式檢查：「現任職位的英文職稱＋別人的名字」就退回重寫（和中文 find_role_problems 同一套想法）
+# - 職位過了 review_by 就不檢查（可能已換人），由中文流程的 Summary 提醒更新 roles_zh.json
+# ==========================================
+_PARTY_CHAIR = r"(?:chair|chairman|chairwoman|chairperson|leader)"
+ROLE_EN = {
+    # 中文職位：(英文職稱寫法, 比對用的英文職稱 regex)
+    "總統": ("President", r"(?<![Vv]ice )(?<![Vv]ice-)President"),
+    "副總統": ("Vice President", r"Vice[ -]President"),
+    "行政院長": ("Premier", r"Premier"),
+    "行政院發言人": ("Executive Yuan spokesperson", r"(?:Executive Yuan|Cabinet) spokes(?:person|woman|man)"),
+    "立法院長": ("Legislative Speaker", r"(?:Legislative(?: Yuan)? Speaker|Speaker of the Legislative Yuan)"),
+    "國民黨主席": ("KMT chair", r"(?:KMT|Kuomintang(?: \(KMT\))?) " + _PARTY_CHAIR),
+    "民眾黨主席": ("TPP chair", r"(?:TPP|Taiwan People's Party(?: \(TPP\))?) " + _PARTY_CHAIR),
+    "國民黨團總召": ("KMT caucus whip", r"(?:KMT|Kuomintang(?: \(KMT\))?) (?:legislative )?caucus (?:whip|convener|leader)"),
+}
+# 卸任者的英文寫法（roles_zh.json former 的 name）
+FORMER_EN = {
+    "柯文哲": "Taiwan People's Party (TPP) founder and former chair",
+}
+_FORMER_OK = re.compile(r"(?:former|ex-|founding|founder|honorary|then|late)[\s-]*(?:and\s+)?$", re.I)
+
+
+def load_roles():
+    return load_json(ROLES_FILE, {"positions": [], "former": []}) or {"positions": [], "former": []}
+
+
+def _today():
+    return datetime.now(TW_TZ).strftime("%Y-%m-%d")
+
+
+def active_roles(roles, today=None):
+    today = today or _today()
+    return [p for p in roles.get("positions", []) if p.get("position") in ROLE_EN and str(p.get("review_by", "9999")) >= today]
+
+
+def roles_context_en(entry, glossary, roles, today=None):
+    """CURRENT ROLES：本期中文出現的人，照 roles_zh.json 寫現任職稱或「former」。"""
+    zh_all = zh_text(entry)
+    by_zh = glossary_people_by_zh(glossary)
+    lines = []
+    for p in active_roles(roles, today):
+        en = by_zh.get(p["holder"])
+        if en and p["holder"] in zh_all:
+            lines.append(f"- {en}: current {ROLE_EN[p['position']][0]}")
+    for f in roles.get("former", []):
+        en = by_zh.get(f["name"])
+        if en and f["name"] in zh_all and f["name"] in FORMER_EN:
+            lines.append(f"- {en}: {FORMER_EN[f['name']]} — NOT the current holder of that office")
+    return "\n".join(lines) or "- (none of the listed office holders appear in this story)"
+
+
+def role_problems_en(text, glossary, roles, today=None):
+    """英文裡「現任職稱＋人名」的人名不是現任者（而且是對照表上的人）就是問題。前面有 former、founding 等就不算。"""
+    by_zh = glossary_people_by_zh(glossary)
+    names = sorted({en for en in by_zh.values() if en}, key=len, reverse=True)
+    problems, seen = [], set()
+    for p in active_roles(roles, today):
+        holder_en = by_zh.get(p["holder"])
+        if not holder_en:
+            continue
+        title, pat = ROLE_EN[p["position"]]
+        for m in re.finditer(r"\b(?:the\s+)?" + pat + r",?\s+(" + "|".join(re.escape(n) for n in names) + r")\b", text, re.I):
+            who = m.group(1)
+            if who.lower() == holder_en.lower():
+                continue
+            if _FORMER_OK.search(text[max(0, m.start() - 25):m.start()]):
+                continue
+            key = (title, who)
+            if key in seen:
+                continue
+            seen.add(key)
+            problems.append(f"職稱寫錯：「{m.group(0).strip()}」——現任 {title} 是 {holder_en}；"
+                            f"{who} 不是。照 CURRENT ROLES 寫，已卸任的人要寫 former")
+    return problems
+
+
 def zh_text(entry):
     """中文報告加上標題（檢查「中文有沒有寫」時用）。"""
     return (entry.get("report") or "") + "\n" + "\n".join(a.get("title", "") for a in entry.get("sources", []))
@@ -411,12 +515,13 @@ def build_prompt(entry, glossary, outlets, basis, scores, caution):
                  "describe a poll only as the Chinese analysis does (for example 'a poll by My-Formosa').")
     src = field_sources(entry)
     src_text = "\n".join(f"[{k}] {v}" for k, v in src.items()) or "(not found)"
+    camps_rule = framing_camps_rule(entry)
     return f"""You are the English editor of "{PUBLICATION}", a daily brief that compares how Taiwanese media outlets of different political leanings frame the same news story. Rewrite the Chinese analysis below into a concise English brief for foreign journalists, researchers and diplomats.
 
 STRICT RULES
 1. Use ONLY facts stated in the Chinese analysis or in the headline list. Do not add facts, numbers, dates, quotes or motives from your own knowledge. If the Chinese text is vague, stay vague.
 2. Even-handedness: treat blue-leaning, green-leaning and white-leaning outlets with the same tone, length and level of detail. Describe what each side emphasised; never say which side is right. Do not use loaded labels (such as "pro-China" or "pro-independence") unless you are attributing them to a named speaker.
-3. Names: use the glossary spellings exactly. For a Taiwanese person not in the glossary, use the spelling used by Focus Taiwan or the Taipei Times if you know it, otherwise Wade-Giles style "Surname Given-name" (for example Lin Chia-hsing). Never use mainland Chinese pinyin (such as "Qin Huizhu") for a Taiwanese person; pinyin is only for people from the PRC. List every person or organisation that is not in the glossary in "names_not_in_glossary"; the program will add their Chinese name in brackets, so do not write Chinese characters yourself. Do not invent an English name for an organisation; describe it (for example "the online outlet My-Formosa" or "an AI company"). For a person who is neither Taiwanese nor from the PRC and is not in the glossary, never spell the name yourself unless that English spelling is written in the Chinese analysis: describe the person by nationality and role (for example "a Japanese scholar"), and list them in "names_not_in_glossary" with "en" set to exactly that phrase and "origin": "other"; the program adds the Chinese name after it.
+3. Names: use the glossary spellings exactly. For a Taiwanese person not in the glossary, use the spelling used by Focus Taiwan or the Taipei Times if you know it, otherwise Wade-Giles style "Surname Given-name" (for example Lin Chia-hsing). Never use mainland Chinese pinyin (such as "Qin Huizhu") for a Taiwanese person; pinyin is only for people from the PRC. List every person or organisation that is not in the glossary in "names_not_in_glossary"; the program will add their Chinese name in brackets (it does this for every person, including glossary names), so do not write Chinese characters yourself. Do not invent an English name for an organisation; describe it (for example "the online outlet My-Formosa" or "an AI company"). For a person whose own name is normally written in the Latin alphabet (for example an American or European politician) and who is not in the glossary, write the person's usual English name and list them in "names_not_in_glossary" with "origin": "Western". For any other person who is neither Taiwanese nor from the PRC (for example a Japanese or Korean person) and is not in the glossary, never spell the name yourself unless that English spelling is written in the Chinese analysis: describe the person by nationality and role (for example "a Japanese scholar"), and list them in "names_not_in_glossary" with "en" set to exactly that phrase and "origin": "other"; the program adds the Chinese name after it.
 4. Attribution: keep who-said-what exactly as in the Chinese analysis. If the Chinese analysis does not make clear which camp a speaker belongs to, do not guess; write "a legislator" or "a party official".{caution_text}
 5. Quotes: do not copy long passages. Paraphrase. A translated quote must be under 15 words and must appear in the Chinese analysis.
 6. Context for foreign readers: inside sentences, use at most the SHORT FORM given in BACKGROUND (for example "the main opposition Kuomintang (KMT)"). Never paste a whole BACKGROUND sentence or its long description into the body text; full background sentences go only in "context_notes", copied exactly.
@@ -434,6 +539,8 @@ STRICT RULES
 18. Attribute every statement and action to exactly who made it in the Chinese. One legislator's or official's words are not the position of a whole party, of "opposition legislators", of "critics" or of most people: write "KMT legislator Weng Hsiao-ling filed a complaint", not "opposition legislators filed a complaint". When the Chinese names who proposed something, name that person (for example "TPP chairman Huang Kuo-chang proposed..."), never "party figures" or "some".
 19. Keep separate criticisms separate: do not merge criticisms made by different people, or aimed at different targets or issues, into one sentence or one claim.
 20. Party bodies: write the party exactly as the Chinese does (民進黨中常會 = DPP Central Standing Committee, 國民黨中常會 = KMT Central Standing Committee, 民進黨中執會 = DPP Central Executive Committee); never move a meeting, caucus or spokesperson to another party.
+21. Cause and sequence: do not link two facts with words such as "prompting", "led to", "resulting in", "in response to", "because of", "sparked" or "after" unless the Chinese analysis itself states that link in the same sentence. If the Chinese simply lists two facts, write them as two separate facts.
+22. Job titles: follow CURRENT ROLES below. Only the person listed as the current holder may be given that title; a person who no longer holds an office is written as "former ..." (for example "TPP founder and former chair Ko Wen-je"). Never give two different people the same single office (such as two TPP chairs).
 
 OUTPUT: a single JSON object with exactly these keys:
 {{
@@ -446,12 +553,15 @@ OUTPUT: a single JSON object with exactly these keys:
   "source_trail": "1-2 sentences: where the story started and who reported it first, with date and time if given",
   "reliability_verdict": "1-2 sentences: what is confirmed and what is not, from the Chinese reliability section",
   "context_notes": ["0-2 background notes copied exactly from BACKGROUND (full sentences), for example: 'The Kuomintang (KMT) is Taiwan's main opposition party.'"],
-  "names_not_in_glossary": [{{"zh": "中文名稱", "en": "spelling you used", "type": "person|organisation", "origin": "Taiwan|PRC|other"}}]
+  "names_not_in_glossary": [{{"zh": "中文名稱", "en": "spelling you used", "type": "person|organisation", "origin": "Taiwan|PRC|Western|other"}}]
 }}
-Include in "framing" only the camps that the Chinese analysis actually discusses (usually blue and green; add white or neutral only if discussed).
+{camps_rule}
 
 GLOSSARY (Chinese = English)
 {glossary_for(entry, glossary, outlets)}
+
+CURRENT ROLES (verified office holders; use these titles)
+{roles_context_en(entry, glossary, load_roles())}
 
 ALLOWED OUTLET NAMES
 {outlet_text}
@@ -626,6 +736,37 @@ def autofix(data, present_people, people, listed=None):
     return fixes
 
 
+def _plain_letter(c):
+    """長得像英文字母的特殊符號（ℎ、全形Ａ、數學粗體字母）→ 一般英文字母；其他字元不動。"""
+    if ord(c) < 128 or not unicodedata.category(c).startswith("L"):
+        return c
+    n = unicodedata.normalize("NFKC", c)
+    return n if n.isascii() and n.isalpha() else c
+
+
+def normalize_letters(data):
+    """v5.3.1：把英文欄位裡長得像英文字母的特殊符號換回一般字母（12/11 午報試產：Yeh Yuan-cℎih）。"""
+    if not isinstance(data, dict):
+        return []
+    changed = set()
+
+    def fix(t):
+        out = "".join(_plain_letter(c) for c in t)
+        changed.update(a for a, b in zip(t, out) if a != b)
+        return out
+    _walk_strings(data, fix)
+    for n in data.get("names_not_in_glossary") or []:
+        if isinstance(n, dict) and isinstance(n.get("en"), str):
+            n["en"] = fix(n["en"])
+    return ["特殊字母換回一般英文字母：" + "、".join(sorted(changed))] if changed else []
+
+
+def odd_letters(text):
+    """英文欄位裡不該出現的字母：不是英文、不是歐洲語言常見的重音字母、也不是中文（中文另外檢查）。"""
+    return sorted({c for c in text if ord(c) > 0x24F and unicodedata.category(c).startswith("L")
+                   and not CJK_RE.match(c)})
+
+
 def parse_json_loose(text):
     t = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip())
     try:
@@ -704,7 +845,8 @@ def looks_like_proper_name(en):
 
 def foreign_name_problems(data, entry, glossary):
     """對照表沒有、中文也沒寫英文拼法的外國人（origin 不是 Taiwan、PRC），AI 自己拼了名字就退回
-    （12/9 午報：小笠原欣幸 → Koike Koichi，origin: other）。origin 沒寫的不判斷（舊資料與台灣人）。"""
+    （12/9 午報：小笠原欣幸 → Koike Koichi，origin: other）。origin 沒寫的不判斷（舊資料與台灣人）。
+    v5.3：origin: Western（母語用拉丁字母的人，例 JD Vance）可以寫英文原名，交給 AI 對照檢查核對（12/10 晚報被擋三次）。"""
     zh = zh_text(entry)
     known = allowed_people(glossary or {})
     bad = []
@@ -712,7 +854,7 @@ def foreign_name_problems(data, entry, glossary):
         origin = str(n.get("origin", "")).strip().lower()
         kind = str(n.get("type", "person")).strip().lower()
         en = str(n.get("en", "")).strip()
-        if not origin or origin in ("taiwan", "prc") or kind not in ("person", ""):
+        if not origin or origin in ("taiwan", "prc", "western") or kind not in ("person", ""):
             continue
         if not looks_like_proper_name(en) or en in known or en in zh:
             continue
@@ -722,6 +864,236 @@ def foreign_name_problems(data, entry, glossary):
     return ["外國人名不要自己拼：" + "、".join(bad)
             + "。對照表沒有、中文也沒寫英文拼法的外國人，正文請寫身分（例如 a Japanese scholar），"
             + "names_not_in_glossary 的 en 填同一段身分文字（例如 \"en\": \"a Japanese scholar\"），程式會在後面補中文名"]
+
+
+# ==========================================
+# v5.3：中文表格的陣營、因果連結、同音不同人
+# ==========================================
+CAMP_ZH_LABEL = {"blue": "泛藍", "green": "泛綠", "white": "泛白／第三勢力", "neutral": "公媒／通訊社與商業綜合"}
+
+
+def _camp_of_label(label):
+    if any(k in label for k in ("公媒", "通訊社", "商業", "中立")):
+        return "neutral"
+    if "白" in label or "第三勢力" in label:
+        return "white"
+    if "綠" in label:
+        return "green"
+    if "藍" in label:
+        return "blue"
+    return None
+
+
+def required_camps(entry):
+    """中文「立場分類」表格裡有列媒體的陣營（照 CAMP_ORDER 排）。表格找不到時回傳 None（只要求藍綠）。
+    媒體欄空白或寫（無…）的陣營不算（例 20261206_1145 泛白／第三勢力：（無專屬原生媒體上榜））。"""
+    camps, found = [], False
+    for line in (entry.get("report") or "").splitlines():
+        line = line.strip()
+        if not line.startswith("|") or line.startswith("|---") or line.startswith("| ---"):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) < 2 or "立場分類" in cells[0]:
+            continue
+        camp = _camp_of_label(cells[0])
+        if not camp:
+            continue
+        found = True
+        outlets = cells[1].strip("（）() ")
+        if not outlets or cells[1].startswith(("（", "(")) or outlets.startswith("無"):
+            continue
+        if camp not in camps:
+            camps.append(camp)
+    if not found:
+        return None
+    return [c for c in CAMP_ORDER if c in camps]
+
+
+def framing_camps_rule(entry):
+    camps = required_camps(entry)
+    if not camps:
+        return 'Include in "framing" the blue and green camps, plus white or neutral only if the Chinese analysis discusses them.'
+    names = ", ".join(camps)
+    neutral = (' For the neutral group (public broadcasters, wire services and commercial outlets), describe what it reported or '
+               'emphasised; do not call it objective or factual.') if "neutral" in camps else ""
+    return (f'"framing" must contain exactly one item for each of these camps, because the Chinese table lists them: {names}. '
+            f'Do not leave any of them out.{neutral}')
+
+
+def framing_camp_problems(data, entry):
+    camps = required_camps(entry)
+    if not camps:
+        return []
+    have = {f.get("camp") for f in (data.get("framing") or []) if isinstance(f, dict)}
+    missing = [c for c in camps if c not in have]
+    if not missing:
+        return []
+    return ["framing 少了中文表格有的陣營：" + "、".join(f"{c}（{CAMP_ZH_LABEL[c]}）" for c in missing)
+            + "（中文表格列了哪些陣營，framing 就要各寫一項；中立組只描述報導了什麼，不要用 objective 這類評價字眼）"]
+
+
+CAUSAL_RE = re.compile(r"\b(prompting|prompted|in response to|in reaction to|as a result of|as a result|resulting in|resulted in|"
+                       r"led to|leading to|lead to|sparked|sparking|triggered|triggering|because of|because|due to|owing to|"
+                       r"spurred|spurring|causing|caused)\b", re.I)
+ZH_CAUSE_MARKERS = ["導致", "促使", "致使", "使得", "因此", "因而", "所以", "引發", "引起", "造成", "觸發", "催生", "迫使",
+                    "帶動", "回應", "因應", "為此", "對此", "因為", "由於", "基於", "鑑於", "起因", "源於", "掀起", "掀", "讓",
+                    "令", "後"]
+ZH_LEAD_MARKERS = ["對此", "為此", "因此", "因而", "所以", "隨後", "隨即", "事後"]
+_MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+_ANCHOR_NUM_RE = re.compile(r"(?<![\w$.,])(\d+(?:\.\d+)?)(?![\w.,]*\d)")
+
+
+def _zh_sentences(text):
+    return [x.strip() for x in re.split(r"[。！？；\n]", text or "") if x.strip()]
+
+
+def _anchor_index(glossary, data):
+    """英文名稱 → 中文（人名、機構、names_not_in_glossary），找因果句兩邊在中文的對應。"""
+    idx = []
+    for p in (glossary or {}).get("people", []):
+        if p.get("en"):
+            idx.append((p["en"], p["zh"]))
+    for it in (glossary or {}).get("institutions", []):
+        core = re.sub(r"\s*\(.*$", "", it.get("en", "")).strip()
+        if len(core) >= 6 and core[:1].isupper():
+            idx.append((core, it["zh"]))
+    for n in listed_names(data):
+        en, zh = str(n.get("en", "")).strip(), str(n.get("zh", "")).strip()
+        if en and zh and looks_like_proper_name(en):
+            idx.append((en, zh))
+    return idx
+
+
+def _anchors(part, idx):
+    """一段英文裡能在中文找到的錨點：人名、機構（換成中文）與數字（金額、日期、時間除外，因為中英寫法不同）。"""
+    found = set()
+    for en, zh in idx:
+        if re.search(r"\b" + re.escape(en) + r"\b", part):
+            found.add(zh)
+    p = re.sub(r"NT\$\s?[\d,.]+\s*(?:trillion|billion|million)?", "", part)
+    p = re.sub(r"\b\d{1,2}\s+(?:%s)\b|\b(?:%s)\s+\d{1,2}\b" % (_MONTHS, _MONTHS), "", p)
+    p = re.sub(r"\b\d{1,2}:\d{2}\b", "", p)
+    for m in _ANCHOR_NUM_RE.finditer(p):
+        if m.group(1) not in ("1", "2", "3"):
+            found.add(m.group(1))
+    return found
+
+
+def causal_problems(data, entry, glossary):
+    """英文用因果字眼（prompting、led to、in response to…）把兩件事連起來，中文卻沒有在同一句講這個因果，就退回。
+    做法：因果字眼前後兩段各找錨點（人名、機構、數字）；中文要有一句同時含兩邊全部錨點、而且有因果字眼
+    （導致、促使、引發、回應…），或後一句以「對此、因此」開頭接前一句。兩邊有一邊沒錨點、或中文根本找不到結果那一邊時，
+    程式不判斷，交給 AI 對照檢查（12/11 午報：沈伯洋收逾 200 萬抖內 prompting 內政部開 13 次跨部會會議）。"""
+    sents = _zh_sentences(entry.get("report") or "")
+    idx = _anchor_index(glossary, data)
+    texts = [str(data.get(k, "")) for k in TEXT_FIELDS]
+    texts += [str(f.get("summary", "")) for f in (data.get("framing") or []) if isinstance(f, dict)]
+    bad = []
+    for t in texts:
+        for s in re.split(r"(?<=[.!?])\s+", t):
+            m = CAUSAL_RE.search(s)
+            if not m:
+                continue
+            a1, a2 = _anchors(s[:m.start()], idx), _anchors(s[m.end():], idx)
+            if not a1 or not a2:
+                continue
+            ok, seen = False, False
+            for i, z in enumerate(sents):
+                h1, h2 = all(x in z for x in a1), all(x in z for x in a2)
+                if h2:
+                    seen = True
+                if h1 and h2 and any(k in z for k in ZH_CAUSE_MARKERS):
+                    ok = True
+                    break
+                lead = z.lstrip("-•*# ").lstrip("🏛️🟦🟩🟨⬜️ ")
+                if (h1 or h2) and i > 0 and lead.startswith(tuple(ZH_LEAD_MARKERS)):
+                    prev = sents[i - 1]
+                    if (h1 and all(x in prev for x in a2)) or (h2 and all(x in prev for x in a1)):
+                        ok = True
+                        break
+            if seen and not ok:
+                bad.append(f"「{s.strip()[:160]}」")
+    if not bad:
+        return []
+    return ["中文沒有講的因果關係：" + "；".join(bad)
+            + "（中文只是分別列出兩件事，英文不可用 prompting、led to、in response to 等字眼連起來；請分開寫成兩件事）"]
+
+
+def homonym_problems(data, entry, glossary):
+    """同音不同人（12/11 晚報：許宇甄寫成前立委許毓仁的 Hsu Yu-jen）。
+    英文出現對照表上某人的英文名，中文（報告與標題）卻沒有這個人 → 退回（讀者會以為是另一個人，而且補不到正確的中文名）。
+    v5.4：names_not_in_glossary 的英文名剛好是對照表上另一個人的寫法：
+      - 列的中文名在中文報告裡 → 只提醒（name_warnings），程式會在後面補這個人自己的中文名，讀者看得出是誰
+      - 列的中文名不在中文報告裡 → 退回（看不出這是誰，補上去的中文名也可能是錯的）"""
+    if not glossary:
+        return []
+    zh_by_en = {}
+    for p in glossary.get("people", []):
+        if p.get("en"):
+            zh_by_en.setdefault(p["en"], set()).add(p["zh"])
+    zh_all = zh_text(entry)
+    bad = []
+    listed = set()
+    for n in listed_names(data):
+        en, zh = str(n.get("en", "")).strip(), str(n.get("zh", "")).strip()
+        if zh and zh in zh_all:
+            listed.add(en)
+        elif en in zh_by_en and zh not in zh_by_en[en]:
+            bad.append(f"{en} 是對照表上{'、'.join(sorted(zh_by_en[en]))}的寫法，這裡列的中文名「{zh}」中文報告裡卻沒有")
+    blob = " ".join([str(data.get(k, "")) for k in TEXT_FIELDS]
+                    + [str(f.get("summary", "")) for f in (data.get("framing") or []) if isinstance(f, dict)])
+    for en, zhs in zh_by_en.items():
+        if en in zh_all or en in listed or not re.search(r"\b" + re.escape(en) + r"\b", blob):
+            continue
+        if not any(z in zh_all for z in zhs):
+            bad.append(f"英文寫了 {en}（{'、'.join(sorted(zhs))}），中文卻沒有這個人")
+    if not bad:
+        return []
+    return ["人名對錯人：" + "；".join(bad) + "（同音或拼法相近的不同人，請照中文的人名、用對照表該人的寫法）"]
+
+
+def pinyin_names(data, people):
+    """台灣人名用了中國大陸拼音（12/7 午報 Qin Huizhu；12/9 午報 Li Ming-xuan）。
+    v5.4 起只列為提醒，不退回：程式會在人名後面補中文名，讀者看得出是誰。"""
+    if not isinstance(data, dict) or people is None:
+        return []
+    parts = [str(data.get(k, "")) for k in TEXT_FIELDS]
+    parts += [str(f.get("summary", "")) for f in (data.get("framing") or []) if isinstance(f, dict)]
+    parts += [json.dumps(data.get("context_notes", []), ensure_ascii=False)]
+    parts += [str(n.get("en", "")) for n in data.get("names_not_in_glossary", []) if isinstance(n, dict)]
+    all_text = " ".join(parts)
+    prc = {str(n.get("en", "")).strip() for n in listed_names(data) if str(n.get("origin", "")).upper() == "PRC"}
+    found = {f"{a} {b}" for a, b in PINYIN_NAME_RE.findall(all_text)
+             if is_pinyin_given(b)
+             and (a in PINYIN_SURNAMES or (a in SURNAMES and PINYIN_GIVEN_RE.search(b)))
+             and f"{a} {b}" not in people and f"{a} {b}" not in prc}
+    # 有連字號的名字也查：x、q、z、c（不接 h）開頭的音節只會出現在漢語拼音，威妥瑪式寫成 hs、ch、ts、tz
+    found |= {f"{a} {b}" for a, b in NAME_RE.findall(all_text)
+              if (a in SURNAMES or a in PINYIN_SURNAMES)
+              and all(len(x) <= 6 for x in b.split("-"))
+              and any(re.match(r"(?:x|q|z|c(?!h))", x) for x in b.lower().split("-"))
+              and f"{a} {b}" not in people and f"{a} {b}" not in prc}
+    return sorted(found)
+
+
+def name_warnings(data, people, glossary=None):
+    """v5.4：人名拼法的問題只提醒、不退回（使用者 12/12 決定放寬；程式在人名後面補中文名）。"""
+    warns = []
+    py = pinyin_names(data, people)
+    if py:
+        warns.append("台灣人名可能用了中國大陸拼音：" + "、".join(py))
+    if glossary:
+        zh_by_en = {}
+        for p in glossary.get("people", []):
+            if p.get("en"):
+                zh_by_en.setdefault(p["en"], set()).add(p["zh"])
+        same = [f"{str(n.get('en', '')).strip()}（{str(n.get('zh', '')).strip()}，對照表上是{'、'.join(sorted(zh_by_en[str(n.get('en', '')).strip()]))}）"
+                for n in listed_names(data)
+                if str(n.get("en", "")).strip() in zh_by_en and str(n.get("zh", "")).strip()
+                and str(n.get("zh", "")).strip() not in zh_by_en[str(n.get("en", "")).strip()]]
+        if same:
+            warns.append("英文名和對照表上另一個人一樣：" + "、".join(same))
+    return warns
 
 
 def validate(data, numbers=None, people=None, entry=None, glossary=None):
@@ -755,6 +1127,10 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
     found = sorted(set(CJK_RE.findall(strip_allowed_zh("".join(english_parts[1:]), data) + english_parts[0])))
     if found:
         problems.append("英文欄位出現中文字：" + "".join(found[:20]))
+    odd = odd_letters(strip_allowed_zh(" ".join(english_parts), data))
+    if odd:
+        problems.append("英文欄位出現特殊字母（不是一般英文字母，可能是拼錯的人名）：" + "".join(odd[:20])
+                        + "（請全部用一般英文字母 a–z 重寫）")
 
     all_text = " ".join(english_parts)
     if numbers is not None:
@@ -776,23 +1152,6 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
         if unknown:
             problems.append("人名不在對照表、也沒列進 names_not_in_glossary：" + "、".join(unknown)
                             + "（對照表有的人請照抄拼法；沒有的人要列進 names_not_in_glossary）")
-    if people is not None:
-        # 中國大陸拼音的人名：對照表沒有、也沒標成 PRC 的人，不准用拼音（12/7 午報 Qin Huizhu）
-        prc = {str(n.get("en", "")).strip() for n in listed_names(data) if str(n.get("origin", "")).upper() == "PRC"}
-        pinyin = sorted({f"{a} {b}" for a, b in PINYIN_NAME_RE.findall(all_text)
-                         if is_pinyin_given(b)
-                         and (a in PINYIN_SURNAMES or (a in SURNAMES and PINYIN_GIVEN_RE.search(b)))
-                         and f"{a} {b}" not in people and f"{a} {b}" not in prc})
-        # v5.2：有連字號的名字也查（12/9 午報 李明璇 → Li Ming-xuan）。x、q、z、c（不接 h）開頭的音節只會出現在漢語拼音，
-        # 威妥瑪式寫成 hs、ch、ts、tz
-        pinyin += sorted({f"{a} {b}" for a, b in NAME_RE.findall(all_text)
-                          if (a in SURNAMES or a in PINYIN_SURNAMES)
-                          and all(len(s) <= 6 for s in b.split("-"))
-                          and any(re.match(r"(?:x|q|z|c(?!h))", s) for s in b.lower().split("-"))
-                          and f"{a} {b}" not in people and f"{a} {b}" not in prc})
-        if pinyin:
-            problems.append("台灣人名用了中國大陸拼音：" + "、".join(pinyin)
-                            + "（台灣人請用威妥瑪式，例如 Chin Huei-chu；若是中國大陸人士，請在 names_not_in_glossary 標 origin: PRC）")
     if entry is not None and glossary is not None:
         zh_all = zh_text(entry)
         body = " ".join([str(data.get(k, "")) for k in TEXT_FIELDS]
@@ -810,6 +1169,10 @@ def validate(data, numbers=None, people=None, entry=None, glossary=None):
                     problems.append(f"寫法不對：「{m.group(0)}」——{c['message']}")
         problems += party_organ_problems(entry, all_text)
         problems += foreign_name_problems(data, entry, glossary)
+        problems += framing_camp_problems(data, entry)
+        problems += homonym_problems(data, entry, glossary)
+        problems += causal_problems(data, entry, glossary)
+        problems += role_problems_en(all_text, glossary, load_roles())
     romanized = sorted({w for w in ROMANIZED_RE.findall(all_text) if w not in ENGLISH_HYPHEN_OK})
     if romanized:
         problems.append("看起來是把中文詞音譯：" + "、".join(romanized) + "（請意譯；對照表有的照對照表寫）")
@@ -871,29 +1234,52 @@ def title_case(text):
     return " ".join(out)
 
 
-def add_zh_names(out, data):
-    """對照表沒有的人或機構：正文第一次出現時補上中文名，例 Lin Chia-hsing (林家興)。標題不加。"""
+def glossary_people_pairs(entry, glossary):
+    """v5.4：這一期中文有出現的對照表人物 → [{"en", "zh"}]，讓程式也幫他們補中文名。"""
+    if not entry or not glossary:
+        return []
+    zh_all = zh_text(entry)
+    return [{"en": p["en"], "zh": p["zh"]} for p in glossary.get("people", [])
+            if p.get("en") and p.get("zh") and p["zh"] in zh_all]
+
+
+def add_zh_names(out, data, extra=None, zh_all=None):
+    """正文第一次出現時補上中文名，例 Lin Chia-hsing (林家興)。標題不加。
+    v5.4：對照表上的人（extra）也補，例 Cho Jung-tai (卓榮泰)；names_not_in_glossary 先處理。
+    有給 zh_all（中文報告＋標題）時，只補中文裡真的有的名字，不把 AI 寫錯的中文名補上去。"""
     fixes = []
     order = [k for k in TEXT_FIELDS if k != "headline"]
-    for n in listed_names(data):
+    seen = set()
+    for n in listed_names(data) + list(extra or []):
         en, zh = str(n.get("en", "")).strip(), str(n.get("zh", "")).strip()
+        if en in seen or (zh_all is not None and zh and zh not in zh_all):
+            continue
+        seen.add(en)
         if not en or not zh or CJK_RE.search(en):
             continue
         # 身分描述（v5.2，例 a Japanese scholar）可能出現在句首變成大寫，所以不分大小寫
         flags = re.I if en[:1].islower() else 0
-        pat = re.compile(r"\b" + re.escape(en) + r"\b(?!\s*[（(]" + re.escape(zh) + r")", flags)
+        # 前後不可以接連字號：Huang Jen（黃仁）不可以配到 Huang Jen-hsun（黃仁勳）
+        pat = re.compile(r"(?<!-)\b" + re.escape(en) + r"\b(?!-\w)(?!\s*[（(]" + re.escape(zh) + r")", flags)
         if any(f"{en} ({zh})".lower() in out[k].lower() or f"{en}（{zh}）" in out[k] for k in order):
             continue
         targets = [("field", k) for k in order] + [("framing", i) for i in range(len(out.get("framing", [])))]
-        for kind, k in targets:
-            text = out[k] if kind == "field" else out["framing"][k]["summary"]
-            if pat.search(text):
-                new = pat.sub(lambda m: f"{m.group(0)} ({zh})", text, count=1)
-                if kind == "field":
-                    out[k] = new
-                else:
-                    out["framing"][k]["summary"] = new
-                fixes.append(f"{en} 補上 ({zh})")
+        # 先找不是所有格的地方（Lai Ching-te (賴清德) said 比 Lai Ching-te (賴清德)'s 好讀），都沒有才補在所有格
+        no_poss = re.compile(pat.pattern + r"(?!['’]s\b)", flags)
+        for p in (no_poss, pat):
+            done = False
+            for kind, k in targets:
+                text = out[k] if kind == "field" else out["framing"][k]["summary"]
+                if p.search(text):
+                    new = p.sub(lambda m: f"{m.group(0)} ({zh})", text, count=1)
+                    if kind == "field":
+                        out[k] = new
+                    else:
+                        out["framing"][k]["summary"] = new
+                    fixes.append(f"{en} 補上 ({zh})")
+                    done = True
+                    break
+            if done:
                 break
     return fixes
 
@@ -911,7 +1297,7 @@ def fix_context_notes(notes, glossary):
     return list(dict.fromkeys(out))
 
 
-def clean(data, allowed_outlet_names=None, glossary=None):
+def clean(data, allowed_outlet_names=None, glossary=None, entry=None):
     out = {k: cap(data[k]) for k in TEXT_FIELDS}
     out["headline"] = title_case(out["headline"])
     out["missed_if_blue_only"] = fix_missed(out["missed_if_blue_only"])
@@ -941,7 +1327,8 @@ def clean(data, allowed_outlet_names=None, glossary=None):
          "type": str(n.get("type", "")).strip(), "origin": str(n.get("origin", "")).strip()}
         for n in (data.get("names_not_in_glossary") or []) if isinstance(n, dict) and n.get("en")
     ][:10]
-    out["_zh_added"] = add_zh_names(out, data)
+    out["_zh_added"] = add_zh_names(out, data, glossary_people_pairs(entry, glossary),
+                                    zh_text(entry) if entry else None)
     return out
 
 
@@ -974,11 +1361,15 @@ List ONLY material errors in the English:
 5. A fact, number, date or motive that is not in the Chinese analysis or its headline list.
 6. A "missed_if_blue_only", "missed_if_green_only" or "nobody_explained" field that does not restate its own Chinese source paragraph (listed below), for example content moved from another paragraph.
 7. A party body (central standing committee, central executive committee, legislative caucus) or a party spokesperson attributed to a different party than in the Chinese (for example, the Chinese says 民進黨中常會 but the English says "KMT Central Standing Committee"). Check every party body and spokesperson in the English one by one.
-8. A non-Taiwanese person given a name that is not the person named in the Chinese (for example, the Chinese names 小笠原欣幸 but the English gives a different name). Check every non-Taiwanese name in the English one by one.
+8. A person (Taiwanese or non-Taiwanese person) given a name that is not the person named in the Chinese (for example, the Chinese names 小笠原欣幸 but the English gives a different name, or the Chinese names legislator 許宇甄 but the English uses the name of a different person). Check every name in the English one by one, including American and European names. Only report a name that clearly refers to a different person; the program adds the Chinese name in brackets after every person's name, so a different or unusual romanisation of a Chinese name (Taiwanese or PRC) is not an error.
 9. One person's statement or action presented as that of a whole party, "opposition legislators", "critics" or most people; criticisms by different people, or aimed at different targets, merged into one; or a person the Chinese names as the proposer replaced by a vague group (for example "party figures").
-Do NOT report: omitted minor details, style, word choice, spellings of Taiwanese names, or anything you are unsure about.
+10. A cause, purpose or time order that the Chinese does not state: words such as "prompting", "led to", "resulting in", "in response to", "because of", "after" or "following" linking two facts that the Chinese only lists separately (for example, the Chinese says a ministry has held 13 meetings, but the English says a legislator's donations prompted the ministry to hold 13 meetings).
+Do NOT report: omitted minor details, style, word choice, the romanisation or spelling of Chinese names (Wade-Giles, pinyin or anything else), or anything you are unsure about.
 "english" must be an exact quote from the English brief.
 Return JSON: {{"issues": [{{"field": "...", "english": "exact quote", "problem": "short explanation"}}]}}. Return {{"issues": []}} if there are no material errors.
+
+VERIFIED CURRENT ROLES (a title in the English that conflicts with this list is an error of type 2, for example calling a former party chair the current chair)
+{roles_context_en(entry, load_json(GLOSSARY_FILE, {}) or {}, load_roles())}
 
 CHINESE SOURCE PARAGRAPHS FOR THE THREE FIELDS
 {json.dumps(src, ensure_ascii=False, indent=1)}
@@ -1045,7 +1436,7 @@ def generate(entry, glossary, outlets):
         log["tokens_out"] += int(usage.get("candidatesTokenCount") or 0) + int(usage.get("thoughtsTokenCount") or 0)
         try:
             data = parse_json_loose(raw)
-            fixes = autofix_listed(data, glossary) + autofix(data, present, people)
+            fixes = normalize_letters(data) + autofix_listed(data, glossary) + autofix(data, present, people)
             if fixes:
                 log["autofix"] += fixes
                 print("🔧 自動修正：" + "；".join(fixes))
@@ -1065,6 +1456,7 @@ def generate(entry, glossary, outlets):
                 review_status = "ok"
         if not problems:
             log["review"] = review_status
+            log["name_warnings"] = name_warnings(data, people, glossary)
             return build_item(entry, data, outlet_names, glossary, scores, basis, outlets, caution,
                               {"status": review_status, "issues": []}), log
         log["problems"].append(problems)
@@ -1076,13 +1468,14 @@ def generate(entry, glossary, outlets):
     if flagged and log["problems"] and all(p.startswith("AI 對照檢查：") for p in log["problems"][-1]):
         data, issues = flagged
         log["review"] = "flagged"
+        log["name_warnings"] = name_warnings(data, people, glossary)
         return build_item(entry, data, outlet_names, glossary, scores, basis, outlets, caution,
                           {"status": "flagged", "issues": issues}), log
     return None, log
 
 
 def build_item(entry, data, outlet_names, glossary, scores, basis, outlets, caution, review_result):
-    body = clean(data, outlet_names, glossary)
+    body = clean(data, outlet_names, glossary, entry)
     zh_added = body.pop("_zh_added", [])
     return {
         "id": entry["id"],
@@ -1241,6 +1634,8 @@ def run(argv):
         extra.append("- 中文報告的可靠度分項超過滿分或加總不符，英文版只顯示總分")
     if item.get("zh_names_added"):
         extra.append("- 補上中文名：" + "、".join(item["zh_names_added"]))
+    if log.get("name_warnings"):
+        extra.append("- 人名提醒（v5.4 起不退回，人名後面已補中文名）：" + "；".join(log["name_warnings"]))
     write_summary([
         f"### 🇬🇧 英文版：{entry['id']} {entry.get('topic', '')}｜{status}",
         f"- {cost_note}",

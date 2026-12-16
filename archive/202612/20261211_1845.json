@@ -1,0 +1,278 @@
+{
+ "id": "20261211_1845",
+ "date_str": "2026-12-11 18:45",
+ "period": "晚報",
+ "topic": "國民黨 滿意度",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 8
+  },
+  "google": 34,
+  "bing": [
+   6,
+   8
+  ],
+  "bing_new": 5,
+  "relevant": 39,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 11,
+  "tried": 11,
+  "page": 8,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1,
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：國民黨 滿意度\n**【多方對照事實摘要】**：TVBS民調顯示九合一選後政黨滿意度大洗牌，民進黨以40%居冠、民眾黨以31%超車國民黨，國民黨則以29%跌至墊底且不滿意度飆破56%。藍營對此表示深自檢討並承諾改正，綠營則批評此結果為倒行逆施，同時引發政壇對黨主席改選與2028藍白合布局的討論。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜朝野針對政黨滿意度民調與選後局勢交鋒\n**【當事人表態對照】**：\n- 🟦 許宇甄：國民黨滿意度墊底代表有地方做錯了，會深自檢討並改正問題。\n- 🟩 莊瑞雄：國民黨最大黨殿後是倒行逆施，但也提醒別小看國民黨仍是大選勝利者。\n- 🏛️ 侯友宜：接任黨主席民調居冠，現階段最重要任務是全力衝刺完成市民託付。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|CTWANT、TVBS新聞網、聯合新聞網、風傳媒、中國評論新聞、TVBS新聞|聚焦民調數據洗牌與國民黨墊底事實，強調黨內將深自檢討（見聯合新聞網、TVBS新聞網報導）。|國民黨雖民調落後但將虛心檢討，並持續關注黨主席改選與後續立委補選（見聯合新聞網、ETtoday新聞雲報導）。|\n|泛綠傾向|鏡週刊Mirror Media、Taiwan News、太報 TaiSounds、鏡報、三立新聞、自由時報、民視新聞網|強烈批評國民黨民調殿後為「倒行逆施」，並延伸質疑2028藍白合與在野黨布局（見太報、三立新聞、民視新聞網報導）。|國民黨滿意度慘跌證明選民不滿其表現，民眾黨超車亦將牽動政壇板圖變化（見鏡週刊、壹電視報導）。|\n|泛白／第三勢力|匯流新聞網|以「18%黨」形容國民黨滿意度腰斬，凸顯挑戰史上樓地板危機（見匯流新聞網報導）。|國民黨滿意度崩盤恐面臨嚴重政治危機，對2028大選造成重大衝擊（見匯流新聞網報導）。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、鏡新聞、美麗島電子報、ETtoday新聞雲、中央社 CNA、震傳媒、美洲台灣日報、壹電視、東森新聞|客觀報導TVBS民調數據及各方回應，並同步追蹤國民黨主席改選聲浪與侯友宜動向（見中央社、ETtoday新聞雲報導）。|政黨滿意度洗牌反映選民對各政黨表現的最新評價，並牽動未來政壇領導權與補選布局（見壹電視、中央社報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對TVBS民調顯示國民黨滿意度跌至29%墊底，泛藍媒體如《聯合新聞網》與《TVBS新聞網》強調國民黨黨團書記長許宇甄表態「代表有些地方做錯了，國民黨會深自檢討」；泛綠媒體如《三立新聞》與《民視新聞網》則直接引用綠委莊瑞雄說法，定調最大黨殿後就是「倒行逆施」，並質疑「2028換民眾黨當老大？」。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段議題主導權由綠營與泛綠媒體掌握，藉由TVBS民調數據積極擴大批判國民黨滿意度墊底與「倒行逆施」；藍營與商業媒體則聚焦於黨內檢討聲浪、主席改選及立委補選因應。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於國民黨滿意度墊底與黨內檢討，較少深入剖析民眾黨滿意度上升至31%對立法院在野合作機制的實質衝擊(見壹電視報導)。同時，對於民進黨滿意度上升至40%居冠的執政滿意脈絡，藍白媒體亦較少全面探討其背後的選民結構轉變(見TVBS新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體集中火力批判國民黨倒行逆施並凸顯民眾黨超車，忽略了民進黨自身仍有46%的不滿意度高於滿意度的客觀數據(見TVBS新聞網報導)。此外，對於綠營內部針對教召與其他政策的檢討，亦缺乏如中立公媒般全面的平衡報導(見中央社報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-10 17:59由TVBS新聞網率先發布選後政黨滿意度民調結果；隨後聯合新聞網、太報等媒體於同日晚間跟進報導國民黨墊底與綠營回應；12月11日起各陣營媒體全面擴散，聚焦許宇甄回應、黨主席改選及侯友宜動向。\n- **🔗 真正消息源頭判定**：本波新聞源頭為TVBS民調中心於2026年12月10日發布的「九合一選後政黨形象與滿意度調查」。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營聚焦於政黨滿意度高低與政治口水，卻未詳細探討該民調的市話與手機雙底冊抽樣在特定議題上的誤差範圍，亦未深入檢視中立選民高達28%沒有意見背後的真正民意流向。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自具名立委許宇甄、莊瑞雄及公開民調機構數據。\n  - **跨陣營共識（23/25分）**：民調數據本身獲跨陣營媒體共同引用與證實。\n  - **具體數據與文本（22/25分）**：附有明確的民調百分比數據與調查時間方法。\n  - **單一來源風險控管（20/25分）**：多數報導高度依賴單一民調機構（TVBS）的調查結果。\n  - **查證結論**：民調數據與政黨發言屬於「已確認事實」，至於政治人物對選局與2028布局的解讀則屬於「政黨推論」。",
+ "sources": [
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％ - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4063546",
+   "time_str": "2026-12-10 17:59",
+   "timestamp": 1796896740.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "國民黨滿意度墊底 藍：深自檢討改正問題 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9933974",
+   "time_str": "2026-12-10 21:37",
+   "timestamp": 1796909820.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "國民黨支持度墊底 綠批「倒行逆施」：2028換民眾黨當老大？ - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/314697",
+   "time_str": "2026-12-10 21:48",
+   "timestamp": 1796910480.0
+  },
+  {
+   "source": "台灣英文新聞",
+   "bias_tag": "泛綠傾向（Taiwan News 的中文名稱）",
+   "title": "TVBS最新民調 綠白政黨滿意度各上升5% 國民黨墊底 - 台灣英文新聞",
+   "link": "https://www.taiwannews.com.tw/zh/news/6487527",
+   "time_str": "2026-12-10 22:24",
+   "timestamp": 1796912640.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "民眾黨滿意度超車國民黨！綠：倒行逆施 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1953141",
+   "time_str": "2026-12-11 00:00",
+   "timestamp": 1796918400.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "國民黨滿意度被民眾黨超車慘墊底　許宇甄：代表有哪些地方做錯了 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261211/3286995.htm",
+   "time_str": "2026-12-11 10:21",
+   "timestamp": 1796955660.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "國民黨、民進黨、民眾黨...哪個政黨滿意度最高？最新民調洗牌了：1政黨不滿意度飆破56% - 風傳媒",
+   "link": "https://www.storm.mg/lifestyle/11189920",
+   "time_str": "2026-12-11 11:00",
+   "timestamp": 1796958000.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "國民黨滿意度慘輸民眾黨！許宇甄認：代表我們有地方做錯了 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LLXl6OEg1dWdERTNtdFVJTmEzeHBIM1ZFa0M1LXUtcnhDU01QZDRHTllKNi1uMG9TZk9YdzhNNU5MQnYtcm9CUEtkdlPSAVJBVV95cUxNYmZVY2JPR2g2V204U2tUSHlmVjVYeUVKLUhXNmxESVF1VmFSSTJ0SkRGbm1qZEtuRm9wZUZjUG8wd09jZE1BeFY1dVNGRzNHQUpB?oc=5",
+   "time_str": "2026-12-11 11:06",
+   "timestamp": 1796958366.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "國民黨滿意度輸民眾黨　藍委許宇甄：代表有做錯 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IbzU0RmpENXBQdkRzblBqa3dPSEFRUFJFMWllTDVrOGFOeUV1YWJucWp4ZHVReUJWQ0oyc3h2RElqakRuWjhJTTR4ZW9uVHfSAVRBVV95cUxOMlhYMjI0RExzaU9vQkpQTG5qeTEya05pUGsxdTF2R2VMb2t2d2phWHFrRGpnZFp6dVYxTEdEbi1jQkpySzFaMm9JZlEycTZuSFRkQ08?oc=5",
+   "time_str": "2026-12-11 11:06",
+   "timestamp": 1796958392.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "國民黨滿意度暴跌墊底！許宇甄：代表我們有地方做錯了 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81cS01ZGtfelVqcjdqVVBhZVFhNHVuUFRJWERZZE8weVRvTTRpMWhWbFFTeVVubUlEcGs2T0NoVklVVGdyd2Z0c0pYbmY3akkyN1FXTFc3eEROSU9oTi14NXdnaUM?oc=5",
+   "time_str": "2026-12-11 11:15",
+   "timestamp": 1796958900.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "國民黨滿意度墊底藍：深自檢討改正問題| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UZWRJS3Z4b0xObE1rdEJ1dE10Q0FCZDA0RFNXeUxwc1JWMWdZSENoX1VHVTNGYWlMSnpNYk8tcjhseXMtbk1jbnhmUzUwM2wza0JnMThXSEFvbjIxSHVR?oc=5",
+   "time_str": "2026-12-11 11:17",
+   "timestamp": 1796959020.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "國民黨滿意度暴跌墊底！許宇甄：代表我們有地方做錯了 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Wd1RUMEVad2loaEJ0R284X0J0Z1k2d29KOXZMRUdycVk2UlpPQ25DUXRZZXloSDhfejFRT25iVGM5SEwtUGF1YkJJc3F4cnhzYWNr?oc=5",
+   "time_str": "2026-12-11 11:25",
+   "timestamp": 1796959525.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "政黨滿意度洗牌 民進黨40%奪冠 國民黨29%墊底 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWEtiOG1LX21PMXFGTkRfOURXcWFMNnZQVGFTN3c2dG83OE84MkJJUVZlM04wLTJnVWlfTTZreEh0X1p1azlsNEhNMnYtODlPUmRIZFJfeTg?oc=5",
+   "time_str": "2026-12-11 11:48",
+   "timestamp": 1796960880.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "民眾黨滿意度拉近民進黨 莊瑞雄驚訝 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQaWFyNWRObGk2NWVBY2ZIeE5UQV9KR3plcE1LbzIxdkVUSnQ3YnFhYlpHRG1ZYk5aMTdKaEhnOEVOU1Zha1hhX09VR1dDUFRyMF8xUi1nUTRWTlZlaXVkYzYya3dnYTA?oc=5",
+   "time_str": "2026-12-11 11:56",
+   "timestamp": 1796961397.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "民眾黨滿意度「超車國民黨」！綠：最大黨殿後「那一定叫倒行逆施」 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfM3VjRlVnUDhvaWxCSHZzX1ZWOV90S2szeHpIYXBldGpnRXdOMXoxdUxhM2w3dW5UeUZYVGpzM0dQdHBPc3k1VNIBTEFVX3lxTE1zNlJFUFBvck1SM3dWVFV1bTZFdnJxY2lONDUyeTJPM1hZS1FWVE9OazhMMFY0UlM3NVd2ZWMwRUp4NE1CakFsbGFEbkU?oc=5",
+   "time_str": "2026-12-11 12:01",
+   "timestamp": 1796961660.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "民調顯示選民最支持當國民黨主席 侯友宜回應了 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKb19BSncyaHR4c0ZhTC16REl6TV9QMVlRTk4waGhiSWpBTzBGSGNpeHFSeVRqQzB3ajhMaEpfdDZYRWxRWFRCYlRUT2oxZTQtTXd4b1FoOFZBdi1XeHdiVHdNVjVSWWtienAzWENYb9IBb0FVX3lxTFBKb19BSncyaHR4c0ZhTC16REl6TV9QMVlRTk4waGhiSWpBTzBGSGNpeHFSeVRqQzB3ajhMaEpfdDZYRWxRWFRCYlRUT2oxZTQtTXd4b1FoOFZBdi1XeHdiVHdNVjVSWWtienAzWENYbw?oc=5",
+   "time_str": "2026-12-11 12:11",
+   "timestamp": 1796962271.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "國民黨滿意度跌至29%墊底！許宇甄：盼立委補選能改正問題 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iRHRlTWtsUXRUSDRtYnVkM3lkM0RhWW9vNExCNTZKN0FnLXhaRE9NWS1xWWd0XzE3b0Fwemc4SW8xS3o5dThVakdqYmdtYlhMVElEbXZ4cFBORk0?oc=5",
+   "time_str": "2026-12-11 13:13",
+   "timestamp": 1796966003.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "民調拱接國民黨主席居冠！侯友宜曝現階段最重要任務 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6900017",
+   "time_str": "2026-12-11 13:38",
+   "timestamp": 1796967497.0
+  },
+  {
+   "source": "美麗島電子報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨滿意度居三黨之末 莊瑞雄批倒行逆施 - 美麗島電子報",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbXVKMmVBbFA3LUxUTGdrSVAyX09BYlQ0UlNRLUJ5OW9LN1Z5akdweXNYWXJOOHNwOGJoRTBFSlhrdTZUclVlVVJBRmE2OHlmRl93VTdEN3o2M1VfckZya29LQ3BiNDQ1UHdmNTkyTjBPQllsdmRQVEd3?oc=5",
+   "time_str": "2026-12-11 14:03",
+   "timestamp": 1796969028.0
+  },
+  {
+   "source": "美洲台灣日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "大選鏡來講-選後民調 藍滿意度輸白僅剩29% 1211 - 美洲台灣日報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zLWp5b3ZxRUd6YjdpYXgxeXFRbU5FdlN2WU80cXB1d0hUbmRPaHBJTHdXNkpqMUJaazJ5VVlFLVFXMjJfYmZPdlI0SHBHVUNLRzZCYTUxeGRMamxPbHV6OVBlOTNvTlJka0RMaVJQVlpRN1k3RlU4?oc=5",
+   "time_str": "2026-12-11 14:15",
+   "timestamp": 1796969757.0
+  },
+  {
+   "source": "Taiwan News",
+   "bias_tag": "泛綠傾向（英文網路報，義美食品經營）",
+   "title": "TVBS最新民調 綠白政黨滿意度各上升5% 藍墊底 - Taiwan News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNTdXMDkwTUJTakJFNUNfNVBhcVNuVnBqOU1YczV4VlV4bzVsdGozREFCRUMwM1dhV3FqQ09wSTNQOHRpVzV1YjBEVkcxZVVZVFJwaXhoWUM?oc=5",
+   "time_str": "2026-12-11 14:43",
+   "timestamp": 1796971421.0
+  },
+  {
+   "source": "壹電視",
+   "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+   "title": "政黨滿意度！ 國民黨26%墊底、民眾黨31%第二 恐牽動2028布局 - 壹電視",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-11/2552460.html",
+   "time_str": "2026-12-11 14:54",
+   "timestamp": 1796972072.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／國民黨滿意度慘墊底！莊瑞雄酸「倒行逆施」：2028換民眾黨當老大？ - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xc3AweER1aEtMQURRRHB4ZzZORTEzNUJJQmZ4ZHYxVjl3cXA2ck9kb2pHdjdxeGZTVUpFZFo2X2xNd0ltdUZna2txMzRfQkNZYUpiQ3F5ZU1weU1iRVBnUQ?oc=5",
+   "time_str": "2026-12-11 15:02",
+   "timestamp": 1796972521.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "國民黨敗選掀黨主席改選聲浪　民調指侯友宜支持度最高　本人回應：全力拚市政 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZWNHZWhvazJsZ05PYmh3WXhBN3FPckQ1b0hSTENsNDB2cWQ2cWZaa192dFNaUEhONHdVdmRNTmgtVklqY3FHRkh0R0tNR3fSAVRBVV95cUxQdDZNQkM4MjJqRUZpV0o1OWI3UHlrS3FMQ2VmaGdQQVlQdzZfOEh3U3VTUzk2ZFcyRXY0V1JvRW4zcEVLUzE5aUJMMlZHUzRTMjJueVI?oc=5",
+   "time_str": "2026-12-11 15:05",
+   "timestamp": 1796972732.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "史上最累志工再升級？沈伯洋出戰2030留伏筆！ 王義川有意願回鄉戰補選？賴南巡引布局聯想！ 免費午餐爆鼠害疑雲！蔣的政績、家長的焦慮？ 國民黨滿意度剩29％！藍白合反遭民眾黨超車！ - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/mnews_20261211nm018",
+   "time_str": "2026-12-11 15:42",
+   "timestamp": 1796974920.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "史上最累志工再升級？沈伯洋出戰2030留伏筆！ 王義川有意願回鄉戰補選？賴南巡引布局聯想！ 免費午餐爆鼠害疑雲！蔣的政績、家長的焦慮？ 國民黨滿意度剩29％！藍白合反遭民眾黨超車！ - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XZXFPX3RINU40TDhqbWNjM2RHQm43OXlYMmkwQjJaS1lYTDVoVHV2ZzNON0I0TnIwZ0dmWS0yc3dNSGNKWWdEMXZjd2x0c0VlNmc?oc=5",
+   "time_str": "2026-12-11 15:42",
+   "timestamp": 1796974920.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "國民黨滿意度慘墊底！侯友宜示警要反省 被拱接黨主席秒喊這句 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4063942",
+   "time_str": "2026-12-11 16:15",
+   "timestamp": 1796976900.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "全體選民最支持接國民黨主席！ 侯友宜回應了 - 東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YRnlxY0pMRktZMF9ZWlg2ZzgtTHUzQS1aMElsU0RZQmFMejRFWXdic25fQUpGOFprbGZUbUdRS2pteVRiZzBsWXB3TllWbWg3aUdhcWViZw?oc=5",
+   "time_str": "2026-12-11 16:20",
+   "timestamp": 1796977200.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "【CNEWS】國民黨1年滿意度「腰斬」！林家興喊「18%黨」：2028 挑戰史上樓地板 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQXVhZ2xwT1Fib1NFaVR2QzhUU3BJY0lQWDlIX2pKM3RZcUw4cUdHWm1UcGkwUkJObk9YY2R3S3hTaHR2cDhiRG85VGpkbjdQRzdiRlF3blQwSk9zbzIwN3k2M0NrbDlKQTJHa01yZHpfemxaNWRkdzZZaUN1YS1nOHNtNmRHblFiaDB1RmRUOERLRmhHZE9RMjkxaTV1UzN6eHpRYUVpeURIZEJaX3dQdXpjREJxdDFGbWdDRV9iOTdNMVp0MV9sdHNyRkN0V1BPc1E1OVBOc2FYSHRXR0lTeFRaa0pLdXJEQWZsQ0hjdmpwUnljQXBqbFBNU0NSWWRFYVlDeWMwSUkxa2lkaXFOMUd1VDFQbVJCeUtreGtUOGhwaXVSQmdLRkxsWFJHWHg2UWVkN0Fn?oc=5",
+   "time_str": "2026-12-11 16:42",
+   "timestamp": 1796978534.0
+  },
+  {
+   "source": "美麗島電子報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "滿意度居三黨之末 國民黨：深自檢討 - 美麗島電子報",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YWmdMMjlfdkRLenhFdm04dlBZZEY2QWU3SEZLM3JQRGtuU1JEcTZ6enBEczExUGU3WDdScFdpdk5LQUFLZG04VGUybUctVzVDbUR3d3RCR2dGM3JsX2VwWXFVTnhDZ3pnUVNtazBZM29sRDRVc1ppamx3?oc=5",
+   "time_str": "2026-12-11 17:54",
+   "timestamp": 1796982854.0
+  }
+ ]
+}

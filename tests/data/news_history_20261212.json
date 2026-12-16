@@ -1,0 +1,1937 @@
+[
+ {
+  "id": "20261212_0745",
+  "date_str": "2026-12-12 07:45",
+  "period": "早報",
+  "topic": "非核家園",
+  "article_count": 30,
+  "fulltext_count": 8,
+  "excerpt_count": 9,
+  "fetch_stats": {
+   "google": 34,
+   "bing": [
+    11,
+    12
+   ],
+   "bing_new": 15,
+   "relevant": 49,
+   "dropped": 0,
+   "relevance": "ai",
+   "fetchable": 15,
+   "tried": 12,
+   "page": 8,
+   "summary_only": 1,
+   "fail": {
+    "http_403": 2
+   }
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：非核家園\n**【多方對照事實摘要】**：針對廢除非核家園公投獲743萬票通過，行政院拍板通過《環境基本法》及《氣候變遷因應法》修正草案，擬刪除「非核家園」文字並納入核安三原則，引發在野黨批評玩文字遊戲，環團亦呼籲撤回草案要求先提完整政策評估。\n**【議題主導陣營】**：🟦 藍營與環團聯合主導戰場｜以743萬公投民意與缺電危機施壓行政院\n**【當事人表態對照】**：\n- 🏛️ 行政院長卓榮泰：強調將依照公投法進行必要因應，會與社會各界多加溝通並提出更精確數字。\n- 🟦 立法院國民黨團首席副書記長洪孟楷：批評政院修法是在玩文字遊戲，並指台積電赴海外因台灣缺電。\n- 🏛️ 全國廢核行動平台：質疑公投非法律複決政院無義務修法，批草案欠缺檢驗標準應立即撤回。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、TVBS新聞網、聯合新聞網、中時新聞網、中天新聞網|聚焦743萬票民意展現，引述蔣萬安與葉宗洸說法批評缺電並要求核一至核四全啟（見中天新聞網報導）。|政府應順應公投民意全面重啟核能，反對綠營以修法拖延（見聯合新聞網報導）。|\n|泛綠傾向|Newtalk新聞、Taiwan News、鏡週刊Mirror Media、太報 TaiSounds、自由時報、民視財經網|強調經濟部澄清台灣缺電傳聞，並引述綠委莊瑞雄與環團說法質疑在野黨與公投後續配套（見鏡週刊報導）。|修法是依法因應公投並納入嚴格三原則，非核轉型仍應以核安與核廢為重（見自由時報報導）。|\n|公媒／通訊社與商業綜合|中央社、公視新聞網、華視新聞網、壹蘋新聞網、東森新聞、上報、ESG永續台灣、Rti 中央廣播電臺|平衡報導行政院修法內容與全國廢核行動平台的4大訴求，詳細記錄律師丁俊和等法理意見（見中央社報導）。|公投雖過但修法與否具法理爭議，應回歸核安與核廢實質評估（見公視新聞報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對行政院通過《環境基本法》修法刪除「非核家園」文字，泛藍媒體如中時新聞網強調「743萬票廢除非核家園，批評能源政策內耗」（見中時新聞網報導）；而泛綠與公媒如公視新聞則強調「政院修法納入核安無虞、核廢有解、社會共識三原則，但遭環團質疑配套不足」（見公視新聞報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：泛藍陣營與環團成功聯手主導議題設定，藍營主打公投民意與缺電危機迫使政府放棄非核家園，環團則從法理與核廢配套不足角度夾擊政院，使執政黨疲於因應。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（藍白報導漏掉了經濟部長龔明鑫強調未來10年將新增25組天然氣機組上線、發電量增加10%且台灣電力供給充裕的具體數據。(見中天新聞網報導) 同時也淡化了環境法律人協會律師丁俊和指出公投並非法律複決、行政院本無立即修法義務的法理細節。(見中央社報導)）\n- **只看泛綠媒體的受眾盲點**：（綠營報導漏掉了國民黨立委洪孟楷點名張忠謀親自指出台灣缺電、質疑經濟部過於官僚的具體交鋒。(見東森新聞報導) 同時也忽略了核四前廠長王伯輝呼應公投重啟核四、要求正視人才老化及善用四個核電廠址的訴求。(見聯合新聞網報導)）\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：公視新聞於2026-12-11 12:34率先發布行政院配合公投修法刪除「非核家園」的第一手報導；隨後華視、壹蘋、TVBS、中央社與聯合報系於午後密集跟進政院修法與環團抗議記者會；傍晚至晚間，中時、上報、鏡週刊與Newtalk進一步延伸報導政治人物（如鄭麗文、蔣萬安）表態與環團4大訴求；深夜至隔日清晨，UDN與中天新聞網則聚焦核四前廠長與核能學會葉宗洸的擴大重啟呼籲。\n- **🔗 真正消息源頭判定**：行政院院會於2026年12月10日通過《環境基本法》及《氣候變遷因應法》修正草案之官方決議與記者會說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯公投效力與缺電與否時，皆未具體交代高放射性廢棄物最終處置場至今仍無任何縣市願意承接的選址困境，以及立法院若真要審查核電延役或新建法案所需耗費的實際時程與修法細節。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自行政院官方新聞稿、閣揆卓榮泰、經濟部長龔明鑫、立委洪孟楷、莊瑞雄及環團代表（如丁俊和、崔愫欣）具名發言。\n  - **跨陣營共識（22/25分）**：行政院通過修法刪除文字及環團抗議等客觀事實獲各陣營媒體共同證實，但在缺電與否與修法義務上存在政治解讀分歧。\n  - **具體數據與文本（23/25分）**：報導明確引用公投同意票數（743萬4,677票）、公投法第30條及具體修法法條名稱。\n  - **單一來源風險控管（20/25分）**：部分政黨評論與張忠謀談話的因果關係稍帶推論色彩，但整體基於官方院會決議與記者會現場。\n  - **查證結論**：行政院通過修法刪除「非核家園」文字並納入三原則、環團抗議與立委攻防均屬「已確認事實」；至於台灣是否缺電及修法是否為「玩文字遊戲」則屬於各陣營之「政治解讀與攻防」。",
+  "sources": [
+   {
+    "source": "公視新聞",
+    "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+    "title": "政院配合公投修法刪非核家園 藍白質疑「玩文字遊戲」 - 公視新聞",
+    "link": "https://news.pts.org.tw/article/839596",
+    "time_str": "2026-12-11 12:34",
+    "timestamp": 1796963687.0
+   },
+   {
+    "source": "華視新聞網",
+    "bias_tag": "公媒／公共化媒體",
+    "title": "「非核家園」走入歷史！ 政院修法回應公投結果- 綜合 - 華視新聞網",
+    "link": "https://news.cts.com.tw/cts/general/202612/202612113110966.html",
+    "time_str": "2026-12-11 13:55",
+    "timestamp": 1796968500.0
+   },
+   {
+    "source": "news.nextapple",
+    "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+    "title": "壹短蘋｜民進黨只敢刪「非核家園」 不敢直接寫核電入法 - news.nextapple",
+    "link": "https://news.nextapple.com/politics/20261211/B564C1797D2E902BB2C2DC3955EC8D86",
+    "time_str": "2026-12-11 14:53",
+    "timestamp": 1796971980.0
+   },
+   {
+    "source": "TVBS新聞網",
+    "bias_tag": "泛藍／商業綜合傾向",
+    "title": "行政院修法刪非核家園！民團籲撤回草案：先提完整政策評估 - TVBS新聞網",
+    "link": "https://news.tvbs.com.tw/life/4063940",
+    "time_str": "2026-12-11 15:45",
+    "timestamp": 1796975100.0
+   },
+   {
+    "source": "中央社",
+    "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+    "title": "公投後修法 民團反對刪非核家園籲政院先提完整評估 - 中央社",
+    "link": "https://www.cna.com.tw/news/aipl/202612110145.aspx",
+    "time_str": "2026-12-11 16:12",
+    "timestamp": 1796976720.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "勿讓「非核家園」成政治犧牲品 環團批賴政府棄守承諾、草率修法 - 聯合新聞網",
+    "link": "https://udn.com/news/story/125092/9934725",
+    "time_str": "2026-12-11 16:31",
+    "timestamp": 1796977860.0
+   },
+   {
+    "source": "東森新聞",
+    "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+    "title": "政院刪「非核家園」！ 卓揆喊「多溝通」：為台灣經濟 - 東森新聞",
+    "link": "https://news.ebc.net.tw/news/politics/585054",
+    "time_str": "2026-12-11 16:31",
+    "timestamp": 1796977860.0
+   },
+   {
+    "source": "TVBS新聞網",
+    "bias_tag": "泛藍／商業綜合傾向",
+    "title": "張忠謀示警台灣缺電 蔣萬安談政院刪非核家園：中央別再自欺欺人 - TVBS新聞網",
+    "link": "https://news.tvbs.com.tw/politics/4063862",
+    "time_str": "2026-12-11 16:34",
+    "timestamp": 1796978040.0
+   },
+   {
+    "source": "Taiwan News",
+    "bias_tag": "泛綠傾向（英文網路報，義美食品經營）",
+    "title": "〈時評〉告別非核家園 別再換一面神主牌 - Taiwan News",
+    "link": "https://www.taiwannews.com.tw/zh/news/6487683",
+    "time_str": "2026-12-11 16:49",
+    "timestamp": 1796978940.0
+   },
+   {
+    "source": "中央社 CNA",
+    "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+    "title": "政院修法刪非核家園鄭麗文籲建立長期國家能源戰略| 政治 - 中央社 CNA",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TYVJZSmNrRU5HZVNZVVF6SFo0OUEtYml4cmZYYzU5VkRiY2JRaUZmaDFxUTAycWFyQmFLcHIxV1I0ZVNxMENhRzZ0R0JhM2o0WEppQmRINUxvMVZreEdZ?oc=5",
+    "time_str": "2026-12-11 18:19",
+    "timestamp": 1796984340.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "743萬票廢除非核家園 鄭麗文：台灣還有多少個30年可消耗？ - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wVld5RWpoeWRFXzZoT2pvMlZBeUVCWTRXVTN1Q18xOHRzLXNsMjZKeUtLeG9ob2xQOWFDTWdVMXNlTFJINU9kbnF5VlRrdUxvWTA2QXU5bDhNbzlmQzM2alV5OEFja0JVb1d3Qmd3?oc=5",
+    "time_str": "2026-12-11 18:25",
+    "timestamp": 1796984732.0
+   },
+   {
+    "source": "中央社",
+    "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+    "title": "政院修法刪非核家園 鄭麗文籲建立長期國家能源戰略 - 中央社",
+    "link": "https://www.cna.com.tw/news/aipl/202612110232.aspx",
+    "time_str": "2026-12-11 18:45",
+    "timestamp": 1796985900.0
+   },
+   {
+    "source": "上報",
+    "bias_tag": "商業綜合／政經幕後與國安評論導向",
+    "title": "政院擬刪「非核家園」條款 環團轟草率修法：公投不等於法律義務 - 上報",
+    "link": "https://www.upmedia.mg/tw/focus/politics/276750",
+    "time_str": "2026-12-11 19:00",
+    "timestamp": 1796986800.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "政院拍板刪非核家園 反核團體批違背黨綱 - 鏡週刊Mirror Media",
+    "link": "https://www.mirrormedia.mg/external/setn_1953190",
+    "time_str": "2026-12-11 19:07",
+    "timestamp": 1796987220.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "政院擬修法刪「非核家園」！廢核平台提4訴求喊話：立即撤回草案| 環保 - Newtalk新聞",
+    "link": "https://newtalk.tw/news/view/2026-12-11/1076472",
+    "time_str": "2026-12-11 19:58",
+    "timestamp": 1796990318.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "(影)藍白拿張忠謀「缺電說」轟非核家園！環團批原意遭曲解：台灣缺的是綠電| 環保 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUjhDZ3NEMllDZEpYU1lMUlp6NjY1QzhBRzZNdmpJaktFVHZsUHp4NXpabWtjczhMZ3RhSWN3YjBMV3Q2bU5VTHN5WjVURV95ai1hWFpRZjBnR3c?oc=5",
+    "time_str": "2026-12-11 20:30",
+    "timestamp": 1796992249.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "政院擬修法刪非核家園民團喊話「撤草案」：公投不能取代專業| 政治焦點 - 太報 TaiSounds",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xNGM2ekxXeF8yWWxCQlZUR1laYmJackVUaUx1aHNpWUhSUF85a04yXzBJQnNRZzV4amNXd2dSc2RhemRRTzYya3RaWjhJcmtOU3dGR1MxbDNCR0hH?oc=5",
+    "time_str": "2026-12-11 21:09",
+    "timestamp": 1796994568.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "非核家園政策轉向 陳以信：蔡英文、賴清德應向國人道歉 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TOExvMGRoQ3dvampMZktGekxBeGlxM013U2pnbEViaWF4Q0Q1WW91U2tuOHpzazVvOXNqLTJaRFRhTXppLUx5QTRzV21BRjNzdzJlZ1JrQ0JVUDd5MXl2UnJhcTJkQ2xjbHfSAW9BVV95cUxOeDlZdXVQdTI1SFgtdFZWY0tKY1FWWGhTdHdrdmh4bGMtWndPUUxOQUhqZXFab3JUQUxadklJVFAtSGJoelVpU2J4ejlnb05iVW1idlBVdzUyOWcyb0NUYzRWeTdvN3JBRWVQOW9VNUk?oc=5",
+    "time_str": "2026-12-11 22:31",
+    "timestamp": 1796999519.0
+   },
+   {
+    "source": "ESG永續台灣",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "核電公投通過，行政院提修法刪除「非核家園」條文、納入核安三原則，民團提出哪些質疑？ - ESG永續台灣",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PRXRfZEFnVTlMVThkOFV3YVJHdWVCSHczbVVNWmYtbWpaOVhXbDJ5WVVpQWU1WWVCWlNvdkxBTlNJc3Npb3FKYjBWV3ZyTXFEWHAyNWh5WmRkVVpIbmV6U1hIeHpOMGFDVnBQYnBwT2M1RjRFazFMTmpvNEI3b0U?oc=5",
+    "time_str": "2026-12-11 22:39",
+    "timestamp": 1796999975.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "廢除非核家園公投過關 核四前廠長問：為什麼核四就不能重啓？ - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hcXozdm1XVGFqMF92ZHpFa3ZMOW00VEVickpZOWtVQng0dmRBczVvdGJhOUhkcmhmX2s3aW1vLXdNcEVMTkxCOTJLTUoyNWp6RjlJ0gFYQVVfeXFMT0xjUkFhSFNabUlDRU1nYl9tR0RJMzZseDhnLWs1RzExc3Nta3R0ZXA0azY4Q0NWZmFYQUVlZTd3WnFUSFJxcFBtVWdDQVNFTUFTNWZYOE9Uag?oc=5",
+    "time_str": "2026-12-11 23:04",
+    "timestamp": 1797001476.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "廢除非核家園公投過關 核四前廠長問：為什麼核四就不能重啓？ - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9935301",
+    "time_str": "2026-12-11 23:05",
+    "timestamp": 1797001500.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "核安爭議…卓揆：核廢最終處理 須社會共識 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0bEFwX0NzOEpMWFJPd1Z1Slp0QVctOVMzRzdGNDNFY19raGJxaDRtVkUwdDVhZUFZcDJxTGRZclg1U2pTRloydmI5MVJwdE9GbFg00gFYQVVfeXFMUEE5QkNYeHgyREJVVy1fZTNWcWZMTy1PNV9IbllLNU1vemFzS2pQekZ0T0RmN0x5RklTQVVWVzhpR3pxRmQtaW5TekZaX3loTFlQYnJkaDNRTg?oc=5",
+    "time_str": "2026-12-12 00:00",
+    "timestamp": 1797004800.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "影／談核電重啟 莊瑞雄：尊重公投但核廢問題朝野須重視 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sb0FuNEkxbTFCSlpDZWJvLXFzTnU1Qmc5bndKRHAyOGs1bVREREQ1QUY2WmdrdEVtNC0xY194aTh1N0UwM1V3UWM2UEY4RDR0eFNB0gFYQVVfeXFMTi1jWUM4RVRaUXRYcWZEOTFWZFM3UGNDOW5FeDZMTE55aE9DU3UyZ3dnYVNad1NIRWR4RHNWc0lOQ2ZLZnBSd0JsRnVZcmI1Y2t2NFFaYTJkcQ?oc=5",
+    "time_str": "2026-12-12 01:16",
+    "timestamp": 1797009360.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "核廢有解有階段性 卓榮泰揭三項處理方式 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGUG8xeHpYYmVGakFTU3NxUFpYXzdZMkJqMWRBd1dzeUFGVzNoblpOYTVYY2k0d29PUUQ1Y2EtNG5Kd25yTGRzTzdyeWQ2dzB5T05V0gFYQVVfeXFMTzJLREZGa3hJMkZJdjRPSDV2ek1lWlFSVnJQZnR0UkVyRVdnNkNQTTcySUljOGNxWFBlMm5GdUZvNm0xeEZWSFFkTU5sVzRLOWV1Ml90bmFDeA?oc=5",
+    "time_str": "2026-12-12 01:18",
+    "timestamp": 1797009528.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院修法刪非核家園鄭麗文：743萬票全民共識應終結30年內耗| 2026九合一選舉 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aMmNwYmV3QWpUVnRfWUpLQ0xzVnE1ZEdGZ0JnS1I4N0EzOWJ1djRVOXlJdFNUWGZ1b1BDRWliYmlaQzktdl9kanhMdVRMenNHN1JWU1dCX0Q?oc=5",
+    "time_str": "2026-12-12 01:19",
+    "timestamp": 1797009557.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "轟政院藉公投卸責 反核團體籲撤回草案 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tdVFmcE1acU9zbHM0RVQ0RjJQb0JzMVFlS3NYendIOXJkaFFFNEE5V0FlNmNaYzM1SDdDRzF2MG1OSGFISEZpTm5KRkpCaDV4cVlvS085X3rSAVhBVV95cUxQSnRHSjdReTN3cHZCS3FpekU2WHlra3NIaVJuUkxHODdoTUpnWUlhNEFKbHYxM3JxU0NXVWF3MnJIcTRwdzJCTDhMRWMxa0VSWUhZc2FNeDlR?oc=5",
+    "time_str": "2026-12-12 01:19",
+    "timestamp": 1797009586.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "非核政策制定錯誤 藍點名蔡、賴總統道歉 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFb0xHYkFaNTVvbDZuOHM0WElJRW43c203b1Q0ajVISG5aaExxUGFMRXBMN2VBTmxJYThLZWFZdEJQV2M5a3l2TWVmd0JQSVh6NTBNdS0yYmLSAVhBVV95cUxOUkZiblFkY09ySkQzOFctNXZ0MzVQOHA4ekkzX2ZDelRkUFJXbi1CVy1WaE43cVpwalRMczFsbjFOLUx5X1p1Sm5Ia0Y1blF0NjBBdnYxLWhl?oc=5",
+    "time_str": "2026-12-12 01:19",
+    "timestamp": 1797009588.0
+   },
+   {
+    "source": "民視財經網",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "快新聞／回應公投結果！政院拍板修法刪「非核家園」 卓榮泰發聲了 - 民視財經網",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VUG0ydXZqdFZoVVFSajdfanVyOVRJbElrY1VYX3R6YmF5VXhCdEVLek9LZkYzdWlkUXBwVE5zN0thdDdzMV9fZEVXWVdiRUVsSnE0RFc0SVk5X0g1Z2Z1dV9hbjU1dw?oc=5",
+    "time_str": "2026-12-12 01:21",
+    "timestamp": 1797009661.0
+   },
+   {
+    "source": "中天新聞網",
+    "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+    "title": "政院刪非核家園！葉宗洸籲核一至核四全啟 - 中天新聞網",
+    "link": "https://ctinews.com/news/items/kRxAdJm4aD",
+    "time_str": "2026-12-12 07:35",
+    "timestamp": 1797032149.0
+   },
+   {
+    "source": "Rti 中央廣播電臺",
+    "bias_tag": "公媒／國家廣播電台（央廣）",
+    "title": "國軍轉型無人機扮重要角色 外媒：以「地獄景象」反制共軍 巴菲特5.19兆怎滾出？99.9%在50歲後賺 3心法散戶必抄 全國性廢非核家園公投通過 行政院推修法刪除非核家園目標 核安3原則擬入法 艾森科特接任以色列總理 各國盼中東迎和平新局 - Rti央廣 - Rti 中央廣播電臺",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TZG9NOFJKOGpGa21sMGpPLU1kNzl1VkFVczRnTm9qMEx3dnFXR2xvRHBza2d3WndQYTFzamd0T2ZFX0N0TlJnbnFScWZua0tycFVjaTNrcGd3N28xUG4yMw?oc=5",
+    "time_str": "2026-12-12 07:36",
+    "timestamp": 1797032196.0
+   }
+  ]
+ },
+ {
+  "id": "20261211_1845",
+  "date_str": "2026-12-11 18:45",
+  "period": "晚報",
+  "topic": "國民黨 滿意度",
+  "article_count": 30,
+  "fulltext_count": 8,
+  "excerpt_count": 9,
+  "fetch_stats": {
+   "topic_check": {
+    "both": 8
+   },
+   "google": 34,
+   "bing": [
+    6,
+    8
+   ],
+   "bing_new": 5,
+   "relevant": 39,
+   "dropped": 0,
+   "relevance": "kept_few",
+   "fetchable": 11,
+   "tried": 11,
+   "page": 8,
+   "summary_only": 1,
+   "fail": {
+    "og_only": 1,
+    "http_403": 1
+   }
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：國民黨 滿意度\n**【多方對照事實摘要】**：TVBS民調顯示九合一選後政黨滿意度大洗牌，民進黨以40%居冠、民眾黨以31%超車國民黨，國民黨則以29%跌至墊底且不滿意度飆破56%。藍營對此表示深自檢討並承諾改正，綠營則批評此結果為倒行逆施，同時引發政壇對黨主席改選與2028藍白合布局的討論。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜朝野針對政黨滿意度民調與選後局勢交鋒\n**【當事人表態對照】**：\n- 🟦 許宇甄：國民黨滿意度墊底代表有地方做錯了，會深自檢討並改正問題。\n- 🟩 莊瑞雄：國民黨最大黨殿後是倒行逆施，但也提醒別小看國民黨仍是大選勝利者。\n- 🏛️ 侯友宜：接任黨主席民調居冠，現階段最重要任務是全力衝刺完成市民託付。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|CTWANT、TVBS新聞網、聯合新聞網、風傳媒、中國評論新聞、TVBS新聞|聚焦民調數據洗牌與國民黨墊底事實，強調黨內將深自檢討（見聯合新聞網、TVBS新聞網報導）。|國民黨雖民調落後但將虛心檢討，並持續關注黨主席改選與後續立委補選（見聯合新聞網、ETtoday新聞雲報導）。|\n|泛綠傾向|鏡週刊Mirror Media、Taiwan News、太報 TaiSounds、鏡報、三立新聞、自由時報、民視新聞網|強烈批評國民黨民調殿後為「倒行逆施」，並延伸質疑2028藍白合與在野黨布局（見太報、三立新聞、民視新聞網報導）。|國民黨滿意度慘跌證明選民不滿其表現，民眾黨超車亦將牽動政壇板圖變化（見鏡週刊、壹電視報導）。|\n|泛白／第三勢力|匯流新聞網|以「18%黨」形容國民黨滿意度腰斬，凸顯挑戰史上樓地板危機（見匯流新聞網報導）。|國民黨滿意度崩盤恐面臨嚴重政治危機，對2028大選造成重大衝擊（見匯流新聞網報導）。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、鏡新聞、美麗島電子報、ETtoday新聞雲、中央社 CNA、震傳媒、美洲台灣日報、壹電視、東森新聞|客觀報導TVBS民調數據及各方回應，並同步追蹤國民黨主席改選聲浪與侯友宜動向（見中央社、ETtoday新聞雲報導）。|政黨滿意度洗牌反映選民對各政黨表現的最新評價，並牽動未來政壇領導權與補選布局（見壹電視、中央社報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對TVBS民調顯示國民黨滿意度跌至29%墊底，泛藍媒體如《聯合新聞網》與《TVBS新聞網》強調國民黨黨團書記長許宇甄表態「代表有些地方做錯了，國民黨會深自檢討」；泛綠媒體如《三立新聞》與《民視新聞網》則直接引用綠委莊瑞雄說法，定調最大黨殿後就是「倒行逆施」，並質疑「2028換民眾黨當老大？」。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段議題主導權由綠營與泛綠媒體掌握，藉由TVBS民調數據積極擴大批判國民黨滿意度墊底與「倒行逆施」；藍營與商業媒體則聚焦於黨內檢討聲浪、主席改選及立委補選因應。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於國民黨滿意度墊底與黨內檢討，較少深入剖析民眾黨滿意度上升至31%對立法院在野合作機制的實質衝擊(見壹電視報導)。同時，對於民進黨滿意度上升至40%居冠的執政滿意脈絡，藍白媒體亦較少全面探討其背後的選民結構轉變(見TVBS新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體集中火力批判國民黨倒行逆施並凸顯民眾黨超車，忽略了民進黨自身仍有46%的不滿意度高於滿意度的客觀數據(見TVBS新聞網報導)。此外，對於綠營內部針對教召與其他政策的檢討，亦缺乏如中立公媒般全面的平衡報導(見中央社報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-10 17:59由TVBS新聞網率先發布選後政黨滿意度民調結果；隨後聯合新聞網、太報等媒體於同日晚間跟進報導國民黨墊底與綠營回應；12月11日起各陣營媒體全面擴散，聚焦許宇甄回應、黨主席改選及侯友宜動向。\n- **🔗 真正消息源頭判定**：本波新聞源頭為TVBS民調中心於2026年12月10日發布的「九合一選後政黨形象與滿意度調查」。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營聚焦於政黨滿意度高低與政治口水，卻未詳細探討該民調的市話與手機雙底冊抽樣在特定議題上的誤差範圍，亦未深入檢視中立選民高達28%沒有意見背後的真正民意流向。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自具名立委許宇甄、莊瑞雄及公開民調機構數據。\n  - **跨陣營共識（23/25分）**：民調數據本身獲跨陣營媒體共同引用與證實。\n  - **具體數據與文本（22/25分）**：附有明確的民調百分比數據與調查時間方法。\n  - **單一來源風險控管（20/25分）**：多數報導高度依賴單一民調機構（TVBS）的調查結果。\n  - **查證結論**：民調數據與政黨發言屬於「已確認事實」，至於政治人物對選局與2028布局的解讀則屬於「政黨推論」。",
+  "sources": [
+   {
+    "source": "TVBS新聞網",
+    "bias_tag": "泛藍／商業綜合傾向",
+    "title": "TVBS民調／選後政黨滿意度大洗牌！綠4成居冠、白小漲、藍跌到只剩29％ - TVBS新聞網",
+    "link": "https://news.tvbs.com.tw/politics/4063546",
+    "time_str": "2026-12-10 17:59",
+    "timestamp": 1796896740.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "國民黨滿意度墊底 藍：深自檢討改正問題 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9933974",
+    "time_str": "2026-12-10 21:37",
+    "timestamp": 1796909820.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "國民黨支持度墊底 綠批「倒行逆施」：2028換民眾黨當老大？ - 太報 TaiSounds",
+    "link": "https://www.taisounds.com/news/content/71/314697",
+    "time_str": "2026-12-10 21:48",
+    "timestamp": 1796910480.0
+   },
+   {
+    "source": "台灣英文新聞",
+    "bias_tag": "泛綠傾向（Taiwan News 的中文名稱）",
+    "title": "TVBS最新民調 綠白政黨滿意度各上升5% 國民黨墊底 - 台灣英文新聞",
+    "link": "https://www.taiwannews.com.tw/zh/news/6487527",
+    "time_str": "2026-12-10 22:24",
+    "timestamp": 1796912640.0
+   },
+   {
+    "source": "鏡週刊",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "民眾黨滿意度超車國民黨！綠：倒行逆施 - 鏡週刊",
+    "link": "https://www.mirrormedia.mg/external/setn_1953141",
+    "time_str": "2026-12-11 00:00",
+    "timestamp": 1796918400.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "國民黨滿意度被民眾黨超車慘墊底　許宇甄：代表有哪些地方做錯了 - ETtoday新聞雲",
+    "link": "https://www.ettoday.net/news/20261211/3286995.htm",
+    "time_str": "2026-12-11 10:21",
+    "timestamp": 1796955660.0
+   },
+   {
+    "source": "風傳媒",
+    "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+    "title": "國民黨、民進黨、民眾黨...哪個政黨滿意度最高？最新民調洗牌了：1政黨不滿意度飆破56% - 風傳媒",
+    "link": "https://www.storm.mg/lifestyle/11189920",
+    "time_str": "2026-12-11 11:00",
+    "timestamp": 1796958000.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "國民黨滿意度慘輸民眾黨！許宇甄認：代表我們有地方做錯了 - NOWnews今日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LLXl6OEg1dWdERTNtdFVJTmEzeHBIM1ZFa0M1LXUtcnhDU01QZDRHTllKNi1uMG9TZk9YdzhNNU5MQnYtcm9CUEtkdlPSAVJBVV95cUxNYmZVY2JPR2g2V204U2tUSHlmVjVYeUVKLUhXNmxESVF1VmFSSTJ0SkRGbm1qZEtuRm9wZUZjUG8wd09jZE1BeFY1dVNGRzNHQUpB?oc=5",
+    "time_str": "2026-12-11 11:06",
+    "timestamp": 1796958366.0
+   },
+   {
+    "source": "CTWANT",
+    "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+    "title": "國民黨滿意度輸民眾黨　藍委許宇甄：代表有做錯 | 政治 | CTWANT - CTWANT",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IbzU0RmpENXBQdkRzblBqa3dPSEFRUFJFMWllTDVrOGFOeUV1YWJucWp4ZHVReUJWQ0oyc3h2RElqakRuWjhJTTR4ZW9uVHfSAVRBVV95cUxOMlhYMjI0RExzaU9vQkpQTG5qeTEya05pUGsxdTF2R2VMb2t2d2phWHFrRGpnZFp6dVYxTEdEbi1jQkpySzFaMm9JZlEycTZuSFRkQ08?oc=5",
+    "time_str": "2026-12-11 11:06",
+    "timestamp": 1796958392.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "國民黨滿意度暴跌墊底！許宇甄：代表我們有地方做錯了 - 鏡週刊Mirror Media",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81cS01ZGtfelVqcjdqVVBhZVFhNHVuUFRJWERZZE8weVRvTTRpMWhWbFFTeVVubUlEcGs2T0NoVklVVGdyd2Z0c0pYbmY3akkyN1FXTFc3eEROSU9oTi14NXdnaUM?oc=5",
+    "time_str": "2026-12-11 11:15",
+    "timestamp": 1796958900.0
+   },
+   {
+    "source": "中央社 CNA",
+    "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+    "title": "國民黨滿意度墊底藍：深自檢討改正問題| 政治 - 中央社 CNA",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UZWRJS3Z4b0xObE1rdEJ1dE10Q0FCZDA0RFNXeUxwc1JWMWdZSENoX1VHVTNGYWlMSnpNYk8tcjhseXMtbk1jbnhmUzUwM2wza0JnMThXSEFvbjIxSHVR?oc=5",
+    "time_str": "2026-12-11 11:17",
+    "timestamp": 1796959020.0
+   },
+   {
+    "source": "鏡報",
+    "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+    "title": "國民黨滿意度暴跌墊底！許宇甄：代表我們有地方做錯了 - 鏡報",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Wd1RUMEVad2loaEJ0R284X0J0Z1k2d29KOXZMRUdycVk2UlpPQ25DUXRZZXloSDhfejFRT25iVGM5SEwtUGF1YkJJc3F4cnhzYWNr?oc=5",
+    "time_str": "2026-12-11 11:25",
+    "timestamp": 1796959525.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "政黨滿意度洗牌 民進黨40%奪冠 國民黨29%墊底 - 鏡新聞",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vWEtiOG1LX21PMXFGTkRfOURXcWFMNnZQVGFTN3c2dG83OE84MkJJUVZlM04wLTJnVWlfTTZreEh0X1p1azlsNEhNMnYtODlPUmRIZFJfeTg?oc=5",
+    "time_str": "2026-12-11 11:48",
+    "timestamp": 1796960880.0
+   },
+   {
+    "source": "中國評論新聞",
+    "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+    "title": "民眾黨滿意度拉近民進黨 莊瑞雄驚訝 - 中國評論新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQaWFyNWRObGk2NWVBY2ZIeE5UQV9KR3plcE1LbzIxdkVUSnQ3YnFhYlpHRG1ZYk5aMTdKaEhnOEVOU1Zha1hhX09VR1dDUFRyMF8xUi1nUTRWTlZlaXVkYzYya3dnYTA?oc=5",
+    "time_str": "2026-12-11 11:56",
+    "timestamp": 1796961397.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "民眾黨滿意度「超車國民黨」！綠：最大黨殿後「那一定叫倒行逆施」 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfM3VjRlVnUDhvaWxCSHZzX1ZWOV90S2szeHpIYXBldGpnRXdOMXoxdUxhM2w3dW5UeUZYVGpzM0dQdHBPc3k1VNIBTEFVX3lxTE1zNlJFUFBvck1SM3dWVFV1bTZFdnJxY2lONDUyeTJPM1hZS1FWVE9OazhMMFY0UlM3NVd2ZWMwRUp4NE1CakFsbGFEbkU?oc=5",
+    "time_str": "2026-12-11 12:01",
+    "timestamp": 1796961660.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "民調顯示選民最支持當國民黨主席 侯友宜回應了 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKb19BSncyaHR4c0ZhTC16REl6TV9QMVlRTk4waGhiSWpBTzBGSGNpeHFSeVRqQzB3ajhMaEpfdDZYRWxRWFRCYlRUT2oxZTQtTXd4b1FoOFZBdi1XeHdiVHdNVjVSWWtienAzWENYb9IBb0FVX3lxTFBKb19BSncyaHR4c0ZhTC16REl6TV9QMVlRTk4waGhiSWpBTzBGSGNpeHFSeVRqQzB3ajhMaEpfdDZYRWxRWFRCYlRUT2oxZTQtTXd4b1FoOFZBdi1XeHdiVHdNVjVSWWtienAzWENYbw?oc=5",
+    "time_str": "2026-12-11 12:11",
+    "timestamp": 1796962271.0
+   },
+   {
+    "source": "震傳媒",
+    "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+    "title": "國民黨滿意度跌至29%墊底！許宇甄：盼立委補選能改正問題 - 震傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iRHRlTWtsUXRUSDRtYnVkM3lkM0RhWW9vNExCNTZKN0FnLXhaRE9NWS1xWWd0XzE3b0Fwemc4SW8xS3o5dThVakdqYmdtYlhMVElEbXZ4cFBORk0?oc=5",
+    "time_str": "2026-12-11 13:13",
+    "timestamp": 1796966003.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "民調拱接國民黨主席居冠！侯友宜曝現階段最重要任務 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6900017",
+    "time_str": "2026-12-11 13:38",
+    "timestamp": 1796967497.0
+   },
+   {
+    "source": "美麗島電子報",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "國民黨滿意度居三黨之末 莊瑞雄批倒行逆施 - 美麗島電子報",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbXVKMmVBbFA3LUxUTGdrSVAyX09BYlQ0UlNRLUJ5OW9LN1Z5akdweXNYWXJOOHNwOGJoRTBFSlhrdTZUclVlVVJBRmE2OHlmRl93VTdEN3o2M1VfckZya29LQ3BiNDQ1UHdmNTkyTjBPQllsdmRQVEd3?oc=5",
+    "time_str": "2026-12-11 14:03",
+    "timestamp": 1796969028.0
+   },
+   {
+    "source": "美洲台灣日報",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "大選鏡來講-選後民調 藍滿意度輸白僅剩29% 1211 - 美洲台灣日報",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zLWp5b3ZxRUd6YjdpYXgxeXFRbU5FdlN2WU80cXB1d0hUbmRPaHBJTHdXNkpqMUJaazJ5VVlFLVFXMjJfYmZPdlI0SHBHVUNLRzZCYTUxeGRMamxPbHV6OVBlOTNvTlJka0RMaVJQVlpRN1k3RlU4?oc=5",
+    "time_str": "2026-12-11 14:15",
+    "timestamp": 1796969757.0
+   },
+   {
+    "source": "Taiwan News",
+    "bias_tag": "泛綠傾向（英文網路報，義美食品經營）",
+    "title": "TVBS最新民調 綠白政黨滿意度各上升5% 藍墊底 - Taiwan News",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lNTdXMDkwTUJTakJFNUNfNVBhcVNuVnBqOU1YczV4VlV4bzVsdGozREFCRUMwM1dhV3FqQ09wSTNQOHRpVzV1YjBEVkcxZVVZVFJwaXhoWUM?oc=5",
+    "time_str": "2026-12-11 14:43",
+    "timestamp": 1796971421.0
+   },
+   {
+    "source": "壹電視",
+    "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+    "title": "政黨滿意度！ 國民黨26%墊底、民眾黨31%第二 恐牽動2028布局 - 壹電視",
+    "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-11/2552460.html",
+    "time_str": "2026-12-11 14:54",
+    "timestamp": 1796972072.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "快新聞／國民黨滿意度慘墊底！莊瑞雄酸「倒行逆施」：2028換民眾黨當老大？ - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xc3AweER1aEtMQURRRHB4ZzZORTEzNUJJQmZ4ZHYxVjl3cXA2ck9kb2pHdjdxeGZTVUpFZFo2X2xNd0ltdUZna2txMzRfQkNZYUpiQ3F5ZU1weU1iRVBnUQ?oc=5",
+    "time_str": "2026-12-11 15:02",
+    "timestamp": 1796972521.0
+   },
+   {
+    "source": "CTWANT",
+    "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+    "title": "國民黨敗選掀黨主席改選聲浪　民調指侯友宜支持度最高　本人回應：全力拚市政 | 政治 | CTWANT - CTWANT",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZWNHZWhvazJsZ05PYmh3WXhBN3FPckQ1b0hSTENsNDB2cWQ2cWZaa192dFNaUEhONHdVdmRNTmgtVklqY3FHRkh0R0tNR3fSAVRBVV95cUxQdDZNQkM4MjJqRUZpV0o1OWI3UHlrS3FMQ2VmaGdQQVlQdzZfOEh3U3VTUzk2ZFcyRXY0V1JvRW4zcEVLUzE5aUJMMlZHUzRTMjJueVI?oc=5",
+    "time_str": "2026-12-11 15:05",
+    "timestamp": 1796972732.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "史上最累志工再升級？沈伯洋出戰2030留伏筆！ 王義川有意願回鄉戰補選？賴南巡引布局聯想！ 免費午餐爆鼠害疑雲！蔣的政績、家長的焦慮？ 國民黨滿意度剩29％！藍白合反遭民眾黨超車！ - 鏡週刊Mirror Media",
+    "link": "https://www.mirrormedia.mg/external/mnews_20261211nm018",
+    "time_str": "2026-12-11 15:42",
+    "timestamp": 1796974920.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "史上最累志工再升級？沈伯洋出戰2030留伏筆！ 王義川有意願回鄉戰補選？賴南巡引布局聯想！ 免費午餐爆鼠害疑雲！蔣的政績、家長的焦慮？ 國民黨滿意度剩29％！藍白合反遭民眾黨超車！ - 鏡新聞",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XZXFPX3RINU40TDhqbWNjM2RHQm43OXlYMmkwQjJaS1lYTDVoVHV2ZzNON0I0TnIwZ0dmWS0yc3dNSGNKWWdEMXZjd2x0c0VlNmc?oc=5",
+    "time_str": "2026-12-11 15:42",
+    "timestamp": 1796974920.0
+   },
+   {
+    "source": "TVBS新聞",
+    "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+    "title": "國民黨滿意度慘墊底！侯友宜示警要反省 被拱接黨主席秒喊這句 - TVBS新聞",
+    "link": "https://news.tvbs.com.tw/politics/4063942",
+    "time_str": "2026-12-11 16:15",
+    "timestamp": 1796976900.0
+   },
+   {
+    "source": "東森新聞",
+    "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+    "title": "全體選民最支持接國民黨主席！ 侯友宜回應了 - 東森新聞",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YRnlxY0pMRktZMF9ZWlg2ZzgtTHUzQS1aMElsU0RZQmFMejRFWXdic25fQUpGOFprbGZUbUdRS2pteVRiZzBsWXB3TllWbWg3aUdhcWViZw?oc=5",
+    "time_str": "2026-12-11 16:20",
+    "timestamp": 1796977200.0
+   },
+   {
+    "source": "匯流新聞網",
+    "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+    "title": "【CNEWS】國民黨1年滿意度「腰斬」！林家興喊「18%黨」：2028 挑戰史上樓地板 - 匯流新聞網",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPQXVhZ2xwT1Fib1NFaVR2QzhUU3BJY0lQWDlIX2pKM3RZcUw4cUdHWm1UcGkwUkJObk9YY2R3S3hTaHR2cDhiRG85VGpkbjdQRzdiRlF3blQwSk9zbzIwN3k2M0NrbDlKQTJHa01yZHpfemxaNWRkdzZZaUN1YS1nOHNtNmRHblFiaDB1RmRUOERLRmhHZE9RMjkxaTV1UzN6eHpRYUVpeURIZEJaX3dQdXpjREJxdDFGbWdDRV9iOTdNMVp0MV9sdHNyRkN0V1BPc1E1OVBOc2FYSHRXR0lTeFRaa0pLdXJEQWZsQ0hjdmpwUnljQXBqbFBNU0NSWWRFYVlDeWMwSUkxa2lkaXFOMUd1VDFQbVJCeUtreGtUOGhwaXVSQmdLRkxsWFJHWHg2UWVkN0Fn?oc=5",
+    "time_str": "2026-12-11 16:42",
+    "timestamp": 1796978534.0
+   },
+   {
+    "source": "美麗島電子報",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "滿意度居三黨之末 國民黨：深自檢討 - 美麗島電子報",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YWmdMMjlfdkRLenhFdm04dlBZZEY2QWU3SEZLM3JQRGtuU1JEcTZ6enBEczExUGU3WDdScFdpdk5LQUFLZG04VGUybUctVzVDbUR3d3RCR2dGM3JsX2VwWXFVTnhDZ3pnUVNtazBZM29sRDRVc1ppamx3?oc=5",
+    "time_str": "2026-12-11 17:54",
+    "timestamp": 1796982854.0
+   }
+  ]
+ },
+ {
+  "id": "20261211_1145",
+  "date_str": "2026-12-11 11:45",
+  "period": "午報",
+  "topic": "政治獻金 抖內",
+  "article_count": 30,
+  "fulltext_count": 7,
+  "excerpt_count": 9,
+  "fetch_stats": {
+   "topic_check": {
+    "both": 4
+   },
+   "google": 34,
+   "bing": [
+    9,
+    10
+   ],
+   "bing_new": 12,
+   "relevant": 46,
+   "dropped": 0,
+   "relevance": "kept_few",
+   "fetchable": 14,
+   "tried": 10,
+   "page": 7,
+   "summary_only": 2,
+   "fail": {
+    "og_only": 2
+   }
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：政治獻金 抖內\n**【多方對照事實摘要】**：民進黨立委沈伯洋日前直播90分鐘獲逾200萬元抖內，引發藍營質疑違反《政治獻金法》。內政部表示現行雖未明禁抖內，但因金流難以勾稽且憂心境外資金介入，研議修法「朝禁止方向」納管網路平台捐款與加密資產。藍綠立委對此交鋒，在野質疑規避查核，執政陣營則討論修法透明化與全面納管的可行性（見鏡週刊、聯合新聞網、FTNN新聞網報導）。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜沈伯洋直播收兩百萬抖內掀法規漏洞爭議。\n**【當事人表態對照】**：\n- 🟩 沈伯洋：直播收抖內引發修法討論，認為若不分選舉期間全面規範會非常嚴格，但自己「當然覺得沒差」（見太報TaiSounds、ETtoday新聞雲報導）。\n- 🏛️ 內政部（劉世芳、鄭英弘）：考量境外資金疑慮與金流勾稽困難，已開13次跨部會會議，《政治獻金法》修法朝禁止網路平台抖內及加密資產方向研議（見鏡週刊、經濟日報報導）。\n- 🟦 徐巧芯：針對政治人物收抖內爭議，公開回應稱修法前抖內不算政治獻金、應屬所得收入，並舉雙手贊成修法（見鏡週刊、太報TaiSounds報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中天新聞網、經濟日報、梅花新聞網、中時新聞網、TVBS新聞、UDN|聚焦沈伯洋收200萬抖內引發的適法爭議，強調內政部坦言金流「難勾稽查核」故擬朝禁止方向研議（見聯合新聞網、中天新聞網報導）。|沈伯洋直播吸金違反政治獻金精神，現行法規漏洞大且查核困難應全面禁絕。|\n|泛綠傾向|自由時報、鏡週刊、太報 TaiSounds、鏡報、Newtalk新聞、三立新聞、民視新聞網|強調內政部修法將規範境外與加密資產，並點出藍委徐巧芯、葉元之也曾收抖內，引述沈伯洋指若全面納管「自己沒差」（見鏡週刊、自由時報報導）。|抖內爭議非沈伯洋一人獨有，藍營民代亦收抖內，修法應著重實名制與防範境外國安破口。|\n|公媒／通訊社與商業綜合|FTNN 新聞網、ETtoday新聞雲、NOWnews今日新聞、上報、富聯網、尋夢園聊天室|深度剖析《政治獻金法》僅規範「擬參選人」，對「政治人物」非選舉期間之界線模糊，點出內政部回應有「問A答B」之嫌（見FTNN新聞網報導）。|現行《政治獻金法》規範對象與實際政治人物行為脫節，單靠禁令無法解決跨世代新媒體生態的灰色地帶。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對沈伯洋直播收受超過200萬元抖內一事，泛藍媒體（如聯合新聞網、中天新聞網）聚焦於「沈伯洋單場吸金200多萬引發適法疑慮，內政部坦言金流難以勾稽而研議禁止」；而泛綠與部分同溫層媒體（如三立新聞、鏡週刊）則聚焦於「藍委徐巧芯、葉元之也長期收抖內，且徐巧芯稱抖內不算政治獻金，引發內部互酸與雙標質疑」（見聯合新聞網、鏡週刊報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆忠實引述內政部民政司長鄭英弘與部長劉世芳於院會後記者會之發言內容（見聯合新聞網、鏡週刊報導）。\n- **🧭 風向總評**：議題設定權由泛藍陣營率先發動，針對沈伯洋的高額抖內金額質疑其遊走法律邊緣；綠營與相關媒體隨即反擊回防，扯出藍委亦有收抖內並藉由內政部修法方向轉移焦點，形成藍綠攻防拉鋸態勢。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體詳細報導沈伯洋收受200萬抖內及內政部朝禁止方向研議，卻漏掉了綠營指控國民黨立委徐巧芯、葉元之等人也長期收取平台抖內或會員費用的事實（見鏡週刊報導）。同時，亦淡化了《政治獻金法》原本僅規範「擬參選人」而非所有「政治人物」的法理漏洞與實務查核盲點（見FTNN新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體聚焦於幫沈伯洋解套及反酸徐巧芯的言論，卻漏掉了內政部明言網路平台抖內在「調取、勾稽上存在高度困難」並可能成為境外資金破口的實質行政困境（見經濟日報報導）。同時，也忽略了在野黨質疑為何特定執政黨立委能短時間獲取巨額贊助對選舉公平性的負面示範影響（見中時新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《鏡週刊》於2026-12-10 02:15率先披露內政部針對沈伯洋抖內案研議修法方向；隨後聯合新聞網、中天新聞網等藍營媒體於同日中午起跟進報導行政院會後記者會內容；下午至晚間各商業與綠營媒體全面跟進內政部「朝禁止方向」及藍綠立委（如徐巧芯、沈伯洋）的互相攻防。\n- **🔗 真正消息源頭判定**：本波新聞源頭為民進黨立委沈伯洋於選後開設直播節目獲200萬元抖內，經在野黨立委（如王鴻薇、羅智強等）公開質疑後，行政院與內政部（部長劉世芳、民政司長鄭英弘）在12月10日行政院會後記者會與部務會報後正式回應並說明修法方向。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方及各界在口水攻防中，皆忽略了現行《政治獻金法》第四條與第三十三條將主管與裁罰權歸於監察院，但監察院對於非選舉期間、非正式擬參選人身分的網路直播抖內，實務上根本缺乏明確法源進行行政裁罰或調閱跨國平台（如YouTube、Twitch等）金流的強制處分權，修法若僅喊「禁止」恐陷入看得到吃不到的執法空窗期。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自內政部長劉世芳、民政司長鄭英弘及行政院發言人李慧芝等具名官員，並有立委本人公開回應。\n  - **跨陣營共識（22/25分）**：事件核心（沈伯洋直播收200萬、內政部開13次會研議修法）獲跨陣營媒體共同證實。\n  - **具體數據與文本（23/25分）**：報導明確附上200萬元金額、13次會議次數及法條依據。\n  - **單一來源風險控管（20/25分）**：雖有部分政黨口水解讀，但官方政策方向與修法進度有正式記者會紀錄，風險可控。\n  - **查證結論**：內政部研議修法與沈伯洋收受抖內為「已確認事實」；至於抖內是否違法及各陣營互指雙標，則屬於「政黨政治攻防與待立院修法釐清之議題」。",
+  "sources": [
+   {
+    "source": "鏡週刊",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "政治獻金直播抖內難勾稽查核 內政部：朝禁止方向較能透明化 - 鏡週刊",
+    "link": "https://www.mirrormedia.mg/external/mirrordaily_103261",
+    "time_str": "2026-12-10 02:15",
+    "timestamp": 1796840100.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "沈伯洋直播收抖內引質疑 內政部擬修政治獻金法納管 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9931881",
+    "time_str": "2026-12-10 12:50",
+    "timestamp": 1796878200.0
+   },
+   {
+    "source": "中天新聞網",
+    "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+    "title": "擬修《政治獻金法》！內政部納管網路抖內、禁加密資產 - 中天新聞網",
+    "link": "https://ctinews.com/news/items/rPnvMBzkxY",
+    "time_str": "2026-12-10 14:24",
+    "timestamp": 1796883840.0
+   },
+   {
+    "source": "FTNN 新聞網",
+    "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+    "title": "政治人物到底能不能收抖內？ - FTNN 新聞網",
+    "link": "https://www.ftnn.com.tw/news/604175",
+    "time_str": "2026-12-10 17:00",
+    "timestamp": 1796893200.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "政治獻金法修正草案曝光！內政部：抖內「朝禁止方向」較能透明化 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6899824",
+    "time_str": "2026-12-10 17:45",
+    "timestamp": 1796895923.0
+   },
+   {
+    "source": "mirrordaily",
+    "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+    "title": "政治獻金直播抖內難勾稽查核 內政部：朝禁止方向較能透明化 - mirrordaily",
+    "link": "https://www.mirrordaily.news/story/103261",
+    "time_str": "2026-12-10 18:07",
+    "timestamp": 1796897220.0
+   },
+   {
+    "source": "經濟日報",
+    "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+    "title": "政治人物直播收抖內 內政部：金流難勾稽朝禁止研議 - 經濟日報",
+    "link": "https://money.udn.com/money/story/7307/9932748",
+    "time_str": "2026-12-10 18:36",
+    "timestamp": 1796898960.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "沈伯洋直播收200萬掀政治獻金爭議 內政部：擬修法禁網路平台收抖內 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9932766",
+    "time_str": "2026-12-10 18:45",
+    "timestamp": 1796899500.0
+   },
+   {
+    "source": "i-meihua",
+    "bias_tag": "泛藍傾向（梅花新聞網的網域名稱）",
+    "title": "沈伯洋直播收逾200萬元抖內 內政部擬修法禁止網路平台捐款 - i-meihua",
+    "link": "https://i-meihua.com/Article/Detail/60854",
+    "time_str": "2026-12-10 19:33",
+    "timestamp": 1796902380.0
+   },
+   {
+    "source": "上報",
+    "bias_tag": "商業綜合／政經幕後與國安評論導向",
+    "title": "政治獻金修法方向曝 「直播收抖內」恐遭禁 - 上報",
+    "link": "https://www.upmedia.mg/tw/focus/politics/276692",
+    "time_str": "2026-12-10 19:37",
+    "timestamp": 1796902620.0
+   },
+   {
+    "source": "FTNN 新聞網",
+    "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+    "title": "沈伯洋收「抖內」引《政治獻金法》修法議論 內政部：「朝禁止方向」較能透明化 - FTNN 新聞網",
+    "link": "https://www.ftnn.com.tw/news/604222",
+    "time_str": "2026-12-10 19:43",
+    "timestamp": 1796902980.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "內政部擬納管政治人物抖內 沈伯洋挺不分選舉期間：會非常嚴格 - 太報 TaiSounds",
+    "link": "https://www.taisounds.com/news/content/71/314695",
+    "time_str": "2026-12-10 21:33",
+    "timestamp": 1796909580.0
+   },
+   {
+    "source": "鏡週刊",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "徐巧芯稱「抖內算所得」舉雙手贊成修法 蕭敬嚴酸「遇到錢就理性」 - 鏡週刊",
+    "link": "https://www.mirrormedia.mg/external/mnews_20261211nm004",
+    "time_str": "2026-12-11 00:00",
+    "timestamp": 1796918400.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "在野質疑沈抖內來源 轟負面示範 - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xOC1WVERhUzJTaklEODlmT2xmcEhKcVNseWl4ZHFqaGYxMG5RUWl6dUdSdkcyWUNxQzIxMW5VX2JCbWx3SWRvUDhfTjlYSU9scmxFeWwwMzhYaGpEMi1tUlBVc3YyejU5VWN3?oc=5",
+    "time_str": "2026-12-11 04:10",
+    "timestamp": 1796933400.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "政治獻金法修正 抖內收境外資金擬納管 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WME0zNXVGazBMQkQ3MlRvb0hzcUl1aHNVRnFZdnhXaTQtX0o1UG5weFg2RnAyU3gtTFppaU5zVFB1MFZEM3BrSFJiLUFIc1hSVkZpVVFZNi1DcVdoR1E4SdIBZkFVX3lxTE5PTnczRXAtUW05ek5PaEVETDRLaDczX3JTdnNJN1VjVzE0MlNITVZIQ0dJWGdFSTN1aWpUaVVyTFNpY0ROTVcyMVZnd0pJRzV1X1YyTU1selR0eUlJdV9hN2dGSXBfUQ?oc=5",
+    "time_str": "2026-12-11 05:30",
+    "timestamp": 1796938200.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "沈伯洋：支持政治獻金法修法 收抖內應透明 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdzVLYmlXbm9vWUZfY1NHdk0yVk84R3R0bWRaQzBJalB6T1Z4WFVjbll3WkJKRFptRVNWUDhxckM4OHp4eGttZHhPb21hSzU0bzNwdHdZNERtZlZfNjFFd9IBZkFVX3lxTFBiS1Jkb2xjVVNFeGlYaDM5T2pDUlphZTJ1LUZoeTc5YlowSDF0Q1NfUkNFcTRBS25KMFJNeThlSnBlOHFsV0c0U3hvU19lSGRONmROcW9QSmJaS1BDY1UtZWV1T0xrQQ?oc=5",
+    "time_str": "2026-12-11 05:30",
+    "timestamp": 1796938200.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "抖內國安破口在網紅而非政治人物 專家：應從平台揭露做起 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4VHVyaG55V3lfUFBLTk91UHZsLTY5d3NobkxGZTJaQTE0dG9xN3pkWmtOYmlVZFFqbTZIdnJGVTVDbmh0ZkFWNVZXaHdqRzQyUEs5V2hMc2h0bGF6cF9pblNaOGdEenBwVDRVRVl1ONIBb0FVX3lxTFB4VHVyaG55V3lfUFBLTk91UHZsLTY5d3NobkxGZTJaQTE0dG9xN3pkWmtOYmlVZFFqbTZIdnJGVTVDbmh0ZkFWNVZXaHdqRzQyUEs5V2hMc2h0bGF6cF9pblNaOGdEenBwVDRVRVl1OA?oc=5",
+    "time_str": "2026-12-11 05:54",
+    "timestamp": 1796939662.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "境外抖內資金成國安破口 賴中強籲「三步修法」凝聚社會共識補破網 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ud3JxZnhta2EzcDRqcVRVU0MwenBZYXY2aVlwTy1scHh3ZS0wYzdmd3pIRm5IZ1czekFHNHh3RHV2ZmpvX19HOV95b29BN2Z3bElDNnhNVEZ2dU50YmsydmhJYUlPdlotdHfSAW9BVV95cUxOdDR0S242eWpEcWVTTEoxMEJjampwWi1KbVNXeENRSTQ3dkp4aGNwTjZ6S3o2amdjSUhOeVdyRWpmSkF0clVhQk5jM29jLVJiTGxjeHc4dmt0SVN4YXBab0xET0lDdGRxbzhlSEY0T1k?oc=5",
+    "time_str": "2026-12-11 05:57",
+    "timestamp": 1796939828.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "民眾黨抖內遭禁、沈伯洋收逾200萬 陳智菡質疑政治獻金法雙標 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nTkpxeFhORVl2NzQ2S2VvNG1vZVpuV1lkWUZLcE9XSGttT2gtLXRQTklqSEo5bGFfa1U0RzA1bmw5ZXRJdHF2M0NxSnE?oc=5",
+    "time_str": "2026-12-11 07:12",
+    "timestamp": 1796944358.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "幫沈伯洋證清白？徐巧芯認「抖內不算政治獻金」　蕭敬嚴10字酸爆 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3anN5cFp1VmdPby1pVmp6Q2Y2VkdfdzNCdjdscEh0cTFpSXZVUHBaSnpEZTY4Y1d6TXJZQkpNRlBJbnJGelVjR9IBTEFVX3lxTFBpeVNnNnRyZVZmM1cxM01LaV9Ub3F3eUJybDlENEVuVkdxRGYzNUtBNWNUZmQtQkZWYVhrQ0ZsSHpTYjZSZ0RKUU85WGU?oc=5",
+    "time_str": "2026-12-11 07:54",
+    "timestamp": 1796946840.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "徐巧芯「抖內不算政治獻金」幫沈伯洋解套？　蕭敬嚴10字酸爆 - ETtoday新聞雲",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4cXZtQmsyV2p2SmlDS1hiYjYybC1rZzhDZUNwRGp0NUhoVXo2ajVwYzd5QmZuYjNpNjZrVzVGRVhCaTc0bjBuY2s5clJCWFJndEJxMUtXTVJLbHhsQ0HSAUtBVV95cUxOakI2dWVmNENRdU5EVlRwSEZ1OWhWYzlWQW44ODRTZGZhaFBGNFNHSkFwNldwU1g0WVFfbWVhMU45SGI2a25mNmRFTzg?oc=5",
+    "time_str": "2026-12-11 08:09",
+    "timestamp": 1796947740.0
+   },
+   {
+    "source": "富聯網",
+    "bias_tag": "商業綜合／財經新聞網站",
+    "title": "《政治》在野質疑沈抖內來源 轟負面示範 - 富聯網",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFI0SlhQUTBLaU5jOW4tVWl6aDZ1cG5yTHoxUlBrd3NLNGJiZ3dIUDRUSFlzVXBPWGJFeTdnVjhxNGpBWDFDQ2ItT08yb0xjYVU1QjA0NTc5Y2FjQlJXQ0lkS2dXZDhlaUVtekJfeWVhUm9WbU9peHFCR00wOExvLXF4akM5Ynhn?oc=5",
+    "time_str": "2026-12-11 08:30",
+    "timestamp": 1796949000.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "政治人物直播收抖內合法？石明謹：比車庫收現金透明百萬倍 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRa1VISV9YenN4ckk4N0p0WTFKMHhmZ1praTl1NkIxYzJ3MmFCNHBPZ2VyZG1sdjE3Z3ZWU0w2TWpOUjIzU1ZobTMwaktxbU1jcTRFYWRMcWVITERLR3pMNjQ2WVNscHRYcmfSAW9BVV95cUxOU3gzajFhUm1jLWI3ekQ4MW52aldCRmdIbXhONVp1alE5N2tGaTN5ZXFnY2dWN0dHbW1oOVFqa1VlTjFaS1Z5eUR0T0NKdjJZRnFUMlFDS25lZlgwNTB4eWxNaFg4UE8xdzZZaEVzRlk?oc=5",
+    "time_str": "2026-12-11 08:32",
+    "timestamp": 1796949178.0
+   },
+   {
+    "source": "尋夢園聊天室",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "幫沈伯洋證清白？徐巧芯認「抖內不算政治獻金」 蕭敬嚴10字酸爆- 尋夢新聞 - 尋夢園聊天室",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BMnZsN3RRcUhEeEdLaFZSbUJ2Zmo1WFVYVHZZWTUwd2g0UWc4ZkNEMWdfdXJKYjZwdGVrM2hrdy1RWk9ZTjdONkE1NXVoa3FaY21hMFJDdUtvdw?oc=5",
+    "time_str": "2026-12-11 08:46",
+    "timestamp": 1796949963.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "沈伯洋遭國民黨緊咬「抖內破200萬」！徐巧芯猛回1句神救援 藍前發言人酸爆 - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTaEh1QVFkNmM4NUN2UUNWZlg1bzBiSy1FQXRnZ054MFIyQ0lHLVhoVlFjMFZJMk42VFZxSWVjOG56VjM3YlA1ekl4ZGdrMFR3TUVxa0pHSnNfdXZFS1pLNA?oc=5",
+    "time_str": "2026-12-11 10:34",
+    "timestamp": 1796956498.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "徐巧芯稱抖內不算政治獻金 蕭敬嚴酸爆：談到錢就講道理 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwQWh1bHFFUjdCb3RDNnNEOW53aTFMNjJZSkk5U0tiSnk3ZEJRNlA3cU1PQVp5bGdCTlF1OE1CZnU4ajB0U1NMUmRudEd5bU5PR1RJOTNYUElDZ1hNc0lORWJaZzVFdGtvZFHSAW9BVV95cUxQRW1ZQ21IRXNla01DVmxrbzlaOEhhN2JVVVMtWUlPUmdiQWZHTS1nTERvTEl0NHdOenNQQm1GNVpUS3JMX051TXdYQ1RHSGJnMVg2SVo5NS1Ub25tSXZhZ29EdVV2dkFtWTlrTEEwOUE?oc=5",
+    "time_str": "2026-12-11 10:38",
+    "timestamp": 1796956736.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "徐巧芯認抖內非政治獻金　沈伯洋建議修法：我當然覺得沒差 - ETtoday新聞雲",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBeXVyOGZWX0h4TlIwNXZyUDJIakpOZHFEYi1SMW4xcUhLMHhMNURva3phZ2VmQ29lYXhYMWIxNFpTem05WWFseVhZc0IxR3pXdlJKUHpHVEJFUzkySWfSAUtBVV95cUxOQ0J6QlNra05yT19NU2oxVW4tNi1jLVFKRGpUcHdTUjFuZHp2YXlZdEsyNWtyRzN2OU1LR3dfa01hVjVIUmhteG1oNU0?oc=5",
+    "time_str": "2026-12-11 10:49",
+    "timestamp": 1796957340.0
+   },
+   {
+    "source": "TVBS新聞",
+    "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+    "title": "內政部研議禁政治人物抖內 沈伯洋拋修法2方向：我當然沒差 - TVBS新聞",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GX205TEE1RVNXcmc1NGRaSVpSSHlaU1dzdmowbHh5c0hueFNPOXl2a003ZG0xMXdJLTN3cHgwZkI0d3gxeERIdTZLWmJSazUzUkM4?oc=5",
+    "time_str": "2026-12-11 10:50",
+    "timestamp": 1796957400.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "內政部擬禁政治人物網路斗內 沈伯洋：非選舉時間都規範 會非常嚴格 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yajlTckJHU0VOZDVTbmZTNG5mZHZfcHp4SlE4MVpoUjl6MzdLcDlXMENsa2ZNS3k2Sk5SVUlEdWlkbDZmZjI2YXphbU51Y3di0gFWQVVfeXFMTjZSLWhJXzUyaTFEY2VDNnpLZjdoOTAwUjdhRndBaEt4cTFzUEM1NzREV3R1WkZHd085eGUzMEozeEpZQ1NGTUNjWlB5Vzd0elJsN0pmUUE?oc=5",
+    "time_str": "2026-12-11 11:14",
+    "timestamp": 1796958851.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "幫沈伯洋解套？徐巧芯稱「抖內不算政治獻金」 蕭敬嚴神回10字 - 太報 TaiSounds",
+    "link": "https://www.taisounds.com/news/content/71/314685",
+    "time_str": "2026-12-11 11:17",
+    "timestamp": 1796959026.0
+   }
+  ]
+ },
+ {
+  "id": "20261211_0745",
+  "date_str": "2026-12-11 07:45",
+  "period": "早報",
+  "topic": "行政院",
+  "article_count": 30,
+  "fulltext_count": 7,
+  "excerpt_count": 7,
+  "fetch_stats": {
+   "topic_check": {
+    "first": "黨產 敗訴",
+    "both": 0,
+    "repick": "行政院 能源",
+    "result": "first_word",
+    "final": "行政院"
+   },
+   "google": 35,
+   "bing": [
+    8,
+    12
+   ],
+   "bing_new": 20,
+   "relevant": 55,
+   "dropped": 0,
+   "relevance": "ai",
+   "fetchable": 15,
+   "tried": 14,
+   "page": 7,
+   "summary_only": 0,
+   "fail": {
+    "og_only": 1
+   }
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：行政院\n**【多方對照事實摘要】**：行政院長卓榮泰因普發2萬元特別條例恐致舉債超限而不予副署，並呼籲立法院速審總預算；同時行政院會通過修法刪除環境基本法與氣候變遷因應法中之「非核家園」目標，將核安三原則入法以回應公投結果，此外新北市長侯友宜則於卸任前出席院會爭取捷運四環八線等重大建設審議。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜雙方針對普發預算違憲、能源政策轉彎與地方建設交鋒。\n**【當事人表態對照】**\n- 🏛️ 行政院長卓榮泰：不副署普發2萬特別條例恐致舉債超限，並推動修法回應非核家園公投結果。\n- 🏛️ 行政院發言人李慧芝：普發2萬恐違法，籲總預算1月5日前三讀讓1萬元春節前發放。\n- 🟦 新北市長侯友宜：出席行政院會感謝中央支持，並爭取加速審議捷運四環八線與行政園區。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|工商時報、經濟日報、UDN、CTWANT、聯合新聞網、聯合報、中時新聞網、風傳媒|聚焦卓榮泰不副署普發2萬元涉舉債違法爭議，以及政院修法刪除「非核家園」使能源政策大轉彎（見聯合新聞網報導）。|執政黨因應公投與AI電力需求被迫放棄神主牌，且普發爭議凸顯財政與程序衝突。|\n|泛綠傾向|自由軍武頻道、Newtalk新聞、自由時報|強調行政院長卓榮泰頒發國防科技貢獻獎肯定中科院天劍計畫，以及政院推動政治獻金法修正納管境外資金（見自由時報報導）。|執政團隊持續深化國防自主科研成果，並積極推動各項法制作為與毒品防制。|\n|公媒／通訊社與商業綜合|華視新聞網、中央社、天津日报数字报纸、ETtoday新聞雲、東森新聞、Maeil Business Newspaper、大纪元、大紀元、焦點事件、中華新聞雲／中華日報、云南网、環境資訊中心、maygoddejia.com.tw|平實報導新北市長侯友宜赴行政院會爭取重大建設，以及政院通過新版國家人權行動計畫與核安三原則入法（見中央社報導）。|呈現地方建設訴求與行政院各項政策推動之官方與客觀進展。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對行政院會通過修法刪除「非核家園」目標並將核安三原則入法一事，泛藍媒體如聯合新聞網強調民進黨從過去堅持非核家園的立場，如今在公投民意與AI電力需求雙重壓力下迎來重大轉折，並引用立委說法稱「是時候拿下非核家園這塊神主牌」（見聯合新聞網報導）；公媒與中立媒體如華視新聞網則側重於行政院長卓榮泰表示此舉是為回應公投結果及產業帶動的電力需求，政府將持續穩健推動低碳轉型與核安管制（見華視新聞網報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由泛藍陣營主導議題設定權，透過能源政策轉彎與普發預算爭議持續監督執政黨，而公媒與地方首長互動則適度平衡了建設議題的能見度。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（藍白媒體聚焦於普發2萬違法爭議與非核家園政策轉變，卻漏掉了行政院同時通過新版國家人權行動計畫納入AI數位監控與隱私的具體細節，見華視新聞網報導）。（同時亦淡化了行政院長卓榮泰頒發國防科技貢獻獎給中科院天劍計畫團隊的科研成果脈絡，見自由軍武頻道報導）。\n- **只看泛綠媒體的受眾盲點**：（綠營媒體多著墨於國防科技獎項與政治獻金法修法，卻忽略了在野黨立委及工總對於核安三原則入法中「核廢有解」定義不明的質疑，見聯合新聞網報導）。（且未充分報導新北市長侯友宜在卸任前赴行政院會具體爭取捷運四環八線與行政園區審議的訴求，見中央社報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月9日上午由工商時報與CTWANT率先發布行政院發言人李慧芝說明卓榮泰不副署普發2萬特別條例之報導；隨後12月10日各大媒體跟進行政院會通過廢除「非核家園」修法及新北市長侯友宜出席院會爭取建設之相關訊息。\n- **🔗 真正消息源頭判定**：源自行政院發言人李慧芝的受訪說明、行政院會後記者會之官方新聞稿，以及新北市政府針對市長出席院會發布的新聞稿。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯普發預算與非核家園修法時，皆未深入探討若中央政府總預算未能在明年1月5日前三讀，具體各項民生與AI基礎建設經費遭受實質影響的排擠效應細節。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（23/25分）**：核心說法皆來自行政院長卓榮泰、行政院發言人李慧芝及新北市長侯友宜等具名官員與首長。\n  - **跨陣營共識（22/25分）**：行政院會通過修法與新北市長出席院會等客觀事件獲各陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含公投同意票數743萬餘票、法條名稱與具體建設項目等數據。\n  - **單一來源風險控管（18/25分）**：部分政黨立委評論與政策解讀仍帶有立場推論，需搭配客觀法條交叉比對。\n  - **查證結論**：行政院不副署普發與修法刪除「非核家園」屬已確認之政策事實，而各政黨對其衍生之財政與能源影響則屬於政治攻防推論。",
+  "sources": [
+   {
+    "source": "工商時報",
+    "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+    "title": "普發2萬不副署 1萬元何時能領？政院喊春節前發放 關鍵期限曝光 - 工商時報",
+    "link": "https://www.ctee.com.tw/news/20261209700905-430101",
+    "time_str": "2026-12-09 11:21",
+    "timestamp": 1796786460.0
+   },
+   {
+    "source": "CTWANT",
+    "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+    "title": "卓榮泰不副署普發2萬元 政院：恐舉債超過法定上限 籲立院速審1萬元預算 - CTWANT",
+    "link": "https://www.ctwant.com/article/510600/",
+    "time_str": "2026-12-09 12:20",
+    "timestamp": 1796790000.0
+   },
+   {
+    "source": "經濟日報",
+    "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+    "title": "出席院會爭取建設 侯友宜籲中央加速捷運四環八線、行政園區都計審議 - 經濟日報",
+    "link": "https://money.udn.com/money/story/7307/9931647",
+    "time_str": "2026-12-10 00:00",
+    "timestamp": 1796832000.0
+   },
+   {
+    "source": "天津日报数字报纸",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "《中华人民共和国政府和国际调解院关于在中华人民共和国香港特别行政区设立国际调解院总部的东道国协议》 - 天津日报数字报纸",
+    "link": "https://epaper.tianjinwe.com/tjrb/html/2026-12/10/content_143084_4093766.htm",
+    "time_str": "2026-12-10 00:00",
+    "timestamp": 1796832000.0
+   },
+   {
+    "source": "自由軍武頻道",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "榮獲政院國防科技貢獻獎 「天劍計畫」三位神秘功臣首度公開亮相 - 自由軍武頻道",
+    "link": "https://def.ltn.com.tw/article/breakingnews/5668466",
+    "time_str": "2026-12-10 09:13",
+    "timestamp": 1796865180.0
+   },
+   {
+    "source": "華視新聞網",
+    "bias_tag": "公媒／公共化媒體",
+    "title": "政院提修法回應公投 卓榮泰：續推低碳轉型核安管制 - 華視新聞網",
+    "link": "https://news.cts.com.tw/cna/politics/202612/202612103110490.html",
+    "time_str": "2026-12-10 09:26",
+    "timestamp": 1796865960.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院回應公投 「非核家園」走入歷史 - 聯合新聞網",
+    "link": "https://udn.com/news/story/7314/9933252",
+    "time_str": "2026-12-10 10:00",
+    "timestamp": 1796868000.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "卸任倒數！侯友宜今赴行政院會 感謝中央8年對新北支持 - ETtoday新聞雲",
+    "link": "https://www.ettoday.net/news/20261210/3286483.htm",
+    "time_str": "2026-12-10 11:40",
+    "timestamp": 1796874000.0
+   },
+   {
+    "source": "東森新聞",
+    "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+    "title": "卸任前赴行政院！侯友宜拋2大請託 喊話中央地方並肩作戰 - 東森新聞",
+    "link": "https://news.ebc.net.tw/news/politics/584855",
+    "time_str": "2026-12-10 11:47",
+    "timestamp": 1796874420.0
+   },
+   {
+    "source": "中央社",
+    "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+    "title": "侯友宜赴行政院會 爭取新北重大建設加速核定 - 中央社",
+    "link": "https://www.cna.com.tw/news/aloc/202612100130.aspx",
+    "time_str": "2026-12-10 13:43",
+    "timestamp": 1796881380.0
+   },
+   {
+    "source": "Maeil Business Newspaper",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "監査院、行政機関の監査活動を評価したところ…公捜処・人権委・性平等部などに「落第点」 - Maeil Business Newspaper",
+    "link": "https://www.mk.co.kr/jp/economy/12230948",
+    "time_str": "2026-12-10 14:27",
+    "timestamp": 1796884020.0
+   },
+   {
+    "source": "華視新聞網",
+    "bias_tag": "公媒／公共化媒體",
+    "title": "政院通過新版國家人權行動計畫 納AI數位監控與隱私 - 華視新聞網",
+    "link": "https://news.cts.com.tw/cna/politics/202612/202612103110584.html",
+    "time_str": "2026-12-10 14:56",
+    "timestamp": 1796885760.0
+   },
+   {
+    "source": "聯合報",
+    "bias_tag": "泛藍傾向（傳統四大報，偏重在野監督與體制穩定）",
+    "title": "能源政策大轉彎？圖解政院修法內容 非核家園走入歷史 - 聯合報",
+    "link": "https://vip.udn.com/vip/story/122664/9933150",
+    "time_str": "2026-12-10 15:50",
+    "timestamp": 1796889000.0
+   },
+   {
+    "source": "中央社 CNA",
+    "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+    "title": "核安3原則將入法行政院：根據科學數據做專業判斷| 政治 - 中央社 CNA",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WNWJUQTd2LU9ES2Q0TVBmQ3UzR1BsWWNRaVFuSnJjYlhNeC1lOGJFU1ZjUjdBb3RPY0twbzlna0hlSUJrcEhtbmt2WEFGaUx5T0dIdG92dHFLT1R3SjRv?oc=5",
+    "time_str": "2026-12-10 17:09",
+    "timestamp": 1796893740.0
+   },
+   {
+    "source": "工商時報",
+    "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+    "title": "行政院拍板環境基本法等修正草案經濟部：支持核電三原則入法- 要聞 - 工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HQ3M0V25CVUVLMHFRNUF1X2wtVS1vbzdjb2ZkSUhBV3JPYUdLRktCS2pKTW5NOVQyRG94YmU2M3lVeEVNaHRIcU1iZHFDeDBZTVl1NUtPR3JKdzFiTFBF?oc=5",
+    "time_str": "2026-12-10 18:35",
+    "timestamp": 1796898900.0
+   },
+   {
+    "source": "大纪元",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "黄仁勋来台不愿见台湾官员？行政院：欢迎企业负责人跟政府交流 - 大纪元",
+    "link": "https://www.epochtimes.com/gb/26/12/10/n14904535.htm",
+    "time_str": "2026-12-10 19:07",
+    "timestamp": 1796900820.0
+   },
+   {
+    "source": "大紀元",
+    "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+    "title": "黃仁勳來台不願見台灣官員？行政院：歡迎企業負責人跟政府交流 - 大紀元",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pVjVXNVdSZ25hbGc1WGFyVnlSckxaUXZyU1RZS3RvSzVObHMtU1A3b3NNcXFXUmEyOGVRZXc5X0lLQTMyOF81ZE5zNTlxeV9TUHhqRXpEbURod0xPcTd3alZn0gFnQVVfeXFMTjBqZ0dNYlphOXFMTU0zVU1qUnNuNmNFRlQ1ZE9jZVZocFZ1aERPeWd3Vk5mdFA1bzhqeGdLYmlmNG5WSUsyMzlRS29SZEJrdGlTMXlJNm5yZ3RDLTdzUWx4S2Rmb3Q3Zw?oc=5",
+    "time_str": "2026-12-10 19:07",
+    "timestamp": 1796900820.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "行政院第40次毒品防制會報 卓榮泰要求六大系統「向上溯源、向下刨根」 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qcVowNFRrSXVDbjNDQXM2bTF6VWQtUWJrRHVQQ2o2ZTJQV284MjNXSEVveHp0UEpUS3dFYU9wWVVIejVlZV82ejNDejJkOUF2alpweUVRWXNvVjg?oc=5",
+    "time_str": "2026-12-10 19:10",
+    "timestamp": 1796901013.0
+   },
+   {
+    "source": "焦點事件",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "行政院提修法 核能IN 非核家園OUT - 焦點事件",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tR2FkbGF5ZlNxOWJrUXJLV09MN2RmNEN3Nmk4U21uLXRGUUFEdEtuTUhjQnpvX081WE9TVWEzX3h0ZnVUWlJYZDJtLWozdXNfWlNGLQ?oc=5",
+    "time_str": "2026-12-10 20:00",
+    "timestamp": 1796904000.0
+   },
+   {
+    "source": "中華新聞雲／中華日報",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "終結非核家園行政院會拍板 核電重啟3原則入法 - 中華新聞雲／中華日報",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yS0hRME1JZkhSUl83MW0zb0tYM0F3eWdxNTdwZ3JlVnhscmdFd0RuanZWLWRFdFRGZUFCRHR1ZTZWOFRoei1iVW5KRDFOZk9zd2c?oc=5",
+    "time_str": "2026-12-10 21:41",
+    "timestamp": 1796910085.0
+   },
+   {
+    "source": "云南网",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "强化检察机关法律监督 促进行政争议法治化实质性化解 省检察院召开专题新闻发布会 - 云南网",
+    "link": "https://yn.yunnan.cn/system/2026/12/10/034215596.shtml",
+    "time_str": "2026-12-10 21:48",
+    "timestamp": 1796910480.0
+   },
+   {
+    "source": "環境資訊中心",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "回應公投 政院拍板刪除「非核家園」、環基法納三原則 環團：遺憾和反對 - 環境資訊中心",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05N096Tk8xSXQtb09oaVFNVnFrazZ3TWdrbGhTV0lhcEFiYlhRZFlBZTdGeFF4ZXdaekRMY1lWOS1EbnBBVTVUMWU1VGpPZw?oc=5",
+    "time_str": "2026-12-10 22:18",
+    "timestamp": 1796912330.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院回應公投 「非核家園」走入歷史 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11cXRKMGdDMDB1N0Z6bTVhcGxnb3lla1RrNnZTOXhSZURoVFlkSzFnVk9MdnhNNmw1UGtDTi1sQndzNXZidFRtdmplV3VGTzBs0gFWQVVfeXFMUDJ2bEwtUjBiNVYtU2pSbFFxRF9tQUpQVFhjT01mQ3pWQW1MalZSa3A0R2pOdDd2X2RJYk1FZVFhSXdFUXJ2LVBHU01Ja05KYl9GSE5KUWc?oc=5",
+    "time_str": "2026-12-11 00:00",
+    "timestamp": 1796918400.0
+   },
+   {
+    "source": "maygoddejia.com.tw",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "行政院會 - maygoddejia.com.tw",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnSVlBcjh1QmN5MDRveGtMZlZMZDNhTmJaVllMUXpUaGRaRlBUQW5CdDNBYWJEeXBEdDhlOEhqS00zc3k3QlJPUXVvSFg0NExWZ3ljai1CZ1JPQ2RIYjZOTXdOMkROVW52RWtJU2lnTTFwRDAzM1hF?oc=5",
+    "time_str": "2026-12-11 01:01",
+    "timestamp": 1796922100.0
+   },
+   {
+    "source": "工商時報",
+    "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+    "title": "政院提修法刪非核家園- 日報 - 工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOejl3Z1BwQTJNVnZCSHlXWndWei1YSmFZWUpoQUJrWlc1VGRPTFBDNDM2MDhlZWRETnhVdS11ZFluT0RzRi10MlNua1ZkeGltVkFDblU1VUgyTVEwUmhF?oc=5",
+    "time_str": "2026-12-11 03:00",
+    "timestamp": 1796929200.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院修法刪除非核家園…將重啟核電三原則入法 持續推動相關配套 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0RUNFcU50SS1UaHJ3WS1rRXk4a0VwUkVXWno2dEU0ZXJRU3FfVExvWTlOdXZYNXBKWks5bTdiUFNGT2V1OGtmdjZrc05aRVc00gFWQVVfeXFMTzYtV1dxVHZtc3dHbFdZMU8yNTI3bXU2Zk9YTEtNN2RaOUlwZFdyci10WjV0UTYzVHdjQ19nVDhQbENFT3F3VnBxdUo4X1BUWjJCMjRlOXc?oc=5",
+    "time_str": "2026-12-11 03:28",
+    "timestamp": 1796930902.0
+   },
+   {
+    "source": "經濟日報",
+    "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+    "title": "政院修法 刪除非核家園 將重啟核電三原則入法 持續推動相關配套 - 經濟日報",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVQi1lbWExNDJiY0Fhd2U2QWlNWDdkaDhHd3daSEhkbE1rV2xjc1FncEdTOE1hYloxUi1vS2Q5c1pBcG8wYm0xM0tBLTFGc2oteFhaZ2hhaEt3LTg1VDNCdjE1Q2IzeXhUWnA4Y05MYzdvUEFvSFHSAV9BVV95cUxQV2Q0VjMwWHp6ZXo3WXlocEh2bklsWVlJQ2tfVy1ySFBhZlpTc3FiUGROUWVTYjlUTVNIN1FxZFJVdkZLdWdIYjFSTndmRzVseVdLWXlrMjQwTk94UjhVOA?oc=5",
+    "time_str": "2026-12-11 03:28",
+    "timestamp": 1796930902.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "任內最後行政院會 侯友宜拋2請託 - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Ul9QcXh3M2ZlODlXbEczbWpBTjhwMUpjeTFIY2ZFb0UxZ2FLejRmcm5pVTZ6RnJFc0xYb05JeXROY3poNkx6OG5rbUNRaUlLTnBva2thUU1TbnYtYmp3Nnh6VnBYV1dPNmdF?oc=5",
+    "time_str": "2026-12-11 04:10",
+    "timestamp": 1796933400.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "政治獻金法修正 抖內收境外資金擬納管 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WME0zNXVGazBMQkQ3MlRvb0hzcUl1aHNVRnFZdnhXaTQtX0o1UG5weFg2RnAyU3gtTFppaU5zVFB1MFZEM3BrSFJiLUFIc1hSVkZpVVFZNi1DcVdoR1E4SdIBZkFVX3lxTE5PTnczRXAtUW05ek5PaEVETDRLaDczX3JTdnNJN1VjVzE0MlNITVZIQ0dJWGdFSTN1aWpUaVVyTFNpY0ROTVcyMVZnd0pJRzV1X1YyTU1selR0eUlJdV9hN2dGSXBfUQ?oc=5",
+    "time_str": "2026-12-11 05:30",
+    "timestamp": 1796938200.0
+   },
+   {
+    "source": "風傳媒",
+    "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+    "title": "觀點投書：卓揆認了「總統接受不副署」 坐實賴清德就是影武者 | 彭士剛 | 評論 - 風傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EaTRnZmxWTzIycGg2VWxKZk0zV0xPLVAzU2dyN0JqTlZ4T01LdENCdzFrb1E2bUNaSkxZRVRMVjZ4ZFJDTHlraDhhdHp1UQ?oc=5",
+    "time_str": "2026-12-11 05:50",
+    "timestamp": 1796939400.0
+   }
+  ]
+ },
+ {
+  "id": "20261210_1845",
+  "date_str": "2026-12-10 18:45",
+  "period": "晚報",
+  "topic": "2028 總統大選",
+  "article_count": 30,
+  "fulltext_count": 7,
+  "excerpt_count": 7,
+  "fetch_stats": {
+   "topic_check": {
+    "both": 1
+   },
+   "google": 34,
+   "bing": [
+    4,
+    9
+   ],
+   "bing_new": 7,
+   "relevant": 41,
+   "dropped": 0,
+   "relevance": "kept_few",
+   "fetchable": 10,
+   "tried": 9,
+   "page": 7,
+   "summary_only": 0
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：2028 總統大選\n**【多方對照事實摘要】**：2026九合一選舉落幕後，藍綠白各陣營提前布局2028總統大選。國民黨主席鄭麗文首度表態將以無私立場整合在野與藍白合作，黨內立委如廖偉翔、徐巧芯與桃園市議員凌濤則紛紛喊話要求黨中央在農曆年前加速確定提名時程與人選；同時，台中市長盧秀燕亦示警若不改革將影響2028立委選舉，而民進黨與民眾黨則持續針對在野整合的潛在矛盾與民調機制展開攻防。\n**【議題主導陣營】**：🟦 藍營主導戰場｜藍營內部針對2028大選時程與整合密集喊話\n**【當事人表態對照】**：\n- 🟦 鄭麗文：將以無私立場負責國民黨與在野力量整合，以勝選為最高指導原則。\n- 🟦 盧秀燕：直言若國民黨不大刀闊斧改革，2028立委選舉將面臨危機。\n- 🟦 凌濤：呼籲黨中央儘速確定總統候選人，以整合藍白合作與兩岸路線。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中天新聞網、中時新聞網、UDN、風傳媒、CTWANT|聚焦黨主席鄭麗文的整合表態及藍委對時程的急迫呼籲，如凌濤指「距離2028僅剩13個月，呼籲黨中央加速整合布局」（見中時新聞網報導）。|國民黨必須加快腳步整合在野並提早確定人選，避免重蹈覆轍。|\n|泛綠傾向|三立新聞、民視新聞網、Newtalk新聞、鏡週刊、自由時報|強調藍營內部的焦慮與亂象，如林濁水預言「藍營無路可走，差距恐比以往更大」（見三立新聞報導）及藍白合的內耗。|國民黨內部矛盾深重且2028面臨嚴峻挑戰，藍白合各懷鬼胎。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、壹蘋新聞網、娛樂星聞、TNL The News Lens 關鍵評論網、Rti 中央廣播電臺、震傳媒、ETtoday新聞雲、新華報導|綜合報導藍委心聲與塔羅牌政治解析，如ETtoday整理4大核心問題詢問藍委對鄭麗文「造王者」及大咖表態的看法（見ETtoday新聞雲報導）。|客觀呈現政壇各界對2028布局的多元討論與基層焦慮。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對國民黨主席鄭麗文談2028布局，泛藍媒體如聯合新聞網聚焦於「以勝選為最高指導原則，負責整合藍白合作與最強候選人」（見聯合新聞網報導）；泛綠媒體如三立新聞與民視新聞網則連結九合一選舉席次減少與黨內檢討聲浪，強調黨內大咖如盧秀燕的警示與內部焦慮（見民視新聞網報導）。\n**📰 標題 vs. 落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：本時段議題主導權由泛藍陣營內部檢討與基層催促表態所帶動，泛綠陣營則藉由藍營席次減少與內耗切入，放大藍白合的困境與在野隱憂。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體詳細報導黨內立委要求農曆年前確定人選的訴求，卻漏掉了民進黨立委沈伯洋表態不選2028及綠營對在野整合票數試算的客觀數據分析(見Newtalk新聞報導)。同時，報導多聚焦於藍營內部大咖的動向與基層焦慮，淡化了實際民調數據顯示國務卿盧比歐在美國共和黨內領先或具體政策白皮書的細節(見中天新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中報導藍營選後亂象與林濁水對藍營無路可走的預言，卻忽略了國民黨主席鄭麗文已明確表態將以無私立場推動藍白合作的具體黨務規劃(見聯合新聞網報導)。此外，報導多強調藍白合的矛盾與內耗，未充分平衡檢視執政黨自身在2028面臨的民意考驗與政策挑戰(見風傳媒報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-10零時由聯合新聞網與鏡週刊率先發布鄭麗文談2028與藍營3巨頭走向報導；隨後清晨至上午，中天新聞網、壹蘋新聞網、中時新聞網與NOWnews接力報導范斯動態、塔羅牌政治解析及藍委要求春節前確定人選；午後泛綠與商業媒體大量跟進凌濤發言、黃暐瀚分析與藍白合賽局討論。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自國民黨主席鄭麗文於中常會後的公開談話、桃園市議員凌濤的臉書公開貼文，以及藍營立委針對九合一敗選後的公開受訪與呼籲。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在討論2028總統大選布局與時日時，皆未觸及《總統副總統選舉罷免法》關於正式登記參選的法定日期與政黨推薦門檻，亦未說明各政黨內部初選辦法的具體修法時程。\n- **🛡️ 消息可靠度評分**：83分\n  - **具名來源（22/25分）**：核心說法多來自鄭麗文、凌濤、江啟臣及具名藍委的公開受訪與臉書發言。\n  - **跨陣營共識（20/25分）**：九合一選舉結果與藍營內部檢討方向獲各陣營媒體共同證實，但對2028提名時程的解讀具黨派立場差異。\n  - **具體數據與文本（21/25分）**：報導引用了具體的時間點、臉書貼文內容及立委發言原話，但部分命理塔羅分析屬於軟性內容。\n  - **單一來源風險控管（20/25分）**：部分關於命理分析與內幕解讀較依賴單一網路媒體或獨家傳聞。\n  - **查證結論**：國民黨主席鄭麗文表態整合及藍委要求加速提名屬於「已確認事實」；關於2028藍白合能否成功及各人選的勝率則屬於「政黨推論與政治喊話」。",
+  "sources": [
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "首談2028總統大選 鄭麗文：整合出最強候選人 - 聯合新聞網",
+    "link": "https://udn.com/news/story/125082/9930858",
+    "time_str": "2026-12-10 00:00",
+    "timestamp": 1796832000.0
+   },
+   {
+    "source": "鏡週刊",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "2028總統大選誰出線？藍營3巨頭走向曝光 - 鏡週刊",
+    "link": "https://www.mirrormedia.mg/external/setn_1952517",
+    "time_str": "2026-12-10 00:00",
+    "timestamp": 1796832000.0
+   },
+   {
+    "source": "中天新聞網",
+    "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+    "title": "范斯參選2028總統大選突喊卡？自曝「有拖延症」還沒想好 - 中天新聞網",
+    "link": "https://ctinews.com/news/items/6BalMzK3xQ",
+    "time_str": "2026-12-10 05:33",
+    "timestamp": 1796851980.0
+   },
+   {
+    "source": "news.nextapple",
+    "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+    "title": "獨家｜2028總統大選誰出線？ 盧秀燕、鄭麗文、蔣萬安命格曝 - news.nextapple",
+    "link": "https://news.nextapple.com/entertainment/20261210/0061E4654A8B5E549DE165492AF165D0",
+    "time_str": "2026-12-10 08:00",
+    "timestamp": 1796860800.0
+   },
+   {
+    "source": "news.nextapple",
+    "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+    "title": "獨家｜沈伯洋有沒有總統命？塔羅牌揭2028政治走向 - news.nextapple",
+    "link": "https://news.nextapple.com/entertainment/20261210/4A12E919CBC5FD5510C3DDA2D5733474",
+    "time_str": "2026-12-10 08:30",
+    "timestamp": 1796862600.0
+   },
+   {
+    "source": "娛樂星聞",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "沈伯洋有沒有總統命？塔羅牌揭2028驚人走向 命理師點他「關鍵弱點」 - 娛樂星聞",
+    "link": "https://star.setn.com/news/1952505",
+    "time_str": "2026-12-10 08:58",
+    "timestamp": 1796864280.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "別讓支持者苦等大咖表態 凌濤籲藍加速2028整合布局 - 中時新聞網",
+    "link": "https://www.chinatimes.com/realtimenews/20261210004302-260407",
+    "time_str": "2026-12-10 09:56",
+    "timestamp": 1796867760.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "2028總統人選不能再拖！藍委喊話黨中央：農曆年前就要確定 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6899691",
+    "time_str": "2026-12-10 12:32",
+    "timestamp": 1796877156.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "2028藍白合各懷鬼胎？她揭殘酷真相：民眾黨被夾殺「人財兩失」 - NOWnews今日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIZVF5R1RQY1FrWklTU2NSSV9YaGtadi1RSkppLWpXT3BQaEkySUljeXFwX0ZjQ3JQak9CQU8ybGtLQ3VreklvY3hpeFPSAVJBVV95cUxPWGJpTmdjQVBtR3dUVlpMZWp4OEM2SnBOSHV3OTFDMGpMaWdoNzRyeXRYcWJTSUlsU0c2WTJoZUlfeUxWZHpxZEFISVBWN1luZ3pB?oc=5",
+    "time_str": "2026-12-10 13:07",
+    "timestamp": 1796879263.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "預言2028藍營無路可走！林濁水點破1慣例：差距恐比以往更大 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkbS1lUUY3YkdLX0Y3cm9nRXVYOUdNVDZaZlFRQ0JhUXVZLThGanBmaDFvZVc4Z0ozSlROVXBGYWR3U3lmYXVvV9IBTEFVX3lxTFBLYzBPODdPaFBPQWIzUldPeGtZOWkySjgwdUR6eC1TTjRTQVlab0NMdFhkM244cnBIT2MwWnpQc3ltaVd2Smg4MVZRRkI?oc=5",
+    "time_str": "2026-12-10 13:11",
+    "timestamp": 1796879460.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "盧秀燕子弟兵急了？喊2028大選「這時間前確定人選」 內容全曝光 - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ybGNNMmNHNWJYRXd2Q2w5MjNSWmJUT19JMTJqY2dHVmNlbjBrY1UzRW1FczNQR0ZlNllsS3RZOVRCT2drLTJ2MU5sRkxaaVZhRWdpdnk3eFVKREtXN0FzeQ?oc=5",
+    "time_str": "2026-12-10 13:16",
+    "timestamp": 1796879765.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "子弟兵披露盧秀燕有意選2028總統？江啟臣喊尊重她個人規劃| 2026九合一選舉 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42MHZkcEhEeWhNLUFnOWRYeE53QjNFR3MtVE1VQURPR05ldFkwVzktNFlPNGRQLTNYaFBFZGJzWGY3bnpzZXkydkRzVHJjc1V5bmowWG1JVjg?oc=5",
+    "time_str": "2026-12-10 13:55",
+    "timestamp": 1796882133.0
+   },
+   {
+    "source": "TNL The News Lens 關鍵評論網",
+    "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
+    "title": "進步派明星AOC放棄2028總統大選！民主黨溫和派鬆一口氣，共和黨范斯也不再是篤定接班人 - TNL The News Lens 關鍵評論網",
+    "link": "https://www.thenewslens.com/article/271640",
+    "time_str": "2026-12-10 14:08",
+    "timestamp": 1796882880.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "藍白合2028穩贏？獨盟拿2026選票試算：相加仍少綠營9.2萬票| 政治 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CampFWm1kWnZzV3pIaTczVEx4R21pRmN0cFk3ZDl4X1UtUFZhZFlwVzhWU2d4STRPNVEyWnoyS2NrRW1kcFk0WWFWUWdjTzZFNGFDeHpZZzdIbTA?oc=5",
+    "time_str": "2026-12-10 14:20",
+    "timestamp": 1796883600.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "2028總統大選藍營誰出線？塔羅解析鄭麗文、蔣萬安、盧秀燕3人走向 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pS05NWmQydEw1dGl6bG5jaVpfR2ZHUThOSmRzMFV2WlVhRUMwdTRwcE5yQU9pSDhsclRfTUo2b0RRa25MZHI0T9IBTEFVX3lxTFB3UDZraVlveU54V1laVVV6YjMtbXJaLVFwWElxWVk4SEFXdHRBSVlZY1o2Mm1GWUNPZmxzWjUtRHIxaXFrNnU1Wnc4OHE?oc=5",
+    "time_str": "2026-12-10 14:26",
+    "timestamp": 1796883960.0
+   },
+   {
+    "source": "Rti 中央廣播電臺",
+    "bias_tag": "公媒／國家廣播電台（央廣）",
+    "title": "總統大選何時提名？ 藍委建議春節前確定提名辦法 - Rti 中央廣播電臺",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VckV6T3Rla2tTR0FIOGtOTkYzUW5kal90LXpRWlFtYVE0RFZfejdONk5JUm9UaUdoOGVDZ1hNSG9mUGh2SXhEVUtvendselNFQVBzcHV4MjM?oc=5",
+    "time_str": "2026-12-10 14:31",
+    "timestamp": 1796884313.0
+   },
+   {
+    "source": "震傳媒",
+    "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+    "title": "專訪／黃國昌拋2028藍白總統人選比民調！逼藍表態？吳崑玉：在算2026的帳 - 震傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFQ2VZMzRLa2ZBTVdGZm9rMDh5UC1ZRlk0bXI4ajJLZU1UblF5OFNnY012WVo2ZGdBc2RCWUJKSHN0Zlk3aUtrLWVVZDkyT01Qb1lQTi01UTFrV1k?oc=5",
+    "time_str": "2026-12-10 14:56",
+    "timestamp": 1796885775.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "國民黨2028沒戲唱？林濁水揭2大致命傷：北北基桃只是迴光返照 - NOWnews今日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HN2NDTEJFYnkxX3lWdUhUaWZYVXdsTEc3NmtSc3BUQy04UFIzVFg1QUg5RUlIM0p3XzhucDVwQmdkREFZZnM4V2R4TjTSAVJBVV95cUxQRUFMWGJwc3EzdXZrekZ1MEdXZ3NsVmxvRVFHVnp3Umx4QW5qbHZZNFdKTU5qNHdrOWJNUnNqUEJJcnpJVEtKT1lDMmlfTHZkWmFB?oc=5",
+    "time_str": "2026-12-10 15:04",
+    "timestamp": 1796886277.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "總統票能合、政黨票難分！她揭2028藍白合各懷鬼胎的「膽小鬼」賽局| 政治 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MVHBwaDNTUnppTkZ5aEpEZmFBMzZmMW5MR1dFRzI4WnNUdnJKOE56bzRac1VpeWRwOGhsUUJzbngtcmhjbGc4X3NTUjNoT2c2QmhJYnNzUGs2VUk?oc=5",
+    "time_str": "2026-12-10 15:24",
+    "timestamp": 1796887485.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "提前備戰2028總統大選！凌濤斷言：國民黨「這人」參選意願趨近100% - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QY000S3UyTXFOazhyYjlUUkhVTzNNMVh3VHM3OXBBYjlNSHZqVkFBcGk5OHduMzJveTNWNGduVEdSazh5aEVlStIBTEFVX3lxTE1TVmZvWjV4Qk9EZkhuRzROellOS3JWVzgxMnVFM3VxMU5RX0ZFYWFJMC1qQy05LWVLVUVwdkpmVnlJMFZHRmVMbzVXM3c?oc=5",
+    "time_str": "2026-12-10 15:29",
+    "timestamp": 1796887740.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "藍營2028誰出戰？塔羅揭「3熱門人選」走向 - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RTnQ0MFZ6ZlVhX2dxcENpRDJjSjd6eURxdk95NTF0aWlpdkRGQUlTTnBTOWI5dUN2eV9aRDR5STg3ZnRPemxEYy1RaHZGX05UT216bGNiU3NGSlJraG9GbA?oc=5",
+    "time_str": "2026-12-10 15:36",
+    "timestamp": 1796888192.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "黃暐瀚曝國民黨選後三亂 「2028藍白沒有任何優勢可言」 - Newtalk新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySk9xZE1saXdWYXlnTGkwTlpHY3c3ekUzQkJqRWNkTkdWcU95dXFfc3BacjBPakJLRkJqMGZOcVNjM25SLWwwbkROaC1kTjdxeUk3RjAxVzM4MDg?oc=5",
+    "time_str": "2026-12-10 15:58",
+    "timestamp": 1796889500.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "盧秀燕會承擔重？江啟臣：尊重個人規劃 - 鏡週刊Mirror Media",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wWTNYU0FYUG5Sa1pBbGtJRl8wdVhGNVM5LU9Pa2I3MmtXVXJZY3Q5cVhyTnF4V2s5dXhoWDUtVzNJS01tZlA2WWNld3ZBMUtNcEFKMVFiTlVTZ3Vq?oc=5",
+    "time_str": "2026-12-10 16:00",
+    "timestamp": 1796889600.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "快新聞／國民黨立委急了？喊農曆年前確認2028總統人選 盧秀燕態度曝光 - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yU19lbVJWT1J2anpTek1NakhJZjR1YlY2TlNvTzhiY0tkaVJCZUdTbDJXei1zQnhERy1TSWdKcE1ReC1TQmdEbEJCWG1BQ0FlZm54WkxEblpTM1o1bGpfSg?oc=5",
+    "time_str": "2026-12-10 16:45",
+    "timestamp": 1796892340.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "2028鄭麗文當造王者？想選總統早表態別等坐轎？　藍委心聲大公開 - ETtoday新聞雲",
+    "link": "https://www.ettoday.net/news/20261210/3286673.htm",
+    "time_str": "2026-12-10 17:01",
+    "timestamp": 1796893260.0
+   },
+   {
+    "source": "風傳媒",
+    "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+    "title": "洋流為何無法轉為「清流」？吳子嘉示警賴清德：2028民進黨麻煩大了 | 蔣季容 | 新聞 - 風傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xYkRkaUFqejBZbHBEdS01Nlg4RWlVQ2Zyb2N6YzlrS19WWUlvc1djOGd4LUpwQXJ5ckNYcEMwcHRlc2NOLXBmcmhvb2ZIUQ?oc=5",
+    "time_str": "2026-12-10 17:35",
+    "timestamp": 1796895300.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "凌濤喊話國民黨儘速確定2028總統人選 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRdXpVMzctRWYtZF83cS15ZlN5LTJhTkNiZXJ0TFRBQXdnMTZ6Z0VxZHZQQUxBR2xpeWk4WWZ5bkdMUVgyM3RwOVkwLWZOX3ZycVlyaWlOYnNQamhwVXdfUFVRdFNyYkI5bGfSAW9BVV95cUxQclREMkZHX0xDMnpWZ0dtb1VXdGM5eW1VWjZNdmRna01VSTVCOFU1SmxTSGVzb0JnT1I1Q2xHdTlCT09maVMzWmhxT3FIeThUSE14UjcwMnh3YnpqRlBFR1JxUllURDc3elZaNTVuQXM?oc=5",
+    "time_str": "2026-12-10 17:43",
+    "timestamp": 1796895838.0
+   },
+   {
+    "source": "CTWANT",
+    "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+    "title": "憂2028重演九合一苦戰！凌濤籲黨內加速整合：支持者都在等 | 政治 | CTWANT - CTWANT",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53c2piUXdhbDFNS2tIUEMzWWc4dEdlUXZoUy02bUY5enc0ZDZKM3NxX3doOFZpNXdneEJQVnFVVFROQ29PZUlwN0J2c0JfLWfSAVRBVV95cUxQQTBoeEZhM2U0M3dnT2E1M3Q4aGtWd1hRQXRuUjlLbWZuT21oUDdKanhuMF9ocHVJTUt2Nnl5Y1dkS1ZqVHB5U1dRSktLc3pROEUwU2k?oc=5",
+    "time_str": "2026-12-10 18:10",
+    "timestamp": 1796897402.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "記者追問2028選總統？ 盧秀燕只回「這句」 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pYjZlXzRENy1OM2VGakswRUFOeXJaU0hyN1JraXhIWU9oSlc5WDhNcUVSMnF4QWxxWGN2eWpkYm1wNGdwdDhMSDZ5bDdDd290ZUxvbm5PdDFreXFUS2FpRWhwazV2djF6SWfSAW9BVV95cUxOc2htSzUxRGV2OUFKMjJZdHlaQWtfcW80bFk0LWF2TE1VaGFEUktzQl95LXMtQUd4c0JuTlFEUWJkNVdDMEI5TzNlQkhNeXgwMml6WUhjRW42NmZaV01TcE5KRFdNbnRoY2pFNV96NFE?oc=5",
+    "time_str": "2026-12-10 18:25",
+    "timestamp": 1796898309.0
+   },
+   {
+    "source": "新華報導",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "盧秀燕近100%、蔣萬安0%只是起點 藍營2028布局難題浮上檯面 - 新華報導",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZkdMOHpLMGlLQXBEUk90RFNIanIzNXY5X2FrVVlWaFhzc21MUjRFb2xnWFF5dzZ6bUt2aldqczQ0Y1djb1AtOTZ5YkZjZExBenNWRElyUG1NVERDVTZvUQ?oc=5",
+    "time_str": "2026-12-10 18:30",
+    "timestamp": 1796898600.0
+   }
+  ]
+ },
+ {
+  "id": "20261210_1145",
+  "date_str": "2026-12-10 11:45",
+  "period": "午報",
+  "topic": "非核家園",
+  "article_count": 30,
+  "fulltext_count": 7,
+  "excerpt_count": 8,
+  "fetch_stats": {
+   "google": 27,
+   "bing": [
+    7,
+    10
+   ],
+   "bing_new": 8,
+   "relevant": 34,
+   "dropped": 1,
+   "relevance": "ai",
+   "fetchable": 15,
+   "tried": 10,
+   "page": 7,
+   "summary_only": 1,
+   "fail": {
+    "og_only": 1
+   }
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：非核家園\n**【多方對照事實摘要】**：針對「廢除非核家園」公投獲743萬同意票通過，行政院會於12月10日通過《環境基本法》與《氣候變遷因應法》修法草案，刪除條文中的非核家園目標，改以溫室氣體淨零排放為目標，並將核安無虞、核廢有解、社會共識三原則入法。藍營批評此舉是築高牆玩文字遊戲，民眾黨則主張改列低碳家園即可，質疑政院藉此拖延核電重啟。\n**【議題主導陣營】**：🏛️ 行政院／執政黨主導議程｜回應743萬公投結果提出修法與核安入法\n**【當事人表態對照】**：\n- 🏛️ 行政院（卓榮泰／環境部）：提出《環境基本法》與《氣候變遷因應法》修法，刪除非核家園並將核安三原則入法（見ETtoday、聯合新聞網報導）。\n- 🟦 國民黨立法院黨團（許宇甄／陳菁徽）：批評政院修法將核安三原則入法形同「築高牆」，質疑是玩文字遊戲且擠牙膏式回應民意（見聯合新聞網報導）。\n- ⬜ 民眾黨立法院黨團（洪毓祥）：主張修法將「非核家園」改為「低碳家園」即可，質疑核安三原則入法是為拖延核二、核三重啟（見中時新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、經濟日報、中時新聞網、工商時報、風傳媒、CTWANT、梅花新聞網|強調政院雖配合公投修法刪除字眼，但把核安三原則入法是「拆一道圍籬又建三道高牆」（許宇甄語），質疑是玩文字遊戲（見聯合新聞網報導）。|行政院表面順應743萬公投民意，實際上透過法律程序疊床架屋、拖延核電重啟。|\n|泛綠傾向|太報 TaiSounds、鏡週刊Mirror Media、Newtalk新聞、自由時報|平實報導行政院因應公投結果提出《環境基本法》及《氣候變遷因應法》修正草案，將淨零排放與核安三原則納入（見鏡週刊、Newtalk新聞報導）。|行政院依法行政、尊重公投民意，並在確保安全與社會共識前提下穩健規劃能源轉型。|\n|公媒／通訊社與商業綜合|CMoney、新新聞、ETtoday新聞雲、震傳媒、NOWnews今日新聞、TEEPR 亮新聞|客觀匯報政院臨時院會新增議程內容，指出修法刪除「非核家園」並納入核安三原則（見ETtoday、NOWnews今日新聞報導）。|聚焦行政立法部門因應公投結果的具體法規調整與時程，提供即時中立資訊。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：泛藍媒體（如聯合新聞網、中時新聞網）聚焦於國民黨立委許宇甄與民眾黨團的批評，將修法納入「核安三原則」解讀為行政院設下法律高牆、玩文字遊戲以拖延核電重啟；泛綠媒體（如鏡週刊、Newtalk新聞）則聚焦於政院「尊重公投結果、回應民意」，依序說明環境部提案修正《環境基本法》第23條及《氣候變遷因應法》具體條文內容。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆精確對應行政院會通過修法與刪除「非核家園」改列淨零目標之事實。\n- **🧭 風向總評**：議題設定權由行政院主導，透過臨時院會迅速端出修法草案回應公投結果；但在野陣營（藍白）隨即透過批評「核安三原則入法是設高牆、拖延重啟」搶佔輿論批判高點，形成行政部門交出法案、在野黨質疑誠意的新一輪攻防。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於批評行政院將核安三原則入法是「築高牆」與拖延重啟，卻漏掉了環境部擬具的具體修法條文細節與能源效率提升規劃 (見聯合新聞網、中時新聞網報導)。同時，也較少深入探討在野黨各自主張的版本（如民眾黨主張改為低碳家園）在立法院委員會審議時可能面臨的朝野角力與法案競合脈絡 (見聯合新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多著墨於政院配合公投結果修法的明快態度與法條調整，卻漏掉了在野黨立委質疑政院「擠牙膏式回應民意」以及核廢料處置與社會共識定義不明的具體批評 (見Newtalk新聞、鏡週刊報導)。同時，也忽略了產業界與在野黨擔憂燃煤、燃氣比例過高對碳排與外銷產業造成的實質衝擊與急迫性評估 (見中時新聞網報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-09 18:37由UDN率先發布龔明鑫鬆口將提核二再運轉計畫之報導；隨後聯合新聞網於當晚與次日持續跟進行政院將修法刪除非核家園；12月10日早報與各大網路媒體（如工商時報、中時、太報、鏡週刊、ETtoday等）同步跟進行政院會正式審議通過《環境基本法》與《氣候變遷因應法》修正草案。\n- **🔗 真正消息源頭判定**：本波新聞的原始起點為「行政院會於12月10日臨時新增議程，審議環境部提出的《環境基本法》與《氣候變遷因應法》修正草案」之官方決策與記者會說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯核安三原則是否為「高牆」時，均未詳細說明修法後送入立法院，勢必得經過委員會審查與朝野協商，而現行《環境基本法》修正案從提案到三讀所需之法定程序與時間表，行政院與朝野黨團皆未給出確切的立法完成期限。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自行政院會決議、環境部提案以及具名立委（許宇甄、陳菁徽、洪毓祥）的公開發言。\n  - **跨陣營共識（25/25分）**：行政院會通過修法、公投獲743萬票通過等客觀事實獲得藍綠各家媒體共同證實。\n  - **具體數據與文本（22/25分）**：明確指出公投同意票數（743萬4,677票）、投票率（62.79%）及具體修正法條（《環境基本法》第23條、《氣候變遷因應法》第2、5、8條）。\n  - **單一來源風險控管（18/25分）**：部分細節依據「據了解」的政院內部知情人士說法，略帶揣測性質。\n  - **查證結論**：行政院會正式通過修法刪除「非核家園」改列淨零目標與納入核安三原則為「已確認事實」；至於修法是否構成刁難或拖延，則屬於「各政黨的政治解讀與攻防」。",
+  "sources": [
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "回應廢除非核家園公投 龔明鑫首度鬆口：今年底提核二再運轉計畫 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52T0FoMjJ3Z1oySVlpNXRqN092Y0N1MnItWktpMHY4S1BzbEdCMU9qT25UTzZ2c3pzNXhZaU1TaFNhS3gzQVd5TmVRREdjNGJSb1hHZk1qWEjSAVhBVV95cUxOdk9BaDIyd2daMklZaTV0ajdPdmNDdTJyLVpLaTB2OEtQc2xHQjFPak9uVE82dnN6czV4WWlNU2hTYUt4M0FXeU5lUURHYzRiUm9YR2ZNalhI?oc=5",
+    "time_str": "2026-12-09 18:37",
+    "timestamp": 1796812668.0
+   },
+   {
+    "source": "CMoney",
+    "bias_tag": "商業綜合／投資理財網站",
+    "title": "回應廢除非核家園公投……經長首度鬆口：今年底提核二再運轉計畫- 股市爆料同學會 - CMoney",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JWUFoQnZwOTlZQjNNSk1oaGpzaG1qb2pzOWtEZ3V0VHVEU2ZGbmJ0RS1vRmZpUjhmdWg2dmcxSUp2VkFzd01MS2NaVHh4cmIzUUFVQkhJSmo?oc=5",
+    "time_str": "2026-12-09 19:01",
+    "timestamp": 1796814061.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "回應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
+    "link": "https://www.taisounds.com/news/content/71/314449",
+    "time_str": "2026-12-09 19:46",
+    "timestamp": 1796816760.0
+   },
+   {
+    "source": "太報 TaiSounds",
+    "bias_tag": "泛綠／本土自由派傾向",
+    "title": "因應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
+    "link": "https://www.taisounds.com/news/content/70/314449",
+    "time_str": "2026-12-09 19:46",
+    "timestamp": 1796816760.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9931305",
+    "time_str": "2026-12-09 20:05",
+    "timestamp": 1796817900.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9931381",
+    "time_str": "2026-12-09 20:31",
+    "timestamp": 1796819460.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - 聯合新聞網",
+    "link": "https://udn.com/news/story/6656/9931569",
+    "time_str": "2026-12-09 21:17",
+    "timestamp": 1796822220.0
+   },
+   {
+    "source": "聯合新聞網",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院修法刪非核家園 卓榮泰：AI帶動電力需求 要求環境部強化社會對話 - 聯合新聞網",
+    "link": "https://udn.com/news/story/7314/9931641",
+    "time_str": "2026-12-09 21:36",
+    "timestamp": 1796823360.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "政院今提修法納核安3原則 民眾黨團：改低碳家園即可 - 中時新聞網",
+    "link": "https://www.chinatimes.com/realtimenews/20261210002316-260407",
+    "time_str": "2026-12-10 00:00",
+    "timestamp": 1796832000.0
+   },
+   {
+    "source": "工商時報",
+    "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+    "title": "回應核電公投廢除非核家園 行政院今提修法 - 工商時報",
+    "link": "https://www.ctee.com.tw/news/20261210700660-430101",
+    "time_str": "2026-12-10 00:00",
+    "timestamp": 1796832000.0
+   },
+   {
+    "source": "經濟日報",
+    "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+    "title": "經長鬆口 核二再運轉計畫年底提出、核三安檢二年內完成 - 經濟日報",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTRZR3JKVE42cDBVU3F4c19SRjlpdUxGNk41RU1Lb1VhUThUNzhOLTNUY3NpMDVlYVhPZWluOUcyZGt3c0NDeDAyc0tldGJrQlRwTmZPeGtCZk1uNmlqYU1jZzkwR0U1SXdEbWVJNk5aVkNYaDJLYVNtVWRXUnl5Ukt30gFfQVVfeXFMUDQ0SUFHbTJSV3Z3VGJKcXdmSjZHMldGV1dhdlZxRVVYR2FjcmNnOVNYWDdFVWRBMmVfSzNsdl8tYTJPQzF4emJRNUljellzQzg2OTFaM3A4d1dIZUkwd0U?oc=5",
+    "time_str": "2026-12-10 03:15",
+    "timestamp": 1796843757.0
+   },
+   {
+    "source": "經濟日報",
+    "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+    "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43LXdsTkdUOEFTX3FiUkNmSW9ZVlg5VzVKR096eEFZTzdEdXB1TWVtZ0NzRF9vR3hMdGNoZGZBUEc5NlpmTmJ1S191UlIyWnVyUFNXLVpDd1pTd9IBX0FVX3lxTFA0dE1jbnFWQ2ZfdnFVLVZPSUJsUU1LT0cyVVB0aC0tQ08zVXNGZFMwZFZoYUMyNmw2UzlKQ3FFRFlKelh2N2VCNjNZNVFzXzVwRDkwNGVGOG84VXVUazdv?oc=5",
+    "time_str": "2026-12-10 06:19",
+    "timestamp": 1796854764.0
+   },
+   {
+    "source": "新新聞",
+    "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+    "title": "【新新聞】「核電廠何時能重啟」 廢除非核家園公投獲壓倒性支持 行政院、核安會表態 - 新新聞",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MdnlHcDZyWGdfc1BpT3R4dmlTekpFYUNCTEptbE5mNmlBRmtzRnVfRy1rOVBPTDlmb0lITE1hc0lISWs3NWZKS19iQW1YZw?oc=5",
+    "time_str": "2026-12-10 08:50",
+    "timestamp": 1796863801.0
+   },
+   {
+    "source": "工商時報",
+    "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+    "title": "回應核電公投廢除非核家園行政院今提修法- 要聞 - 工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GWE1nZ1Jud1ZxbXRpZ3BMMk0xMERrc2tYSDV3OEd4aWVlSVc0RkYtYk5lZVJJU0tGZ1p5VmZkaVV5Z2pXdXR6QldtV3AwLWJGQTBIVldJdHhEV0Z4bG84?oc=5",
+    "time_str": "2026-12-10 09:27",
+    "timestamp": 1796866020.0
+   },
+   {
+    "source": "經濟日報",
+    "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+    "title": "政院配合公投結果提修法　納核安三原則目標淨零排放 - 經濟日報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IUjM0NHlXVE9jcEVCSHRUUGdSbXB3a2xBU1cxdk9lVWhmalJkRFRtLUgtbnJZcnJ3TVI4LVNkaHhtZ3BsblVuZDlaYU9tV0c4a2RFdjloSmg3NGp5cUhJ0gFfQVVfeXFMTkhSMzQ0eVdUT2NwRUJIdFRQZ1JtcHdrbEFTVzF2T2VVaGZqUmREVG0tSC1ucllycndNUjgtU2RoeG1ncGxuVW5kOVphT21XRzhrZEV2OWhKaDc0anlxSEk?oc=5",
+    "time_str": "2026-12-10 09:36",
+    "timestamp": 1796866600.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "回應廢除非核家園公投結果 政院今修法 - 鏡週刊Mirror Media",
+    "link": "https://www.mirrormedia.mg/external/setn_1952529",
+    "time_str": "2026-12-10 09:55",
+    "timestamp": 1796867700.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "743萬票終結非核家園！政院今提修法 改以淨零排放為目標 - 中時新聞網",
+    "link": "https://www.chinatimes.com/realtimenews/20261210001769-260407",
+    "time_str": "2026-12-10 09:59",
+    "timestamp": 1796867975.0
+   },
+   {
+    "source": "風傳媒",
+    "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+    "title": "核安三原則入法！廢除非核家園公投過關 政院提修法改以「淨零排放」為目標 | 中央社 | 新聞 - 風傳媒",
+    "link": "https://www.storm.mg/article/11189504",
+    "time_str": "2026-12-10 10:03",
+    "timestamp": 1796868180.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pc2ZvSHM5cTYxRzZ5OEhBRFFKakd4d3hUU0JyQkQ0d0tiei1KN2hJVnR4bXRYRnlfRHVWTnJIZEpIa3ZMX3ZnMUJJVnFCMGMz0gFWQVVfeXFMT2JCei1rajViSnZhQ1EtcEpEekc3RlhtajVsY3BIQXJyX1VuZmJBYmQxUjN1UElmNzVCcjVic3NGdHRMeHFkS3JONDV0QVlhaHQxUW5wWVE?oc=5",
+    "time_str": "2026-12-10 10:06",
+    "timestamp": 1796868368.0
+   },
+   {
+    "source": "CTWANT",
+    "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+    "title": "廢非核家園公投通過　行政院推修法刪除非核家園目標　核安3原則擬入法 | 政治 | CTWANT - CTWANT",
+    "link": "https://www.ctwant.com/article/510734/",
+    "time_str": "2026-12-10 10:10",
+    "timestamp": 1796868612.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aSjhwaElJdzdPZ29yT2k5R3JTVHNVSmR6RW1vSTc4eHI1TjRKRE1kM2RtYUtJX0xVLTNGWU50a2JHRm55LU1FOGpqRHl1UGdwMUloZ0Z30gFWQVVfeXFMT3h4TmRPanl4amZGeVZPQXlDR0ZfaFVDQk5LaVBmbkt0TDVBLTNxdmx5bXBrU0kyVDEyS2tIRnJsOGJCckFsdElQLXo2SVhqMndVZlZDRWc?oc=5",
+    "time_str": "2026-12-10 10:31",
+    "timestamp": 1796869885.0
+   },
+   {
+    "source": "Newtalk新聞",
+    "bias_tag": "泛綠／本土派傾向",
+    "title": "因應公投通過環境基本法刪「非核家園」字樣並納核安三原則| 政治 - Newtalk新聞",
+    "link": "https://newtalk.tw/news/view/2026-12-10/1076272",
+    "time_str": "2026-12-10 10:37",
+    "timestamp": 1796870267.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "配合公投結果　行政院提修法刪「非核家園」、納核安三原則 - ETtoday新聞雲",
+    "link": "https://www.ettoday.net/news/20261210/3286420.htm",
+    "time_str": "2026-12-10 10:43",
+    "timestamp": 1796870580.0
+   },
+   {
+    "source": "梅花新聞網",
+    "bias_tag": "泛藍傾向",
+    "title": "回應核電公投 政院推修法「刪非核家園、納入核安3原則」 藍營：拆一道圍籬又建三道高牆 - 梅花新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ekV3RGNSYlRadkgxTFRIS3o3VjlZLWRnWDZ2UmpWWGtUN0pKaDVLbHNmR3RmNnpFZEtVdjdPVFVkTDJRZ1owRGZHVTBqak5LYW0zZS1QTlg?oc=5",
+    "time_str": "2026-12-10 10:48",
+    "timestamp": 1796870880.0
+   },
+   {
+    "source": "震傳媒",
+    "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+    "title": "因應核電公投結果 政院今審議《環境基本法》等兩法修正草案 - 震傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bm1WeThkTWNHRVRWNGxCY19MRl9abVFucUh2UHIxOTdpZV9zQW1GT0Nld1BsWk9sVlptUDVWaktzOVBESnFmbUlhSXc2R1Y4MjdKWml4Vk1pZW8?oc=5",
+    "time_str": "2026-12-10 10:52",
+    "timestamp": 1796871132.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fWTZ5dElKMU9GM1E5R2xnNHNOVFhLQzJkR3Fsakx2bXJtcURlUm9rM0hUUS1rb29zMmEwaHllVGNwUHhfRm5zX0h0dU4wRXVu0gFWQVVfeXFMUHgwb00zdFpvZ0g3eU9xR3NzSVNxMHBjOHZhbXNrQXRnVmJlcWVHZm10TkFRenJBWHNxQ1pxbnZTbzJwSzF6alZQOFpHOHU5X2FHb1ItaVE?oc=5",
+    "time_str": "2026-12-10 11:17",
+    "timestamp": 1796872656.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "尊重公投結果！行政院提案修法刪「非核家園」、納核安三原則 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6899658",
+    "time_str": "2026-12-10 11:23",
+    "timestamp": 1796872995.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "配合公投結果 行政院拍板修法刪除「非核家園」 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRzVvRkdZR2FSYUZ1dUQ1ck9BRExsSVFPMnFGSmk5Tm5yY0tuT0tLNVE3eENYc0pRM0JyaFpZRFZ2OHc4OGVxVnRYM3hkemtmc2dzSVhWRno5NS0xNXpCTjE0dmMxRTNlc1HSAW9BVV95cUxQUDdNdlJUVzdJUEh0S241cGZ6djdDd3lzWUt6SnNrNm8tNVE3cnVrSUtrQ3hIQktCTFE0b2F0ZV9ISHZZNDhBRWRET1htcnA4Yk9mcDVGZzNCeFV3NGNNZU5pck5BbGlSdXVCM25MMVk?oc=5",
+    "time_str": "2026-12-10 11:27",
+    "timestamp": 1796873262.0
+   },
+   {
+    "source": "TEEPR 亮新聞",
+    "bias_tag": "商業綜合／網路內容媒體",
+    "title": "「非核家園」要從法律刪除！政院修法改「淨零」核安3原則入法 - TEEPR 亮新聞",
+    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdWRSOWJ6RG1tdk5HRjdMZDVMdXFJVVlDWkYzdmd6R1pCUlRfTU56WmZvSHdybnJkdDAwWGxpclRNMjFMcm16SWVEbWVMSHlaZ2JQRnRkXzJGSEpISWJhUEZYM29taEFsUVpmX1RNc0l5aDIxelJqWENHVWZ0U2tPVTdVeTZYMWpaRWl3TWRpdkhnWnU3SkdGWlNuYzJmNFRIUXNaVUgyc0JDaVhrN2U2NHhYTl9mYkFTdmZjTDU3SFlUaUI4dzB1dGhDbXlQTWszakVrbTlHZzdxTnJGQ2N6T2FIQ0MtbnB6TGJ4QjBhS25mZjhra0NxVXZZems5TmpkVFBEX3A0QWNEUHVEQTZqVXBtMkl1eTVyUGwxQ3RVbUpCWlVEUGM4NkE1SWRMbF96b01DY3ZVcG1MSHl5TDFTSUtLeTFlV3lRUFVTdEY5UXYzV2xEenc?oc=5",
+    "time_str": "2026-12-10 11:29",
+    "timestamp": 1796873382.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "政院修法刪非核家園卓榮泰：AI帶動電力需求要求環境部強化社會對話| 綜合 | 要聞 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ETE4wanZlN1E3c3FISlRDZm9PNll2QTFyVkxlWTJPa1ByR19RWkdINFg1c21KcUJwNTlJd3JGQk12NkxSalRsTkYxYVJONDdD?oc=5",
+    "time_str": "2026-12-10 11:36",
+    "timestamp": 1796873818.0
+   }
+  ]
+ },
+ {
+  "id": "20261210_0745",
+  "date_str": "2026-12-10 07:45",
+  "period": "早報",
+  "topic": "沈伯洋 抖內",
+  "article_count": 30,
+  "fulltext_count": 7,
+  "excerpt_count": 8,
+  "fetch_stats": {
+   "topic_check": {
+    "both": 5
+   },
+   "google": 35,
+   "bing": [
+    4,
+    9
+   ],
+   "bing_new": 12,
+   "relevant": 47,
+   "dropped": 0,
+   "relevance": "all_match",
+   "fetchable": 13,
+   "tried": 11,
+   "page": 7,
+   "summary_only": 1,
+   "fail": {
+    "http_403": 1
+   }
+  },
+  "consistency": {
+   "status": "ok",
+   "ai_checked": true
+  },
+  "report": "### 🎯 本時段焦點政治議題：沈伯洋 抖內\n**【多方對照事實摘要】**：民進黨立委沈伯洋8日晚間舉辦選後首場YouTube直播，觀看人數突破14萬人，單場抖內金額更突破200萬元，引發外界對《政治獻金法》適用與非選舉期間金流規範的爭議。國民黨與民眾黨質疑執政黨雙重標準，監察院則回應非選舉期界線難認並建議修法，而沈伯洋本人表示會依法申報並將款項用於節目與公益。\n**【議題主導陣營】**：🟦 藍白陣營主導｜以監院態度與昔日黃國昌案對比質疑綠營雙標。\n**【當事人表態對照】**：\n- 🟩 沈伯洋：坦言抖內金額驚人，強調這筆錢將用於節目製作與公益民主活動，並會依法申報且支持修法納管。\n- 🏛️ 監察院：表示非選舉期間涉及收受政治獻金的法定期間限制，適用上較難認定，建議未來修法擴大範圍。\n- 🟦 許宇甄：質疑內政部面對黃國昌與沈伯洋有雙重標準，批評立委不應將直播抖內當成重要被動收入。\n- 🟨 陳智菡：批評內政部先前封殺民眾之聲抖內卻對沈伯洋護航，質疑是為沈解套的個案修法。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、UDN、TVBS新聞網、風傳媒|聚焦在野黨對綠營雙標的批判，如陳智菡質疑內政部搞個案修法，並對比先前民眾黨YT抖內遭禁的待遇（見中時新聞網、UDN報導）。|沈伯洋收抖內明顯享有特權，執政黨標準不一且法規未備。|\n|泛綠傾向|鏡週刊Mirror Media、自由時報、Taiwan News、三立新聞、民視新聞網|強調沈伯洋主動喊會申報並將用於公益，同時透過苗博雅點名藍委開會員收費來進行政治防守與反擊（見自由時報、鏡週刊報導）。|沈伯洋處理透明且藍委也有類似行為，爭議屬於制度灰色地帶應修法解決。|\n|公媒／通訊社與商業綜合|鏡新聞、ETtoday新聞雲、上報、NOWnews今日新聞、東森新聞、FTNN 新聞網、TEEPR 亮新聞|客觀報導直播觀看與抖內數據，並羅列監察院說法、朝野立委質詢與內政部回應（見上報、ETtoday新聞雲報導）。|事件涉及政治獻金法規灰色地帶，朝野有共識應推動修法釐清。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對沈伯洋直播收受逾200萬元抖內一事，泛藍媒體如中時新聞網與UDN著重於民眾黨陳智菡與藍委的批評，強調內政部先前對民眾黨「民眾之聲」嚴格限制，如今卻對沈伯洋雙重標準；泛綠媒體如自由時報與鏡週刊則強調沈伯洋本人主動表示將依法申報並用於節目與公益，並引用苗博雅說法點名藍營立委亦有開會員收費情形。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題主導權初期由泛藍與民眾黨掌握，透過對比過去黃國昌與民眾之聲遭禁的案例，強力質疑執政黨「綠能你不能」；隨後泛綠陣營與沈伯洋本人以主動申報、公益用途及推動修法進行防守，並反打藍委亦有營利行為，使焦點轉向《政治獻金法》的修法必要性。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（藍白陣營報導聚焦於執政黨雙重標準與內政部函釋，卻較少詳細交代沈伯洋本人已公開承諾將該筆款項用於節目製作與社會公益的具體規劃。見中時新聞網、UDN報導。同時也淡化了現行《政治獻金法》在非選舉期間針對個人直播抖內確實存在法規空白與灰色地帶的客觀事實，見上報報導。）\n- **只看泛綠媒體的受眾盲點**：（綠營報導側重於沈伯洋將依法申報及反打藍委收費的攻防，較少深入探討民眾黨先前官方YT頻道遭內政部限制的具體行政函釋標準。見自由時報、三立新聞報導。同時也忽略監察院在立法院備詢時對於個案閃躲、未能給出明確執法標準所引發的制度性批評，見ETtoday新聞雲報導。）\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月8日深夜23時55分，TVBS新聞網率先發布沈伯洋直播破200萬及律師預告藍白將打此題的報導；隨後9日凌晨起，中時新聞網、鏡週刊等媒體跟進報導抖內金額與政治獻金爭議；9日上午至下午，上報、自由時報與ETtoday等媒體進一步報導監察院說法及朝野立委（如王鴻薇、許宇甄、陳智菡）的質詢與抨擊；9日晚間至10日，各陣營媒體持續擴大延伸至苗博雅點名藍委開會員收費的攻防戰。\n- **🔗 真正消息源頭判定**：本新聞事件的最原始起點為民進黨立委沈伯洋於2026年12月8日晚間在YouTube平台舉辦的選後直播活動，經由數據分析網站《Playboard》即時曝光抖內金額突破200萬元後，引發政壇與媒體關注。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在進行政治攻防與口水戰時，皆未具體釐清現行《政治獻金法》對一般公職人員在非選舉期間利用個人社群平台（如YouTube Super Chat）進行小額贊助的罰則與主管機關（內政部與監察院）權責分工的法理盲點，僅停留在政治口水與雙標指控上。\n- **🛡️ 消息可靠度評分**：83分\n  - **具名來源（22/25分）**：核心說法來自沈伯洋本人、監察院官方回應，以及立委王鴻薇、許宇甄、陳智菡等具名發言。\n  - **跨陣營共識（20/25分）**：直播觀看人數與抖內金額破200萬之客觀數據獲各陣營媒體共同證實，但對適法性與雙標與否解讀分歧。\n  - **具體數據與文本（21/25分）**：報導附有確切金額（200萬元）、時間點及相關法規名稱（《政治獻金法》），但缺乏具體法條條文對照。\n  - **單一來源風險控管（20/25分）**：事件發展有多家媒體交叉追蹤，未過度依賴單一匿名爆料。\n  - **查證結論**：沈伯洋直播收受抖內金額破200萬及各陣營政治人物的公開批評為「已確認事實」；至於是否違反政治獻金法及是否存在雙重標準，則屬於「各政黨政治解讀與待修法釐清的灰色地帶」。",
+  "sources": [
+   {
+    "source": "TVBS新聞網",
+    "bias_tag": "泛藍／商業綜合傾向",
+    "title": "沈伯洋直播抖內破2百萬！律師預告「藍白將打這題」 搬內政部函釋反酸 - TVBS新聞網",
+    "link": "https://news.tvbs.com.tw/politics/4062686",
+    "time_str": "2026-12-08 23:55",
+    "timestamp": 1796745300.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "沈伯洋一晚抖內收200萬！陳智菡批內政部：搞個案修法？ - 中時新聞網",
+    "link": "https://www.chinatimes.com/realtimenews/20261209002930-260407",
+    "time_str": "2026-12-09 00:01",
+    "timestamp": 1796745660.0
+   },
+   {
+    "source": "鏡週刊",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "沈伯洋直播單場抖內衝破200萬！ 將用於節目與公益、主動喊會申報 - 鏡週刊",
+    "link": "https://www.mirrormedia.mg/external/mnews_20261209nm011",
+    "time_str": "2026-12-09 03:24",
+    "timestamp": 1796757840.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "一晚直播抖內破200萬 沈伯洋：支持修法限定用途 - 中時新聞網",
+    "link": "https://www.chinatimes.com/realtimenews/20261209002552-260407",
+    "time_str": "2026-12-09 05:07",
+    "timestamp": 1796764020.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "直播抖內1天破200萬 沈伯洋曝2用途、表態挺修法納管 - 鏡新聞",
+    "link": "https://www.mnews.tw/story/mm-20261209edi016",
+    "time_str": "2026-12-09 11:40",
+    "timestamp": 1796787600.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "「再次出發」布局地面組織 沈超狂直播抖內逾220萬1／直播「小水滴暴動」抖內破200萬元 沈伯洋「有點嚇到」 - 鏡新聞",
+    "link": "https://www.mnews.tw/story/20261209sot1219002",
+    "time_str": "2026-12-09 12:19",
+    "timestamp": 1796789940.0
+   },
+   {
+    "source": "上報",
+    "bias_tag": "商業綜合／政經幕後與國安評論導向",
+    "title": "沈伯洋直播獲逾200萬元抖內 監察院：非選舉期收抖內界線難認沈伯洋直播獲逾200萬元抖內 監察院：非選舉期收抖內界線難認 - 上報",
+    "link": "https://www.upmedia.mg/tw/focus/politics/276536",
+    "time_str": "2026-12-09 13:10",
+    "timestamp": 1796793000.0
+   },
+   {
+    "source": "台灣英文新聞",
+    "bias_tag": "泛綠傾向（Taiwan News 的中文名稱）",
+    "title": "沈伯洋直播抖內金額逾200萬 是否屬政治獻金掀爭議 - 台灣英文新聞",
+    "link": "https://www.taiwannews.com.tw/zh/news/6486567",
+    "time_str": "2026-12-09 14:10",
+    "timestamp": 1796796600.0
+   },
+   {
+    "source": "NOWnews今日新聞",
+    "bias_tag": "商業綜合／立場視議題而定",
+    "title": "沈伯洋直播賺221萬幹掉館長？1天超車朱學恒1整年 驚人對比曝光 - NOWnews今日新聞",
+    "link": "https://www.nownews.com/news/6899487",
+    "time_str": "2026-12-09 16:31",
+    "timestamp": 1796805060.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "沈伯洋、黃國昌收抖內待遇不同？ 許宇甄嗆監察院雙標：乾脆廢掉 - ETtoday新聞雲",
+    "link": "https://www.ettoday.net/news/20261209/3286095.htm",
+    "time_str": "2026-12-09 16:44",
+    "timestamp": 1796805840.0
+   },
+   {
+    "source": "東森新聞",
+    "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+    "title": "直播「抖內破200萬」！ 沈伯洋：目的「陪伴」大家 - 東森新聞",
+    "link": "https://news.ebc.net.tw/news/politics/584665",
+    "time_str": "2026-12-09 16:54",
+    "timestamp": 1796806440.0
+   },
+   {
+    "source": "FTNN 新聞網",
+    "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+    "title": "沈伯洋直播收抖內200萬被批「疏於公務」許宇甄：不樂見立委經營直播抖內 - FTNN 新聞網",
+    "link": "https://www.ftnn.com.tw/news/603889",
+    "time_str": "2026-12-09 19:06",
+    "timestamp": 1796814360.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "沈伯洋直播狂吸200萬抖內！脫北者冰狼：支持修法納管抖內金流 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uQlZQNEIwY01hOHBkMFpucUJZVnI4Uy1jSHppSWxpY2tBcjRQVnVONkZ4VXlIcHoxbGZlRnZ0eDBLV2YtTFBVNnR4ZE5KbVZGb1ZPelNHaXNTalNtRGdjTmlhQTRKVE9IUGfSAW9BVV95cUxONVhTUTBIdFhEY2RYNzE0Vmp1bkxWd24zQ0YwTlFMa1BaNUdWVnlWSTJ1dU5PVHNqdG1mX05oby1oX0NzWkc1QWNCeFdxSGcyLTRZOFJ5eFdHUGFla2xGLVg4M0lUS0dHRVdadlRUakU?oc=5",
+    "time_str": "2026-12-09 19:57",
+    "timestamp": 1796817477.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "沈伯洋直播80分鐘抖內破200萬！藍白會打政治獻金法嗎？ 律師林智群解答 - 鏡週刊Mirror Media",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcHktaENkOThGWjl5RFpoUDFOMTVEQXdDbTJobE9jR1d2cFRRUW94b3VUU2ZVTnJIMHRZOXQtbkNLYjU4clIzYnpyTUE1LVd3YjdzZ1d1b3AzemM?oc=5",
+    "time_str": "2026-12-09 21:15",
+    "timestamp": 1796822100.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "沈伯洋直播收200萬抖內 林智群：政治獻金的法外之地 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TVFdXRndCYVlsclRpTzRzdjdaRDBlLU94V3RJeGJrYVk0bUMwZW40UXN3Vk9qeDluWVk0WVpua3MxZ1RhVFU2WXZialdRSjNPZjVZaklRSEV5ZUt2b0p5YWlTbWVHZW1xeHfSAW9BVV95cUxQenJVbmpRV2VOOTZxVF9jSVVuN1NZbG0xWWVZVGMxV2ZmdllPRHloQVFUN1RxRTEzcDIyMS1CUHV2dmoxX3BUNHRSRHBDa2FLRHhhSG5zOFh0SmVxOFRWVWtVcHNSeElIWWU2S2pDdDg?oc=5",
+    "time_str": "2026-12-09 21:58",
+    "timestamp": 1796824698.0
+   },
+   {
+    "source": "風傳媒",
+    "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+    "title": "沈伯洋直播收抖內200萬 黃瀞瑩自曝「不敢開抖內」：因為我沒有民進黨黨證 | 蕭宥宸 | 新聞 - 風傳媒",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94blI0anR0STQ5dE84SUYtdGg4NkE3MlJsaE9qRVRtR0tkcGFMTllZUzI1MnVzcnhIZk5kLXp5Z1R3SGVHTkVDNlRnM3ZMZw?oc=5",
+    "time_str": "2026-12-09 22:12",
+    "timestamp": 1796825520.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "沈伯洋直播收到逾200萬抖內！內政部回應：現行未設限制 - ETtoday新聞雲",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TVhIbG9jWlY2aTB6bDdTVmVERUJ2N09IUUNZZ242NUZyYkl0ckIwaTRpTTR1cXJzUUNhajhoRnE2czB0SjJ2bnlNVnVVTDFNRDB3SjFVN2Q2QXJ2RFHSAUtBVV95cUxOYmdHQzlEaFFCdlFsUVdod0pRSnFPdVNMenlwMk52NTZHYTIzdW9QMW9lVWt5RzgzcHk4XzUwUGVtNEtoQ2NRZTI2Qkk?oc=5",
+    "time_str": "2026-12-09 22:12",
+    "timestamp": 1796825520.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "沈伯洋直播抖內破200萬！苗博雅點名徐巧芯、葉元之：還開會員收費 - 自由時報",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HVHVielNTSXQ5VThHRUViRWpHUXpUd01hTHpHNXRXT0tWTDROWFRUNHV4a2RMVWNxNWI2dmhBQ3dPWkt2aXFwdjk2cmtOc1BYRVJjdnA0emp2eTNjVXA3R1F1eHBvS1lNeHfSAW9BVV95cUxOUzB2Zk9nSzJnbHBaQ29uMHJvWldLODE0YVFhbVl6WXd3QkJpXy1BdC02cmw5NEJnUF9HcjQ5ZGR2a1B6dXRUWllBS2JSRjhZUnE5QTdSV3JKM0xpSUhTMmJ3enJ2T1VuNkFHWlU3TWc?oc=5",
+    "time_str": "2026-12-09 22:57",
+    "timestamp": 1796828229.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "沈伯洋狂吸抖內200萬 賴政府遭質疑雙標 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RRlJNRXZnX3JKcGtBeU1oMnladnFLSXJxbVVHU2xsU3BtbTlGUXFTRWN1QVR6Yi1iV0dGVVJHRlRwODFFWGxHNnJwR0dBbXRwd3UwNzh30gFWQVVfeXFMT1dMWlhVaE4tRW9hdmc1QVN6b3pmZlNyTFFYbGE1T0Izc1RTNUh5M1I2RzFxemtzSnVqeGQ0ZGxENjlGSEhjeUlxM2QySm50TU14d3JCR0E?oc=5",
+    "time_str": "2026-12-10 01:04",
+    "timestamp": 1796835856.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "沈伯洋直播狂吸抖內監院：非選舉期間法規界線模糊| 政治 | 要聞 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VSkpFbkN2NURhWUlRTE9sNExwTXM3ekQyOGxiUWc0R2ZEb1JqUnd5Zi1mY20wV1RZbktXWW5vN25DZEFWQ1ktVEZ0eFNoUVZCTGFrQU1B?oc=5",
+    "time_str": "2026-12-10 01:12",
+    "timestamp": 1796836349.0
+   },
+   {
+    "source": "ETtoday新聞雲",
+    "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+    "title": "沈伯洋抖內破200萬惹議！苗博雅點名2藍委：還開會員收費 - ETtoday新聞雲",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYm1pbnFtVGljYkdsVllER28zQU8tdFJLVFJBTUhnZGpVZFVpLTlVN2IydnBuWmFQYkF2emVmUEVUNW9WamZHNzhsSmJQZ2JpTTdiME9XVE80dVRsdmfSAUtBVV95cUxOWm9feDhwTUlsZmlGT0hTbzVJdGxDbDlNbU00V25NWFZwWl9JaXJObXQ1V0NZV1JxSmxEZ1FJam1YZndCTjQ2TkFLaFk?oc=5",
+    "time_str": "2026-12-10 01:21",
+    "timestamp": 1796836860.0
+   },
+   {
+    "source": "UDN",
+    "bias_tag": "泛藍傾向（聯合報系）",
+    "title": "新聞眼／確定「抖內」遊戲規則 避免「綠能你不能」 - UDN",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02aGNFbEJONWNIZlRGNHR1SnVyd2J3WnFGX1NJbDV6NDlyRHgwdHRUajdXclBQdl8xbmNGQkNXSXNLcDl5OWh6eXpuNVZtTlhIa0ZieHZ30gFWQVVfeXFMTUdPUnoyamhGdFBhTkYzSW4tYTV5eXpIdzhwOU1PbGd1ZTRCOWhiMFY1WlR6dE5WZXFxQlNzdWVBcWFnMjZGcmFFNjcxQW9iZlJWYUpGWHc?oc=5",
+    "time_str": "2026-12-10 01:24",
+    "timestamp": 1796837044.0
+   },
+   {
+    "source": "三立新聞",
+    "bias_tag": "泛綠傾向",
+    "title": "狂收逾200萬抖內遭疑雙標！沈伯洋親曝「這筆錢用途」內政部也回應了| 政治 - 三立新聞",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55UGVabTVOdzBiQlZ6aGVlY3lFb3hPeW5GYVRLdmExdHk1TXl5Sk10UVZHem44blkwNVFBdzZQMzN6RVM4eF9PUg?oc=5",
+    "time_str": "2026-12-10 03:13",
+    "timestamp": 1796843580.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "沈伯洋曝200萬抖內去向！內政部也說話了 - 鏡週刊Mirror Media",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FUFZnbEJka00zNDZWOWtORVByZXAxc2RPM19EaTZQQ2MzOWo2THRsR2pQN2VjcF9NQ29hNGdJeDR0aTVKeWZuOTl3aWt0ZUQ3cm9Zc2Y0eVVNdno5Z1E?oc=5",
+    "time_str": "2026-12-10 03:13",
+    "timestamp": 1796843580.0
+   },
+   {
+    "source": "鏡週刊Mirror Media",
+    "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+    "title": "沈伯洋抖內惹議！苗博雅點名2藍委開會員 - 鏡週刊Mirror Media",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLOGFaQ19oX0FYMGhZNTNhaUp4ZHlydkVQMkNHZDZuVEF2QkNBVTI0SzFva0Z3SGUyWDJZUDJGbE05VHpneGJJa3hWeGtVNUhUbHltdW1fWUZlMzdK?oc=5",
+    "time_str": "2026-12-10 03:20",
+    "timestamp": 1796844000.0
+   },
+   {
+    "source": "TEEPR 亮新聞",
+    "bias_tag": "商業綜合／網路內容媒體",
+    "title": "沈伯洋直播「抖內破200萬」惹議！苗博雅反點名2藍委 - TEEPR 亮新聞",
+    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQZjVMZzcyMWNKckFCbEVUcEI2blZpbjVSY3NpYnpKNEhOaEx3dThpY3QycmNoMWhhVU1qV0hWamFtMEdWdmJBaGZTR3lNSktsVFVVNzhBTlJDUDFQUHFZQUtoUDRUNWlxb25YbDlCVVJQek9DTHlRc0RmYU5zellTLWpHc3ExUlJoRHdFN0E2VTdLYS1ZUUVwTzlCU3g4bFVncXRrYW5xOUFfNWpwNmdmZWtxWmU1UUxiNVVyd3BWb241dUlCSkFZLW52UXdQVWJuVXFEczlJWGQ5TzJKS3NOeXRnU2VrMjA5bnpvZFFyVVlfbTV1Q2loUXFGOUZMSnZxNC1lQ3VGaklqQ2t1Q0hUTXAtM2xRX2FDNmRYTUZJMy1sdTd0YzNEYVprSGlkclBxNzM3c2M2VjhITGpPTEdHTDFpYlUxQjhGdVRxdjVEX3RCZw?oc=5",
+    "time_str": "2026-12-10 04:00",
+    "timestamp": 1796846411.0
+   },
+   {
+    "source": "中時新聞網",
+    "bias_tag": "泛藍／親中傾向（旺中集團）",
+    "title": "沈伯洋直播收抖內 在野轟雙標 - 中時新聞網",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GNVlPNEIxNGxHREl2Y1RjUGRkdTZCQ0VDc0x1b2NWUTlSQWFselc4ODhUeFhQaFJKWVZLYW5lSHU1WG9MSlhOdXdTSnVpU0tWWmhBUmdFN0NjLWVVdXhDWDFMZC1aRk9WUlVr?oc=5",
+    "time_str": "2026-12-10 04:10",
+    "timestamp": 1796847000.0
+   },
+   {
+    "source": "自由時報",
+    "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+    "title": "沈伯洋直播90分鐘 抖內超過200萬 - 自由時報",
+    "link": "https://news.ltn.com.tw/news/politics/paper/1781670",
+    "time_str": "2026-12-10 05:30",
+    "timestamp": 1796851800.0
+   },
+   {
+    "source": "鏡新聞",
+    "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+    "title": "沈伯洋收抖內不妥？正是立法補破網的好時機 - 鏡新聞",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uREVVaFZYUTJ5dzRMNDA5aXI2UEZfbTZ6QUZVOXJMYWVMb28wZWJlbS1IMExFMTExTzdiN2ZjeVVYdU1HVFV6eU9OQUVPRHdwQnF1TzlHM0NQTWc?oc=5",
+    "time_str": "2026-12-10 06:40",
+    "timestamp": 1796856000.0
+   },
+   {
+    "source": "民視新聞網",
+    "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+    "title": "沈伯洋直播「狂收200萬抖內」引不滿！苗博雅點名「2藍委」神打臉 - 民視新聞網",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWFZJSE1RVWM3M1IwREh3eUpwbWtSQjFlZzBqSXFxYVEwMWNzQnMxVkhaa2QxdTRjNVRyOVdLVVZOdFcwMUZaYWhGYjNhem5EMDF2dldIY0laa0Q4TVhUcA?oc=5",
+    "time_str": "2026-12-10 07:25",
+    "timestamp": 1796858744.0
+   }
+  ]
+ }
+]

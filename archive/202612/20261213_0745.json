@@ -1,0 +1,243 @@
+{
+ "id": "20261213_0745",
+ "date_str": "2026-12-13 07:45",
+ "period": "早報",
+ "topic": "高雄立委補選",
+ "article_count": 26,
+ "fulltext_count": 4,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "google": 64,
+  "bing": [
+   5,
+   7
+  ],
+  "bing_new": 10,
+  "relevant": 26,
+  "dropped": 48,
+  "relevance": "ai",
+  "fetchable": 10,
+  "tried": 8,
+  "page": 4,
+  "summary_only": 3,
+  "fail": {
+   "http_403": 1,
+   "og_only": 2
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：高雄立委補選\n**【多方對照事實摘要】**：高雄市長當選人賴瑞隆留下的第8選區立委席次將依法補選，綠營高市觀光局長高閔琳、七連霸議員鄭光峰等人呼聲高，藍營則傳出擬徵召市議員蔡武宏出戰，甚至一度傳出與民眾黨前市議員參選人林于凱藍白合的可能性，藍綠雙方皆積極布局這場補選。\n**【議題主導陣營】**：⚔️ 藍綠陣營交鋒｜雙方針對高雄立委補選人選提名與地方佈局展開角逐\n**【當事人表態對照】**：\n- 🟦 蔡武宏：針對藍營擬徵召參選高雄立委補選一事，本人鬆口回應「當仁不讓」、「義無反顧」。\n- 🟩 賴瑞隆：順利當選高雄市長後，其遺留的高雄市立委席次依法須在規定期限內辦理補選。\n- 🏛️ 陳其邁：針對立委補選人選表示黨有黨的機制，須尊重黨主席意願與新任市長選舉布局。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、中時新聞網、聯合新聞網、中國時報- 翻爆、TVBS新聞網、中天新聞網|強調柯志恩在賴瑞隆本命區得票大幅成長，並報導藍營擬徵召蔡武宏出戰（見中時新聞網、聯合新聞網報導）。|高雄政治版圖鬆動，藍營在補選中具備競爭潛力。|\n|泛綠傾向|自由時報、太報 TaiSounds、鏡報、民視新聞網|聚焦綠營在地人選如高閔琳、鄭光峰呼聲高，並提及藍白合傳聞與林于凱的評估（見太報 TaiSounds報導）。|綠營在地實力扎實，補選人選正循黨內機制積極布局。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、華視新聞網、世界新聞網、newsdaily.tw|客觀分析高雄立委補選的綠營三雄浮檯面與藍營布局，並報導林于凱未獲徵詢的說法（見ETtoday、華視新聞網報導）。|補選時程緊湊，各政黨人選尚未完全定案。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對高雄立委補選的局勢，泛藍媒體如中時新聞網特別強調柯志恩在賴瑞隆本命區得票大增的「鐵票倉鬆動」現象（見中時新聞網報導）；而泛綠媒體如太報 TaiSounds則聚焦於綠營高閔琳等人選被點名，以及傳出藍白合可能由林于凱出戰的討論（見太報 TaiSounds報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：目前議題主導權由藍綠雙方共同分持，藍營藉由市長選舉得票成長營造氣勢並鎖定人選，綠營則強調黨內機制與在地人選的呼聲，雙方積極備戰補選。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白陣營報導較多著墨於柯志恩得票成長與在野整合傳聞，卻漏掉了綠營內部對於補選提名機制的詳細規範與在地議員的實際動員能量（見聯合新聞網報導）。同時，媒體也淡化了林于凱本人坦言目前「無人接洽」的查證細節（見華視新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：綠營報導聚焦於黨內高閔琳與鄭光峰等人的呼聲，卻漏掉了國民黨在該選區基層實力拓展後的具體威脅評估（見中時新聞網報導）。此外，報導也未充分探討非綠陣營若進行藍白合所可能面臨的選戰變數與地方整合難題（見太報 TaiSounds報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：ETtoday新聞雲於2026-12-06率先發布分析綠營人選與藍營奇兵布局的報導；隨後中時新聞網於12月7日報導柯志恩得票成長牽動補選；同日太報 TaiSounds與華視新聞網跟進藍白合傳聞與林于凱回應；12月8日至12日聯合新聞網、中時與自由時報陸續報導高閔琳呼聲及藍營徵召蔡武宏的最新進展。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自高雄市長選舉落幕後的選情延伸，結合地方政壇傳聞、地方黨政人士透露以及政治人物公開受訪與社群發言。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在報導中皆聚焦於人選提名與政治角力，但均未明確提及中選會針對該次立委補選的正式法定期限與確切投票日期，且國民黨對於徵召蔡武宏一事當時仍待黨中央正式拍板。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法包含陳其邁、林俊憲、蔡武宏等人的公開受訪與本人回應，具名程度高。\n  - **跨陣營共識（22/25分）**：補選將舉行、各政黨積極尋覓人選等基本事實獲跨陣營媒體共同證實。\n  - **具體數據與文本（21/25分）**：報導包含柯志恩得票數、得票率及得票成長具體數字，具備一定數據支持（見中時新聞網報導）。\n  - **單一來源風險控管（22/25分）**：部分藍白合傳聞與特定人選徵召消息來自地方政壇傳聞或獨家掌握，仍有待後續正式程序證實（見聯合新聞網報導）。\n  - **查證結論**：賴瑞隆當選市長後遺留立委席次須補選為已確認事實；至於各黨最終徵召人選與是否藍白合，則屬於政黨佈局過程中的放話與評估階段。",
+ "sources": [
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "分析／高雄立委補選誰披戰甲？綠營三雄浮檯面 藍營醞釀推奇兵 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261206/3284160.htm",
+   "time_str": "2026-12-06 10:50",
+   "timestamp": 1796525400.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "綠營鐵票倉鬆動？柯志恩「賴瑞隆本命區」增1.5萬票 牽動立委補選 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261207002172-260407",
+   "time_str": "2026-12-07 04:32",
+   "timestamp": 1796589120.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "高雄立委補選傳藍白合！林于凱被點名跨區出戰 綠營接棒人選也曝光 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/313917",
+   "time_str": "2026-12-07 12:51",
+   "timestamp": 1796619060.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "高雄立委補選藍白合？ 民眾黨林于凱：未獲徵詢 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cts/politics/202612/202612073109453.html",
+   "time_str": "2026-12-07 19:30",
+   "timestamp": 1796643000.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "高閔琳轉戰立委補選呼聲高 陳其邁：尊重黨主席與新市長 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261208001869-260407",
+   "time_str": "2026-12-08 02:45",
+   "timestamp": 1796669100.0
+  },
+  {
+   "source": "mirrordaily",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+   "title": "高雄立委補選綠營高閔琳呼聲高 陳其邁尊重這2人看法：黨有黨的機制 - mirrordaily",
+   "link": "https://www.mirrordaily.news/story/102649",
+   "time_str": "2026-12-08 10:37",
+   "timestamp": 1796697420.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "綠營立委補選高閔琳呼聲高 陳其邁說要尊重兩人意見 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9926634",
+   "time_str": "2026-12-08 10:59",
+   "timestamp": 1796698740.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "陳亭妃妹陳怡珍傳選台南立委補選！林俊憲喊尊重賴清德：考量對黨忠誠 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4063020",
+   "time_str": "2026-12-09 16:27",
+   "timestamp": 1796804820.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "獨家》立委補選牽動2028主戰場 賴清德分晤新科縣市長 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52ZUdyQ1FObzQ3cDBGN0lRM1FTOHA2WVpST3EyaUtwNWtmblhFVTBKUDdkZjJNSUdCNG4tOVJscXhndU9KelJxTEl5NTVGQ05HRXNoRXlGN20xcDloTkxOdUlGazM3NnFwN0HSAW9BVV95cUxNYkhGNGtVUllpZkZYdU5KSTdkZWRkVlRrbHVXcXhzb2JWajZCZEdtT28tbjBRTWJUc09lTjJvd2F3NTJlRkV4SkdXUWdXTVB3V0UwZVhoNGQtdmI3cHJCakhpc0ExdE9aNFM5RXcycGc?oc=5",
+   "time_str": "2026-12-10 08:42",
+   "timestamp": 1796863344.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "高雄立委補選誰來戰？觀光局長高閔琳呼聲高－民視台語新聞 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQnZFMTRqY2JVcHZaX0VKNDd1SWRFSWFzQS1HRmNIMEFjWlFuN1VUYnEyb1hXUnM2M2VhY1F2eHRTU1BISVpOa0w3NWpzSDRvS2J6Y3ktLUczc1JtTk5McDRKYmh6Q28?oc=5",
+   "time_str": "2026-12-10 11:04",
+   "timestamp": 1796871869.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "立委補選贏了保送2028？陳亭妃委屈 莊瑞雄：早備戰者權益受損 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwNHp5YmdITlJaWEFQc1otOFZwTGtjZlVrbV9LekZXQ1N2bi1Wb0Ywa0lmTVFvOHR4Sl8xZTZhX0tOT1ZDdmxWOG45MEJsaGcwYk9rd3R1Y252NHBMY2pVVnVFZTFERk9RRHJXZzJn?oc=5",
+   "time_str": "2026-12-10 14:44",
+   "timestamp": 1796885047.0
+  },
+  {
+   "source": "中國時報- 翻爆",
+   "bias_tag": "泛藍／親中傾向（旺中集團，鮮明監督執政黨）",
+   "title": "8立委補選開打 藍綠皆採徵召 - 中國時報- 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZUY5WmJRUlNfdUN6TkJ4cHJSb0JTc2pPZTJKS1FZZW80blljWmgxdnRXd1J4Q29rZVM4bW9Gc3d0MDRleFBuMzcwY21BVjZqS1B6bGdWSjh2d1l6NXBvdVJqeE4wcGQ5T19BeXVQWDBWSG05c0JncVluYjlwSmlWTm9SR3A0Y2dj?oc=5",
+   "time_str": "2026-12-10 16:00",
+   "timestamp": 1796889600.0
+  },
+  {
+   "source": "中國時報- 翻爆",
+   "bias_tag": "泛藍／親中傾向（旺中集團，鮮明監督執政黨）",
+   "title": "立委補選出奇兵 - 中國時報- 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcE1zNnNfSUczdk1qR1NsVEVSSEZRQzVjNUJGN3dfRmJjbXdha3Q5RkR2MVVuMktLYkQtajVvM2hoU204cUxFNVpJcTZuUTU0emJPTEQ5bDhsZ1JSQWhvVi1ZWnV1NzR3ZVlPTjN1TElyYTQ5S0UydEdQaHZkZk9vcHB3b3RMTW9L?oc=5",
+   "time_str": "2026-12-10 16:00",
+   "timestamp": 1796889600.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台中立委補選人選將派誰？蔡其昌揭綠營提名原則議員、空降皆可能| 九合一選後焦點| 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdG0ya01LY3pkVzJqb0NnOUJENktLRkdpMnJDUXZoNThXOURva01MbTRQc3FmZ2Q3alQ3cTlsOTJ5RDZKYU8tTDRRNXlaQXlfMTMwS1FSdE41SXJtdTBiNG9zcHBuby1VTzhpVUpEWFhpekVPLXc?oc=5",
+   "time_str": "2026-12-10 20:51",
+   "timestamp": 1796907073.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "蔡其昌：台中立委補選人選 議員、空降皆可能 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQTFpCZ25xdHQ5UjNFNVZGbXJFem9yOEZwanNpSm15Vnk0ZmFjdjR4NXBoZTRneUFRMjVVTnUyUFViTGJyMVBCZXgyaGpXWDRuUE1IZHI3ZnpLT3J5RmszUFFxcW93MnhKZWfSAW9BVV95cUxQWGNNb3ZXY2ZGWUdCc3c1V2xuaW92cm1GODZwR3phSGNwVW03RkVOdnJYcDhmZk45UnFGMnpQM0dMUHBMTTNvUUNYa1hmdUN0d21DSXpNbWVIWHI3aXhsR1AySy1LbUVwazdmVncwM1k?oc=5",
+   "time_str": "2026-12-10 20:59",
+   "timestamp": 1796907540.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "人選難產！藍8席立委補選僅金門明朗| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1d25OcHc5a3ZNc3hWUWVCdVJFRTFnZHYzRXNVc0NuREl0bGhqZWtnTDllbHZCQjlWSkI1eGxLTEg0WHJhYzZrZzZRUHZZQXFmWFhqeUNSZEI?oc=5",
+   "time_str": "2026-12-11 00:00",
+   "timestamp": 1796918400.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "接棒陳亭妃立委補選遭抨擊 陳怡珍發聲謝支持者挺在地最強 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Lc3ctcjJodTFqdVJUR3Fmb3dHNnh3TVduNEYyV3c3RW9UNFpOczRxdWdxTDAwOVFhSFhjM2RJbGJxd0p4YTQzRkVXdWpRUlk2QkRN0gFYQVVfeXFMT24zYk90SnV1cHdaM2dKM3YxQUVxSm5GaVZGcGNlWEFhbEVWMHl0VnZxOUx5Q1Z5Q09PMzhZaUZibVRuRXFmSi1HZTMwWGdRTUZpNWJtdnNsVw?oc=5",
+   "time_str": "2026-12-11 14:13",
+   "timestamp": 1796969625.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍營意願低人選難產 8席立委補選僅金門明朗 - 世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12dkNtRmRiNGFnN0lnWWpleFpuek85OUhFZmM4dWlydW5yQ0dtM0NlWjU0U0pIdnZTNVVJUGhCY1ViOUg0M1Y4c0htdFdDTmdaUU02d2J2ZU10dzZOLThZQ2x30gFnQVVfeXFMTVZJb3NFak5lV05LM2o5eDhJWmVDcC13UUo4NkI5UGZaVFlkSXlKTzNiNkUxVWtCQXNYdWF3S3lZU3R2QWRJMnByNGprYVBfdVJLNGx2cnFabW1lS0pnUW9DUWFkN2syYw?oc=5",
+   "time_str": "2026-12-11 14:22",
+   "timestamp": 1796970120.0
+  },
+  {
+   "source": "newsdaily.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "傳聞徵召王義川投入台南立委補選 陳亭妃：一切尊重中央 - newsdaily.tw",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SYlZTUTQ4RHk4RUFQd2NZTFZ3LVpWSjlJMEhQOFlLZmpXaXUycmlKQThjUG9KTzFoVjNTOGJDeGcyWFItaXJmd0JwRU0yQQ?oc=5",
+   "time_str": "2026-12-11 14:58",
+   "timestamp": 1796972288.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "大選延長賽！8立委補選拚守6　綠祭「勝選條款」新人、老將戰意濃 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82ZmN1RlFLWHNBaHZuUy0xR0hVVjZ3QjZJdV93OHBGQkFtN0U5d1FUYnNOM2Fna1JiT2dyZ2sxSV8yY3FITkhWZWs4bkcyV3BNTlNLVzBhUnlybE96NnfSAUtBVV95cUxOSDFPTmg2ZVFWUGt4UW9TTXFkN0FUUWlrNVI3bVdRZ3lvWU4wTDN2NUdyWllzVUZWM2JydWFhOUxUdnpwNHdOVHA2Nlk?oc=5",
+   "time_str": "2026-12-12 11:11",
+   "timestamp": 1797045060.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "獨／高雄立委補選藍營徵召蔡武宏出戰 綠營待點將 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9936263",
+   "time_str": "2026-12-12 14:22",
+   "timestamp": 1797056520.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "獨／高雄立委補選藍營徵召蔡武宏出戰 綠營待點將 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JcTYxeGE0blVwbmZrc1BTdXR6RlhEbHZDbFBTMWdSSXprTTV6SUFzZXJ1bVR5QW12aXl6U01RbHk1QkJZOHlMUzR1VUZpTEQtUTBV0gFYQVVfeXFMTmUydkNIWk1KaUVSQlB6eEVXWnYzWEkzVm0zTTVfZDd5WU5XZm83NmdVdWVKRXl1V21lWG04SWxnZGJYcFFvX1c3dkxvRXZSWV9LWE81eUhwUA?oc=5",
+   "time_str": "2026-12-12 14:23",
+   "timestamp": 1797056599.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "藍營高雄立委補選擬徵召蔡武宏 本人鬆口：當仁不讓 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xM0Vzd2ZHVjIwVFJBY01fUTVxdVh5N2RSWE5ndFh5V2NSREM5Y3NfUTFZUTlSTVhSd05INFExdE9rWXJReUlTN1Q5T0Nxd3VWek5ETHdSRlRYeTJjUGNqMVVvcDhUSmQyNnhfUHZn?oc=5",
+   "time_str": "2026-12-12 16:21",
+   "timestamp": 1797063703.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "高雄立委補選 傳國民黨將徵召參選議員失利的「他」應戰 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwMjJ2UjRWdm1vRzBQX24tc3FyUUtWVTl6bGt4U2xOZm9YTHJqNjNxaWJpOXpQUDFDNTg4c3JVZFkzbGZ0Tmt6dWtLbTl0VktDM2tpSUJxM0htSXBtdkZPdjAwb2NBSUdSeHfSAW9BVV95cUxNcXp3YnB2bjZoYkhEM2ZkWjhGbW1UbHVQaHVOVUZGczJPRVM0WF9TVWJmN1NkSGx0cWZlV1VBV3Rtb2Z5aDN4Nm54MHNLRW5yaGowRGU4RmlGTm00Tkhyd1Ftc3k1bVRmOVJmV19ReE0?oc=5",
+   "time_str": "2026-12-12 16:35",
+   "timestamp": 1797064530.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "高雄立委補選藍擬徵召蔡武宏！本人反應曝光：當仁不讓 - 中天新聞網",
+   "link": "https://ctinews.com/news/items/89xpXbOLxe",
+   "time_str": "2026-12-12 17:38",
+   "timestamp": 1797068280.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "人選終有眉目！傳代表藍營出戰高雄立委補選 蔡武宏：義無反顧 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95YXRBM0N6em1vV3J2UlJSejVCaW82UDZ1SVB6SC1qeFdqYnZETEd2SEFEWGFHTzY1Y2wzOXNHZUs2U0E1RU5XQURKdDZkQkFpSXRxTm9RRjA?oc=5",
+   "time_str": "2026-12-13 00:00",
+   "timestamp": 1797091200.0
+  }
+ ]
+}
