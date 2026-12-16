@@ -1,5 +1,279 @@
 [
   {
+    "id": "20261217_0745",
+    "date_str": "2026-12-17 07:45",
+    "period": "早報",
+    "topic": "總統提名",
+    "article_count": 30,
+    "fulltext_count": 8,
+    "excerpt_count": 9,
+    "fetch_stats": {
+      "google": 23,
+      "bing": [
+        8,
+        12
+      ],
+      "bing_new": 11,
+      "relevant": 34,
+      "dropped": 0,
+      "relevance": "ai",
+      "fetchable": 15,
+      "tried": 11,
+      "page": 8,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 2
+      }
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：總統提名\n**【多方對照事實摘要】**：國民黨立法院黨團召開九合一選後首次黨團大會，發布「台灣必須贏」共同聲明，要求黨中央在2027年3月中旬前完成總統候選人提名，並由總統候選人主導不分區立委提名及推動藍白合；黨中央則回應強調制度不該因人而設，引發黨內權力分工與提名時程的路線爭議。\n**【議題主導陣營】**：🟦 藍營黨團主導戰場｜發動突襲聲明要求3月完成總統提名與主導不分區。\n**【當事人表態對照】**：\n- 🟦 傅崐萁：要求明年3月中前完成總統提名，由總統候選人主導不分區並啟動藍白合（見上報報導）。\n- 🟦 陳以信：回應強調黨中央與黨團目標一致，但制度不該因人而設、因人而廢（見ETtoday新聞雲報導）。\n- 🟦 盧秀燕：針對2028布局與黨內大老會面，對外呼籲外界多注意市政建設（見聯合影音報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中時新聞網、TVBS新聞網、CTWANT、聯合影音、UDN、風傳媒、經濟日報|聚焦藍委發難與黨中央回應，如經濟日報引述文傳會主委陳以信稱「制度不該因人而廢」。|黨內對提名時程與權力分配存有歧見，須回歸民主程序與黨章規範。|\n|泛綠傾向|自由時報電子報、太報 TaiSounds、三立新聞網、民視新聞網、三立新聞|強調黨團發起共同聲明「聯手架空鄭麗文」，如自由時報稱「聯手架空鄭麗文！國民黨團促交不分區提名權 黨中央冷回」。|國民黨內鬨加劇，立院黨團與黨中央主席權力角力白熱化。|\n|公媒／通訊社與商業綜合|美麗島電子報、ETtoday新聞雲、上報、富聯網、LIFE 生活網、FTNN 新聞網、NOWnews今日新聞、台視新聞網、東森新聞|詳實記錄藍委突襲聲明與黨中央回應細節，如上報指出黨團要求「明年3月中旬前確認總統人選」。|事件起因於黨團未先告知黨中央即發布聲明，突顯基層與中央的溝通落差。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對國民黨團要求3月提名總統候選人一事，泛綠媒體（如自由時報電子報）切入點偏向「聯手架空鄭麗文、黨中央冷回」的權力鬥爭敘事；而公媒與商業綜合媒體（如ETtoday新聞雲）則以「被藍委突襲！要求3月中完成總統提名 國民黨：制度不該因人而設」客觀引述雙方說法與黨中央對民主程序的堅持。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體對傅崐萁發布「台灣必須贏」聲明及黨中央陳以信回應「制度不該因人而設」之引述均與內文相符。\n- **🧭 風向總評**：本時段由國民黨立法院黨團發動的「3月提名與不分區主導權」決議主導新聞議程，成功將總統提名時程與黨內權力分配交由媒體公器檢視，逼使黨中央正面回應程序問題。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次收集到的泛藍報導較少詳細提及黨中央具體反駁時所強調的「回推相關作業時程，包括提名辦法、參選資格、登記期程、初選方式及整合機制等均須經過中常會審議」之繁複行政細節（見ETtoday新聞雲報導）。\n- **只看泛綠媒體的受眾盲點**：本次收集到的泛綠報導較少提及黨中央文傳會主委陳以信強調「感謝黨團同志提出建言，黨中央與黨團有共同目標，對於凝聚黨內共識、促進在野合作始終秉持開放誠懇態度」的緩頰說法（見ETtoday新聞雲報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-16 12:25由CTWANT率先報導許宇甄呼籲農曆年前確定候選人；下午至傍晚陸續由聯合新聞網等報導鄭麗文會面盧秀燕；傍晚19:11起ETtoday、聯合新聞網、中時等密集報導國民黨團大會發表「台灣必須贏」共同聲明；晚間21時後各大媒體跟進報導黨中央陳以信回應「制度不該因人而設」。\n- **🔗 真正消息源頭判定**：源自立法院國民黨團於2026年12月16日下午舉行九合一選後首次黨團大會後，由總召傅崐萁偕同藍委共同召開記者會發布之「台灣必須贏」共同聲明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方皆未說明現行國民黨黨章中關於總統提名時程與不分區立委提名的確切條文規範為何，亦未釐清黨團決議是否具備實質拘束中常會的黨內法理效力。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（22/25分）**：核心說法來自國民黨團總召傅崐萁及文傳會主委陳以信等具名黨務與民意代表發言。\n  - **跨陣營共識（22/25分）**：藍綠及公媒皆高度關注並共同證實黨團大會決議與黨中央回應之事實。\n  - **具體數據與文本（21/25分）**：報導引用了明確的時間點（明年3月中旬前）與四項共同主張具體內容。\n  - **單一來源風險控管（20/25分）**：部分細節依賴黨團會後記者會及黨中央新聞稿，雙方說法均已平衡呈現。\n  - **查證結論**：黨團決議要求3月提名與黨中央回應制度不該因人而設均屬已確認之公開事實，至於是否構成「架空黨主席」則屬於政治評論與媒體詮釋。",
+    "sources": [
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "盧秀燕頻拜會黨內大老引2028布局聯想　許宇甄：盼農曆年前確定總統候選人 | 政治 | CTWANT - CTWANT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IWGJTWUd6RFNjajJxcllVZ3pVSkdUa0hCZFZqZExjY1lRS0pFTzdVbEdDWWhabkN5SlViY2dJWF9EWW45WVFjb0ZJbno3REXSAVRBVV95cUxNdEZLaHM1TWNiNXBKeTVMM2JFd0lIa09ibHA0TWdlcy1PX3B2YkFOSjdOekhYZUxPeTdtVXBZUVdmd1ozZEhfeUJ4dnlEYkg5VER6cXg?oc=5",
+        "time_str": "2026-12-16 12:25",
+        "timestamp": 1797395118.0
+      },
+      {
+        "source": "聯合影音",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "影／賴士葆要她別等「黃袍加身」 盧秀燕：多注意市政建設| 時事 - 聯合影音",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yR1dWSTJHdVoxY0xDQmRfc0JqeHNBbm93cmJ5SnJYdkRjVGhLTkdROGFQaGV6YzFrU1BFb2FyWl9EWU1weDJUM2t3?oc=5",
+        "time_str": "2026-12-16 12:26",
+        "timestamp": 1797395160.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "鄭麗文盧秀燕下午會面 聚焦立委補選及2028布局 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44SlpJTnhxY21KU2F3ZXhRUlA1ajJnMFpZX2pydFNtbE9vUWlFNlBlRU5fWnhOX2poZkZkMjUzTGg3aTY2NUd3bHQ2ZlNLYnNDbTVKWFc2NldiWFFxTFpvOHFmN2pnNDlOdkxpdW5QemdUWWpVa3JHemV3?oc=5",
+        "time_str": "2026-12-16 14:14",
+        "timestamp": 1797401659.0
+      },
+      {
+        "source": "富聯網",
+        "bias_tag": "商業綜合／財經新聞網站",
+        "title": "《政治》國民黨應在農曆年前確定2028參選人？最新網路投票一面倒 - 富聯網",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVdOUUh1TWNIMEUwbTBqR0VWWXFOc004YVdxaWNrWmM0amduUmhJUU5LaEFWd3pHTzZ0bGx5QU5FMFFCV1d5THBDYmZpRXY4OGVfcHFtNEhVbkhhbXV1LXVLWEtDUzh6NWZfci1SR2gtZDBiZF9ZdjNUMTI2YXllc3h2ZHhRZEVE?oc=5",
+        "time_str": "2026-12-16 17:12",
+        "timestamp": 1797412320.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／觸及總統提名？鄭麗文今奔台中與盧秀燕會面 閉門會議牽動2028布局 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9944217",
+        "time_str": "2026-12-16 17:24",
+        "timestamp": 1797413040.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／觸及總統提名？鄭麗文今奔台中與盧秀燕會面 閉門會議牽動2028布局 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JT2pqZVVhUDhFNVNReW5qNGVxdEMtUmx6Y1YwcWlXemNMNU92VmhEVDNKdXRvQkRqZjg5Ynk2LTMzSDQ2ZnlUYTFKOWdzN3JGdC1J0gFYQVVfeXFMTnZfWGx3UWN0eFNXcEdHQXlIYmdvZ3R2MmR5SHYxQVdBb0JTQVRyanA5ejFWOEUzdW1aTmZpZXhfSDcwQ2FmUkdndDBmSkN4N29rRjlfOHM4Tg?oc=5",
+        "time_str": "2026-12-16 17:24",
+        "timestamp": 1797413090.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "鄭麗文南下台中會盧秀燕 2028提名布局受矚目 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0bklTZWdldkFSMXZVTmVwU2pOdmZUTE5DYzM1a2t2VTl3R29ILXIteEtFaEkyVkkyRUJEejhBM0taMUtZRm81QnBFbDAwLXh0V3BONDFpLTVHQU5EM1pJMTJaOEJOcUZ4NHkwV0syeXZfeG1zVXlBZ1BR?oc=5",
+        "time_str": "2026-12-16 17:50",
+        "timestamp": 1797414650.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "沒告知鄭！藍黨團發共同聲明　要求3月中前完成總統提名、須藍白合 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SWHB1OERIeGN5Ym5wT1I4MjlwZERkY0dabTVPdV9VQ19lZ2NjcTUwdmJ6X3NvX3M3T05WcWlDaGVObUREWXBtck1PY2h4TE56dzF1WnpQNy1qa0xKdHfSAUtBVV95cUxPYlZPbVhGMjIxMGdDcDNtb1RVZFdzdnRPNkVwaHc4QkxBdnFEcDM2N2NFamtnemxsZFlMVTJDZHlWUy1qUkdmNU9idDA?oc=5",
+        "time_str": "2026-12-16 19:11",
+        "timestamp": 1797419460.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "國民黨團發決議聲明！明年3月須提名總統候選人 跟黨中央共提不分區名單 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9944424",
+        "time_str": "2026-12-16 19:15",
+        "timestamp": 1797419700.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "台灣必須贏！藍委共同聲明 籲明年3月中前完成總統提名 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wck4wTzVNSjJnYnZDRGpReFhhaS1fdXpWTU9SMFp4ZXFWZ1BBbnNFVlR3RkIzV0NBZnYtdFhNWmRvdFI0VVhtaExvVXN5M0h5bkpERk5FdlhyN3FZT3ZtMnhvN2VKZjBvY2U4Qnpn?oc=5",
+        "time_str": "2026-12-16 19:16",
+        "timestamp": 1797419783.0
+      },
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "國民黨團聲明「台灣必須贏」：總統候選人明年3月提名 藍白須合作 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5674930",
+        "time_str": "2026-12-16 19:44",
+        "timestamp": 1797421440.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "國民黨團共同聲明：明年3月提名總統候選人 有組隊權定不分區名單 - LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQbEwzald2Q193dy1ySmVOb0tYZkFpZnRIbEFmekpOUVRySFRSSDQ5cWtFeVdjT0l3YWFwNEpfN25lS3RxRkdtT09fbTZwTWxxOFJ6bGllS2VwbDhrVkpzdmVGdGNwUTZEZzdUc3ZaeXRrTHM1R2Fib3diVks4M2JpXzNCLTlGQWpsYUE2WWFQWm04UXd6SUt1SmxUTkF5eGo3LVVqNk5HSUZJSHFqRjFDUnZ2dVdyRk8tbmJrM24xVWhNNVZoLXNMV3J0Z1hNcERoUElHZzA1b19Fd1NfMG5KcVVmYThFMElTdk5lbEU1aGZseERxX1NTRG1FaGZhd1FBWHFqV1RxVkZxVTJIS1VtblRfSTctWEhnNC1tSURDVW9WQjZfSTdza2hybEdsNFhhdkFYSlRJV2RPX2JKLWE4ZmU5OW0tckFmdTM1d1hnZUtzUGw4MWFGLUhiNnZUV21EV04tQzNoelZFMF8waG5wdl85YkxhQzY0MFBLVWVKY204MkdxcEp2ZzdCaHJERGM?oc=5",
+        "time_str": "2026-12-16 20:18",
+        "timestamp": 1797423509.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "國民黨團叫板鄭麗文放權 要求讓總統候選人提名不分區立委名單、明年3月完成提名 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/605801",
+        "time_str": "2026-12-16 20:19",
+        "timestamp": 1797423540.0
+      },
+      {
+        "source": "三立新聞網",
+        "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
+        "title": "國民黨團發共同聲明：明年3月中完成總統候選人提名、藍白應全面合作 - 三立新聞網",
+        "link": "https://www.setn.com/news/1956870",
+        "time_str": "2026-12-16 20:27",
+        "timestamp": 1797424020.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "國民黨團選後首開黨團大會 促明年3月中旬前確認總統人選、啟動藍白合 - 上報",
+        "link": "https://www.upmedia.mg/tw/focus/politics/277131",
+        "time_str": "2026-12-16 20:37",
+        "timestamp": 1797424620.0
+      },
+      {
+        "source": "上報Up Media",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "國民黨團選後首開黨團大會 要求明年3月中旬前確認總統人選、啟動藍白合 - 上報Up Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wRjh6NlluX0stS3RLeUc1N0J2bmtuT2dKVWRmMEpZeGwtWG5LVEYxVDc2blk5bzJjOFJMcE1TcXZSbDFuc1UtaEZqWGwxSTEwS1g0eUd6MFoyRHc?oc=5",
+        "time_str": "2026-12-16 20:42",
+        "timestamp": 1797424920.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "藍黨團攤牌！明年3月須提名總統候選人 跟黨中央共提不分區名單 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/315668",
+        "time_str": "2026-12-16 20:49",
+        "timestamp": 1797425340.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "國民黨中央不甩黨團決議？拒絕總統候選人主導不分區：要尊重制度 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6901403",
+        "time_str": "2026-12-16 21:44",
+        "timestamp": 1797428640.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "黨團要求3月總統提名「準架空」鄭麗文國民黨：制度不該因人而設| 政治焦點 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/315673",
+        "time_str": "2026-12-16 21:59",
+        "timestamp": 1797429563.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "被藍委突襲！要求3月中完成總統提名　國民黨：制度不該因人而設 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261216/3290007.htm",
+        "time_str": "2026-12-16 22:01",
+        "timestamp": 1797429660.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "立院黨團聲明觸及不分區提名權限 國民黨：制度應受尊重不該因人而設 | 晏明強 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GRUJpRTlva1lEb3d0WDBobk40TzhEZWtvNlRqVEpPVWdSRHNvRS14X3BmME80bHNZbnRoNG5KdGxJRm00blNQZmxpX1ZWQQ?oc=5",
+        "time_str": "2026-12-16 22:17",
+        "timestamp": 1797430620.0
+      },
+      {
+        "source": "台視新聞網",
+        "bias_tag": "商業綜合／傳統老三台",
+        "title": "黨團要求明年3月提名總統參選人 國民黨中央：制度不該因人而設 - 台視新聞網",
+        "link": "https://news.ttv.com.tw/news/11512160003300W",
+        "time_str": "2026-12-16 22:18",
+        "timestamp": 1797430727.0
+      },
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "聯手架空鄭麗文！國民黨團促交不分區提名權 黨中央冷回 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5675070",
+        "time_str": "2026-12-16 22:25",
+        "timestamp": 1797431100.0
+      },
+      {
+        "source": "民視新聞網",
+        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+        "title": "鄭麗文見盧秀燕\"牽手打氣\" 國民黨團籲:明年3月完成總統提名－民視新聞- 民視新聞網 - 民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aOHRwcnltUXItUmwxWDhGWjBEbktCLWNQMTJXM1JWcC14LUhpMlVndmRrMGdEVjdEWE1MbGUtUGp5XzlCN1VEYlBkVTJ5VXRWRjFUclBGZm1SS0U0Wnl3NklEN1M4LWM?oc=5",
+        "time_str": "2026-12-16 22:29",
+        "timestamp": 1797431384.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "藍委喊話「3月中完成總統提名」　國民黨籲回歸黨章：制度不該因人而設 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sRkVRb0ZCVWVJcHZESGFxb29qMlNpbnBlMXZic3NaNjlYWlpaZGNXX3kyY2x2RTdMczlFeGN4TmI1cXpTUXcxTNIBTEFVX3lxTE1yMmNMQ0FfNGpBVnliU1hWNDJHSnlUWG9jaEljMTh1LUZaN3Zfem5OSGF4UFo4eDJZZ3JXUWVCc19NN2RGV1puOFZoWDI?oc=5",
+        "time_str": "2026-12-16 22:31",
+        "timestamp": 1797431460.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "黨團決議明年3月中前提總統參選人 藍：制度不該因人而廢 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9944784",
+        "time_str": "2026-12-16 22:54",
+        "timestamp": 1797432840.0
+      },
+      {
+        "source": "TVBS新聞網",
+        "bias_tag": "泛藍／商業綜合傾向",
+        "title": "藍委發難「明年3月提名總統人選」 國民黨發聲：回歸黨章不因人設事 - TVBS新聞網",
+        "link": "https://news.tvbs.com.tw/politics/4066357",
+        "time_str": "2026-12-16 23:05",
+        "timestamp": 1797433500.0
+      },
+      {
+        "source": "TVBS新聞網",
+        "bias_tag": "泛藍／商業綜合傾向",
+        "title": "不忍了！傅崐萁率藍委發共同聲明：明年3月中前提名總統人選 - TVBS新聞網",
+        "link": "https://news.tvbs.com.tw/politics/4066353",
+        "time_str": "2026-12-16 23:05",
+        "timestamp": 1797433500.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "藍黨團促明年3月提名總統候選人 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Y0R6aGJFR01TYkIyLW1OTk41NUtianBJYklhdTBOSXNPUklmRDVyYTl6Y0k0LW8zbDQtX0dtZmRIYWgwemtMMngxclU3U19MdGxTcm90UC1qU0JLajhPa0ZZMnlhb2dUaUpN?oc=5",
+        "time_str": "2026-12-17 04:10",
+        "timestamp": 1797451800.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "藍委突襲「3月中完成總統提名」國民黨：制度不該因人而設 - 東森新聞",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WXzlmMzFNdkkwNFVPSm9STWdjUzdzMHNJU1ZUYW02eTNLc3kzUHNKX2tzNmtuTFdDeGZ0VDNlRnFOMXd1bHVOajdMY3FybmgwaXVpQVNhRQ?oc=5",
+        "time_str": "2026-12-17 07:20",
+        "timestamp": 1797463200.0
+      }
+    ]
+  },
+  {
     "id": "20261216_1845",
     "date_str": "2026-12-16 18:45",
     "period": "晚報",
@@ -7638,205 +7912,6 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85alpndURuTjliWENQZy16WG52U0pITE1lSzZnRGl2X3VnZG9FVGxieW5Gc1NncTRpVnFCckttMUlORVJvT1d1OS1HT091Y0E50gFWQVVfeXFMTnV2dGlUVlRDak4wcE9BNklFZTlsOWJkQTVpVGZYbUZ2alVyTTRfNUxKdzhtU2NFUF8yNThvZEhfbjM1eEJicWtyQ19iQkktV2JFTEhKMkE?oc=5",
         "time_str": "2026-12-07 10:57",
         "timestamp": 1796612233.0
-      }
-    ]
-  },
-  {
-    "id": "20261207_0745",
-    "date_str": "2026-12-07 07:45",
-    "period": "早報",
-    "topic": "核廢 國民黨",
-    "article_count": 21,
-    "fulltext_count": 6,
-    "excerpt_count": 6,
-    "fetch_stats": {
-      "google": 25,
-      "bing": [
-        7,
-        6
-      ],
-      "bing_new": 9,
-      "relevant": 21,
-      "dropped": 13,
-      "relevance": "ai",
-      "fetchable": 11,
-      "tried": 8,
-      "page": 6,
-      "summary_only": 0
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：核廢 國民黨\n**【多方對照事實摘要】**：廢除非核家園公投以743萬票通過後，行政院長卓榮泰表示將依法修法，但稱須尋求更高社會共識，引發國民黨痛批傲慢並要求道歉。國民黨立委與文傳會主委指責卓揆將行政權凌駕民意，並擬推動修法以「低碳」取代「非核」。新北市長當選人李四川亦質疑「更高共識」如何執行。行政院則回應遭斷章取義，重申核安、核廢與社會共識三原則。\n**【議題主導陣營】**：🟦 藍營主導戰場｜藉743萬公投結果砲轟閣揆傲慢並擬推動修法\n**【當事人表態對照】**：\n- 🏛️ 行政院長 卓榮泰：行政機關受公投約束將提修法，但重啟核電與廢非核仍須尋求更高社會共識，重啟核二、核三及SMR皆為選項（見ETtoday、TVBS新聞）。\n- 🟦 國民黨文傳會主委 陳以信：痛批743萬民意遭閣揆指為多餘，要求卓榮泰公開道歉，並應提案刪除「非核家園」規定（見聯合新聞網、Newtalk新聞）。\n- 🟦 新北市市長當選人 李四川：質疑卓揆所稱的「更高社會共識」究竟要透過什麼方式達成與執行，並強調核二安全無虞即可重啟（見中時新聞網）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | UDN、聯合新聞網、TVBS新聞、中時新聞網、工商時報、經濟日報、udn | 強調廢非核公投獲743萬票，批評卓揆稱「公投多餘」與「需更高共識」是行政傲慢，並報導國民黨將修法以低碳取代非核（見聯合新聞網、中時新聞網） | 賴政府無視700多萬民意與公投結果，執政團隊傲慢且試圖拖延核能政策重啟（見聯合新聞網） |\n| 泛綠傾向 | Newtalk新聞 | 聚焦於卓揆稱非核公投多餘引發國民黨不滿，報導國民黨文傳會主委陳以信要求卓榮泰向全國道歉（見Newtalk新聞） | 國民黨藉公投結果對行政院發動政治攻擊，要求閣揆道歉並檢討政策（見Newtalk新聞） |\n| 公媒／通訊社與商業綜合 | ETtoday新聞雲、NOWnews今日新聞、台視新聞網、堅料網、公視新聞網 | 平實記錄卓揆表示受公投約束將提修法及納入核二核三與SMR選項，並報導行政院批在野黨斷章取義（見ETtoday、NOWnews、公視新聞） | 政府依法面對公投結果並維持三原則，修法與否仍需兼顧社會共識與專業程序（見ETtoday、公視新聞） |\n\n- **🔍 同一事實，兩邊怎麼切？** 針對行政院長卓榮泰的國會答詢，泛藍媒體（如聯合新聞網、中時新聞網）高度聚焦於「公投多餘」、「需更高社會共識」等語句，將其詮釋為民進黨政府抗拒民意、行政傲慢；而公媒與商業綜合媒體（如ETtoday、公視新聞）則同時並陳政院強調的「行政機關受公投約束會提修法」以及「重啟核二、核三及SMR皆是選項」的完整政策妥協方向。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，藍媒標題雖強烈使用「冷處理」、「批行政傲慢」，但內文確實引用了卓榮泰發言及立委質詢原話，未見嚴重捏造。\n- **🧭 風向總評**：本時段由泛藍陣營全面主導議題設定，藉由743萬公投同意票的龐大民意基數，強力追打行政院長卓榮泰的「社會共識說」與「公投多餘」爭議；綠營媒體聲量相對單薄，僅零星跟進回應，形成明顯的單邊議題推動現象。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體集中火力批評卓揆的「更高社會共識」與「公投多餘」說法，卻較少深入探討政院重申的「核安無虞、核廢有解、社會共識」三原則中，針對「核廢有解」具體場址難尋的行政難題(見聯合新聞網報導)。同時，對於政院已明確表達「受公投約束將於兩年內提修法」與「重啟核二、核三及SMR為選項」的妥協方向報導較為淡化(見ETtoday、TVBS新聞報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠陣營本時段聲量極低，僅由Newtalk單點報導國民黨要求道歉，完全漏掉在野黨具體提出將修法以「低碳家園」取代「非核家園」的立法動作與預算中心報告(見聯合新聞網報導)。此外，亦未呈現公媒與商業媒體所揭露的中選會主委游盈隆針對公投後兩年內修法機制的說明(見ETtoday新聞網報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-01由ETtoday率先報導卓揆於立院受訪時回應743萬人廢非核公投將提修法；12-02Newtalk與NOWnews跟進報導卓揆稱公投多餘與政院反擊斷章取義；12-03起聯合新聞網與中時新聞網全面擴大報導，藍委痛批傲慢、李四川質疑共識執行；12-04至12-07各家媒體（TVBS、工商時報、公視、經濟日報）持續報導核二核三重啟選項與國民黨修法計畫。\n- **🔗 真正消息源頭判定**：源自2026年11月28日「廢除非核家園」公投（第22案）以743萬票通過後，行政院長卓榮泰於立法院接受立委（如王育敏、羅明才）質詢時的公開答詢內容。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水攻防中皆忽略了立法院預算中心報告所點出的核心困境——「核廢最終處置場10年未定」這一客觀法規與工程上的難解之題，僅著眼於政治表態與修法口號。\n- **🛡️ 消息可靠度評分**：84分\n  - **具名來源（23/25分）**：核心說法來自行政院長卓榮泰、立委王鴻薇、賴士葆、羅明才、文傳會主委陳以信及新北市長當選人李四川等具名公開發言。\n  - **跨陣營共識（21/25分）**：公投通過結果與閣揆答詢內容獲各陣營媒體共同證實，但對發言意涵解讀具明顯政治立場差異。\n  - **具體數據與文本（25/25分）**：明確引用743萬4677票、公投法第22案、修法期程及具體法案名稱（環境基本法、氣候變遷因應法）。\n  - **單一來源風險控管（15/25分）**：綠營媒體報導極少（僅1篇），呈現單邊陣營推動熱度的現象，對執政黨說法的交叉比對稍顯不足。\n  - **查證結論**：公投結果與閣揆針對修法及共識之發言屬「已確認事實」，但針對閣揆是否意指公投多餘則屬「政黨攻防與解讀差異」。",
-    "sources": [
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "743萬人要廢非核家園 卓揆點2方向：行政機關受公投約束會提修法 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261201/3281535.htm",
-        "time_str": "2026-12-01 14:59",
-        "timestamp": 1796108340.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "卓揆昨談廢非核家園公投稱多餘 國民黨要求向全國道歉 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-02/1074906",
-        "time_str": "2026-12-02 09:31",
-        "timestamp": 1796175060.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "卓榮泰稱「公投多餘」？行政院批國民黨斷章取義重申三原則 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6897731",
-        "time_str": "2026-12-02 23:42",
-        "timestamp": 1796226120.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "「廢非核家園」公投過關⋯卓揆冷處理 藍委批行政傲慢 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125076/9916548",
-        "time_str": "2026-12-03 00:00",
-        "timestamp": 1796227200.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "公投過關／廢非核冷處理 藍委批行政傲慢 - 聯合新聞網",
-        "link": "https://udn.com/news/story/7266/9916548",
-        "time_str": "2026-12-03 00:00",
-        "timestamp": 1796227200.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "卓榮泰稱廢核仍需更高社會共識 李四川反問：共識怎麼執行 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261203003751-260407",
-        "time_str": "2026-12-03 08:11",
-        "timestamp": 1796256660.0
-      },
-      {
-        "source": "工商時報",
-        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
-        "title": "廢非核家園公投通過，賴政府應從善如流 - 工商時報",
-        "link": "https://www.ctee.com.tw/news/20261204700052-439901",
-        "time_str": "2026-12-04 00:00",
-        "timestamp": 1796313600.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "重啟核能論戰！卓榮泰：需最高共識 李四川嗆怎麼執行 - 台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hR3NxNElrdThGd2lMRVRYWjZnRmR6WlBhRlM5UTRqM3IwN3JEYVAxVFlaNGw4bnEzRFdHNDhscmIxbXZQdThhVUE2N2F2TlY5UVZlU3dQNA?oc=5",
-        "time_str": "2026-12-04 12:20",
-        "timestamp": 1796358012.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "廢除非核公投過關 卓榮泰：核二核三再啟用與SMR納選項 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGM2M5ZW9Yb0dDZWp1Vk5QbjJQdkUzZm5oeHdlMW5oc2tpckdwZ2p6VWtISEVpek94T0l4OEkzRWRvSUdLU3hWUE4xcXRLVWJS0gFWQVVfeXFMT0xoVjRpOWRIRWFSYWtMVGdHYnlHQzY4UFVSU2VoSkEzVmI0cGI0V3pLUXFhdmVxNVJ3WC1rWUp1dFo3VUx4U0lKU2UxV2hrXy1NS0txN2c?oc=5",
-        "time_str": "2026-12-04 12:48",
-        "timestamp": 1796359680.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "廢非核家園公投通過！卓揆鬆口：重啟核二核三、SMR皆是選項 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4060693",
-        "time_str": "2026-12-04 14:17",
-        "timestamp": 1796365020.0
-      },
-      {
-        "source": "堅料網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "超過六成民意要求重啟核電 台灣當局卻稱「公投多餘」拖延 島內痛批 - 堅料網",
-        "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNMUp6Szg1eUZpR01ER01La25od292aXhXUXU4TFliUkxaWEhrT3BkZTlpNUl1SnpmQW56Q1Jua2c1dXJRLTNma3k2X2tEaFpxd1pPaGh5V0JnZDlUUTN1X0hVcVRVLS00cnUzbkxqVXVSYnlsWEFzLWVzMUZrWDE2T0ZYU3Fyd0hEbGpKdHphRWtVdDk4UzB6VUxjOUFOUUxPcXUzOUFIaC11REJob1ZfY2kzTngydksybWVSZ1VCSW5wVzRLdFV1RTFuNEI3aVFvaVp4M0Jwbnpvd1ZTSWJ3YU14Nkg3M3Vybm81Zk1yVFhIeXFFZkhYRTZEZlZkbUhpckhKdkF6OHVyQk55V19ydzZxeHlibS1ycTdrNUt1Mk0xd1lHZkluN0Q2ZXkzRTJmRUVtSWQ3dHRiTDNIdUZaSWp2LWU3UEJFZ2VCc1RYT2FEVVJmNm1uckVtT3dVMUVMMDVJS0dkWVFkZWtMakE?oc=5",
-        "time_str": "2026-12-04 15:00",
-        "timestamp": 1796367600.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "民進黨要拆神主牌？「廢非核家園」公投743萬票挺 中選會公告了 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45dDF2MGVraTB5M3E2bWM1Q2FSdnJLVW9CX1Vnazd6RHlRRnBPMUFzYVZPenpTbTJfZE1vWW14T0xLRXVTZXhUY1p4X0dManJQRDJZ?oc=5",
-        "time_str": "2026-12-04 18:57",
-        "timestamp": 1796381820.0
-      },
-      {
-        "source": "公視新聞",
-        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
-        "title": "因應公投卓揆指須凝聚共識修法 重啟核二、核三及SMR納選項 - 公視新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12V1NKRDhhNVJSNkNUUVQ3UVFIdkVXQ0FOUk9sWm9udXN6US12dFZTbXpNY3NyVnFYM0FpRHRCU0VzbjZzeG5rcEtfSzhjTzQ?oc=5",
-        "time_str": "2026-12-04 20:52",
-        "timestamp": 1796388775.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "【即時短評】「巧芯留言我就入黨」？ 國民黨掀起「脆上的逆襲」 | 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zVlNndkFLOHBJeUVHUFNTOEZvWG5CNVU5TXN6aHdSWFRTSko1dzVSOVloM0VoLXhwWDRoWjE3MzlvX2ZaOGtocV9mcFVPb2da?oc=5",
-        "time_str": "2026-12-06 06:34",
-        "timestamp": 1796510067.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "新聞眼／民進黨不拆彈 廢核戰火延燒2028 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9923808",
-        "time_str": "2026-12-06 10:00",
-        "timestamp": 1796522400.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "公投過關…國民黨將修法 以低碳取代非核 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9923807",
-        "time_str": "2026-12-06 10:00",
-        "timestamp": 1796522400.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "公投過關…國民黨將修法 以低碳取代非核 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55THQ3SERHVFN5UEo3bmY1d2hyelRVU0hpX2M1OHF1OGxUY1YxUDBlQ0dLWmVNN2dFVzc3SWVrMFBOQzVOTllFRGpBbGVHNEs00gFWQVVfeXFMTXJpdjd4VHVxSkh2RHk1MHJGdHBVUG90cndabUk3blhSWVZzWnluOEV0WjhpaTVSM0RVRGlrNkNaUVo0YjNvS3BuVmJhbEYwUWViTGlJMGc?oc=5",
-        "time_str": "2026-12-07 00:00",
-        "timestamp": 1796572800.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "新聞眼／民進黨不拆彈 廢核戰火延燒2028 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nVEdXN2FISmNuY3hMelYtRG9IbHJhN2RTV21nUldWc1BEdzIteXFqNW1XMS0tQlFGakRBZzVjeEVvRHZLVXpkemgzSWU5alRQaWE00gFYQVVfeXFMT25OWGVnbktLcVRxYWRPWWxtSWxmbUFWY0oxNEd5Slp3N1ZQX181VXVidEpVelo0clZZenk4VnRyTjY0cEliNmhmb2ZDVWdISzVweFlGYlZqSQ?oc=5",
-        "time_str": "2026-12-07 00:00",
-        "timestamp": 1796572800.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "立法院預算中心報告：核廢最終處置場 10年未定 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lSTJtd0lfalpKX3B4TlN3OHAwME00d0oyRGVCRElJNGRKc1lyZDdYekd0VUh6XzNsdFl4cnl3dWszaWpKUnlfY1VmNWxLY1hMYXVj0gFYQVVfeXFMUEFVWUs3MmM3ZlNOSXBqTGFRZjVrVUoxdjdkbmdjaUxBWE5ZekxLMHR1XzR3bXB2QU5hSjZ1ZkhJVXpvTGRjQVZQaEFiYmVRXzVuWUpKNEhVYQ?oc=5",
-        "time_str": "2026-12-07 00:00",
-        "timestamp": 1796572800.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
-        "link": "https://money.udn.com/money/story/12622/9916647",
-        "time_str": "2026-12-07 00:44",
-        "timestamp": 1796575448.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "公投過關…國民黨將修法以低碳取代非核| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BRHRTUXJpYUNpNllKSGhBMTRxV0QwWDFlWWV6aFRrbmM2S3ZDVnpnUU9JUm9lTTVYVndwZzhyeExnd3dqZkFJdllPQ2ZlRTBYOE5HN1VB?oc=5",
-        "time_str": "2026-12-07 02:12",
-        "timestamp": 1796580739.0
       }
     ]
   }

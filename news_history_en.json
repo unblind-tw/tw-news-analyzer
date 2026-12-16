@@ -1,5 +1,163 @@
 [
  {
+  "id": "20261217_0745",
+  "date_str": "2026-12-17 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "總統提名",
+  "headline": "KMT Caucus Demands March Presidential Nomination as Central Office Resists",
+  "what_all_sides_report": "The KMT legislative caucus held its first post-election meeting and issued the Taiwan Must Win joint statement, demanding that the party complete its presidential nomination by mid-March 2027 and grant the presidential candidate a leading role in selecting party-list legislators and advancing pan-opposition cooperation. The party central office responded that the system should not be set or abandoned for specific individuals.",
+  "missed_if_blue_only": "The detailed administrative specifics emphasized by the central office regarding how working timelines—including nomination regulations, candidate eligibility, registration schedules, primary methods, and integration mechanisms—must undergo Central Standing Committee review.",
+  "missed_if_green_only": "The conciliatory remarks made by Cultural and Communications Committee Director-General Chen I-hsin (陳以信), who expressed gratitude for caucus colleagues' suggestions and stated that the central office and the caucus share common goals while maintaining an open and sincere attitude toward building internal consensus and promoting opposition cooperation.",
+  "nobody_explained": "Neither side explained the precise provisions in the current KMT party charter regarding presidential nomination timelines and party-list legislator nominations, nor did they clarify whether a caucus resolution possesses substantive binding legal authority over the Central Standing Committee under party rules.",
+  "source_trail": "The story started on 16 December at 12:25 when CTWANT reported remarks by Hsu Yu-chen (許宇甄). It developed further in the evening when KMT caucus whip Fu Kun-chi (傅崐萁) led legislators in releasing the joint statement after their caucus meeting.",
+  "reliability_verdict": "Core facts regarding the caucus resolution demanding a March nomination and the central office's response emphasizing institutional rules are confirmed through multiple named sources and cross-camp reporting. Interpretations regarding whether the move constitutes an attempt to bypass the party leadership remain political commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "TVBS",
+     "CTWANT",
+     "Storm Media",
+     "Economic Daily News"
+    ],
+    "summary": "Emphasised the legislative caucus's demands and the central office's response that the system should be respected and not bypassed for individuals."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "TaiSounds",
+     "SETN",
+     "FTV News"
+    ],
+    "summary": "Emphasised internal party friction and the caucus's joint statement as a move to marginalise the party leadership and demand control over party-list nominations."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "Up Media",
+     "FTNN",
+     "NOWnews",
+     "TTV",
+     "EBC"
+    ],
+    "summary": "Detailed the surprise move by KMT legislators demanding a mid-March presidential nomination and the central office's insistence on adhering to party rules."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 7,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "藍委發難「明年3月提名總統人選」 國民黨發聲：回歸黨章不因人設事",
+    "url": "https://news.tvbs.com.tw/politics/4066357",
+    "time": "2026-12-16 23:05"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "黨團決議明年3月中前提總統參選人 藍：制度不該因人而廢",
+    "url": "https://money.udn.com/money/story/7307/9944784",
+    "time": "2026-12-16 22:54"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "聯手架空鄭麗文！國民黨團促交不分區提名權 黨中央冷回",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5675070",
+    "time": "2026-12-16 22:25"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "黨團要求3月總統提名「準架空」鄭麗文國民黨：制度不該因人而設| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/315673",
+    "time": "2026-12-16 21:59"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "TTV",
+    "outlet_listed": true,
+    "title_zh": "黨團要求明年3月提名總統參選人 國民黨中央：制度不該因人而設",
+    "url": "https://news.ttv.com.tw/news/11512160003300W",
+    "time": "2026-12-16 22:18"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "被藍委突襲！要求3月中完成總統提名 國民黨：制度不該因人而設",
+    "url": "https://www.ettoday.net/news/20261216/3290007.htm",
+    "time": "2026-12-16 22:01"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Fu Kun-chi 補上 (傅崐萁)",
+   "Chen I-hsin 補上 (陳以信)",
+   "Hsu Yu-chen 補上 (許宇甄)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-17 07:45"
+ },
+ {
   "id": "20261216_1845",
   "date_str": "2026-12-16 18:45",
   "period": "晚報",
