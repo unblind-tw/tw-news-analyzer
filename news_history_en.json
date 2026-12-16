@@ -1,5 +1,189 @@
 [
  {
+  "id": "20261216_1845",
+  "date_str": "2026-12-16 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "立委補選",
+  "headline": "KMT and TPP Launch Nominations for Eight Legislative By-Elections",
+  "what_all_sides_report": "Following the local elections, eight regional legislative seats will hold by-elections in March 2027. KMT chair Cheng Li-wun (鄭麗文) announced the party's first nomination, recruiting Yang Chen-wu (楊鎮浯) to contest the Kinmen County constituency, and stated that other constituencies will consult the TPP and independents. Meanwhile, the TPP launched its nomination process for all eight by-election seats through its Central Committee, with secretary-general Chou Yu-hsiu (周榆修) emphasizing an open approach to party cooperation.",
+  "missed_if_blue_only": "Grassroots borough wardens and community groups urging councilor Cheng Kuang-fang (鄭光峰) to shoulder the race for the Cianjhen and Siaogang by-election, as well as DPP evaluations and discussions regarding Tainan and other constituencies and decisions by Lai Ching-te (賴清德).",
+  "missed_if_green_only": "Specific nomination details from the KMT Central Standing Committee regarding the recruitment of Yang Chen-wu, alongside evaluations on blue-white integration and internal polling from Changhua local figures such as Hsiao Ching-tien (蕭景田).",
+  "nobody_explained": "The specific dates for the resignation entry into force of the former lawmakers across the eight by-election constituencies and the exact voting schedule within the Central Election Commission's statutory deadlines have not yet been fully detailed in reports.",
+  "source_trail": "The story began on the afternoon of 15 December when Liberty Times reported on grassroots encouragement for Cheng Kuang-fang, followed by overnight reports from the United Daily News group and Newtalk. It expanded on 16 December as the KMT and TPP officially announced their candidate recruitment and nomination procedures.",
+  "reliability_verdict": "It is confirmed that both the KMT and TPP formally initiated their nomination processes for the eight legislative by-elections and that the KMT recruited Yang Chen-wu for Kinmen. Evaluations of cross-party integration and other candidate selections remain ongoing political developments.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "Storm Media",
+     "CTi News"
+    ],
+    "summary": "Emphasised the KMT swiftly finalising its first candidate and focused on coordination space and winning strategies for blue-white cooperation in constituencies such as Changhua and Kinmen."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "FTV News"
+    ],
+    "summary": "Focused on grassroots DPP efforts urging candidates like Cheng Kuang-fang to run and the TPP initiating its nomination process, presenting the ruling party's preparation alongside opposition moves."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "NOWnews",
+     "MNews",
+     "ETtoday",
+     "FTNN",
+     "Knews"
+    ],
+    "summary": "Reported that the KMT Central Standing Committee officially recruited Yang Chen-wu and that the TPP convened its Central Committee to launch nomination work under Chou Yu-hsiu."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "鄭光峰",
+    "en": "Cheng Kuang-fang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "周榆修",
+    "en": "Chou Yu-hsiu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "楊鎮浯",
+    "en": "Yang Chen-wu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蕭景田",
+    "en": "Hsiao Ching-tien",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 95,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 25,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 4,
+    "white": 0,
+    "neutral": 16,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "立委補選首區拍板！國民黨徵召楊鎮浯 鄭麗文：其他區也要徵詢民眾黨人選",
+    "url": "https://www.chinatimes.com/realtimenews/20261216002990-260407",
+    "time": "2026-12-16 06:27"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "立委補選開第一槍！國民黨徵召戰金門縣 楊鎮浯發聲：當仁不讓",
+    "url": "https://ctinews.com/news/items/M9n6grVmWR",
+    "time": "2026-12-16 02:56"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "佈局8選區立委補選！民眾黨啟動提名 周榆修談政黨合作：開大門走大路",
+    "url": "https://newtalk.tw/news/view/2026-12-16/1077295",
+    "time": "2026-12-16 00:21"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "支持者籲挑戰前鎮小港立委補選 鄭光峰：尊重黨中央整體布局",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5673556",
+    "time": "2026-12-15 16:42"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "國民黨將徵召補選金門立委 楊鎮浯：責無旁貸、當仁不讓",
+    "url": "https://www.cna.com.tw/news/aipl/202612160205.aspx",
+    "time": "2026-12-16 16:09"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "不等國民黨了！民眾黨啟動立委補選提名 成立工作小組「全面評估8選區」",
+    "url": "https://www.knews.com.tw/news/730759664C422B9D4D45A14FDCF34F19",
+    "time": "2026-12-16 14:15"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Cheng Kuang-fang 補上 (鄭光峰)",
+   "Chou Yu-hsiu 補上 (周榆修)",
+   "Yang Chen-wu 補上 (楊鎮浯)",
+   "Hsiao Ching-tien 補上 (蕭景田)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Cheng Li-wun 補上 (鄭麗文)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-16 18:45"
+ },
+ {
   "id": "20261216_1145",
   "date_str": "2026-12-16 11:45",
   "period": "午報",
