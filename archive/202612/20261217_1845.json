@@ -1,0 +1,278 @@
+{
+ "id": "20261217_1845",
+ "date_str": "2026-12-17 18:45",
+ "period": "晚報",
+ "topic": "盧秀燕 行政院",
+ "article_count": 30,
+ "fulltext_count": 5,
+ "excerpt_count": 6,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 7
+  },
+  "google": 34,
+  "bing": [
+   6,
+   3
+  ],
+  "bing_new": 4,
+  "relevant": 38,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 7,
+  "tried": 7,
+  "page": 5,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 1,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：盧秀燕 行政院\n**【多方對照事實摘要】**：台中市長盧秀燕即將卸任，於17日專程北上出席行政院會道別，感謝行政院長卓榮泰團隊8年來對台中的支持與協助，並以中火「增氣拆煤」為中央地方合作範例；交通部則針對盧秀燕提及「中捷藍線審查7年」發布聲明澄清，強調實際審查期間不到3年且積極增加補助。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜以盧秀燕卸任動向與中捷藍線審查時效為核心交鋒\n**【當事人表態對照】**\n- 🟦 盧秀燕：政治是一時、建設是長久，卸任前全心奉獻台中，25日以後為台灣與中華民國奉獻。\n- 🏛️ 卓榮泰：肯定台中8年施政與韌性演習成果，盼在均衡台灣理念下持續借重其地方治理經驗。\n- 🏛️ 交通部：反擊中捷藍線審查7年不符事實，強調實際審查期間僅約2年10個月並積極增加補助。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n- 泛藍傾向 | UDN、中天新聞網、聯合新聞網、CTWANT、TVBS新聞、聯合影音、工商時報、中時新聞網 | 強調盧秀燕卸任前對台中的建設回顧與「政治是一時，建設是長久」之感言，並聚焦其與黨內對話及卸任後動向（見CTWANT報導） | 盧秀燕具備跨區域治理高度與全國格局，卸任後動向備受藍營期待。\n- 泛綠傾向 | 自由時報、鏡報、民視新聞網 | 聚焦行政院長卓榮泰對台中城鎮韌性演練與8年施政的肯定，凸顯中央對地方的支持與合作典範（見鏡報報導） | 中央與地方合作成效來自行政院長期支持，施政成果非單一首長之功。\n- 公媒／通訊社與商業綜合 | CMoney、臺灣導報、信傳媒、yesmedia、LIFE 生活網、上報Up Media、ETtoday新聞雲、NOWnews今日新聞、新華報導、壹蘋新聞網、大紀元、FTNN 新聞網 | 綜合報導盧秀燕赴政院道別、與鄭麗文會面談及藍委焦慮，並納入交通部針對中捷藍線審查時效的澄清反擊（見FTNN新聞網報導） | 提供多方說法與交通部之事實澄清，平衡地方首長說詞與中央部會回應。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對盧秀燕提及中捷藍線審查一事，泛藍與商業媒體多聚焦於盧秀燕向行政院道別及細數地方建設爭取過程（見聯合新聞網報導）；而商業與財經綜合媒體如FTNN新聞網則同步並重刊登交通部的正式反擊，強調「中央審查期間不到3年並非7年」，凸顯中央部會對審查時效的澄清與補助支持。\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：本時段由泛藍與商業媒體主導議題設定，聚焦於盧秀燕卸任前的政治表態與中央地方互動，綠營與公媒則透過行政院長談話及交通部澄清平衡相關建設爭議。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：交通部針對中捷藍線審查時效公開澄清「中央審查期間僅約2年10個月，並非外界所稱7年，且主動協調增加補助」之具體數據，泛藍報導較少提及（見FTNN新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：盧秀燕與國民黨主席鄭麗文會面談及「司法追殺在野黨」及國民黨40位立委連署對2028感到著急焦慮等政治幕後細節，泛綠報導未深入著墨（見ETtoday新聞雲、信傳媒報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月16日晚間由信傳媒率先發布「25日以後為台灣奉獻」之政壇觀察導向報導；17日上午隨著台中市長盧秀燕親自出席行政院會，聯合新聞網、CTWANT、yesmedia等泛藍與商業媒體接力發布道別與表態新聞；隨後下午交通部針對中捷藍線審查時效發布澄清，FTNN新聞網等網媒隨即跟進平衡報導。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自台中市長盧秀燕於2026年12月17日上午親自出席行政院會受訪，以及其先前接受《中國時報》專訪與會見國民黨主席鄭麗文後的公開轉述。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在聚焦盧秀燕個人動向與中央地方合作時，皆未深入探討中捷藍線後續經費暴增近千億元後的具體中央與地方財務分攤比例細節。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自盧秀燕本人、行政院長卓榮泰及交通部正式記者會發言，具名且來源明確。\n  - **跨陣營共識（22/25分）**：盧秀燕出席行政院會道別及雙方肯定中火合作為藍綠媒體共同證實，惟中捷藍線審查時效存在中央與地方認知落差。\n  - **具體數據與文本（22/25分）**：報導包含中捷藍線核定年份、審查月數及中火增氣拆煤具體期程等數據。\n  - **單一來源風險控管（21/25分）**：部分政治密會細節依賴會後轉述，但重大公開行程與部會聲明皆有正式官方紀錄可資對照。\n  - **查證結論**：盧秀燕卸任前赴政院道別及「為中華民國奉獻」之表態屬已確認之公開事實；至於中捷藍線審查時效與經費爭議，則為地方政府與交通部各自依據審查流程之不同詮釋。",
+ "sources": [
+  {
+   "source": "信傳媒",
+   "bias_tag": "商業綜合／財經與政壇觀察導向",
+   "title": "「25日以後為台灣奉獻」 盧秀燕先向政院道別再與民意「對頻」 - 信傳媒",
+   "link": "https://www.cmmedia.com.tw/home/articles/64482",
+   "time_str": "2026-12-16 21:50",
+   "timestamp": 1797429000.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "卸任前出席行政院會道謝 盧秀燕稱「政治是一時的、建設是長久的」 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9946551",
+   "time_str": "2026-12-17 02:50",
+   "timestamp": 1797447000.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "盧秀燕表態了：卸任後為台灣、為中華民國奉獻 - CTWANT",
+   "link": "https://www.ctwant.com/article/511738/",
+   "time_str": "2026-12-17 08:03",
+   "timestamp": 1797465780.0
+  },
+  {
+   "source": "yesmedia",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕卸任前赴行政院致謝 卓榮泰肯定台中8年施政成果 - yesmedia",
+   "link": "https://www.yesmedia.com.tw/%e7%9b%a7%e7%a7%80%e7%87%95%e5%8d%b8%e4%bb%bb%e5%89%8d%e8%b5%b4%e8%a1%8c%e6%94%bf%e9%99%a2%e8%87%b4%e8%ac%9d%e3%80%80%e5%8d%93%e6%a6%ae%e6%b3%b0%e8%82%af%e5%ae%9a%e5%8f%b0%e4%b8%ad8%e5%b9%b4%e6%96%bd/",
+   "time_str": "2026-12-17 08:07",
+   "timestamp": 1797466020.0
+  },
+  {
+   "source": "CMoney",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "親赴行政院會道別盧秀燕談下一步：每個人都該為自己的國家貢獻- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHbmxDM0ZZdlJmdy1tanVtaUZ6aS1KWFdRNmw3MHJTeDVhOG9FMzRIQ3N1QmEySFNsMXNzZVA2ZzVNQWo5RjhoSllpNWVlbU1nN1Q1ckowakg?oc=5",
+   "time_str": "2026-12-17 10:19",
+   "timestamp": 1797473948.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "出席行政院會盧秀燕：向部會首長道別和道謝| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoMXNXVk9mMk9POHRGbERZVUp5N3RMT2RJTmpzdWM1X2Q1RHpzVjcwaHM2UGl5R3ZuTVBfRGdtcy0zN2l6emNTUUozNjE1TUdmakNOUnpMZkI?oc=5",
+   "time_str": "2026-12-17 10:23",
+   "timestamp": 1797474203.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "市長任內最後一次行政院會 盧秀燕：專程道謝與道別 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSDNDekhQSUxjVkRyUlhobkk4clNZeGdaZU8zcVFCeFdMQ2pQVW1TeUV5MEFxMVdMVHRQWWhBQUd1YTMwOTk3ZnEtNnFqMXVteDNF?oc=5",
+   "time_str": "2026-12-17 10:35",
+   "timestamp": 1797474922.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "市長任內最後一次行政院會 盧秀燕：專程道謝與道別 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPQXJvNE5kN29BR2dZYWdIVXpqc2RQWDlUME1ocjVXWmRPTXFtZWxlQ3JyWFMtR0twVW1zTjNyNFpPQ1pZOG1BTzBMZkViRldnYnNvdEJtRkpfYm0zUUIzYzZhVGxQTjkta21OaHE3R2JrSUVTMWtJaTN5VzVLTmlObG91eXRxUTZ3MnFDdm81SUtZLXlMX0RQVXlKUTdpVnMtOTQyT0l5MkZEbEVnd09naktQQkZtUVNVTEpNSWVQdWdaY252OFVVZUR1ZC1Qaktqejdzbm5ab1RKM0dGMEZHc25QMWc5aHBvd3pIb0dCazRWcVBzR2JhUnZhLWFaSnp3dnNYamlJVmU5NHFwUG9iQnF4cXM2WkRPWlZnalRGaDhnWU5iZXhpMTBpR1MtYU5RN3Etd3FxLUwwN0ZZX0ptbEVjbmpaR3dZVUhpV2ZQZkNCUQ?oc=5",
+   "time_str": "2026-12-17 10:35",
+   "timestamp": 1797474922.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "卸任前赴行政院會道別盧秀燕：感謝過去8年對台中市的協助| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNMzJ6bldyeTlKc1BhNHM3czJmSVA3clZUYTAyMEdyXy10QnRuZmdfRS0za0M5SjU2d09VUlNHT3pOcGFGbV9jRHVRbHZ6ZzduaTZVX3F5NXM?oc=5",
+   "time_str": "2026-12-17 10:38",
+   "timestamp": 1797475086.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "國民黨團欲架空鄭麗文？ 盧秀燕認2028「立委著急焦慮」 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03eFZxREZpcEQtdkEyc1ZJeVRkaDhyWDAwa191OURaNGhiR2VadVhIbTBtSmN1SHBVTHl4X3dZdFRoR3oyVThpOXJpX2thNE1QeGtFUkl2dDhTeVE?oc=5",
+   "time_str": "2026-12-17 10:43",
+   "timestamp": 1797475380.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "見鄭麗文「總統一個字都沒談」　盧秀燕曝40藍委連署很著急焦慮 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oNl94Z2NDWHRtNEoxWm41S1MxOFpoYlJtenc0TEk4c2VfdzVpd012ajA1OTJpY19hVnYxX1R4RHlTV0Z4OWVXRmgzTmQ4ekhUTWZJakJqTEhSc1JDVlHSAUtBVV95cUxNNXh0dVpKdkVOZVAzVHlDeWE2bFlSZzJ2Q2pMTjIyT1VGb1o1TWdNRjlDY3h0aGZURWRDMFVCVTJzdlFQZG1qMGlhWjQ?oc=5",
+   "time_str": "2026-12-17 10:50",
+   "timestamp": 1797475800.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "與鄭麗文談了什麼？盧秀燕：沒有討論2028大選 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42eEl3ZTNMOVRldkhiMTlnMEFOak9KWFo1OE1qTkgzX0xZZ0ROQm1rSTR5RmU4eDhacGdzcExWX1Y3Zy03cWZPekkxek9TQ0F3dU5R?oc=5",
+   "time_str": "2026-12-17 11:13",
+   "timestamp": 1797477226.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "2028接班布局？密會鄭麗文引聯想 盧秀燕曝對話內容 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IVWxOSHFZT2J0Q3BnRng2OGtQUkFsUFdDTlExNWVzckgyU19nSFJqWUg4VVFIdGZFMjR0MFB0b3Z2dDNmcFNxbDN1dDdXUnE2V09Z?oc=5",
+   "time_str": "2026-12-17 11:15",
+   "timestamp": 1797477300.0
+  },
+  {
+   "source": "CMoney",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "卸任前赴行政院會道別盧秀燕：感謝過去8年對台中市的協助- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZZERPWmJDa3ZrRm9fNXNoT2JGb0hiOG9TWmo5amtqZ2lYUno3REItWWlnUzdIeHM2bnlRMWY1LVJ5ZGRiTzI1Q0tZcEpET0lHeEUxS1AycGY?oc=5",
+   "time_str": "2026-12-17 11:18",
+   "timestamp": 1797477507.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "「鄭盧會」談了什麼？ 盧秀燕稱聚焦2項議題、沒提總統大選 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0pfSy1QRzBIQmtGWXljcGFQM0JRYkVwNTlPdFVTVDR1RUZ3REpSV2NMa2pDSFphYmtYMV9rSGx4NXJIdjlWRXJVbVBmWWxmbmxNazNMWmhSNjBzLUJ1X3F5ZlZrU29MeWFHbkpTQUxCZVRid1kyNWFEZlA0X0lLc1FrdVFMdw?oc=5",
+   "time_str": "2026-12-17 12:10",
+   "timestamp": 1797480600.0
+  },
+  {
+   "source": "聯合影音",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "影／藍委擬架空鄭麗文提名權 盧秀燕：都是精英 對2028焦慮 - 聯合影音",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzQ001em9PSGsxMjhraEUwdmRMMEZ0czV0LXFPc09WejVjaWRFXzUyZ3dmQW9BRVVpWmRJTkZrdXQzMlZtRTFnUy1R?oc=5",
+   "time_str": "2026-12-17 12:57",
+   "timestamp": 1797483420.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "盧秀燕卸任前親赴行政院會致謝 卓榮泰：台中城鎮韌性演練是合作典範 - 鏡報",
+   "link": "https://www.mirrordaily.news/story/104516",
+   "time_str": "2026-12-17 13:14",
+   "timestamp": 1797484443.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "卸任倒數親赴行政院會盧秀燕：專程來道謝與道別| NOW政治 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxOXRWS3BHMGw5Y09mbGFMVHFMb05ZcU5zd2JzZVBfTmVoOXhCdHdmT3BFTm9wUERiOGVnclhqTFBXaHVCNjNnQjVQZw?oc=5",
+   "time_str": "2026-12-17 13:23",
+   "timestamp": 1797484990.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "是否代表藍營角逐2028大位？盧秀燕赴行政院會講這件事- 要聞 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lWUZzZk9YMUxDLU9GWEJOUDg1VDc4eVFkeTEtcndtZFZ1UllHdHY2YmU4QmkxMTRYS3F6eklmYzQ5Wlh0X0h6bDhZR1gyWHc3QkFVdThWREktS1c1QkdB?oc=5",
+   "time_str": "2026-12-17 13:29",
+   "timestamp": 1797485340.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "市長任期最後一次出席行政院會 盧秀燕感謝政院對台中支持與協助 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNTY0TS1DRHFaR2wxWldDa2sxb1lvVU5pcmpWMXRmbnJ6OUZBdmktRVJreW5yX29FdVFOQjlOQzRfUUhLcWpjQndTRmhlN2ptc29abzNwbFhtVUZqdFlfem9idm9ndDR0TEHSAW9BVV95cUxNRmQ2b2JQQzRkT0NoNUJJbWdZS3RBQkc2V0s1ekNtdjZwaHVpeEVvQ2I4ZDN5R2Mtc01KTnkyckRTcnNWNF9xbldPOS1nTE1aT0pvTWUxNnFZUnFfajdZYUMwMElXUjNYNlUwaUdmOUE?oc=5",
+   "time_str": "2026-12-17 15:17",
+   "timestamp": 1797491826.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "盧秀燕卸任前赴行政院會！親曝只做「這事」 卓榮泰回應了 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERmNHOFNrQ1JCdFFxTGM2QVVWN3ZOVWhBQTdEQ0lZd2pQeVJmenRXUnh0NEJzcmJ4QnN5eG9tN1RYY0xFQ1BEWHo4S3pYOFU2WXl5WmlRejVyRU9CdTA1VQ?oc=5",
+   "time_str": "2026-12-17 15:21",
+   "timestamp": 1797492089.0
+  },
+  {
+   "source": "新華報導",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "卸任前北上向中央道謝 盧秀燕以中火「增氣拆煤」見證中央地方合作成果 - 新華報導",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83MGZoWmxyMDNOXzB3Tk5kY1MzelFldXRwRTg3UWJHU2tQR29NeWRDdTB6d2dfb19VTlg0cW1FRU5yUkJHd3UtZVBBRnFYT202QTFJUnl6MU1TVEVSeG9GRFF4NEp6eFU?oc=5",
+   "time_str": "2026-12-17 15:55",
+   "timestamp": 1797494100.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "任內行政院會最終場 盧秀燕親出席 心繫中火「增氣拆煤」政策 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yXzdCNFBCSF9zQldxZzlkdmlXbXpjV2xXZTd4Sy03Mi0wT21Nb0JweWQ4TFBYTFFkOVliMTVGRE1mQ0dVc0V1TU9VVkhLM3NwUmNDZ2ttazNfV2l0OWpCY01CRmd2N0Q4UXBnVmNB?oc=5",
+   "time_str": "2026-12-17 16:17",
+   "timestamp": 1797495438.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "卸任前專程出席院會！盧秀燕道謝 卓揆邀首長為她加油 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261217/15C9ED1A06839B09BC41AECA32AB3708",
+   "time_str": "2026-12-17 16:30",
+   "timestamp": 1797496200.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "卸任前出席行政院會道謝盧秀燕稱「政治是一時的、建設是長久的」 | 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JajllTzZyN2lhQURvTEJjTXNlb3FUSkx3TzhQRWVVQ3AzTG5VZXczNzgzemh5YlNCYWk5cTNKYkVQNi1YZU1WSWp4X19FVTBOVEZnTjBR?oc=5",
+   "time_str": "2026-12-17 16:50",
+   "timestamp": 1797497444.0
+  },
+  {
+   "source": "大紀元",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "卸任前最後一次行政院會 盧秀燕：感謝中央八年協助 - 大紀元",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XTUJrZ3BFY2VSYlFTbFR1TkgtU01yZURvaTVnZWNCbEtNeHBSS1UxYWV5VmxjWkduRUtaRUdzX0FFNmlkMEJEMS1KalFnNm82R196RVFDY0o0ME5KVDB5U2RR0gFnQVVfeXFMUFNJbk5peF9LUjRrYVBUckMwclBCWmhNWXk3LWUzSUsyZmR1XzJ4R09hZWNqbjVfNU1TWm4xaVNTemZxUktyMldDS3hsbE51aWM3S29paU4ybDRxaGJtWl9wUzBtWFpFQQ?oc=5",
+   "time_str": "2026-12-17 16:51",
+   "timestamp": 1797497460.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "盧秀燕致謝卓榮泰「政治是一時，建設是長久」：懇請繼續愛護台中 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SRWF4RkxzSDR4eVByVERJRHhXWFVQLTlwYjU5dklkWHZtMFptMGZ1Vkk0MEJoclpOdV9lLVk3X1BQVTQzT3NmSmhuYWxKdHJvc01z?oc=5",
+   "time_str": "2026-12-17 17:19",
+   "timestamp": 1797499193.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "中捷藍線審7年？交通部反擊盧秀燕「不符事實」 中央還積極增加補助 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/606112",
+   "time_str": "2026-12-17 17:51",
+   "timestamp": 1797501060.0
+  },
+  {
+   "source": "臺灣導報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕卸任前出席行政院會 - 臺灣導報",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMZzVSZi1SVXFtVDE0ZFcyZlNHWE96Q3l1WDF4dHdlTk1VSHItbG9aNWpOTmh0WWY4UmZWdTNxOURRZGtmSTZjVU1nOWFna0xMby13TQ?oc=5",
+   "time_str": "2026-12-17 18:01",
+   "timestamp": 1797501680.0
+  },
+  {
+   "source": "臺灣導報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨立法院黨團提共同聲明 盧秀燕：國民黨菁英的焦慮 - 臺灣導報",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WQ1dsclFfd1piYkFBREpiMEpOZTNyV0d1YW9VRGRZWnZNTWpVZlgwNEZEMldQTjItWmNCM09mbzJLZzNBZlFLeUJrQk5GcWxyY3JWMw?oc=5",
+   "time_str": "2026-12-17 18:01",
+   "timestamp": 1797501682.0
+  }
+ ]
+}
