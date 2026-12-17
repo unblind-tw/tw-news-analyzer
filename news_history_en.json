@@ -1,5 +1,148 @@
 [
  {
+  "id": "20261217_1845",
+  "date_str": "2026-12-17 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "盧秀燕 行政院",
+  "headline": "Taichung Mayor Lu Shiow-yen Bids Farewell to Executive Yuan Ahead of Departure",
+  "what_all_sides_report": "Taichung Mayor Lu Shiow-yen (盧秀燕) attended her final Executive Yuan meeting to bid farewell and thank Premier Cho Jung-tai (卓榮泰)'s Cabinet for its assistance over the past eight years. Premier Cho thanked Lu for her administration and disaster resilience work in Taichung. Lu also commented on her meetings and discussions regarding national politics and upcoming roles.",
+  "missed_if_blue_only": "The Ministry of Transport and Communications clarified that the central government's review period for the Taichung MRT Blue Line took approximately two years and 10 months rather than seven years, and noted that it actively coordinated increased subsidies.",
+  "missed_if_green_only": "Lu Shiow-yen's meeting with KMT chair Cheng Li-wun (鄭麗文), where they discussed allegations of judicial targeting against the opposition and anxiety among 40 KMT legislators regarding the 2028 elections.",
+  "nobody_explained": "Neither side explored the specific financial sharing proportions between the central and local governments following the sharp increase in the Taichung MRT Blue Line's subsequent costs.",
+  "source_trail": "The story began on the evening of 16 December 2026 with a report by CM Media, followed by Taichung Mayor Lu Shiow-yen's public remarks at the Executive Yuan meeting on the morning of 17 December 2026.",
+  "reliability_verdict": "Lu Shiow-yen's attendance at the Executive Yuan meeting and her remarks are confirmed facts. Disagreements regarding the review timeline and budget for the Taichung MRT Blue Line reflect differing interpretations between the local government and the Ministry of Transport and Communications.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTWANT"
+    ],
+    "summary": "Emphasised Lu Shiow-yen's farewell remarks on political cooperation and infrastructure development, while highlighting expectations for her future political role."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Daily",
+     "FTV News"
+    ],
+    "summary": "Emphasised Premier Cho Jung-tai's praise for Taichung's governance and town resilience drills as a model of central-local cooperation."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Executive Yuan is Taiwan's Cabinet and is headed by the premier."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 21,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 4,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 5
+   }
+  },
+  "basis": {
+   "fulltext": 5,
+   "total": 30,
+   "note": "Full article text was read for 5 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕表態了：卸任後為台灣、為中華民國奉獻",
+    "url": "https://www.ctwant.com/article/511738/",
+    "time": "2026-12-17 08:03"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "卸任前出席行政院會道謝 盧秀燕稱「政治是一時的、建設是長久的」",
+    "url": "https://udn.com/news/story/6656/9946551",
+    "time": "2026-12-17 02:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕卸任前親赴行政院會致謝 卓榮泰：台中城鎮韌性演練是合作典範",
+    "url": "https://www.mirrordaily.news/story/104516",
+    "time": "2026-12-17 13:14"
+   },
+   {
+    "camp": "green",
+    "outlet": "FTV News",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕卸任前赴行政院會！親曝只做「這事」 卓榮泰回應了",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERmNHOFNrQ1JCdFFxTGM2QVVWN3ZOVWhBQTdEQ0lZd2pQeVJmenRXUnh0NEJzcmJ4QnN5eG9tN1RYY0xFQ1BEWHo4S3pYOFU2WXl5WmlRejVyRU9CdTA1VQ?oc=5",
+    "time": "2026-12-17 15:21"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "中捷藍線審7年？交通部反擊盧秀燕「不符事實」 中央還積極增加補助",
+    "url": "https://www.ftnn.com.tw/news/606112",
+    "time": "2026-12-17 17:51"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "卸任前專程出席院會！盧秀燕道謝 卓揆邀首長為她加油",
+    "url": "https://news.nextapple.com/politics/20261217/15C9ED1A06839B09BC41AECA32AB3708",
+    "time": "2026-12-17 16:30"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Cho Jung-tai 補上 (卓榮泰)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Lu Shiow-yen 補上 (盧秀燕)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-17 19:23"
+ },
+ {
   "id": "20261217_1145",
   "date_str": "2026-12-17 11:45",
   "period": "午報",
