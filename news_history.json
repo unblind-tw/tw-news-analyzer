@@ -1,5 +1,282 @@
 [
   {
+    "id": "20261218_0745",
+    "date_str": "2026-12-18 07:45",
+    "period": "早報",
+    "topic": "賴清德 國軍",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 1
+      },
+      "google": 35,
+      "bing": [
+        7,
+        11
+      ],
+      "bing_new": 13,
+      "relevant": 48,
+      "dropped": 0,
+      "relevance": "ai",
+      "fetchable": 15,
+      "tried": 9,
+      "page": 6,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：賴清德 國軍\n**【多方對照事實摘要】**：總統賴清德赴國防大學勗勉深造教育演講時，台下兩名海軍學院指參班上校學員因嘻笑聲過大遭當場點名起立訓斥，並點名校長唐華上將指示處置。事件引發朝野與社會熱議，國防大學隨後澄清兩位學員行止不當但總統已指示免予處分，總統府與賴清德本人則強調貫徹軍紀與軍人以身作則的重要性。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜執政方強調軍紀與統帥威儀，在野則質疑訓斥程序與軍紀定義。\n**【當事人表態對照】**：\n- 🏛️ 總統府與國防大學：強調三軍統帥重視軍紀與幹部以身作則，經總統指示兩名學員免予處分。\n- 🟦 國民黨（徐巧芯、陳以信等）：質疑三軍統帥當眾訓人作法，並反問學員究竟違反哪一條軍紀。\n- 🟩 民進黨與力挺方（黃智賢等）：批評軍官面對三軍統帥談話嘻笑失禮，強調貫徹軍紀之必要。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | TVBS新聞、UDN、風傳媒、中天新聞網 | 聚焦於賴清德當場點名訓斥與校長唐華臉色鐵青的互動，並引述國民黨說法質疑「違反哪條軍紀」（見TVBS新聞、中天新聞網報導）。 | 三軍統帥領導統御過當、當眾飆罵學員引發寒蟬效應與程序爭議。 |\n| 泛綠傾向 | 鏡週刊Mirror Media、三立新聞、鏡報、自由時報 | 強調總統重視軍紀與以身作則，並透過現役軍官與名嘴說法反擊在野黨，批評學員嘻笑是「犯大忌」（見三立新聞、鏡週刊報導）。 | 國軍高階幹部在正式演說中嘻笑嚴重失格，賴清德展現統帥威儀與紀律要求正當。 |\n| 公媒／通訊社與商業綜合 | FTNN 新聞網、ETtoday新聞雲、中央社 CNA、NOWnews今日新聞、鏡新聞、中華新聞雲／中華日報 | 平實還原總統點名過程、總統府回應及國防大學說明「總統已指示免予處分」（見中央社、ETtoday新聞雲報導）。 | 完整呈現事件全貌、校方處置與各方說法，平衡報導衝突與後續發展。 |\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對賴清德點名學員與唐華上將的過程，泛藍媒體如TVBS新聞與中天新聞網強調現場「場面一度相當尷尬」、「藍營怒：違反哪條軍紀」；泛綠與公媒如中央社與三立新聞則側重「總統指示免予處分」、「持續教育以身作則」，凸顯統帥既樹立紀律又兼顧寬容。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家皆如實報導賴清德點名學員、唐華上將回應及國防大學後續發布之「免予處分」決議。\n- **🧭 風向總評**：本波輿論由突發事件引發，泛藍陣營聚焦於統帥領導風格與軍紀界線的爭議，泛綠陣營則回防強調軍紀與國家安全意識，雙方在社群與政論版面激烈交鋒。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：國防大學與中央社報導指出，總統雖當場予以口頭糾正並要求校長重視，但隨後已明確指示校方對當事人「免予處分」，且強調後續重點在於持續教育與強化以身作則態度，藍白媒體對此後續處分指示與總統府發言人郭雅慧對軍紀與責任的完整說明著墨較少，見中央社、ETtoday新聞雲報導\n- **只看泛綠媒體的受眾盲點**：TVBS與中天新聞報導指出，國民黨文傳會主委陳以信與立委徐巧芯等藍營民代公開質疑三軍統帥非教育班長、當眾訓人是否符合軍紀規範，以及現場學員當場否認發笑的細節與立委的強烈反擊，綠媒報導較少深入呈現在野黨對程序與領導統御尺度的質疑，見TVBS新聞、中天新聞網報導\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：FTNN 新聞網於 2026-12-17 15:04 率先以網路即時報導發布賴清德在國防大學演說遭學員嘻笑並點名校長處置的消息；隨後 NOWnews、TVBS、鏡新聞等電子媒體於傍晚接力更新現場細節與總統府回應；晚間 19 時許國防大學發布新聞稿證實「總統指示免予處分」後，各陣營媒體與政論名嘴全面跟進評論與攻防。\n- **🔗 真正消息源頭判定**：本新聞源起於總統賴清德前往桃園國防大學進行不公開之軍官深造教育演說現場，經現場媒體與與會者訊息傳出後成為公開報導，並由總統府發言人及國防大學官方新聞稿進一步證實。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水攻防中，皆未深入探討國防大學指參班（指揮參謀班）學員的階級與深造教育訓練規範在軍事教育體制中的具體定位，以及國軍內部針對正式精神講話紀律的具體懲處法源依據為何。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法與後續處分均來自國防大學官方新聞稿及總統府發言人郭雅慧具名回應。\n  - **跨陣營共識（25/25分）**：事件核心經過（學員發笑遭點名、點名唐華上調、免予處分）獲泛藍、泛綠及中央社等公媒共同證實。\n  - **具體數據與文本（20/25分）**：報導包含具體時間、地點、身分（海軍學院指參班學員、校長唐華上將）及官方說法文本，惟現場對話細節多依賴轉述。\n  - **單一來源風險控管（20/25分）**：事件初期雖依賴現場即時訊息，但隨後已透過總統府及國防大學正式新聞稿獲得交叉驗證。\n  - **查證結論**：總統至國防大學演說遭學員嘻笑並當場點名、校長被詢問及後續指示免予處分均屬「已確認事實」；至於統帥領導風格是否過當及學員發笑主觀意圖，則屬於「各陣營政治解讀與評論」。",
+    "sources": [
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "國防大學演說2海院學員嘻笑！賴清德點名上將校長處置 總統府回應了 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/606019",
+        "time_str": "2026-12-17 15:04",
+        "timestamp": 1797491040.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "2少校訕笑被點名起身過程曝！賴清德離場前突轉折：別處罰他們 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6901604",
+        "time_str": "2026-12-17 15:34",
+        "timestamp": 1797492840.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "談挺國軍遭2少校訕笑！當場點名國防大學校長處置 賴清德回應了 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4066668",
+        "time_str": "2026-12-17 17:18",
+        "timestamp": 1797499080.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "演講遭台下2少校訕笑！ 賴清德親上火線回應：貫徹軍紀、期勉幹部以身作則 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/mm-20261217edi069",
+        "time_str": "2026-12-17 17:59",
+        "timestamp": 1797501540.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "談國軍加薪2少校笑出來！被賴清德點名起立 藍營怒：違反哪條軍紀 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4066760",
+        "time_str": "2026-12-17 19:01",
+        "timestamp": 1797505260.0
+      },
+      {
+        "source": "mirrordaily",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+        "title": "賴清德訓斥2海軍學員 國防大學：經總統指示免予處分 - mirrordaily",
+        "link": "https://www.mirrordaily.news/story/104631",
+        "time_str": "2026-12-17 19:16",
+        "timestamp": 1797506160.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "賴清德演說遇2學員訕笑當場點名 國防大學：總統已指示免予處分 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261217/3290644.htm",
+        "time_str": "2026-12-17 19:18",
+        "timestamp": 1797506280.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "賴清德國防大學致詞突糾正2學員 校方證實：總統指示免予處分 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Bbk5uVTZqOUJucUZHLVozRGs0a1NEcE81QzFpQzYwYnNRanNnbk8zbjBSMEt6MnRpNG1jZFRjMzVLQlAyZWdOZVVwZGdWZVpxdFFUVkN4aUx3WkE?oc=5",
+        "time_str": "2026-12-17 19:45",
+        "timestamp": 1797507900.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "2少校訕笑惹怒賴清德「被剌正」 國防大學曝下場：總統指示免予處分 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4066851",
+        "time_str": "2026-12-17 19:46",
+        "timestamp": 1797507960.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "當眾要求起立訓斥！賴總統台上演講「2學員卻訕笑」 國防大學：總統指示免罰 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GLVV6bUNwRFAzVXV6VFFYcVFWSDVBTFVYelpKSS1pTkJpRE9XTWlORWdScUczbm5GMzhIdGxOZ1liS3M0MThxZklDbkNSaTFDa3fSAVdBVV95cUxPcjlMUlhOR3I2SGV2Q1pCa1J4YmJPS0pVdFdwU3I4NUhRVllzSzF5bXFqR2swZGNGU1I1MEJ3X2lHUnd3UWVtRVUzODFCTHJRWVVZNVY0YjA?oc=5",
+        "time_str": "2026-12-17 19:46",
+        "timestamp": 1797507975.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "國防大學2學員笑太大聲打斷演講 賴總統親上火線發聲：貫徹軍紀 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16b0NDekFKQmtUQXc5NGZrYl8zaUFlb2xYTi0zQXh2d3V5eUlHcFphcVI1Ty10cGxyNEI5YWdaUm5RNXVNMGM2SUxtVDIzSHMyRmfSAVdBVV95cUxQQ2pjbFZINkt1RzRmQWdRdmxjTEpzVWxPTHY1S1M0Q081LThHTkNGMnN6OEpTMGlhdjNHVUItZF9pdU43R2pBaGtEaWlrWnBOYldqQzBrWEk?oc=5",
+        "time_str": "2026-12-17 20:10",
+        "timestamp": 1797509443.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "賴清德講挺國軍遭2學員笑出聲！Cheap一句話點出尷尬：現在全台灣都知道了 | 蕭宥宸 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TWWdkckR4SXQxSUppUFJHRjg2RW02S0VKdkhZcU1wVi1qOTBUdXY5OU9ScmlNUmUwWnU1R3NwZm4zaS1JZXA3Tm5hSDFSZw?oc=5",
+        "time_str": "2026-12-17 20:16",
+        "timestamp": 1797509760.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "軍校演說2學員嘻笑遭賴清德點名指正 國防大學：總統已指示免予處分 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/606139",
+        "time_str": "2026-12-17 20:20",
+        "timestamp": 1797510000.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "賴清德「電」嘻笑學官！國防大學發聲：行止不當 總統指示免予處分 - 中天新聞網",
+        "link": "https://ctinews.com/news/items/MyWkMRlGx6",
+        "time_str": "2026-12-17 20:45",
+        "timestamp": 1797511500.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "徐巧芯留言嗆賴清德 他「照樣造句」反擊 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1957628",
+        "time_str": "2026-12-17 21:11",
+        "timestamp": 1797513060.0
+      },
+      {
+        "source": "中華新聞雲／中華日報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "賴談提高軍人待遇 2海軍學員訕笑 - 中華新聞雲／中華日報",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzRTJJOXFwdGpZemJadkVkc01HOXVkc0Z3X2RCM05CakxZNHJoTmFBYlJpWHl4U1g0WFVQdHV1Ml83X1A5MmM5dW5rX2Zzd0kwZlE?oc=5",
+        "time_str": "2026-12-17 21:16",
+        "timestamp": 1797513361.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "賴清德電完2軍官親自發文！兩派留言互槓戰翻天：講笑話還不能笑 | 張大任 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CZFRPUzEtZFdrUkRVMWVLZkNGRG56UGZST2N2MGNaY0JVcWszdm9QRFFwZGVLcjhTdk5YWTYtSzN4UWRQVlIyeEhEQURldw?oc=5",
+        "time_str": "2026-12-17 21:39",
+        "timestamp": 1797514740.0
+      },
+      {
+        "source": "中央社 CNA",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "賴總統：重視貫徹軍紀期勉國軍幹部以身作則| 政治 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DajNQbEJGNVB5RmotWlNNZGpWOWNUNktTUEdIVzRTQUVEaHdXMkQzRlhjN0JjcE5IS3loMld0QU5lcmFRUFFscktyQkpYeC1YQkduNk1EOTBKdmR6U3Fn?oc=5",
+        "time_str": "2026-12-17 21:49",
+        "timestamp": 1797515340.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "賴清德演講提加薪學官發笑遭電！Cheap暗諷：就算很好笑也要憋 - 中天新聞網",
+        "link": "https://ctinews.com/news/items/dynyMg1enZ",
+        "time_str": "2026-12-17 22:26",
+        "timestamp": 1797517560.0
+      },
+      {
+        "source": "中央社",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "2學員嘻笑遭總統指正 國防大學：持續教育以身作則2學員嘻笑遭總統指正 國防大學：持續教育以身作則 - 中央社",
+        "link": "https://www.cna.com.tw/news/aipl/202612170331.aspx",
+        "time_str": "2026-12-17 22:26",
+        "timestamp": 1797517560.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "賴清德拉正2上校藍營開酸 黃智賢反問1句 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1957633",
+        "time_str": "2026-12-17 22:30",
+        "timestamp": 1797517800.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "「你們在笑什麼？」賴清德演講當場電2學員 親曝：貫徹軍紀重要 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261217/3290690.htm",
+        "time_str": "2026-12-17 22:50",
+        "timestamp": 1797519000.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "軍紀渙散…演講台下訕笑賴清德訓斥國軍| 軍事 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTEZOTmtBZzFRWUQzTTYyclU1VWQxZHVMV2gtRDBfeWpZc1J4a1VwT3NmbFBCNFZjb2ZMRWRRWnFkN25uWVFScERyWjN3ZFlhQlE?oc=5",
+        "time_str": "2026-12-18 00:03",
+        "timestamp": 1797523396.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "賴清德拉正2上校！徐巧芯留言嗆聲遭圍剿　他「照樣造句」反擊萬人讚爆 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WZkppZkJHVVpZNTM4OGRVYWJaamtYek16UWlzTkZ6c2VaYzNIaDRJSGJmYlFreE5FZ3JXU1FKeXZhSTVBNmJGWNIBTEFVX3lxTFB6bDBNamNBVVZSbmFEWjVid0FqcGpTRWhpT0Q4aUNhS29vWTNBVnRtQ25MR2JMUzlRNUxrdnpUV2Itamo0bzNxa1Z0Ykg?oc=5",
+        "time_str": "2026-12-18 05:11",
+        "timestamp": 1797541860.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "賴清德拉正2上校！現役軍官力挺曝「犯大忌」：那幾個學長活該、可恥 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6S0tnUnlsSWRHMFFnVld3WUdMSlJ2SzF1eFhqeHh4QVFYTHF2NmtjZWJjRzBWVmlTajlra1JRNWlIWXgtWVBSZdIBTEFVX3lxTE5hcnF5UmVxaUZxM05vcVROd1dFUlJiUEdZYmY4bm5GVDBSeWltUk1iS3pzbWs1Q1cwS0FKVmFlakQtSmNyUWVkR1ExRzI?oc=5",
+        "time_str": "2026-12-18 05:29",
+        "timestamp": 1797542940.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "國防大學2學員嘻笑 打斷總統致詞 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56a092N0hlQXptQzk5M3lWMzRVNUxRdXdVQTR3MFJobFRwS1JFOHh5SF9UV0tEb3FDbXVzTW9ISGFZYy1WRWdQMUNIYlRJMVFMQlJFN3JxZkdQcHA3SFB5ctIBZkFVX3lxTFBXVFlzYVZCMTJtbF9IR0NnTGwyeXUtQWE4R0pYSjI1OWV3NUNuVGh6QUpKeVlfZUFlUW1acFF6eHJoVDlKVVg1S1JIZklpOWZyZjl2M254RV9EY3NIOFM5V1lkazNsQQ?oc=5",
+        "time_str": "2026-12-18 05:30",
+        "timestamp": 1797543000.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "夏珍專欄：「清德宗」的威儀與國防大學壓不住的兩聲笑 | 夏珍 | 評論 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50TmpuVEFrbXNJX1hsUkZRY3lmcHcyUkFwWFVIOWt4VmloYkRwYlZQSlYzRFpfdy1kWXZjYUJfNTNmREIwemlCMk5zLXFOQQ?oc=5",
+        "time_str": "2026-12-18 06:10",
+        "timestamp": 1797545400.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "賴清德拉正2上校！國民黨開酸　黃智賢反嗆：如果是笑馬英九可以嗎？ - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HRjNVQVpnTkFYRnVJUU5DN2ROVVFrbmRrM0szSHREZW92U2FMdjhTSS1XN3lFWmZKVUFES1JjOHRiNGVoZXVvRtIBTEFVX3lxTFBKOHhETTdVelY3UW1yMzR1a190Zzl5VGNBM2l6VTVXeTktTjJ4dkczbkViVnFqM2pLQ2d2alQ0VWNjLUR2UGNONVNLeTQ?oc=5",
+        "time_str": "2026-12-18 06:31",
+        "timestamp": 1797546660.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "2軍官「免懲處」沒事了？他吐超慘後果 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5Z1V2Sl84aHotNXBVVU5CNmVaQWZoSXRqM0RKMDdNcTlnY1JDcFFsZ1JfUnB4bjVscTRReVhydmdhV0hfRzFLM1NfZUR3V3NTRzlIZnc3ejh5X29f?oc=5",
+        "time_str": "2026-12-18 06:57",
+        "timestamp": 1797548220.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "賴總統國防大學演講「2學員笑出聲」要校長處理 陳以信：2少校違反哪項規定? - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MOUV6Nkx6d0VaTHlBM09BR1JUTjhGMUVsV18wbWJCRVE3TG1yYURFeU9mbE9IVXhuWDhsZ2lnaTl4elVCb0pEWk1rWU5fY24wRS0zNHZGak9GMEU?oc=5",
+        "time_str": "2026-12-18 07:08",
+        "timestamp": 1797548880.0
+      }
+    ]
+  },
+  {
     "id": "20261217_1845",
     "date_str": "2026-12-17 18:45",
     "period": "晚報",
@@ -7827,280 +8104,6 @@
         "link": "https://www.chinatimes.com/realtimenews/20261208001761-260407",
         "time_str": "2026-12-08 00:00",
         "timestamp": 1796659200.0
-      }
-    ]
-  },
-  {
-    "id": "20261208_0745",
-    "date_str": "2026-12-08 07:45",
-    "period": "早報",
-    "topic": "黃國昌 藍白合",
-    "article_count": 30,
-    "fulltext_count": 8,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "google": 34,
-      "bing": [
-        7,
-        9
-      ],
-      "bing_new": 8,
-      "relevant": 42,
-      "dropped": 0,
-      "relevance": "all_match",
-      "fetchable": 12,
-      "tried": 10,
-      "page": 8,
-      "summary_only": 0,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：黃國昌 藍白合\n**【多方對照事實摘要】**：民眾黨主席黃國昌於2026年12月7日受訪拋出2028年大選藍白合作構想，主張總統大選應由藍白各自推出最強人選比民調，贏的當正、輸的當副手，並批評國民黨主席鄭麗文選前放話重新檢討友黨合作模式；對此，國民黨立委廖偉翔與李彥秀表態正面看待並盼建立公平機制，民進黨立委林俊憲則諷刺黃國昌口氣宛如恐嚇、藍白合是空（見more-news、鏡週刊、聯合新聞網、自由時報報導）。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜民眾黨主動拋出總統民調比正副條件，藍綠陣營各自解讀與交鋒。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：主張2028總統藍白各自推人選比民調，贏正輸副；立委選區則分區談，挑戰綠營現區（見more-news、經濟日報報導）。\n- 🟦 廖偉翔：呼籲國民黨應正面看待黃國昌提議，後續透過兩黨正式且對等的溝通平台充分討論（見聯合新聞網報導）。\n- 🟩 林俊憲：批評黃國昌態度像恐嚇、小黨囂張，並建議藍白不如先玩閉眼往後倒的信任遊戲（見鏡週刊、自由時報報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 建立 Markdown 比較表格：\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、經濟日報、TVBS新聞網、風傳媒、中國評論新聞|聚焦於藍委如廖偉翔與李彥秀的回應，強調「合則兩立、分則兩害」，主張透過制度化溝通避免重蹈覆轍（見聯合新聞網、經濟日報報導）。|藍白合作大方向應維持，但須建立公平透明機制，不應因內部雜音破裂。|\n|泛綠傾向|自由時報、鏡週刊Mirror Media、民視新聞網、三立新聞|批評黃國昌的提議形同「開價」與「恐嚇」，並以蔣萬安選情為由分析藍白合後座力與算計（見鏡週刊、自由時報、民視新聞網報導）。|民眾黨意圖藉籌碼坐大並勒索國民黨，藍白合本質上是政治分贓與虛無空洞。|\n|泛白／第三勢力|匯流新聞網|完整直擊黃國昌專訪發言，強調「開大門走大路」比民調決定正副，並點名批評鄭麗文選前放火（見匯流新聞網報導）。|民眾黨站在國家利益推動合作，民調正副機制公平公開，國民黨應給予明確回應。|\n|公媒／通訊社與商業綜合|壹蘋新聞網、more-news、今周刊、NOWnews今日新聞、台視新聞網、鏡新聞、台灣好新聞、公視新聞網|客觀彙整黃國昌專訪談話全文，同步報導國民黨副主席蕭旭岑喊話「跳過竹北、8席立委可談」之回應（見more-news、NOWnews今日新聞報導）。|呈現黃國昌提出的具體條件及國民黨高層的相對應喊話，提供事件全貌。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n  針對黃國昌提出「2028總統比民調，贏正輸副」並批鄭麗文選前放火一事，泛白與商業媒體（如匯流新聞網、more-news）聚焦於黃國昌主張的「開大門走大路、公平比民調」；而泛綠媒體（如自由時報、民視新聞網）則將其詮釋為「黃國昌喊價」、「口氣宛如恐嚇」，強調民眾黨企圖擴大自身政治籌碼。\n\n- **📰 標題 vs. 內文落差抓包**：\n  本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆忠實摘錄黃國昌有關「民調定正副」與「檢討鄭麗文」的核心發言。\n\n- **🧭 風向總評**：\n  議題主導權目前掌握在民眾黨主席黃國昌手中，透過主動拋出 2028 總統民調與立委分區合作條件，迫使藍營必須接球回應，綠營則藉機操作在野矛盾與分化。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白陣營媒體多聚焦於黃國昌的民調方案與國民黨立委的正面回應，較少深入探討國民黨基層對竹北市長選舉破局及地方正副議長選舉的實際反彈與裂痕(見NOWnews今日新聞報導)。同時，公媒報導亦指出國民黨副主席蕭旭岑雖喊話以 8 席立委談判，但兩黨對於具體遊戲規則並無實質共識(見NOWnews今日新聞報導)。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中批判黃國昌的談話為恐嚇與政治算計，淡化了國民黨內部對於 2028 在野整合的焦慮與基層選民對政黨輪替的期待(見聯合新聞網報導)。此外，報導多將焦點放在綠委林俊憲的酸言酸語上，忽略了國民黨立委廖偉翔與羅廷瑋提出建立「制度化、常態化」溝通平台的實質政策討論面向(見鏡週刊、聯合新聞網報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  2026-12-07 08:47由 `more-news` 率先發布黃國昌接受網路節目專訪之報導；隨後 `news.nextapple`、`匯流新聞網`、`經濟日報` 等財經與綜合媒體於中午至下午陸續跟進；下午起聯合、TVBS與自由時報等陣營媒體分別刊登藍委與綠委的對應評論；隔日（12月8日）中評社及自由時報焦點評論進一步作深度的政治形勢分析。\n- **🔗 真正消息源頭判定**：\n  本新聞源自民眾黨主席黃國昌 7 日上午接受網路節目《誰來早餐》直播專訪時的公開談話。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n  藍綠雙方在口水攻防時，皆未提及民眾黨黨主席選舉將於 19 日舉行，黃國昌為同額競選連任，此時拋出 2028 藍白合條件亦具備鞏固黨內領導權的內部政治動員功能；此外，藍白雙方過去在 2024 大選及 2026 地方選舉協議中，對於民調誤差範圍及政黨協商機制已有多次破局紀錄，黃國昌所稱的「民調定正副」在沒有明確制度化約束前，仍屬政治喊話階段。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自民眾黨主席黃國昌本人專訪、國民黨立委廖偉翔、羅廷瑋、李彥秀及綠委林俊憲的具名公開發言。\n  - **具體數據與文本（22/25分）**：報導清楚記錄具體條件（總統比民調、贏正輸副、立委分區協商），並點名國民黨主席鄭麗文選前言論。\n  - **跨陣營共識（21/25分）**：事件本身（黃國昌拋出 2028 條件）獲各陣營媒體共同證實，但對其意圖解讀分歧。\n  - **單一來源風險控管（22/25分）**：源頭雖為單一專訪節目，但經各大媒體交叉求證並取得藍綠白各方回應，風險較低。\n  - **查證結論**：黃國昌拋出「2028藍白比民調」及批評鄭麗文為「已確認事實」；至於藍白未來能否成功合作及雙方算計，則屬於「政黨推論與政治角力」。",
-    "sources": [
-      {
-        "source": "more-news",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "黃國昌拋藍白合條件 民調決定2028正副 - more-news",
-        "link": "https://more-news.tw/787199/",
-        "time_str": "2026-12-07 08:47",
-        "timestamp": 1796604420.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "藍白合不合？黃國昌等一週沒下文 林俊憲給建議：不如先玩閉眼往後倒的信任遊戲 - 鏡週刊Mirror Media",
-        "link": "https://www.mirrormedia.mg/story/20261207edi044",
-        "time_str": "2026-12-07 12:57",
-        "timestamp": 1796619420.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "黃國昌拋2028藍白合條件：總統「民調定正副」 立委選區逐一談 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261207/592D6D7B975539C5CC7C41EC8BA590C5",
-        "time_str": "2026-12-07 13:08",
-        "timestamp": 1796620080.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "2028藍白合要重來？黃國昌：國民黨無人要為敗選負責 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261207/DE76203E3ADFDA84DC58544CF9B9D344",
-        "time_str": "2026-12-07 13:45",
-        "timestamp": 1796622300.0
-      },
-      {
-        "source": "匯流新聞網",
-        "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
-        "title": "黃國昌拋2028總統大選藍白合「比民調」 贏的當正、 輸當副 - 匯流新聞網",
-        "link": "https://cnews.com.tw/250261207a03/",
-        "time_str": "2026-12-07 14:19",
-        "timestamp": 1796624369.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "黃國昌拋2028總統大選藍白比民調 白挑戰綠現任區域立委 - 經濟日報",
-        "link": "https://money.udn.com/money/story/7307/9925169",
-        "time_str": "2026-12-07 15:37",
-        "timestamp": 1796629020.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "黃國昌拋2028藍白合方案 藍委：正面看待、盼公平機制避免重蹈覆轍 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9925197",
-        "time_str": "2026-12-07 15:51",
-        "timestamp": 1796629860.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "拋2028藍白合方案！黃國昌主張總統民調決勝「贏當正、輸當副」 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4061969",
-        "time_str": "2026-12-07 16:26",
-        "timestamp": 1796631960.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "黃國昌開轟鄭麗文！喊2028藍白比民調「贏的當正、輸的當副」 國民黨回應了 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YUHJ4ODAwMDdoczZTeGFicEpDZVBaSGFSUTNjb01DdG81a1htY3B5SDBRN2hKT2Fqd2E0WHJXNGpvRG9HMnAzcHdFSG1pY05feFFPN3FvQUNpcE0?oc=5",
-        "time_str": "2026-12-07 16:33",
-        "timestamp": 1796632380.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9925316",
-        "time_str": "2026-12-07 16:43",
-        "timestamp": 1796632980.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "黃國昌拋2028藍白比民調 李彥秀：合則兩立、分則兩害 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9udTRwT20yeDEyTlBPdFpKUS14RUZHWGNubUVwUDdBTHRzb0lERWJKZ2xRN2ItQVVmUGpvZHZMR0pQUmJURkQzV1hrdW1qR09VcEhCTlFn0gFWQVVfeXFMUDJCQndYdE94VjNxV2JFQUNIYkhOQWVZd3d2OWk3VEV0R3V1QkYycG9jM3lhN280TTVQeWdHeTNVb0JxZXl2RVZ5ZTJfbWpINktHZG92QXc?oc=5",
-        "time_str": "2026-12-07 16:43",
-        "timestamp": 1796632984.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "黃國昌喊話2028「比民調分正副」！許淑華正面回應藍白合作是不變的方向 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xWVh2RmdJcGR6Z0hLZDZYRU1WcENLeWl6U21XTkJadWkzcWw4UC1CMnNMX2J1X1ZMbHprUXlta1pwenpObGZiZWV0Z00wZGVvRmM1dUszam45dlVDUFAwSkdhdG8tZUtaTWfSAW9BVV95cUxORElsM2dBOWNjWWd6cW5UWVZoUGxjUmh0czVncGZ0ZXpGTElpSmwtWVVmWDdYektvRGhkU1dEWVBUMHFQUDBZWmdYSkNzeXc3T1dFX0pmNmZrdVFtVVRJSXdTWDVMc0Vqc2dHb0tSV1E?oc=5",
-        "time_str": "2026-12-07 16:56",
-        "timestamp": 1796633790.0
-      },
-      {
-        "source": "今周刊",
-        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
-        "title": "2028藍白合怎麼合？黃國昌：派最強人選比民調「輸就當副」！轟鄭麗文投票前放火，蕭旭岑喊給一點時間檢討 - 今周刊",
-        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612070055/",
-        "time_str": "2026-12-07 17:05",
-        "timestamp": 1796634300.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "藍白合不能再卡竹北！蕭旭岑拋球給黃國昌：8席立委可提人選來談 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6898908",
-        "time_str": "2026-12-07 17:39",
-        "timestamp": 1796636340.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／黃國昌喊價了？拋2028藍白合新構想 詹凌瑀：這人把民眾黨坐大 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iNjAxeG54ZDB4MWYtSGoxWTZXQ1NEMU92blNGeEpia1hUSjBWcGZzMVpoYzQ2aWdaZ0JsTVBNTHJDenpqRmwxV2ZabU9LczI3cjJiZDc1OTdrWjFNbHZ2Sw?oc=5",
-        "time_str": "2026-12-07 17:57",
-        "timestamp": 1796637475.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "2028總統大選藍白怎麼合？ 黃國昌喊各推人選、民調定正副 - 台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91ZnFnck55cGNfQy1DUzdyQUdHemxLSDJqUEZjNHMxQVZhUHJ1R2VyamZuNU9UNnlEX0w1RUV1ejNjR0s1eGRmNHpyUWR0LWlqemJJNGhrMA?oc=5",
-        "time_str": "2026-12-07 18:05",
-        "timestamp": 1796637915.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "黃國昌拋2028藍白比民調！林俊憲：像恐嚇、小黨囂張都是蔣萬安造成 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWWhPTWxObUh4dVNaRjlXWXZES3dtVS1SNjdUYUNqajRHSjNFcF9IUU1MaEo3XzVOM3NMR2drZnVvcVdqSUxpNEw5MnVuZjh3U0pDUDJCTEdJT2o5elJoOWMxYlhCM2tkaGfSAW9BVV95cUxQbGo3NXl3ZWFnWU5TcWswU2pMMEFqOGd4U3pzZzJWOFlwSzdmOU5fS09CMmwzNC1rYnM4X3Z4Q2FpUzdNSXl2cFppOTJGYkJESy1jaEtPWHVZbzBieXFHZHgyUmRhS3N2RzBYVTNHNEE?oc=5",
-        "time_str": "2026-12-07 18:13",
-        "timestamp": 1796638395.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "黃國昌拋2028藍白合「比民調」！律師揭3大算計：隨時能翻臉 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14WlA3MWtTeWRIaERyOFcycWFtN3E3cWdPWEpDRFRYazcwdURzZ0tyRlpuNmhaM1VoRm5HMXFUZWhvNXl2M1c0SWJHa1QtSWl4bERONzNQdTNiZ3NIcTdJcw?oc=5",
-        "time_str": "2026-12-07 18:18",
-        "timestamp": 1796638737.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "蔣萬安奶大民眾黨！讓藍營得看黃國昌眼色 媒體人：藍白合後座力才正要開始 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSEttN3ZzQ0FqLWpZcFd1TmhpUjRxY2N3cURwam55eXdlcGhWVDFsTXRVT2l5NldDUXZPbkc3MWtQWGxZMnMzU0JvcHdPOHh4amRZUU1pSG1vLXM?oc=5",
-        "time_str": "2026-12-07 18:37",
-        "timestamp": 1796639820.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "黃國昌拋2028總統比民調！錢怡君酸乾脆猜拳推人選 掀藍白粉互嗆！ - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUmZrM09EZG1FYktuTERuSHZkNk40OGR6Z3BWR082V2NtaWwzOE95U1dUYjN2NnlrVHcxU0J2d2swQUZiTVFIZnpKR3NIY3RBMjVyWWxkX1R3NDZ6OC03ZVF0Y0pQMEd2NHfSAW9BVV95cUxQNEVmZWlsbEotd0xYXzQ2OGwyOWZCdlN4cGlaem9nZDZMT2cyS3ctWXFjUEdhc1p5QTdxajdaUzQwNkV5bEYzZjduQTVMaWhlRFAwLTZmX3c4MHlFcGZWQmNSZmxCUFdjdmFoMFpjdlk?oc=5",
-        "time_str": "2026-12-07 18:48",
-        "timestamp": 1796640521.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "蔣萬安奶大民眾黨！讓藍營得看黃國昌眼色　媒體人：藍白合後座力才正要開始 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcC1Ia0d0UzVfSmNvOWJzYU00VkdCVEUyOTVaRkhOcDQ2XzljaVVCRUd5bllIcktndld4VDhXMXM1MkJmajJySzZfNDN0Q0FLZzc1cU9LOC0tcTY50gFcQVVfeXFMT0FwLUhrR3RTNV9KY285YnNhTTRWR0JURTI5NVpGSE5wNDZfOWNpVUJFR3luWUhyS2d2V3hUOFcxczUyQmZqMnJLNl80M3RDQUtnNzVxT0s4LS1xNjk?oc=5",
-        "time_str": "2026-12-07 19:00",
-        "timestamp": 1796641200.0
-      },
-      {
-        "source": "台灣好新聞",
-        "bias_tag": "商業綜合／地方新聞網路媒體",
-        "title": "黃國昌喊「贏者正、輸者副」 林俊憲酸「恐嚇式合作」：國民黨準備買單！民眾黨帳單一張張來 - 台灣好新聞",
-        "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOVnBjYy1aQlpMUDctblROWjRhbW9ZOVF5TUJHR3d5b1N3enRqWHRyZVd4bl9NR0tZWW1wS2E3eWtPZzdmaGJwUzdybmNuYS1TS1NYdjBwcUlRMTVEU3BmTlI0NXdETTBRZDFGR1Y5LVFRcTFlWUZLNXpacy0tcEgzMThIS2tvTnl0bHZMRm9WMURITVdDVkVzcExzbnRRYkZiZEsyVGhjbm8yMjBJSjZjSW1hbURicTd5MGxrWmJ5QkV4eVMyUG9kN2tpbk53RDV0VWVkWllhUUVtT09OVHhLZ0hzMnRHUHZLRVVXQlZyenpmeUVpZngxa040eUQwaUg1Qy1sNVNha0JiOUI1ZVdkVWxObHZXUF9SdmpOWjdxS0gtSGxhOE1KX1lWRDJPNWJESXptdlZTbzB1SU92SUJfSGkyYWlXY1AwRzY3UmZrOHJUR1NSZDFKcjhXbTBnb3dSSl9OZzFsMXh1NlpDVlFsMVJWSnh4WnhHcmhidTJLUnZhcGJPT2ZmUDhmTmdZdFlGZHplNG52RzVIWHpkbUlQc1BqSEJDNGZ0M2RvT25qeE1jQmM4ODI0cnNPQUx5eVBXMF8xeFl3T0JuaDRKZUNNbGJvTHZuX0tQNmVZMkpuN0JrZ25ON2JJaTJibWhCSFNaZUpWeUFpcFhnQ2lYeTZTYlRNNmFINTN6dkFWQ01neFlNOEpCTkQ2TFlLTktLNFpyZEItRXRzOWpBUFRSckI1bXB3OUpJVlZfY2hMdXB6anF2aXd3ZkwzNnNn?oc=5",
-        "time_str": "2026-12-07 19:13",
-        "timestamp": 1796641994.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "黃國昌開始喊價？她揭蔣萬安做了1事：藍白合後座力正要開始 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0NGZ3R0N5Mzh1MVQwM0J5MVZDQVRoc255bnZVVEhfZ3JDOFRkMUQ5cFJNeEg2QlVnOG9ZbUViTGI3dUtzUHJHWtIBTEFVX3lxTE84M1hiTllOQlZtUWpERFl2bFBfTlByVVlaMnd6cWVJT2dJVjhIcTZJQTJGVGRxMlJvTkhVVnJDUUgxVFA1ek40NmVXOWw?oc=5",
-        "time_str": "2026-12-07 19:20",
-        "timestamp": 1796642400.0
-      },
-      {
-        "source": "公視新聞",
-        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
-        "title": "黃國昌拋2028藍白各推總統人選 由民調決定正副 - 公視新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfbnZXOUhYZ182NnFWM0RSOXdHdjlaZ3R3SThRTnpVdkc1N3FsNlpKVlZZMTNncU10Z1Z6Z2xFdVMwM05xSjViSnFYN0dEcjQ?oc=5",
-        "time_str": "2026-12-07 19:40",
-        "timestamp": 1796643612.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "陳世軒參選立委？黃國昌表態力挺「但有1前提」 鬆口2028藍白合佈局 | 蔣季容 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01TUhlSzZTVEktRVY2ZUY3WEczNHNxcW1UU0w5bmNUWUpDY2xYbUZNUjBXRFp6X3dPTnF5UUlyS1JFbnJiaFRocVRxc2JIdw?oc=5",
-        "time_str": "2026-12-07 22:30",
-        "timestamp": 1796653800.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "總統人選 黃國昌：藍白民調決定正副 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MTFFxTjNPLXAybWowcEtwUEVPVGcyMExUM2djeTBaNEtaSmU3YjRfaTFTenZtTFczOWRVS2dHMkpwVjRsamk4NF9FWVdEMGtyN1lN0gFYQVVfeXFMTkxvM2laNHhPM21Gd2xldFdVU0xEN1RpZU9IU1RNcFlzNGpJdkJqTkVHV1Y2WTJNcjZLSjVjUld3d1JsTTRwQ1ZkRTJYTlBTd2t0WnMyQ3pzZw?oc=5",
-        "time_str": "2026-12-08 00:03",
-        "timestamp": 1796659437.0
-      },
-      {
-        "source": "中國評論新聞",
-        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
-        "title": "且十：2028藍白合，黃國昌在開價了 - 中國評論新聞",
-        "link": "https://hk.crntt.com/doc/136_4711_107266239_1_1208010339.html",
-        "time_str": "2026-12-08 01:09",
-        "timestamp": 1796663389.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "黃國昌倡「藍白比民調」 贏的選總統 輸的當副手╱綠委︰黃的口氣宛如恐嚇 蔣萬安造成的 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UFgxbGhqN2xjMFAwNXRlQjlDa0JTT3ZkcWtJQndiUGhlaktBQXZQUTFLRm9IaGlOc0xwNGRNVHU2SWh3UUV3SkRWNXp3RndGalBJSmF1WFB6cVVNWWRNVtIBZkFVX3lxTE9HQ2tRT2VQZXR2bC1uSlVkT1pIT1RyejZteUhTdU1uQ00xN2lsREpqc0djZnJBQjBDLWtOOWtkN1A3VTNRU21IM3pQQlN2N3MxdXpGUFpsb0I4dlh0WXNTOTVSRVdGQQ?oc=5",
-        "time_str": "2026-12-08 05:30",
-        "timestamp": 1796679000.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "焦點評論》藍白合就是空 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COXVwaGEwQVBaTkNFdVJoUmRGOXhmSzdwZlFrdTJpSVZYbGcxUW9oVkFaQklzYkdkTWgzN0VIdWpLUkVBM1Vqa3dZaEYtWE9QVzk2NG14blhOOFZDZVlHZtIBZkFVX3lxTE9oS3QzTWNYYkxNWkstTXdJSWNYOV9VVlQ4cEJiRm1IX3A5aUlSbmp3MWNNdUtZZ21KV1lKVlVfdE1TN0Znbk5sUTNtbzJ3eVVYNHlhNGNwU0dxS2ZKVE42aWtjaDdkUQ?oc=5",
-        "time_str": "2026-12-08 05:30",
-        "timestamp": 1796679000.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "盧鄭拔樁戰開打2／黃國昌直播首集點名出場 盧秀燕登「藍白合」置高點 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVM3Fma1hkakxXaElFMFJvUTdvcW1XcGVic25vdEU5U2t0OEtSTDlsS09lMXJFNHlKc3QyR0xBa1pEeno3Zk1tV0VmR3JCbjlCaEMwVVkwTklyQ2c?oc=5",
-        "time_str": "2026-12-08 06:28",
-        "timestamp": 1796682537.0
       }
     ]
   }

@@ -1,5 +1,203 @@
 [
  {
+  "id": "20261218_0745",
+  "date_str": "2026-12-18 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "賴清德 國軍",
+  "headline": "Lai Chastises Military Officers for Laughing During Speech",
+  "what_all_sides_report": "President Lai Ching-te (賴清德) visited National Defense University to deliver an address on advanced military education. During the speech, two naval academy command and staff course officers were publicly called out and reprimanded by the President for laughing or smiling loudly. National Defense University later confirmed that the President subsequently instructed that the two officers be exempted from disciplinary punishment.",
+  "missed_if_blue_only": "National Defense University and Central News Agency reported that although the President issued an oral reprimand on the spot and asked the university president to take the matter seriously, he subsequently gave clear instructions to exempt the individuals from disciplinary punishment, emphasizing that the focus should remain on continuous education and setting an example.",
+  "missed_if_green_only": "TVBS and CTi News reported that KMT Culture and Communications Committee Chairperson Chen I-hsin (陳以信) and legislator Hsu Chiao-hsin (徐巧芯) publicly questioned whether the Commander-in-Chief was acting like a drill instructor and whether a public dressing-down met military disciplinary standards, alongside details of the students denying they were laughing and strong counterarguments from the lawmakers.",
+  "nobody_explained": "Amid the partisan back-and-forth, neither side deeply examined the specific positioning of the rank and advanced education training regulations of National Defense University command and staff course students within the military education system, nor the specific legal basis for disciplinary penalties regarding formal morale speeches within the armed forces.",
+  "source_trail": "FTNN first broke the news via an online real-time report at 15:04 on 17 December regarding Lai's speech being interrupted by student laughter and his directive to the university president. Electronic media followed in the late afternoon, and National Defense University released a press release at around 19:00 confirming the exemption from punishment.",
+  "reliability_verdict": "The core events are fully confirmed by official statements from the Presidential Office and National Defense University. Differing interpretations of presidential leadership style and the subjective intent of the students remain political commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS",
+     "UDN",
+     "Storm Media",
+     "CTi News"
+    ],
+    "summary": "Emphasised the tense atmosphere of the President publicly dressing down the officers and directing the university president's actions, while citing KMT figures questioning the disciplinary grounds."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "SETN",
+     "Mirror Daily",
+     "Liberty Times"
+    ],
+    "summary": "Highlighted the President's emphasis on military discipline and leading by example, while citing supporters and commentators arguing that laughing during a presidential address was a serious breach of military decorum."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "FTNN",
+     "ETtoday",
+     "Central News Agency (CNA)",
+     "NOWnews",
+     "MNews"
+    ],
+    "summary": "Reported on the unfolding sequence of events at the university, including the presidential reprimand, the university's confirmation of the reprimand, and the official presidential instruction granting exemption from punishment."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "唐華",
+    "en": "Tang Hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "郭雅慧",
+    "en": "Kuo Ya-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃智賢",
+    "en": "Huang Chih-hsien",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "Cheap",
+    "en": "Cheap",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蕭宥宸",
+    "en": "Hsiao Yu-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張大任",
+    "en": "Chang Ta-jen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "夏珍",
+    "en": "Hsia Chen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 10,
+    "white": 0,
+    "neutral": 8,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "CTi News",
+    "outlet_listed": true,
+    "title_zh": "賴清德演講提加薪學官發笑遭電！Cheap暗諷：就算很好笑也要憋",
+    "url": "https://ctinews.com/news/items/dynyMg1enZ",
+    "time": "2026-12-17 22:26"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "2少校訕笑惹怒賴清德「被剌正」 國防大學曝下場：總統指示免予處分",
+    "url": "https://news.tvbs.com.tw/politics/4066851",
+    "time": "2026-12-17 19:46"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "賴清德拉正2上校藍營開酸 黃智賢反問1句",
+    "url": "https://www.mirrormedia.mg/external/setn_1957633",
+    "time": "2026-12-17 22:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "賴清德訓斥2海軍學員 國防大學：經總統指示免予處分",
+    "url": "https://www.mirrordaily.news/story/104631",
+    "time": "2026-12-17 19:16"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "「你們在笑什麼？」賴清德演講當場電2學員 親曝：貫徹軍紀重要",
+    "url": "https://www.ettoday.net/news/20261217/3290690.htm",
+    "time": "2026-12-17 22:50"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "2學員嘻笑遭總統指正 國防大學：持續教育以身作則2學員嘻笑遭總統指正 國防大學：持續教育以身作則",
+    "url": "https://www.cna.com.tw/news/aipl/202612170331.aspx",
+    "time": "2026-12-17 22:26"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lai Ching-te 補上 (賴清德)",
+   "Hsu Chiao-hsin 補上 (徐巧芯)",
+   "Chen I-hsin 補上 (陳以信)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-18 07:45"
+ },
+ {
   "id": "20261217_1845",
   "date_str": "2026-12-17 18:45",
   "period": "晚報",
