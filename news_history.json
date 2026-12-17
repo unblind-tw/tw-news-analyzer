@@ -1,5 +1,282 @@
 [
   {
+    "id": "20261217_1145",
+    "date_str": "2026-12-17 11:45",
+    "period": "午報",
+    "topic": "沈伯洋 民眾黨",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 15
+      },
+      "google": 35,
+      "bing": [
+        8,
+        6
+      ],
+      "bing_new": 6,
+      "relevant": 41,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 13,
+      "tried": 9,
+      "page": 7,
+      "summary_only": 0,
+      "fail": {
+        "og_only": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：沈伯洋 民眾黨\n**【多方對照事實摘要】**：民眾黨立法院黨團發函國立台北大學，索取民進黨立委沈伯洋自2017年任教至今的校外兼職及研究計畫等資料，質疑其曾任台灣民主實驗室理事長並獲外國補助是否依法申請及提列管理費。沈伯洋痛批此舉形同白色恐怖追殺與雙標，強調相關資料公開且辦公室很近，直言對方「不會走過來問」；藍綠陣營與各界隨後針對大學自治、政黨索資合法性及國會監督展開激烈交鋒。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜雙方針對民眾黨向大學索資與白色恐怖爭議交鋒\n**【當事人表態對照】**：\n- 🟩 沈伯洋：痛批民眾黨團跨越多年索資形同白色恐怖追殺與雙標，質疑辦公室很近卻不直接來問。\n- ⬜ 台北大學／民眾黨團：民眾黨團要求北大提供兼職與研究資料並拋出三問，質疑是否依法核准與提列管理費。\n- 🟩 吳思瑤：批評民眾黨選後政治追殺，酸乾脆連復興小學成績單一起調閱。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、TVBS新聞|強調民眾黨團係基於問政需要發函索資，並質疑沈伯洋自創法律豁免還敢斥在野丟臉濫權（見聯合新聞網、UDN報導）。|民眾黨團索資具正當監督基礎，沈伯洋過度反應且反控無理。|\n|泛綠傾向|太報 TaiSounds、自由時報、放言Fount Media、鏡週刊、Newtalk新聞、三立新聞|聚焦民眾黨選後政治追殺、黑手伸入大學自治，並引述沈伯洋指控邏輯如白色恐怖且藍白拒向公督盟交資料為雙標（見自由時報、Newtalk新聞報導）。|民眾黨團此舉是濫權與政治報復，且在野自身拒絕公開兼職顯得雙標。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、NOWnews今日新聞、華視新聞網、上報Up Media、鏡新聞、震傳媒|同步呈現陳智菡拋出的三問與沈伯洋反擊白色恐怖說，並引述律師批評法盲（見ETtoday、華視新聞報導）。|事件屬於高度爭議的朝野攻防，各方說法與法律見解並陳。|\n\n**🔍 同一事實，兩邊怎麼切？**\n- **民眾黨團索資動作**：泛藍與商業媒體引述陳智菡提出的三問（有無依法申請、取得校方核准、提列管理費），強調程序正當性（見ETtoday、NOWnews報導）；泛綠媒體則聚焦追溯9年學術資料、限期2天交件，並定調為「政治黑手伸向大學，踐踏大學自治」（見放言Fount Media、鏡週刊報導）。\n\n**📰 標題 vs. 內文落差抓包**\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**\n本波議題由綠營與沈伯洋率先定調為「白色恐怖式追殺」取得發球權，將焦點轉移至藍白拒絕向公督盟交出兼職資料的「雙標」爭議；民眾黨則透過陳智菡拋出三問與境外補助質疑防守，形成學術自主與國會監督權限的拉鋸戰。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營及公媒報導提及沈伯洋強調他就任立委後已辭去所有組織兼任職，並指出國民黨與民眾黨拒絕向公督盟繳交各項兼職資料，見華視新聞、自由時報報導\n- **只看泛綠媒體的受眾盲點**：藍綠與公媒報導提及民眾黨團主任陳智菡具體質疑沈伯洋曾任台灣民主實驗室理事長並獲外國基金會研究補助，其在校任職期間有無依法申請、核准及提列管理費，見ETtoday、NOWnews報導\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由鏡週刊於2026-12-14深夜刊出評論；隨後於2026-12-16晚間，政治評論員張益贍與沈伯洋團隊媒宣中心召集人周軒在臉書爆料民眾黨團發函北大索資；各大媒體隨即於12月16日深夜至12月17日上午全面跟進報導沈伯洋反擊與民眾黨回應。\n- **🔗 真正消息源頭判定**：源自政治評論員張益贍與沈伯洋團隊成員於社群平台公開民眾黨立法院黨團發函台北大學的公文。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：立法院黨團依《立法院職權行使法》或相關規定向國立大學調閱資料的法定權限界線為何？大學教師兼職與研究計畫補助的管理辦法中，立委監督與大學自治的法理分際為何？雙方口水攻防中均未深入細究。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自沈伯洋本人、民眾黨團主任陳智菡及公開公文，具名明確。\n  - **跨陣營共識（23/25分）**：民眾黨發函索資與沈伯洋反擊之事實獲各陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含索資時間範圍（2017年起）、陳智菡提出的三問及公文內容，具備一定文本基礎。\n  - **單一來源風險控管（20/25分）**：事件起因於網路爆料公文，部分法律見解與政治解讀帶有濃厚政黨立場。\n  - **查證結論**：「民眾黨團發函北大索取沈伯洋兼職與研究資料」及「沈伯洋反擊白色恐怖並指控藍白拒交公督盟資料」均為已確認事實；至於是否構成「白色恐怖」或「合法監督」，則屬於各政黨與法界人士的政治與法律評價。",
+    "sources": [
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "鏡觀／沈伯洋是黃國昌的貴人 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/story/20261214inf003",
+        "time_str": "2026-12-14 22:28",
+        "timestamp": 1797258480.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "嗆民眾黨是白色恐怖追殺 沈伯洋：丟臉！不會查資料做什麼立委 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261217/3290168.htm",
+        "time_str": "2026-12-16 19:55",
+        "timestamp": 1797422100.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "民眾黨團發函北大索取沈伯洋資料 張益贍轟：是在怕什麼？ - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/315660",
+        "time_str": "2026-12-16 20:11",
+        "timestamp": 1797423060.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "民眾黨團發函台北大學索沈伯洋研究資料 陳智菡拋三問：敢不敢回答？ - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261216/3289977.htm",
+        "time_str": "2026-12-16 20:27",
+        "timestamp": 1797424020.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "民眾黨發函北大索校外兼職及研究計畫 沈伯洋：邏輯像白色恐佈 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9945459",
+        "time_str": "2026-12-16 20:48",
+        "timestamp": 1797425280.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "民眾黨團欲查任教兼職資料 沈伯洋：真的就是雙標 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cna/politics/202612/202612173112762.html",
+        "time_str": "2026-12-17 00:57",
+        "timestamp": 1797440220.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "民眾黨向北大索資查沈伯洋　律師林智群批「法盲」 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261217/3290086.htm",
+        "time_str": "2026-12-17 07:30",
+        "timestamp": 1797463800.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "民眾黨向北大索討2017至今兼職資料沈伯洋揭矛盾：黑粉才是真粉| 政治焦點 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/70/315691",
+        "time_str": "2026-12-17 08:24",
+        "timestamp": 1797467082.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "民眾黨團拒絕提供兼職資料卻追查從政前研究計畫 沈伯洋：這真的就是雙標 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-17/1077414",
+        "time_str": "2026-12-17 09:39",
+        "timestamp": 1797471592.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "民眾黨團發函北大索取兼職資料沈伯洋轟丟臉：都是公開資訊直接來問我就好| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80Q0pQVFVQNTRLOEItdkkzSFZtVnpibGNzTWM0YVFoMkdxTF9CZ0QxeUlJMzg0U0FldnM3eWVkTFFyd3RZX1JpSFNkaVBZc1NGT00xdHFGMlotZFBB?oc=5",
+        "time_str": "2026-12-17 09:53",
+        "timestamp": 1797472407.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "嗆民眾黨是白色恐怖追殺　沈伯洋：辦公室離我很近不會走過來問？ - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iQ0kzdkdDeUYwWVUwT3NURmRjdzU4eTU2TzROZC13aGktV3JJMU5XWXhZYlc2bGtkTk95OC0xeF83X2RlNGoyWkROLVFuYWt6VG9RZllxa09IZUtrT1HSAUtBVV95cUxObld5Y0tHeTNRa0ducVFBQjJtTGFSS0ZfbFQ3b3ktY0NpT0xuOFlveXNJVFRheUR6Ri1oZTNGOElIN1NJaElndnEwdDA?oc=5",
+        "time_str": "2026-12-17 09:55",
+        "timestamp": 1797472500.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "民眾黨向教育部索資不成、改向北大要 沈伯洋：辦公室很近不會來問嗎？ - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-17/1077419",
+        "time_str": "2026-12-17 10:02",
+        "timestamp": 1797472937.0
+      },
+      {
+        "source": "上報Up Media",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "嗆民眾黨索資如白色恐怖、雙標 沈伯洋：不會直接來問？ - 上報Up Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FRzZxaFVWeTJwYUpuMWdoZlZqMkdhRmFLRFZINzdBRWxyNW1XZ2pOd1RHUmJvWTVqc2g4cnZWUWJZT1hBN1BndXptUGc3VU1nbk9mMXBYTTVhdVU?oc=5",
+        "time_str": "2026-12-17 10:04",
+        "timestamp": 1797473040.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "民眾黨發函要北大給資料！沈伯洋嗆如白色恐怖：辦公室這麼近不會來問？ - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoalNrWmd2VS1zeEk0bnZVWklxd0NiYXR2b1dxS0dlSnhuOWtZOC04RXQ0R2ItbWQtYTNCbkd0cWtjNkREbElvZNIBTEFVX3lxTFBZLTA2d29RekJqVUdKUHZzSV9kdnZfTHdxMnZxdzUySWFlYmVFRGtEbmFlRUo1MWl4cDl4TExqOWFUN0tjYUpYdDlnUW0?oc=5",
+        "time_str": "2026-12-17 10:07",
+        "timestamp": 1797473220.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "批民眾黨向北大索資是白色恐怖 沈伯洋：辦公室很近是不會走來問？ - 自由時報",
+        "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5675322",
+        "time_str": "2026-12-17 10:08",
+        "timestamp": 1797473327.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "黃國昌為何選後續攻沈伯洋？黃智賢揭關鍵「非立場問題」：他多恨啊！ - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MT1VHUWZDUU1lT3F5ZmVlNGI4S2dnWTVrVjVZd2E0N2FlWENuNWZMMHJORHd6UGx6SWZkYmV1SWlzWDNHaWlod9IBTEFVX3lxTFBUVFJ0bEtvQVg3eDhtRDZkdHVyVm0xd3QzTldaRVlLRTlaR05FZUZYczk1bU13VXdBV3liUTRjdC1jdmZyckNuckx4S2o?oc=5",
+        "time_str": "2026-12-17 10:15",
+        "timestamp": 1797473700.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "民眾黨向北大索取任教期間資料 沈伯洋批丟臉：白色恐怖式追殺 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqcTRtRGo3RTlHWGdWNVp5RzFMSkhsb0Z5bmVPeWhDckVXUjMxeUpmLU1NY1Q3LS1taGRLWjAxczRZeVZzaHh2Ym1QSGo?oc=5",
+        "time_str": "2026-12-17 10:18",
+        "timestamp": 1797473918.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "民眾黨團向北大索資查沈伯洋陳智菡「拋3問」揭7700萬境外補助| 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZaXdkUlRhLTc3MUhIYWZJTGpHWGdEUGhPLUFmVjY0TGt4a1FjT2FNVDVhT3ZqeEVCVEd5UjZkODZGLTJXbUYyTGNpYUE?oc=5",
+        "time_str": "2026-12-17 10:28",
+        "timestamp": 1797474494.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "民眾黨索資北大查沈伯洋！本人怒嗆「白色恐怖」：丟臉的是他們 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xM3lXaXo1eDhaa1lERVQtSHM3RzZqaTVxQk9YeS1RN3pwR0NxZWNzWFlSY0QyU3R3ZkJCQ25FUDRxWm5UWGI4alRhV2g5WlNVeGlR?oc=5",
+        "time_str": "2026-12-17 10:31",
+        "timestamp": 1797474660.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "遭民眾黨發函北大索校外兼職及研究計畫 沈伯洋：邏輯像白色恐佈 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4R042QnNOVUUzQUhuMThlb284WGJWTGpmWWx6M09WVVh2cDhpbWlVN01KX0RXejUxLW93aTlFVG1NelZCaTdsSC03eWJxcWJO0gFWQVVfeXFMTU5EaTUwOEtyaXN6X0MzRkhaZHhBbUh0SlhzTkk0a3VmUUwxNlN3QlFQRXZISVdOa3lCTnJLRnoxc1Y1cy12RndUX1RRd0ZKenlFUnV5ZFE?oc=5",
+        "time_str": "2026-12-17 10:48",
+        "timestamp": 1797475691.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "民眾黨索資北大資料 沈伯洋批像「白色恐怖式追殺」 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wZVRxVkpsd0hycXdkeHptaDlXWVRTY2d3TEk4am9ndXFlY1lDRV9UQWRZZm9qeE9ucXBLZXEyZHFHbnp6NHB0V0h4b3ZFNmhmZlloSHh3cXk?oc=5",
+        "time_str": "2026-12-17 10:51",
+        "timestamp": 1797475860.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "民眾黨向北大索資查沈伯洋惹議 台大校長說話了 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JZV9uSUx3T2tPeHAwV3pSb3ZOdVhtTjdGbHM5T2dkc2N4ZnRzOUYySTRsSDRCRGN4dGtGOXIxelMxeDRSU255bFVJN1BCZVdhMDhrWktvRHZib2F5Y2VJMnpJel_SAWpBVV95cUxQODI1MnFzbGpJM1VheER0OXdYTklDQWFiMjRULU9YWkpBSV8tanNmbUhULTRFSkJ0bHRyTE1lZEphQWxSUTV4eGpLVzdRb1d4SFNYclNHMUxvWk0ybEg3T0cxNlZIc0dnbGFn?oc=5",
+        "time_str": "2026-12-17 10:52",
+        "timestamp": 1797475951.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "民眾黨團向台北大學查過往研究 沈伯洋嘆：類似白色恐怖的追殺 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Oa2F3S2VlUUZ5ekVyX1BfTDIydmVMT2RSc1g5VW5UazY5MzM4S3pGMGI0WHdTZjZPd1JaZlBmcmJuWGpjSEhXY19NbmpUNmhTSVpjUmR3ek04RVU?oc=5",
+        "time_str": "2026-12-17 11:00",
+        "timestamp": 1797476456.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "民眾黨調閱沈伯洋北大任教資料！律師反點名白營8立委喊話一併公開 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrcXgxcHgzajY5bGFTVXgwQWs1aGFEUDgxbEMyT0Z6dmN3TmROejlqc2gwM3U4LTN4dVp5T3ZmTDhJQzJxWEdPSjFpdXNjZVpoaDRSUU0tQzRvTHJJblI2SU00bUxRU2dSUlHSAW9BVV95cUxQRVZ5MzdtSDhad1FRS29GekowZ3pIUGpzWnc2UExlZkJaYjNPQTFIbzZmektMV3d0RkpCOUxfUUFKM2NhMGx2emJFRG4xdFY2SXY4MHcwQlZoQXJFZUg4MGd5TW5FRGdtVzZMWkpRMWs?oc=5",
+        "time_str": "2026-12-17 11:02",
+        "timestamp": 1797476555.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "【重磅快評】沈伯洋自創法律豁免還敢斥在野丟臉濫權？ - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2REFXM1pYWFJRbDU4ejNHejF5SHU2aW9XaHRVYVNLVVZCOTFYbTB6dlFFVGppZmFYeEQtSnFNWkFKSzJtSUdFQVBIRTgzdllS0gFWQVVfeXFMTVBZZ1dMS01WVmFueVRpb2ptUS1QQmpJdnF4ZW5hcEp1djFucTVENEM4dkpGc2hvYnIwUjN0SkNXc0FZMmJ4S2VzNDRySFFjWjFKOFFQN0E?oc=5",
+        "time_str": "2026-12-17 11:04",
+        "timestamp": 1797476662.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "沈伯洋痛批民眾黨「白色恐怖式」追殺！選後追查9年學術資料：辦公室離我那麼近，不會直接走過來問？ - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PT2dac1k3NDI5Nkl4ZF9RNVk2UEZ6V1dFUGJMNGlIMWNkREZybXBOY1RCbXlpZ3ZQdTk1ODRqLTVJdHNBekxsdVZhYkREM21Bd2c?oc=5",
+        "time_str": "2026-12-17 11:04",
+        "timestamp": 1797476671.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "選完政治追殺？白營限2天要沈伯洋9年學術資料 吳思瑤酸：要不要跟國小調成績單… - 鏡週刊Mirror Media",
+        "link": "https://www.mirrormedia.mg/story/20261217edi033",
+        "time_str": "2026-12-17 11:07",
+        "timestamp": 1797476820.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "沈伯洋反擊民眾黨污名化國際學術交流！以台灣外交部補助外國學者為例反問沒有研究經費，人類知識如何累積？ - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kT1Uya0E4b1A0SlM2X0RjZW5JajVoYjJNZVdfOUNzSDdiYUp0TGo0VFVKeUo1bUpXTlhjVmg5eG1DLXgwY3Zwdi04UU8tOGc5OHc?oc=5",
+        "time_str": "2026-12-17 11:09",
+        "timestamp": 1797476971.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "民眾黨團二大法盲竟伸手台北大學查沈伯洋個資！黃帝穎臉書轟：政治黑手伸向大學，踐踏大學自治 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZYVU0ekdEc2Z4Rk1IZEdIVEZjckk1dWFoNHBuNnVvWGNfejZWQkFZS3M0Y3VCYXFFeUtnQlh6R1hKNm1rN2E0VXV0N2U4YWpTY0E?oc=5",
+        "time_str": "2026-12-17 11:12",
+        "timestamp": 1797477146.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "連從政前都要查？民眾黨要北大2日交9年資料 沈伯洋無奈發聲 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6901442",
+        "time_str": "2026-12-17 11:16",
+        "timestamp": 1797477383.0
+      }
+    ]
+  },
+  {
     "id": "20261217_0745",
     "date_str": "2026-12-17 07:45",
     "period": "早報",
@@ -7817,101 +8094,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWRjI3SFJ1TFdTdm1yVFNtcnR4dFU2dkxTR0dxRjFnYng1NnI3Wlk5SENtVlBFMGtfeXRRLXNScG0xLU9SSEVWV2QzMUpmTXg4cmdrcXZHd2V5UG9CNmc?oc=5",
         "time_str": "2026-12-07 18:29",
         "timestamp": 1796639340.0
-      }
-    ]
-  },
-  {
-    "id": "20261207_1145",
-    "date_str": "2026-12-07 11:45",
-    "period": "午報",
-    "topic": "蔣萬安 曠世智能",
-    "article_count": 8,
-    "fulltext_count": 0,
-    "excerpt_count": 0,
-    "fetch_stats": {
-      "google": 8,
-      "bing": [
-        0,
-        0
-      ],
-      "bing_new": 0,
-      "relevant": 8,
-      "dropped": 0,
-      "relevance": "kept_few",
-      "fetchable": 0,
-      "tried": 0,
-      "page": 0,
-      "summary_only": 0
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：蔣萬安 曠世智能\n**【多方對照事實摘要】**：台北市長蔣萬安近期展開一系列拜會與互動，除親自拜會秦慧珠聊正副議長選舉與小內閣人事，也處理深夜致電人妻、復刻泡麵等軟性話題；同時，民眾黨與黃國昌針對「曠世智能」案，於立法院提案成立調查委員會並要求蘇巧慧給國人交代，引發朝野關注與政壇話題。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以市長拜會與網路互動轉移焦點，在野則針對曠世案發動國會調查。\n**【當事人表態對照】**：\n- 🟦 蔣萬安：強調持續聽取網友與民眾建議，並回應有關2028與台灣人智慧之議題（見UDN、Newtalk新聞報導）。\n- ⬜ 黃國昌：要求立法院提案調查曠世智能，並要蘇巧慧給國人交代（見Newtalk新聞報導）。\n- 🟦 秦慧珠：落選後坦言未接到市長電話，隨後與親自拜訪的蔣萬安聊了1小時（見UDN、Newtalk新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|🟦 泛藍傾向|UDN|聚焦蔣萬安拜會秦慧珠、深夜致電人妻、泡麵致謝及追曠世案民眾黨提案與2028言論（見UDN報導）。|塑造蔣萬安親民、積極溝通形象，並關注在野黨對曠世案的追查（見UDN報導）。|\n|🟩 泛綠／本土派傾向|Newtalk新聞|報導蔣萬安拜會解開與秦慧珠心結，以及黃國昌揚言在立院提案查曠世智能、要蘇巧慧給交代（見Newtalk新聞報導）。|突顯地方人事布局與在野黨針對特定政治人物的國會攻防（見Newtalk新聞報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌提案查曠世智能一事，泛藍媒體UDN側重於民眾黨將提案成立調查委員會的立院程序（見UDN報導），泛綠媒體Newtalk新聞則強調黃國昌點名要蘇巧慧給國人交代的政治訴求（見Newtalk新聞報導）。\n- **📰 標題 vs. 內文落差抓包**：本期未取得報導內文，無法比對標題與內文是否有落差。\n- **🧭 風向總評**：本時段議題設定權由泛藍陣營的蔣萬安市政動態與軟性經營主導，但泛白與泛綠陣營則透過「曠世智能」案的國會調查訴求，強力拉抬對特定政治人物的監督與攻防。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體詳細報導蔣萬安的市政拜會與黃國昌針對曠世智能的國會調查提案，卻忽略了執政黨針對該案的具體答辯與法理說明（見UDN、Newtalk新聞報導）。同時，報導多聚焦於政治人物的動作與發言，較少深入探討曠世智能案實質合約內容與預算流向的查證細節（見UDN報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體聚焦於黃國昌點名蘇巧慧與蔣萬安的政治互動，卻未完整呈現泛藍陣營對於市政經營與基層溝通的全面脈絡（見Newtalk新聞報導）。此外，對於民眾黨提案成立調查委員會的具體提案內容與立院議事程序的著墨相對有限（見Newtalk新聞報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早於2026-12-04 15:12由UDN率先發布蔣萬安拜會秦慧珠的報導，隨後Newtalk新聞於同日下午跟進（見UDN、Newtalk新聞報導）；隨後數日陸續由UDN與Newtalk新聞接力報導蔣萬安網路經營、泡麵事件及黃國昌追查曠世智能案等議題（見UDN、Newtalk新聞報導）。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自政治人物的公開行程、自爆通話內容、臉書或社群發文，以及立法院在野黨團的公開記者會與提案（見UDN、Newtalk新聞報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：在各陣營與媒體聚焦於政治口水攻防、國會調查提案及市長軟性新聞時，皆未具體說明「曠世智能」案的原始合約條款、行政審查標準及具體違法事證的第三方檢驗結果（見UDN、Newtalk新聞報導）。\n- **🛡️ 消息可靠度評分**：75分\n  - **具名來源（20/25分）**：核心發言多來自蔣萬安、秦慧珠、黃國昌等具名政治人物的公開訪談或拜會行程（見UDN、Newtalk新聞報導）。\n  - **跨陣營共識（15/25分）**：針對曠世智能案與蔣萬安動態，藍綠雙方雖有報導，但多各自引述陣營說法，缺乏跨陣營對事實細節的共同核實（見UDN、Newtalk新聞報導）。\n  - **具體數據與文本（15/25分）**：報導多著墨於談話內容與提案意向，缺乏具體的公文、合約條文或預算數據支持（見UDN、Newtalk新聞報導）。\n  - **單一來源風險控管（25/25分）**：多數事件（如拜會過程、通話致謝）皆有多家媒體交叉報導，非完全依賴單一獨家爆料（見UDN、Newtalk新聞報導）。\n  - **查證結論**：政治人物的公開拜會與立法院提案屬於「已確認事實」，但針對曠世智能案的責任歸屬與相關指控，目前多屬於「政黨推論與政治攻防發話」，仍待司法與國會進一步調查釐清（見UDN、Newtalk新聞報導）。",
-    "sources": [
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "秦慧珠坦言落選後沒接到市長電話 蔣萬安今親自拜訪聊1小時 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NWxTV3RKdkZLSzhqeWxETXBkUkNiYkdkZzU2cWRTWWR1YzRQOV9EVlpCeHRzbDhYc1dKNEFKeWd5V2t3dHl1cVNNS0FNLXI0X3Fn0gFYQVVfeXFMTXk3Nlg5MV9ySE5wTXJIMGh4eGhPWkF6V2xid2NSNVlPLXhXMlVYbjJxVFdOQkdHTXFiOUtnckxvMEc0a2MyczItR3hLTnN2aDNWUFJ0WWFkSQ?oc=5",
-        "time_str": "2026-12-04 15:12",
-        "timestamp": 1796368343.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "心結解開了！蔣萬安拜會秦慧珠聊正副議長選舉、小內閣人事| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RNGtUMDQ0NWw4QUd0RGpMQkxocHhLNEZjdzJhd1VYX1pGdVZqbFZ4TEp1MGIyRnprN1RvMDRfRmR5b1RJNWRsSmtidDd5d2llRjEzSmFFNjB1VUU?oc=5",
-        "time_str": "2026-12-04 15:48",
-        "timestamp": 1796370516.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "超尷尬！蔣萬安自爆深夜致電人妻致謝…遭尪問「你先講你是誰」 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HZ3gzU043cTh5Yy1jTUNiMnl5bmhFY3Z4WWNIbGxfbHp1bnYzbFVMVU42R1pvaUZMdWVMdlJiMl9DN1dXZjB4UW8zR3Bpdk9sTXZv0gFYQVVfeXFMUGVRcVQtSlprU25sQ0VzTzJVRzVPVjZSOW5sZk1OZlowc19DUmJGR0swbkVxS1EwLWxUX2tUZmxULXlNNXhQbnFqcVI4c2ZLaWFLWlR2dmVJZw?oc=5",
-        "time_str": "2026-12-06 09:09",
-        "timestamp": 1796519371.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "延續「講晚安」系列…加強網路經營 蔣萬安：持續聽網友、民眾給建議 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuNTlGcDMyTF9keXUyVWh3ZmdKRWJJYmEwaVItejYwN0xXR09waUUyYlU0UGt5MFdkc0NLdzg1Sm83M2JESTVCTnBoa3dTY1J10gFWQVVfeXFMTmhBOFJMS2ZMZ2FHQmcxSFdmMS04MlFGb1A0Y3VEZ1JOY1NzaHd3RG1fYTE0VTZqenhYZldaa2FVNXI1STRvQnoxTUdOYTZaM0RUVGFhSlE?oc=5",
-        "time_str": "2026-12-06 12:01",
-        "timestamp": 1796529707.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "復刻蔣萬安泡麵竟接到本人來電！醫自爆通話內容 封他「政壇蕭敬騰」 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55UlFHVFA2NmN4X3hTdXpMUENHYl81Q3dzemxmOWd6UnZkSWVCOVhEUHd2SVM4U2NyTUJwRnpSX2hnM3RCdGZVZERMY0ZFazlL0gFWQVVfeXFMT0J0a2FSQlFCd1ZodGI0aFNBU1BhVnZIS0pITUtrblNMNXlYYnBtT0ZwZlBGTDNWZTIwLXhWU2NrRTQzTlFZalRxaW9LWENENnktN2l6OGc?oc=5",
-        "time_str": "2026-12-06 14:55",
-        "timestamp": 1796540153.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "追曠世案 民眾黨將提案成立調查委員會 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZY3hmTXhQd1N5YkhIMXhpR3pjelBCNHZTVnZuV0I0UjdrQmpFRS1GbThNbHdyUko3eUFZMnowRUtxNVRiMnJjRUd3bkdtV2Rj0gFWQVVfeXFMTW92MFVSeGlpeHRlalVyQ21aY3JGMGVGbl83Mmw5M01HQ2dqVmpFNW9jRWNNQXp3d3NNS0RWLVdjYzI3RDEyTnduX1hyeHMyOEdlV0psN2c?oc=5",
-        "time_str": "2026-12-07 00:00",
-        "timestamp": 1796572800.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "黃國昌：立院提案查曠世智能、要蘇巧慧給國人交代| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cS1ENnZpaEJWX01KTTdsbHBYeC1aWnJQNjU0a2ZKWnY5QUtPNC1pMmpqeHNxamFBR0hlbDZ0TlBENGxGWHFsNUUwMHlSS0lFcGpIaEM2QmRuS0k?oc=5",
-        "time_str": "2026-12-07 09:20",
-        "timestamp": 1796606405.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "洋流續航…2028掀「清」流？蔣萬安：我相信台灣人的智慧 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85alpndURuTjliWENQZy16WG52U0pITE1lSzZnRGl2X3VnZG9FVGxieW5Gc1NncTRpVnFCckttMUlORVJvT1d1OS1HT091Y0E50gFWQVVfeXFMTnV2dGlUVlRDak4wcE9BNklFZTlsOWJkQTVpVGZYbUZ2alVyTTRfNUxKdzhtU2NFUF8yNThvZEhfbjM1eEJicWtyQ19iQkktV2JFTEhKMkE?oc=5",
-        "time_str": "2026-12-07 10:57",
-        "timestamp": 1796612233.0
       }
     ]
   }

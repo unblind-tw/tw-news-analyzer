@@ -1,5 +1,188 @@
 [
  {
+  "id": "20261217_1145",
+  "date_str": "2026-12-17 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "沈伯洋 民眾黨",
+  "headline": "TPP Requests University Data on Puma Shen as Parties Clash over Oversight",
+  "what_all_sides_report": "The Taiwan People's Party legislative caucus sent an official letter to National Taipei University requesting off-campus concurrent employment and research project data for DPP legislator Puma Shen (沈伯洋) dating back to 2017. Puma Shen criticized the move as resembling white terror and double standards, while the TPP caucus questioned whether he properly applied for approval and allocated management fees for his past roles and foreign grants.",
+  "missed_if_blue_only": "Green-leaning and public media reports noted that Puma Shen emphasized he resigned from all organizational concurrent positions after taking office as a legislator, and pointed out that the Kuomintang and the TPP refused to submit concurrent employment data to Citizen Congress Watch (公督盟).",
+  "missed_if_green_only": "Pan-blue, green-leaning, and public media reports noted that TPP caucus director Chen Chih-han (陳智菡) specifically questioned whether Puma Shen properly applied for and received approval and allocated management fees during his tenure while serving as the chair of Taiwan Democracy Lab (台灣民主實驗室) and receiving foreign foundation research grants.",
+  "nobody_explained": "The legal boundaries of legislative caucuses requesting data from national universities under the Act Governing the Exercise of Powers of the Legislative Yuan were not explored. Both sides did not examine the legal demarcation between parliamentary oversight and university autonomy regarding faculty concurrent employment and research grant management.",
+  "source_trail": "The story originated from a commentary published by Mirror Media late on 14 December 2016, followed by social media posts from political commentator Chang Yi-hsuan (張益贍) and Puma Shen's team on the evening of 16 December disclosing the TPP caucus document.",
+  "reliability_verdict": "The TPP caucus sending a document to National Taipei University to request Puma Shen's concurrent employment and research data, and Puma Shen's counter-accusations, are confirmed facts. Whether the actions constitute white terror or legitimate oversight remains a matter of political and legal evaluation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised that the TPP caucus issued the document based on legitimate parliamentary oversight needs, while questioning Puma Shen's reactions."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "TaiSounds",
+     "Liberty Times",
+     "Fount Media",
+     "Mirror Media",
+     "Newtalk",
+     "SETN"
+    ],
+    "summary": "Framed the document request as post-election political retaliation and an intrusion into university autonomy."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "NOWnews",
+     "CTS",
+     "Up Media",
+     "MNews",
+     "Z.Media"
+    ],
+    "summary": "Reported TPP caucus director Chen Chih-han's specific questions alongside Puma Shen's accusations of white terror."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "陳智菡",
+    "en": "Chen Chih-han",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "台灣民主實驗室",
+    "en": "Taiwan Democracy Lab",
+    "type": "organisation",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張益贍",
+    "en": "Chang Yi-hsuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "公督盟",
+    "en": "Citizen Congress Watch",
+    "type": "organisation",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 4,
+    "green": 15,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "民眾黨發函北大索校外兼職及研究計畫 沈伯洋：邏輯像白色恐佈",
+    "url": "https://udn.com/news/story/6656/9945459",
+    "time": "2026-12-16 20:48"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "民眾黨索資北大查沈伯洋！本人怒嗆「白色恐怖」：丟臉的是他們",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xM3lXaXo1eDhaa1lERVQtSHM3RzZqaTVxQk9YeS1RN3pwR0NxZWNzWFlSY0QyU3R3ZkJCQ25FUDRxWm5UWGI4alRhV2g5WlNVeGlR?oc=5",
+    "time": "2026-12-17 10:31"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "選完政治追殺？白營限2天要沈伯洋9年學術資料 吳思瑤酸：要不要跟國小調成績單…",
+    "url": "https://www.mirrormedia.mg/story/20261217edi033",
+    "time": "2026-12-17 11:07"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "批民眾黨向北大索資是白色恐怖 沈伯洋：辦公室很近是不會走來問？",
+    "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5675322",
+    "time": "2026-12-17 10:08"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "連從政前都要查？民眾黨要北大2日交9年資料 沈伯洋無奈發聲 | 政治快訊 | 要聞",
+    "url": "https://www.nownews.com/news/6901442",
+    "time": "2026-12-17 11:16"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "民眾黨向北大索資查沈伯洋 律師林智群批「法盲」",
+    "url": "https://www.ettoday.net/news/20261217/3290086.htm",
+    "time": "2026-12-17 07:30"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "flagged",
+   "issues": [
+    "[missed_if_green_only] 「Pan-blue, green-leaning, and public media reports noted that TPP caucus director Chen Chih-han specifically questioned whether Puma Shen properly applied for and received approval and allocated management fees during his tenure while serving as the chair of Taiwan Democracy Lab and receiving foreign foundation research grants.」：The English adds \"Pan-blue\" which contradicts the Chinese source paragraph's specification that this is only found in green and public media (or omitted in blue)."
+   ]
+  },
+  "zh_names_added": [
+   "Chen Chih-han 補上 (陳智菡)",
+   "Taiwan Democracy Lab 補上 (台灣民主實驗室)",
+   "Chang Yi-hsuan 補上 (張益贍)",
+   "Citizen Congress Watch 補上 (公督盟)",
+   "Puma Shen 補上 (沈伯洋)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-17 11:46"
+ },
+ {
   "id": "20261217_0745",
   "date_str": "2026-12-17 07:45",
   "period": "早報",
