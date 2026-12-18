@@ -1,5 +1,187 @@
 [
  {
+  "id": "20261218_1845",
+  "date_str": "2026-12-18 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "總統府 春聯",
+  "headline": "Taiwan Presidential Office Unveils 2027 Lunar New Year Items",
+  "what_all_sides_report": "The Presidential Office unveiled its 2027 Year of the Sheep Lunar New Year items, including the \"Ba Fang Ji Yang\" spring couplet, greeting cards, red envelopes, and lucky bags. The items will be available for the public to claim starting from 1 January.",
+  "missed_if_blue_only": "The specific diplomatic plans stating that the greeting cards will be presented to heads of state, international friends, and overseas compatriot leaders.",
+  "missed_if_green_only": "The detail that the distribution of spring couplets and red envelopes is limited to the Presidential Office and Executive Yuan joint service centers, restricting collection channels for some residents in central and southern Taiwan.",
+  "nobody_explained": "The reports did not detail the daily actual distribution quantities and stock limits at each Executive Yuan joint service center, posing a risk that citizens might queue up and miss out.",
+  "source_trail": "CTS first published a preview report at 21:25 on 17 December 2026, followed by comprehensive coverage from UDN and other media outlets on 18 December regarding the official press conference held by the Presidential Office.",
+  "reliability_verdict": "The event is confirmed, sourced directly from the press conference held by the Presidential Office and statements from officials and the designer.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "Commercial Times"
+    ],
+    "summary": "Emphasised the practical availability, collection schedules, and the cute design elements of the spring couplets and red envelopes."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "Mirror Media",
+     "Mirror Daily",
+     "Liberty Times",
+     "SETN",
+     "Taiwan News"
+    ],
+    "summary": "Emphasised the cultural significance and design highlights, noting that the couplet adopts clerical script for the first time and the greeting cards were designed by Grammy-nominated designer WHOSMiNG (WHOSMiNG)."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "Radio Taiwan International (Rti)",
+     "TTV",
+     "ETtoday"
+    ],
+    "summary": "Reported the details of the official press conference and the schedule for claiming the New Year items starting from 1 January."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "向陽",
+    "en": "Xiang Yang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "徐寶珍",
+    "en": "Hsu Pao-chen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "WHOSMiNG",
+    "en": "WHOSMiNG",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "潘孟安",
+    "en": "Pan Men-an",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "郭雅慧",
+    "en": "Kuo Ya-huei",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 95,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 12,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "總統府公布春聯 祝福國人「八方吉羊」",
+    "url": "https://udn.com/news/story/7314/9948904",
+    "time": "2026-12-18 02:40"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "圓滾滾綿羊萌翻！總統府羊年春聯首亮相 紅包袋元旦起開放索取",
+    "url": "https://news.tvbs.com.tw/politics/4067024",
+    "time": "2026-12-18 02:29"
+   },
+   {
+    "camp": "green",
+    "outlet": "Taiwan News",
+    "outlet_listed": true,
+    "title_zh": "總統府公布2027羊年春聯「八方吉羊」 首度採隸書、元旦起開放索取",
+    "url": "https://www.taiwannews.com.tw/zh/news/6490427",
+    "time": "2026-12-18 17:39"
+   },
+   {
+    "camp": "green",
+    "outlet": "自由電子報影音頻道",
+    "outlet_listed": false,
+    "title_zh": "總統府羊年春聯「八方吉羊」亮相！ 元旦起開放索取",
+    "url": "https://video.ltn.com.tw/article/iVmW6Ao-Tc8/PLI7xntdRxhw1rpX3OIi9nX4jeQoPimc9q",
+    "time": "2026-12-18 02:20"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "TTV",
+    "outlet_listed": true,
+    "title_zh": "總統府公布2027羊年賀歲周邊！ 「八方吉羊」3隻萌羊超吸睛",
+    "url": "https://news.ttv.com.tw/news/11512180000700W",
+    "time": "2026-12-18 09:59"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Radio Taiwan International (Rti)",
+    "outlet_listed": true,
+    "title_zh": "立院通過普發1萬先行動支案 總統：已要求行政團隊做好發放準備",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1058395",
+    "time": "2026-12-18 09:47"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "WHOSMiNG 補上 (WHOSMiNG)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-18 18:45"
+ },
+ {
   "id": "20261218_1145",
   "date_str": "2026-12-18 11:45",
   "period": "午報",

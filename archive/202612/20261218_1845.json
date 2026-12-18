@@ -1,0 +1,278 @@
+{
+ "id": "20261218_1845",
+ "date_str": "2026-12-18 18:45",
+ "period": "晚報",
+ "topic": "總統府 春聯",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 32,
+  "bing": [
+   7,
+   9
+  ],
+  "bing_new": 11,
+  "relevant": 43,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 13,
+  "tried": 10,
+  "page": 6,
+  "summary_only": 2,
+  "fail": {
+   "http_403": 3,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：總統府 春聯\n**【多方對照事實摘要】**：總統府公布2027年羊年「吉羊領航展新局 百業齊興壯台灣」新春四寶，包含由向陽發想、徐寶珍以隸書書寫的「八方吉羊」春聯，以及由葛萊美獎入圍設計師WHOSMiNG操刀、融入三羊開泰及「春」、「福」、「吉」字樣的賀年卡、紅包袋與福袋，元旦起將開放民眾索取。\n**【議題主導陣營】**：🏛️ 府方主導議題｜透過公布羊年賀歲視覺與索取時程營造新年氣象。\n**【當事人表態對照】**：\n- 🏛️ 總統府秘書長潘孟安：公布羊年春聯賀詞「八方吉羊」由向陽發想、徐寶珍揮毫，並首度採用隸書。\n- 🏛️ 總統府發言人郭雅慧：說明實體賀年卡將致贈國際政要與各界代表，電子賀年卡即起開放民眾下載。\n- 🏛️ 設計師WHOSMiNG：分享賀年卡與福袋設計靈感源自傳統「三羊開泰」，綿羊意象如同「阿嬤餵飽的羊」。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|🟦 泛藍傾向|聯合新聞網、UDN、TVBS新聞網、工商時報、TVBS 健康2.0|聚焦春聯及紅包袋的索取時程與設計萌點，如聯合新聞網報導春聯以「八方吉羊」四字迎春，搭配圓潤討喜綿羊設計。|府方春聯與紅包索取資訊實用，設計討喜且兼顧傳統年味。|\n|🟩 泛綠傾向|民視新聞網、鏡週刊、鏡報、自由時報、自由電子報影音頻道、三立新聞、Taiwan News|強調設計巧思與文化意涵，如三立新聞報導春聯首採隸書體，鏡週刊指出賀年卡由葛萊美獎設計師WHOSMiNG操刀。|執政團隊文化軟實力受肯定，新春設計兼具現代美學與傳統意象。|\n|🏛️ 公媒／通訊社與商業綜合|華視新聞網、中央廣播電臺、健康2.0、tw.stock、台視新聞網、ETtoday新聞雲、品傳媒、青年日報|平實報導發表會內容與索取資訊，如華視新聞網指出元旦起可索取，中央廣播電臺同步記錄普發1萬動支案。|活動資訊具體明確，客觀傳達總統府新春四寶亮相細節。|\n\n- **🔍 同一事實專區**：針對春聯設計與索取方式，泛藍與公媒、泛綠媒體皆聚焦於「八方吉羊」與元旦起開放索取的時間點，無明顯扭曲，但綠營媒體較強調葛萊美獎設計師操刀與首度採用隸書的文化亮點（見自由時報、三立新聞報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本期議題由總統府官方記者會主導，各陣營媒體皆以實用資訊與設計亮點為主軸進行報導，未見強烈政治對立框架。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（未提及賀年卡將致贈各國元首與國際友人、海外僑領等具體外事規畫，見中央廣播電臺、自由時報報導）。\n- **只看泛綠媒體的受眾盲點**：（未提及春聯與紅包袋發放僅限總統府與行政院各聯合服務中心，部分中南部民眾索取管道受限的細節，見聯合新聞網、TVBS新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：華視新聞網於2026年12月17日21:25率先發布預告報導，隨後聯合新聞網與各大媒體於18日全面跟進總統府正式記者會內容。\n- **🔗 真正消息源頭判定**：總統府於2026年12月18日上午召開之「中華民國116年總統暨副總統賀年卡、春聯、紅包袋及福袋」公布記者會。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各家報導皆未詳細說明各行政院聯合服務中心每日實際發放數量與庫存上限，民眾排隊領取恐有撲空風險。\n- **🛡️ 消息可靠度評分**：95分\n  - **具名來源（25/25分）**：資訊來自總統府秘書長潘孟安、發言人郭雅慧及設計師官方說法。\n  - **跨陣營共識（25/25分）**：藍綠公媒皆對發表會內容與索取時程達成一致報導。\n  - **具體數據與文本（25/25分）**：發放日期、索取地點與設計理念具體明確。\n  - **單一來源風險控管（20/25分）**：主要依據總統府官方記者會與新聞稿發布。\n  - **查證結論**：屬於已確認之官方春聯與賀歲周邊發布事實。",
+ "sources": [
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "總統府羊年春聯「八方吉羊」亮相 元旦起可索取 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612183113297.html",
+   "time_str": "2026-12-17 21:25",
+   "timestamp": 1797513900.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統府春聯「八方吉羊」亮相！紅包袋元旦起開放索取 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7314/9948105",
+   "time_str": "2026-12-17 21:44",
+   "timestamp": 1797515040.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "賀年卡由葛萊美獎設計師操刀！總統府羊年春聯「八方吉羊」亮相 發送方式、時程一次看 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/story/20261218edi049",
+   "time_str": "2026-12-18 00:00",
+   "timestamp": 1797523200.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "總統府羊年春聯「八方吉羊」亮相！ 紅包袋元旦起開放索取 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/mirrordaily_104726",
+   "time_str": "2026-12-18 00:00",
+   "timestamp": 1797523200.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "總統府羊年春聯、紅包袋來了 元旦至2/3開放領取 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cts/politics/202612/202612183113440.html",
+   "time_str": "2026-12-18 00:48",
+   "timestamp": 1797526080.0
+  },
+  {
+   "source": "自由電子報影音頻道",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "總統府羊年春聯「八方吉羊」亮相！ 元旦起開放索取 - 自由電子報影音頻道",
+   "link": "https://video.ltn.com.tw/article/iVmW6Ao-Tc8/PLI7xntdRxhw1rpX3OIi9nX4jeQoPimc9q",
+   "time_str": "2026-12-18 02:20",
+   "timestamp": 1797531600.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "圓滾滾綿羊萌翻！總統府羊年春聯首亮相 紅包袋元旦起開放索取 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4067024",
+   "time_str": "2026-12-18 02:29",
+   "timestamp": 1797532140.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統府公布春聯 祝福國人「八方吉羊」 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7314/9948904",
+   "time_str": "2026-12-18 02:40",
+   "timestamp": 1797532800.0
+  },
+  {
+   "source": "健康2.0",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027羊年春聯「八方吉羊」亮相！總統府紅包袋元旦起免費索取 - 健康2.0",
+   "link": "https://health.tvbs.com.tw/life/368260",
+   "time_str": "2026-12-18 03:09",
+   "timestamp": 1797534540.0
+  },
+  {
+   "source": "tw.stock",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "新春四寶亮相 圓滾滾綿羊萌翻！總統府揭曉羊年賀歲設計 祝福台灣百業齊興 - tw.stock",
+   "link": "https://tw.stock.yahoo.com/news/%E6%96%B0%E6%98%A5%E5%9B%9B%E5%AF%B6%E4%BA%AE%E7%9B%B8-%E5%9C%93%E6%BB%BE%E6%BB%BE%E7%B6%BF%E7%BE%8A%E8%90%8C%E7%BF%BB-%E7%B8%BD%E7%B5%B1%E5%BA%9C%E6%8F%AD%E6%9B%89%E7%BE%8A%E5%B9%B4%E8%B3%80%E6%AD%B2%E8%A8%AD%E8%A8%88-%E7%A5%9D%E7%A6%8F%E5%8F%B0%E7%81%A3%E7%99%BE%E6%A5%AD%E9%BD%8A%E8%88%88-055452800.html",
+   "time_str": "2026-12-18 05:54",
+   "timestamp": 1797544440.0
+  },
+  {
+   "source": "中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "立院通過普發1萬先行動支案 總統：已要求行政團隊做好發放準備 - 中央廣播電臺",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1058395",
+   "time_str": "2026-12-18 09:47",
+   "timestamp": 1797558420.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "總統府公布2027羊年賀歲周邊！ 「八方吉羊」3隻萌羊超吸睛 - 台視新聞網",
+   "link": "https://news.ttv.com.tw/news/11512180000700W",
+   "time_str": "2026-12-18 09:59",
+   "timestamp": 1797559155.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "總統府羊年春聯「八方吉羊」亮相！ 紅包袋元旦起開放索取 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56UUJNUmt1UU1WNnVLLVBHeHBuejZSQ2h0U19MWVNEaUN5enoxVzNsRktJWlJ0OGNoWTlFWElxeE1yWHF5SFlFcE0wV0NqakRpVVVJ?oc=5",
+   "time_str": "2026-12-18 12:01",
+   "timestamp": 1797566460.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "總統府羊年春聯亮相！「八方吉羊」首採隸書體　超Q綿羊福袋索取方式曝 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wV1pSdTNIMGFEUkZEMXBpclRmOVJ4VnBFcVlqMFZocmoxR3o3RkFfWWRTb2xmTzZ3NDNxMjhJNTJnZU0zbVhvcdIBTEFVX3lxTE5tWmNlaXB5bDVwa25MM0lWaVdTS3JzWTlfSGhMWEQtWVZ1emZldjZKeUpjMVl0N0otUnBtMmlaWGl3bXAyVHAzb21KWGs?oc=5",
+   "time_str": "2026-12-18 12:02",
+   "timestamp": 1797566520.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "總統府\"八方吉羊\"春聯亮相紅包袋元旦起開放索取－民視新聞- 民視新聞網 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBobFprZmlhM2ZEU2Jka2NleWY4cm9XeW5VbmI0RGxzU3Vmc1Y4c0ljVlNUSFpIdlV6MXoxcmxEcl9uVVVDYjNvMmdmVG5fYnZxb2tlS2Z0VS16V0V4Rk9aRDB6Sm5nR3c?oc=5",
+   "time_str": "2026-12-18 12:04",
+   "timestamp": 1797566681.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "總預算卡關恐影響普發1萬 總統府喊話立院儘速審查 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ndUNZNmEtaU9ESUthaGxlc0c3VmtPLVJjbG90TV8wRTdGcEE0VGUxZkFCcTduWDB4eW5FT3dMYzlCblZTTHVLR0gyUkI5ZEoza2xr?oc=5",
+   "time_str": "2026-12-18 12:07",
+   "timestamp": 1797566866.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "總統府羊年春聯「八方吉羊」亮相　賀年卡找來葛萊美獎設計師操刀 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qajF6c244V3FCeEgzRGVkSXVXd1liMm5aQk5DdWZXNXEzakFFQ0VZZGVOeTMyQnJEd2pUM0p6azRxQks4V2VKWG5aSzhqd3dTcmhIU0NtMk85c1FxN1HSAUtBVV95cUxNX2thWFo0UlpqMzlRUVU5RzFRendZaklicXUtM0V3ZDZISF9ILUlCVXdwcVl3c1lndFFLZTJKT2JGWDY1NzFaWTlScmc?oc=5",
+   "time_str": "2026-12-18 13:10",
+   "timestamp": 1797570600.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "總統府羊年紅包袋亮相 元旦至2月3日開放索取 春聯首用隸書 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02SkJkeEVzS1FjN2F1R1dTU01iTFlCNTJqcWJkcEZ4WWlkZjVzYWdhOWJOckdMaGtwR25TaHQ4bVpfWFZYRWdKYUxqSzZuOGc?oc=5",
+   "time_str": "2026-12-18 13:39",
+   "timestamp": 1797572379.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "新春四寶亮相圓滾滾綿羊萌翻！總統府揭曉羊年賀歲設計祝福台灣百業齊興- 要聞 - 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZME9OSTVwWkVLSE5vcmt1Um9XRGg1Z0ZrdUJJb3ZkV3hGNUlYVC0wS0x0dVBVSmZ1UHU5bFYyQ0ctcjVyZ01jcHdhV0JYRV83WjVzY0tMSGNBdGgwRmZJ?oc=5",
+   "time_str": "2026-12-18 13:49",
+   "timestamp": 1797572940.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "總統府羊年春聯、紅包袋來了元旦至2/3開放領取- 政治 - 華視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHaGFfS25Sc3dseG9rYkkzLTBXaXRTc29GdkxONm11M3VpdUNQWmVhRnVaQkVyaU1JSm5aZkNaanRCUXFXVXNwM1NsZ1pESi1FMVRQTkZsdWZzamlIWXdFTm9hOHRrbmx0NXF2eHVJb0ZYZw?oc=5",
+   "time_str": "2026-12-18 14:49",
+   "timestamp": 1797576540.0
+  },
+  {
+   "source": "青年日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "總統府羊年春聯「八方吉羊」 元旦起開放索取 - 青年日報",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDRkJ5UEFjOWRFektoMnMta3dEeGI1YmhQTzNMX19uYnE4LV9teWJsNFhwZzU5U2h6MHR4STU4eVMzMWEyY1hiLTM1VDNSSlJaNWxSMmtTMzdfNE1yMlM4bzhCUW1sVlU5dlhrNS13?oc=5",
+   "time_str": "2026-12-18 15:11",
+   "timestamp": 1797577860.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／以「三羊開泰」為題！總統府公布賀歲視覺 元旦起發送春聯、紅包袋 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtQ2stcU1YZW9NZGtndTVZZWlNRDY4V3ZmSk5HeU1oRnB0cVlrNjU1WjJLX2x0Vm1sMF8wZFctYlIwbFRld2J6NG02T0RWczRvMlBGWHFWY2JUVW9qOGF5MQ?oc=5",
+   "time_str": "2026-12-18 16:04",
+   "timestamp": 1797581074.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "總統府羊年春聯「八方吉羊」亮相！ 元旦起開放索取 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcmZwbDNYNmxJcHpWSnlkMk5zNDhJdzZjX2FobHJ4OFhLM002dE93M1I2T0FzYzdMSzl5aTdkTlNCUlhlWnNjQ1k5cGh6aTA0aWpzSnRRLTJBNm9laTU1ZnVTcHYxYTNGbTVBV1pqWlZmT3R6R2hxQm4xT3VudkVQQkl6Tnhqdw?oc=5",
+   "time_str": "2026-12-18 16:20",
+   "timestamp": 1797582000.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "總統府新春賀卡曝光！三羊開泰超飽滿 設計師：就是阿嬤餵飽的羊 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hallWZmdNZUdvbWxOQXhwUEp0SWMyMTBoMk02YzkzRERFak5mX010MjBMZUhUcVlkUWtvMklIWEFsWWRpNjAtN1liUVEwNlBsa21NNFlDS2ZBRW1kSGYyNV9OeGhhUzdxUlHSAW9BVV95cUxPdllVUlh3N0JQMDB5d2VCZlhSQjhtRG9DbXJRdTJjUk5oTWFVS09EQmwyTkE0YXY4VHo4bXFsaDAwUldnSzJWNEsyR2FQVmdfRUp0SE4ybVpEMGgzaHFvVVhMR185YUI3V29YOU5OTFU?oc=5",
+   "time_str": "2026-12-18 16:27",
+   "timestamp": 1797582459.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "總統府羊年福袋「三羊開泰」超飽滿 WHOSMiNG：就是阿嬤餵飽的羊 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsMXh2RUNBdXpHNTRwa2NTaEkwRngxallnY01vc3RZVDJsNnp3Yi03N3dXeXY2b1paYVlVdEs1SXZmSVl0SFNRWWdDdFlCN3p4eEluWDNPajg?oc=5",
+   "time_str": "2026-12-18 16:31",
+   "timestamp": 1797582686.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統府公布春聯祝福國人「八方吉羊」 | 綜合 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpR2RuZk8xMHlFQlFyMkRzb0FZcC1LS1lyQVVlSXZjNFNzdWpPNG9WWWwybko5a2VGWUtJOC1naG9TREwzYXgybEtIaWJDRkxJUXFWS0UzSHJsWTh6dWtfdVVXVnYzZjJIbVo2a1NldFo4ZnM?oc=5",
+   "time_str": "2026-12-18 16:39",
+   "timestamp": 1797583155.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統府賀年卡三羊開泰超飽滿設計師：像阿嬤餵飽的羊| 綜合 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UblBtTnZnYk44NlpTdmRSRjEtblNIczhNUG5kbHpDZ0FqMjJnbTRiWGplR0JIRW54OHZlMVRYQnNEZVYzbXpqeV9GUFRKeUJv?oc=5",
+   "time_str": "2026-12-18 16:39",
+   "timestamp": 1797583193.0
+  },
+  {
+   "source": "TVBS 健康2.0",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "總統府2027羊年春聯、紅包袋開放索取！元旦起可領，這幾個地點也拿得到 - TVBS 健康2.0",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxZFktOWducWJRWGZuLXBkNEN1Zms1dW5BcWdBZFdaV1k3MzctWkhOcUctZHdSaHczaFBxbW1OWG5QZ0F6dVJFdmhLYUZkVHc?oc=5",
+   "time_str": "2026-12-18 17:25",
+   "timestamp": 1797585900.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "總統府\"八方吉羊\"春聯亮相 紅包袋元旦起開放索取 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NbHZWU3ZxNHdsanZRakxNRGNZVmRiUExLMm5xZlNFYU54R1R0TFVVeEFDWWhVN0kyczFmY2FlWURpSDRHVjA4WVFHS09WejBldlhuRWdYQnAyMFYxOVJVcg?oc=5",
+   "time_str": "2026-12-18 17:29",
+   "timestamp": 1797586184.0
+  },
+  {
+   "source": "Taiwan News",
+   "bias_tag": "泛綠傾向（英文網路報，義美食品經營）",
+   "title": "總統府公布2027羊年春聯「八方吉羊」 首度採隸書、元旦起開放索取 - Taiwan News",
+   "link": "https://www.taiwannews.com.tw/zh/news/6490427",
+   "time_str": "2026-12-18 17:39",
+   "timestamp": 1797586740.0
+  }
+ ]
+}
