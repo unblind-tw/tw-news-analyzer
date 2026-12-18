@@ -1,5 +1,178 @@
 [
  {
+  "id": "20261219_0745",
+  "date_str": "2026-12-19 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "柯美蘭",
+  "headline": "Ko Wen-je's Sister Leaves Medicine to Enter Politics, Running for TPP Delegate",
+  "what_all_sides_report": "Ko Wen-je (柯文哲)'s sister, ophthalmologist Ko Mei-lan (柯美蘭), announced on 18 December that she is leaving medical practice to enter politics, running in the fourth-term Taiwan People's Party (TPP) delegate election. She cited her father's dying wish and stated that her brother needs her support. The TPP responded that it respects party democracy and individual rights.",
+  "missed_if_blue_only": "TPP legislator Chen Gau-tzu (陳昭姿) noted that Ko Mei-lan had long participated in party affairs through group chats, that this delegate run is an official entry into the team, and that supporters are expected to be very supportive and welcoming.",
+  "missed_if_green_only": "Local political analysis in Hsinchu County regarding the 2028 legislative layout, including existing cooperation foundations between the blue and white camps in Hsinchu City, the need to mend past electoral rifts in Hsinchu County, and TPP Hsinchu County Councilor Lin Shuo-yen (林碩彥)'s emphasis that blue-white cooperation involves careful evaluation of overall presidential election planning.",
+  "nobody_explained": "Ko Mei-lan announced she is running for party delegate and participating actively in public affairs next year, but neither the TPP central party nor Ko herself has officially announced which specific constituency she will contest in the 2028 legislative elections, leaving local projections as political and media speculation.",
+  "source_trail": "The story started on 18 December at 00:00 when mknews aggregated social media and reports on Ko Mei-lan's shift from medicine to politics, followed by other outlets covering her Facebook statement and the TPP response.",
+  "reliability_verdict": "Ko Mei-lan leaving medicine, running for TPP delegate, and her statements are confirmed facts. Projections about running for the Hsinchu County legislative seat and mending blue-white rifts remain political speculations and local observations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "TVBS"
+    ],
+    "summary": "Emphasised family emotional appeals and the father's dying wish, while deeply analysing the impact of Ko Mei-lan's transition on the 2028 legislative race and local cooperation between the blue and white camps."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media"
+    ],
+    "summary": "Highlighted the shock of Ko Mei-lan leaving medicine and cited TPP legislator Chen Gau-tzu saying she is officially joining the team and that supporters would welcome her."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "CTS",
+     "NOWnews",
+     "FTNN",
+     "Up Media",
+     "CMoney"
+    ],
+    "summary": "Reported the full text of Ko Mei-lan's Facebook post, the TPP's response respecting party democracy, and mentioned her retirement plans and her father's dying wish."
+   }
+  ],
+  "context_notes": [
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "柯美蘭",
+    "en": "Ko Mei-lan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林碩彥",
+    "en": "Lin Shuo-yen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張彤",
+    "en": "Chang Tung",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 10,
+    "green": 4,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 5
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "柯文哲胞妹柯美蘭參選黨代表 黃國昌：會成為民眾黨2028重要力量",
+    "url": "https://udn.com/news/story/6656/9949180",
+    "time": "2026-12-18 18:43"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "柯美蘭臉書發文將棄醫從政 地方推測應是為立委選舉鋪路",
+    "url": "https://www.chinatimes.com/realtimenews/20261218003706-260407",
+    "time": "2026-12-18 17:08"
+   },
+   {
+    "camp": "green",
+    "outlet": "自由電子報影音頻道",
+    "outlet_listed": false,
+    "title_zh": "柯美蘭宣布棄醫從政 陳昭姿不驚訝：小草應會支持與歡迎",
+    "url": "https://video.ltn.com.tw/article/id5TRRMJOhE/PLI7xntdRxhw1rpX3OIi9nX4jeQoPimc9q",
+    "time": "2026-12-18 17:12"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "柯美蘭宣布棄醫從政 陳昭姿不驚訝：小草應會支持與歡迎",
+    "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5676939",
+    "time": "2026-12-18 15:13"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "柯美蘭宣布離開醫界投入黨代表選舉 民眾黨：尊重",
+    "url": "https://www.upmedia.mg/tw/focus/politics/277293",
+    "time": "2026-12-18 16:46"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "柯美蘭拋震撼彈！宣布離開醫療界從政曝父親臨終前承諾| 要聞",
+    "url": "https://www.nownews.com/news/6901913",
+    "time": "2026-12-18 15:28"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Ko Mei-lan 補上 (柯美蘭)",
+   "Lin Shuo-yen 補上 (林碩彥)",
+   "Ko Wen-je 補上 (柯文哲)",
+   "Chen Gau-tzu 補上 (陳昭姿)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-19 07:46"
+ },
+ {
   "id": "20261218_1845",
   "date_str": "2026-12-18 18:45",
   "period": "晚報",
