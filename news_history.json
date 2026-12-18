@@ -1,5 +1,244 @@
 [
   {
+    "id": "20261218_1145",
+    "date_str": "2026-12-18 11:45",
+    "period": "午報",
+    "topic": "普發一萬",
+    "article_count": 26,
+    "fulltext_count": 8,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "google": 34,
+      "bing": [
+        8,
+        10
+      ],
+      "bing_new": 11,
+      "relevant": 26,
+      "dropped": 19,
+      "relevance": "rule",
+      "fetchable": 13,
+      "tried": 9,
+      "page": 8,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：普發一萬\n**【多方對照事實摘要】**：行政院於116年度總預算編列2,357億元普發每人1萬元，總統賴清德與行政院力拚農曆年前發放，前提為總預算須在2027年1月5日前三讀通過，並於1月20日前總統公布，最快1月26日首批入帳；在野黨則建議依《預算法》先行動支預算，但財政部與主計總處持保留態度希望總預算整體審議。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜執政黨力守總預算期程，在野黨則拋出預算先行動支方案。\n**【當事人表態對照】**：\n- 🏛️ 賴清德：呼籲立法院加快總預算審查，若進度延宕將嚴重影響各項政策與公共建設推動時程。\n- 🟦 林德福：建議依《預算法》第54條由立法院同意普發預算先行動支免予凍結，以提早啟動發放。\n- 🏛️ 莊翠雲：希望總預算於明年1月5日前通過，讓民眾在農曆春節前領到普發現金1萬元。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|風傳媒、TVBS新聞網、聯合新聞網、經濟日報|強調立委林德福建議依《預算法》第54條讓普發預算先行動支免予凍結，並指出總預算若延宕恐影響年前領現（見聯合新聞網、風傳媒報導）。|執政黨總預算卡關非不可解，若行政部門願意接受立委建議先行動支即可解套。|\n|泛綠傾向|鏡週刊Mirror Media、Newtalk新聞、三立新聞、自由財經|聚焦總統賴清德呼籲立法院加快總預算審查，並轉述民進黨團評估要在1月5日前三讀「看起來很困難」（見Newtalk新聞、今周刊報導）。|普發一萬能否在農曆年前入帳的關鍵在於立法院審查效率，延宕責任在於在野黨。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、東森新聞、TEEPR 亮新聞、Marie Claire 美麗佳人、今周刊、聚財網、FTNN 新聞網|詳細整理普發一萬的5種領取方式、時程條件（1月5日三讀、1月20日公布、1月26日首批入帳）與地方加碼資訊（見Marie Claire、TVBS、NOWnews報導）。|提供客觀時程與辦理程序，提醒民眾注意各項法定條件與防詐重點。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對總預算卡關與農曆年前能否發放，綠營媒體（如 Newtalk新聞）強調賴清德呼籲立院加速審查、黨團評估期程困難；泛藍媒體（如 聯合新聞網、風傳媒）則強調國民黨立委林德福提出依《預算法》第54條先行動支的解方，凸顯行政部門若有意願可提前發放。\n\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實呈現財政部規劃的關鍵日期與立法院審查進度。\n\n**🧭 風向總評**：本期議題主導權由朝野雙方拉鋸，綠營藉由總統府與黨政高層發聲定調時程死線在立院；藍營則透過立委質詢提出預算先行動支的法源建議，形成「程序延宕責任歸屬」的輿論攻防。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營與公媒報導提及民進黨中常會中總統賴清德強調總預算案涵蓋國家經濟韌性與國防預算等多重施政項目，不只普發一萬一項，見Newtalk新聞、今周刊報導）。\n- **只看泛綠媒體的受眾盲點**：（藍營與公媒報導提及國民黨立委林德福主張比照115年度718億元新興計畫預算提前動支的前例，並建議普發預算免予凍結，見風傳媒、聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由 Marie Claire 美麗佳人於 2026-12-15 05:34 發布普發一萬時程與條件整理；隨後 NOWnews、TVBS 於當日跟進最新進度；12月16日立法院財委會質詢後，聯合新聞網、Newtalk、今周刊與 TVBS 擴大報導立委建議先行動支及民進黨中常會賴清德談話；12月17日至18日各家媒體持續針對總預算死線與地方加碼進行追蹤報導。\n- **🔗 真正消息源頭判定**：源自行政院與財政部先前公布之116年度總預算編列規劃，以及立法院財政委員會公開質詢與民進黨中常會轉述內容。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在政治口水與時程攻防中，較少深入探討若未能在1月5日前三讀通過，後續若進入春節後才完成三讀，實際各項系統整備與郵局、ATM領現的法定作業時間將如何具體遞延。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自財政部長莊翠雲、總統賴清德及立委林德福等具名官員與民代發言。\n  - **跨陣營共識（23/25分）**：普發金額、2,357億元預算編列及1月5日三讀關鍵死線獲跨陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含明確金額、預算法條與時程規劃，具備具體文本基礎。\n  - **單一來源風險控管（20/25分）**：部分政黨攻防與黨團內部評估依據引述說法，但整體時程有官方公開說法對照。\n  - **查證結論**：財政部規劃時程、預算金額與立委質詢建議屬於「已確認事實」，而農曆年前能否如期發放則屬於「政治協商與審查進度之推論」。",
+    "sources": [
+      {
+        "source": "Marie Claire 美麗佳人",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "普發一萬什麼時候領？最快2027年這天入帳，最新進度一次看 - Marie Claire 美麗佳人",
+        "link": "https://www.marieclaire.com.tw/lifestyle/news/97687",
+        "time_str": "2026-12-15 05:34",
+        "timestamp": 1797284040.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "普發一萬最新進度！領取3000元今12/15截止 賴清德催審拚年前發 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6900873",
+        "time_str": "2026-12-15 13:36",
+        "timestamp": 1797312960.0
+      },
+      {
+        "source": "TVBS新聞網",
+        "bias_tag": "泛藍／商業綜合傾向",
+        "title": "普發一萬何時領？最快1/26入帳、ATM與郵局領現時間及資格一覽 - TVBS新聞網",
+        "link": "https://news.tvbs.com.tw/life/4065664",
+        "time_str": "2026-12-15 16:43",
+        "timestamp": 1797324180.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "普發一萬最新進度！每人6000元加碼 新竹市府通過追加預算送議會 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6901192",
+        "time_str": "2026-12-16 11:19",
+        "timestamp": 1797391140.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "政院版本普發一萬何時可以領？立委建議提先動支預算 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7243/9943747",
+        "time_str": "2026-12-16 14:23",
+        "timestamp": 1797402180.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "綠評農曆年前普發一萬有困難 賴清德：立法院要加快總預算審查 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-16/1077321",
+        "time_str": "2026-12-16 15:25",
+        "timestamp": 1797405900.0
+      },
+      {
+        "source": "今周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "普發一萬延後？農曆年前普發現金、總預算還躺立院委員會…賴清德呼籲加快審查、綠黨團為何喊難？ - 今周刊",
+        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612160078/",
+        "time_str": "2026-12-16 16:36",
+        "timestamp": 1797410160.0
+      },
+      {
+        "source": "TVBS新聞網",
+        "bias_tag": "泛藍／商業綜合傾向",
+        "title": "藍委喊先普發一萬 財政部、主計總處：總預算一起過較好 - TVBS新聞網",
+        "link": "https://news.tvbs.com.tw/politics/4066059",
+        "time_str": "2026-12-16 17:29",
+        "timestamp": 1797413340.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "普發1萬春節恐領嘸？賴清德喊話：儘速審查總預算 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/585928",
+        "time_str": "2026-12-16 21:41",
+        "timestamp": 1797428460.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "普發一萬能先發？財長、主計總處這樣說 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1957007",
+        "time_str": "2026-12-17 00:00",
+        "timestamp": 1797436800.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "普發1萬農曆年前入帳有變數？行政院喊話：立法院加速總預算審查進度 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51cXA1ME9wRlQ1S1hkdUlEMnBfeTA3SnZDbE5kUXFDNWtDWkRraU5hclY1b0xjbWRnTllYbVVmbUF6OW5fdzNJLdIBTEFVX3lxTFBhV3JCVzlDeUZqTzBXVS1qbnhhMmNKTUhqY2Fpd29XcllyOEh2bmZlQWRtSFl5NkNBT0dyaDB3OVZEZFZHSGE3RklWcjE?oc=5",
+        "time_str": "2026-12-17 13:29",
+        "timestamp": 1797485340.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "行政院不副署老農津貼1.5萬元修法 改採「這方式」發1萬：依法執行不限於法律 | 劉庭宇 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42LUNRdHZ5c1hoREFWR2dFSWhjYnRSckoyT2hGckxhamVTMldVOTJIbjhocGk3Rk1oZkRvSUFseEpWcFd2MGFZeFZ6dXFIdw?oc=5",
+        "time_str": "2026-12-17 13:29",
+        "timestamp": 1797485340.0
+      },
+      {
+        "source": "自由財經",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台股跌跌不休影響明年普發1萬？行政院回應了 - 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fUG5KRHNCVWRUYW5WYlJpb2hzQlpMT3AtcXAyZ1ZVazZFX3BNbTZ2U0FFbHRCd0FITzFKOFpHVnVvVm5HeUhZd0F2c09fUEJTTV9KUWotV01rVkJjNlNZ0gFkQVVfeXFMTkhldDBTMGdEQjd6enRmWWFzWFJLTmp2WG5TRVk1ZzRrdFZjQS14alJWa1dzNmxUQllTdGtxNFBmTDRrU1BYbTRkZ1FndlRGSE4yZDF0SUV5UW1UYWlNNDhxamlsMg?oc=5",
+        "time_str": "2026-12-17 14:03",
+        "timestamp": 1797487402.0
+      },
+      {
+        "source": "聚財網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台股跌跌不休影響明年普發1萬？行政院回應了 - 聚財網",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IaTV5MGEtdGlMLXFaV1BSODU3bFM4WDVPTzZzNEdYeXNQMlRYZUpBMkJUTnZVa0F6X09zbHpFZFFOZ1Z0eVNaODNnZHI?oc=5",
+        "time_str": "2026-12-17 14:12",
+        "timestamp": 1797487926.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "幫領普發1萬卻暗槓！嘉義男下場曝光 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzTkw1UVgyejByNGNNZEZBMTVGbTZNY0Q0MEJDbzNybnJQR1JRaEZnUUNGS29vcTlOLXFsakNyZUQyMEZ6YW5GOExobThvUGdmdlFNa2JPbEg4Ynk2?oc=5",
+        "time_str": "2026-12-17 15:32",
+        "timestamp": 1797492720.0
+      },
+      {
+        "source": "TEEPR 亮新聞",
+        "bias_tag": "商業綜合／網路內容媒體",
+        "title": "台股重挫「普發1萬」會跳票？行政院回應了 - TEEPR 亮新聞",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlZodWJCelZmVVBjeEQ2X1VIZU56ejBpQjd5bFVjTlpHYmtsUEhoWVIyQWVBQ3VRZ0txc1Fsa2VLMktmVFNPdWNvaXJHcmRZVjFhYy01WlB2TThQN1NQYkxRcmFjUWpfSkJyNTVqMFR0N1dSSDJ0NFVEQ3lTaDlJcXhn?oc=5",
+        "time_str": "2026-12-17 15:44",
+        "timestamp": 1797493497.0
+      },
+      {
+        "source": "TEEPR 亮新聞",
+        "bias_tag": "商業綜合／網路內容媒體",
+        "title": "春節「普發1萬」恐泡湯？賴清德說話了 - TEEPR 亮新聞",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORllGT0k1LWhwY2dzb2w0eUMwbGJMVDVmWnowOHNUckJnM1VZTDdLWFdBMVRiWUliaFZoSDBuVmVXZXMzUFVrS0IwX0laYjFjM3VjaXJlcERQU1hKRmk1VF9ibXpKZzdXbzNWT3IzVVpCbVNfSG9Vak5LZ09YWElCdlVR?oc=5",
+        "time_str": "2026-12-17 17:01",
+        "timestamp": 1797498110.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "總統府公布紅包袋！普發一萬紅包還卡在立院 府：盼盡速完成總預算三讀 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-18/1077664",
+        "time_str": "2026-12-17 21:14",
+        "timestamp": 1797513240.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "全國普發一萬來了！行政院宣布最快入帳時間「郵局ATM領現時程曝」，5地區加碼最高多領10000元 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTW9ZTWlGX1ltQ3d4M1Y3NlBLNEQ5dXN2V0U3cXFKZWgwZ24yUHVtSmlsTUFHMjdCOFlHM1d5ZjVnQ3dFODZOcHNHMUFLcm5h?oc=5",
+        "time_str": "2026-12-18 08:30",
+        "timestamp": 1797553800.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "農曆年前「普發1萬」有變數？ 行政院揭關鍵時程 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/586196",
+        "time_str": "2026-12-18 08:35",
+        "timestamp": 1797554100.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "全民普發1萬農曆年前能入帳嗎？財長曝2關鍵日期！5大領取方式、ATM領現時程、 資格期限一次看 - 風傳媒",
+        "link": "https://www.storm.mg/lifestyle/11191761",
+        "time_str": "2026-12-18 09:00",
+        "timestamp": 1797555600.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "全國普發一萬現金來了！行政院公布入帳時間「ATM郵局領現時程曝」，5地區加碼最高再領10000元 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fYlBnM2U4VS0zZ0l1WDlONmo4WlpIbzJmbTNJYklhZVo4X0UwcS00a3VzSnVZdUZuVG5kQ0tILVh5cGJmSFFWamNydXhuMm5i?oc=5",
+        "time_str": "2026-12-18 09:00",
+        "timestamp": 1797555600.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "鄉民監察院／普發2萬不要、1萬卻急著發！葉元之轟民進黨：這標準怎麼那麼奇怪 - FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sM2VoeDYzS1hKbmNsRXNvM0ExZy1QSWRnbEJjN2ZYVFJjU3ZWOF9KczlmYzV1RzZqQm1zajNwdktJX004eHhzY2JwYw?oc=5",
+        "time_str": "2026-12-18 10:38",
+        "timestamp": 1797561480.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "總統府紅包袋來了！普發1萬何時發？府揭「關鍵死線」向立院喊話 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MUXBmQnFFTmV3MGJQS3NWakdwalkxTGZpQjZPdlFYMFU5ZmRFTHhaaWk1M2JkRjRfYXpubmZYTC1uR2d0UlNKS2lrRGY?oc=5",
+        "time_str": "2026-12-18 10:49",
+        "timestamp": 1797562151.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "農曆年前普發一萬？府：盼立院速審總預算 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yTzZwakthMTBqdjlEc0tlXzVDbzlMOW40UFk0ckxTVzFqdXpYbml6VGtvMXR0b1ptUFZVMmlHZHlqc1BZcHFRa185Mzc2WUR3b1JZdk5WUkV6LUI0?oc=5",
+        "time_str": "2026-12-18 11:33",
+        "timestamp": 1797564780.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "拚春節前普發1萬元　總統府盼總預算明年1月5日前三讀 - 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41eDVsY2hWV09fTVgxVTMtZHZxMERLWUE2Y2ZWOHQ2bERxcnFKVkxZSlVmNUYwVW05NHZiTU9ENHlZMXdOaHNyVDVuc09VMy1lUTVldS16Z3JSNEFVVzFORHcyT3dDdWtRTHRic3BBaGlUbDZ2a2F6VlVzZ9IBX0FVX3lxTE5yT2JiUERPclJpSlJvT25SX3J3eUY2WFdwaFpoOFBNSVE3VHZLNzQ2elVhUzYwZkdfaDJTOTlPOE9vVHJHblB4aEZPMF9Ld2t1N1lUUWlsUlpXVklLLU5j?oc=5",
+        "time_str": "2026-12-18 11:37",
+        "timestamp": 1797565029.0
+      }
+    ]
+  },
+  {
     "id": "20261218_0745",
     "date_str": "2026-12-18 07:45",
     "period": "早報",
@@ -7934,176 +8173,6 @@
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2cTkzWGJsc2NrSERNbmVYamlIZE9yakRfY3lJcU5qZHVUSnVqaGs1bmNHOGRyTXVZWm9HRE9jdGlMRkd4S2VmRTFXQUNKWGxiRHd0aWhGbzhqY2paS2dIbzI0TW1mMnA4YUZ3cmptSU9sNzA?oc=5",
         "time_str": "2026-12-08 18:23",
         "timestamp": 1796725435.0
-      }
-    ]
-  },
-  {
-    "id": "20261208_1146",
-    "date_str": "2026-12-08 11:46",
-    "period": "午報",
-    "topic": "立法院 總預算",
-    "article_count": 17,
-    "fulltext_count": 8,
-    "excerpt_count": 9,
-    "fetch_stats": {
-      "google": 0,
-      "bing": [
-        7,
-        11
-      ],
-      "bing_new": 17,
-      "relevant": 17,
-      "dropped": 0,
-      "relevance": "kept_few",
-      "fetchable": 17,
-      "tried": 14,
-      "page": 8,
-      "summary_only": 1,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：立法院 總預算\n**【多方對照事實摘要】**：行政院長卓榮泰宣佈不副署普發2萬元特別條例，引發在野強烈抨擊；同時行政院將普發1萬元AI紅利編入明年度中央政府總預算，呼籲立法院於明年1月20日前完成審查以利春節前發放，朝野正就總預算審查進度與財政紀律展開激烈攻防。\n**【議題主導陣營】**：⚔️ 陣營攻防拉鋸｜朝野針對預算審查進度與不副署權互批\n**【當事人表態對照】**\n- 🏛️ 行政院長卓榮泰：基於憲法賦予權力對普發2萬條例不予副署，並籲立院速審總預算以於春節前發放1萬。\n- 🟦 國民黨立委賴士葆：質疑政府前後說詞矛盾，並強調立委各委員會正趕審總預算，過年前領1萬機率高。\n- 🟦 新北市長當選人李四川：重砲批評若政院事前不協調、事後全用不副署閹割法案，乾脆廢掉立法院。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、CTWANT、中天新聞網、梅花新聞網、中時新聞網|聚焦在野黨對賴清德催審總預算為「情緒勒索」的批評，並質疑卓榮泰不副署普發2萬是政治算計與規避財政責任。(見CTWANT、中時新聞網報導)|行政院反覆喊窮卻編列龐大預算，不副署法案是在剝奪立法院權力，總預算審查並未故意拖延。(見CTWANT、中時新聞網報導)|\n|泛綠傾向|太報 TaiSounds、放言Fount Media、三立新聞網|強調行政院不副署是基於財政紀律與避免舉債，並呼籲立法院配合於農曆年前讓民眾順利領到1萬元。(見太報 TaiSounds、放言Fount Media報導)|在野黨強推普發2萬違憲且破壞財政，執政黨的一萬元方案才具可行性，應儘速通過總預算。(見放言Fount Media、三立新聞網報導)|\n|公媒／通訊社與商業綜合|壹蘋新聞網、life、鏡新聞、關鍵評論網、NOWnews今日新聞、東森新聞|客觀報導卓榮泰11度不副署的背景與3原則，並同步記錄藍營地方首長及立委的反彈與預算審查進度。(見life、鏡新聞、關鍵評論網報導)|行政院行使憲法副署權與立法院審查總預算陷入僵局，焦點在於春節前能否順利發放1萬元。(見鏡新聞、關鍵評論網報導)|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對行政院長卓榮泰宣布不副署普發2萬元條例，泛藍媒體（如中時新聞網、CTWANT）聚焦於批評此舉為政治算計、閹割立法院權力；泛綠媒體（如太報 TaiSounds、放言Fount Media）則強調此舉是為了捍衛財政紀律、避免國家舉債過度。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：目前議題主導權由朝野雙方互有攻防，行政院藉由「春節前發放1萬AI紅利」施壓立法院速審總預算，而在野黨則透過批評不副署與質疑財政分配來抗衡。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體詳細報導了在野黨對卓榮泰不副署與催審總預算的強烈批判，卻漏掉了行政院指出普發2萬元將造成4700億元龐大經費缺口及必須舉債的具體財政數據(見中天新聞網報導)。同時，也較少深入探討立法院預算中心關於核廢最終處置場長達10年未定的客觀監督報告脈絡(見聯合新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體聚焦於行政院不副署的3原則與呼籲年前發放1萬元的訴求，卻忽略了在野黨立委質疑政府預算浮動、前後說詞矛盾（如稱沒錢卻又大舉追加預算與補貼台電中油）的核心質疑(見中時新聞網報導)。同時，對於地方首長如李四川批評此舉形同閹割立法院權力的強烈反彈也較少著墨(見放言Fount Media報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由CTWANT於2026-12-03上午報導民進黨團回應賴清德催審預算；隨後中天新聞網與太報 TaiSounds於12月3日至4日跟進政院不副署普發2萬元之理由；12月5日至6日各家媒體大量報導卓榮泰臉書說明11度不副署及新北市長當選人李四川的重砲批評；12月7日至8日則集中報導賴士葆等人對總預算審查進度與農曆年前領1萬元機率高的評估。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自行政院長卓榮泰的立法院備詢表態、行政院官方新聞稿，以及總統賴清德在中常會上的公開呼籲。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水戰中，皆未詳細說明若立法院未能在1月5日或20日前完成總預算三讀，具體的備用行政救濟程序或公庫調度細節為何；此外，AI紅利1萬元的具體財源分配比例亦缺乏跨黨派的公開審計共識。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自行政院長卓榮泰、民進黨團、國民黨團立委及地方首長等具名發言。\n  - **跨陣營共識（22/25分）**：行政院不副署的事實與立法院審查總預算的行程獲各陣營媒體共同證實。\n  - **具體數據與文本（23/25分）**：報導包含具體的經費金額（如4700億元、2357億元）與法條依據。\n  - **單一來源風險控管（20/25分）**：部分政黨立委對財政狀況的詮釋帶有政治立場，需搭配客觀預算報告對照。\n  - **查證結論**：行政院不副署普發2萬及將1萬納入總預算為已確認事實；至於國家財政是否足夠及政治口水攻防，則屬於各陣營的政治推論與立場表述。",
-    "sources": [
-      {
-        "source": "CTWANT",
-        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
-        "title": "藍批賴清德催審預算是「情緒勒索」 民進黨反駁：本就是立法院工作 - CTWANT",
-        "link": "https://www.ctwant.com/article/509684/",
-        "time_str": "2026-12-03 10:39",
-        "timestamp": 1796265540.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "普發2萬需4700億！政院喊難：僅編1萬、農曆年前可領 - 中天新聞網",
-        "link": "https://ctinews.com/news/items/57nGr2NNxk",
-        "time_str": "2026-12-03 14:04",
-        "timestamp": 1796277840.0
-      },
-      {
-        "source": "i-meihua",
-        "bias_tag": "泛藍傾向（梅花新聞網的網域名稱）",
-        "title": "批國防部超支挪用公款高達586倍 黃國昌：立法院審預算審了個寂寞 - i-meihua",
-        "link": "https://i-meihua.com/Article/Detail/60506",
-        "time_str": "2026-12-04 09:47",
-        "timestamp": 1796348820.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "不副署普發2萬！政院列三大原因 籲儘速通過總預算「農曆年前領1萬」 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/313471",
-        "time_str": "2026-12-04 12:26",
-        "timestamp": 1796358360.0
-      },
-      {
-        "source": "life",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "任內第11度 卓榮泰不副署普發兩萬 李四川：乾脆廢立法院 - life",
-        "link": "https://life.tw/article/%E4%BB%BB%E5%85%A7%E7%AC%AC11%E5%BA%A6-%E5%8D%93%E6%A6%AE%E6%B3%B0%E4%B8%8D%E5%89%AF%E7%BD%B2%E6%99%AE%E7%99%BC%E5%85%A9%E8%90%AC-%E6%9D%8E%E5%9B%9B%E5%B7%9D-%E4%B9%BE%E8%84%86%E5%BB%A2%E7%AB%8B%E6%B3%95%E9%99%A2-3250199",
-        "time_str": "2026-12-05 07:17",
-        "timestamp": 1796426220.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "不副署普發2萬！卓榮泰重申3原則 喊話立院速審明年總預算：加油好嗎？ - 鏡新聞",
-        "link": "https://www.mnews.tw/external/mirrordaily102164",
-        "time_str": "2026-12-05 12:27",
-        "timestamp": 1796444820.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "李四川批卓榮泰不副署普發兩萬元：「立法院可以廢掉了」！卓喊立院快審總預算 春節前就能領一萬元 - 放言Fount Media",
-        "link": "https://www.fountmedia.io/article/451666",
-        "time_str": "2026-12-06 00:01",
-        "timestamp": 1796486460.0
-      },
-      {
-        "source": "關鍵評論網",
-        "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
-        "title": "11度不副署！卓榮泰擋下普發2萬，總預算已逾審期、年前發1萬恐成朝野協商新戰場 - 關鍵評論網",
-        "link": "https://www.thenewslens.com/article/271575",
-        "time_str": "2026-12-06 09:31",
-        "timestamp": 1796520660.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "立法院預算中心報告：核廢最終處置場 10年未定 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9923809",
-        "time_str": "2026-12-07 00:00",
-        "timestamp": 1796572800.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "立院趕審總預算「絕無耽誤」 賴士葆：民眾農曆年前領1萬機率高 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9926480?list_ch2_index",
-        "time_str": "2026-12-07 20:06",
-        "timestamp": 1796645160.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "強調總預算趕審無耽誤 賴士葆：民眾農曆年前領1萬機率高 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9926480",
-        "time_str": "2026-12-07 20:06",
-        "timestamp": 1796645160.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "普發1萬元可望農曆年前入帳！卓榮泰：通過總預算就能發 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261208/67B2DA39E6AF72E37AA357BB00D25944",
-        "time_str": "2026-12-07 20:36",
-        "timestamp": 1796646960.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "普發1萬要來了？他曝1月上旬審完總預算：農曆年前領機率很高 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6899041",
-        "time_str": "2026-12-07 20:36",
-        "timestamp": 1796646960.0
-      },
-      {
-        "source": "三立新聞網",
-        "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
-        "title": "體重掉了體脂卻沒降 醫：多練腿CP值更高 - 三立新聞網",
-        "link": "https://www.setn.com/news/1951338",
-        "time_str": "2026-12-07 20:50",
-        "timestamp": 1796647800.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "擴大國安基金規模在野憂不副署 卓榮泰：朝野談妥就沒不副署條件 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261208/6342ECD3A40C4F1C4AB9F6634B24C1A2",
-        "time_str": "2026-12-07 21:20",
-        "timestamp": 1796649600.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
-        "title": "新／普發1萬可望過年前領 卓揆：明年或許增加其他福利 - 東森新聞",
-        "link": "https://news.ebc.net.tw/news/politics/584477",
-        "time_str": "2026-12-07 21:29",
-        "timestamp": 1796650140.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "過年前有望領到普發1萬元？ 賴士葆曝總預算審查進度 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261208001761-260407",
-        "time_str": "2026-12-08 00:00",
-        "timestamp": 1796659200.0
       }
     ]
   }

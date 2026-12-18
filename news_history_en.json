@@ -1,5 +1,173 @@
 [
  {
+  "id": "20261218_1145",
+  "date_str": "2026-12-18 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "普發一萬",
+  "headline": "Taiwan Debates Timeline for NT$10,000 Cash Handout amid Budget Standoff",
+  "what_all_sides_report": "The Executive Yuan has included NT$235.7 billion in the budget to provide a universal cash payment of NT$10,000 to each citizen. President Lai Ching-te (賴清德) and the Executive Yuan aim to distribute the funds before the Lunar New Year, requiring the general budget to pass its third reading by 5 January 2027, be promulgated by the president by 20 January, and initiate first disbursements around 26 January. Meanwhile, the Ministry of Finance and the Directorate-General of Budget, Accounting and Statistics have expressed reservations about an opposition proposal to advance the budget disbursement separately.",
+  "missed_if_blue_only": "President Lai Ching-te emphasized during the DPP Central Standing Committee that the overall budget encompasses multiple policy items including economic resilience and defense budgets, not just the NT$10,000 cash payout.",
+  "missed_if_green_only": "KMT legislator Lin Te-fu (林德福) argued for following the precedent of advancing the NT$71.8 billion emerging project budget for the 115 fiscal year, and suggested exempting the cash handout budget from being frozen.",
+  "nobody_explained": "Both sides engaged in political posturing and scheduling disputes while rarely exploring in depth how statutory operational times for system preparations, post offices, and ATM collections would specifically be delayed if the third reading is not completed by 5 January and instead occurs after the Spring Festival.",
+  "source_trail": "The story originated from a schedule and conditions summary published by Marie Claire (Marie Claire 美麗佳人) on 15 December 2026 at 05:34, followed by updates from NOWnews and TVBS.",
+  "reliability_verdict": "The Ministry of Finance's planned schedule, budget amounts, and legislator proposals are confirmed facts, whereas whether the funds can be distributed before the Lunar New Year remains a matter of political negotiation and legislative progress.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Economic Daily News",
+     "Storm Media",
+     "TVBS",
+     "UDN"
+    ],
+    "summary": "Emphasised KMT legislator Lin Te-fu's proposal to advance the cash handout budget under Article 54 of the Budget Act without freezing, while warning that delays in the general budget could affect pre-Lunar New Year disbursements."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Newtalk",
+     "SETN"
+    ],
+    "summary": "Emphasised President Lai Ching-te's call for the Legislative Yuan to accelerate budget reviews, alongside the DPP caucus's assessment that passing the budget by 5 January would be difficult."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Business Today",
+     "EBC",
+     "FTNN",
+     "NOWnews",
+     "TEEPR"
+    ],
+    "summary": "Reported the five distribution methods, key scheduling deadlines including the 5 January third reading and 26 January disbursement, and local government funding additions."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "莊翠雲",
+    "en": "Chuang Tsui-yun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "Marie Claire 美麗佳人",
+    "en": "Marie Claire",
+    "type": "organisation",
+    "origin": "Western"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 26,
+   "counts": {
+    "blue": 8,
+    "green": 7,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 26,
+   "note": "Full article text was read for 8 of 26 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "全民普發1萬農曆年前能入帳嗎？財長曝2關鍵日期！5大領取方式、ATM領現時程、 資格期限一次看",
+    "url": "https://www.storm.mg/lifestyle/11191761",
+    "time": "2026-12-18 09:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "藍委喊先普發一萬 財政部、主計總處：總預算一起過較好",
+    "url": "https://news.tvbs.com.tw/politics/4066059",
+    "time": "2026-12-16 17:29"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "總統府公布紅包袋！普發一萬紅包還卡在立院 府：盼盡速完成總預算三讀",
+    "url": "https://newtalk.tw/news/view/2026-12-18/1077664",
+    "time": "2026-12-17 21:14"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "普發一萬能先發？財長、主計總處這樣說",
+    "url": "https://www.mirrormedia.mg/external/setn_1957007",
+    "time": "2026-12-17 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "農曆年前「普發1萬」有變數？ 行政院揭關鍵時程",
+    "url": "https://news.ebc.net.tw/news/politics/586196",
+    "time": "2026-12-18 08:35"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Business Today",
+    "outlet_listed": true,
+    "title_zh": "普發一萬延後？農曆年前普發現金、總預算還躺立院委員會…賴清德呼籲加快審查、綠黨團為何喊難？",
+    "url": "https://www.businesstoday.com.tw/article/category/183027/post/202612160078/",
+    "time": "2026-12-16 16:36"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Marie Claire 補上 (Marie Claire 美麗佳人)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Lin Te-fu 補上 (林德福)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-18 11:45"
+ },
+ {
   "id": "20261218_0745",
   "date_str": "2026-12-18 07:45",
   "period": "早報",
