@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-18",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_36yvm8art88prsvbtpj3etvhay",
+   "subject": "Dec 18: Taiwan Presidential Office Unveils 2027 Lunar New Year Items (+2 more)",
+   "editions": [
+    "20261218_0745",
+    "20261218_1145",
+    "20261218_1845"
+   ],
+   "at": "2026-12-18 18:47",
+   "chars": 6329
+  },
+  {
    "date": "2026-12-17",
    "mode": "on",
    "status": "sent",
@@ -112,6 +126,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-18 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-17 18:47",
    "count": 0,
