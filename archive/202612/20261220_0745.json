@@ -1,0 +1,277 @@
+{
+ "id": "20261220_0745",
+ "date_str": "2026-12-20 07:45",
+ "period": "早報",
+ "topic": "黃國昌 黨主席",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 10
+  },
+  "google": 34,
+  "bing": [
+   9,
+   11
+  ],
+  "bing_new": 9,
+  "relevant": 43,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 15,
+  "tried": 12,
+  "page": 7,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：黃國昌 黨主席\n**【多方對照事實摘要】**：民眾黨於19日舉行第3屆黨主席選舉，唯一登記參選的現任黨主席黃國昌以6141票順利連任，他喊出迎向2028與開創新局的集結號角。同時，新北市當選人李四川公布小內閣名單，延攬民眾黨秘書長周榆修出任副市長，落實藍白地方聯合治理。針對綠營索資質疑，黃國昌與前主席柯文哲則以互嗆及要求全面公開前總統蔡英文任教與論文資料進行反擊。\n**【議題主導陣營】**：⬜ 白營主導議題｜黃國昌連任黨主席並與藍營合作小內閣人事。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：獲6141票連任民眾黨主席，喊出吹響2028集結號角，並回擊綠營索資為蠢事。\n- ⬜ 柯文哲：強調民眾黨握有2028門票但不一定要自用，並提議要求全面公開蔡英文任教及論文資料。\n- 🟦 李四川：公布新北小內閣名單，延攬民眾黨秘書長周榆修出任副市長，落實藍白聯合治理。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、TVBS新聞、聯合新聞網、梅花新聞網|聚焦黃國昌無懸念連任並迎向2028，同時大篇幅報導雙北小內閣納入民眾黨人馬，如周榆修接任新北副市長，凸顯藍白聯合治理的實質進展（見TVBS新聞、聯合新聞網報導）。|民眾黨在黃國昌帶領下正穩健布局2028，並透過藍白合落實地方聯合治理。|\n|泛綠傾向|鏡週刊Mirror Media、民視新聞網、Newtalk新聞、放言Fount Media、三立新聞|側重比較黃國昌本次同額競選得票數（6141票）較去年補選（8903票）減少2762票，質疑黨員投票動能下降與基層熱情降溫（見放言Fount Media、三立新聞報導）。|黃國昌雖順利連任，但投票數與得票動能較前次明顯衰退，基層支持度有待考驗。|\n|公媒／通訊社與商業綜合|東森新聞、鏡新聞、中華新聞雲／中華日報、NOWnews今日新聞、ETtoday新聞雲、華視新聞網、中央社 CNA、newsdaily、壹蘋新聞網、品傳媒、FTNN 新聞網|客觀報導黃國昌連任票數與「吹響迎向2028集結號角」說法，並平實記錄其與柯文哲反擊王義川索資及新北小內閣布局（見中央社、ETtoday新聞雲報導）。|事件核心在於黃國昌續掌黨權及藍白人事布局，兼顧各方說法與數據。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌連任黨主席的得票結果，泛藍與公媒側重於「唯一登記參選、無懸念以6141票連任黨主席」（見聯合新聞網、中央社報導）；泛綠媒體則聚焦於「比補選少2762票、黨員熱情先降溫、投票率減少約兩成」（見放言Fount Media、FTNN 新聞網報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由白營黨主席連任與藍白人事整合雙軌議題主導，泛藍與商業媒體著墨於藍白聯合治理與2028布局，泛綠媒體則透過票數對比凸顯黨內動能減弱的質疑，形成強烈的對比視角。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍及白營報導多聚焦於黃國昌順利連任及周榆修接任新北副市長的藍白合作，較少提及黃國昌本次得票數相較於去年黨主席補選時減少了2762票、投票率減少約兩成的冷場現象（見三立新聞、FTNN 新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多關注黃國昌得票數衰退與黨員動能降溫，較少深入報導台北市、新北市小內閣具體納入民眾黨人馬如周榆修、劉瀛仁的「藍白聯合治理」實質細節與專家解讀（見聯合新聞網、ETtoday新聞雲報導）。\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：東森新聞於 2026-12-19 17:16 率先發布黃國昌反擊王義川索資與培訓營報導；隨後 TVBS新聞與各大商業、主流媒體於晚間 6 時至 8 時陸續發布黃國昌以6141票連任黨主席及喊話迎向2028的快訊與感言；晚間 8 時後，聯合新聞網等媒體進一步披露雙北小內閣納入民眾黨人馬的幕後佈局。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自民眾黨官方於 19 日下午 4 時投票結束、經選委會與律師見證後公布的黨主席選舉結果，以及民眾黨主席黃國昌隨後透過臉書發表的當選感言；另包含新北市當選人李四川於同日公布的小內閣人事名單。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於黨主席得票數增減與藍白人事布局時，均未詳細說明民眾黨此次黨員代表與黨主席選舉的總選舉人數基準及網路投票系統的具體點擊率細節；同時，針對周榆修接任新北副市長後的黨政分際與黨務兼任規範，報導中也未見進一步的制度說明。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心選舉結果來自民眾黨選委會公告，人事任命來自新北市當選人李四川公開公布，均有具名依據。\n  - **跨陣營共識（23/25分）**：黃國昌連任票數與周榆修出任副市長為各陣營媒體共同確認之事實，僅對數據解讀與政治意涵存在立場差異。\n  - **具體數據與文本（22/25分）**：報導明確記錄6141票、減少2762票等具體得票數據及臉書原話。\n  - **單一來源風險控管（22/25分）**：多數消息透過公開聲明與官方開票結果交叉驗證，無過度依賴單一匿名來源之風險。\n  - **查證結論**：黃國昌連任黨主席之票數、周榆修接任新北副市長及雙方隔空互嗆均屬「已確認事實」；至於得票衰退代表黨內動能不足或僅因同額競選自然現象，則屬於「政黨解讀與評論」。",
+ "sources": [
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "黃國昌嗆王義川索資任教資料「蠢！」 笑喊歡迎 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/586434",
+   "time_str": "2026-12-19 17:16",
+   "timestamp": 1797671760.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "快訊／6141票連任民眾黨主席！黃國昌喊迎向2028：吹響集結號角 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4067727",
+   "time_str": "2026-12-19 18:49",
+   "timestamp": 1797677340.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "快訊／黃國昌確定連任民眾黨主席！6141票全數入袋| 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6902208",
+   "time_str": "2026-12-19 19:04",
+   "timestamp": 1797678265.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "無懸念連任民眾黨主席 黃國昌：延續柯文哲理念帶領團隊 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9950596",
+   "time_str": "2026-12-19 19:05",
+   "timestamp": 1797678300.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "6141票順利連任黨主席！黃國昌發聲「吹響集結號角」：迎向2028 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261219/3291665.htm",
+   "time_str": "2026-12-19 19:06",
+   "timestamp": 1797678360.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "獲6141票連任黨主席 黃國昌：民眾黨迎向2028開創新局 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05bXNwRkRZYVRLOXNfQm9YMnZXTjNWUXhjRUlWdGh5VlRFN2tQQ0Nibm5GZFFIb3NVUUlyYTROeFBHWTZ0SUNSbWxWeXM5WXpRTzRVRi1qRkN1SDZGc2RHM1Z2SGQ?oc=5",
+   "time_str": "2026-12-19 19:34",
+   "timestamp": 1797680040.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "同額競選只拿6141票、比補選少2762票！黃國昌連任喊吹響2028集結號角，黨員熱情先降溫？ - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDcXJ5NGtLeEdYcUYwYkdLZVg4czBKWnEyZ0x0OUVuYVNLVFVHVVhBY2E0V2FTTjZ3ZW5vNjNSc1RqcHpNZWpnaS1OeXRiWGFpcXc?oc=5",
+   "time_str": "2026-12-19 19:42",
+   "timestamp": 1797680573.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "黃國昌6141票連任民眾黨主席 喊話迎向2028：挑戰現在才開始 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261219nm011",
+   "time_str": "2026-12-19 19:49",
+   "timestamp": 1797680940.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "黃國昌6141票連任民眾黨主席 喊話迎向2028：挑戰現在才開始 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyZDNXUk9vSGYzdjBQajBsbTJaOWd5Qll6aUExX3l5WkR2eUpsMjBMVGVCVDhZYlNBVVNaVmFPU281RDZMZVhmNW95Z0xPWjJTUnc3OURXTjVya0tYOVhEZVE5ZDM1dw?oc=5",
+   "time_str": "2026-12-19 19:49",
+   "timestamp": 1797680940.0
+  },
+  {
+   "source": "i-meihua",
+   "bias_tag": "泛藍傾向（梅花新聞網的網域名稱）",
+   "title": "黃國昌全票連任民眾黨主席 研續柯文哲精神開創新局 - i-meihua",
+   "link": "https://www.i-meihua.com/Article/Detail/61325",
+   "time_str": "2026-12-19 19:59",
+   "timestamp": 1797681540.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "黃國昌續任！民眾黨主席改選結果出爐 6141票全數支持 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0VzFIZGwwOVZHM2lzMENOcmRkaklKbWNwQm1aSC0yXzZENnFORXNELXZreVNrSEtCUGdhZXhDYzc1WV9pZklEakpFWnFQWGZLZzZHaWZQcmFRUXRPTFJYbw?oc=5",
+   "time_str": "2026-12-19 20:09",
+   "timestamp": 1797682145.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "連任民眾黨主席 黃國昌：吹響迎向2028集結號角 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612193113824.html",
+   "time_str": "2026-12-19 20:11",
+   "timestamp": 1797682260.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "連任民眾黨主席黃國昌：吹響迎向2028集結號角| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50R3J2R3BMNzF5UGZsYVlkN1JjaHNPMUpCajNib3djbk9CLXUwaTFjb1phSmtTdzZnU2REbkV5OXFGR1BHVVFEX3FBX3ZyQzFwZUdfZkRnN29Tbnpta2c0?oc=5",
+   "time_str": "2026-12-19 20:11",
+   "timestamp": 1797682260.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "比上屆少2762票連任民眾黨主席　黃國昌發聲 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BV3ExQnhDTG9OQU1UZG1VVDBOb09mN0gzNGpnVHg2MXdhSThEQjh6SVl3NjllUTRVb3d5NmVQTzJKVFAtWS03NtIBTEFVX3lxTE1tV2dfLXZEbjY1NW5xb1g1S2JrNzlnQ2puczJmTGg1cFl3SXRoMlJoR3p5YnRod01fOG1ZN1JURTZpajBLSldMVVB6aEw?oc=5",
+   "time_str": "2026-12-19 20:16",
+   "timestamp": 1797682560.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "民眾黨今舉行黨職選舉 僅1人登記黃國昌連任黨主席 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-19/1077857",
+   "time_str": "2026-12-19 20:35",
+   "timestamp": 1797683724.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "黃國昌連任民眾黨主席 本人喊：真正挑戰才開始 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/586506",
+   "time_str": "2026-12-19 20:39",
+   "timestamp": 1797683940.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "民眾黨新主席出爐！連任得票數比上屆「少2762票」黃國昌發聲了 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSEdjYm8wZ2NCYTBEc3RBTnktSWZKRjdnUDJIY3FuTXBaUzYyN1dRU3l6RWlfRlFVRlhBMWVmS2tYQTJ5NV9uNjRLbjFKVmwwemF3WGsyOEdRUklHRFViNw?oc=5",
+   "time_str": "2026-12-19 20:52",
+   "timestamp": 1797684720.0
+  },
+  {
+   "source": "newsdaily",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "黃國昌6141票連任民眾黨主席 12月23日確認正式當選名單 - newsdaily",
+   "link": "https://newsdaily.tw/news/fxti9uj4x8k",
+   "time_str": "2026-12-19 20:55",
+   "timestamp": 1797684900.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "黃國昌連任民眾黨主席 - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XRFY5ZU9OTlFkc1p1WjFOQ2Nic2xkeWN2aVlLZHAyVEpuRkozYi1CUGJFVjIzcUl5M0I0M0Z2ekYxQy1lU21wT0h0VElMX0RYSFE?oc=5",
+   "time_str": "2026-12-19 20:59",
+   "timestamp": 1797685190.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "柯文哲：藍綠都可以先談能否合作 - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDVk1GTHhReGk3ZUIyaU0tejlnVjBDakhBMnJScDRocGVRQ0lXS1o3T2lFSkZxWVdtWW1teGpmZnJwdGtHbG5ES2JqMXN3UEd3Qmc?oc=5",
+   "time_str": "2026-12-19 20:59",
+   "timestamp": 1797685190.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "幕後／雙北小內閣納民眾黨人馬 黃國昌割愛落實藍白聯合治理 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9950670",
+   "time_str": "2026-12-19 21:05",
+   "timestamp": 1797685500.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "幕後／雙北小內閣納民眾黨人馬 黃國昌割愛落實藍白聯合治理 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFcjRPanhMYTlmZjQ3VDlTSk9YRmlCUkV5RXAzV0NEY252bGhiOFN0akZiTF8yYktLc3NjcG5ncWVmbzVMbmpxVnJWZFphOVRtSFA40gFYQVVfeXFMUEpYU2wzVm5BRndFczNtR2o1bkZYOTFCa1ZxM2dtRllJUUliRHJiRTBSVUpSbnloMjRyWEJGWkJob2FScnVpQXFBdXhCa000cUNCNmlFVWdoYw?oc=5",
+   "time_str": "2026-12-19 21:05",
+   "timestamp": 1797685521.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "黃國昌連任民眾黨主席 「吹響迎向2028的集結號角」 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261219/234C78DFD133413F517C3D22AAC42792",
+   "time_str": "2026-12-19 21:06",
+   "timestamp": 1797685560.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "黃國昌6141票連任民眾黨主席 當選名單12月23日提請中委會確認 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WWGlLY2x1ZlE1SEs0QVRRa0t5Q0RnMXdpMWN5cnlwRlFmQldZQ1pENUxpV3VFV01WZlUwRHpSNkxHdVNxcDZCNjFPYzdZeXM?oc=5",
+   "time_str": "2026-12-19 21:26",
+   "timestamp": 1797686769.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "少了蔡壁如競爭沒動能投票？黨員增加黃國昌連任得票卻少2762票 投票率減少約兩成 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/606691",
+   "time_str": "2026-12-19 21:28",
+   "timestamp": 1797686880.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "出任新北副市長！周榆修：落實地方聯合治理 親曝柯文哲、黃國昌給提醒 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hbHR2dG9vREJqNmxBWDVyNENCNUlQNnZzMkEzVWVxdG40bEhCQUd1ZUhHLWtTV3ZRaXRodEhlXzUwS1ZWX0IyVVRQeENjOFlveGpB?oc=5",
+   "time_str": "2026-12-19 22:49",
+   "timestamp": 1797691740.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "周榆修接新北副市長喊「市政不分黨派」 感謝柯文哲、黃國昌一路栽培 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-19/1077862",
+   "time_str": "2026-12-19 22:59",
+   "timestamp": 1797692340.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "連任黨主席 黃國昌：吹響集結號角 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qNkI5bmRWUWZCMGFWS3RxVDA2Um00V3ZLUXIzcVJmLTFMMk5ESEcwOXc3SFUyWFF3ZzJYazlJVURvaFU4ZUd0djdpaDhHTTEzMVlJN01ub0l4SnJZTDJINUVBbDQ1LXk3MnhyaDllbjZrR3hhY3Ew0gFYQVVfeXFMTjZ6SmVPalZYQmVIdnBHa21SR0s1R3c5UFVCMUsyZE8zSnZFQmJVWWNJeXV3Y2YwbkVpSVJxZUxySHhCUWF0bHFjRW9BcWpNRXNTUGV3QzdzZg?oc=5",
+   "time_str": "2026-12-20 00:00",
+   "timestamp": 1797696000.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "藍白合作！周榆修任新北副市長 喊出「聯合治理」 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSdkNBVHpTRWdlTm92bjViOC1qbUZ0amhKT1ljMkNRbWlfOHpOUXhPUGt6WmhPaTA5c2xTV0lLYnoyR0hsN0NtYmllMGRwamxxZUVpbkUtck4?oc=5",
+   "time_str": "2026-12-20 00:00",
+   "timestamp": 1797696000.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "新聞內幕／藍白合陷信任赤字 揭黃國昌喊價2028三盤算 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUVVJY2RVMGs4amFKTDJYSWNqaGhhVFJGZHJYTUZTMnlaQ3BJeDZCc0lPenEyeEE4Z245UFBaNWVaOWtic0xuSFdaeDJEWlVTdmRSNDJKRQ?oc=5",
+   "time_str": "2026-12-20 06:40",
+   "timestamp": 1797720019.0
+  }
+ ]
+}

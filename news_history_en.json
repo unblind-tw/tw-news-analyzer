@@ -1,5 +1,176 @@
 [
  {
+  "id": "20261220_0745",
+  "date_str": "2026-12-20 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "黃國昌 黨主席",
+  "headline": "Huang Kuo-chang Reelected as Taiwan People's Party Chair",
+  "what_all_sides_report": "The Taiwan People's Party held its third party chair election on 19 December. The sole registered candidate, current party chair Huang Kuo-chang (黃國昌), won re-election with 6,141 votes and called for rallying toward 2028. Meanwhile, New Taipei City Mayor-elect Lee Shu-chuan (李四川) announced his small cabinet lineup, appointing Taiwan People's Party Secretary-General Chou Yu-hsiu (周榆修) as deputy mayor.",
+  "missed_if_blue_only": "That Huang Kuo-chang's vote count decreased by 2,762 votes compared to last year's party chair by-election, with turnout dropping by approximately twenty percent.",
+  "missed_if_green_only": "Substantive details and expert analysis regarding the inclusion of Taiwan People's Party figures such as Chou Yu-hsiu and Liu Ying-jen (劉瀛仁) in the Taipei and New Taipei cabinets under blue-white joint governance.",
+  "nobody_explained": "The total eligible voter baseline for the party representatives and party chair elections, nor the specific click-through rate details of the online voting system. Furthermore, no institutional explanation was provided regarding party-state boundaries and concurrent party duties after Chou Yu-hsiu takes office as New Taipei deputy mayor.",
+  "source_trail": "The story originated from the Taiwan People's Party's official announcement of election results on 19 December after voting closed at 16:00, accompanied by a Facebook post from Taiwan People's Party chair Huang Kuo-chang and an appointment announcement by New Taipei City Mayor-elect Lee Shu-chuan.",
+  "reliability_verdict": "Huang Kuo-chang's re-election vote count, Chou Yu-hsiu's appointment as New Taipei deputy mayor, and the mutual exchanges between the parties are confirmed facts. Interpretations regarding whether the decline in votes indicates insufficient internal momentum or a natural outcome of an uncontested race remain political commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "Meihua News"
+    ],
+    "summary": "Emphasised Huang Kuo-chang's smooth re-election and preparations for 2028, while giving extensive coverage to the inclusion of Taiwan People's Party figures in the Taipei and New Taipei cabinets to highlight substantive progress in blue-white local joint governance."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "FTV News",
+     "Newtalk",
+     "Fount Media",
+     "SETN"
+    ],
+    "summary": "Highlighted that Huang Kuo-chang's uncontested vote total decreased compared to the previous by-election, questioning whether party member voting momentum and grassroots enthusiasm have cooled."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "CTS",
+     "EBC",
+     "ETtoday",
+     "FTNN",
+     "MNews"
+    ],
+    "summary": "Reported on Huang Kuo-chang's re-election vote count, his call to sound the rallying horn for 2028, and recorded his responses to Wang Yi-chuan (王義川)'s data requests alongside the New Taipei cabinet appointments."
+   }
+  ],
+  "context_notes": [
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "周榆修",
+    "en": "Chou Yu-hsiu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "劉瀛仁",
+    "en": "Liu Ying-jen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 22,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 8,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "幕後／雙北小內閣納民眾黨人馬 黃國昌割愛落實藍白聯合治理",
+    "url": "https://udn.com/news/story/125082/9950670",
+    "time": "2026-12-19 21:05"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Meihua News",
+    "outlet_listed": true,
+    "title_zh": "黃國昌全票連任民眾黨主席 研續柯文哲精神開創新局",
+    "url": "https://www.i-meihua.com/Article/Detail/61325",
+    "time": "2026-12-19 19:59"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "周榆修接新北副市長喊「市政不分黨派」 感謝柯文哲、黃國昌一路栽培",
+    "url": "https://newtalk.tw/news/view/2026-12-19/1077862",
+    "time": "2026-12-19 22:59"
+   },
+   {
+    "camp": "green",
+    "outlet": "FTV News",
+    "outlet_listed": true,
+    "title_zh": "民眾黨新主席出爐！連任得票數比上屆「少2762票」黃國昌發聲了",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSEdjYm8wZ2NCYTBEc3RBTnktSWZKRjdnUDJIY3FuTXBaUzYyN1dRU3l6RWlfRlFVRlhBMWVmS2tYQTJ5NV9uNjRLbjFKVmwwemF3WGsyOEdRUklHRFViNw?oc=5",
+    "time": "2026-12-19 20:52"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "少了蔡壁如競爭沒動能投票？黨員增加黃國昌連任得票卻少2762票 投票率減少約兩成",
+    "url": "https://www.ftnn.com.tw/news/606691",
+    "time": "2026-12-19 21:28"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "黃國昌連任民眾黨主席 「吹響迎向2028的集結號角」",
+    "url": "https://news.nextapple.com/politics/20261219/234C78DFD133413F517C3D22AAC42792",
+    "time": "2026-12-19 21:06"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chou Yu-hsiu 補上 (周榆修)",
+   "Liu Ying-jen 補上 (劉瀛仁)",
+   "Lee Shu-chuan 補上 (李四川)",
+   "Huang Kuo-chang 補上 (黃國昌)",
+   "Wang Yi-chuan 補上 (王義川)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-20 07:45"
+ },
+ {
   "id": "20261219_1845",
   "date_str": "2026-12-19 18:45",
   "period": "晚報",
