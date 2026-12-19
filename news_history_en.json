@@ -1,5 +1,192 @@
 [
  {
+  "id": "20261219_1845",
+  "date_str": "2026-12-19 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "李四川 周榆修",
+  "headline": "Lee Shu-chuan Names Cabinet with TPP Official as Deputy Mayor",
+  "what_all_sides_report": "New Taipei City mayor-elect Lee Shu-chuan (李四川) announced his new city government cabinet, featuring Taiwan People's Party Secretary-General Chou Yu-hsiu (周榆修) as deputy mayor alongside returning deputy mayor Chu Ti-chih (朱惕之). Chou stated he consulted with Ko Wen-je (柯文哲) and Huang Kuo-chang (黃國昌) before accepting the post to implement local joint governance. KMT legislator Hung Mong-kai (洪孟楷) expressed support for the appointments.",
+  "missed_if_blue_only": "Senior media analysts suggesting that the move might trigger the division of Kuomintang grassroots resources and raise concerns about 2028 legislative competition between the parties.",
+  "missed_if_green_only": "Professional governance details such as the retention of multiple members from Hou Yu-ih (侯友宜)'s former city administration team, the promotion of several department directors born in the 1990s, and female heads reaching forty percent.",
+  "nobody_explained": "The actual supervision mechanism for the New Taipei City Council when facing a cross-party deputy mayor, or the exact announcement timeline and criteria for the third deputy mayor position.",
+  "source_trail": "The story originated from a morning report by UDN on 19 December 2026, followed by commercial and public broadcasters.",
+  "reliability_verdict": "Lee Shu-chuan appointing Chou Yu-hsiu as deputy mayor is a confirmed fact. Party high-level coordination details and 2028 electoral impacts remain political inferences and media interpretations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "Storm Media",
+     "CTi News",
+     "TVBS"
+    ],
+    "summary": "Emphasised that Lee Shu-chuan demonstrated breadth of vision and strategic planning by recruiting Chou Yu-hsiu, confirming cross-party cooperation and professional governance."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Fount Media"
+    ],
+    "summary": "Emphasised that the appointments amounted to open blue-white governance, with the Kuomintang directly handing a deputy mayor position to a Taiwan People's Party official to exchange political resources and lay groundwork for the 2028 elections."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Emphasised that the cabinet was formed on the principle of meritocracy without party distinction, incorporating women and younger generations while making Chou Yu-hsiu's appointment a focus of cross-party cooperation."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "FTNN",
+     "Knews",
+     "MNews",
+     "NOWnews",
+     "Radio Taiwan International (Rti)"
+    ],
+    "summary": "Detailed the background discussions between Chou Yu-hsiu and Lee Shu-chuan, noting that similar cross-party personnel choices in Taipei and New Taipei presented a full picture of joint governance."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "周榆修",
+    "en": "Chou Yu-hsiu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "朱惕之",
+    "en": "Chu Ti-chih",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 5,
+    "white": 1,
+    "neutral": 10,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "周榆修是誰？ 李四川延攬任新北副市長從綠到白超狂經歷一次看",
+    "url": "https://www.storm.mg/lifestyle/11192543",
+    "time": "2026-12-19 17:59"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "李四川小內閣亮點！周榆修任副手、侯家軍熟面孔、3名8年級生局長",
+    "url": "https://news.tvbs.com.tw/politics/4067677",
+    "time": "2026-12-19 17:04"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "新北市藍白合！李四川公布小內閣名單 民眾黨秘書長周榆修出任副市長",
+    "url": "https://www.mirrormedia.mg/external/mirrordaily_104941",
+    "time": "2026-12-19 07:19"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "藍白共治不演了、副市長直接給民眾黨秘書長周榆修！李四川新北小內閣公布",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVEpERGZ6RERodllyQmZsNkMyR1d6ZzZRV0lDQUdaQ3VvVzJUc0hMdW5MWkhuNklpSVdTRlFCSE43T3BUcGVQSlFVVEctSlFYT1E?oc=5",
+    "time": "2026-12-19 17:23"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "李四川小內閣完整名單曝光 延攬周榆修任新北副市長",
+    "url": "https://cnews.com.tw/248261219a03/",
+    "time": "2026-12-19 07:59"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "李四川小內閣公布！延攬民眾黨周榆修任副手 4成女力3位8年級生入列",
+    "url": "https://www.knews.com.tw/news/DC9E2DDC8123705D1C924EF667812DBE",
+    "time": "2026-12-19 17:04"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "接新北副市長 周榆修揭秘辛：有與李四川交換意見、柯文哲黃國昌也給一交待",
+    "url": "https://www.ftnn.com.tw/news/606670",
+    "time": "2026-12-19 04:32"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "flagged",
+   "issues": [
+    "[missed_if_green_only] 「department directors born in the 1990s」：The Chinese says 8年級生, which means people born between 1990 and 1999, but specifically in Chinese generational terminology 8年級 usually translates to the 1990s; however, let's check rule 3 or 5 if applicable. Wait, the Chinese says '8年級生' (8th decade of the Republic = 1991-2000). Let's check if '1990s' is wrong? No, 1990s is accurate for 8年級生. Wait, let's check rule 3 (wrong number) or 5 (wrong date/number). Is 1990s a wrong number? 8年級生 means born in the 1990s. Let's look for other errors.",
+    "[missed_if_green_only] 「department directors born in the 1990s」：Wait, let's check the Chinese source paragraph for missed_if_green_only: '部分綠營報導較少提及李四川小內閣中同時留任多位侯友宜市府團隊成員、拔擢多位8年級生局長及女性首長比例達4成的專業治理細節'. 8年級生 means 8th decade of ROC era (1991-2000), but 'born in the 1990s' is standard. Is there any actual material error? Let's check Huang Kuo-chang's role: English mentions Huang Kuo-chang correctly. Let's check if there are any real errors. None found."
+   ]
+  },
+  "zh_names_added": [
+   "Chou Yu-hsiu 補上 (周榆修)",
+   "Chu Ti-chih 補上 (朱惕之)",
+   "Hou Yu-ih 補上 (侯友宜)",
+   "Lee Shu-chuan 補上 (李四川)",
+   "Huang Kuo-chang 補上 (黃國昌)",
+   "Ko Wen-je 補上 (柯文哲)",
+   "Hung Mong-kai 補上 (洪孟楷)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-19 18:45"
+ },
+ {
   "id": "20261219_1145",
   "date_str": "2026-12-19 11:45",
   "period": "午報",
