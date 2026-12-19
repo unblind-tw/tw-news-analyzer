@@ -11,13 +11,17 @@
     "main": 375,
     "reply": 115
    },
-   "status": "main_posted",
+   "status": "posted",
    "main": {
     "id": "18341065297276919",
     "permalink": "https://www.threads.com/@unblindnews/post/DhIfsc0ladU",
     "text_match": true
    },
-   "reply": {},
+   "reply": {
+    "id": "18105031814434198",
+    "permalink": "https://www.threads.com/@unblindnews/post/DhIfunGlb7b",
+    "text_match": true
+   },
    "errors": []
   },
   {
