@@ -1,5 +1,192 @@
 [
  {
+  "id": "20261219_1145",
+  "date_str": "2026-12-19 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "國民黨 總統候選人",
+  "headline": "KMT Caucus Urges Early 2028 Presidential Nomination as Party Debates Authority",
+  "what_all_sides_report": "The KMT legislative caucus issued a statement urging the party leadership to complete the nomination for the 2028 presidential election by mid-March 2027 and allow candidates to participate in deciding the legislator-at-large list. KMT caucus whip Fu Kun-chi (傅崐萁) named six potential candidates and called for rules to be set quickly. The KMT headquarters responded that nomination and power allocation should follow the party charter and democratic procedures.",
+  "missed_if_blue_only": "DPP legislator Lin Chun-hsien (林俊憲) publicly analysed that the real motive behind the KMT caucus move was to shift the responsibility for a local election defeat onto the party leadership.",
+  "missed_if_green_only": "KMT caucus secretary-general Hsu Yu-chen (許宇甄) detailed specific legal grounds and historical precedents, noting that previous presidential candidate Hou Yu-ih (侯友宜) was nominated within a similar timeframe and party chair Eric Chu (朱立倫) previously shared at-large decisions with a presidential nominee.",
+  "nobody_explained": "Neither side explained whether the procedure to amend the KMT party charter regarding presidential nomination rules and Central Standing Committee authority could be completed within three months.",
+  "source_trail": "PTS News first reported the KMT caucus call for a March nomination and the party headquarters' response on 17 December 2026 at 13:35, followed by follow-up reports from Newtalk and Liberty Times later that afternoon.",
+  "reliability_verdict": "The KMT caucus demand for a March nomination and the party headquarters' response based on the party charter are confirmed facts. Interpretations involving party infighting or power struggles remain political commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "CTWANT",
+     "CTi News",
+     "China Times",
+     "Economic Daily News",
+     "Storm Media",
+     "TVBS"
+    ],
+    "summary": "Emphasised that grassroots supporters desire a swift nomination process and highlighted legal precedents and scheduling feasibility for completing the nomination by March."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Daily",
+     "Mirror Media",
+     "Newtalk",
+     "SETN"
+    ],
+    "summary": "Focused on the clash between Fu Kun-chi and KMT chair Cheng Li-wun (鄭麗文), describing the caucus actions as an attempt to pressure the party leadership and bypass authority."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "FTNN",
+     "MNews",
+     "Next TV",
+     "PTS News",
+     "Z.Media"
+    ],
+    "summary": "Reported both the KMT caucus demands for a March nomination and shared legislative-at-large lists alongside the KMT headquarters' response emphasizing adherence to the party charter."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "江宜樺",
+    "en": "Jiang Yi-huab",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "管中閔",
+    "en": "Kuan Chung-min",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "郭正亮",
+    "en": "Kuo Cheng-liang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹為元",
+    "en": "Chan Wei-yuan",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 13,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "國民黨總統人選點將！傅崐萁「一次點6大咖」 鄭麗文也入列",
+    "url": "https://news.tvbs.com.tw/politics/4067456",
+    "time": "2026-12-19 09:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "與國民黨團同主張3月推總統候選人 黃國昌：沒跟他們串通",
+    "url": "https://udn.com/news/story/6656/9949965",
+    "time": "2026-12-18 20:51"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "國民黨2028總統誰出戰？逾萬人投票結果曝",
+    "url": "https://www.mirrormedia.mg/external/setn_1958211",
+    "time": "2026-12-19 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "突喊「鄭麗文可以成為總統候選人」！傅崐萁：只要願意表態都希望給機會",
+    "url": "https://www.setn.com/news/1957820",
+    "time": "2026-12-18 12:21"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "再喊話訂定規則推出總統候選人 傅崐萁：若黨中央不提中常會也可提",
+    "url": "https://www.mnews.tw/external/mirrordaily104790",
+    "time": "2026-12-18 15:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "再喊話盡快推出總統候選人、勿和稀泥 傅崐萁：國民黨已三次拖垮自己候選人",
+    "url": "https://www.ftnn.com.tw/news/606142",
+    "time": "2026-12-17 19:27"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lin Chun-hsien 補上 (林俊憲)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Hou Yu-ih 補上 (侯友宜)",
+   "Fu Kun-chi 補上 (傅崐萁)",
+   "Eric Chu 補上 (朱立倫)",
+   "Hsu Yu-chen 補上 (許宇甄)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-19 11:45"
+ },
+ {
   "id": "20261219_0745",
   "date_str": "2026-12-19 07:45",
   "period": "早報",

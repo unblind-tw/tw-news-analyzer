@@ -1,0 +1,277 @@
+{
+ "id": "20261219_1145",
+ "date_str": "2026-12-19 11:45",
+ "period": "午報",
+ "topic": "國民黨 總統候選人",
+ "article_count": 30,
+ "fulltext_count": 9,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 35,
+  "bing": [
+   8,
+   10
+  ],
+  "bing_new": 15,
+  "relevant": 48,
+  "dropped": 2,
+  "relevance": "ai",
+  "fetchable": 15,
+  "tried": 14,
+  "page": 9,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：國民黨 總統候選人\n**【多方對照事實摘要】**：國民黨立法院黨團發出聲明要求黨中央於2027年3月中旬前完成2028總統候選人提名，並由參選人共同決定不分區立委名單，引發黨內對黨權與提名權限之爭；黨團總召傅崐萁更點名6位可能人選並呼籲盡速訂定遊戲規則，黨中央則回應提名與權責分配應回歸黨章與民主程序。\n**【議題主導陣營】**：🟦 藍營黨團主導戰場｜立院黨團發動連署要求提前提名並參與不分區分配\n**【當事人表態對照】**：\n- 🟦 傅崐萁：要求黨中央盡快於2027年3月中旬前推出總統候選人與遊戲規則，強調不容許重蹈過去三次大選拖垮候選人的覆轍。\n- 🟦 許宇甄：指出過去朱立倫曾與總統候選人共同決定不分區，且比照上屆侯友宜徵召經驗，3月中旬前完成提名時間絕對充裕。\n- 🟦 鄭麗文：呼籲黨內同志應改變長期互相攻擊的文化，強調團結是國民黨的必修課，提名制度不應因人設事。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、聯合新聞網、中天新聞網、CTWANT、經濟日報、風傳媒、TVBS新聞、UDN|強調基層有74%民意期盼盡快提名（傅崐萁語），並由許宇甄舉前例護航時程可行性與不分區慣例。|黨內基層焦慮且時程絕對可行，黨中央應順應民意盡速訂定遊戲規則。|\n|泛綠傾向|自由時報、鏡報、鏡週刊Mirror Media、三立新聞、Newtalk新聞、放言Fount Media|聚焦傅崐萁與黨主席鄭麗文的激烈交鋒，形容傅「怒槓鄭麗文」、企圖架空黨權及把敗選責任推給中央（林俊憲語）。|國民黨內部矛盾再次浮現且派系互打嚴重，黨團逼宮動作頻頻導致領導威信受挫。|\n|公媒／通訊社與商業綜合|公視新聞網 PNN、壹電視、FTNN 新聞網、鏡新聞、震傳媒|平衡引述黨團訴求（3月前提名、組隊權）與黨中央文傳會主委陳以信的回應（回歸黨章、制度不因人廢）。|國民黨內對於提名時程與權限出現雜音，黨中央與國會黨團雙方各有立場。|\n\n- **🔍 同一事實，兩邊怎麼切？**：針對傅崐萁點名6位人選並將黨主席鄭麗文也納入其中一事，泛藍媒體如《中時新聞網》側重於「黨內人才濟濟、任何人願表態都給機會」的整合姿態；泛綠媒體如《三立新聞》與《Newtalk新聞》則聚焦於傅崐萁藉此逼宮鄭麗文、質疑「鄭麗文能選嗎」以及翻出國民黨過去三次大選拖垮候選人的舊帳。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實呈現國民黨團要求3月提名及黨中央強調回歸黨章的對立點。\n- **🧭 風向總評**：本時段由國民黨立院黨團（傅崐萁、許宇甄等人）主導議題設定，透過聯合聲明與密集受訪施壓黨中央；泛綠與泛藍媒體則分別從「派系內鬥逼宮」與「順應基層民意」的不同視角進行解讀與擴散。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營與公媒報導點出民進黨立委林俊憲公開分析，質疑藍營黨團此舉的真實盤算是為了先把九合一敗選責任推給黨中央，這部分泛藍報導較少提及，見震傳媒報導）。\n- **只看泛綠媒體的受眾盲點**：（藍營與公媒報導詳細說明了國民黨團書記長許宇甄舉出的具體法理依據與歷史慣例，包含上屆大選朱立倫也曾與總統候選人共同決定不分區，且從3月中旬倒算僅需不到兩個月即可完成徵召，這類細節在泛綠報導中較少完整呈現，見聯合新聞網、公視新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：公視新聞網於 2026-12-17 13:35率先發布關於藍黨團籲明年3月前提總統人選及國民黨中央回應循黨章的報導；隨後Newtalk新聞與自由時報於當日下午針對傅崐萁槓上鄭麗文展開追擊；隔日（12月18日）起，泛藍與各商業綜合媒體陸續跟進傅崐萁點名6人、許宇甄舉例說明、以及黃國昌澄清民眾黨時程未與國民黨串通等後續發展。\n- **🔗 真正消息源頭判定**：源自立法院國民黨團於2026年12月16日發出的大會共同聲明，並由黨團總召傅崐萁與書記長許宇甄於17、18日接連公開受訪擴大發言。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在辯論黨內提名時程與不分區組隊權時，皆未提及國民黨現行黨章中對於總統提名辦法與中常會權限的確切條文修訂程序是否來得及在3個月內完成。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自國民黨團總召傅崐萁、黨團書記長許宇甄、文傳會主委陳以信及民眾黨主席黃國昌等具名公職與黨政主管。\n  - **跨陣營共識（23/25分）**：黨團要求3月提名與黨中央堅持依黨章處理的基本事實，獲各大陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導引用了74%民調數據、3月中旬期限及過去大選時程等具體細節。\n  - **單一來源風險控管（20/25分）**：部分政黨內鬥與派系解讀（如綠營引述林俊憲說法）帶有高度政治推論色彩。\n  - **查證結論**：國民黨團要求3月前完成總統提名及黨中央回應循黨章為「已確認事實」；至於是否涉及架空黨主席或派系逼宮，則屬「政黨政治攻關與媒體解讀」。",
+ "sources": [
+  {
+   "source": "公視新聞網 PNN",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "藍黨團籲明年3月前提總統人選 國民黨中央：循黨章、民主程序 - 公視新聞網 PNN",
+   "link": "https://news.pts.org.tw/article/840421",
+   "time_str": "2026-12-17 13:35",
+   "timestamp": 1797485700.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "傅崐萁怒槓鄭麗文：沒有人能凌駕黨之上、盡快提出總統候選人 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-17/1077516",
+   "time_str": "2026-12-17 14:26",
+   "timestamp": 1797488760.0
+  },
+  {
+   "source": "自由時報電子報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "再槓鄭麗文！翻前3次總統大選舊帳 傅崐萁：把自己的候選人拖垮 - 自由時報電子報",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5675731",
+   "time_str": "2026-12-17 15:02",
+   "timestamp": 1797490920.0
+  },
+  {
+   "source": "mirrordaily",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+   "title": "稱「不是黨內互打」回應鄭麗文 傅崐萁重申：盡快推出總統候選人是重要課題 - mirrordaily",
+   "link": "https://www.mirrordaily.news/story/104557",
+   "time_str": "2026-12-17 15:32",
+   "timestamp": 1797492720.0
+  },
+  {
+   "source": "nexttv",
+   "bias_tag": "商業綜合／電視新聞台（壹電視的網域名稱）",
+   "title": "架空鄭麗文黨權？ 國民黨團要求明年3月提名總統 - nexttv",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-17/2558652.html",
+   "time_str": "2026-12-17 18:23",
+   "timestamp": 1797502980.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "再喊話盡快推出總統候選人、勿和稀泥 傅崐萁：國民黨已三次拖垮自己候選人 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/606142",
+   "time_str": "2026-12-17 19:27",
+   "timestamp": 1797506820.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "國民黨團催2028總統提名明年3月完成 許宇甄舉侯友宜前例：時間一定來得及 - CTWANT",
+   "link": "https://www.ctwant.com/article/511980/",
+   "time_str": "2026-12-18 11:44",
+   "timestamp": 1797565440.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "總統參選人參與不分區立委提名 許宇甄指是慣例：朱立倫也如此 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9948146",
+   "time_str": "2026-12-18 11:59",
+   "timestamp": 1797566340.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "突喊「鄭麗文可以成為總統候選人」！傅崐萁：只要願意表態都希望給機會 - 三立新聞",
+   "link": "https://www.setn.com/news/1957820",
+   "time_str": "2026-12-18 12:21",
+   "timestamp": 1797567660.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "傅崐萁籲速訂總統提名規則 盼國民黨菁英表態 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9948414",
+   "time_str": "2026-12-18 13:46",
+   "timestamp": 1797572760.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "國民黨誰選2028總統？ 傅崐萁點名這6個人！ - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261218002773-260407",
+   "time_str": "2026-12-18 13:53",
+   "timestamp": 1797573204.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "再喊話訂定規則推出總統候選人 傅崐萁：若黨中央不提中常會也可提 - 鏡新聞",
+   "link": "https://www.mnews.tw/external/mirrordaily104790",
+   "time_str": "2026-12-18 15:29",
+   "timestamp": 1797578940.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "籲儘速訂2028提名規則 傅崐萁：黨中央不提辦法、中常會也能提 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3BtMXYwdDhSSHNKa1M2VEU4eEJyWmdDMk9JNDNYN3BoNTd2dWFtbWJHUlRpZ2JLcEc3X2ttUk1GNldCaU4tU19WVGVkY0RndkZEQ25naGthbFZJSGVFaGwwS2hISWRSd0tlYUVXeHZEQWxDQlMtWlYwWnVFVUJEdVAxLVlNZw?oc=5",
+   "time_str": "2026-12-18 15:34",
+   "timestamp": 1797579240.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "國民黨團架空鄭麗文？林俊憲揭盤算：先把敗選責任推給黨中央 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZzNHQURZYmVSYXloQllUMXVBV0FWb2dJTjdsOW41bUdsNGJaaktaVlpPT3YxNE9NNDFBZ3RhUEUwU2pSdEVEanJJa2hLSGRkYlNwbXRWUldXcGc?oc=5",
+   "time_str": "2026-12-18 16:29",
+   "timestamp": 1797582588.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "傅崐萁催促國民黨啟動2028總統提名機制，侯友宜、盧秀燕、韓國瑜之外，江宜樺、管中閔也被列入名單 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5veHZLUUtxLThhcFpXZjF5X3g4dGNYM3l1V3BEcmh1VGk1VEljYko4TnV0Y01rXzgzeXpzU2V4OElDX2YyOWVIT3BZOHVKTWMxLXc?oc=5",
+   "time_str": "2026-12-18 17:04",
+   "timestamp": 1797584651.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "不只盧秀燕、侯友宜！傅崐萁點將2028總統人選 「鄭麗文能選嗎」他這樣說 | 李瑋萱 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiU3p0bHp6NDlyeXR0OVRPeWhKYTBNbjFBcmYxZTRKREd4UHoyOUo4eEg2TG85RjJBaUlsN0FOMWp1N0U2QmpNSzBUZW1VZw?oc=5",
+   "time_str": "2026-12-18 18:15",
+   "timestamp": 1797588900.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "鄭麗文進退兩難？詹為元揭基層心聲：國民黨不能忽略這群人- 政治 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xX0Z3eTY2b21PZTRDbEJuMmhPckdoS2NuVE0tSWVDaHBBSjhIRi1mNlQ3XzUzU1ZLMTRtc0p2VWcyOGFPaFlXSmxVTW5tUkEzZTJDc0JZdy0tN0VqQkltTzRabVY0a0NIOWVSeGF3?oc=5",
+   "time_str": "2026-12-18 19:38",
+   "timestamp": 1797593900.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "2028「盧韓配」有譜？郭正亮直言韓國瑜不可能當副手 轟國民黨別再拖：趕快表態！ - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUNnppdkh4RTgtZ2JWTFhVNTQ4YUJmU09IcW02UkpfSUdCM3VvNzlIS2V5dUdQRkVzenYydklaVFFJLVF2bUFlMnlYX0FwQWRZaXdv?oc=5",
+   "time_str": "2026-12-18 20:20",
+   "timestamp": 1797596440.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "與國民黨團同主張3月推總統候選人 黃國昌：沒跟他們串通 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9949965",
+   "time_str": "2026-12-18 20:51",
+   "timestamp": 1797598260.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "中時社論》逼宮取代路線 國民黨本末倒置 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11T3N4TlhZSVJDSVZfWUpvN25uUWdvY0RBT1R4eG1xLXRYVWdWVjJtTnpWVEw4S3pxeG55TExNZXN3UmZTd1VTT0s2RjRXSFdWLTJ3VEN4LXpuVlF4Q3NFcG9Hc0dqMkE?oc=5",
+   "time_str": "2026-12-18 22:00",
+   "timestamp": 1797602430.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "國民黨2028總統誰出戰？逾萬人投票結果曝 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1958211",
+   "time_str": "2026-12-19 00:00",
+   "timestamp": 1797609600.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "傅崐萁嗆黨中央不提總統提名規則中常會提 國民黨回應了 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUWWxiVG43My1jWEFvVVZLcFRMbmlFSXp2NjdaR2ZUX2RfLV94V3hMVTRtdlR0Znhhb0dJVkxaU2hFbzduN1ZGMHZEYzRnT1NLZk1FeG1IU3NfRDJxeGdfNnlJNWR0Z1gtalHSAW9BVV95cUxOb3QzWEN6VVV2SlhyMnJaMWoxNm9CMHU5c1A0aEtmMEpzS1RpTUc5eWNGaG1jaUFWdlhzWV95bS1hMGVBOXAyRHdzbE9oNHgxaHA0a0o0SUZ4QmltTmlnb1dReTAzQVF2ZWM4M0RCUHc?oc=5",
+   "time_str": "2026-12-19 05:51",
+   "timestamp": 1797630660.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "民眾黨明年3年擬推出總統候選人 黃國昌：未與國民黨串通 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Gem9RME9FTTZGUks3cGRjWm83VWVubFVOeXYxaVVaN0RjR3BZZllsWFg3ZTZ4R0NVZWkxMHBfMTNVeGM3SThvR05JeklEUUY4dEJHcXRFR29SM25aSHJ5ZDVqTUg?oc=5",
+   "time_str": "2026-12-19 08:12",
+   "timestamp": 1797639120.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "民眾黨明年3年擬推出總統候選人 黃國昌：未與國民黨串通 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YMnhubXFoOVFheGlPbGI5ZDNaTkFMNzA5VDF4RDZjdG12ektMMEFadi1RQXZ0eEN5MjZuRHJGLXgtUEg3Vkd4cmlpWmZqUWhWSnNV?oc=5",
+   "time_str": "2026-12-19 08:12",
+   "timestamp": 1797639120.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "國民黨2028誰出馬？萬人網路投票「盧秀燕奪冠」！ - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CaFBFaW5sQ253cFl6NlNVNXc3QmtZeWs5Qmo4YWFvdGlqaGVweW13Z204VVNrSldnNmNzcWVoMERzNFVGM1Q3anY1am1aWldSSmlJ?oc=5",
+   "time_str": "2026-12-19 08:52",
+   "timestamp": 1797641543.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "國民黨總統人選點將！傅崐萁「一次點6大咖」 鄭麗文也入列 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4067456",
+   "time_str": "2026-12-19 09:00",
+   "timestamp": 1797642000.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "2028年總統大選誰當選？命理師預言「賴清德結局」：國民黨、民眾黨加油 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tOTFqU2ZZMU1tdG44OFJ0YzAtUkhsOFhWYU9xQlVQQXJIa2xZUVN5TWRGZ1QxeXdyT3JYMXQtbmJQazJPNjd5SXl4cy1ORVQ2cTM0?oc=5",
+   "time_str": "2026-12-19 09:51",
+   "timestamp": 1797645060.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "國民黨2028總統誰出戰？逾萬人網路投票結果曝　前2名僅差0.4個百分點 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52TlZfWGY4NVRaakVXbjRIMkMxeVFKVGdOd3RtT1R3UEJESHJuMUJiQnZNYmFGZ0w3U3lNczVyVWo1UkllOHJlctIBTEFVX3lxTE42OVJSR3FqTHZzV0FsRjExZ0NYV2dNSm9xY2ZXWXl6VXVmTXF1QkViVjZsYVNaS0pNbUdfeDdHdlBGXzI3VENGRHlOZEE?oc=5",
+   "time_str": "2026-12-19 10:11",
+   "timestamp": 1797646260.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "與國民黨團同主張3月推總統候選人黃國昌：沒跟他們串通| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQTFBLWk42bWlqRjdHeVk2ekgtVDFINVYxUGx6a0Z4eFJLZHZtRF9obHVyUGtPb09ZZUZvU1c3blYyUDFNbUkyQWh5UzlXbUlR?oc=5",
+   "time_str": "2026-12-19 10:51",
+   "timestamp": 1797648660.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "國民黨為何陷混亂？學者曝關鍵：讓人失望 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wY0pQc05MWlB6UE9nYnZweXZWakx6Vmw1LWZJbl8zcm9hX043NDZSdjhlMThfYlRzMHEyS3pNWWZ2ZzJnZ001M1lrb0V4SnBIOG1HX2Z1RTlzcGZw?oc=5",
+   "time_str": "2026-12-19 11:24",
+   "timestamp": 1797650640.0
+  }
+ ]
+}
