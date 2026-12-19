@@ -1,6 +1,19 @@
 {
  "emails": [
   {
+   "date": "2026-12-19",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_243t12f93z949vr1hfns9xpdr0",
+   "subject": "Dec 19: KMT Caucus Urges Early 2028 Presidential Nomination as Party Debates Authority (+1 more)",
+   "editions": [
+    "20261219_0745",
+    "20261219_1145"
+   ],
+   "at": "2026-12-19 18:47",
+   "chars": 4375
+  },
+  {
    "date": "2026-12-18",
    "mode": "on",
    "status": "sent",
@@ -126,6 +139,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-19 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-18 18:47",
    "count": 0,
