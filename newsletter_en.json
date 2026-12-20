@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-20",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_55farjp4539yhv7tvrn5nz916v",
+   "subject": "Dec 20: Taiwan People's Party Proposes Chen-Chang Ticket for Taipei City Speaker Election (+2 more)",
+   "editions": [
+    "20261220_0745",
+    "20261220_1146",
+    "20261220_1813"
+   ],
+   "at": "2026-12-20 18:15",
+   "chars": 6180
+  },
+  {
    "date": "2026-12-19",
    "mode": "on",
    "status": "sent",
@@ -139,6 +153,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-20 18:15",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-19 18:47",
    "count": 0,
