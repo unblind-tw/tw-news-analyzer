@@ -1,5 +1,173 @@
 [
  {
+  "id": "20261221_0745",
+  "date_str": "2026-12-21 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "鄭麗文 國民黨",
+  "headline": "KMT Leadership Clash Erupts over 2028 Nomination Rules and Party Power",
+  "what_all_sides_report": "Following local election losses, KMT caucus whip Fu Kun-chi (傅崐萁) led 40 KMT lawmakers in issuing a joint statement urging the party to set 2028 presidential nomination rules by mid-March and hand over at-large nomination powers. KMT chair Cheng Li-wun (鄭麗文) responded that the party has a complete system and that decisions are not up to one person, calling for party unity and an end to public wrangling. Meanwhile, Cheng traveled to local chapters to hold post-election review meetings.",
+  "missed_if_blue_only": "Green-leaning and public media reported that KMT caucus whip Fu Kun-chi led 40 KMT lawmakers on 16 December in issuing a joint statement detailing demands to nominate a presidential candidate by mid-March next year and surrender at-large nomination powers, details which were largely omitted in pan-Blue reports focusing on Cheng Li-wun's calls for institutional integrity and unity.",
+  "missed_if_green_only": "Pan-Blue and public media reported that Cheng Li-wun visited Taichung, Changhua, Tainan and other areas to hold post-election review meetings, alongside concrete party operations such as deploying for legislative by-elections in Dali and Taiping and exploring cooperation with the Taiwan People's Party and independents, whereas green-leaning reports focused heavily on political struggles.",
+  "nobody_explained": "Both camps failed to explain the specific provisions in the current KMT party charter regarding the exact authority for presidential and at-large legislative nominations, or whether the timeline demanded in the caucus statement complies with existing regulatory procedures.",
+  "source_trail": "The story originated with Business Today reporting on 18 December 2026 at 12:11 that Fu Kun-chi publicly challenged Cheng Li-wun to set 2028 rules. Newtalk followed on 19 December with political analysis, leading to widespread coverage from 20 December onward regarding Cheng's public responses.",
+  "reliability_verdict": "The dispute between the KMT legislative caucus and the party center over 2028 and at-large nomination powers is a confirmed fact. However, whether the caucus has successfully sidelined the party central leadership remains political interpretation and media commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "China Review News Agency",
+     "TVBS",
+     "Storm Media"
+    ],
+    "summary": "Emphasised Cheng Li-wun's defense of institutional boundaries and party unity, highlighting her remarks that internal infighting after a defeat shows weakness and calling for an united push to choose the strongest candidate."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "Mirror Media",
+     "Mirror Daily"
+    ],
+    "summary": "Focused on internal power struggles and pressure on the leadership, highlighting commentary that lawmakers and Taichung Mayor Lu Shiow-yen (盧秀燕) are confronting Cheng Li-wun, pointing to severe party division."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Business Today",
+     "EBC",
+     "FTNN",
+     "Taiwan Hot News"
+    ],
+    "summary": "Reported on the institutional friction between the party center and the legislative caucus, detailing Fu Kun-chi's push for 2028 rules and Cheng Li-wun's response that everything must return to established systems."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "蔡育輝",
+    "en": "Tsai Yu-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "楊艾喬",
+    "en": "Yang Ai-chiao",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 13,
+    "green": 10,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文真的看清新竹這一局了嗎 ？ 國民黨竹北竹縣接連失守輸面子裡子 | 楊艾喬 | 地方新聞",
+    "url": "https://www.storm.mg/article/11192714",
+    "time": "2026-12-20 19:07"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文台南開選後檢討會不願回應 蔡育輝拱謝龍介再戰立委補選",
+    "url": "https://udn.com/news/story/125082/9951581",
+    "time": "2026-12-20 16:04"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "傅崐萁帶40藍委逼宮鄭麗文？秦慧珠揭「背後目的」狠諷：花蓮江山已岌岌可危",
+    "url": "https://www.mirrordaily.news/story/105122",
+    "time": "2026-12-20 18:04"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "國民黨團催明年3月前提總統人選促交不分區提名權 鄭麗文：不是1人說了算",
+    "url": "https://newtalk.tw/news/view/2026-12-20/1077906",
+    "time": "2026-12-20 14:57"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕拋藍營先穩！ 鄭麗文國民黨非一人說了算",
+    "url": "https://news.ebc.net.tw/news/politics/586692",
+    "time": "2026-12-20 21:45"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "回應國民黨團「削權」決議 鄭麗文：「一切回歸制度」總統立委提名都如此",
+    "url": "https://www.ftnn.com.tw/news/606775",
+    "time": "2026-12-20 11:30"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Lu Shiow-yen 補上 (盧秀燕)",
+   "Fu Kun-chi 補上 (傅崐萁)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-21 07:45"
+ },
+ {
   "id": "20261220_1813",
   "date_str": "2026-12-20 18:13",
   "period": "晚報",

@@ -1,0 +1,277 @@
+{
+ "id": "20261221_0745",
+ "date_str": "2026-12-21 07:45",
+ "period": "早報",
+ "topic": "鄭麗文 國民黨",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 35,
+  "bing": [
+   7,
+   9
+  ],
+  "bing_new": 9,
+  "relevant": 40,
+  "dropped": 4,
+  "relevance": "ai",
+  "fetchable": 11,
+  "tried": 10,
+  "page": 8,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：鄭麗文 國民黨\n**【多方對照事實摘要】**：國民黨九合一選舉失利後黨內紛爭不斷，立院黨團總召傅崐萁等40位藍委發布共同聲明催促2028總統提名並要求交出不分區提名權，被解讀為架空黨主席鄭麗文。鄭麗文強調國民黨有完整制度「不是一人說了算」，呼籲停止放話文化並力守黨內團結，隨後也赴地方開檢討會並與台中市長盧秀燕會面尋求穩定。\n**【議題主導陣營】**：⚔️ 朝野與黨內攻防拉鋸｜立院黨團逼宮與黨中央制度回防交織\n**【當事人表態對照】**：\n- 🟦 鄭麗文：國民黨有完整決策系統與黨章，強調「不是一人說了算」，呼籲黨內團結、按部就班迎戰2028。\n- 🟦 傅崐萁：要求黨中央儘速訂定2028遊戲規則，強調只要國民黨團結就會贏，立院可做為對話平台。\n- 🟦 盧秀燕：公開表態希望黨中央重視立委意見，並在與鄭麗文會面後喊話協助黨中央穩定。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、UDN、中國評論新聞、TVBS新聞、聯合新聞網、風傳媒|強調鄭麗文力守制度底線與團結，如鄭麗文喊話「輸了就內鬥只會被看不起」（TVBS新聞）與「無私推舉最強人選」（UDN）。|黨中央與鄭麗文正按部就班穩健布局，呼籲藍營內部停止內耗以贏回2028。|\n|泛綠傾向|自由時報、Newtalk新聞、鏡週刊Mirror Media、鏡報|聚焦黨內權力鬥爭與逼宮，如沈富雄指「黨團加盧秀燕對抗鄭麗文」（Newtalk新聞）與秦慧珠諷傅崐萁花蓮江山岌岌可危（鏡報）。|國民黨選後陷入嚴重內鬥與權力分崩離析，鄭麗文領導威信遭到立院黨團強力挑戰。|\n|公媒／通訊社與商業綜合|東森新聞、中華新聞雲／中華日報、今周刊、FTNN 新聞網、台灣好新聞|客觀報導雙方交鋒，如今周刊報導傅崐萁催促2028規則，FTNN新聞網報導鄭麗文回應「一切回歸制度」。|黨內針對2028提名權與遊戲規則出現制度爭權，黨中央與立院黨團正在角力。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n  針對藍委發布共同聲明要求加速2028提名並交出不分區提名權一事，泛綠媒體（如Newtalk新聞）切入「藍委命快沒了、黨團加盧秀燕對抗鄭麗文」，強調黨內逼宮與架空；而泛藍與商業綜合媒體（如FTNN新聞網、中時新聞網）則聚焦鄭麗文回應「一切回歸制度、不是一人說了算」，強調黨中央堅守體制與團結。\n- **📰 標題 vs. 內文落差抓包**：\n  本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體在標題與內文皆忠實呈現傅崐萁催促2028規則與鄭麗文強調制度的說法。\n- **🧭 風向總評**：\n  本時段議題主導權由國民黨立院黨團與黨中央的權力角力拉鋸所主導。綠媒藉黨內立委聯署放大黨內分裂與逼宮氛圍，藍媒則透過鄭麗文走訪地方與強調制度的發言試圖穩住陣腳，凸顯選後國民黨在權力分配與2028提名時程上的急迫焦慮。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營與公媒報導提及國民黨立院黨團總召傅崐萁於12月16日帶領40位藍委發表共同聲明，具體提出要求在明年3月中旬前提名總統參選人並交予不分區提名權的細節，但部分泛藍報導多聚焦於鄭麗文強調制度與團結的回應，未詳述黨團逼宮的具體訴求。（見Newtalk新聞、今周刊報導）\n- **只看泛綠媒體的受眾盲點**：泛藍與公媒報導提及鄭麗文走訪台中、彰化及台南等地召開選後檢討會，並積極部署大里與太平立委補選、探尋民眾黨與無黨籍合作人選的具體黨務動作，但泛綠報導多聚焦於政治鬥爭與逼宮戲碼，較少著墨基層檢討與立委補選布局。（見中時新聞網、FTNN新聞網報導）\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《今周刊》於2026-12-18 12:11率先報導立法院傅崐萁公開叫板鄭麗文訂定2028規則；隨後《Newtalk新聞》於12月19日跟進沈富雄分析黨團與盧秀燕對抗鄭麗文；12月20日起各陣營媒體大量轉發鄭麗文透過臉書及地方檢討會回應「不是一人說了算」與「回歸制度」的談話。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自國民黨立法院黨團於12月16日發布的「台灣必須贏」共同聲明，以及黨主席鄭麗文隨後針對地方選舉檢討與2028提名機制的公開臉書貼文與地方行程回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在報導黨內權力衝突時，皆未具體說明現行國民黨黨章中關於總統與不分區立委提名的確切權限規範，以及黨團聲明中所要求的時程是否符合黨內既有法規程序。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自國民黨主席鄭麗文、黨團總召傅崐萁、台中市長盧秀燕及多位具名立委與議員的公開談話。\n  - **跨陣營共識（23/25分）**：黨團發布聲明與黨中央回應的衝突事實獲各陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導引用了具體聲明內容、臉書發文次數及檢討會行程地點，具備良好文本依據。\n  - **單一來源風險控管（20/25分）**：部分政論分析（如沈富雄、秦慧珠發言）帶有個人政治解讀，需區分事實與評論。\n  - **查證結論**：國民黨內因敗選引發2028提名權與不分區提名權之爭為「已確認事實」，而黨團是否成功「架空」黨中央則屬於「政黨推論與媒體解讀」。",
+ "sources": [
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "8立委將就任縣市長，王美惠哽咽告別立院、劉建國報電話！傅崐萁要鄭麗文快訂2028規則：只要國民黨團結就會贏 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612180012/",
+   "time_str": "2026-12-18 12:11",
+   "timestamp": 1797567060.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "「藍委命快沒了」國民黨團加盧秀燕對抗鄭麗文 沈富雄：我就看妳能撐多久 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-19/1077821",
+   "time_str": "2026-12-19 14:45",
+   "timestamp": 1797662700.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "立委補選將探詢民眾黨人選 鄭麗文誓言2028贏回中彰雲 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261220001985-260407",
+   "time_str": "2026-12-20 10:19",
+   "timestamp": 1797733140.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "「放話文化」要不得！ 鄭麗文喊：國民黨有完整制度「不是一人說了算」 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20261220edi007",
+   "time_str": "2026-12-20 10:52",
+   "timestamp": 1797735120.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "回應國民黨團「削權」決議 鄭麗文：「一切回歸制度」總統立委提名都如此 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/606775",
+   "time_str": "2026-12-20 11:30",
+   "timestamp": 1797737400.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "國民黨2028提名規則定調！鄭麗文強調：非一人說了算 - 東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vMXdYZFdKMXZkRWNfZ29KTndsczMyV0FnWlhxM0p0OXpTTzdrV2E4QlZtamNqZDdrSXIwYkN0bHRxSW9Lb05udkMxaXFvT3RuWUJ6dk5Tcw?oc=5",
+   "time_str": "2026-12-20 14:48",
+   "timestamp": 1797749280.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "「2028沒有輸的道理」鄭麗文：無私推舉最強人選共同承擔 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51MllGeU9GckdhRFdjemliTXQ5bUszNG4zeGpwNlZSS0FpQXA2OXh3SWFBQTJYbllmUFlHRldzZlUwWjF4WGhsNWF1dXpkZEFN0gFWQVVfeXFMUDhvS1RNWnRvWWlBWjhHdjA1S25mZHlFR1hwMnZMc3RDWDVDU2hPdE5sZlE0SEJyUUgteW1qamZrNHJoMzVnSUw4cnVRZjQ4Zk5xZmxydEE?oc=5",
+   "time_str": "2026-12-20 14:50",
+   "timestamp": 1797749410.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "國民黨團催明年3月前提總統人選促交不分區提名權 鄭麗文：不是1人說了算 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-20/1077906",
+   "time_str": "2026-12-20 14:57",
+   "timestamp": 1797749847.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "「輸了就內鬥只會被看不起！」 鄭麗文：無私推最強者贏回執政 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4067953",
+   "time_str": "2026-12-20 15:26",
+   "timestamp": 1797751560.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "鄭麗文台南開選後檢討會不願回應 蔡育輝拱謝龍介再戰立委補選 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9951581",
+   "time_str": "2026-12-20 16:04",
+   "timestamp": 1797753840.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "回應藍委共同聲明？ 鄭麗文籲按部就班：2028沒有輸的道理 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hb3FaZ3VvNlFwUmRUSlhYTl8wcTVWUmpkLW1tUE1QMFl1eHhpd1BlU1dRUklncFc1OUdqTDJDOXBTWlAyUjZacW9BeXNGaHh3Zmk5YkhHeUFqVGM?oc=5",
+   "time_str": "2026-12-20 16:13",
+   "timestamp": 1797754380.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台南議長選戰 國民黨：團進團出、不排除與任何黨團結盟 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kQmllWWZPa2NKMjlVeTYwVFBub0hreGpjY1VITTRwOGFBVjRjNXNWSjZFNGVqMGZHOVVKRXJUUlowVUtxV0E0TTQ5cllGVHpHZzNRUE5qM0Rqc1lYLVhrUFF6cExEMWxQT0HSAW9BVV95cUxPdE1FbElNNVpyMUw2S2hiOVIxTmlGTHNWaEMyajB1RHNJMVByZG1pM0w5dHo3MzZkZHVPUzdwZG4zdkRUT3hLVE5TNEFVbU9VbHQwYWlKa3dObFZmalZSaGUtM29qTUZMM19Db0Z4cms?oc=5",
+   "time_str": "2026-12-20 17:26",
+   "timestamp": 1797758782.0
+  },
+  {
+   "source": "mirrordaily",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+   "title": "傅崐萁帶40藍委逼宮鄭麗文？秦慧珠揭「背後目的」狠諷：花蓮江山已岌岌可危 - mirrordaily",
+   "link": "https://www.mirrordaily.news/story/105122",
+   "time_str": "2026-12-20 18:04",
+   "timestamp": 1797761040.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "「2028總統、立委提名，不是一人說了算！」 鄭麗文喊話：國民黨有完整制度 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPUGFoaFVoSklvM2JjUzc1ZjhfVk9DN291cE9VdnpkVVdtTEZmSWs2RnMwTmpfeFQzRVVRR3BoWTBZY05pTWloc29WcFJUVlR4NTlYLTg5dmJsSjN1b04wZllHYVZ2eG95MVNKZ1pNejkwSTI1UzdOakJmOFppNXFTTjY5MTRuNlF6TUt2TFd1ajBGaVJVdW0xNEIwMFQwQ1N6bnZJWUg4M1RmTWEza3ZJY2duOUlYUjdzcmRkbWRmT20wdWxsTjNNUFB3OHVOanJyX3pZdG5FVkVBd1NWQklXWUJiVGhHXzd0b3hiNWYzTTRzNGFpTWR2OXZmdHVWSVdIVVBsWkZMQVFXTTVkN0dmU2QtaEJZQms4djJaWGY1bFE3bXVHNDRyMTdIZHZ0MWxVZzg2amFBemlBbWpXcTVPVUhGVkkyOFo3QkVMSGRSY1plcmhTN1lxZGhYd2RDSFFJdlhtRld0MGpIXzhxcFlaaWtCaHRFSDNZYnZLd3NieEhVeFI2cjRhNGp6UExyZ0c3OG5NNmtTR3FGMWJCRmFuQmF3WnYzV0pweThCY3padDcyNTFOS3NHQ2RaYnlXV2hwelhZbS1KWXhnTnpVc1FLZmU3dGczS2c?oc=5",
+   "time_str": "2026-12-20 18:15",
+   "timestamp": 1797761737.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "南市議長選舉國民黨決議團進團出 立委補選意者速表態 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uMnFWbzJhN0l3MXJCQnltUzMwX2VMWkpLN3JYa1BESlVlbm5YWmZyanJqSVdwMnM2dUItUzNkN25SSlhQc1dtQ0dFYWtNNnh2ODNNNGpCTlDSAVhBVV95cUxQOWg5OHpxY0cyUnVPR1hENkJnRUtLN2FPZ0dVSkQwbGZFUzM0YmF2Z3lRWEVXM3RuZHh6OUE3d0RPRmdIMlpyaFhhZDJOWTcxXzFvZWJ6MklW?oc=5",
+   "time_str": "2026-12-20 18:16",
+   "timestamp": 1797761803.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "鄭麗文新營開選後檢討會 議長投票團進團出合作對象未定 - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zTFBHem1aM3RWeUZuN1ZJVUJSTUhIMF8zLVFDeE55dGdaeF9pOTVLZURaSFhWMGxFNHRXNVZqLVZKc3hqWDVIZlF3WE9pZzRRSmc?oc=5",
+   "time_str": "2026-12-20 18:19",
+   "timestamp": 1797761956.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "鄭麗文真的看清新竹這一局了嗎 ？ 國民黨竹北竹縣接連失守輸面子裡子 | 楊艾喬 | 地方新聞 - 風傳媒",
+   "link": "https://www.storm.mg/article/11192714",
+   "time_str": "2026-12-20 19:07",
+   "timestamp": 1797764820.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "總統立委提名 鄭麗文：回歸制度 - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRElkV19XUi1pS3hkbjVqSzNtV0ZhZlB4UTBramNjUkZldUVPcG5IZ05GZUdPeU50dmNFOXhPQ1NmVmhaYl9hRFFqUUZHNkNzRnc?oc=5",
+   "time_str": "2026-12-20 21:05",
+   "timestamp": 1797771946.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "盧秀燕拋藍營先穩！ 鄭麗文國民黨非一人說了算 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/586692",
+   "time_str": "2026-12-20 21:45",
+   "timestamp": 1797774300.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "2028提名 鄭麗文：不是一人說了算 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41eWxHc1didXRhOF9YZ3gwTkh6U2MxamNkeEE0YWw0YkVtSHRwaDFZRFJoelMxd2JRUlpES1ZWTzNLZ2xHTnFhZ2U1Y2RqOGFtdUl30gFYQVVfeXFMTXd4ckk0Vll1NUtuTHJsMENmVXQxeU5wZHhULVJiYTdTZk9BUGRDU09pYW11NmhqQ1pYRHpJMUw5ZkpZaWdDWFBrWkNhVUt1ZzZTWXVCUFh2NA?oc=5",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "觀察站／藍白地方談合 不等鄭麗文了 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMjNsSTF1OE5zNlE1SWVsUGtBeXJ2Wm1kTHkzM2xubEVTTWxRUkdRY0M1VEZtR2pIb2NWTXM0ZGJjTU4zeHQ3WFZkZk5JemFoSUlv0gFYQVVfeXFMTWxkZ3VYR21JUnpwUkllcmxKSzNRNkhhUk5RNnZLeU1ZeG5yR3BPSXQwVDlrS1dkU3l1RHQ3YkdzM0pESmdhQW9KMmt1ZkYzS2tJTU1yaXJYaw?oc=5",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "關注：李四川給了藍白合一劑強心針 鄭麗文能趁熱打鐵？ - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlRUItZTlidnJJWFV1alc0cHQ1enlfRFluaW1FOUI4QW8xRXJlaDg3WDh0aVNpRlkydWNBNGdpMndDUUJZdVlELWRvV3pUdmlrY2hIV2JjVFlCbDBCbkJ4OEtB?oc=5",
+   "time_str": "2026-12-21 00:21",
+   "timestamp": 1797783719.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "快評：鄭麗文以“制度與黨紀”力守底線 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91X1Bjb3hROGl3aEx2RkVjVS1BV0s5MXlQRWxjamxhbDJfd3JQakRrMHF3R3FuREZXeXpxQzZrMnBJa2VaeG5mV3RaQW9IejBwMGkwak9GNUlwMldheXdNbmJB?oc=5",
+   "time_str": "2026-12-21 00:34",
+   "timestamp": 1797784465.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "誰選2028 鄭麗文：不是一人說了算 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BX05sRDdGNTNVa0FFdEdTYlBwN0JsNjJ5SnkxWGt2RldLbjZYdGFwTGtTVno1aG9QVy1obXd4SjNIaFY4MkxQS09jVGFrSldoenhNYmNfXzI3RmZPYlNKNVh2YS05NTdyTVZz?oc=5",
+   "time_str": "2026-12-21 04:10",
+   "timestamp": 1797797400.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "國民黨忙內鬥 誰來選都沒機會 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CdHhmejBUSXdOWWszUFNGMjdCXzJxTy1QVEQyVWdoQ3pkdDRxQjlwMEM4NGIxVENMUEtncmhaaVR1MzlzSndJcEo1UlgxbU52NHBSSjBWNHlkWHA0Z2NuNDBxNlVwa3RVQTJ3?oc=5",
+   "time_str": "2026-12-21 04:10",
+   "timestamp": 1797797400.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "迎戰2028 鄭麗文稱「國民黨不是一人說了算」》藍委籲鄭：勿把善意建言視為挑戰 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZk5QR0hNY0xsVG5wN2k2UTVCY2xlazdqYjFiMmhGT1otR2NDUGgyRHRaOTQ5WXRSN2JDZDhxTEV1b1JxMEhDZTJOeE9IQlc0YkozdERqcUdydnZNYk1ncdIBZkFVX3lxTE1sdko4Tk05bVdEUF9yRWFld3NtQVVHUUtLV0tBNnhPdURCVHg5RmF0S3dPUDVhdUFGcVFybl96Z2hzOG8xdXFlVmwwUTRzUkYyb3k3Z3QxRXZBTGdYeHdWNXd0YVNydw?oc=5",
+   "time_str": "2026-12-21 05:30",
+   "timestamp": 1797802200.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "藍委促交不分區提名權 鄭麗文：不是誰要怎樣就能怎樣 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OaU1sTGdCc2VkaGdSWHZqVEhmb1ltVGo0angzWmtNdkZuZjRmclUzSDZ0U01fNVQ4RllOWEdwN0FpYjlxMmN3V1ZCRnJpbDVPb2hwSGMtVFBXT3RCWno2RtIBZkFVX3lxTFAwVUh3MEtza1hSZDV2bDZaOENzQmhWQkFkNWlYRWxqX1U1YkoyWVdzZGZ3alpSaXFTZ2tTanNNUmRCcGFPdWxJNko5WnpWNTRGX2JEcWRuVmdBLW1FRlFGUHhKVXFvUQ?oc=5",
+   "time_str": "2026-12-21 05:30",
+   "timestamp": 1797802200.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "新聞分析》鄭麗文葫蘆裡賣什麼藥 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KXzVIWk02VUt5RjVhM2pyYTZkem9hMVlKVWw5U0x0M2pLVzF3bEQzb1dFV1hCa3FoZVI4d0lsMllpX1NKaDUzcU0wT1E3SktVaFFqNG9IcWM3S3hSODloX9IBZkFVX3lxTE5hSXBZUXhkZ1lPbGdBQmdobTB1VXhBWC1scXJkM3ZnOHQ3Z0tYWFZ6WTN6M2FlbEZpRnhBUVJXc1RLUXMxQUlMZ3MydjhEOUpDMU84TzBDMnJwS3o3V2p4RG5MYVRNUQ?oc=5",
+   "time_str": "2026-12-21 05:30",
+   "timestamp": 1797802200.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台南市黨部感恩茶會鄭感謝大家打了漂亮一仗- 政治 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OeVluSEswZEU4TUpnaUcySEt6WDNERW53ZDVEVU5Ibzg5cXN0U3dxbmxFMVRHS0lVTWFUMWNFSlRWMkxmN2dfUmRHNG5NNWRQeXB4NDNBempQUEJWZ0VEdg?oc=5",
+   "time_str": "2026-12-21 05:30",
+   "timestamp": 1797802200.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "1分鐘看政治》鄭麗文：2028提名非一人說了算！何欣純曝普發現金時程- 政治 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsTUxvdDUzZGVoZTgtWWkya2s0bG85R2JOWEFHdk8xOERSM01lcnQ4MGZjcGs5cW52QmVtZll5YmdpLUhkeG1hRXY2UUZFYjNGbTF3SFZ6VzhZOHhjbnM1ekJqM2tabjE4ak1lZ29R?oc=5",
+   "time_str": "2026-12-21 07:24",
+   "timestamp": 1797809044.0
+  }
+ ]
+}
