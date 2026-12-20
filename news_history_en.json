@@ -1,5 +1,162 @@
 [
  {
+  "id": "20261220_1146",
+  "date_str": "2026-12-20 11:46",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "傅崐萁 藍白合",
+  "headline": "KMT Caucus Whip Fu Kun-chi Criticises Party Central over Blue-White Coordination",
+  "what_all_sides_report": "KMT caucus whip Fu Kun-chi (傅崐萁) criticised the party central's blue-white coordination group during a party meeting, stating that wherever they negotiate it fails. Fu named four cities and counties and accused the party central of sidelining him. Party officials responded that the coordination scope was limited to four city mayors and county magistrates, pointing to a gap in understanding between the two sides.",
+  "missed_if_blue_only": "Green-leaning outlets and public media detailed that after coordination broke down in Zhubei, Fu Kun-chi led more than ten KMT legislators south before the election to support Taiwan People's Party candidate Chiu Chen-yuan (邱臣遠).",
+  "missed_if_green_only": "Blue-leaning, white-leaning and public media mentioned that KMT party officials stressed the initial negotiation scope was limited to four city mayors and county magistrates, specifically New Taipei City, Hsinchu City, Yilan County and Chiayi City, excluding other township mayors and highlighting a gap in understanding.",
+  "nobody_explained": "Both camps and the media focused on the power struggle between Fu Kun-chi and the party central alongside disputes over the breakdown of blue-white cooperation, but neither party publicly disclosed the official written authorisation scope or meeting records of the KMT central blue-white coordination group, nor the specific bottom-line conditions of the Taiwan People's Party regarding the integration of various counties and cities.",
+  "source_trail": "The story originated from the KMT legislative caucus's first post-election meeting on 16 December 2026, where a knowledgeable figure disclosed Fu Kun-chi's remarks to the Liberty Times, which published the first report on 19 December 2026 at 11:49.",
+  "reliability_verdict": "Fu Kun-chi's criticism of the coordination group during the party meeting and his naming of four locations are confirmed events reported across camps. However, whether the coordination group intentionally sidelined him and who bears responsibility for the breakdown remain unverified political claims.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS"
+    ],
+    "summary": "Emphasised Fu Kun-chi's criticism of the coordination group and his naming of four locations, while incorporating analysis of internal party struggles and the leadership."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Media",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Highlighted internal KMT friction, framing Fu Kun-chi's remarks as evidence of being sidelined and pointing to specific local coordination breakdowns."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "Next TV",
+     "Nextapple News",
+     "TTV",
+     "Up Media"
+    ],
+    "summary": "Reported on Fu Kun-chi's criticisms alongside the response from party officials regarding the scope of negotiations and the differing perceptions between the party central and the legislative caucus."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "邱臣遠",
+    "en": "Chiu Chen-yuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "許甫",
+    "en": "Hsu Fu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 70,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 10,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 15,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 25,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 20,
+   "counts": {
+    "blue": 1,
+    "green": 11,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 20,
+   "note": "Full article text was read for 7 of 20 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "轟藍白協調「談到哪哪都死」！傳傅崐萁開砲 大動作點名4縣市",
+    "url": "https://news.tvbs.com.tw/politics/4067793",
+    "time": "2026-12-20 07:42"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "國民黨內鬥不休！傅崐萁轟黨中央虛設騙人、掛名被架空，黨中央回應協調只談四縣市、認知落差",
+    "url": "https://www.fountmedia.io/article/456193",
+    "time": "2026-12-20 09:58"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "轟李乾龍藍白協調小組「談到哪、哪都死」！傳傅崐萁點名4縣市開砲| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/316251",
+    "time": "2026-12-20 09:58"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "傅崐萁轟黨中央「談到哪都死」 控遭架空、點名4縣市",
+    "url": "https://www.upmedia.mg/tw/focus/politics/277380",
+    "time": "2026-12-20 10:39"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "傅崐萁嗆「藍白協調都在騙」：談到哪，哪都死 點名4縣市",
+    "url": "https://news.nextapple.com/politics/20261220/620FD084AE52CFF9A2B600EC205B7D37",
+    "time": "2026-12-20 08:35"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chiu Chen-yuan 補上 (邱臣遠)",
+   "Fu Kun-chi 補上 (傅崐萁)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-20 11:46"
+ },
+ {
   "id": "20261220_0745",
   "date_str": "2026-12-20 07:45",
   "period": "早報",

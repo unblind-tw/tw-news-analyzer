@@ -1,5 +1,202 @@
 [
   {
+    "id": "20261220_1146",
+    "date_str": "2026-12-20 11:46",
+    "period": "午報",
+    "topic": "傅崐萁 藍白合",
+    "article_count": 20,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 3
+      },
+      "google": 29,
+      "bing": [
+        9,
+        11
+      ],
+      "bing_new": 4,
+      "relevant": 20,
+      "dropped": 13,
+      "relevance": "rule",
+      "fetchable": 12,
+      "tried": 11,
+      "page": 7,
+      "summary_only": 0,
+      "fail": {
+        "og_only": 2
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：傅崐萁 藍白合\n**【多方對照事實摘要】**：國民黨團總召傅崐萁在黨團大會上不滿黨中央藍白協調小組形同虛設，痛批「談到哪、哪都死」，點名新竹縣、竹北市、斗六市與台中市，控訴遭架空；黨務人士則回應協調範圍僅限4縣市長，雙方存在認知落差，同時藍營內部亦就2028總統提名時程與藍白合機制交鋒。\n**【議題主導陣營】**：⚔️ 朝野與黨內攻防拉鋸｜傅崐萁砲轟黨中央藍白協調小組虛設引發內訌。\n**【當事人表態對照】**：\n- 🟦 傅崐萁：痛批黨中央藍白協調小組「談到哪、哪都死」，點名4縣市指控遭架空並要求重談。\n- 🟦 國民黨黨務人士：回應藍白協商工作小組原僅負責4縣市長整合，雙方可能存在認知落差。\n- ⬜ 許甫：證實民眾黨與國民黨在新竹溝通後就斷線，點出藍白協調停滯的實際狀況。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | TVBS新聞 | 聚焦傅崐萁飆罵藍白協調「談到哪哪都死」並點名4縣市，同時引用評論點出鄭麗文去留與藍營內鬥危機。 | 藍營內部對藍白合與黨中央領導風格矛盾已浮上檯面，面臨嚴重內耗危機。 |\n| 泛綠傾向 | 自由時報、鏡週刊Mirror Media、太報 TaiSounds、三立新聞、放言Fount Media | 放大國民黨內鬥與傅崐萁遭架空情節，強調「談到哪哪都死」及竹北談破要傅擦屁股等細節。 | 國民黨內部因藍白合分配與提名時程分崩離析，協調機制形同具文。 |\n| 公媒／通訊社與商業綜合 | 台視新聞網、壹電視、ccss3172.blogspot、美洲台灣日報、ETtoday新聞雲、壹蘋新聞網、新華報導、上報Up Media | 綜合報導傅崐萁點名總統人選、嗆黨中央中常會也能提，以及藍白合若只剩利益分配將難以為繼的深度反思。 | 藍白合卡關不僅是人事分配問題，更牽動國民黨2028總統提名主導權之爭。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對傅崐萁痛批藍白協調小組「談到哪、哪都死」一事，泛綠媒體如《放言Fount Media》與《自由時報》特別強調傅崐萁「掛名被架空、竹北談破還要他擦屁股」，藉此凸顯國民黨內部派系鬥爭與決策失能；泛藍媒體如《TVBS新聞》則在報導傅崐萁砲轟之餘，同步引述黨務人士「協商範圍僅限4縣市長、認知落差」的說法，並穿插名嘴分析鄭麗文去留與藍營內鬥的結構性危機。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體多直接引用傅崐萁在黨團大會上的「談到哪，哪都死」原話與點名4縣市之核心事實。\n\n**🧭 風向總評**：\n本時段議題設定權由泛綠與商業綜合媒體主導，藉由傅崐萁在黨團大會的強烈抨擊，全面放大國民黨中央與立院黨團在藍白合與2028提名時程上的矛盾，凸顯在野陣營內部利益分配與領導權之爭。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營與公媒報導詳細披露了竹北協調破局後，傅崐萁選前帶領十多位藍委南下幫民眾黨候選人邱臣遠站台擦屁股的具體細節，見放言Fount Media、自由時報報導\n- **只看泛綠媒體的受眾盲點**：藍白與公媒報導提及國民黨黨務人士強調當初協商範圍僅限新北市、新竹市、宜蘭縣及嘉義市4個縣市長，並未涵蓋其他鄉鎮市長，點出雙方認知落差，見ETtoday新聞雲、TVBS新聞報導\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《自由時報》於2026-12-19 11:49率先報導 NCC人事案及相關立院動態，隨後《台視新聞網》於12:05報導傅崐萁點名總統6人選；隨後各泛綠與商業綜合媒體於19日至20日間大量跟進傅崐萁飆罵藍白協調小組「談到哪哪都死」與點名4縣市的內幕。\n- **🔗 真正消息源頭判定**：源自立法院國民黨團16日召開選後首次黨團大會中，由「知情人士」向特定媒體（如《自由時報》）透露傅崐萁在會中的發言內容。\n- **🧩 各陣營都沒講的<span>「缺失拼圖」（事實基準線）</span>**：雙方陣營與媒體聚焦於傅崐萁與黨中央的權力衝突及藍白合破局口水戰，卻均未具體公開國民黨中央藍白協調小組的正式書面授權範圍、會議記錄，以及民眾黨對於各縣市整合的具體底線條件。\n- **🛡️ 消息可靠度評分**：70分\n  - **具名來源（10/25分）**：核心指控多來自匿名「知情人士」放話，僅民眾黨許甫具名回應，黨中央則由未具名「黨務人士」說明。\n  - **跨陣營共識（20/25分）**：傅崐萁在黨團大會開砲、點名4縣市及黨中央回應「認知落差」等基本事實獲多家跨陣營媒體共同報導證實。\n  - **具體數據與文本（15/25分）**：有傅崐萁的具體原話引述與點名的4縣市名稱，但缺乏正式協商文件或會議記錄佐證。\n  - **單一來源風險控管（25/25分）**：報導多源自同一篇獨家爆料（《自由時報》轉載與引述），存在高度依賴單一消息來源的風險。\n  - **查證結論**：傅崐萁在黨團大會飆罵與點名4縣市屬於「已確認之黨內衝突事件」，但關於協調小組是否「蓄意架空」及具體協商破局責任，則屬於各說各話的「政黨內部政治角力放話」。",
+    "sources": [
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "5機關人事遭藍白卡關停擺 立院明年1/8表決NCC人事案 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMFhWQXVNTFh6ZHE0bWlFYUJHLVZlaHo2aURnMEtISFBpenZpeEg1amFUM3FBVURVbTVlejRtbTRIQURyVGdja21veVpPQW15S2RFelZPQjNING5uQTIwSzNTaDNjXzRPLUHSAW9BVV95cUxOX2JhRTZwZG5aZzcyTDd4LS1qOVBUZXcwZ2lXMnpXalpTWmgyZlIzMnBKcy14b2RsNWhQNUZ6dElBeDVtX3FNNW5PNTVaVU9BMVRzRFNLVFVWeWo0V3E1NEx0LUZQX3J0RUlQcmUtZE0?oc=5",
+        "time_str": "2026-12-19 11:49",
+        "timestamp": 1797652162.0
+      },
+      {
+        "source": "台視新聞網",
+        "bias_tag": "商業綜合／傳統老三台",
+        "title": "傅崐萁點名總統6人選！稱若黨中央不提2028規則「中常會也能提」 - 台視新聞網",
+        "link": "https://news.ttv.com.tw/news/11512190010600N",
+        "time_str": "2026-12-19 12:05",
+        "timestamp": 1797653115.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "新北市藍白合！李四川公布小內閣名單 民眾黨秘書長周榆修出任副市長 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZ0E3WUNXWjROeVhjUTRLSjBNQzRuMmhoaHhwQXY5cFVmZVh5LV80YklZYmU4MnZJc1NkLVlyTnZGaDdPMm0xdGhGOHhrZUx5bmZZVVcweThoazRKM19xN1R0TVQ?oc=5",
+        "time_str": "2026-12-19 15:20",
+        "timestamp": 1797664800.0
+      },
+      {
+        "source": "壹電視",
+        "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+        "title": "《鷸蚌相爭！傅崐萁得利！藍營逼宮鄭麗文！逼3月中定總統+藍白合！傅崐萁：封建腐敗時代已過！》【2026.12.19『年代向錢看』週末精選】 - 壹電視",
+        "link": "https://www.nexttv.com.tw/NextTV/News/Programs/50EraMoney/2026-12-19/2560093.html",
+        "time_str": "2026-12-19 17:00",
+        "timestamp": 1797670800.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "被問是否擔憂藍白合「國民黨處境」 秦慧珠：關我屁事啊 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wYjNwQ1c0d3liR1JSa0k5c0JJRTlYb2dBR05UX0dpQXJ5aUtCeExtNTlkNXhuT21lU2Yxa2V4d0RvUE9nZ2prLTJLSENSQnpseF8ycS1ORUVkUUNJSTJyWXpqRW15cHdXN1HSAW9BVV95cUxQaTFKcEVTYVpBR0FpdWNDR3ZXN1JPVHJ1MjkxQjFwcEdNbFRqaDE5bWJ0Y3pMNGRhN1Z0c1NvdFV4RmNFWWxMeFI0Qlowc2NEQnVzTWh3cFZSeG5JYV9vNHNSVEdWNXNBVnBxSEdVZnc?oc=5",
+        "time_str": "2026-12-19 19:37",
+        "timestamp": 1797680243.0
+      },
+      {
+        "source": "ccss3172.blogspot",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "藍白合到底建立在什麼基點？若只剩利益分配，合作終將走不下去 - ccss3172.blogspot",
+        "link": "https://ccss3172.blogspot.com/2026/12/blog-post_339.html",
+        "time_str": "2026-12-19 19:43",
+        "timestamp": 1797680580.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "傅崐萁飆罵藍白協調小組形同虛設 許甫：新竹溝通後就斷線 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/316265",
+        "time_str": "2026-12-19 20:59",
+        "timestamp": 1797685140.0
+      },
+      {
+        "source": "美洲台灣日報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "驚爆新聞線- 中國也想逼鄭麗文下台？ 傅崐萁嗆下週衝中常會 1219 - 美洲台灣日報",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Eam1CUHphSkJVanVpU0MtdXo1MjNsMkpRR2gxM1duQ2pVTmd4U2tuNWRQZTl4RWFrc29IS2VpOFplcUh3X0xQdWxHMFdURkVzek0yNE9mNkhxREFMUHBlTjEzaUk5U0J0Z3d0dzR5V3BXZzhQX0xr?oc=5",
+        "time_str": "2026-12-19 22:42",
+        "timestamp": 1797691329.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "傅崐萁傳轟「藍白協調」 直接點名4縣市 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1958554",
+        "time_str": "2026-12-20 00:11",
+        "timestamp": 1797696660.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "傅崐萁飆罵：藍白協調小組 談到哪哪都死 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWEl5OHVKWGNwbWlndXJUYXhyQ3JJZ29PZnV5QzcwUHR2U2l1b0hldkdtRmptNG12NTBNZXJTLXJCMFFaS2g2X0E1UlQ2TDZZTW44WW95S21hN2otdW9IYtIBZkFVX3lxTE05NjJ0d2kxRDZEeDNQaURaVXhXR18wLVQtWERVblhzQXlrd1NPeWxNenBJcmNlN1lQekdtUmg2aHY4YTFYVkNuYUdIa2JWZkpRTGZwdjVKU1FfTnhYbm1kSHZHR1FGUQ?oc=5",
+        "time_str": "2026-12-20 05:30",
+        "timestamp": 1797715800.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "傅崐萁轟「藍白」協調「談哪都死」 國民黨：認知有落差 - 自由時報",
+        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5678170",
+        "time_str": "2026-12-20 06:04",
+        "timestamp": 1797717840.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "傅崐萁傳轟「藍白協調」：談到哪，哪都死　點名4縣市 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261220/3291740.htm",
+        "time_str": "2026-12-20 06:48",
+        "timestamp": 1797720480.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "轟藍白協調「談到哪哪都死」！傳傅崐萁開砲 大動作點名4縣市 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4067793",
+        "time_str": "2026-12-20 07:42",
+        "timestamp": 1797723720.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "傳轟藍白協調！傅崐萁嗆「談到哪哪都死」　直接點名4縣市 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KY2FnSE1hUnVPekpKSHNHclhIZUgyN1BKYkdIcHRFcjdGRXRhVFVXRkcwTTF5SWJmeDBLMXZtVXRCbDk1SFptSNIBTEFVX3lxTE9CSk9MSTVsdndTYmZPYVN3djJ5MkRCb3BGZHQ1MFA1QloyZ3N0QW1aN28tWmY0WVRadkNtNkJtdmw1cHdrRTBIYXk2Q00?oc=5",
+        "time_str": "2026-12-20 08:12",
+        "timestamp": 1797725520.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "傅崐萁嗆「藍白協調都在騙」：談到哪，哪都死 點名4縣市 - 壹蘋新聞網",
+        "link": "https://news.nextapple.com/politics/20261220/620FD084AE52CFF9A2B600EC205B7D37",
+        "time_str": "2026-12-20 08:35",
+        "timestamp": 1797726900.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "李四川找周榆修當副市長！新北議長藍白合？民眾黨準議員：一定團進團出 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aTWJuVjZoYXNKTFBNcU5YN2NvU2VJT2dSUHFGZHJVbTcycDZmV05qVEVTZVpqQVh0X3JwSWRLOVNvOUxIWU4zYtIBTEFVX3lxTFBYUFljdVQyZkI3NFU4T3ZMLXQ5Sjh4UHpaNHE2V3dJTjItR1kxMDItdnd1R1pDQlF0WkNnMEptaTJsMXVHWnhQTktRbks?oc=5",
+        "time_str": "2026-12-20 09:32",
+        "timestamp": 1797730320.0
+      },
+      {
+        "source": "新華報導",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "藍白合到底建立在什麼基點？若只剩利益分配，合作終將走不下去 - 新華報導",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fbnNmc2NBRFR4UmVWcVRzZlZuSnFuMDRNWjhFSkxvTVpjMXc2ekt3bU95Z1pFNnFCWjFKeUNvN1B2dzR3WWFlc3EzUC1ONlNVa1pqYXBHVVM0ZENINUwzdDlPdTNPR0U?oc=5",
+        "time_str": "2026-12-20 09:43",
+        "timestamp": 1797730980.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "國民黨內鬥不休！傅崐萁轟黨中央虛設騙人、掛名被架空，黨中央回應協調只談四縣市、認知落差 - 放言Fount Media",
+        "link": "https://www.fountmedia.io/article/456193",
+        "time_str": "2026-12-20 09:58",
+        "timestamp": 1797731896.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "轟李乾龍藍白協調小組「談到哪、哪都死」！傳傅崐萁點名4縣市開砲| 政治焦點 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/316251",
+        "time_str": "2026-12-20 09:58",
+        "timestamp": 1797731909.0
+      },
+      {
+        "source": "上報Up Media",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "傅崐萁轟黨中央「談到哪都死」 控遭架空、點名4縣市 - 上報Up Media",
+        "link": "https://www.upmedia.mg/tw/focus/politics/277380",
+        "time_str": "2026-12-20 10:39",
+        "timestamp": 1797734340.0
+      }
+    ]
+  },
+  {
     "id": "20261220_0745",
     "date_str": "2026-12-20 07:45",
     "period": "早報",
@@ -7918,280 +8115,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZkdMOHpLMGlLQXBEUk90RFNIanIzNXY5X2FrVVlWaFhzc21MUjRFb2xnWFF5dzZ6bUt2aldqczQ0Y1djb1AtOTZ5YkZjZExBenNWRElyUG1NVERDVTZvUQ?oc=5",
         "time_str": "2026-12-10 18:30",
         "timestamp": 1796898600.0
-      }
-    ]
-  },
-  {
-    "id": "20261210_1145",
-    "date_str": "2026-12-10 11:45",
-    "period": "午報",
-    "topic": "非核家園",
-    "article_count": 30,
-    "fulltext_count": 7,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "google": 27,
-      "bing": [
-        7,
-        10
-      ],
-      "bing_new": 8,
-      "relevant": 34,
-      "dropped": 1,
-      "relevance": "ai",
-      "fetchable": 15,
-      "tried": 10,
-      "page": 7,
-      "summary_only": 1,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：非核家園\n**【多方對照事實摘要】**：針對「廢除非核家園」公投獲743萬同意票通過，行政院會於12月10日通過《環境基本法》與《氣候變遷因應法》修法草案，刪除條文中的非核家園目標，改以溫室氣體淨零排放為目標，並將核安無虞、核廢有解、社會共識三原則入法。藍營批評此舉是築高牆玩文字遊戲，民眾黨則主張改列低碳家園即可，質疑政院藉此拖延核電重啟。\n**【議題主導陣營】**：🏛️ 行政院／執政黨主導議程｜回應743萬公投結果提出修法與核安入法\n**【當事人表態對照】**：\n- 🏛️ 行政院（卓榮泰／環境部）：提出《環境基本法》與《氣候變遷因應法》修法，刪除非核家園並將核安三原則入法（見ETtoday、聯合新聞網報導）。\n- 🟦 國民黨立法院黨團（許宇甄／陳菁徽）：批評政院修法將核安三原則入法形同「築高牆」，質疑是玩文字遊戲且擠牙膏式回應民意（見聯合新聞網報導）。\n- ⬜ 民眾黨立法院黨團（洪毓祥）：主張修法將「非核家園」改為「低碳家園」即可，質疑核安三原則入法是為拖延核二、核三重啟（見中時新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、經濟日報、中時新聞網、工商時報、風傳媒、CTWANT、梅花新聞網|強調政院雖配合公投修法刪除字眼，但把核安三原則入法是「拆一道圍籬又建三道高牆」（許宇甄語），質疑是玩文字遊戲（見聯合新聞網報導）。|行政院表面順應743萬公投民意，實際上透過法律程序疊床架屋、拖延核電重啟。|\n|泛綠傾向|太報 TaiSounds、鏡週刊Mirror Media、Newtalk新聞、自由時報|平實報導行政院因應公投結果提出《環境基本法》及《氣候變遷因應法》修正草案，將淨零排放與核安三原則納入（見鏡週刊、Newtalk新聞報導）。|行政院依法行政、尊重公投民意，並在確保安全與社會共識前提下穩健規劃能源轉型。|\n|公媒／通訊社與商業綜合|CMoney、新新聞、ETtoday新聞雲、震傳媒、NOWnews今日新聞、TEEPR 亮新聞|客觀匯報政院臨時院會新增議程內容，指出修法刪除「非核家園」並納入核安三原則（見ETtoday、NOWnews今日新聞報導）。|聚焦行政立法部門因應公投結果的具體法規調整與時程，提供即時中立資訊。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：泛藍媒體（如聯合新聞網、中時新聞網）聚焦於國民黨立委許宇甄與民眾黨團的批評，將修法納入「核安三原則」解讀為行政院設下法律高牆、玩文字遊戲以拖延核電重啟；泛綠媒體（如鏡週刊、Newtalk新聞）則聚焦於政院「尊重公投結果、回應民意」，依序說明環境部提案修正《環境基本法》第23條及《氣候變遷因應法》具體條文內容。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆精確對應行政院會通過修法與刪除「非核家園」改列淨零目標之事實。\n- **🧭 風向總評**：議題設定權由行政院主導，透過臨時院會迅速端出修法草案回應公投結果；但在野陣營（藍白）隨即透過批評「核安三原則入法是設高牆、拖延重啟」搶佔輿論批判高點，形成行政部門交出法案、在野黨質疑誠意的新一輪攻防。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於批評行政院將核安三原則入法是「築高牆」與拖延重啟，卻漏掉了環境部擬具的具體修法條文細節與能源效率提升規劃 (見聯合新聞網、中時新聞網報導)。同時，也較少深入探討在野黨各自主張的版本（如民眾黨主張改為低碳家園）在立法院委員會審議時可能面臨的朝野角力與法案競合脈絡 (見聯合新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多著墨於政院配合公投結果修法的明快態度與法條調整，卻漏掉了在野黨立委質疑政院「擠牙膏式回應民意」以及核廢料處置與社會共識定義不明的具體批評 (見Newtalk新聞、鏡週刊報導)。同時，也忽略了產業界與在野黨擔憂燃煤、燃氣比例過高對碳排與外銷產業造成的實質衝擊與急迫性評估 (見中時新聞網報導)。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-09 18:37由UDN率先發布龔明鑫鬆口將提核二再運轉計畫之報導；隨後聯合新聞網於當晚與次日持續跟進行政院將修法刪除非核家園；12月10日早報與各大網路媒體（如工商時報、中時、太報、鏡週刊、ETtoday等）同步跟進行政院會正式審議通過《環境基本法》與《氣候變遷因應法》修正草案。\n- **🔗 真正消息源頭判定**：本波新聞的原始起點為「行政院會於12月10日臨時新增議程，審議環境部提出的《環境基本法》與《氣候變遷因應法》修正草案」之官方決策與記者會說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭辯核安三原則是否為「高牆」時，均未詳細說明修法後送入立法院，勢必得經過委員會審查與朝野協商，而現行《環境基本法》修正案從提案到三讀所需之法定程序與時間表，行政院與朝野黨團皆未給出確切的立法完成期限。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自行政院會決議、環境部提案以及具名立委（許宇甄、陳菁徽、洪毓祥）的公開發言。\n  - **跨陣營共識（25/25分）**：行政院會通過修法、公投獲743萬票通過等客觀事實獲得藍綠各家媒體共同證實。\n  - **具體數據與文本（22/25分）**：明確指出公投同意票數（743萬4,677票）、投票率（62.79%）及具體修正法條（《環境基本法》第23條、《氣候變遷因應法》第2、5、8條）。\n  - **單一來源風險控管（18/25分）**：部分細節依據「據了解」的政院內部知情人士說法，略帶揣測性質。\n  - **查證結論**：行政院會正式通過修法刪除「非核家園」改列淨零目標與納入核安三原則為「已確認事實」；至於修法是否構成刁難或拖延，則屬於「各政黨的政治解讀與攻防」。",
-    "sources": [
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "回應廢除非核家園公投 龔明鑫首度鬆口：今年底提核二再運轉計畫 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52T0FoMjJ3Z1oySVlpNXRqN092Y0N1MnItWktpMHY4S1BzbEdCMU9qT25UTzZ2c3pzNXhZaU1TaFNhS3gzQVd5TmVRREdjNGJSb1hHZk1qWEjSAVhBVV95cUxOdk9BaDIyd2daMklZaTV0ajdPdmNDdTJyLVpLaTB2OEtQc2xHQjFPak9uVE82dnN6czV4WWlNU2hTYUt4M0FXeU5lUURHYzRiUm9YR2ZNalhI?oc=5",
-        "time_str": "2026-12-09 18:37",
-        "timestamp": 1796812668.0
-      },
-      {
-        "source": "CMoney",
-        "bias_tag": "商業綜合／投資理財網站",
-        "title": "回應廢除非核家園公投……經長首度鬆口：今年底提核二再運轉計畫- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JWUFoQnZwOTlZQjNNSk1oaGpzaG1qb2pzOWtEZ3V0VHVEU2ZGbmJ0RS1vRmZpUjhmdWg2dmcxSUp2VkFzd01MS2NaVHh4cmIzUUFVQkhJSmo?oc=5",
-        "time_str": "2026-12-09 19:01",
-        "timestamp": 1796814061.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "回應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/314449",
-        "time_str": "2026-12-09 19:46",
-        "timestamp": 1796816760.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "因應廢除非核家園公投 政院今審議《環境基本法》等2法修正草案 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/70/314449",
-        "time_str": "2026-12-09 19:46",
-        "timestamp": 1796816760.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9931305",
-        "time_str": "2026-12-09 20:05",
-        "timestamp": 1796817900.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9931381",
-        "time_str": "2026-12-09 20:31",
-        "timestamp": 1796819460.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9931569",
-        "time_str": "2026-12-09 21:17",
-        "timestamp": 1796822220.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院修法刪非核家園 卓榮泰：AI帶動電力需求 要求環境部強化社會對話 - 聯合新聞網",
-        "link": "https://udn.com/news/story/7314/9931641",
-        "time_str": "2026-12-09 21:36",
-        "timestamp": 1796823360.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "政院今提修法納核安3原則 民眾黨團：改低碳家園即可 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261210002316-260407",
-        "time_str": "2026-12-10 00:00",
-        "timestamp": 1796832000.0
-      },
-      {
-        "source": "工商時報",
-        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
-        "title": "回應核電公投廢除非核家園 行政院今提修法 - 工商時報",
-        "link": "https://www.ctee.com.tw/news/20261210700660-430101",
-        "time_str": "2026-12-10 00:00",
-        "timestamp": 1796832000.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "經長鬆口 核二再運轉計畫年底提出、核三安檢二年內完成 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTRZR3JKVE42cDBVU3F4c19SRjlpdUxGNk41RU1Lb1VhUThUNzhOLTNUY3NpMDVlYVhPZWluOUcyZGt3c0NDeDAyc0tldGJrQlRwTmZPeGtCZk1uNmlqYU1jZzkwR0U1SXdEbWVJNk5aVkNYaDJLYVNtVWRXUnl5Ukt30gFfQVVfeXFMUDQ0SUFHbTJSV3Z3VGJKcXdmSjZHMldGV1dhdlZxRVVYR2FjcmNnOVNYWDdFVWRBMmVfSzNsdl8tYTJPQzF4emJRNUljellzQzg2OTFaM3A4d1dIZUkwd0U?oc=5",
-        "time_str": "2026-12-10 03:15",
-        "timestamp": 1796843757.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "政院：依法落實廢除非核家園公投內容　外界勿片面解讀 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43LXdsTkdUOEFTX3FiUkNmSW9ZVlg5VzVKR096eEFZTzdEdXB1TWVtZ0NzRF9vR3hMdGNoZGZBUEc5NlpmTmJ1S191UlIyWnVyUFNXLVpDd1pTd9IBX0FVX3lxTFA0dE1jbnFWQ2ZfdnFVLVZPSUJsUU1LT0cyVVB0aC0tQ08zVXNGZFMwZFZoYUMyNmw2UzlKQ3FFRFlKelh2N2VCNjNZNVFzXzVwRDkwNGVGOG84VXVUazdv?oc=5",
-        "time_str": "2026-12-10 06:19",
-        "timestamp": 1796854764.0
-      },
-      {
-        "source": "新新聞",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "【新新聞】「核電廠何時能重啟」 廢除非核家園公投獲壓倒性支持 行政院、核安會表態 - 新新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MdnlHcDZyWGdfc1BpT3R4dmlTekpFYUNCTEptbE5mNmlBRmtzRnVfRy1rOVBPTDlmb0lITE1hc0lISWs3NWZKS19iQW1YZw?oc=5",
-        "time_str": "2026-12-10 08:50",
-        "timestamp": 1796863801.0
-      },
-      {
-        "source": "工商時報",
-        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
-        "title": "回應核電公投廢除非核家園行政院今提修法- 要聞 - 工商時報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GWE1nZ1Jud1ZxbXRpZ3BMMk0xMERrc2tYSDV3OEd4aWVlSVc0RkYtYk5lZVJJU0tGZ1p5VmZkaVV5Z2pXdXR6QldtV3AwLWJGQTBIVldJdHhEV0Z4bG84?oc=5",
-        "time_str": "2026-12-10 09:27",
-        "timestamp": 1796866020.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "政院配合公投結果提修法　納核安三原則目標淨零排放 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IUjM0NHlXVE9jcEVCSHRUUGdSbXB3a2xBU1cxdk9lVWhmalJkRFRtLUgtbnJZcnJ3TVI4LVNkaHhtZ3BsblVuZDlaYU9tV0c4a2RFdjloSmg3NGp5cUhJ0gFfQVVfeXFMTkhSMzQ0eVdUT2NwRUJIdFRQZ1JtcHdrbEFTVzF2T2VVaGZqUmREVG0tSC1ucllycndNUjgtU2RoeG1ncGxuVW5kOVphT21XRzhrZEV2OWhKaDc0anlxSEk?oc=5",
-        "time_str": "2026-12-10 09:36",
-        "timestamp": 1796866600.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "回應廢除非核家園公投結果 政院今修法 - 鏡週刊Mirror Media",
-        "link": "https://www.mirrormedia.mg/external/setn_1952529",
-        "time_str": "2026-12-10 09:55",
-        "timestamp": 1796867700.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "743萬票終結非核家園！政院今提修法 改以淨零排放為目標 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261210001769-260407",
-        "time_str": "2026-12-10 09:59",
-        "timestamp": 1796867975.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "核安三原則入法！廢除非核家園公投過關 政院提修法改以「淨零排放」為目標 | 中央社 | 新聞 - 風傳媒",
-        "link": "https://www.storm.mg/article/11189504",
-        "time_str": "2026-12-10 10:03",
-        "timestamp": 1796868180.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pc2ZvSHM5cTYxRzZ5OEhBRFFKakd4d3hUU0JyQkQ0d0tiei1KN2hJVnR4bXRYRnlfRHVWTnJIZEpIa3ZMX3ZnMUJJVnFCMGMz0gFWQVVfeXFMT2JCei1rajViSnZhQ1EtcEpEekc3RlhtajVsY3BIQXJyX1VuZmJBYmQxUjN1UElmNzVCcjVic3NGdHRMeHFkS3JONDV0QVlhaHQxUW5wWVE?oc=5",
-        "time_str": "2026-12-10 10:06",
-        "timestamp": 1796868368.0
-      },
-      {
-        "source": "CTWANT",
-        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
-        "title": "廢非核家園公投通過　行政院推修法刪除非核家園目標　核安3原則擬入法 | 政治 | CTWANT - CTWANT",
-        "link": "https://www.ctwant.com/article/510734/",
-        "time_str": "2026-12-10 10:10",
-        "timestamp": 1796868612.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院擬廢非核家園改核安三原則 許宇甄批築高牆：莫讓743萬票換文字遊戲 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aSjhwaElJdzdPZ29yT2k5R3JTVHNVSmR6RW1vSTc4eHI1TjRKRE1kM2RtYUtJX0xVLTNGWU50a2JHRm55LU1FOGpqRHl1UGdwMUloZ0Z30gFWQVVfeXFMT3h4TmRPanl4amZGeVZPQXlDR0ZfaFVDQk5LaVBmbkt0TDVBLTNxdmx5bXBrU0kyVDEyS2tIRnJsOGJCckFsdElQLXo2SVhqMndVZlZDRWc?oc=5",
-        "time_str": "2026-12-10 10:31",
-        "timestamp": 1796869885.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "因應公投通過環境基本法刪「非核家園」字樣並納核安三原則| 政治 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-10/1076272",
-        "time_str": "2026-12-10 10:37",
-        "timestamp": 1796870267.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "配合公投結果　行政院提修法刪「非核家園」、納核安三原則 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261210/3286420.htm",
-        "time_str": "2026-12-10 10:43",
-        "timestamp": 1796870580.0
-      },
-      {
-        "source": "梅花新聞網",
-        "bias_tag": "泛藍傾向",
-        "title": "回應核電公投 政院推修法「刪非核家園、納入核安3原則」 藍營：拆一道圍籬又建三道高牆 - 梅花新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ekV3RGNSYlRadkgxTFRIS3o3VjlZLWRnWDZ2UmpWWGtUN0pKaDVLbHNmR3RmNnpFZEtVdjdPVFVkTDJRZ1owRGZHVTBqak5LYW0zZS1QTlg?oc=5",
-        "time_str": "2026-12-10 10:48",
-        "timestamp": 1796870880.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "因應核電公投結果 政院今審議《環境基本法》等兩法修正草案 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bm1WeThkTWNHRVRWNGxCY19MRl9abVFucUh2UHIxOTdpZV9zQW1GT0Nld1BsWk9sVlptUDVWaktzOVBESnFmbUlhSXc2R1Y4MjdKWml4Vk1pZW8?oc=5",
-        "time_str": "2026-12-10 10:52",
-        "timestamp": 1796871132.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院修法刪非核家園 陳菁徽籲提完整清單：別擠牙膏式回應民意 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fWTZ5dElKMU9GM1E5R2xnNHNOVFhLQzJkR3Fsakx2bXJtcURlUm9rM0hUUS1rb29zMmEwaHllVGNwUHhfRm5zX0h0dU4wRXVu0gFWQVVfeXFMUHgwb00zdFpvZ0g3eU9xR3NzSVNxMHBjOHZhbXNrQXRnVmJlcWVHZm10TkFRenJBWHNxQ1pxbnZTbzJwSzF6alZQOFpHOHU5X2FHb1ItaVE?oc=5",
-        "time_str": "2026-12-10 11:17",
-        "timestamp": 1796872656.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "尊重公投結果！行政院提案修法刪「非核家園」、納核安三原則 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6899658",
-        "time_str": "2026-12-10 11:23",
-        "timestamp": 1796872995.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "配合公投結果 行政院拍板修法刪除「非核家園」 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RRzVvRkdZR2FSYUZ1dUQ1ck9BRExsSVFPMnFGSmk5Tm5yY0tuT0tLNVE3eENYc0pRM0JyaFpZRFZ2OHc4OGVxVnRYM3hkemtmc2dzSVhWRno5NS0xNXpCTjE0dmMxRTNlc1HSAW9BVV95cUxQUDdNdlJUVzdJUEh0S241cGZ6djdDd3lzWUt6SnNrNm8tNVE3cnVrSUtrQ3hIQktCTFE0b2F0ZV9ISHZZNDhBRWRET1htcnA4Yk9mcDVGZzNCeFV3NGNNZU5pck5BbGlSdXVCM25MMVk?oc=5",
-        "time_str": "2026-12-10 11:27",
-        "timestamp": 1796873262.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "商業綜合／網路內容媒體",
-        "title": "「非核家園」要從法律刪除！政院修法改「淨零」核安3原則入法 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQdWRSOWJ6RG1tdk5HRjdMZDVMdXFJVVlDWkYzdmd6R1pCUlRfTU56WmZvSHdybnJkdDAwWGxpclRNMjFMcm16SWVEbWVMSHlaZ2JQRnRkXzJGSEpISWJhUEZYM29taEFsUVpmX1RNc0l5aDIxelJqWENHVWZ0U2tPVTdVeTZYMWpaRWl3TWRpdkhnWnU3SkdGWlNuYzJmNFRIUXNaVUgyc0JDaVhrN2U2NHhYTl9mYkFTdmZjTDU3SFlUaUI4dzB1dGhDbXlQTWszakVrbTlHZzdxTnJGQ2N6T2FIQ0MtbnB6TGJ4QjBhS25mZjhra0NxVXZZems5TmpkVFBEX3A0QWNEUHVEQTZqVXBtMkl1eTVyUGwxQ3RVbUpCWlVEUGM4NkE1SWRMbF96b01DY3ZVcG1MSHl5TDFTSUtLeTFlV3lRUFVTdEY5UXYzV2xEenc?oc=5",
-        "time_str": "2026-12-10 11:29",
-        "timestamp": 1796873382.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院修法刪非核家園卓榮泰：AI帶動電力需求要求環境部強化社會對話| 綜合 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ETE4wanZlN1E3c3FISlRDZm9PNll2QTFyVkxlWTJPa1ByR19RWkdINFg1c21KcUJwNTlJd3JGQk12NkxSalRsTkYxYVJONDdD?oc=5",
-        "time_str": "2026-12-10 11:36",
-        "timestamp": 1796873818.0
       }
     ]
   }

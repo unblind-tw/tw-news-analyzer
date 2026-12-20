@@ -1,0 +1,197 @@
+{
+ "id": "20261220_1146",
+ "date_str": "2026-12-20 11:46",
+ "period": "午報",
+ "topic": "傅崐萁 藍白合",
+ "article_count": 20,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 29,
+  "bing": [
+   9,
+   11
+  ],
+  "bing_new": 4,
+  "relevant": 20,
+  "dropped": 13,
+  "relevance": "rule",
+  "fetchable": 12,
+  "tried": 11,
+  "page": 7,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 2
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：傅崐萁 藍白合\n**【多方對照事實摘要】**：國民黨團總召傅崐萁在黨團大會上不滿黨中央藍白協調小組形同虛設，痛批「談到哪、哪都死」，點名新竹縣、竹北市、斗六市與台中市，控訴遭架空；黨務人士則回應協調範圍僅限4縣市長，雙方存在認知落差，同時藍營內部亦就2028總統提名時程與藍白合機制交鋒。\n**【議題主導陣營】**：⚔️ 朝野與黨內攻防拉鋸｜傅崐萁砲轟黨中央藍白協調小組虛設引發內訌。\n**【當事人表態對照】**：\n- 🟦 傅崐萁：痛批黨中央藍白協調小組「談到哪、哪都死」，點名4縣市指控遭架空並要求重談。\n- 🟦 國民黨黨務人士：回應藍白協商工作小組原僅負責4縣市長整合，雙方可能存在認知落差。\n- ⬜ 許甫：證實民眾黨與國民黨在新竹溝通後就斷線，點出藍白協調停滯的實際狀況。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | TVBS新聞 | 聚焦傅崐萁飆罵藍白協調「談到哪哪都死」並點名4縣市，同時引用評論點出鄭麗文去留與藍營內鬥危機。 | 藍營內部對藍白合與黨中央領導風格矛盾已浮上檯面，面臨嚴重內耗危機。 |\n| 泛綠傾向 | 自由時報、鏡週刊Mirror Media、太報 TaiSounds、三立新聞、放言Fount Media | 放大國民黨內鬥與傅崐萁遭架空情節，強調「談到哪哪都死」及竹北談破要傅擦屁股等細節。 | 國民黨內部因藍白合分配與提名時程分崩離析，協調機制形同具文。 |\n| 公媒／通訊社與商業綜合 | 台視新聞網、壹電視、ccss3172.blogspot、美洲台灣日報、ETtoday新聞雲、壹蘋新聞網、新華報導、上報Up Media | 綜合報導傅崐萁點名總統人選、嗆黨中央中常會也能提，以及藍白合若只剩利益分配將難以為繼的深度反思。 | 藍白合卡關不僅是人事分配問題，更牽動國民黨2028總統提名主導權之爭。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對傅崐萁痛批藍白協調小組「談到哪、哪都死」一事，泛綠媒體如《放言Fount Media》與《自由時報》特別強調傅崐萁「掛名被架空、竹北談破還要他擦屁股」，藉此凸顯國民黨內部派系鬥爭與決策失能；泛藍媒體如《TVBS新聞》則在報導傅崐萁砲轟之餘，同步引述黨務人士「協商範圍僅限4縣市長、認知落差」的說法，並穿插名嘴分析鄭麗文去留與藍營內鬥的結構性危機。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體多直接引用傅崐萁在黨團大會上的「談到哪，哪都死」原話與點名4縣市之核心事實。\n\n**🧭 風向總評**：\n本時段議題設定權由泛綠與商業綜合媒體主導，藉由傅崐萁在黨團大會的強烈抨擊，全面放大國民黨中央與立院黨團在藍白合與2028提名時程上的矛盾，凸顯在野陣營內部利益分配與領導權之爭。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營與公媒報導詳細披露了竹北協調破局後，傅崐萁選前帶領十多位藍委南下幫民眾黨候選人邱臣遠站台擦屁股的具體細節，見放言Fount Media、自由時報報導\n- **只看泛綠媒體的受眾盲點**：藍白與公媒報導提及國民黨黨務人士強調當初協商範圍僅限新北市、新竹市、宜蘭縣及嘉義市4個縣市長，並未涵蓋其他鄉鎮市長，點出雙方認知落差，見ETtoday新聞雲、TVBS新聞報導\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《自由時報》於2026-12-19 11:49率先報導 NCC人事案及相關立院動態，隨後《台視新聞網》於12:05報導傅崐萁點名總統6人選；隨後各泛綠與商業綜合媒體於19日至20日間大量跟進傅崐萁飆罵藍白協調小組「談到哪哪都死」與點名4縣市的內幕。\n- **🔗 真正消息源頭判定**：源自立法院國民黨團16日召開選後首次黨團大會中，由「知情人士」向特定媒體（如《自由時報》）透露傅崐萁在會中的發言內容。\n- **🧩 各陣營都沒講的<span>「缺失拼圖」（事實基準線）</span>**：雙方陣營與媒體聚焦於傅崐萁與黨中央的權力衝突及藍白合破局口水戰，卻均未具體公開國民黨中央藍白協調小組的正式書面授權範圍、會議記錄，以及民眾黨對於各縣市整合的具體底線條件。\n- **🛡️ 消息可靠度評分**：70分\n  - **具名來源（10/25分）**：核心指控多來自匿名「知情人士」放話，僅民眾黨許甫具名回應，黨中央則由未具名「黨務人士」說明。\n  - **跨陣營共識（20/25分）**：傅崐萁在黨團大會開砲、點名4縣市及黨中央回應「認知落差」等基本事實獲多家跨陣營媒體共同報導證實。\n  - **具體數據與文本（15/25分）**：有傅崐萁的具體原話引述與點名的4縣市名稱，但缺乏正式協商文件或會議記錄佐證。\n  - **單一來源風險控管（25/25分）**：報導多源自同一篇獨家爆料（《自由時報》轉載與引述），存在高度依賴單一消息來源的風險。\n  - **查證結論**：傅崐萁在黨團大會飆罵與點名4縣市屬於「已確認之黨內衝突事件」，但關於協調小組是否「蓄意架空」及具體協商破局責任，則屬於各說各話的「政黨內部政治角力放話」。",
+ "sources": [
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "5機關人事遭藍白卡關停擺 立院明年1/8表決NCC人事案 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMFhWQXVNTFh6ZHE0bWlFYUJHLVZlaHo2aURnMEtISFBpenZpeEg1amFUM3FBVURVbTVlejRtbTRIQURyVGdja21veVpPQW15S2RFelZPQjNING5uQTIwSzNTaDNjXzRPLUHSAW9BVV95cUxOX2JhRTZwZG5aZzcyTDd4LS1qOVBUZXcwZ2lXMnpXalpTWmgyZlIzMnBKcy14b2RsNWhQNUZ6dElBeDVtX3FNNW5PNTVaVU9BMVRzRFNLVFVWeWo0V3E1NEx0LUZQX3J0RUlQcmUtZE0?oc=5",
+   "time_str": "2026-12-19 11:49",
+   "timestamp": 1797652162.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "傅崐萁點名總統6人選！稱若黨中央不提2028規則「中常會也能提」 - 台視新聞網",
+   "link": "https://news.ttv.com.tw/news/11512190010600N",
+   "time_str": "2026-12-19 12:05",
+   "timestamp": 1797653115.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "新北市藍白合！李四川公布小內閣名單 民眾黨秘書長周榆修出任副市長 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZ0E3WUNXWjROeVhjUTRLSjBNQzRuMmhoaHhwQXY5cFVmZVh5LV80YklZYmU4MnZJc1NkLVlyTnZGaDdPMm0xdGhGOHhrZUx5bmZZVVcweThoazRKM19xN1R0TVQ?oc=5",
+   "time_str": "2026-12-19 15:20",
+   "timestamp": 1797664800.0
+  },
+  {
+   "source": "壹電視",
+   "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+   "title": "《鷸蚌相爭！傅崐萁得利！藍營逼宮鄭麗文！逼3月中定總統+藍白合！傅崐萁：封建腐敗時代已過！》【2026.12.19『年代向錢看』週末精選】 - 壹電視",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Programs/50EraMoney/2026-12-19/2560093.html",
+   "time_str": "2026-12-19 17:00",
+   "timestamp": 1797670800.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "被問是否擔憂藍白合「國民黨處境」 秦慧珠：關我屁事啊 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wYjNwQ1c0d3liR1JSa0k5c0JJRTlYb2dBR05UX0dpQXJ5aUtCeExtNTlkNXhuT21lU2Yxa2V4d0RvUE9nZ2prLTJLSENSQnpseF8ycS1ORUVkUUNJSTJyWXpqRW15cHdXN1HSAW9BVV95cUxQaTFKcEVTYVpBR0FpdWNDR3ZXN1JPVHJ1MjkxQjFwcEdNbFRqaDE5bWJ0Y3pMNGRhN1Z0c1NvdFV4RmNFWWxMeFI0Qlowc2NEQnVzTWh3cFZSeG5JYV9vNHNSVEdWNXNBVnBxSEdVZnc?oc=5",
+   "time_str": "2026-12-19 19:37",
+   "timestamp": 1797680243.0
+  },
+  {
+   "source": "ccss3172.blogspot",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍白合到底建立在什麼基點？若只剩利益分配，合作終將走不下去 - ccss3172.blogspot",
+   "link": "https://ccss3172.blogspot.com/2026/12/blog-post_339.html",
+   "time_str": "2026-12-19 19:43",
+   "timestamp": 1797680580.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "傅崐萁飆罵藍白協調小組形同虛設 許甫：新竹溝通後就斷線 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/316265",
+   "time_str": "2026-12-19 20:59",
+   "timestamp": 1797685140.0
+  },
+  {
+   "source": "美洲台灣日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "驚爆新聞線- 中國也想逼鄭麗文下台？ 傅崐萁嗆下週衝中常會 1219 - 美洲台灣日報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Eam1CUHphSkJVanVpU0MtdXo1MjNsMkpRR2gxM1duQ2pVTmd4U2tuNWRQZTl4RWFrc29IS2VpOFplcUh3X0xQdWxHMFdURkVzek0yNE9mNkhxREFMUHBlTjEzaUk5U0J0Z3d0dzR5V3BXZzhQX0xr?oc=5",
+   "time_str": "2026-12-19 22:42",
+   "timestamp": 1797691329.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "傅崐萁傳轟「藍白協調」 直接點名4縣市 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1958554",
+   "time_str": "2026-12-20 00:11",
+   "timestamp": 1797696660.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "傅崐萁飆罵：藍白協調小組 談到哪哪都死 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWEl5OHVKWGNwbWlndXJUYXhyQ3JJZ29PZnV5QzcwUHR2U2l1b0hldkdtRmptNG12NTBNZXJTLXJCMFFaS2g2X0E1UlQ2TDZZTW44WW95S21hN2otdW9IYtIBZkFVX3lxTE05NjJ0d2kxRDZEeDNQaURaVXhXR18wLVQtWERVblhzQXlrd1NPeWxNenBJcmNlN1lQekdtUmg2aHY4YTFYVkNuYUdIa2JWZkpRTGZwdjVKU1FfTnhYbm1kSHZHR1FGUQ?oc=5",
+   "time_str": "2026-12-20 05:30",
+   "timestamp": 1797715800.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "傅崐萁轟「藍白」協調「談哪都死」 國民黨：認知有落差 - 自由時報",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5678170",
+   "time_str": "2026-12-20 06:04",
+   "timestamp": 1797717840.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "傅崐萁傳轟「藍白協調」：談到哪，哪都死　點名4縣市 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261220/3291740.htm",
+   "time_str": "2026-12-20 06:48",
+   "timestamp": 1797720480.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "轟藍白協調「談到哪哪都死」！傳傅崐萁開砲 大動作點名4縣市 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4067793",
+   "time_str": "2026-12-20 07:42",
+   "timestamp": 1797723720.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "傳轟藍白協調！傅崐萁嗆「談到哪哪都死」　直接點名4縣市 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KY2FnSE1hUnVPekpKSHNHclhIZUgyN1BKYkdIcHRFcjdGRXRhVFVXRkcwTTF5SWJmeDBLMXZtVXRCbDk1SFptSNIBTEFVX3lxTE9CSk9MSTVsdndTYmZPYVN3djJ5MkRCb3BGZHQ1MFA1QloyZ3N0QW1aN28tWmY0WVRadkNtNkJtdmw1cHdrRTBIYXk2Q00?oc=5",
+   "time_str": "2026-12-20 08:12",
+   "timestamp": 1797725520.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "傅崐萁嗆「藍白協調都在騙」：談到哪，哪都死 點名4縣市 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261220/620FD084AE52CFF9A2B600EC205B7D37",
+   "time_str": "2026-12-20 08:35",
+   "timestamp": 1797726900.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "李四川找周榆修當副市長！新北議長藍白合？民眾黨準議員：一定團進團出 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aTWJuVjZoYXNKTFBNcU5YN2NvU2VJT2dSUHFGZHJVbTcycDZmV05qVEVTZVpqQVh0X3JwSWRLOVNvOUxIWU4zYtIBTEFVX3lxTFBYUFljdVQyZkI3NFU4T3ZMLXQ5Sjh4UHpaNHE2V3dJTjItR1kxMDItdnd1R1pDQlF0WkNnMEptaTJsMXVHWnhQTktRbks?oc=5",
+   "time_str": "2026-12-20 09:32",
+   "timestamp": 1797730320.0
+  },
+  {
+   "source": "新華報導",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍白合到底建立在什麼基點？若只剩利益分配，合作終將走不下去 - 新華報導",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fbnNmc2NBRFR4UmVWcVRzZlZuSnFuMDRNWjhFSkxvTVpjMXc2ekt3bU95Z1pFNnFCWjFKeUNvN1B2dzR3WWFlc3EzUC1ONlNVa1pqYXBHVVM0ZENINUwzdDlPdTNPR0U?oc=5",
+   "time_str": "2026-12-20 09:43",
+   "timestamp": 1797730980.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "國民黨內鬥不休！傅崐萁轟黨中央虛設騙人、掛名被架空，黨中央回應協調只談四縣市、認知落差 - 放言Fount Media",
+   "link": "https://www.fountmedia.io/article/456193",
+   "time_str": "2026-12-20 09:58",
+   "timestamp": 1797731896.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "轟李乾龍藍白協調小組「談到哪、哪都死」！傳傅崐萁點名4縣市開砲| 政治焦點 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/316251",
+   "time_str": "2026-12-20 09:58",
+   "timestamp": 1797731909.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "傅崐萁轟黨中央「談到哪都死」 控遭架空、點名4縣市 - 上報Up Media",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277380",
+   "time_str": "2026-12-20 10:39",
+   "timestamp": 1797734340.0
+  }
+ ]
+}
