@@ -1,5 +1,225 @@
 [
  {
+  "id": "20261220_1813",
+  "date_str": "2026-12-20 18:13",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "台北市議長選舉",
+  "headline": "Taiwan People's Party Proposes Chen-Chang Ticket for Taipei City Speaker Election",
+  "what_all_sides_report": "The Taipei City speaker election will take place on 25 December, with the Kuomintang nominating Chen Ping-fu (陳炳甫) for speaker. Following a meeting with Taiwan People's Party chair Huang Kuo-chang (黃國昌), the Taiwan People's Party stated it would support Chen Ping-fu for speaker on the condition that city councilor Chang Chih-ha (張志豪) is paired as the deputy speaker candidate, warning that it will field its own candidates if no consensus is reached.",
+  "missed_if_blue_only": "The New Taipei City Council DPP caucus's nomination of Chang Chin-ha (張錦豪) to run for speaker while reserving space for cross-party cooperation, as reported by the Central News Agency.",
+  "missed_if_green_only": "Differing dynamics in blue-white cooperation for the Hsinchu County and City speaker elections and TPP chair Huang Kuo-chang's upcoming closed-door meeting in Hsinchu City.",
+  "nobody_explained": "Specific procedural simulations for second-round voting under the Local Government Act if a tie-breaking draw occurs or how independent councilors will move.",
+  "source_trail": "The story originated from public campaign events by KMT Taipei City speaker candidate Chen Ping-fu and subsequent resolutions and remarks by TPP chair Huang Kuo-chang and party members following their meeting on 20 December.",
+  "reliability_verdict": "Chen Ping-fu's visit to Huang Kuo-chang and the TPP's proposal of the Chen-Chang ticket are confirmed facts. Whether the TPP will ultimately split its vote or run its own candidates remains to be verified by the 25 December vote.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "Economic Daily News",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised that KMT speaker candidate Chen Ping-fu actively visited the TPP to seek support, noting the TPP's proposed ticket and arguing that cooperation can serve as a model to help push municipal policies and aid a return to power in 2028."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Newtalk",
+     "FTV News",
+     "SETN",
+     "Liberty Times",
+     "Mirror Daily"
+    ],
+    "summary": "Focused on the possibility that TPP members might split their votes or field their own candidates, highlighting friction between the parties and the high risk of a breakdown in blue-white integration."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "EBC",
+     "ETtoday",
+     "FTNN",
+     "Knews",
+     "MNews"
+    ],
+    "summary": "Reported plainly on Chen Ping-fu's visit to Huang Kuo-chang and pointed out that with the KMT lacking a majority and facing detention variables for Wang Chih-ping (汪志冰), the TPP holds the crucial six seats determining the vote's outcome."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "陳炳甫",
+    "en": "Chen Ping-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "葉林傳",
+    "en": "Yeh Lin-chuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳怡萱",
+    "en": "Wu Yi-hsuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "許甫",
+    "en": "Hsu Fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳永德",
+    "en": "Chen Yung-te",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張錦豪",
+    "en": "Chang Chin-ha",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "汪志冰",
+    "en": "Wang Chih-ping",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳宥丞",
+    "en": "Chen Yu-cheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林子宇",
+    "en": "Lin Tzu-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張志豪",
+    "en": "Chang Chih-ha",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 11,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "快訊》盼北市議長藍正白副！陳宥丞：若無法合作「也可能自推議長」",
+    "url": "https://www.chinatimes.com/realtimenews/20261220001995-260407",
+    "time": "2026-12-20 15:28"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "獨／竹縣市正副議長選舉藍白合兩樣情？黃國昌明赴竹市召開閉門會議| 九合一選後焦點| 要聞",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nYmhjY3pjeEJRcGNGWUxKSkdyemdfd0FlbG5LWW9LcExHc25ZRDZtaFllRUlmb0t6V0NYeHc0Tlk3Q18wZDZXLU9CV3E1a2psSE9hYzJ5aUU?oc=5",
+    "time": "2026-12-20 17:45"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "北市議長藍白合卡在副議長？陳炳甫今拜會黃國昌 民眾黨6票恐拆票",
+    "url": "https://newtalk.tw/news/view/2026-12-20/1077902",
+    "time": "2026-12-20 12:54"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "北市議長藍白合？許甫：民進黨的沒接觸我",
+    "url": "https://www.mirrormedia.mg/external/setn_1958631",
+    "time": "2026-12-20 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "北市議長之戰「爭取藍白合」？ 陳炳甫拜會黃國昌",
+    "url": "https://www.mnews.tw/story/20261220sot1721001",
+    "time": "2026-12-20 17:21"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "幕後／北市議長投票關鍵！傳民眾黨「2方向」做決定 藍白合藏隱憂",
+    "url": "https://www.ettoday.net/news/20261220/3291695.htm",
+    "time": "2026-12-20 09:11"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chen Ping-fu 補上 (陳炳甫)",
+   "Chang Chin-ha 補上 (張錦豪)",
+   "Wang Chih-ping 補上 (汪志冰)",
+   "Chang Chih-ha 補上 (張志豪)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-20 18:13"
+ },
+ {
   "id": "20261220_1146",
   "date_str": "2026-12-20 11:46",
   "period": "午報",
