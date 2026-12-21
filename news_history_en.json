@@ -1,5 +1,201 @@
 [
  {
+  "id": "20261222_0359",
+  "date_str": "2026-12-22 03:59",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "基隆 議長選舉",
+  "headline": "Keelung Speaker Election Upended as Two Senior KMT Councilors Quit Party",
+  "what_all_sides_report": "Ahead of the Keelung City Council speaker and deputy speaker elections, senior city councilors Lan Min-huang (藍敏煌) and Tsai Wang-lien (蔡旺璉) announced their departure from the Kuomintang. Their departures reduce the Kuomintang's seats in the 32-seat council from 13 to 11, tying them with the Democratic Progressive Party, which also holds 11 seats. Keelung Mayor Hsieh Kuo-liang (謝國樑) stated that he believes the departures are related to the speaker election.",
+  "missed_if_blue_only": "The Democratic Progressive Party caucus had formally resolved to field its own candidates for speaker and deputy speaker and would not abandon the possibility of seeking cooperation with all political parties.",
+  "missed_if_green_only": "Kuomintang Organization Department Director-General Li Che-hua (李哲華) emphasized the party-central-approved candidate list and detailed disciplinary measures stating that anyone violating caucus resolutions would be expelled from the party.",
+  "nobody_explained": "Neither camp specified the actual voting intentions and coalition conditions of the independent and minor-party councilors, comprising seven independents, two Taiwan People's Party councilors, and one People First Party councilor, ahead of the vote.",
+  "source_trail": "Mirror Media published an exclusive report on 21 December at 06:10 regarding the departures of Lan Min-huang and Tsai Wang-lien, which was subsequently followed by updates from other outlets throughout the day.",
+  "reliability_verdict": "It is confirmed that two senior councilors withdrew from the Kuomintang and that the Kuomintang and Democratic Progressive Party each hold 11 seats in the city council. Whether the departures stemmed from dissatisfaction with party chair Cheng Li-wun's leadership or from local speaker election dynamics remains a matter of political interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised that the party central leadership respects local party caucus autonomy while warning that anyone violating caucus resolutions will be expelled from the party."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "Mirror Media",
+     "Liberty Times",
+     "FTV News",
+     "TaiSounds",
+     "SETN"
+    ],
+    "summary": "Focused on the Kuomintang's internal conflict reducing its seat count to 11 and tying with the Democratic Progressive Party, while highlighting Lan Min-huang's criticism of party chair Cheng Li-wun (鄭麗文)."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Framed the story around failed negotiations for the speaker and deputy speaker elections, leading to the consecutive resignations of senior Kuomintang councilors."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "EBC",
+     "Knews",
+     "MNews",
+     "Next TV",
+     "Up Media"
+    ],
+    "summary": "Highlighted Lan Min-huang's criticism of party chair Cheng Li-wun for not resigning to take responsibility, alongside Mayor Hsieh Kuo-liang's assessment linking the departures to the speaker election."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "藍敏煌",
+    "en": "Lan Min-huang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔡旺璉",
+    "en": "Tsai Wang-lien",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "謝國樑",
+    "en": "Hsieh Kuo-liang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "李哲華",
+    "en": "Li Che-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 12,
+    "white": 1,
+    "neutral": 9,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "基隆市議長選舉風雲詭譎 國民黨提名人連恩典：盡我們的力量來做好",
+    "url": "https://udn.com/news/story/125082/9953499",
+    "time": "2026-12-21 16:15"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "基隆國民黨議員爆退黨潮！謝國樑替鄭麗緩頰「認與議長選舉有關」",
+    "url": "https://news.tvbs.com.tw/politics/4068227",
+    "time": "2026-12-21 12:12"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "一天退兩個六連霸！基隆議員藍敏煌、前議長蔡旺璉出走，藍綠各11席，國民黨中央下午派員開會救議長選舉",
+    "url": "https://www.fountmedia.io/article/456587",
+    "time": "2026-12-21 14:35"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "退出國民黨+1！ 前基隆市議長：基於核心價值考量",
+    "url": "https://www.mirrormedia.mg/story/20261221edi006",
+    "time": "2026-12-21 12:47"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "基隆正副議長改選沒喬好？ 蔡旺璉、 藍敏煌接連聲明退出國民黨",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WOGs0TWR2MzBEV1RuWGpDYW5GLWI5U093VmtzcVRWNnhEY3lnTEhaTTByTktnY1NPQ3ZjNFR6OGlRejk3TU5aSktB?oc=5",
+    "time": "2026-12-21 14:27"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "CTS",
+    "outlet_listed": true,
+    "title_zh": "基隆正副議長選舉 民進黨確定自推人選",
+    "url": "https://news.cts.com.tw/cna/local/202612/202612213114391.html",
+    "time": "2026-12-21 19:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Next TV",
+    "outlet_listed": true,
+    "title_zh": "2名基隆6連霸議員退出藍營 謝國樑：與議長選舉有關",
+    "url": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-21/2562596.html",
+    "time": "2026-12-21 19:07"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lan Min-huang 補上 (藍敏煌)",
+   "Tsai Wang-lien 補上 (蔡旺璉)",
+   "Hsieh Kuo-liang 補上 (謝國樑)",
+   "Li Che-hua 補上 (李哲華)",
+   "Cheng Li-wun 補上 (鄭麗文)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-22 03:59"
+ },
+ {
   "id": "20261221_1846",
   "date_str": "2026-12-21 18:46",
   "period": "晚報",

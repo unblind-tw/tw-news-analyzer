@@ -1,0 +1,274 @@
+{
+ "id": "20261222_0359",
+ "date_str": "2026-12-22 03:59",
+ "period": "早報",
+ "topic": "基隆 議長選舉",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 5
+  },
+  "google": 35,
+  "bing": [
+   9,
+   10
+  ],
+  "bing_new": 10,
+  "relevant": 45,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 13,
+  "tried": 11,
+  "page": 8,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：基隆 議長選舉\n**【多方對照事實摘要】**：基隆市議會正副議長選舉前夕爆發退黨震撼彈，藍營6連霸市議員藍敏煌與前議長蔡旺璉於2026年12月21日相繼宣布退出國民黨，使國民黨在32席市議會中席次由13席掉到11席，與民進黨11席打平。藍敏煌公開批評黨主席鄭麗文未辭職承擔敗選責任且藍白合助長白營，市長謝國樑則研判退黨主因與議長選舉有關，民進黨與國民黨中央隨即祭出黨紀與自推人選因應。\n**【議題主導陣營】**：⚔️ 藍營內部裂解｜基隆資深議員退黨衝擊議長過半優勢\n**【當事人表態對照】**：\n- 🟦 藍敏煌：批黨主席鄭麗文敗選不負責、藍白合助長白營，宣布退黨（見鏡週刊、TVBS新聞網報導）。\n- 🟦 蔡旺璉：基於自身政治理念與核心價值考量，宣布退黨並轉無黨籍（見鏡週刊、匯流新聞網報導）。\n- 🟦 謝國樑：指退黨與議長選舉較有關，呼籲黨內支持者在艱困時刻更要團結（見聯合新聞網、知新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | udn、聯合新聞網、UDN、TVBS新聞網 | 強調黨中央尊重地方黨團自主，並警告違反黨團決議者一律開除黨籍（見聯合新聞網報導） | 黨內雖逢震撼彈，但正副議長選舉仍須維繫政黨紀律 |\n| 泛綠傾向 | 放言Fount Media、鏡週刊、自由時報、民視新聞網、太報 TaiSounds、民視財經網、三立新聞 | 聚焦藍營因內訌導致席次跌至11席與綠營打平，綠營將自推人選並尋求各黨派合作（見放言Fount Media、三立新聞報導） | 國民黨面臨崩盤危機，民進黨在議長選局中迎來大好機會 |\n| 泛白／第三勢力 | 匯流新聞網 | 以未喬好正副議長改選為切入點，報導藍營資深議員接連退黨（見匯流新聞網報導） | 地方正副議長布局失調是導致資深議員出走的導火線 |\n| 公媒／通訊社與商業綜合 | 上報、華視新聞網、鏡新聞、知新聞、東森新聞、壹電視 | 點出藍敏煌直指黨主席鄭麗文未辭職負責，同時引述謝國樑研判退黨與議長選舉有關（見知新聞、東森新聞報導） | 事件兼具黨主席領導路線爭議與地方議長選舉利益衝突雙重因素 |\n\n- **🔍 同一事實，兩邊怎麼切？**：針對藍敏煌退黨聲明中提及黨主席鄭麗文未辭職負責與藍白合問題，泛藍媒體如聯合新聞網與TVBS新聞網多同時帶入謝國樑說法「不認為跟鄭麗文有關，反而與正副議長選舉有關」；泛綠媒體如放言Fount Media與鏡週刊則詳細引述藍敏煌對鄭麗文「敗選不負責、助長民眾黨」的砲轟內容，凸顯國民黨中央領導威信危機。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由綠營與商業媒體主導議題設定，聚焦於國民黨席次滑落至11比11的僵局；藍營媒體則力圖將焦點轉向黨紀規範與團結固票，淡化黨主席領導路線爭議。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次收集到的泛藍與泛白媒體報導較少提及民進黨團已正式決議確定自推正副議長人選，且不放棄尋求與各黨派合作可能性的具體策略（見三立新聞、華視新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：本次收集到的泛綠媒體報導較少深入提及國民黨組發會主委李哲華強調之黨中央核定參選名單與「違反黨團決議一律開除黨籍」的具體黨紀處分細節（見聯合新聞網、上報報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-21 06:10由鏡週刊率先發布藍敏煌退黨與蔡旺璉跟進的獨家報導；隨後聯合新聞網、TVBS與知新聞於上午至中午接續跟進；下午起放言Fount Media、自由時報與各電視台擴大報導藍綠席次拉平至11比11及國民黨中央因應對策。\n- **🔗 真正消息源頭判定**：新聞起點為基隆市議員藍敏煌與前議長蔡旺璉於21日上午透過臉書與媒體發布正式「退黨聲明書」，隨後由基隆市長謝國樑受訪及國民黨組發會回應擴大成政治焦點。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於議長席次板塊變化與黨內究責時，皆未具體說明無黨籍及其他小黨（共7席無黨籍、2席民眾黨、1席親民黨）在25日投票當天的實際投票意向與合縱連橫條件。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心當事人藍敏煌、蔡旺璉皆具名發表退黨聲明，市長謝國樑與黨政高層均具名受訪。\n  - **跨陣營共識（25/25分）**：退黨事實與藍綠席次各11席之數據獲跨陣營媒體共同證實。\n  - **具體數據與文本（20/25分）**：報導引用了市議員席次變化與聲明關鍵字，但具體投票密室協商過程尚缺乏公開文本佐證。\n  - **單一來源風險控管（20/25分）**：雖有部分政黨內鬥與施壓傳聞為單一評論，但退黨與席次更動屬已確認之客觀事實。\n  - **查證結論**：「兩位資深議員退黨、議長選舉藍綠席次拉平至11比11」為已確認事實；至於退黨主因究竟是針對黨主席鄭麗文的路線不滿，或是純粹因應25日議長選舉的利益分合，則屬於各陣營與當事人的政治解讀與推論。",
+ "sources": [
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "基隆2國民黨市議員退黨 謝國樑無奈：不認為跟鄭麗文有關 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/story/20261221edi007",
+   "time_str": "2026-12-21 06:10",
+   "timestamp": 1797804600.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "基隆生變 國民黨2資深議員退黨 衝擊議長選舉 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9954209",
+   "time_str": "2026-12-21 10:00",
+   "timestamp": 1797818400.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "基隆國民黨議員爆退黨潮！謝國樑替鄭麗緩頰「認與議長選舉有關」 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4068227",
+   "time_str": "2026-12-21 12:12",
+   "timestamp": 1797826320.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "退出國民黨+1！ 前基隆市議長：基於核心價值考量 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20261221edi006",
+   "time_str": "2026-12-21 12:47",
+   "timestamp": 1797828420.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "沒過半再少2席！藍綠基隆議會席次拉平 謝國樑點破議長選舉變數 - 知新聞",
+   "link": "https://www.knews.com.tw/news/27BAA96A2DFD4C25F3E83E8AED80958D",
+   "time_str": "2026-12-21 14:04",
+   "timestamp": 1797833040.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "基隆正副議長改選沒喬好？ 蔡旺璉、 藍敏煌接連聲明退出國民黨 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WOGs0TWR2MzBEV1RuWGpDYW5GLWI5U093VmtzcVRWNnhEY3lnTEhaTTByTktnY1NPQ3ZjNFR6OGlRejk3TU5aSktB?oc=5",
+   "time_str": "2026-12-21 14:27",
+   "timestamp": 1797834455.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "一天退兩個六連霸！基隆議員藍敏煌、前議長蔡旺璉出走，藍綠各11席，國民黨中央下午派員開會救議長選舉 - 放言Fount Media",
+   "link": "https://www.fountmedia.io/article/456587",
+   "time_str": "2026-12-21 14:35",
+   "timestamp": 1797834945.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "國民黨2資深議員退黨 謝國樑遺憾：與正副議長選舉有關 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YMkpvaWRLbEhDSk9FdC1wMk9zZ0YzTmtNaUItM0FoNDFCdS1EbjM0SlYwNXlKZG5UN1ZKV2tvTlVGUmdQWmh5TU5iQ0lNSVhhaTQtS3liQzlSeXpYZmkta09Wdl9vQXJhbFHSAW9BVV95cUxQTS1meFB6RDdiSnlCWGhEMi13eHByTm83NTJsaGJETHREb2YzZXoyTmRVeXY4T1dwalAxRVhiUEZrSFNHbVN3UU1aVmFEc2dSeER4YzVuQ1JBVVg0dWhuUXBmTFhqWFN1eGdHdTZmbUU?oc=5",
+   "time_str": "2026-12-21 14:52",
+   "timestamp": 1797835973.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "基隆國民黨接連出走兩名議員！藍敏煌、蔡旺璉退黨，謝國樑替鄭麗文緩頰，將矛頭指向議長選舉 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wX01qWFdWTWkwXzdFM08wZDVZZTRnLXZQNEtWeFo3Ym14UmozU1RJZFRJcVR6VnYtZEF3MkYtVzRGYWpralZYVkdwTnA1OTE3S0E?oc=5",
+   "time_str": "2026-12-21 14:54",
+   "timestamp": 1797836048.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "基隆藍營一天2人退黨 前議長蔡旺璉宣布退出國民黨 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277460",
+   "time_str": "2026-12-21 15:24",
+   "timestamp": 1797837840.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "基市議長選情詭譎…原本穩操勝券的國民黨不能躺著選 民進黨就贏了？ - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5icDhSUlRhVmU5dkpHVkZhZXJfVDNMQWNsQXlfeGh0amhvSlZjUVpkZDFmZG82VTg2X3FlZVpuUnluazNFQmJadF9neGlORmp2Zl9iNjkwN1c?oc=5",
+   "time_str": "2026-12-21 15:35",
+   "timestamp": 1797838514.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "基隆市議長選舉風雲詭譎 國民黨提名人連恩典：盡我們的力量來做好 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9953499",
+   "time_str": "2026-12-21 16:15",
+   "timestamp": 1797840900.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "基隆市議長選舉風雲詭譎國民黨提名人連恩典：盡我們的力量來做好| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vd2Y4NnRrN016YzdhdHNzcmU4WkQ1S1FBa0VFbFJaMTN3bUhOZmFUYnlkS3NoUTkybVptRGxuQUFZRUVKSDVIaGEycmVaT0RVQkNpQTY2OHU?oc=5",
+   "time_str": "2026-12-21 16:15",
+   "timestamp": 1797840912.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "基隆一天退兩個六連霸後，綠營明天開會布局正副議長！藍綠各11席，誰先破局？ - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NR0lCNnVWM2sxdklUTUkydEVMQkJ5X0F0MkZaOVFucGw3c1pzczJzRjk0RzViUmFHUV82MXZETGxtMU9OS1g0dm41UGxsOWxMVGc?oc=5",
+   "time_str": "2026-12-21 16:20",
+   "timestamp": 1797841249.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "國民黨基隆議長候選人出爐 「討打姊」竟有望披藍袍角逐副議長 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PQlpHM2oybmJMRThQTUR0MnVJUWRYTmdGWThKSmxiTVEtWWtEYWhUMXZaUUVMbHBoNmNpOVVwOUpIX1hiYzlaaGJVOXB2b2VGT3NMOTNHUk5idmEtd0lGcQ?oc=5",
+   "time_str": "2026-12-21 16:37",
+   "timestamp": 1797842235.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "基隆藍議員不滿黨魁鄭麗文！怒宣布退黨 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/586793",
+   "time_str": "2026-12-21 16:55",
+   "timestamp": 1797843300.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "不是鄭麗文？藍營資深議員、前議長相繼退黨謝國樑：應與正副議長選舉有關| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtcHBMSUFLSWpjYUN0dDNOUE44VUpCWEtoREsxb2lTYWtIbUZBaUdRRTlBUkZqRERPRHFYWmRoR1l5dm1qdmhicDZOLWYyV0l3YVhsR21GSFo0SHJi?oc=5",
+   "time_str": "2026-12-21 17:17",
+   "timestamp": 1797844644.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／國民黨2基隆議員退黨！議長選舉將登場 組發會主委嗆：跑票就開鍘 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYi1aTTRRREIzSERGQTh3TFJiM3ZMbjZaOWI5QUJoTDYwejV5a2tHXzk2cTlveDlEejMycW4waHdyRV9oRXcwOVIydzIwSHc5TVBVdUJCQ29sbWVZMUVuNg?oc=5",
+   "time_str": "2026-12-21 17:46",
+   "timestamp": 1797846407.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "藍基層接連退黨！ 基藍綠席次各11席議長選戰添變數- 政治 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cts/politics/202612/202612213114322.html",
+   "time_str": "2026-12-21 17:55",
+   "timestamp": 1797846900.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "怒轟鄭麗文！基隆藍營2議員退黨 謝國樑：與議長選舉有關 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261221sot1814001",
+   "time_str": "2026-12-21 18:13",
+   "timestamp": 1797847980.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "鄭盧角力「議長之戰」 藍綠2028布局升溫1／怒轟鄭麗文！基隆藍營2議員退黨謝國樑：與議長選舉有關 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJMDBmaHJMQnQyd0pqQjVGbGZGNnB3MllaODg3X1hyNWM3dWtVTnZySldKY1lfSDh3dUQxRnMxOXlYa25ndUVMWnRPUlI2V3RNQ25yTmc1Y3o?oc=5",
+   "time_str": "2026-12-21 18:14",
+   "timestamp": 1797848040.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "正副議長選舉憂掀骨牌效應 國民黨中央：違反黨團決議者開除黨籍 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jNEx3anU0UkJkVjNrcWtPSmtnTFlreXRwek1LRm91eklMUHYwNW5nZGRadklLbDFxMGpESTd3WEg3UWozSDM3c3BtcXhhR2ZoREZkWFcxQVNLa3Q3a0pWLWdfVVcwa3RlN2fSAW9BVV95cUxOaG9XZnFuU0sxVVJpZlRqZ05IZjhqM1gwZlp5MElIb1Y2dENKN0NKNjZCdXRfVXh3SklFSGsyMVlJb3RDM0xBTTZtcHB3MlptVk8yeXM0M25samdpQWpKTV9TamZNeUh4QUNuTFEwblU?oc=5",
+   "time_str": "2026-12-21 18:37",
+   "timestamp": 1797849423.0
+  },
+  {
+   "source": "nexttv",
+   "bias_tag": "商業綜合／電視新聞台（壹電視的網域名稱）",
+   "title": "2名基隆6連霸議員退出藍營 謝國樑：與議長選舉有關 - nexttv",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-21/2562596.html",
+   "time_str": "2026-12-21 19:07",
+   "timestamp": 1797851220.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "基隆正副議長選舉 民進黨確定自推人選 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/local/202612/202612213114391.html",
+   "time_str": "2026-12-21 19:29",
+   "timestamp": 1797852540.0
+  },
+  {
+   "source": "民視財經網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "快新聞／藍營基隆議會陷分裂 綠營決定「自推正副議長人選」 - 民視財經網",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvV2Q5R1UzeHdKZVNRa01BM19idWl1UzhOa3p4dlpzb2lSV0dCX2JzcDE3V0RwWFRsY2FHZ2pKT1VIX2FUOEVzdW1vYnFLMXBoRXFMQnlYQ0ZCZ3RfazgyN2FHMkY0dw?oc=5",
+   "time_str": "2026-12-21 20:20",
+   "timestamp": 1797855658.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "基隆2議員退黨恐掀骨牌效應 國民黨祭重罰：議長選舉跑票一律開除黨籍 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83Q2JDeF8tcmhOTUNhWjhZVFFoWUQ5eC1LMGFVNXoyX2FHWEdWRUNUXzVlTDI0VjhoQlo0Qmcyb1RuLUUtekNYNWk1RTI3QlZjZ0FLbERpaGJ1bG8?oc=5",
+   "time_str": "2026-12-21 22:17",
+   "timestamp": 1797862620.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "國民黨基隆2議員退黨民進黨提前開會：不放棄尋求跟各黨派合作可能性| 政治 | 要聞 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CWW5HSmxDSmx0VVJxSDVzalhkQnBxVlJLN2pmTVJScjJ4YzZhdWNGcExwTFJDbDhGSkoxUGpsNnJKNWNPWWZ4a0JBLW13MlMx?oc=5",
+   "time_str": "2026-12-21 23:06",
+   "timestamp": 1797865605.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "基隆正副議長選舉　民進黨確定自推人選 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZbkY3MS13d01pbnhjaUhBODE0N1NwR2FQb0JDVzh6NDNZX2pJLTAwek5xUVZXR2ZxMUo2c2w0TEc2aGR5aTFLLdIBTEFVX3lxTE1VVi1fc2ZiUS1Fd1FHWGxWakhLT0ZTZlVTNlhSS3JOS2NJdkl6dVNUSWczWkNUSzBzSnd5R2JPQnl3RVVQOXVyYjFiOW8?oc=5",
+   "time_str": "2026-12-21 23:22",
+   "timestamp": 1797866520.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "基隆生變國民黨2資深議員退黨衝擊議長選舉| 2026九合一選舉 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qZ2pMSVFLTWhOcHJuUnBhWHBIOUdwbWE2WW92T3BTYzl3bUdycU94dnRqY1hpY2xlZ241dHN5Rk02X2hkeDZwcU4yc0pEbEwtcW9UMndxdnA?oc=5",
+   "time_str": "2026-12-22 00:00",
+   "timestamp": 1797868800.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "觀察站／上次同志倒戈失議長基隆國民黨仍在內訌| 2026九合一選舉 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rS3dwRHFmWnFnbDEyVEI1bnJtTjdQOUZVNUlGanBBWTBTUlprS2l1bE9IcTg1cXBoYjZERXFvb1ZmOVJwajFfUTR3OGljS19NdFhHRmVhY2g?oc=5",
+   "time_str": "2026-12-22 00:00",
+   "timestamp": 1797868800.0
+  }
+ ]
+}
