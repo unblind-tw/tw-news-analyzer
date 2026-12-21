@@ -1,6 +1,14 @@
 {
  "weeks": [
   {
+   "at": "2026-12-21 11:06",
+   "week_of": "2026-12-21",
+   "subscribers": 0,
+   "bluesky_followers": 49,
+   "bluesky_posts": 13,
+   "alert_80": false
+  },
+  {
    "at": "2026-12-14 11:58",
    "week_of": "2026-12-14",
    "subscribers": 0,
