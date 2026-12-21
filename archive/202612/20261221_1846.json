@@ -1,0 +1,277 @@
+{
+ "id": "20261221_1846",
+ "date_str": "2026-12-21 18:46",
+ "period": "晚報",
+ "topic": "國民黨 黨主席",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 35,
+  "bing": [
+   7,
+   9
+  ],
+  "bing_new": 13,
+  "relevant": 48,
+  "dropped": 0,
+  "relevance": "ai",
+  "fetchable": 13,
+  "tried": 10,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：國民黨 黨主席\n**【多方對照事實摘要】**：國民黨因九合一選舉痛失6縣市、議員席次減少23席，黨主席鄭麗文面臨黨內究責壓力，基隆市議員藍敏煌與前議長蔡旺璉相繼宣布退黨，並質疑鄭麗文敗選未請辭及藍白合助長民眾黨；面對退黨潮與議長選舉挑戰，市長謝國樑緩稱退黨與正副議長選舉有關，而黨內亦有張亞中將赴黨中央遞交改革提案、外界點名接掌主席人選等動態（見太報 TaiSounds、聯合新聞網、中時新聞網報導）。\n**【議題主導陣營】**：⚔️ 藍營內部路線交鋒｜九合一敗選究責與退黨潮引發黨內領導權爭議。\n**【當事人表態對照】**：\n- 🟦 鄭麗文：因感冒缺席台東感恩茶會，強調不找戰犯，並重申2028無私推舉最強人選（見聯合新聞網報導）。\n- 🟦 藍敏煌：批評鄭麗文敗選未請辭負起政治責任，且不滿藍白合助長民眾黨，宣布退黨（見太報 TaiSounds報導）。\n- 🟦 謝國樑：對藍綠議員退黨表遺憾，但不認為與黨主席鄭麗文路線有關，直指與正副議長選舉相關（見TVBS新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、udn、風傳媒、TVBS新聞、TVBS新聞網、中時新聞網|聚焦基隆退黨潮並引述謝國樑說法將其導向「與正副議長選舉有關」，並澄清鄭麗文因感冒缺席茶會與退黨無關（見聯合新聞網、TVBS新聞網報導）。|退黨潮屬於地方議長選舉的權謀角力，黨中央領導階層並非主因，呼籲黨內團結（見聯合新聞網、TVBS新聞網報導）。|\n|泛綠傾向|鏡週刊Mirror Media、Newtalk新聞、自由時報、太報 TaiSounds、放言Fount Media、三立新聞|強調國民黨敗選未檢討、鄭麗文遭基隆市議員退黨逼宮，並對比民眾黨主席黃國昌得票暴跌互批（見Newtalk新聞、太報 TaiSounds報導）。|國民黨面臨內部嚴重分裂與領導危機，藍白陣營各自面臨信任崩解（見Newtalk新聞、太報 TaiSounds報導）。|\n|公媒／通訊社與商業綜合|上報、LIFE 生活網、NOWnews今日新聞、鏡新聞、more-news、life、信傳媒、翻爆|客觀羅列基隆藍營議員藍敏煌與蔡旺璉接連退黨之聲明內容，並報導黨內改革派動作及議長選舉局勢（見上報、NOWnews今日新聞報導）。|國民黨九合一敗選後地方山頭不滿情緒擴大，正副議長選舉面臨五五波激戰（見上報、信傳媒報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？** 針對基隆市議員藍敏煌與蔡旺璉退黨一事，泛藍媒體如《TVBS新聞網》與《聯合新聞網》強調基隆市長謝國樑的看法，認為退黨與「本週即將到來的正副議長選舉有關」，淡化黨主席鄭麗文的領導責任；泛綠媒體如《太報 TaiSounds》與《Newtalk新聞》則直接放大藍敏煌聲明中「痛失6個執政縣市未辭職負責」及「藍白合壯大民眾黨」之批判，凸顯國民黨內部對鄭麗文領導路線的不滿。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題主導權由泛綠與商業綜合媒體掌握，透過基隆市議員退黨骨牌效應凸顯國民黨後九合一時代的領導危機；泛藍媒體則試圖透過轉移至議長選舉布局及主席身體因素來化解逼宮壓力。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體較少深入報導黨內改革派如張亞中預告赴黨中央遞交改革提案、要求2028總統候選人取得全黨指揮權的具體逼宮細節（見放言Fount Media報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體較少詳細報導國民黨副主席蕭旭岑代為出席地方檢討會時，呼籲黨內團結迎戰總統立委大選及基層黨員希望給中央黨部機會的聲音（見聯合新聞網、LIFE 生活網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  1. 2026-12-20 12:34：Newtalk新聞率先報導民眾黨主席黃國昌得票暴跌及評論員吳靜怡對鄭麗文之評論。\n  2. 2026-12-20 20:57～22:46：太報 TaiSounds、TVBS新聞網、NOWnews今日新聞、鏡新聞、上報密集報導基隆市議員藍敏煌宣布退黨並砲轟鄭麗文。\n  3. 2026-12-21 01:24～14:09：上報、聯合新聞網、鏡週刊等接續報導前議長蔡旺璉跟進退黨、謝國樑回應及蕭旭岑澄清鄭麗文感冒。\n  4. 2026-12-21 下午：各陣營媒體擴散張亞中將遞交改革提案、黃國昌談正副議長合作及外界點名接掌黨主席人選等後續效應。\n- **🔗 真正消息源頭判定**：基隆市議員藍敏煌與前議長蔡旺璉透過個人臉書公開發表退黨聲明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：退黨議員所提及的基隆市正副議長選舉實際投票意向分布、黨紀處分機制之落實狀況，以及退黨是否實際影響國民黨在基隆市議會的實質過半與否，報導中未提供完整的議會席次結構全貌。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（22/25分）**：退黨聲明、謝國樑受訪、蕭旭岑回應及黃國昌發言均為具名當事人或公職人員。\n  - **跨陣營共識（22/25分）**：議員退黨事實與藍白於議長選舉之互動獲各陣營媒體共同證實。\n  - **具體數據與文本（21/25分）**：報導引用具體得票數、流失縣市與席次數據，以及退黨聲明原話。\n  - **單一來源風險控管（20/25分）**：部分政論評論與接掌黨主席人選點名屬於媒體人觀點與政黨推論。\n  - **查證結論**：基隆市議員退黨及黨主席動向為「已確認事實」，而退黨動機歸咎於議長選舉或主席路線則屬於「各陣營政治解讀與推論」。",
+ "sources": [
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "黃國昌同額參選連任民眾黨主席得票暴跌 吳靜怡：憑什麼對鄭麗文指指點點 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-20/1077890",
+   "time_str": "2026-12-20 12:34",
+   "timestamp": 1797741240.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "基隆國民黨議員藍敏煌退黨！批鄭麗文敗選不下台、「藍白合」壯大民眾黨 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/316399",
+   "time_str": "2026-12-20 20:57",
+   "timestamp": 1797771420.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "基隆國民黨議員爆退黨潮！謝國樑替鄭麗緩頰「認與議長選舉有關」 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4068227",
+   "time_str": "2026-12-20 22:12",
+   "timestamp": 1797775920.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "黨員出走中！跟進六連霸議員 國民黨基隆資深議員宣布退黨 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6902501",
+   "time_str": "2026-12-20 22:13",
+   "timestamp": 1797775980.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "藍敏煌、蔡旺璉宣布退出國民黨 謝國樑：非常的遺憾 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261221sot1238001",
+   "time_str": "2026-12-20 22:38",
+   "timestamp": 1797777480.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "基隆6連霸議員藍敏煌宣布退出國民黨 砲轟鄭麗文未負敗選責任 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277435",
+   "time_str": "2026-12-20 22:46",
+   "timestamp": 1797777960.0
+  },
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨敗選檢討延燒！藍敏煌宣布退黨 鄭麗文強調不找戰犯 - more-news",
+   "link": "https://more-news.tw/798488/",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "爆綠營為正副議長選舉嘗試接觸白營 白主席：北市不會與綠合作 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261221002544-260407",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "life",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "基隆市議員藍敏煌宣布退黨 批國民黨主席鄭麗文敗選後未請辭 - life",
+   "link": "https://life.tw/article/基隆市議員藍敏煌宣布退黨-批國民黨主席鄭麗文敗選後未請辭-3275681",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "基隆藍營一天2人退黨 前議長蔡旺璉宣布退出國民黨 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277460",
+   "time_str": "2026-12-21 01:24",
+   "timestamp": 1797787440.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "鄭麗文缺席台東場感恩茶會 蕭旭岑澄清：主席感冒、跟退黨無關 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9953797",
+   "time_str": "2026-12-21 04:34",
+   "timestamp": 1797798840.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "開第一槍！國民黨基隆議員藍敏煌退黨 不滿6縣市敗選鄭麗文卻未辭主席 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9952446",
+   "time_str": "2026-12-21 09:39",
+   "timestamp": 1797817140.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "退出國民黨+1！ 前基隆市議長：基於核心價值考量 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OdXFXOGU4alJFUDBQdlNtcjlVdHFnUDk4T21IMzQ1S0J3WXkxd3FVQUQ3SHpTZFFFcWxOcDJ5eHpfZzFuM1dkWU9GejBCUHd2N0VRNnJCaWJRdXM?oc=5",
+   "time_str": "2026-12-21 12:47",
+   "timestamp": 1797828420.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "基隆2藍議員接連退黨蕭旭岑籲團結迎戰總統立委大選| 2026九合一選舉 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJTHk0RVBhSEY5ZGwxWG51ZE9fZXRLekdqMlh0UDZJRDJxb1ZNSGw2dEZoNFJxLUU0alZOM0tZVk5ZZEw4ZGNyQ0x1bjFBdGFmM1VRYUVCWF8?oc=5",
+   "time_str": "2026-12-21 12:53",
+   "timestamp": 1797828780.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "基隆市議會掀退黨潮 謝國樑：不認為是黨主席鄭麗文的路線所致 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-21/1078049",
+   "time_str": "2026-12-21 13:23",
+   "timestamp": 1797830607.0
+  },
+  {
+   "source": "信傳媒",
+   "bias_tag": "商業綜合／財經與政壇觀察導向",
+   "title": "「倒鄭」開槍！基隆市藍營2資深議員退黨 正副議長選舉藍綠回到「五五波」 - 信傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05eGRSLURpdldBWVlYSU9ZNDdaYjVPR2ZsN1hjWUUzTml2cHBQdDJKeENkaHdsWW02Y3JzcTR3U0pXRUplWHRyYS1paVcxREtURVRLZk1IT3l6QQ?oc=5",
+   "time_str": "2026-12-21 13:50",
+   "timestamp": 1797832231.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "「倒鄭」骨牌效應？基隆藍營第2位 前議長宣布退出國民黨 | 蔣季容 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OYmhpRWgtX1cxRk9xYVdCcGVyWVFQQXdsa0FPaUk3V0lxajY0QVlFUm1nVXBEVndvZ1RMeUhJNjh1U0lqMF91XzlwR2hlZw?oc=5",
+   "time_str": "2026-12-21 13:51",
+   "timestamp": 1797832260.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "批逢選必演提名與究責戲碼！ 張亞中預告明赴黨中央遞改革提案 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtbTg0b1JxUklUWkJqN3RaX0x2SXNnc21pZ0lxNWNJWG9vWnpUMml1cUdXRGtRTURGRkw1UmpJVzIyd2RuOHpFYUU3WUhrdDlCU1pQZVh1a2NvNU5VZVVvU3kzWGw2QQ?oc=5",
+   "time_str": "2026-12-21 14:00",
+   "timestamp": 1797832800.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "基隆2國民黨市議員退黨 謝國樑無奈：不認為跟鄭麗文有關 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVGFUVHZVM0lCT3pSZDNJVEFjSnRFNUJaOHlrdGJ4TmFQQXZUcDdXVFN1YW0wUVN2S2ZNMHluNnd2YTFSUVRqdTVuaEdRa3M2c2pDVWtxX1ZjYzA?oc=5",
+   "time_str": "2026-12-21 14:09",
+   "timestamp": 1797833340.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "完全不想打電話給鄭麗文！黃國昌怒轟：擺明沒要鳥我還熱臉貼冷屁股？ - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPbE5kOW1fLXN3S3ZyNkczVzR2QWF0bXVXM0VNc2dmWTNkUnJVdGRybkxrNmtVZTNTMHFZSEpFcGNuNzJtUDBzSlVKN2ZQVF94a0dFVFVVbnE1a0ozaGFueldpdTZ5S2JfbEHSAW9BVV95cUxOWGwtTU5JUmdfbU1YTHBwdFBVSWNCYWhxYjFKT25zTW8xQUpCdjlqNURsSUJtbVVfTW1yNlJBTEJEVFF4S1ZqVDFJdkdQNnRZWU5IR1Nsa0RzVDNjdG1mRjVTbWxkX2x6VU5keHEzVlU?oc=5",
+   "time_str": "2026-12-21 14:12",
+   "timestamp": 1797833556.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "不是韓國瑜、盧秀燕！「他」被點名接掌國民黨：谷底翻身贏陳其邁 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpa2Q2QzkwRTVtSGZJVDFEWEhYVGptbXpCZS0wN0tpRGVhNmNJVnA2YUpVbl90ZkoweWVGSUtuQ2tyY09KTUZlWERQU1hFSFYycExj?oc=5",
+   "time_str": "2026-12-21 14:57",
+   "timestamp": 1797836220.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "張亞中也向鄭麗文逼宮！明赴國民黨中央提交改革方案，要求2028總統候選人取得全黨指揮權 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZOTRibF9NNjVLS3N3YjZqaHNGc1p0SHlhWWIwaXpsTFJtMWpfTU45cTVoeDdoTHd1clVma2s5Ymlma0ZLVEw2N3ppQWZzenQ4amc?oc=5",
+   "time_str": "2026-12-21 15:09",
+   "timestamp": 1797836971.0
+  },
+  {
+   "source": "翻爆",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕明為台中正副議長選舉拜會民眾黨 白主席爆：藍議員威脅跑票 - 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sR25mY2phTW55WklodUtqcEYtbzIycWQtazNzM2FIV0Z2dkhwMVhEeUU2NWJPMUt6LUZKY2dMOTZxbmY4QXJHNVdGU3U0S2cwWWt2Z2NLNzlBTUhGUldUSHg1SFBqMHJiYW5XNXQxVWNEbzQ?oc=5",
+   "time_str": "2026-12-21 15:40",
+   "timestamp": 1797838829.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "黃國昌怒了！不打算打電話給鄭麗文：沒要鳥我還熱臉貼冷屁股 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NMVY1RFZFVk52am1NeGZ6WXlXVW1jRUxmVGhHRXhxZXdMa1BubFdGQ0dRUW41dVNwWFAwZm1STllrS3pENlUwTlVRcl9LUFRqOF9r?oc=5",
+   "time_str": "2026-12-21 16:11",
+   "timestamp": 1797840660.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "鄭麗文感冒生病！蕭旭岑代出席花蓮檢討會 喊話國民黨團結 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQbjA5T2hGZWpaN2RZdWdBMlJuZ1ZiR2tSYndadTZjZzFzWFBfV2xEQTBGcXk2a0JPUWZ1Y3Bpdy1CRTFtMl8wYW00Ny1oNjVlMGpsY3NHNGlCcVVjSWlNUWpzRjNlSXl6OTdydHJob280dkNUS1dPUDNiSU1aWmlPUW9tV2hBSWxuSGdsRFFmaGhCWGdTRjZ0TUJJUDlhLXpXbUlDczlpZXRncHB6VXBsYmNnRHlVdnhpOEVuNHpBUnZwT3cxQVFVTUt1QUozUEptTnphYkN4NUgwOUN1cjJPbGJPdWJfakctU3dCdENaYVdLbmV2UFppc2tFNGkzVkVFb3RTWTR0aUlIdDZ3ZS1wa1p3Q2pteHBCdkVIcnNVa3hMTXlrSlVaMlQwbE1zdzl5azJqelJFaENZZUtUT2FFcGdLS0pabWUyM1JJT1Q5ZllzRGhuSXcwOGlidjcyRmVocU9acTAwMVQycTZJSXh6eTcwcDhZZw?oc=5",
+   "time_str": "2026-12-21 16:30",
+   "timestamp": 1797841829.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌：未與國民黨中央聯繫 雙北借將無黨對黨協商 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZOTh3YWtvY0Naa1BsbGhYQVBjcktCdGp5UE9vQ2oyWUpGejdJZjV5djNiNzVVUUFYQTVWTDNUdW54M0RvY0otOFhwZ2g2U1Z5T0VYWWU1RVZzRzlwdnlja1c2SzRwNzFzaHfSAW9BVV95cUxPMloyVFFabm5ONEhmcXVDdkE0YnkyVHBNRmxXcEtYNWY1MktLT2hSMnU2RXdDcnJLSmR0bm5KeC05U2FnbWtrbk14S2Z2RlUzN2xaLURHYm5rSkZ2NFNmaHRiemFkYUVzbklKV1pibzA?oc=5",
+   "time_str": "2026-12-21 16:33",
+   "timestamp": 1797842032.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "甩開韓國瑜、盧秀燕！「他」被點名接國民黨主席：谷底翻身擊敗陳其邁 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pNEJabmJQeDktVzdqRDYxaVRGanVQMlFubDNmNURyVERheWlqWXpNQ0hfTmF3YTFCbllYeU9WZ2huMmtlQjZDMNIBTEFVX3lxTFBFNkhYei1qWHlweXJHSHBtSjlhRmtlMmVtTWJBUXpnb2FHcnJqTURkdFJoNWxnQy1qRTBXTVZlTGNsMVQ1VUNHYmNsd3E?oc=5",
+   "time_str": "2026-12-21 17:19",
+   "timestamp": 1797844740.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "若國民黨提名侯友宜談藍白合 黃國昌答「可以」、籲別再翻舊帳 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOM1laN2FFMFU2X093VDg1eno1a3V1VXpwNWVwVmgzaTAtcjBZWFlzT1ZCaDd3ZU5lbUpqREM1VlJPY0xvQlR4Tkd1NkphaWRyTVNlMzJLMjV4VEZJVTYzQV94RzNyMVMwV3F3cmdSaVEtUzdESWJuMWxPQklXZkJMOVJQb3l5cTd3Umx4WThKdk5USzBLRVN2N29panRoYnY3bjJHNW9ubjBVSUpUaGQySk0yNjdTQ1lFVU9idm1uSU9ONkJObHRfWEYwVTNraU9UQWlDR0oyY2RHTHZiWUREY3B5T0p0WVlvQUVLOXpRV29nNVYxakxjMUZlMy0xMzIwUDFuUktoZGtSUFpSd3RvcjBIT3pDS3dNcS1CLXEybmpGSjBnX1ZPMWRyX0xFaVdfODZXSTROVHFMVkRpZUQtSWtoNkJQa2MyZGpUdk1pNnBFRFI5ODRsVGlzZmY3YU1WMHE2WjM2YlNqTW9kc2FuQmNCcFB2LXM?oc=5",
+   "time_str": "2026-12-21 17:37",
+   "timestamp": 1797845820.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "不是盧秀燕、韓國瑜！媒體人點名「他」接掌國民黨主席：谷底翻身打趴陳其邁 | 張庭維 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IX1NzSEs0NnI5dTVzWG8tNUQwLUlycWRQUlhXbDZnRkF1UVl2MTVEQlMtMG5QMFliYTExT3Z4RzdRVkVGajI5LTJ0LTRCQQ?oc=5",
+   "time_str": "2026-12-21 18:09",
+   "timestamp": 1797847740.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "鄭麗文缺席台東場感恩茶會蕭旭岑澄清：主席感冒、跟退黨無關| 2026九合一選舉 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vQmpQb3N6N0VwZ2pvODJhaVZWcGNJbzRiMWVERTVxb2pSYVBwWnJLZFlBQy1ZWWtiaTdDdEtfSDVRcFNWT1FpSVFnUExZNnJfSnVvcDg5cVE?oc=5",
+   "time_str": "2026-12-21 18:34",
+   "timestamp": 1797849244.0
+  }
+ ]
+}

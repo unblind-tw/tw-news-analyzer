@@ -1,5 +1,195 @@
 [
  {
+  "id": "20261221_1846",
+  "date_str": "2026-12-21 18:46",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "國民黨 黨主席",
+  "headline": "Keelung City Councilors Quit Kuomintang amid Post-Election Leadership Dispute",
+  "what_all_sides_report": "Following the local elections, Kuomintang city councilors Lan Min-huang (藍敏煌) and former speaker Tsai Wang-lien (蔡旺璉) announced their resignation from the party. KMT chair Cheng Li-wun (鄭麗文) faced internal criticism over the party's defeat and subsequently missed an appreciation tea party due to a cold. Meanwhile, Keelung Mayor Hsieh Kuo-liang (謝國樑) expressed regret over the resignations while attributing them to upcoming speaker and deputy speaker elections rather than party leadership lines.",
+  "missed_if_blue_only": "Internal reform factions, such as Chang Ya-chung (張亞中)'s scheduled delivery of reform proposals to the party center demanding that the 2028 presidential candidate obtain full command of the party.",
+  "missed_if_green_only": "KMT Vice Chair Hsiao Hsu-tsen (蕭旭岑)'s remarks while attending a local review meeting on behalf of the party, calling for unity ahead of presidential and legislative elections, and grassroots party members' calls to give the central party headquarters a chance.",
+  "nobody_explained": "The actual voting intention distribution for the Keelung City speaker and deputy speaker elections mentioned by the resigned councilors, the implementation status of party discipline mechanisms, and whether the departures actually impact the KMT's majority status in the Keelung City Council.",
+  "source_trail": "The story originated when Keelung City councilor Lan Min-huang and former speaker Tsai Wang-lien published their resignations on personal Facebook pages on 20 December, which was subsequently reported by Newtalk and TaiSounds.",
+  "reliability_verdict": "The resignations of the Keelung City councilors and party leadership movements are confirmed facts. However, attributing the resignations directly to speaker elections versus party leadership lines remains a matter of political interpretation and debate among different camps.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "Storm Media",
+     "TVBS",
+     "UDN"
+    ],
+    "summary": "Emphasised Keelung Mayor Hsieh Kuo-liang's stance that the councilor resignations were tied to upcoming speaker elections rather than KMT chair Cheng Li-wun's leadership, and highlighted party clarifications regarding Cheng's health."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Media",
+     "Newtalk",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Highlighted internal discontent and criticism directed at KMT chair Cheng Li-wun over election losses and the impact of cooperation with the Taiwan People's Party."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CM Media",
+     "MNews",
+     "NOWnews",
+     "Up Media"
+    ],
+    "summary": "Reported on the consecutive resignations of Keelung KMT councilors, statements from local officials, and internal party reform movements surrounding leadership accountability."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "藍敏煌",
+    "en": "Lan Min-huang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔡旺璉",
+    "en": "Tsai Wang-lien",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "謝國樑",
+    "en": "Hsieh Kuo-liang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張亞中",
+    "en": "Chang Ya-chung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳靜怡",
+    "en": "Wu Jing-yi",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 10,
+    "green": 10,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 5
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "開第一槍！國民黨基隆議員藍敏煌退黨 不滿6縣市敗選鄭麗文卻未辭主席",
+    "url": "https://udn.com/news/story/125082/9952446",
+    "time": "2026-12-21 09:39"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "爆綠營為正副議長選舉嘗試接觸白營 白主席：北市不會與綠合作",
+    "url": "https://www.chinatimes.com/realtimenews/20261221002544-260407",
+    "time": "2026-12-21 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "基隆市議會掀退黨潮 謝國樑：不認為是黨主席鄭麗文的路線所致",
+    "url": "https://newtalk.tw/news/view/2026-12-21/1078049",
+    "time": "2026-12-21 13:23"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "基隆國民黨議員藍敏煌退黨！批鄭麗文敗選不下台、「藍白合」壯大民眾黨",
+    "url": "https://www.taisounds.com/news/content/71/316399",
+    "time": "2026-12-20 20:57"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "基隆藍營一天2人退黨 前議長蔡旺璉宣布退出國民黨",
+    "url": "https://www.upmedia.mg/tw/focus/politics/277460",
+    "time": "2026-12-21 01:24"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "藍敏煌、蔡旺璉宣布退出國民黨 謝國樑：非常的遺憾",
+    "url": "https://www.mnews.tw/story/20261221sot1238001",
+    "time": "2026-12-20 22:38"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lan Min-huang 補上 (藍敏煌)",
+   "Tsai Wang-lien 補上 (蔡旺璉)",
+   "Hsieh Kuo-liang 補上 (謝國樑)",
+   "Chang Ya-chung 補上 (張亞中)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Hsiao Hsu-tsen 補上 (蕭旭岑)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-21 18:46"
+ },
+ {
   "id": "20261221_1145",
   "date_str": "2026-12-21 11:45",
   "period": "午報",
