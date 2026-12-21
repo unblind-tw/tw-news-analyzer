@@ -1733,6 +1733,17 @@ def period_of(dt):
     return "早報" if dt.hour < 11 else ("午報" if dt.hour < 17 else "晚報")
 
 
+# GitHub 的備用排程（schedule）有時會遲到好幾小時：2026-12-22 有一次在 03:58 才啟動，被當成早報，
+# 07:45 的正式觸發因此略過，早報少了清晨的新聞；2026-12-20 也有一次 18:13 搶在 18:45 的晚報前面。
+# 所以備用排程只在「該時段的正式觸發時間之後」才產報告；cron-job.org 和手動執行（workflow_dispatch）不受限。
+BACKUP_WINDOWS = [((7, 45), (11, 0)), ((11, 45), (17, 0)), ((18, 45), (24, 0))]
+
+
+def backup_schedule_ok(dt):
+    """備用排程在台北時間 dt 啟動時，可不可以產報告。"""
+    return any(start <= (dt.hour, dt.minute) < end for start, end in BACKUP_WINDOWS)
+
+
 TOPIC_REPICK_NOTE = """
 【重選】你上一次回傳「{first}」，但上方清單沒有任何一則標題同時包含這兩個關鍵字，這兩個詞很可能分屬兩件不同的事，或其中一個詞太籠統。
 請重新選擇（規則 1～4 仍然適用）：兩個關鍵字必須屬於同一個新聞事件，而且清單中至少有一則標題同時包含這兩個詞；找不到這樣的兩個詞時，只回傳 1 個關鍵字。
@@ -1813,6 +1824,9 @@ def main():
     # 同一時段只產一份：cron-job.org 與 GitHub 排程都會觸發（曾每個時段各跑兩次、Gemini 費用加倍）
     started_tw = datetime.now(TW_TZ)
     current_period = period_of(started_tw)
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not backup_schedule_ok(started_tw):
+        write_summary([f"⏭️ 備用排程在 {started_tw:%Y-%m-%d %H:%M} 才啟動，不在任何一期的時段內，本次略過，等正式觸發。"])
+        return
     if history and not FORCE_RUN and not DRY_RUN:
         latest = history[0]
         if (str(latest.get("date_str", ""))[:10] == started_tw.strftime("%Y-%m-%d")
