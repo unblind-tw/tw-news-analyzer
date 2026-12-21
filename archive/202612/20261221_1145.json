@@ -1,0 +1,222 @@
+{
+ "id": "20261221_1145",
+ "date_str": "2026-12-21 11:45",
+ "period": "午報",
+ "topic": "殺警案 潘孟安",
+ "article_count": 23,
+ "fulltext_count": 9,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 16,
+  "bing": [
+   9,
+   9
+  ],
+  "bing_new": 7,
+  "relevant": 23,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 14,
+  "tried": 13,
+  "page": 9,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 2,
+   "og_only": 2
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：殺警案 潘孟安\n**【多方對照事實摘要】**：台南殺警案凶嫌林信吾一審遭判死刑，二審逆轉改判無期徒刑引發社會譁然。總統府秘書長潘孟安於立法院備詢時坦言個人無法接受該判決，但反駁在野黨質疑法官為討好當局而做政治判決的說法。此外，面對死刑執行議題，潘孟安表態個人非常贊成，並承諾將強烈建議總統賴清德對已判死定讞者儘速執行。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以殺警案改判無期及廢死爭議強力質疑執政當局\n**【當事人表態對照】**：\n- 🟦 賴士葆：批評二審改判無期是法官討好民進黨與廢死黨綱的政治判案，並追問是否承諾執行死刑。\n- 🏛️ 潘孟安：坦言個人無法接受改判結果但尊重司法，駁斥政治判決說，並承諾強烈建議賴清德儘速執行死刑。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、中時新聞網、經濟日報|聚焦殺警案二審逃死引發社會公憤，強調潘孟安坦言「沒辦法接受」，並順勢追打民進黨廢死黨綱與政治判決質疑（見聯合新聞網、中時新聞網報導）。|司法判決逆轉凸顯執政黨政策爭議，在野監督要求給社會交代與落實死刑。|\n|泛綠傾向|鏡週刊Mirror Media、太報 TaiSounds、三立新聞、自由時報、Newtalk新聞、民視新聞網、鏡報|強調潘孟安雖個人無法接受判決但尊重司法權，並強力反駁藍委「政治判決」與「討好當局」說法是扣帽子，同時凸顯潘孟安表態強烈建議賴清德執行死刑（見太報、Newtalk新聞報導）。|府方尊重司法獨立、反對惡意扣帽子，且執政團隊並未放棄死刑執行。|\n|公媒／通訊社與商業綜合|中央社、中央廣播電臺、ETtoday新聞雲、壹蘋新聞網|以平實客觀筆觸記錄立法院質詢攻防，完整呈現潘孟安「個人無法接受判決」但強調當局無法指導司法，以及承諾將建議總統執行死刑等發言（見中央社、ETtoday新聞雲報導）。|事件引發社會譁然與朝野交鋒，府方立場為尊重司法並支持依法執行死刑。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對潘孟安在立法院的答詢，泛藍媒體如聯合新聞網與中時新聞網選擇將焦點放在藍委質疑法官「討好當局、政治判案」的交鋒，凸顯在野黨對廢死政策的不滿；泛綠媒體如太報與Newtalk新聞則著重於潘孟安反駁「扣帽子」及澄清民進黨綱未主張廢死，並強調府方尊重司法權。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由泛藍陣營藉殺警案二審改判的社會憤怒主導議題設定，將司法個案與執政黨廢死立場連結；綠營則透過潘孟安表態「挺死刑、強烈建議執行」迅速止血，轉移政治衝擊。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營與公媒報導完整記錄了潘孟安澄清民進黨黨綱並未主張廢死，且強調現行死刑合憲並持續執行，同時指出執政當局無法指導司法、必須尊重司法權的說法，藍白媒體對此較少著墨，見中央社、太報報導）。\n- **只看泛綠媒體的受眾盲點**：（藍白與公媒報導詳細記錄了國民黨立委賴士葆質詢時，痛批法官為日後升官而做政治判決、人神共憤，以及台南高分檢已於21日上午正式提起第三審上訴的細節，綠營媒體對此相對省略，見聯合新聞網、壹蘋新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-20 21:10由聯合新聞網率先發布潘孟安備詢坦言無法接受判決的第一手報導；隨後太報、中央社與經濟日報於晚間跟進；21日上午起，各陣營媒體與商業綜合媒體大量接力報導潘孟安表態將強烈建議賴清德執行死刑及反駁藍委扣帽子的說法。\n- **🔗 真正消息源頭判定**：源自立法院司法及法制委員會於2026年12月21日（或前一日預審）邀請總統府秘書長潘孟安列席備詢時的公開答詢內容。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水攻防中，皆未深入探討二審合議庭依據《刑法》及國際人權規範，針對被告「重度酒精使用障礙症」與犯案高度相關所作出的具體法理推論細節，僅聚焦於情感上的死刑存廢與政治責任。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法來自總統府秘書長潘孟安與立委賴士葆於國會公開質詢的具名發言。\n  - **跨陣營共識（25/25分）**：事件核心（潘孟安表態無法接受判決並將建議執行死刑）獲各陣營媒體共同報導證實。\n  - **具體數據與文本（20/25分）**：有明確的立院質詢脈絡與具體對話，但未附上二審判決書完整法條全文。\n  - **單一來源風險控管（20/25分）**：事件基於國會公開直播與多家媒體採訪，非單一獨家爆料，風險極低。\n  - **查證結論**：潘孟安個人立場表態與立委質詢內容屬於「已確認事實」；至於法官判決是否涉及政治考量則屬於「政黨推論」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "林信吾殺警案改判無期 潘孟安坦言無法接受 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9952706",
+   "time_str": "2026-12-20 21:10",
+   "timestamp": 1797772200.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "藍批殺警案改判為討好民進黨 潘孟安斥扣帽子：法官判決自有公論無法指導 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/316403",
+   "time_str": "2026-12-20 21:15",
+   "timestamp": 1797772500.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台南殺警案凶嫌二審逃死改判無期 潘孟安：個人無法接受 但不討論個案 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9952725",
+   "time_str": "2026-12-20 21:15",
+   "timestamp": 1797772500.0
+  },
+  {
+   "source": "中央社",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "林信吾殺警案改判無期 潘孟安：沒辦法接受 - 中央社",
+   "link": "https://www.cna.com.tw/news/aipl/202612210060.aspx",
+   "time_str": "2026-12-20 21:21",
+   "timestamp": 1797772860.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "林信吾殺警案改判無期 潘孟安：沒辦法接受 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9952786",
+   "time_str": "2026-12-20 21:30",
+   "timestamp": 1797773400.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "林信吾殺兩警卻逃死 總統府回應了 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1959056",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "川普稱台灣晶片中國製造 潘孟安：說法錯誤、台美溝通無虞 - 中央廣播電臺",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1058688",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "林信吾殺警案改判　總統府秘書長潘孟安：判決我沒有辦法接受 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261221/3292225.htm",
+   "time_str": "2026-12-21 10:35",
+   "timestamp": 1797820500.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "快訊／林信吾殺兩警卻逃死　潘孟安直言：我個人無法接受判決 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uUVhBVU55VDdfRTBwTnhlQUc1M0JMRFJXUThtQ2g4UE93MWw1MWktNFNGZmJhQ3NvdjNpTXdzTzNvcDZ6TDNTU9IBTEFVX3lxTE1OdHB4Z0VJbHF1N2g0VUZObnhSTU1pakpRRWI3WUFGTGZmMmZsb2F1VkVvZmpwT2lIZG9MZndkNFB3NzRJNlpBYVlHUk8?oc=5",
+   "time_str": "2026-12-21 10:37",
+   "timestamp": 1797820620.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "林信吾殺2警逃死！潘孟安直言「沒辦法接受」 反駁藍委政治判決說 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261221/FBC6F88BB1C8AA968CE12038EF0C92B3",
+   "time_str": "2026-12-21 10:55",
+   "timestamp": 1797821700.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "賴清德任內還會執行死刑？潘孟安鬆口「當然會」 個人立場表態了- 政治 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261221001872-260407",
+   "time_str": "2026-12-21 10:56",
+   "timestamp": 1797821809.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "台南殺警案二審改判無期 潘孟安：個人無法接受但尊重司法權 - Rti 中央廣播電臺",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1058692",
+   "time_str": "2026-12-21 11:00",
+   "timestamp": 1797822000.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "會建議再執行死刑？ 潘孟安秒答：當然會、我會強烈建議賴總統- 政治 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15V29BTElMcy1Xa2FSZE5rRkZCUnh1cE9fdmlDVTN1TmVvSThScGZ2RXdmbHRDVFZHd05NNkI0eUVyZnAydTdIWUJhNFlabXYxNTFlWVlCcXN4SjRxd0RkaGMwdzZOR2ZQT0E?oc=5",
+   "time_str": "2026-12-21 11:02",
+   "timestamp": 1797822142.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "林信吾殺警二審逃死 潘孟安「個人無法接受」但府不便評論個案 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvbnVPQkVoT1czODlIQ1RVLVZDYlM2UnVBVV9vOWcyOEd6WFV3S2h4WEFmVHlRZG1rYnp6QWpaVE45V1hpUGRXSWxjY19LbVNIYi1lUGlfck56NUh5NFhaOTRUWGdDQQ?oc=5",
+   "time_str": "2026-12-21 11:09",
+   "timestamp": 1797822540.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "林信吾殺2警逃死 潘孟安直言：沒辦法接受判決 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96YTVHaEJQaXFPUmlfSC1sdW1GaXlkX25Ib0trOWlPVTl6YTR6VHNyTVRGMmJQQ2NnRlh4Sy1KeFJjYnFfNTJLbjRNN1pELTc3a2hBekZ6bFRFcW1ucE1FNzJSaERmcEp0TkIyWDB3?oc=5",
+   "time_str": "2026-12-21 11:10",
+   "timestamp": 1797822621.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "林信吾殺警案改判無期　潘孟安坦言無法接受 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14Y0czRUsteGNsT250eTBwcmF2SWk1NFlDbEdlbzBFVmpaOW1LSnlqS0FPcGliNF91N2lqMFhSRmRIZE9hWV9ndkZoZVhoSFpmWFROa1RLbGhGUnBScFN4YkdxbDRxR2l3aGVfM1Fpb0ZzQ2E1bDdwM1RNMGfSAVZBVV95cUxQM1huLXAzQ1JqZGU4MUdBTDItcTBYOWhieDJTeUhmMWZsWXFHUmVCUjN2UlBlbVcyY1c0UnM4N3RINFVIOEdPRTlxTWl3TE4wUGFtZHpnUQ?oc=5",
+   "time_str": "2026-12-21 11:10",
+   "timestamp": 1797822633.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台南殺警案凶嫌二審逃死改判無期 潘孟安：個人無法接受 但不討論個案 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBU2VjRU1VU2M0eUJQY3d5cmlhcmU0bnQ3UDZNeHpUMHdOSUs1OUpIeVhTd0NwS3RoRkJTUi1WRWlUQjJZWlc3TkhUSUx6NWlG0gFWQVVfeXFMUGkzMEVQQXNIV25YcjRYT00xRXBWQlhqWkZzcnZRMFZBX0R5WlRYZjl3c1BYQm12ckVWb08zYnVHcTVrTTdYWE0wQ25YNUgyRTJjSTBwc3c?oc=5",
+   "time_str": "2026-12-21 11:15",
+   "timestamp": 1797822949.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "林信吾殺警案改判無期潘孟安：沒辦法接受| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14amJ5Wm9sTHJ4OHJreVFsQ05sVFNiQ004MmhjMVVjTkVVOTFGbXN6SWxodFg2VTJ0cExmbF91MG1iUktlZTBFQW5kN2RSZWxUYXdhdzktekxwYjdZRlZN?oc=5",
+   "time_str": "2026-12-21 11:17",
+   "timestamp": 1797823020.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "潘孟安表態「挺死刑」：將強烈建議賴清德儘速執行 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-21/1078019",
+   "time_str": "2026-12-21 11:18",
+   "timestamp": 1797823083.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普稱台灣晶片中國製造 潘孟安指說法錯誤：台美溝通無虞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZeDBhYW14RWZDUF9sMEFEMGlIZGpSYXRGQlgzNVJJNzhGYjNxa3NWOUpySEJjTmYtVlFLTEppSkV2Qzd5YUYxZ1FURm8tNXFZ0gFWQVVfeXFMUHlyOWNUR2d3RFVKSVVGRFVoa2tuME1IZ2NtdGdzSzdEV05RcUs3RldQZC01bEtHX0FPWFZJVUV1eVZRaWduVXZZQXF2elV6LUsxUWVFcnc?oc=5",
+   "time_str": "2026-12-21 11:20",
+   "timestamp": 1797823204.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "林信吾殺2警二審逃死！潘孟安親曝態度 談「執行死刑」承諾1事 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGTFUwRFZBV3RjT1pybkJSVlRNSTBrRjJ2NTREdWhFeFQ5Z1FUcFU0bGpsQ0JhdVI5VTB2TEwxcUxOWEtUV1FrRnRBRi1ia090eGRVdXRvTzdOTXNfUjBpWQ?oc=5",
+   "time_str": "2026-12-21 11:27",
+   "timestamp": 1797823626.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "建議賴清德再執行死刑？ 潘孟安：當然會！個人非常贊成 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20261221edi017",
+   "time_str": "2026-12-21 11:30",
+   "timestamp": 1797823800.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "台南殺警案二審改判逃死 潘孟安：判決我沒辦法接受但尊重司法 - 鏡報",
+   "link": "https://www.mirrordaily.news/story/105209",
+   "time_str": "2026-12-21 11:33",
+   "timestamp": 1797823980.0
+  }
+ ]
+}

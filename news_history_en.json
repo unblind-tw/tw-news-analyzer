@@ -1,5 +1,165 @@
 [
  {
+  "id": "20261221_1145",
+  "date_str": "2026-12-21 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "殺警案 潘孟安",
+  "headline": "Presidential Office Secretary-General Pan Meng-han Comments on Police Killing Verdict",
+  "what_all_sides_report": "Following the high-profile police killing case in Tainan where the suspect's sentence was reduced from death to life imprisonment on appeal, Presidential Office Secretary-General Pan Meng-han (潘孟安) testified at the Legislative Yuan. Pan stated that he personally could not accept the verdict but emphasized the need to respect judicial independence. He also stated that he would strongly recommend that President Lai Ching-te (賴清德) proceed with executing death sentences.",
+  "missed_if_blue_only": "Pan Meng-han's clarification that the DPP party platform does not advocate abolishing the death penalty, his emphasis that current capital punishment remains constitutional and actively enforced, and his statement that the administration cannot direct the judiciary and must respect judicial power.",
+  "missed_if_green_only": "KMT legislator Lai Shyh-bao (賴士葆)'s criticism that judges made politically motivated rulings for future promotions, and the detail that the Tainan Branch of the High Prosecutors Office officially filed a third-instance appeal on the morning of 21 December.",
+  "nobody_explained": "Neither side explored the specific legal reasoning provided by the second-instance collegial panel under the Criminal Code and international human rights norms regarding the defendant's severe alcohol use disorder and its close connection to the crime, focusing instead on emotional debates over the death penalty and political responsibility.",
+  "source_trail": "The story originated from UDN at 21:10 on 20 December 2021 [sic - actually 2026], reporting Pan Meng-han's remarks at the Legislative Yuan. Other outlets followed up that evening and into the morning of 21 December.",
+  "reliability_verdict": "Pan Meng-han's personal stance and legislator questioning are confirmed facts based on public legislative sessions. Whether the court ruling involved political motives remains political inference.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "Economic Daily News"
+    ],
+    "summary": "Emphasised public outrage over the sentence reduction and focused on KMT legislator Lai Shyh-bao's questioning, which accused judges of political motivation to please the ruling party and questioned the DPP's stance on the death penalty."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "TaiSounds",
+     "Mirror Media",
+     "SETN",
+     "Liberty Times",
+     "Newtalk",
+     "FTV News"
+    ],
+    "summary": "Emphasised that Pan Meng-han rejected accusations of political verdicts as malicious labeling, clarified that the party platform does not advocate abolishing the death penalty, and highlighted his commitment to supporting capital punishment execution."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "Radio Taiwan International (Rti)",
+     "ETtoday",
+     "Nextapple News"
+    ],
+    "summary": "Reported on the legislative exchanges, detailing Pan Meng-han's personal rejection of the verdict alongside his assertion that authorities cannot direct the judiciary, as well as his remarks on capital punishment."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "潘孟安",
+    "en": "Pan Meng-han",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 23,
+   "counts": {
+    "blue": 8,
+    "green": 9,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 23,
+   "note": "Full article text was read for 9 of 23 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "賴清德任內還會執行死刑？潘孟安鬆口「當然會」 個人立場表態了- 政治",
+    "url": "https://www.chinatimes.com/realtimenews/20261221001872-260407",
+    "time": "2026-12-21 10:56"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "林信吾殺警案改判無期 潘孟安：沒辦法接受",
+    "url": "https://money.udn.com/money/story/7307/9952786",
+    "time": "2026-12-20 21:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "台南殺警案二審改判逃死 潘孟安：判決我沒辦法接受但尊重司法",
+    "url": "https://www.mirrordaily.news/story/105209",
+    "time": "2026-12-21 11:33"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "建議賴清德再執行死刑？ 潘孟安：當然會！個人非常贊成",
+    "url": "https://www.mirrormedia.mg/story/20261221edi017",
+    "time": "2026-12-21 11:30"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Radio Taiwan International (Rti)",
+    "outlet_listed": true,
+    "title_zh": "台南殺警案二審改判無期 潘孟安：個人無法接受但尊重司法權",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1058692",
+    "time": "2026-12-21 11:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "林信吾殺2警逃死！潘孟安直言「沒辦法接受」 反駁藍委政治判決說",
+    "url": "https://news.nextapple.com/politics/20261221/FBC6F88BB1C8AA968CE12038EF0C92B3",
+    "time": "2026-12-21 10:55"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Pan Meng-han 補上 (潘孟安)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Lai Shyh-bao 補上 (賴士葆)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-21 11:45"
+ },
+ {
   "id": "20261221_0745",
   "date_str": "2026-12-21 07:45",
   "period": "早報",
