@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-21",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_6ngk595nk29mk8nye78gsyef1m",
+   "subject": "Dec 21: Keelung City Councilors Quit Kuomintang amid Post-Election Leadership Dispute (+2 more)",
+   "editions": [
+    "20261221_0745",
+    "20261221_1145",
+    "20261221_1846"
+   ],
+   "at": "2026-12-21 18:47",
+   "chars": 6935
+  },
+  {
    "date": "2026-12-20",
    "mode": "on",
    "status": "sent",
@@ -153,6 +167,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-21 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-20 18:15",
    "count": 0,
