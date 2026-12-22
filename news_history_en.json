@@ -1,5 +1,188 @@
 [
  {
+  "id": "20261222_1845",
+  "date_str": "2026-12-22 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "死刑 總統府",
+  "headline": "Death Penalty Debate Ignited Following Tainan Police Killing Case Verdict",
+  "what_all_sides_report": "Following the commutation of the Tainan police killing case sentence to life imprisonment, KMT legislator Lo Chih-chiang (羅智強) claimed that President Lai Ching-te (賴清德) will execute death row inmates. Presidential Office Secretary-General Pan Meng-an (潘孟安) stated in the Legislative Yuan that he would suggest the president execute the death penalty. Presidential Office spokesperson Kuo Ya-hui (郭雅慧) responded that Taiwan has not abolished the capital punishment, which is constitutional, and that executions were carried out in accordance with the law in 2025.",
+  "missed_if_blue_only": "The Ministry of Justice's specific record of executing the death penalty in accordance with the law on 16 January 2025, and the judicial procedural progress showing that the Taiwan High Court Tainan Branch Prosecutor's Office has filed a third-instance appeal regarding the commuted sentence in the police killing case.",
+  "missed_if_green_only": "Detailed statistics and comparisons of death penalty executions under past presidents, and specific poll data and demands from figures including KMT legislator Johnny Chiang (江啟臣) opposing the abolition of the death penalty.",
+  "nobody_explained": "Neither side examined how current Constitutional Court rulings set extremely strict conditions for death penalty sentencing, raising the practical threshold for sentencing and execution so that it cannot be arbitrarily decided in a short time by a single president or justice minister.",
+  "source_trail": "The story started on 22 December 2026 at 00:00 when Global Views Monthly and Mirror Media published background reports on the police killing case and Lo Chih-chiang's disclosures.",
+  "reliability_verdict": "The commutation of the Tainan police killing case to life imprisonment and Pan Meng-an's statement in the legislature suggesting the execution of the death penalty are confirmed facts. Lo Chih-chiang's claim that the president will rapidly execute death row inmates is an opposition politician's political deduction.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "TVBS",
+     "CTV"
+    ],
+    "summary": "Emphasised public anger over the commutation of the Tainan police killing case, attacked the government for practicing de facto abolition of the death penalty, and criticized Pan Meng-an's statement as mere political posturing."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "SETN",
+     "Newtalk",
+     "TaiSounds",
+     "Mirror Daily",
+     "Liberty Times"
+    ],
+    "summary": "Emphasised that Lo Chih-chiang's claim that the president will execute death row inmates was a flawed political maneuver, highlighting the Presidential Office's criticism that such statements lack professionalism and damage a legislator's image."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "MNews",
+     "Taiwan Hot News",
+     "Global Views Monthly",
+     "FTNN",
+     "EBC",
+     "NOWnews"
+    ],
+    "summary": "Reported on the commutation of the police killing case, the controversy surrounding the remarks made by Lo Chih-chiang and Pan Meng-an, and detailed Presidential Office spokesperson Kuo Ya-hui's statement that executions were carried out in 2025."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "郭雅慧",
+    "en": "Kuo Ya-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "潘孟安",
+    "en": "Pan Meng-an",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "孫榮富",
+    "en": "Sun Jung-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林信吾",
+    "en": "Lin Hsin-wu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 76,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 18,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 8,
+    "green": 9,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "藍轟實質廢死！總統府反批「欠缺思考專業」：台灣未廢死",
+    "url": "https://news.tvbs.com.tw/politics/4068983",
+    "time": "2026-12-22 16:51"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "兩公約後美日執行上千死刑 洪孟楷：執政10年還找馬維拉 沒斷奶？",
+    "url": "https://udn.com/news/story/6656/9954784",
+    "time": "2026-12-22 10:31"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "羅智強稱賴清德將執行死刑消息來源是潘孟安 總統府：有辱作為立委的形象",
+    "url": "https://newtalk.tw/news/view/2026-12-22/1078260",
+    "time": "2026-12-22 16:26"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "稱總統將執行死刑 羅智強揭「消息來源」",
+    "url": "https://www.mirrormedia.mg/external/setn_1959471",
+    "time": "2026-12-22 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "羅智強稱「將執行死刑平民怨」 總統府駁：沒有廢死、死刑合憲",
+    "url": "https://news.nextapple.com/politics/20261222/E677FEC26CAAA4FCF206B3113A66029F",
+    "time": "2026-12-22 17:03"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "國民黨轟「實質廢死」 府駁去年執行死刑 反批藍委欠缺專業 | 政治快訊 | 要聞",
+    "url": "https://www.nownews.com/news/6902840",
+    "time": "2026-12-22 16:23"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Kuo Ya-hui 補上 (郭雅慧)",
+   "Pan Meng-an 補上 (潘孟安)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Johnny Chiang 補上 (江啟臣)",
+   "Lo Chih-chiang 補上 (羅智強)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-22 18:45"
+ },
+ {
   "id": "20261222_1145",
   "date_str": "2026-12-22 11:45",
   "period": "午報",

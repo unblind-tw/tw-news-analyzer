@@ -1,5 +1,283 @@
 [
   {
+    "id": "20261222_1845",
+    "date_str": "2026-12-22 18:45",
+    "period": "晚報",
+    "topic": "死刑 總統府",
+    "article_count": 30,
+    "fulltext_count": 8,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 3
+      },
+      "google": 34,
+      "bing": [
+        8,
+        10
+      ],
+      "bing_new": 10,
+      "relevant": 44,
+      "dropped": 0,
+      "relevance": "kept_few",
+      "fetchable": 15,
+      "tried": 12,
+      "page": 8,
+      "summary_only": 0,
+      "fail": {
+        "http_403": 1,
+        "http_202": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：死刑 總統府\n**【多方對照事實摘要】**：台南殺警案二審改判無期徒刑引發社會怒火，藍營抨擊政府實質廢死。藍委羅智強爆料總統將火速槍決死囚平息民怨，消息來源指涉總統府秘書長潘孟安曾表態建議執行死刑。總統府發言人郭雅慧嚴正駁斥，強調台灣未廢除死刑且死刑合憲，2025年曾依法執行，並批立委政治操作有辱形象。\n**【議題主導陣營】**：🟦 藍營主導戰場｜藉殺警案改判猛轟實質廢死與府方回應\n**【當事人表態對照】**：\n- 🏛️ 總統府發言人郭雅慧：強調台灣未廢除死刑且死刑合憲，2025年1月曾依法執行，批立委政治操作欠缺專業。\n- 🟦 國民黨立法委員羅智強：爆料賴清德將在最短時間內槍決死刑犯平息民怨，並指消息來源為秘書長潘孟安。\n- 🟩 民主進步黨／相關民代：批評國民黨利用社會悲憤進行政治動員，並指國民黨過去曾以廢死為長遠目標。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 聯合新聞網、中時新聞網、TVBS新聞、中視全球資訊網、UDN | 聚焦殺警案二審改判引起的民憤，抨擊民進黨政府實質廢死，並質疑潘孟安表態建議執行死刑只是「假慈悲」（見中時新聞網報導）。 | 民進黨政府長期實質廢死，官員表態僅為平息民怨的政治卸責。 |\n| 泛綠傾向 | 鏡週刊、三立新聞、Newtalk新聞、太報 TaiSounds、鏡報、自由時報 | 強調羅智強爆料「總統將執行死刑」為錯誤操作，府方嚴正駁斥其欠缺專業、有辱立委形象（見Newtalk新聞報導）。 | 藍營民代為求政治聲量扭曲司法議題，台灣法治程序一直都在嚴謹進行。 |\n| 公媒／通訊社與商業綜合 | 鏡新聞、台灣好新聞、遠見雜誌、FTNN 新聞網、東森新聞、中央廣播電臺、翻爆、世界新聞網、震傳媒、NOWnews今日新聞、壹蘋新聞網 | 平實報導殺警案改判、羅智強與潘孟安的對話爭議，並詳細引述總統府發言人郭雅慧強調「2025年曾執行死刑」的說法（見FTNN新聞網報導）。 | 事件核心在於司法判決與行政執行的程序交鋒，各方說法並陳。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對潘孟安在立法院表示「會建議總統執行死刑」，泛藍媒體（如中時新聞網）切入角度為批評此舉是「假慈悲、轉移焦點」，質疑無法改變現狀；而泛綠與部分綜合媒體（如鏡週刊、鏡新聞）則將焦點放在羅智強據此推論「總統將火速槍決」並遭到總統府反擊「有辱立委形象」的政治攻防上。\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：國民黨藉台南殺警案二審改判之民怨主導「實質廢死」與質疑府方執行的攻防戰場；總統府則透過發言人迅速反擊，強調未廢死與2025年曾執行死刑，試圖將焦點導回法治程序與批評在野黨政治操作。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：未提及法務部在2025年1月16日曾依法執行死刑之具體紀錄（見FTNN新聞網報導），亦未報導台南高分檢已針對殺警案改判提起第三審上訴的司法程序進度（見鏡新聞報導）。\n- **只看泛綠媒體的受眾盲點**：未詳細整理歷任總統（如馬英九任內執行33人、陳水扁32人、蔡英文2人）執行死刑的人數統計與比較（見TVBS新聞、遠見雜誌報導），亦未呈現國民黨立委江啟臣等人對於反對廢除死刑的具體民調數據與訴求（見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-22 00:00由遠見雜誌與鏡週刊率先發布殺警案背景與羅智強爆料；清晨至上午，聯合新聞網、中時新聞網、FTNN新聞網、東森新聞等跟進府方回應；下午三立、Newtalk、自由時報等綠營媒體持續擴散府方批羅智強「有辱立委形象」的立場。\n- **🔗 真正消息源頭判定**：國民黨立委羅智強於個人臉書與社群平台之公開貼文，以及總統府秘書長潘孟安在立法院接受立委質詢時的公開答詢。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水攻防中，均未深入探討現行憲法法庭判決對於死刑科刑程序設定的極度嚴格條件（如一致決等），導致實務上判死與執行的門檻高懸，並非單一總統或法務部長可任意在短時間內決定執行。\n- **🛡️ 消息可靠度評分**：76分\n  - **具名來源（20/25分）**：總統府發言人郭雅慧、立委羅智強皆具名發言，但羅智強引述之「總統將在最短時間內槍決」屬政治推論。\n  - **跨陣營共識（20/25分）**：殺警案改判無期徒刑、潘孟安在立院答詢表態、府方回應內容跨陣營皆有報導，具高度事實共識。\n  - **具體數據與文本（18/25分）**：提及2025年1月16日曾執行死刑、歷任總統執行人數等數據，但死刑犯確切執行時間仍屬未定。\n  - **單一來源風險控管（18/25分）**：羅智強稱「總統將火速槍決」之消息來源基於潘孟安「強烈建議」之推論，帶有政治口水色彩。\n  - **查證結論**：台南殺警案二審改判無期徒刑與潘孟安在立院表示「建議執行死刑」為已確認事實；至於總統將「火速槍決死刑犯」則屬於在野黨立委的政治推論與攻防。",
+    "sources": [
+      {
+        "source": "遠見雜誌",
+        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+        "title": "台灣上次執行死刑是何時？台南殺警案簽兩公約不能判死？歷任總統執行死刑一次看 - 遠見雜誌",
+        "link": "https://www.gvm.com.tw/article/135531",
+        "time_str": "2026-12-22 00:00",
+        "timestamp": 1797868800.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "稱總統將執行死刑 羅智強揭「消息來源」 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1959471",
+        "time_str": "2026-12-22 00:00",
+        "timestamp": 1797868800.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "潘孟安表態「建議總統執行死刑」 法務部：符合要件將依法執行 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/mnews_20261222nm004",
+        "time_str": "2026-12-22 00:00",
+        "timestamp": 1797868800.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／國民黨抨擊台灣實質廢死 郭雅慧：台灣沒有廢死，死刑合憲 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9955824",
+        "time_str": "2026-12-22 02:27",
+        "timestamp": 1797877620.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "海納百川》潘孟安會建議執行死刑？ 假慈悲罷了（孫榮富） - 中時新聞網",
+        "link": "https://www.chinatimes.com/opinion/20261222003661-262110",
+        "time_str": "2026-12-22 03:04",
+        "timestamp": 1797879840.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "殺警案二審逃死惹議！藍營轟實質廢死 總統府反駁：2025年曾執行死刑 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/607464",
+        "time_str": "2026-12-22 04:10",
+        "timestamp": 1797883800.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "稱「總統將在最短時間內執行死刑」羅智強：消息來源是潘孟安 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/society/586876",
+        "time_str": "2026-12-22 07:23",
+        "timestamp": 1797895380.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "殺警案台南高分檢上訴 總統府：司法應回應社會期待 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261222sot0854002",
+        "time_str": "2026-12-22 08:54",
+        "timestamp": 1797900840.0
+      },
+      {
+        "source": "中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "殺警案二審逃死掀論戰 總統府：台灣未廢死、去年1月曾執行死刑 - 中央廣播電臺",
+        "link": "https://www.rti.org.tw/news?uid=3&pid=1059013",
+        "time_str": "2026-12-22 09:05",
+        "timestamp": 1797901500.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "兩公約後美日執行上千死刑 洪孟楷：執政10年還找馬維拉 沒斷奶？ - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9954784",
+        "time_str": "2026-12-22 10:31",
+        "timestamp": 1797906660.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "兩公約成免死金牌？歷任總統執行死刑一次看 他8年賜死33人居冠 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4068826",
+        "time_str": "2026-12-22 13:13",
+        "timestamp": 1797916380.0
+      },
+      {
+        "source": "翻爆",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "殺警案逃死 潘孟安：會建議總統執行死刑 - 翻爆",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1SFdWeUhIN2lhdnBDNGNqSE9pakxVYlNIdEY1dkh1YTN6NzRaYVNHakdnWW1ob2tCb1U5cjhHYjd6bTdiUmZ0dGp0dnlOR2M?oc=5",
+        "time_str": "2026-12-22 14:16",
+        "timestamp": 1797920166.0
+      },
+      {
+        "source": "世界新聞網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "殺警逃死 藍委批政治判案 總統府秘書長：建議總統執行死刑 - 世界新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lNTlRRkJzWTdIYUtVQnJwWndMU2ZVMzNsTEExRHRjVUlhei1NeWFXSnAzZTRjM28xTjNLWXE4enZuejZvdzlIamlEbzF2ZFBYenV6UjU2WEhFek1ROTZobkxB0gFnQVVfeXFMTW1KdndsS3lZZmVycDdPR0N2LVFsZXZHTXVILXhmekg3NmNheXVIMWVRXzk3VWpkbFhlWlpxVzBTdnRrM1BNcFFZRGtpWHZkQ3B1OUwxRzFoVHRVN09JdDlUOXE4RjMtbw?oc=5",
+        "time_str": "2026-12-22 14:29",
+        "timestamp": 1797920940.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "潘孟安表態「建議總統執行死刑」 法務部：符合要件將依法執行 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XY0VhdzltS0V2UkU2RUJjdlB2ZUxQak14UVhuMlVMS0FXX1JwNTdoaTN6eXVNc0VRUWZ4TVRtRDRlYkxxX1N3RVNKOS14bmdQcGc?oc=5",
+        "time_str": "2026-12-22 14:30",
+        "timestamp": 1797921015.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "喊「賴清德將執行死刑」挨轟　羅智強曝消息來源反擊：難道他在騙人？ - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBNlM5QV9vU3dwcTNwaGlucXFTY3pGUksxbFpSNWo0eEExZmVDVjRSbDlEZTlicU9rXzBPbXZsaTBWdUFTRTJDMdIBTEFVX3lxTE9JUmhTbi1kMDFpQUNwaEFyQ0tkTjVoLTNMdk1LXzcxTjl2WmtVUG5sWkotTEM1UjVUc0ttc3B2ZzlKaDBqdktFVS05cEM?oc=5",
+        "time_str": "2026-12-22 14:40",
+        "timestamp": 1797921600.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "稱賴清德將執行死刑遭總統府駁斥 羅智強再槓：消息來源就是潘孟安 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90U0NlczdEajZiVHhGNEJPNXJyOTIwR3dMSkU4ckY5RFUtN3VVekJNWFk0UDNnSjMteVZEOUFWRXcxTDhIRHNzUUVENTR5aS1TdG8wWE5YWXN0YzQ?oc=5",
+        "time_str": "2026-12-22 14:58",
+        "timestamp": 1797922736.0
+      },
+      {
+        "source": "中視全球資訊網",
+        "bias_tag": "泛藍傾向（旺中集團旗下老三台）",
+        "title": "殺警\"逃死\" 總統府喊\"要正義\"?! 蔡英文給惡徒\"三大保命符\"?!│中視新聞 20261222 - 中視全球資訊網",
+        "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxObTBmX3R5Z3ljTnFnM05jNEE1Um1ublNTaUFxSGh4QkVETHgwMU1RbXZ2dWR2NDhLR2V6YnVjMTVhOFd3YUQyWnpXYmo3M2hzRFNadE9zMzVvV0tfX09vNFZJeTdiS1pXajZfRDFrckxYVy1wbGJDWUdnVmxmS0p1TzQzRXlkdk9YcTBNT1B5V0paRVNKQTU1cjJpN0ZhNXhETkY5aU0tYXhjZnZOWlBaWS1IZWZ0T2ZveHo4MEtiMEthSkg0YkVXUDN3X2ZYRUhORmVkenpQZWRjZG40Zk1xZWVkMWJuTE80bXZrMjdGcE5la0xweENQbTd1T2FsSzBYLU9vRENONkZTWFhnX2VkTmhrdDJDT01tTmx0TE0yTGhOdmdreTdKbU9YWDllMFNqOGt6bEtkSUVwV202dzZibU9uZlc0bkpZNENjRVVRRnNJVTAzMHc5Y2hoQXVualVsdmpwSG1LbHdBWGc4ZEM0ZWFwX2xJNjctNW40Vnd6SlRXMWZsVmwxYW5pZE1JbGlLdGc?oc=5",
+        "time_str": "2026-12-22 15:12",
+        "timestamp": 1797923520.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "林信吾逃死掀戰！藍批實質廢死　府：台灣沒廢除死刑「去年1月曾執行」 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HV21TVGJ1ZFQtSWhZVUJISXM4M1NhSUxNQnBqcFBmRTVSeWQzQzU0cHJVTzdYM3ByREN0TlE4SV9oQjNIWjdzY9IBTEFVX3lxTE1IYzc5OS1ZS1V2WmN0Ujd4R1FRRE04bzFVdzg4NUtnRnJmdnFEdmliczc5YTlnbE1OblhqMGFDdzc5MTdJS3F3NXIzNFI?oc=5",
+        "time_str": "2026-12-22 16:10",
+        "timestamp": 1797927000.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "殺警案改判藍轟「實質廢死」！府回擊：台灣仍有死刑去年才依法執行| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NOXc2bnIzWDJwNjdYY1JLdlJoZkllZmlwelJmY2hvcENvY2hLcDlTRkpGVU1FZC1TQkV6bEVGNGtYX3hEbzFZa2hKaVRUa1FaeVF5TFl3WXRVM2pF?oc=5",
+        "time_str": "2026-12-22 16:15",
+        "timestamp": 1797927330.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "羅智強喊「賴清德將執行死刑」消息來源是他！總統府再回擊：法定程序嚴謹 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wd1JmMWN0cGZCcld1SXhDMW1DSzRyQllUMWFpWjZJWEM5NXBBRkhZMVQxTmdiTUluRHBNOTEtMjVkeUpLTVU5R1lTREZkbFd2YzZN?oc=5",
+        "time_str": "2026-12-22 16:22",
+        "timestamp": 1797927756.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "國民黨轟「實質廢死」 府駁去年執行死刑 反批藍委欠缺專業 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6902840",
+        "time_str": "2026-12-22 16:23",
+        "timestamp": 1797927825.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／國民黨抨擊台灣實質廢死 郭雅慧：台灣沒有廢死…死刑合憲 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FUU5UY244eXZnbDRSVEdXWHFZU3JsRUMxWDUyOTRZanh6TlM3cjlPdFBqMjBBVnNtcUVKbVk2T091WnEtWjVhbFd3Tk1Tbkd10gFWQVVfeXFMT21RWHU2Z1p2UmpsV3poZkVzU3FIck9PN1NsalFYNm1ON0xhLXlmdkE3VkdORWpxNkJ3MFVyR2FiY3U5UldXOXpuRzhuU3dVd0t6RGY2S3c?oc=5",
+        "time_str": "2026-12-22 16:26",
+        "timestamp": 1797927980.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "羅智強稱賴清德將執行死刑消息來源是潘孟安 總統府：有辱作為立委的形象 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-22/1078260",
+        "time_str": "2026-12-22 16:26",
+        "timestamp": 1797928004.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "台灣沒有廢除死刑 總統府：羅智強爆料有辱立委形象 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yd0ZZa0JqS1luMk1sV0N2bTRWbVNQSmhjeEhYN1FHZTRsZDVtVmxROVkwUVZQWTZUUjVaOXlqTmRfWm5aQTlIOUZXa2JhTU9IbWZYRThPVGJZc3I2NG1GSDc0N0NIYUlMSHfSAW9BVV95cUxOTVMzMGE2ZkozRE8wNUMzYzZaenRhYnRSQWZKOWMxcGtoNDJnNXJzM1hWQTg4TFVNTnVFZ0JYTVJPTmVLNzlENmhHVWhDQmd3TWItZW9jS292RllJa2NoV1pEWlJNZEVZTXJZUVZWQk0?oc=5",
+        "time_str": "2026-12-22 16:41",
+        "timestamp": 1797928910.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "藍轟實質廢死！總統府反批「欠缺思考專業」：台灣未廢死 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4068983",
+        "time_str": "2026-12-22 16:51",
+        "timestamp": 1797929460.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "羅智強稱「將執行死刑平民怨」 總統府駁：沒有廢死、死刑合憲 - 壹蘋新聞網",
+        "link": "https://news.nextapple.com/politics/20261222/E677FEC26CAAA4FCF206B3113A66029F",
+        "time_str": "2026-12-22 17:03",
+        "timestamp": 1797930180.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "「台灣沒廢除死刑！」 總統府：去年曾依法執行 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwWmRzamM1aV8xeUxQc0pUWl9GenV0VDNsejRWa29qeTFUSFkzbkRiekJwSWp3aVlpTVBNX2pqZEJxQTdVWFNqTExBVGZmODZnRnJnbnlQRmpTWHNIYjZNdmRyZU53OEt2TWVkZmdn?oc=5",
+        "time_str": "2026-12-22 17:23",
+        "timestamp": 1797931421.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "民進黨：國民黨曾以廢死為長遠目標、如今利用社會悲憤政治動員 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QTW1sVDZ1UF8zM1lNaGZNT094eGpBM0d3cGRWbUMtempwekQyc0lHbnM3ZXdzNktvT3o1QjJZbEN0WDk4aGNpU2hTT1JYaXZkdVJqLWhfYkhocU0?oc=5",
+        "time_str": "2026-12-22 17:26",
+        "timestamp": 1797931579.0
+      },
+      {
+        "source": "台灣好新聞",
+        "bias_tag": "商業綜合／地方新聞網路媒體",
+        "title": "林信吾殺警案再引發死刑執行議題 民進黨：國民黨曾以廢死為長遠目標 - 台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPMDBuaVJ4SzZzZXF3dXh4UWpxczMzVnhNLTVQRGtmT3ZtU3FVa2tWdkNLUUpvMURjcE5QWW5PaF9yV1Bkb0JYS09qMGFpdHVtN0h3NF9uRXJib0Q1Ul91dW5fdHhIaDlVUmVrdHZIdWFRQkNwZlRNNGRuQ05MSVpxb296eHVaaW5LZ1hHaVBsM0x3dXF3eG5IRW90TzVfMV9JQWpmbGtxcU1EOEVUYlZxRDNjVE1hSkxKbkVnTDhwTThSMFdhVGs5THEtWDc3ZU1SdTZna0lsVWJDUzh4aUxpOTdwQVVGeEJMalN1R1NyWVZJNTI0QWtRMl9tOHlvV1FjN1drakxaMWthcE55MVhWN2JucXVUcG5CQWdhanFZdUg4aWdRcEF3Z2lJN0xWRk40R2xxb2tfVXhzTUlySEtJTFYtZmwwTnc4aG1yTDgyLXlVeU5yWnMtaHFJVFIwMXRscm5TQ3lzd05haHQtR3dnSXNteVZIdERJaTVseU1vdk95Z3pyUWVjN0xYR1JHcjlmakF0NzlZa3NpcXVqM09wMURYVzc1emRqcVI0czhCR3FmRElFTEdLbWZZUEJTQ3dyQUYtdExn?oc=5",
+        "time_str": "2026-12-22 17:40",
+        "timestamp": 1797932419.0
+      },
+      {
+        "source": "台灣好新聞",
+        "bias_tag": "商業綜合／地方新聞網路媒體",
+        "title": "羅智強爆賴清德將火速槍決死囚！ 總統府批政治操作：別拿司法議題炒聲量 - 台灣好新聞",
+        "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNa1B6Um9ybUlXYXdDNDhUU0NsZndqdjRUQmhNRWNldHllanAya2d3N2lCNGJheHdwZjVldzMxRXhLdDJjRTlJM3NIZWtqWlM1QkVnaExjQzBqOXV4UHYzeW5SNFE3a1B0SGxTTUxHRVh4LTNJQWdHUTMtaXAxODVZaGtmWkhSeGtnMXNlc1RkLWFXZnlnbzlaeEJTS1Z3ajFSQjZ2NUpFM0tMdXpYNGcyQkRmeUZ3dUtSZ1NEVFJCRkNVUVpvT3BKQm1xNDdvTm5YM1hwYWZuLWRJTlNRMk9YS29xSDA1S291VllSOHBudFdIZ1JMR3l2LVdqZmY5NHJzVGVDUFFnM3VnMnc2N0FTQ09kMFdBOVZpNkZBNDZRVUJSeVdOMHdtZEpGaXZhekJYWVdpTkE0ZExrbHdxSmZrWFFwVDUycWdfQ2FiWEZQWTZxVUFnRjJuUWJwZnhvXzVrMGtaaWFhanRLdXRlVEhsYTl3UkZydU9LUlNHODJ0RFFDVnZCeDliU3lZdTJ2cldkUGh0Nl9HYzhuNVcyM3FOR0V5dVpSM0tMQTBROEttLWNmWUFIZG5LOXZuc0c5Ulg4TS1ZWHJkQWFVM3BNQ05PSkhSZC1scEdSZmZTYXdB?oc=5",
+        "time_str": "2026-12-22 18:24",
+        "timestamp": 1797935077.0
+      }
+    ]
+  },
+  {
     "id": "20261222_1145",
     "date_str": "2026-12-22 11:45",
     "period": "午報",
@@ -7775,286 +8053,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95YXRBM0N6em1vV3J2UlJSejVCaW82UDZ1SVB6SC1qeFdqYnZETEd2SEFEWGFHTzY1Y2wzOXNHZUs2U0E1RU5XQURKdDZkQkFpSXRxTm9RRjA?oc=5",
         "time_str": "2026-12-13 00:00",
         "timestamp": 1797091200.0
-      }
-    ]
-  },
-  {
-    "id": "20261212_1845",
-    "date_str": "2026-12-12 18:45",
-    "period": "晚報",
-    "topic": "鄭麗文 2028",
-    "article_count": 30,
-    "fulltext_count": 8,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 7
-      },
-      "google": 22,
-      "bing": [
-        8,
-        9
-      ],
-      "bing_new": 9,
-      "relevant": 31,
-      "dropped": 0,
-      "relevance": "kept_few",
-      "fetchable": 12,
-      "tried": 10,
-      "page": 8,
-      "summary_only": 0,
-      "fail": {
-        "http_403": 1
-      }
-    },
-    "consistency": {
-      "status": "flagged",
-      "ai_checked": true,
-      "issues": [
-        "「候選人」同一人「候選人」在報告中被寫成不同職稱：副總統（1 處）、總統（1 處）"
-      ]
-    },
-    "report": "### 🎯 本時段焦點政治議題：鄭麗文 2028\n**【多方對照事實摘要】**：國民黨主席鄭麗文面臨2026九合一選舉後黨內檢討與逼宮聲浪，針對2028總統大選布局，她強調自身責任是無私整合最強正副總統候選人並促成藍白合（見Newtalk新聞報導）。藍營內部如賴士葆呼籲其公開承諾「不選2028」以擔任造王者（見自由時報報導），秦慧珠則憂心盧秀燕提名變數（見CTWANT報導）。鄭麗文赴基隆感恩茶會時呼籲黨內停止網內互打與和稀泥（見ETtoday新聞雲報導），民眾黨則要求藍營提出具體整合民調機制（見鏡新聞報導）。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜內部逼宮與2028接班布局引發藍綠交鋒\n**【當事人表態對照】**：\n- 🟦 鄭麗文：強調無私心整合最強候選人並促成藍白合，呼籲黨內停止網內互打（見ETtoday新聞雲報導）。\n- 🟦 賴士葆：喊話鄭麗文公開承諾「不選2028」專心當造王者，認為國民黨才有希望（見自由時報報導）。\n- 🏛️ 黃國昌：針對2028藍白合批未收到藍營消息，強調民眾黨將自行布局（見鏡新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、TVBS新聞、CTWANT、聯合影音、經濟日報|聚焦鄭麗文喊話團結及基層檢討，強調「國民黨不能再網內互打、和稀泥」（見TVBS新聞報導），並轉述黨內對2028整合最強人選的期盼（見聯合新聞網報導）。|國民黨應儘速整合、避免內耗，透過制度推出最強人選以完成政黨輪替。|\n|泛綠傾向|自由時報、鏡週刊Mirror Media、Newtalk新聞、民視新聞網|突顯黨內對鄭麗文「疑似對總統大位有念想」的憂慮（見Newtalk新聞報導），並藉賴士葆與秦慧珠等藍營人士說詞，質疑其親中形象與領導正當性（見自由時報報導）。|國民黨內部矛盾深重且面臨逼宮危機，鄭麗文動向將成為2028最大變數。|\n|公媒／通訊社與商業綜合|壹蘋新聞網、世界新聞網、LIFE 生活網、華視新聞網、尋夢園聊天室、NOWnews今日新聞、CMoney、ETtoday新聞雲、中央社 CNA、鏡新聞|以即時快訊與現場採訪為主，如記錄鄭麗文被問及2028藍白合時快步離開（見壹蘋新聞網報導），並平衡報導黨內檢討與命理點名等多元觀點。|事件具高度政治爭議與不確定性，各方勢力仍在試探與交鋒中。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對鄭麗文在基隆感恩茶會上的發言，泛藍媒體（如《TVBS新聞》）聚焦於「不忍了！鄭麗文重話喊『國民黨不能網內互打』」，強調其整頓黨紀與凝聚共識的決心；泛綠媒體（如《鏡週刊》）則將其與「鄭盧內戰相持不下」及2028提名爭奪戰連結，側重於黨內逼宮與路線衝突未解的困境。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：綠營與藍營內部反對派透過「逼宮說」與「不選承諾」主導議題設定，迫使黨主席鄭麗文疲於奔命防守；鄭麗文則以「整合最強人選」與「嚴禁網內互打」作為戰略防線，試圖奪回2028布局的主導權。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：藍白媒體較少深入探討黨內本土派與非主流陣營對鄭麗文親中形象可能衝擊大選的實質疑慮，忽略了「換柱」歷史經驗對選民心理造成的陰影（見自由時報報導）。同時，對於民眾黨主席黃國昌公開批評未收到藍營整合消息並強調自行布局的態勢，藍媒亦較少著墨其對藍白合的實質阻礙（見鏡新聞報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體集中放大黨內逼宮與「換柱重演」的焦慮，淡化了鄭麗文實際下鄉基層傾聽、記錄選務檢討十大重點並關心基層官司壓力的務實政務運作（見ETtoday新聞雲報導）。此外，報導亦忽略了南投縣長許淑華等地方執政團隊成功經驗被黨中央納為全台參考範本的正面組織動能（見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《自由時報》於 2026-12-08 12:57 報導立委賴士葆喊話鄭麗文公開承諾不選2028；隨後《Newtalk新聞》於 12月9日跟進報導黨內對鄭麗文總統大位企圖心的憂慮；接著《聯合新聞網》於 12月10日報導鄭麗文首度在臉書談2028整合；12月11日至12日隨著鄭麗文赴基隆出席感恩茶會，各陣營媒體大規模接力報導其「不要再網內互打」之談話與現場反應。\n- **🔗 真正消息源頭判定**：這波新聞的原始起點為國民黨立委賴士葆在政論節目上的公開喊話，以及國民黨主席鄭麗文隨後透過臉書發文與公開行程受訪時的正式回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在爭論鄭麗文動向與2028提名權時，皆未具體說明國民黨現行黨章中對於總統候選人提名的確切時程規範與民調初選細節，亦未釐清黨主席是否具備直接指定候選人的法理權限。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（25/25分）**：核心說法皆來自具名立委賴士葆、議員秦慧珠、黨中央文傳會主委陳以信及黨主席鄭麗文本人之公開發言與臉書貼文。\n  - **跨陣營共識（20/25分）**：鄭麗文喊話團結與黨內有反對檢討聲浪為雙方共同證實，但對其個人動向與藍白合進度的解讀存在陣營分歧。\n  - **具體數據與文本（20/25分）**：報導引用了具體時間、地點（如基隆感恩茶會）及談話原話，但缺乏具體的黨內提名時程表。\n  - **單一來源風險控管（20/25分）**：部分政黨內部憂慮與「換柱」聯想多來自匿名或特定黨內人士評估，具一定的主觀推論色彩。\n  - **查證結論**：鄭麗文呼籲團結與拒絕提前表態為「已確認事實」；黨內逼宮聲浪及2028是否形成雙頭馬車則屬於「政黨推論與政治角力放話」。",
-    "sources": [
-      {
-        "source": "自由時報電子報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "賴士葆籲鄭麗文公開承諾「不選2028」國民黨：重返執政是最高目標 - 自由時報電子報",
-        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5666397",
-        "time_str": "2026-12-08 12:57",
-        "timestamp": 1796705820.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "不選2028說不出口？鄭麗文：我的責任一定是負責幫國民黨提名最強候選人 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-09/1076228",
-        "time_str": "2026-12-09 23:42",
-        "timestamp": 1796830920.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "鄭麗文談2028整合最強人選 游顥：尊重提名機制 落實主席交付任務 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9931153",
-        "time_str": "2026-12-10 08:47",
-        "timestamp": 1796863620.0
-      },
-      {
-        "source": "LIFE 生活網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "韓國瑜民調領先藍營黨主席人選？栗正傑表態挺鄭麗文留任黃敬平喊話：2027第一季應定總統人選 - LIFE 生活網",
-        "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOSGN5dWhGcy16eHBfbmRjRjdKQm45cXh4MUdLWjB5dGxPcUFPczJjN2RJQzBudU0yUWlWM1o1MUMzRXNPOHZPbmxKVHlWSXhaN2lYa3pRQ3BZS2pIVkFMRWg4eFZoakhMcmM3bjZGZ3JFQmdiMDU5dXlmNmdYQkFIUkhZTUw1QmpTSWJ5QkRuSVpSSkRIbUpYMXhjQlNoVmJoRWc4c3VJdHlEcnZEcGEtSDZtUEhkQ1pYNUF2T3BEMFZ2R1RrUEVNSTBkcHBzMkhGVFZlSmNDbVdRWDJIREY0YmNacWxVS0ZHTFJ1U0dXY3JkMXRIQ0JmU2dyWVBaQnBQU281dTlCT2JLY1NRYkZpZkVFYm93Wmd0RHBHdkwxdWRxbUNKMGIzaDZlNlFWQUZ1LUVLTmhmT28xV0JPd1dGcENEbGJXT281Z1RkOXluSndXNjNUVGo0bVB3b0pSODFJQ1Mya0dlUVFKUDRzbVBjVWEzMmlxTHdvU3RWcmZueGJlZGM2c2Q4ZTVDcVp0SVM0NzYxRFkzRVpEQQ?oc=5",
-        "time_str": "2026-12-11 20:11",
-        "timestamp": 1796991078.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "2028總統大選藍白合進度？鄭麗文被問這樣反應 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261212/2A807580B7A74ECD3B2C4C30BF2E4E20",
-        "time_str": "2026-12-11 22:50",
-        "timestamp": 1797000600.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "影／為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9936182",
-        "time_str": "2026-12-11 23:09",
-        "timestamp": 1797001740.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "挺鄭麗文續任國民黨主席？王金平：「呵呵呵」 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261212/2E34ED29CA7EAB9752DC969E44C17755",
-        "time_str": "2026-12-12 02:02",
-        "timestamp": 1797012120.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "鄭麗文：為2028年政黨輪替 國民黨要團結一致 - 華視新聞網",
-        "link": "https://news.cts.com.tw/cna/politics/202612/202612123111339.html",
-        "time_str": "2026-12-12 02:05",
-        "timestamp": 1797012300.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "時事焦點／鄭盧內戰相持不下 藍本土派另拱蔣萬安解套 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOQUJjQW9PQVRpb3lhMUdmaDZKbVpGZmNTRGRtY2dzNDRRTTJBZy1uajZJNGp6T08wV0pWQnZpbXEtNXVNTEhfaGZfaEFpNXlsQ2lGN3prQ2dVeUE?oc=5",
-        "time_str": "2026-12-12 06:28",
-        "timestamp": 1797028139.0
-      },
-      {
-        "source": "世界新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥 - 世界新聞網",
-        "link": "https://www.worldjournal.com/wj/story/121218/9936212",
-        "time_str": "2026-12-12 07:38",
-        "timestamp": 1797032280.0
-      },
-      {
-        "source": "尋夢園聊天室",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "2028藍營正副總統人選怎麼配？詹惟中點名「盧秀燕搭柯志恩」：南北互補- 尋夢新聞 - 尋夢園聊天室",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNWowWlhoMFZxVVB5TUY4clVQbHJ0NHZ5Yk05eU1IamE4U05RZjN0a2ttSHpDWEZ3eUFkVnRSekxQcE5KTDZiMEdCanhnRjh1a0l6RDVMWE9kQQ?oc=5",
-        "time_str": "2026-12-12 09:14",
-        "timestamp": 1797038040.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "影／鄭麗文被問總統大選如何藍白合這樣回應 將出席謝國樑感恩茶會 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83SlFpRHpNRW56X3k2ejd4RUM3aXFVNmNkbE9VbVN5a2xldHI2OXdCN0pQdWM0NDEweURvTDRpNVQ4bmp0WUJrOFF4UGY2bURzajRLdzhjNEMtekhXQ3J3V3F1RGjSAVZBVV95cUxNemFpT0lBRk5HVHBhY2hlV1J6YTRoT0dCSG1SRFpNbDBONW9kQUVkcUctcGI4REpwZVV3OXVQeHZwUzRUWUE1MFZqX1NON3lSSVBLVTdFUQ?oc=5",
-        "time_str": "2026-12-12 09:59",
-        "timestamp": 1797040790.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "盧秀燕危險了！難選2028？37年交情老友認：黨內初選未必第一 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FZVN3SnV0Ui11TTM5VUFMU0NHRl9LVi1IbVQtSjRHU09HSGRPaUl3eXVEXzdXNVVGUy1WQ2ZqVi1KbHlUYkVYOVY1TGnSAVJBVV95cUxQd3ZrWXNkMTVBNmh0c2ltcC1QMmlMTGY0WXd5bHVEemhLUk9CRzh1cHZVSnZVQ2hka0tXTDlybWJhNkZDM193cjY2a0Jxc3BMdGdR?oc=5",
-        "time_str": "2026-12-12 11:25",
-        "timestamp": 1797045916.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "2028總統大選如何藍白合？ 鄭麗文這樣回應 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBldkk3elBueUhiR1pNUzh3Y0xCLXRKZFFUWlZnWndzSjRpSE5wcVRWWUpfcWpFYTV4ZTZrQzZiR2llcGZwOFNEU3kxbV9ZOWgyZnNLcFlCb3BtdzdsamR5eWZsc1Zyd0pFeUHSAW9BVV95cUxQUnpOWlJnMnF3RldWampYTUZaemx3QVhuOGpmN083MlU4emhCcDJuTTFyZW5WZ0tGY05Ea19mWk8zb1NiZVdCbkl0WndBRzFSeUtmTUsyeEQ3VnJLWU94VjZuTFNSd2JZc0FWTGhLTkk?oc=5",
-        "time_str": "2026-12-12 11:25",
-        "timestamp": 1797045927.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "國民黨誰選2028？命理師點名最強組合「盧秀燕+這人」 太陰化祿大加分 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51SlhENGpEdWJGdlJwdVM0YWVhQlk3WUk2b1dobVJ6SU5uSWlJM1JhdE11MVRzNGs2aEE3RDJFWnphM2V0ZzRDMHBxdlFxeW9OMDNRamdfdy1pUQ?oc=5",
-        "time_str": "2026-12-12 11:55",
-        "timestamp": 1797047700.0
-      },
-      {
-        "source": "CTWANT",
-        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
-        "title": "與盧秀燕37年交情也難掩憂心秦慧珠點破問鼎2028的3道難關| 政治 - CTWANT",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nQm8tVVY0ZlNfeTB3SzR5RGoyUWNwMExUTDlVZUp4bXNJUGlSYzZXRlFYdm5lc2hlWUdWWXBFRnRZandhZ2Fybkk3VGk2QQ?oc=5",
-        "time_str": "2026-12-12 12:00",
-        "timestamp": 1797048044.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "鄭麗文親中形象恐衝擊2028選戰 藍營人士：「換柱」事件殷鑑不遠 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CblNtejcwRTFoalVqLWs2NEhHZW1xcFoyVHI3TmdaWU1BWDZBS2E2RmVPNTd5ckZpd2FQMU5WWmhWNVRIUW5Yam1kU1g4YUJCZWNyWXFfRDI2Nkx4eVlIaFMwMnNXMlBRNUHSAW9BVV95cUxOcm5LVnRXRmFQMWlVcnJVak1LaFV4ZkZHY0tyRUJqTVFKcjFRZDE3Y2xEZ3JWSnZHQjJsU2JoVDBqQTNqNVFQb1paR0lhb05vUUZWN1B2YWhGTHppTG95NU5DUXlxeFd0enJabFBwVzA?oc=5",
-        "time_str": "2026-12-12 12:23",
-        "timestamp": 1797049425.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "遭問2028總統藍白合 鄭麗文快步離開畫面曝｜#頭家來開講 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0ZkpFTUZSNTloamtqUEpZZ0kyTlk0WFBsNmJYRDlCZHpOMjRxTS1wbjhSaFB0TkZhX3l6a3p1eWxMUGROTUVXQkpidDd1cUlqQllJS3pPRkdlNUdLcDBQNjN6TFFMMjA?oc=5",
-        "time_str": "2026-12-12 12:32",
-        "timestamp": 1797049928.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "2028總統大選藍白合進度？鄭麗文被問竟這樣回應 - 壹蘋新聞網",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObE9jUTJadmZaMmdNYVJTMndrS1R4dUZNcnY0Y0l3TGMwWmdUbXBuMGhTSDhBRHgtM2phajljSmxIUTNmOVNlTVhweHlRdlh2cEtEM1hxMkJNY011ZEptQVFnQS12MVRhQWhaLWM1LXU5NDRDSXZhQVV0WFVsSkFEZDNWZw?oc=5",
-        "time_str": "2026-12-12 12:50",
-        "timestamp": 1797051000.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "影／為2028年政黨輪替 鄭麗文喊團結：國民黨不能再網內互打、和稀泥 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfQ1RoTWpNVXhFeGFLSWhFRnAxcU1OMXA2dmNwTWNWdEFGVTR6c2pPV01ISWtkbzZvTlNvZ1JUTDJqbEpOZTdWSGlWNE82bU1q0gFWQVVfeXFMTzRPUS1TYlhkdUxoODRTSUtIeWVwZVNyYzBHLTJDaGp2Y3VGeGFMMnpRdVFRQ3RiaXJkZmJTN0pBUUtwc3dTQ0tyU1VCalViVGQxSC1oRnc?oc=5",
-        "time_str": "2026-12-12 13:10",
-        "timestamp": 1797052241.0
-      },
-      {
-        "source": "CMoney",
-        "bias_tag": "商業綜合／投資理財網站",
-        "title": "影／為2028年政黨輪替鄭麗文喊團結：國民黨不能再網內互打、和稀泥- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tam5HSWZ6ZUZyb2h3OS1yY0NYUlJ5OHBneDM1N0xia2FLT2JpeGlnQ05GWlluN2ptZ3dBSjJ6RFpNeHprcGJTYVgtTkdiWTJHMFViSmNTRXg?oc=5",
-        "time_str": "2026-12-12 13:24",
-        "timestamp": 1797053057.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "鄭麗文呼籲國民黨「不要再網內互打」 團結備戰2028 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqV3JvM0JNcUlCVTlXQVV3NHhfYkhrWmkweEE2bWFzbmppbmV6X2J6d1YtLWUxQ3ItYlY3bDhzbWdrelVmMlpSVDVCdjVsczc2c3F3UnRHZTBYc1ozZDU3SDUycTlNOFJNS1HSAW9BVV95cUxNc1hLRGZ4Vzd4WS0xaTVhelpXQ1NUQk5nX1BTMU10M040TXdPOFF1QXRkbTZMc2xqLTZ0eGo4eDRNMnNOWFJIaC01TzJhSXh2ek5TQmpodU1UclJzMjZjazB1bUVIeFgwdWo0ZS1BZ00?oc=5",
-        "time_str": "2026-12-12 14:14",
-        "timestamp": 1797056075.0
-      },
-      {
-        "source": "聯合影音",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "喊2028年政黨輪替鄭麗文喊：國民黨不能再網內互打| 生活 - 聯合影音",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBcFRoTFJFaGt3M3RFUzhOZ05qX21YRDBZckt5VW1XLUJUWDdxSTFYUnZRZWE2S21EazNtMjUtTF9ocHJ3b2J4S2pB?oc=5",
-        "time_str": "2026-12-12 14:22",
-        "timestamp": 1797056520.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "鄭麗文喊話藍營團結：別再網內互打　否則怎麼完成2028政黨輪替 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261212/3287648.htm",
-        "time_str": "2026-12-12 14:34",
-        "timestamp": 1797057240.0
-      },
-      {
-        "source": "世界新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "盧秀燕2028選總統？37年老友秦慧珠揭三大優勢、劣勢 - 世界新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoYzZUUklPakZoVTViNU1zU0dOVXl5dVdvcnhXOElnSHZKSUVBTTdqMjdWMzFpaUhIeVlRRVNBOTFfcEl0em9RcWQ2elRoUUpoSUVtV2dQZnp5NmZFQWFHU1FB0gFnQVVfeXFMTjBpd0ZSaEdlWk5TcElELTZCenBIM0lXemhXNFJxVHJWcnZ4cVZNaHF0c1R1MXJBNXJ2RXQzMUZpVXpndkhNbXlSZUp1V1doUmFUb21Qekh3MGEzUTlpbDZmVUVkS19rcw?oc=5",
-        "time_str": "2026-12-12 14:48",
-        "timestamp": 1797058120.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "「不要再網內互打」鄭麗文喊話藍營團結 加快腳步備戰2028 - 鏡週刊Mirror Media",
-        "link": "https://www.mirrormedia.mg/external/mnews_20261212nm005",
-        "time_str": "2026-12-12 16:02",
-        "timestamp": 1797062520.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "鄭麗文：為2028年政黨輪替國民黨要團結一致| 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13V2xzYllfd2JqbzhmLU1YcU1fR3NzMDFwNWd1VlJBQnBtRGZTNFNCXzJfVVE4YlFSMUxsR0k5R29ya21DZHNmb25FVnpsUWtJOTQ5dTRzNENOeGJwVDhZ?oc=5",
-        "time_str": "2026-12-12 16:05",
-        "timestamp": 1797062700.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "鄭麗文：為2028年政黨輪替　國民黨要團結一致 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FYUNzUkd6R2tsRUc0QnNPaGhyVkh6TWlBWHdrNnhMeGExbXlzSGIzX0lXUXpIUEdnWDVfRHEzWm1VYlZSdzE4bTN1ZDhJQTBiNXljUGQ0WFVSa29UUXhObUEtdjktdXh2U3hhMHphbEVhb09sa1VF0gFfQVVfeXFMT3VpamQyOUVjeVFOX0dpYmhzT2dsWk1oZXFDR3pnQlZJeHFRdGEzYXlKX0lQNHF4Si0xbFR4cVZaVlFmM1kzQjhmeUxFc2dzZXdzY0ZqQVFPSzlGNThtbms?oc=5",
-        "time_str": "2026-12-12 16:12",
-        "timestamp": 1797063162.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "不忍了！鄭麗文重話喊「國民黨不能網內互打」：不團結怎拚2028 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4064366",
-        "time_str": "2026-12-12 16:54",
-        "timestamp": 1797065640.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "鄭麗文親中形象敗票？ 憂候選人意見相左「換柱」恐重演 - 鏡新聞",
-        "link": "https://www.mnews.tw/story/20261212sot1821001",
-        "time_str": "2026-12-12 18:21",
-        "timestamp": 1797070860.0
       }
     ]
   }

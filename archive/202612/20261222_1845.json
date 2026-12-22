@@ -1,0 +1,278 @@
+{
+ "id": "20261222_1845",
+ "date_str": "2026-12-22 18:45",
+ "period": "晚報",
+ "topic": "死刑 總統府",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 3
+  },
+  "google": 34,
+  "bing": [
+   8,
+   10
+  ],
+  "bing_new": 10,
+  "relevant": 44,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 15,
+  "tried": 12,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 1,
+   "http_202": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：死刑 總統府\n**【多方對照事實摘要】**：台南殺警案二審改判無期徒刑引發社會怒火，藍營抨擊政府實質廢死。藍委羅智強爆料總統將火速槍決死囚平息民怨，消息來源指涉總統府秘書長潘孟安曾表態建議執行死刑。總統府發言人郭雅慧嚴正駁斥，強調台灣未廢除死刑且死刑合憲，2025年曾依法執行，並批立委政治操作有辱形象。\n**【議題主導陣營】**：🟦 藍營主導戰場｜藉殺警案改判猛轟實質廢死與府方回應\n**【當事人表態對照】**：\n- 🏛️ 總統府發言人郭雅慧：強調台灣未廢除死刑且死刑合憲，2025年1月曾依法執行，批立委政治操作欠缺專業。\n- 🟦 國民黨立法委員羅智強：爆料賴清德將在最短時間內槍決死刑犯平息民怨，並指消息來源為秘書長潘孟安。\n- 🟩 民主進步黨／相關民代：批評國民黨利用社會悲憤進行政治動員，並指國民黨過去曾以廢死為長遠目標。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 聯合新聞網、中時新聞網、TVBS新聞、中視全球資訊網、UDN | 聚焦殺警案二審改判引起的民憤，抨擊民進黨政府實質廢死，並質疑潘孟安表態建議執行死刑只是「假慈悲」（見中時新聞網報導）。 | 民進黨政府長期實質廢死，官員表態僅為平息民怨的政治卸責。 |\n| 泛綠傾向 | 鏡週刊、三立新聞、Newtalk新聞、太報 TaiSounds、鏡報、自由時報 | 強調羅智強爆料「總統將執行死刑」為錯誤操作，府方嚴正駁斥其欠缺專業、有辱立委形象（見Newtalk新聞報導）。 | 藍營民代為求政治聲量扭曲司法議題，台灣法治程序一直都在嚴謹進行。 |\n| 公媒／通訊社與商業綜合 | 鏡新聞、台灣好新聞、遠見雜誌、FTNN 新聞網、東森新聞、中央廣播電臺、翻爆、世界新聞網、震傳媒、NOWnews今日新聞、壹蘋新聞網 | 平實報導殺警案改判、羅智強與潘孟安的對話爭議，並詳細引述總統府發言人郭雅慧強調「2025年曾執行死刑」的說法（見FTNN新聞網報導）。 | 事件核心在於司法判決與行政執行的程序交鋒，各方說法並陳。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對潘孟安在立法院表示「會建議總統執行死刑」，泛藍媒體（如中時新聞網）切入角度為批評此舉是「假慈悲、轉移焦點」，質疑無法改變現狀；而泛綠與部分綜合媒體（如鏡週刊、鏡新聞）則將焦點放在羅智強據此推論「總統將火速槍決」並遭到總統府反擊「有辱立委形象」的政治攻防上。\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：國民黨藉台南殺警案二審改判之民怨主導「實質廢死」與質疑府方執行的攻防戰場；總統府則透過發言人迅速反擊，強調未廢死與2025年曾執行死刑，試圖將焦點導回法治程序與批評在野黨政治操作。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：未提及法務部在2025年1月16日曾依法執行死刑之具體紀錄（見FTNN新聞網報導），亦未報導台南高分檢已針對殺警案改判提起第三審上訴的司法程序進度（見鏡新聞報導）。\n- **只看泛綠媒體的受眾盲點**：未詳細整理歷任總統（如馬英九任內執行33人、陳水扁32人、蔡英文2人）執行死刑的人數統計與比較（見TVBS新聞、遠見雜誌報導），亦未呈現國民黨立委江啟臣等人對於反對廢除死刑的具體民調數據與訴求（見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-22 00:00由遠見雜誌與鏡週刊率先發布殺警案背景與羅智強爆料；清晨至上午，聯合新聞網、中時新聞網、FTNN新聞網、東森新聞等跟進府方回應；下午三立、Newtalk、自由時報等綠營媒體持續擴散府方批羅智強「有辱立委形象」的立場。\n- **🔗 真正消息源頭判定**：國民黨立委羅智強於個人臉書與社群平台之公開貼文，以及總統府秘書長潘孟安在立法院接受立委質詢時的公開答詢。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水攻防中，均未深入探討現行憲法法庭判決對於死刑科刑程序設定的極度嚴格條件（如一致決等），導致實務上判死與執行的門檻高懸，並非單一總統或法務部長可任意在短時間內決定執行。\n- **🛡️ 消息可靠度評分**：76分\n  - **具名來源（20/25分）**：總統府發言人郭雅慧、立委羅智強皆具名發言，但羅智強引述之「總統將在最短時間內槍決」屬政治推論。\n  - **跨陣營共識（20/25分）**：殺警案改判無期徒刑、潘孟安在立院答詢表態、府方回應內容跨陣營皆有報導，具高度事實共識。\n  - **具體數據與文本（18/25分）**：提及2025年1月16日曾執行死刑、歷任總統執行人數等數據，但死刑犯確切執行時間仍屬未定。\n  - **單一來源風險控管（18/25分）**：羅智強稱「總統將火速槍決」之消息來源基於潘孟安「強烈建議」之推論，帶有政治口水色彩。\n  - **查證結論**：台南殺警案二審改判無期徒刑與潘孟安在立院表示「建議執行死刑」為已確認事實；至於總統將「火速槍決死刑犯」則屬於在野黨立委的政治推論與攻防。",
+ "sources": [
+  {
+   "source": "遠見雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "台灣上次執行死刑是何時？台南殺警案簽兩公約不能判死？歷任總統執行死刑一次看 - 遠見雜誌",
+   "link": "https://www.gvm.com.tw/article/135531",
+   "time_str": "2026-12-22 00:00",
+   "timestamp": 1797868800.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "稱總統將執行死刑 羅智強揭「消息來源」 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1959471",
+   "time_str": "2026-12-22 00:00",
+   "timestamp": 1797868800.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "潘孟安表態「建議總統執行死刑」 法務部：符合要件將依法執行 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/mnews_20261222nm004",
+   "time_str": "2026-12-22 00:00",
+   "timestamp": 1797868800.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／國民黨抨擊台灣實質廢死 郭雅慧：台灣沒有廢死，死刑合憲 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9955824",
+   "time_str": "2026-12-22 02:27",
+   "timestamp": 1797877620.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "海納百川》潘孟安會建議執行死刑？ 假慈悲罷了（孫榮富） - 中時新聞網",
+   "link": "https://www.chinatimes.com/opinion/20261222003661-262110",
+   "time_str": "2026-12-22 03:04",
+   "timestamp": 1797879840.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "殺警案二審逃死惹議！藍營轟實質廢死 總統府反駁：2025年曾執行死刑 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/607464",
+   "time_str": "2026-12-22 04:10",
+   "timestamp": 1797883800.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "稱「總統將在最短時間內執行死刑」羅智強：消息來源是潘孟安 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/society/586876",
+   "time_str": "2026-12-22 07:23",
+   "timestamp": 1797895380.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "殺警案台南高分檢上訴 總統府：司法應回應社會期待 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261222sot0854002",
+   "time_str": "2026-12-22 08:54",
+   "timestamp": 1797900840.0
+  },
+  {
+   "source": "中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "殺警案二審逃死掀論戰 總統府：台灣未廢死、去年1月曾執行死刑 - 中央廣播電臺",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1059013",
+   "time_str": "2026-12-22 09:05",
+   "timestamp": 1797901500.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "兩公約後美日執行上千死刑 洪孟楷：執政10年還找馬維拉 沒斷奶？ - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9954784",
+   "time_str": "2026-12-22 10:31",
+   "timestamp": 1797906660.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "兩公約成免死金牌？歷任總統執行死刑一次看 他8年賜死33人居冠 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4068826",
+   "time_str": "2026-12-22 13:13",
+   "timestamp": 1797916380.0
+  },
+  {
+   "source": "翻爆",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "殺警案逃死 潘孟安：會建議總統執行死刑 - 翻爆",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1SFdWeUhIN2lhdnBDNGNqSE9pakxVYlNIdEY1dkh1YTN6NzRaYVNHakdnWW1ob2tCb1U5cjhHYjd6bTdiUmZ0dGp0dnlOR2M?oc=5",
+   "time_str": "2026-12-22 14:16",
+   "timestamp": 1797920166.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "殺警逃死 藍委批政治判案 總統府秘書長：建議總統執行死刑 - 世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lNTlRRkJzWTdIYUtVQnJwWndMU2ZVMzNsTEExRHRjVUlhei1NeWFXSnAzZTRjM28xTjNLWXE4enZuejZvdzlIamlEbzF2ZFBYenV6UjU2WEhFek1ROTZobkxB0gFnQVVfeXFMTW1KdndsS3lZZmVycDdPR0N2LVFsZXZHTXVILXhmekg3NmNheXVIMWVRXzk3VWpkbFhlWlpxVzBTdnRrM1BNcFFZRGtpWHZkQ3B1OUwxRzFoVHRVN09JdDlUOXE4RjMtbw?oc=5",
+   "time_str": "2026-12-22 14:29",
+   "timestamp": 1797920940.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "潘孟安表態「建議總統執行死刑」 法務部：符合要件將依法執行 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XY0VhdzltS0V2UkU2RUJjdlB2ZUxQak14UVhuMlVMS0FXX1JwNTdoaTN6eXVNc0VRUWZ4TVRtRDRlYkxxX1N3RVNKOS14bmdQcGc?oc=5",
+   "time_str": "2026-12-22 14:30",
+   "timestamp": 1797921015.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "喊「賴清德將執行死刑」挨轟　羅智強曝消息來源反擊：難道他在騙人？ - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBNlM5QV9vU3dwcTNwaGlucXFTY3pGUksxbFpSNWo0eEExZmVDVjRSbDlEZTlicU9rXzBPbXZsaTBWdUFTRTJDMdIBTEFVX3lxTE9JUmhTbi1kMDFpQUNwaEFyQ0tkTjVoLTNMdk1LXzcxTjl2WmtVUG5sWkotTEM1UjVUc0ttc3B2ZzlKaDBqdktFVS05cEM?oc=5",
+   "time_str": "2026-12-22 14:40",
+   "timestamp": 1797921600.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "稱賴清德將執行死刑遭總統府駁斥 羅智強再槓：消息來源就是潘孟安 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90U0NlczdEajZiVHhGNEJPNXJyOTIwR3dMSkU4ckY5RFUtN3VVekJNWFk0UDNnSjMteVZEOUFWRXcxTDhIRHNzUUVENTR5aS1TdG8wWE5YWXN0YzQ?oc=5",
+   "time_str": "2026-12-22 14:58",
+   "timestamp": 1797922736.0
+  },
+  {
+   "source": "中視全球資訊網",
+   "bias_tag": "泛藍傾向（旺中集團旗下老三台）",
+   "title": "殺警\"逃死\" 總統府喊\"要正義\"?! 蔡英文給惡徒\"三大保命符\"?!│中視新聞 20261222 - 中視全球資訊網",
+   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxObTBmX3R5Z3ljTnFnM05jNEE1Um1ublNTaUFxSGh4QkVETHgwMU1RbXZ2dWR2NDhLR2V6YnVjMTVhOFd3YUQyWnpXYmo3M2hzRFNadE9zMzVvV0tfX09vNFZJeTdiS1pXajZfRDFrckxYVy1wbGJDWUdnVmxmS0p1TzQzRXlkdk9YcTBNT1B5V0paRVNKQTU1cjJpN0ZhNXhETkY5aU0tYXhjZnZOWlBaWS1IZWZ0T2ZveHo4MEtiMEthSkg0YkVXUDN3X2ZYRUhORmVkenpQZWRjZG40Zk1xZWVkMWJuTE80bXZrMjdGcE5la0xweENQbTd1T2FsSzBYLU9vRENONkZTWFhnX2VkTmhrdDJDT01tTmx0TE0yTGhOdmdreTdKbU9YWDllMFNqOGt6bEtkSUVwV202dzZibU9uZlc0bkpZNENjRVVRRnNJVTAzMHc5Y2hoQXVualVsdmpwSG1LbHdBWGc4ZEM0ZWFwX2xJNjctNW40Vnd6SlRXMWZsVmwxYW5pZE1JbGlLdGc?oc=5",
+   "time_str": "2026-12-22 15:12",
+   "timestamp": 1797923520.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "林信吾逃死掀戰！藍批實質廢死　府：台灣沒廢除死刑「去年1月曾執行」 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HV21TVGJ1ZFQtSWhZVUJISXM4M1NhSUxNQnBqcFBmRTVSeWQzQzU0cHJVTzdYM3ByREN0TlE4SV9oQjNIWjdzY9IBTEFVX3lxTE1IYzc5OS1ZS1V2WmN0Ujd4R1FRRE04bzFVdzg4NUtnRnJmdnFEdmliczc5YTlnbE1OblhqMGFDdzc5MTdJS3F3NXIzNFI?oc=5",
+   "time_str": "2026-12-22 16:10",
+   "timestamp": 1797927000.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "殺警案改判藍轟「實質廢死」！府回擊：台灣仍有死刑去年才依法執行| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NOXc2bnIzWDJwNjdYY1JLdlJoZkllZmlwelJmY2hvcENvY2hLcDlTRkpGVU1FZC1TQkV6bEVGNGtYX3hEbzFZa2hKaVRUa1FaeVF5TFl3WXRVM2pF?oc=5",
+   "time_str": "2026-12-22 16:15",
+   "timestamp": 1797927330.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "羅智強喊「賴清德將執行死刑」消息來源是他！總統府再回擊：法定程序嚴謹 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wd1JmMWN0cGZCcld1SXhDMW1DSzRyQllUMWFpWjZJWEM5NXBBRkhZMVQxTmdiTUluRHBNOTEtMjVkeUpLTVU5R1lTREZkbFd2YzZN?oc=5",
+   "time_str": "2026-12-22 16:22",
+   "timestamp": 1797927756.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "國民黨轟「實質廢死」 府駁去年執行死刑 反批藍委欠缺專業 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6902840",
+   "time_str": "2026-12-22 16:23",
+   "timestamp": 1797927825.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／國民黨抨擊台灣實質廢死 郭雅慧：台灣沒有廢死…死刑合憲 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FUU5UY244eXZnbDRSVEdXWHFZU3JsRUMxWDUyOTRZanh6TlM3cjlPdFBqMjBBVnNtcUVKbVk2T091WnEtWjVhbFd3Tk1Tbkd10gFWQVVfeXFMT21RWHU2Z1p2UmpsV3poZkVzU3FIck9PN1NsalFYNm1ON0xhLXlmdkE3VkdORWpxNkJ3MFVyR2FiY3U5UldXOXpuRzhuU3dVd0t6RGY2S3c?oc=5",
+   "time_str": "2026-12-22 16:26",
+   "timestamp": 1797927980.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "羅智強稱賴清德將執行死刑消息來源是潘孟安 總統府：有辱作為立委的形象 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-22/1078260",
+   "time_str": "2026-12-22 16:26",
+   "timestamp": 1797928004.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台灣沒有廢除死刑 總統府：羅智強爆料有辱立委形象 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yd0ZZa0JqS1luMk1sV0N2bTRWbVNQSmhjeEhYN1FHZTRsZDVtVmxROVkwUVZQWTZUUjVaOXlqTmRfWm5aQTlIOUZXa2JhTU9IbWZYRThPVGJZc3I2NG1GSDc0N0NIYUlMSHfSAW9BVV95cUxOTVMzMGE2ZkozRE8wNUMzYzZaenRhYnRSQWZKOWMxcGtoNDJnNXJzM1hWQTg4TFVNTnVFZ0JYTVJPTmVLNzlENmhHVWhDQmd3TWItZW9jS292RllJa2NoV1pEWlJNZEVZTXJZUVZWQk0?oc=5",
+   "time_str": "2026-12-22 16:41",
+   "timestamp": 1797928910.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "藍轟實質廢死！總統府反批「欠缺思考專業」：台灣未廢死 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4068983",
+   "time_str": "2026-12-22 16:51",
+   "timestamp": 1797929460.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "羅智強稱「將執行死刑平民怨」 總統府駁：沒有廢死、死刑合憲 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261222/E677FEC26CAAA4FCF206B3113A66029F",
+   "time_str": "2026-12-22 17:03",
+   "timestamp": 1797930180.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "「台灣沒廢除死刑！」 總統府：去年曾依法執行 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwWmRzamM1aV8xeUxQc0pUWl9GenV0VDNsejRWa29qeTFUSFkzbkRiekJwSWp3aVlpTVBNX2pqZEJxQTdVWFNqTExBVGZmODZnRnJnbnlQRmpTWHNIYjZNdmRyZU53OEt2TWVkZmdn?oc=5",
+   "time_str": "2026-12-22 17:23",
+   "timestamp": 1797931421.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "民進黨：國民黨曾以廢死為長遠目標、如今利用社會悲憤政治動員 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QTW1sVDZ1UF8zM1lNaGZNT094eGpBM0d3cGRWbUMtempwekQyc0lHbnM3ZXdzNktvT3o1QjJZbEN0WDk4aGNpU2hTT1JYaXZkdVJqLWhfYkhocU0?oc=5",
+   "time_str": "2026-12-22 17:26",
+   "timestamp": 1797931579.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "林信吾殺警案再引發死刑執行議題 民進黨：國民黨曾以廢死為長遠目標 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPMDBuaVJ4SzZzZXF3dXh4UWpxczMzVnhNLTVQRGtmT3ZtU3FVa2tWdkNLUUpvMURjcE5QWW5PaF9yV1Bkb0JYS09qMGFpdHVtN0h3NF9uRXJib0Q1Ul91dW5fdHhIaDlVUmVrdHZIdWFRQkNwZlRNNGRuQ05MSVpxb296eHVaaW5LZ1hHaVBsM0x3dXF3eG5IRW90TzVfMV9JQWpmbGtxcU1EOEVUYlZxRDNjVE1hSkxKbkVnTDhwTThSMFdhVGs5THEtWDc3ZU1SdTZna0lsVWJDUzh4aUxpOTdwQVVGeEJMalN1R1NyWVZJNTI0QWtRMl9tOHlvV1FjN1drakxaMWthcE55MVhWN2JucXVUcG5CQWdhanFZdUg4aWdRcEF3Z2lJN0xWRk40R2xxb2tfVXhzTUlySEtJTFYtZmwwTnc4aG1yTDgyLXlVeU5yWnMtaHFJVFIwMXRscm5TQ3lzd05haHQtR3dnSXNteVZIdERJaTVseU1vdk95Z3pyUWVjN0xYR1JHcjlmakF0NzlZa3NpcXVqM09wMURYVzc1emRqcVI0czhCR3FmRElFTEdLbWZZUEJTQ3dyQUYtdExn?oc=5",
+   "time_str": "2026-12-22 17:40",
+   "timestamp": 1797932419.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "羅智強爆賴清德將火速槍決死囚！ 總統府批政治操作：別拿司法議題炒聲量 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNa1B6Um9ybUlXYXdDNDhUU0NsZndqdjRUQmhNRWNldHllanAya2d3N2lCNGJheHdwZjVldzMxRXhLdDJjRTlJM3NIZWtqWlM1QkVnaExjQzBqOXV4UHYzeW5SNFE3a1B0SGxTTUxHRVh4LTNJQWdHUTMtaXAxODVZaGtmWkhSeGtnMXNlc1RkLWFXZnlnbzlaeEJTS1Z3ajFSQjZ2NUpFM0tMdXpYNGcyQkRmeUZ3dUtSZ1NEVFJCRkNVUVpvT3BKQm1xNDdvTm5YM1hwYWZuLWRJTlNRMk9YS29xSDA1S291VllSOHBudFdIZ1JMR3l2LVdqZmY5NHJzVGVDUFFnM3VnMnc2N0FTQ09kMFdBOVZpNkZBNDZRVUJSeVdOMHdtZEpGaXZhekJYWVdpTkE0ZExrbHdxSmZrWFFwVDUycWdfQ2FiWEZQWTZxVUFnRjJuUWJwZnhvXzVrMGtaaWFhanRLdXRlVEhsYTl3UkZydU9LUlNHODJ0RFFDVnZCeDliU3lZdTJ2cldkUGh0Nl9HYzhuNVcyM3FOR0V5dVpSM0tMQTBROEttLWNmWUFIZG5LOXZuc0c5Ulg4TS1ZWHJkQWFVM3BNQ05PSkhSZC1scEdSZmZTYXdB?oc=5",
+   "time_str": "2026-12-22 18:24",
+   "timestamp": 1797935077.0
+  }
+ ]
+}
