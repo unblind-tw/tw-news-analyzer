@@ -1,5 +1,179 @@
 [
  {
+  "id": "20261223_0745",
+  "date_str": "2026-12-23 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "張亞中 鄭麗文",
+  "headline": "Chang Ya-chung Submits Reform Proposal to KMT Headquarters",
+  "what_all_sides_report": "Sun Wen School (孫文學校) president Chang Ya-chung (張亞中) went to the KMT central party headquarters to submit a proposal for institutional reforms. He called for the party chair to step back after the presidential primary to hand over campaign command to the presidential nominee, and proposed setting up an at-large legislator nomination committee. KMT Director of Cultural and Communications Chen I-hsin (陳以信) responded by thanking him for the input and stating that existing party rules and procedures must be followed.",
+  "missed_if_blue_only": "Green-leaning and public media reported that the KMT legislative caucus previously issued a joint statement arguing that candidates should decide at-large lists, and noted factional coordination details involving Ko Chih-en (柯志恩) and Johnny Chiang (江啟臣).",
+  "missed_if_green_only": "Blue-leaning and public media detailed the structure of the at-large nomination committee proposed by Chang Ya-chung, including representatives such as Ma Ying-jeou (馬英九), Chang San-cheng (張善政), Eric Chu (朱立倫), Han Kuo-yu (韓國瑜), and Fu Kun-chi (傅崐萁).",
+  "nobody_explained": "Neither side explored the specific amendment thresholds and procedures required under the current KMT party charter to establish Chang Ya-chung's proposed nomination committee or whether a national congress amendment is necessary.",
+  "source_trail": "Mirror Media first reported on 21 December at 00:00 that Chang Ya-chung would visit party headquarters, followed by TVBS at 12:01. Chang formally delivered the proposal on the morning of 22 December.",
+  "reliability_verdict": "Chang Ya-chung's proposal submission and the official KMT response are confirmed facts, whereas claims of a leadership oust attempt and factional maneuvers are political interpretations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "TVBS"
+    ],
+    "summary": "Emphasised Chang Ya-chung visiting headquarters to challenge Cheng Li-wun (鄭麗文) and calling for an open 2028 presidential primary alongside joint at-large nominations."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "SETN",
+     "Liberty Times",
+     "FTV News",
+     "TaiSounds",
+     "Newtalk"
+    ],
+    "summary": "Emphasised ongoing pressure to oust Cheng Li-wun, describing Chang Ya-chung's action as a direct challenge to the party leadership and calling for the party chief to surrender campaign command."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "MNews",
+     "Next TV",
+     "Knews",
+     "FTNN",
+     "The Epoch Times"
+    ],
+    "summary": "Reported on Chang Ya-chung submitting the institutional reform proposal and detailed the response from Chen I-hsin regarding adherence to party charter procedures."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "孫文學校",
+    "en": "Sun Wen School",
+    "type": "organisation",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張亞中",
+    "en": "Chang Ya-chung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "王金平",
+    "en": "Wang Jin-pyng",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 25,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 25,
+   "counts": {
+    "blue": 1,
+    "green": 13,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 25,
+   "note": "Full article text was read for 6 of 25 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "張亞中踢館鄭麗文！拋改革方案：2028總統候選人指揮國民黨",
+    "url": "https://news.tvbs.com.tw/politics/4068287",
+    "time": "2026-12-21 12:01"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "張亞中籲總統候選人統籌選戰、鄭麗文退居二線國民黨：審慎研議| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/70/316657",
+    "time": "2026-12-22 14:32"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "鄭麗文昔對手出招！張亞中拋「指揮權給總統候選人」 國民黨：感謝關心",
+    "url": "https://www.setn.com/news/1959781",
+    "time": "2026-12-22 14:17"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "獨家／鄭麗文壓力來了？柯志恩私下串聯另立共主 黃復興系統恐遭波及",
+    "url": "https://www.mnews.tw/external/mirrordaily105530",
+    "time": "2026-12-22 17:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "The Epoch Times",
+    "outlet_listed": true,
+    "title_zh": "張亞中提案「制度改革建議提案書」 藍黨中央：審慎研議",
+    "url": "https://www.epochtimes.com/b5/26/12/22/n14911926.htm",
+    "time": "2026-12-22 15:22"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Sun Wen School 補上 (孫文學校)",
+   "Chang Ya-chung 補上 (張亞中)",
+   "Han Kuo-yu 補上 (韓國瑜)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Chang San-cheng 補上 (張善政)",
+   "Johnny Chiang 補上 (江啟臣)",
+   "Fu Kun-chi 補上 (傅崐萁)",
+   "Eric Chu 補上 (朱立倫)",
+   "Ma Ying-jeou 補上 (馬英九)",
+   "Chen I-hsin 補上 (陳以信)",
+   "Ko Chih-en 補上 (柯志恩)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-23 07:45"
+ },
+ {
   "id": "20261222_1845",
   "date_str": "2026-12-22 18:45",
   "period": "晚報",

@@ -1,0 +1,237 @@
+{
+ "id": "20261223_0745",
+ "date_str": "2026-12-23 07:45",
+ "period": "早報",
+ "topic": "張亞中 鄭麗文",
+ "article_count": 25,
+ "fulltext_count": 6,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 1
+  },
+  "google": 23,
+  "bing": [
+   7,
+   10
+  ],
+  "bing_new": 6,
+  "relevant": 25,
+  "dropped": 4,
+  "relevance": "ai",
+  "fetchable": 13,
+  "tried": 12,
+  "page": 6,
+  "summary_only": 1,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：張亞中 鄭麗文\n**【多方對照事實摘要】**：國民黨主席鄭麗文面臨九合一敗選逼宮潮，孫文學校總校長張亞中22日赴中央黨部遞交制度改革建議提案書，主張總統初選後黨主席應退居第二線交出選戰指揮權，並設立不分區立委提名委員會納入黨內大老參與決議，國民黨文傳會主委陳以信則回應感謝關心並強調須依現行黨章程序辦理。\n**【議題主導陣營】**：🟦 藍營內部改革派主導｜以張亞中赴黨中央踢館並拋出交兵權與提名改革為核心焦點。\n**【當事人表態對照】**：\n- 🟦 張亞中：主張總統初選後黨主席應退居二線交出指揮權，並改組不分區立委提名機制避免少數閉門決策。\n- 🟦 陳以信：回應感謝張亞中關心建言，並強調國民黨已有完備黨章與提名辦法，改革提案須遵循現行制度程序。\n- 🟦 李乾龍：表示因行程未親接提案但有電話聯繫，強調對黨內各方提出的好建議均欣然接受。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|TVBS新聞網|聚焦張亞中踢館鄭麗文，喊話公開辦2028總統初選與不分區共同提名（見TVBS新聞網報導）。|鄭麗文成敗選眾矢之起，黨內逼宮與制度改革壓力擴大。|\n|泛綠傾向|鏡週刊、三立新聞、自由時報、民視新聞網、太報 TaiSounds、Newtalk新聞、鏡報、放言Fount Media|聚焦逼宮鄭麗文聲浪不斷，形容張亞中「明赴黨中央踢館」並呼籲總統初選後「黨魁交兵權」（見鏡週刊、三立新聞、自由時報報導）。|國民黨內亂加劇、派系角力浮現，黨中央對改革回應保守被動。|\n|公媒／通訊社與商業綜合|more-news、壹電視、知新聞、NOWnews今日新聞、ETtoday新聞雲、FTNN 新聞網、大紀元、鏡新聞、聚財網、LIFE 生活網、品傳媒|客觀報導張亞中遞交制度改革提案，詳細記錄陳以信回應「須依黨章程序、尊重制度是全黨責任」（見ETtoday新聞雲、more-news報導）。|藍營黨中央定調尊重現行制度，黨內針對指揮權與提名權出現不同意見。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對張亞中赴黨中央提案一事，泛綠媒體如《三立新聞》與《鏡週刊》多以「踢館鄭麗文」、「逼宮鄭麗文聲浪不斷」等強烈政治鬥爭框架切入；而商業綜合與中立媒體如《ETtoday新聞雲》與《more-news》則聚焦於具體提案內容與文傳會主委陳以信的回應，強調黨中央重申「須依黨章程序辦理」。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體對於張亞中提出「總統初選後黨主席交出指揮權」及國民黨回應「審慎研議、尊重制度」的核心事實描述一致。\n- **🧭 風向總評**：本時段由藍營內部改革派張亞中主動出擊設定議題，綠營媒體藉此放大國民黨內亂與逼宮氛圍，而商業綜合與公媒則著重在制度面與黨中央的回應程序。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次時段屬單邊陣營推動熱度，泛白／第三勢力尚未大規模跟進，相關政治效應多聚焦於國民黨內部。綠營與公媒報導中提及國民黨立法院黨團先前已發表共同聲明主張由參選人決定不分區名單，且柯志恩私下串聯江啟臣等立委另立共主的黨內派系運作細節，泛藍媒體報導較少深入探討此一立院與地方勢力的串聯脈絡（見鏡新聞、自由時報報導）。\n- **只看泛綠媒體的受眾盲點**：藍營與公媒報導中詳細列出張亞中提案建議的不分區提名委員會結構，包含納入馬英九、張善政、朱立倫、韓國瑜、傅崐萁等各方代表之具體名單與制度設計，部分泛綠報導多聚焦於「逼宮」與「交兵權」的政治衝突，較少完整呈現張亞中針對不分區「5＋3」合議制的技術性細節與陳以信強調依循黨章程序的法理基礎（見ETtoday新聞雲、more-news報導）。\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-21 00:00由《鏡週刊》率先披露張亞中將赴黨中央踢館；同日12:01《TVBS新聞網》跟進報導張亞中拋出的改革方案；2026-12-22上午張亞中正式前往國民黨中央黨部遞交提案，各大媒體隨即於中午至下午密集發布陳以信的回應與各方評論。\n- **🔗 真正消息源頭判定**：本波新聞源頭為孫文學校總校長張亞中於2026年12月21日主動發布採訪通知與預告，並於22日上午親赴國民黨中央黨部遞交「制度改革建議提案書」之公開採訪活動。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於黨主席交權與不分區提名權的政治角力時，均未深入探討現行國民黨黨章中關於黨主席職權與總統初選辦理辦法的具體修法門檻與程序繁簡，亦未明言若要落實張亞中的「5＋3」不分區提名委員會，是否必須先經全國代表大會修改黨章方能執行。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心說法皆來自張亞中本人公開記者會、國民黨文傳會主委陳以信及相關立委具名發言。\n  - **跨陣營共識（22/25分）**：張亞中赴黨中央遞交提案及國民黨中央回應「尊重制度」之事實獲跨陣營媒體共同證實。\n  - **具體數據與文本（20/25分）**：報導明確提及提案名稱、不分區提名委員會架構及黨團聲明時點，具備一定文本基礎。\n  - **單一來源風險控管（25/25分）**：事件為公開採訪行程，有多家媒體同時在場採訪，無過度依賴單一匿名爆料之風險。\n  - **查證結論**：張亞中赴黨中央提案與國民黨中央官方回應屬於「已確認事實」，而「逼宮」與「派系另立共主」則為政治解讀與政黨推論。",
+ "sources": [
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "不忍了！張亞中明赴黨中央踢館鄭麗文 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1959202",
+   "time_str": "2026-12-21 00:00",
+   "timestamp": 1797782400.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "張亞中踢館鄭麗文！拋改革方案：2028總統候選人指揮國民黨 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4068287",
+   "time_str": "2026-12-21 12:01",
+   "timestamp": 1797825660.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "張亞中踢館黨中央拋2改革！國民黨：感謝 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1959781",
+   "time_str": "2026-12-22 06:17",
+   "timestamp": 1797891420.0
+  },
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨回應張亞中改革提案 陳以信稱黨中央審慎研議、須依黨章程序 - more-news",
+   "link": "https://more-news.tw/799915/",
+   "time_str": "2026-12-22 09:59",
+   "timestamp": 1797904740.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "盧秀燕卸任倒數！賴士葆喊「快宣告承擔」：挺張亞中移交黨權防雙頭馬車 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1odW5tTWptM3pxT1Y5NDJiakwzU1RXZGZkeXdza0NPRi1IT0xfV01McVBSZzNmYWltU1pxMUtXZkRWVkRSNmRfZdIBTEFVX3lxTE5yaHhNWFNtZFpUZWxUbFdEcWttMjdjVnVKMmdXam5OOWhBYy1kRGhYR1g5MDRaOUFGaEZXbGxvaVo5ODJMdWNoMkphbXM?oc=5",
+   "time_str": "2026-12-22 10:31",
+   "timestamp": 1797906660.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "逼宮鄭麗文聲浪不斷！王金平：為對方設想 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50RTk0SXVJOUkxTUdza05TNnRrOGwzRVd5cXdHdlRMb05EbUlJeExHTnN2UDNpVWV0ZmpVNHBFcTkxNHFZb2Zjb2l2VkczUTYtcjhWRXBkS3pfZ241?oc=5",
+   "time_str": "2026-12-22 10:54",
+   "timestamp": 1797908040.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "逼宮鄭麗文？張亞中赴黨中央踢館 籲總統初選後交兵權 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1INGhzSDJoZXVwcFMwelZGdGpjSENrOUpCbVFrcXpsVFA4WlVSNmNuU3lhdkdUWVlyQmswc2RBZmtkZW9FNnNIOGVia1A3LWJFazZOWGlKZi1rOGkzelBhRQ?oc=5",
+   "time_str": "2026-12-22 11:15",
+   "timestamp": 1797909306.0
+  },
+  {
+   "source": "壹電視",
+   "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+   "title": "踢館鄭麗文！ 張亞中籲總統初選後「黨魁交兵權」 - 壹電視",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-22/2563015.html",
+   "time_str": "2026-12-22 12:46",
+   "timestamp": 1797914760.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "黨中央踢館鄭麗文！張亞中籲總統初選後「黨魁交兵權」 國民黨：審慎研議 - 知新聞",
+   "link": "https://www.knews.com.tw/news/EA1356DDB71FE2F6F15CD8EF41F8F490",
+   "time_str": "2026-12-22 13:59",
+   "timestamp": 1797919140.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "張亞中出手！要馬朱韓傅參與決定不分區 國民黨冷回：要尊重制度 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6902789",
+   "time_str": "2026-12-22 14:09",
+   "timestamp": 1797919775.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "鄭麗文昔對手出招！張亞中拋「指揮權給總統候選人」　國民黨：感謝關心 - 三立新聞",
+   "link": "https://www.setn.com/news/1959781",
+   "time_str": "2026-12-22 14:17",
+   "timestamp": 1797920220.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "張亞中籲總統候選人統籌選戰、鄭麗文退居二線國民黨：審慎研議| 政治焦點 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/70/316657",
+   "time_str": "2026-12-22 14:32",
+   "timestamp": 1797921165.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "張亞中拋總統初選後「鄭麗文交兵權」　國民黨冷回：尊重制度 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261222/3292835.htm",
+   "time_str": "2026-12-22 14:57",
+   "timestamp": 1797922620.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "張亞中再提黨主席讓權總統候選人 陳以信：黨中央須遵循現行規定 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/607440",
+   "time_str": "2026-12-22 15:10",
+   "timestamp": 1797923400.0
+  },
+  {
+   "source": "大紀元",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "張亞中提案「制度改革建議提案書」 藍黨中央：審慎研議 - 大紀元",
+   "link": "https://www.epochtimes.com/b5/26/12/22/n14911926.htm",
+   "time_str": "2026-12-22 15:22",
+   "timestamp": 1797924120.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "張亞中籲黨主席退居二線 國民黨：審議研議 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrNzV2X0JFMEFIY0RMeHpRekRlV3NQODBabk1FTGJMWHVKX0MtOEtRdDZXRF82V1g2NE1UOGU4U25nOVRITjhlSFhiX1dhLTlRQUpCNnN4Ync1REU?oc=5",
+   "time_str": "2026-12-22 15:24",
+   "timestamp": 1797924273.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "黨內都搞不好怎麼治理國家？張亞中親送「2028提名改革提案」內容曝光 國民黨回應了 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XeWppTTRKbnJzQTF3WG1hV0xQb0o5TWhKTGlCaGNYcDREMjJudklQOFo1Y3M0LWZBcFZDWERQLW0ydUpGaDJxWDE1VEtlMFpGYkU2a19XUERmczg?oc=5",
+   "time_str": "2026-12-22 16:01",
+   "timestamp": 1797926460.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "張亞中籲推總統候選人後「黨主席退二線」 國民黨：尊重制度是全黨責任 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTFR5eEowam1pTjdOS0tTamtveHhBZnpnNUtjcEpIZzNUMm1SV2pUM1dhSktha1FCYTFoRlA1NnJZQjBveFp4M2dKT01SNklBcXpr?oc=5",
+   "time_str": "2026-12-22 17:12",
+   "timestamp": 1797930760.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "張亞中親赴黨中央要求交出選戰指揮權！鄭麗文領導的國民黨中央正式回應陳以信強調黨章與現行制度不能踰越 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uRDR2SnhVSDFQblBuZkJ1X0REaEdtZDB5amtWN2lYQlRpWkVBN0ZPblJ2QmJXUzVScVlpUTBpNU4wUHZMSFRNZU9lRVJHa0tHUXc?oc=5",
+   "time_str": "2026-12-22 17:26",
+   "timestamp": 1797931568.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "獨家／鄭麗文壓力來了？柯志恩私下串聯另立共主 黃復興系統恐遭波及 - 鏡新聞",
+   "link": "https://www.mnews.tw/external/mirrordaily105530",
+   "time_str": "2026-12-22 17:29",
+   "timestamp": 1797931740.0
+  },
+  {
+   "source": "聚財網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "逼宮鄭麗文？張亞中提案黨中央 籲總統初選後黨主席「交兵權」 - 聚財網",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPUEhGQ2JWcm9QemZ3UHVIRmEwbWFMOElxSnZRM19zYVhMNjJvbmNaSlBOQkF3d2xKWXBEc3BDckRFRV9JbDdFQmNpem0?oc=5",
+   "time_str": "2026-12-22 18:50",
+   "timestamp": 1797936611.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盼國民黨打贏2028年大選 張亞中提案總統候選人主導指揮權、黨主席退居第二線 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQOXBEcDhUbHBFUTNRYzRFUnBkNmVwcDA1ak1MSktHMzRXM1JwU0pta3l3WDUtckdjZVpQNndPVHQ5SE94UGlvS0U3OHR4LWVTdEN5bUJqX0dseUpXX3Y4WHRqRkZTYjRFMXNFSzZUcGdRVHpHXy1iZjFna2NLZ280UmtfU2xzcVRwRHFmQ25Od2xtVEhtQ2VrVmVxQlg5OVRFdXRkcy1lQXE0VTU4ZENYbVlBWlJpNF9WTFduZXp6UkRyZWJ6c21fRjFzUG50MDEtS0luUHZMcEFpaXIzaUxZMVBPYlZtX2JzTllHY0NkWEhkMXNBdldQRk5VS1JDeXJkLU1LZ0hGUmR0YzJFM1g2R2hlVU5LckdfbjNZUjdIUFV5OEprd0JuUkhMUmFxTV9TMmJtcjNldGFhZ1pOXzdvUjRGTE1MdVdCTXhpRXMzbkxLd09HRUpWTWwtQTk1VXEycXd2OGRzNDFnbzRScGc?oc=5",
+   "time_str": "2026-12-22 19:14",
+   "timestamp": 1797938050.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨回應張亞中改革提案 陳以信稱黨中央審慎研議、須依黨章程序 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kd2tGakZjYmw5TVhkeWt5RGFRRFFjelRfbXM4VHVNa3EzN2xzNjQ2alM3dGREVGFiODJKdGNZQUM3NGwzRENzWDlvTDBzcWs?oc=5",
+   "time_str": "2026-12-22 21:27",
+   "timestamp": 1797946060.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "張亞中建議鄭麗文把指揮權交給總統候選人 國民黨竟願研議 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WeWJhVzduSE5jeElqUFd0QlZQSGFJZFdKbFQxVnFHSTdYMTRQUHlkbTlYZ2VucU4yeGVrdjNfNE1IUmNEdENjeEJHa05mSkc4S1VZR0dmalpsaE9WNHQtWU93aDFjaDA3dVHSAW9BVV95cUxOeXVyS3RsMVBKb3JEVVRPa0FFSl9BMXNFZnFzQXJiVXk3eWtjLXM3UUh3MUl5ZFZsYzZtbloyd2hjakd6SmUzWUJfZ1IxU3VvZ1ZpLTBIeDZUcGJHNFVIbUJNX1IwODFnVzMyUFd4OGM?oc=5",
+   "time_str": "2026-12-23 00:16",
+   "timestamp": 1797956173.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "國民黨內亂 王金平籲鄭與黨團多溝通 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRm80S0ZfbGk0cVRDYmZWbHRHZGVxYU1CMS1TenRXVVhnbmxTQlpvbTZnY19BMldvdm9HcnQyVDMyVEhkcFlHeFVoRjNIRVFXbnNWMFo5NW5tTnl5R2lXYtIBZkFVX3lxTFB3a3hqT1VYYzVxeE15Z0tzUG9sRVZBM1N1a0ZxS21UZ19sRTByUUpGNlFfM0ttU0U3QnJyVEFZX1B0VlNYREZvNTRwSTlLcUtNemwxMTl0S2JfaUotaHZNa0JScVJVZw?oc=5",
+   "time_str": "2026-12-23 05:30",
+   "timestamp": 1797975000.0
+  }
+ ]
+}
