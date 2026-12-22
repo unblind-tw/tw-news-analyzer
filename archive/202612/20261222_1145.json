@@ -1,0 +1,277 @@
+{
+ "id": "20261222_1145",
+ "date_str": "2026-12-22 11:45",
+ "period": "午報",
+ "topic": "盧秀燕 黃國昌",
+ "article_count": 30,
+ "fulltext_count": 9,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 2
+  },
+  "google": 33,
+  "bing": [
+   8,
+   7
+  ],
+  "bing_new": 7,
+  "relevant": 38,
+  "dropped": 2,
+  "relevance": "ai",
+  "fetchable": 13,
+  "tried": 11,
+  "page": 9,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：盧秀燕 黃國昌\n**【多方對照事實摘要】**：台中市議會正副議長選舉將於25日登場，藍綠兩黨均未過半，民眾黨的3席成為關鍵少數。民眾黨主席黃國昌21日透露，台中市長盧秀燕將於22日率領藍營正副議長張清照與顏莉敏親自拜會民眾黨中央黨部爭取支持。然而，黃國昌也驚爆國民黨台中市黨部主委蘇柏興官威震天，甚至有藍營基層放話若與民眾黨合作就要跑票，導致先前差點發布的藍白聯合聲明卡關。\n**【議題主導陣營】**：⬜ 雙方陣營拉鋸｜在野陣營因地方黨部與中央溝通落差掀起波瀾，民眾黨掌握關鍵席次主導議題發動。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：證實盧秀燕將率藍營正副議長人選拜會，並痛批國民黨台中市黨部主委蘇柏興官威震天阻撓藍白合。\n- 🟦 盧秀燕：為突破議會席次未過半僵局，親自奔走並安排於22日率領黨籍正副議長人選北上拜會民眾黨爭取支持。\n- ⬜ 江和樹：樂見盧秀燕親自拜會，強調民眾黨3票將團進團出，並直言絕不考慮與民進黨合作以免2028大局垮掉。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 聯合新聞網、UDN、TVBS新聞、TVBS新聞網 | 強調盧秀燕親自奔走協調的誠意與辛苦，並引述黃國昌說法指出藍營地方黨部卡關與議員反彈的困境（見TVBS新聞網報導）。 | 凸顯盧秀燕為地方整合展現高度誠意，並點出國民黨地方黨部與基層對藍白合作的內部矛盾。 |\n| 泛綠傾向 | 民視新聞網、自由時報、鏡週刊Mirror Media、太報 TaiSounds、三立新聞網、放言Fount Media | 聚焦黃國昌砲轟國民黨中央與台中市黨部「沒要鳥我」，並搭配政論評論員譏諷黃國昌「熱臉貼冷屁股」或像「分手發限動」（見三立新聞網、鏡週刊Mirror Media報導）。 | 意在形塑藍白陣營內部矛盾加劇、國民黨根本不甩民眾黨，凸顯黃國昌政治動作的尷尬處境。 |\n| 公媒／通訊社與商業綜合 | 鏡新聞、NOWnews今日新聞、壹蘋新聞網、壹電視、震傳媒 | 平實匯整台中市議會席次結構（藍28席、綠29席、白3席、無黨籍5席），並引述民眾黨議員江和樹說法分析綠營開出條件及白營的關鍵角色（見壹蘋新聞網、鏡新聞報導）。 | 呈現三黨不過半局勢下，民眾黨握有關鍵少數的動向，以及藍綠雙方各自積極拉攏的現實政治盤算。 |\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對盧秀燕將率領正副議長拜會民眾黨一事，泛藍媒體如《聯合新聞網》側重於盧秀燕積極奔走、尋求議會穩定與爭取支持的過程；泛綠媒體如《太報 TaiSounds》與《自由時報》則放大黃國昌對國民黨台中市黨部主委蘇柏興「官威震天」的抨擊，藉此強調國民黨內部的派系與地方黨部矛盾難解。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由在野陣營的議長選舉角力主導議題設定，藍白之間的內部矛盾與地方派系角力成為各方關注焦點，綠營則藉由黃國昌對國民黨中央的抱怨擴大嘲諷藍白整合破局的可能。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營媒體詳細報導了民視、三立及自由時報等提及民進黨開出副議長「虛位以待」條件積極拉攏民眾黨的細節，見民視新聞網、自由時報報導）。\n- **只看泛綠媒體的受眾盲點**：（藍白與公媒報導詳細提及台中市議會席次分布具體數字為國民黨28席、民進黨29席、民眾黨3席、無黨籍5席，以及台北市議會民眾黨推派張志豪搭配國民黨陳炳甫的具體合作方案，見壹蘋新聞網、聯合新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月21日上午由TVBS新聞網與聯合新聞網率先發布黃國昌接受專訪內容，披露盧秀燕將於22日拜會白營及藍營地方黨部卡關的消息；隨後太報、三立、NOWnews與壹蘋等媒體跟進報導江和樹說法及綠營拉攏動態；午後至晚間，鏡新聞、壹電視與各家綠營政論專欄陸續加入鄭麗文與黃國昌互動的政治口水評論。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自民眾黨主席黃國昌於2026年12月21日接受網路節目《誰來早餐》專訪時的公開爆料與談話。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：報導多聚焦於藍白合的政治角力與口水，但對於台中市議會正副議長選舉的實際投票法規、無黨籍議員（如吳佩芸等）的具體動向與意向整合機制，藍綠雙方均未多加深究。\n- **🛡️ 消息可靠度評分**：84分\n  - **具名來源（23/25分）**：核心說法來自民眾黨主席黃國昌本人專訪發言及黨籍議員江和樹具名受訪，具名程度高。\n  - **跨陣營共識（21/25分）**：盧秀燕將於22日拜會民眾黨一事獲跨陣營媒體共同證實，但關於藍營地方黨部阻撓與跑票威脅則主要來自黃國昌單方說法。\n  - **具體數據與文本（22/25分）**：報導清楚列出台中市議會各黨派席次數（藍28、綠29、白3、無黨5）與具體拜會時間點。\n  - **單一來源風險控管（18/25分）**：針對國民黨台中市黨部主委蘇柏興「官威震天」及基層威脅跑票等指控，多數依據黃國昌單一消息來源，缺乏國民黨台中市黨部當事人的直接回應平衡。\n  - **查證結論**：盧秀燕將率隊拜會民眾黨及台中三黨不過半席次為已確認事實；至於藍營內部基層反彈與黨部主委態度，則屬於民眾黨主席對外轉述之政黨攻防與內部協調放話。",
+ "sources": [
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "盧秀燕22日拜會白營！黃國昌爆藍議員放話：與白合作就跑票 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4068246",
+   "time_str": "2026-12-21 11:17",
+   "timestamp": 1797823020.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "盧秀燕將為台中正副議長拜會民眾黨 黃國昌爆藍營地方黨部威脅跑票 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9952985",
+   "time_str": "2026-12-21 12:46",
+   "timestamp": 1797828360.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "連盧秀燕都沒輒！爆藍台中黨部威脅議長跑票黃國昌：官威震天| 政治焦點 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/70/316459",
+   "time_str": "2026-12-21 14:56",
+   "timestamp": 1797836181.0
+  },
+  {
+   "source": "三立新聞網",
+   "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
+   "title": "黃國昌轟鄭麗文「沒要鳥我」 她一句反殺 - 三立新聞網",
+   "link": "https://www.setn.com/news/1959508",
+   "time_str": "2026-12-21 15:09",
+   "timestamp": 1797836940.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "黃國昌爆盧秀燕談議長合市黨部卡關 江和樹：藍營只她沒騙過我們 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6902559",
+   "time_str": "2026-12-21 15:32",
+   "timestamp": 1797838377.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "盧秀燕明偕中市議長副議長拜會民眾黨 江和樹：會有好的結果 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9953394",
+   "time_str": "2026-12-21 15:44",
+   "timestamp": 1797839040.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "沒打電話給鄭麗文！黃國昌赴新竹喊「藍白合示範區」明會盧秀燕 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9953398",
+   "time_str": "2026-12-21 15:44",
+   "timestamp": 1797839040.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "盧秀燕明偕中市議長副議長拜會民眾黨江和樹：會有好的結果| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rcGctbENQUXlLOFRvazRrTkZYRkhPQk41Z3FwQkZDYnVqeWpZMDJNSzBnNG1fcV9HLVhkVnVRYzZPV2ctek1ySFVZTHdBYVVHTWZrZ0lNMGw?oc=5",
+   "time_str": "2026-12-21 15:44",
+   "timestamp": 1797839040.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "沒打電話給鄭麗文！黃國昌赴新竹喊「藍白合示範區」明會盧秀燕| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yLUFuZnI0LUpYcGpSWEdqMHJCb3BRRG1XYU10UV9xUUJKWjJDUGUtVkQyaV9PUkJNNDAyNm1FTUVSVE1SNHlRMnBoQXFhS3BfTnlqTFRqeWc?oc=5",
+   "time_str": "2026-12-21 15:45",
+   "timestamp": 1797839100.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "盧秀燕明與黃國昌談議長藍白合 江和樹樂觀：藍營僅她沒騙過我們 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261221/6C2442060606C9FF9237056DDA9EAF3B",
+   "time_str": "2026-12-21 15:52",
+   "timestamp": 1797839520.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "台中議長誰拿下？傳盧秀燕明帶候選人見黃國昌 江和樹1句曝盤算 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1INWdDUVpOOGphRVdEUlg4M1Q0cGZ5Y2w2THUyVkNfQXM0OUFrZ2xlcGRYcGhPWjRLVS1NcmVjVUgxT1hsZmdacVE5bXlhSXdxZ1JXUlFtZERYX0FQYmVmVg?oc=5",
+   "time_str": "2026-12-21 15:52",
+   "timestamp": 1797839540.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "黃國昌怒了！不打算打電話給鄭麗文：沒要鳥我還熱臉貼冷屁股 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NMVY1RFZFVk52am1NeGZ6WXlXVW1jRUxmVGhHRXhxZXdMa1BubFdGQ0dRUW41dVNwWFAwZm1STllrS3pENlUwTlVRcl9LUFRqOF9r?oc=5",
+   "time_str": "2026-12-21 16:11",
+   "timestamp": 1797840660.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "「恐怖情人，女生不想理你就是不想理你！」吳靜怡譏黃國昌被鄭麗文已讀不回還死纏爛打 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFS2lKNkhWd3ZWYzhDSVFEYVZjbHlRWG1ick01cG9qbW9NZXp4UnIzTFdoRVNvb0ZWcXhxR1hXWVRqRUN0UWlVQXAzRVZyakZqQmc?oc=5",
+   "time_str": "2026-12-21 16:17",
+   "timestamp": 1797841043.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "盧秀燕明拜會民眾黨！江和樹讚：藍營只有她沒欺騙過我們 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TMzJtRWxjQllFQUVoZHpnYlpTME5NamtoWTJBVkdiUEFsZWlPSkczVHVQYzNqU2NkZ0ZGclFwMF9EeGlPN2JtNGk4MEwxUXdsbXpZ?oc=5",
+   "time_str": "2026-12-21 16:26",
+   "timestamp": 1797841560.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌：未與國民黨中央聯繫 雙北借將無黨對黨協商 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZOTh3YWtvY0Naa1BsbGhYQVBjcktCdGp5UE9vQ2oyWUpGejdJZjV5djNiNzVVUUFYQTVWTDNUdW54M0RvY0otOFhwZ2g2U1Z5T0VYWWU1RVZzRzlwdnlja1c2SzRwNzFzaHfSAW9BVV95cUxPMloyVFFabm5ONEhmcXVDdkE0YnkyVHBNRmxXcEtYNWY1MktLT2hSMnU2RXdDcnJLSmR0bm5KeC05U2FnbWtrbk14S2Z2RlUzN2xaLURHYm5rSkZ2NFNmaHRiemFkYUVzbklKV1pibzA?oc=5",
+   "time_str": "2026-12-21 16:33",
+   "timestamp": 1797842032.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "盧秀燕明與正副議長拜會黃國昌 江和樹：若「綠白合」2028就垮掉了 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4ZmV0QXJiblpWd2U3WkxmV2U0Tk9qdmFUM3BMWVJqQkJKbmliV0VMeWxjN0JWbjZ2NWg4YmJkREpucjJZNDJwRmM5eTV6NHZTS1duRTlDeldXeDdlZWVLTmtaQlNvUzJJU1HSAW9BVV95cUxNSWpySHVjcWw2R25ZUFhLdHdhS0FOaDhGOVFBbGZ6aGhmM3Y2bmF5dHcxSTBPOUdhTFdXRzRxUlFNYXRuc2dnOXpnR2tZRk93aWtLc1h4TTBlTVJrWi01YVlFNURzYnk2QUI2clhnUlk?oc=5",
+   "time_str": "2026-12-21 16:33",
+   "timestamp": 1797842035.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "盧秀燕率議長拜會黃國昌爭取支持 江和樹樂見：國民黨只有她沒騙過 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90U3RxSGlrMks5eHlwcWlJMV8tdjRaNVNKRlNZRUxQOFpmdFF0aUNyRGwxQlhhbGdfMVBTYm5vSm1LZ0k5MF9jY0xpLV9mV2FXa3c?oc=5",
+   "time_str": "2026-12-21 18:04",
+   "timestamp": 1797847440.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "盧秀燕率議長拜會黃國昌爭取支持 江和樹樂見：國民黨只有她沒騙過 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYUNSOWdiOWFQUHMzbk00TGRHMVgtQ3NlODl1UmJ6UUV1blZ1WldEdmFFRTJmWThONVVYTGdFZk1sQ0tkRE1wNGdkakFVSVpPdmVZdGk1emJ5dTN3c1IwSHB0cHZiQQ?oc=5",
+   "time_str": "2026-12-21 18:04",
+   "timestamp": 1797847440.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "台中議長之爭白營3票成關鍵 盧秀燕將親會黃國昌 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261221sot1820001",
+   "time_str": "2026-12-21 18:20",
+   "timestamp": 1797848400.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "鄭盧角力「議長之戰」 藍綠2028布局升溫2／台中議長之爭白營3票成關鍵 盧秀燕將親會黃國昌 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpejFtVHdCdmRsUHI1OUNhRndRRHpCMkhkdFhublRlaklWeXFwUEx2bC1mcHQyMGREUVUweHpub014Y0xkck5qNGRCYzk3ZGdQSTlxYWNlYVc?oc=5",
+   "time_str": "2026-12-21 18:20",
+   "timestamp": 1797848400.0
+  },
+  {
+   "source": "壹電視",
+   "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
+   "title": "修補藍白裂痕談2028？ 盧秀燕22日將北上拜會黃國昌 - 壹電視",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-21/2562520.html",
+   "time_str": "2026-12-21 18:34",
+   "timestamp": 1797849277.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "【震傳媒｜新聞！給問嗎？】EP690｜不只盧秀燕？藍2028若提名侯友宜…黃國昌：可以？殺警案兇嫌二審逃死！全民觀感？康仁俊、陳敏鳳上線聊新聞！ - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHRmZfSXlxb1VveF9kVXZ5S2p2MmpGNzRzdUx1QjQwY0ttYlBtYndBNnV3WTk5SmNtZkw4VldYU0N0UlU1WTZ1VmVKRUtmbTZYeVVndDR4ZUthSTA?oc=5",
+   "time_str": "2026-12-21 18:39",
+   "timestamp": 1797849552.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "影音／四縣市議長戰握關鍵少數！ 黃國昌稱新竹藍白合示範區 盧秀燕明拜會白營 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4068531",
+   "time_str": "2026-12-21 19:01",
+   "timestamp": 1797850860.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "盧秀燕找兩次又怎樣？他譏昌一事：笑瘋了 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1959521",
+   "time_str": "2026-12-21 22:33",
+   "timestamp": 1797863580.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "2028總統大選合作黃國昌：藍白該翻篇了| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vaUpLN0pVN3hIQUhfZE5GcUd2RlB0dXc5THRSMzQtazJlVFhjeFVITTVqXzN1ZFpmc3AwZHlXa3hURDd6cmhPSUp3ZkNPb2dHT0c0ckxaODY?oc=5",
+   "time_str": "2026-12-22 00:00",
+   "timestamp": 1797868800.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "聊2028總統大選？盧秀燕帶台中正副議長人選拜會 黃國昌回應了 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxbFVyWndCTGl4aWxKQ20xY2Qybzk2YV8tOVlzQmtQWUUwVXFCeFNoRmpxRDVuNTlzT1MwT0hBYjV3VUEzdGNQQVl3QUFpXy0xbG8wMGNFR0pLaVFuQjhQcg?oc=5",
+   "time_str": "2026-12-22 09:34",
+   "timestamp": 1797903266.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "黃國昌拒致電鄭麗文 她酸：像分手發限動 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/setn_1959560",
+   "time_str": "2026-12-22 09:39",
+   "timestamp": 1797903540.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "今會盧秀燕談2028？黃國昌批國民黨台中黨部：盧媽承擔很多| 要聞 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80NjNmRzFIelhLSkdSbjhzWWRjNHhtLXdoZHByb2l4VnAyYk5qaUo5cy1id3dyQUNuTkdfd1d2NzR2ZEJROXlyLUpWYmg?oc=5",
+   "time_str": "2026-12-22 10:07",
+   "timestamp": 1797905247.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌曝盧將為中市議會龍頭保衛戰拜會民眾黨 盧秀燕笑了 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Cd1NfSnIwLWgzaG9kUG9rVmszUDJuWm1qNzhyUUJfcXJfNFhMbE8zVEU2ejFlZFN0eFZGZ3g2dnByYzVUUUNxWS1iMUFEa05sMEFFQ005TWZqcnVZVUxNbFoxdFNiWlItdlHSAW9BVV95cUxPcUVoLTRVOGZ4dUswdElRNEtTZkw4NmNDLVV5WnB4OFpSVGI1ODhPVVREbG5xbGIzZ09lRkJXYnl4SFNGSDZoZ0FMVGhhWGljQVIyYXhJVmVDSUdjaUtzMDRyLWQ4dXE4MEpEbGdqcGc?oc=5",
+   "time_str": "2026-12-22 10:59",
+   "timestamp": 1797908393.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "拜會民眾黨拚議長？台中市議會三黨不過半 盧秀燕反應曝光 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UWkN1RnRGZFpHRjBUSlFVa3lqdVJiSHBrVGlPNjVjTU9ZYWluTkZJRGJfT2R3Qjd1RFZPczFCTnU4ckFWYllDLXRzbWVNSmFNN1JyT2JHMlRmMzR1cXhUNA?oc=5",
+   "time_str": "2026-12-22 11:40",
+   "timestamp": 1797910848.0
+  }
+ ]
+}

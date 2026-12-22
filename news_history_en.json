@@ -1,5 +1,220 @@
 [
  {
+  "id": "20261222_1145",
+  "date_str": "2026-12-22 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "盧秀燕 黃國昌",
+  "headline": "Taichung Speaker Election Sparks Blue-White Talks and Internal Friction",
+  "what_all_sides_report": "Taichung City Mayor Lu Shiow-yen (盧秀燕) will lead KMT speaker and deputy speaker candidates to visit the Taiwan People's Party (TPP) central headquarters to seek support for the upcoming council leadership election. With neither major party holding a majority in the Taichung City Council, the TPP's three seats hold the balance of power. TPP chair Huang Kuo-chang (黃國昌) revealed that local KMT branch opposition and friction have complicated coordination.",
+  "missed_if_blue_only": "The details reported by green-leaning media regarding the DPP offering a deputy speaker position to actively court the TPP.",
+  "missed_if_green_only": "The specific seat distribution figures for the Taichung City Council showing the KMT with 28 seats, the DPP with 29 seats, the TPP with 3 seats, and independents with 5 seats, alongside specific cooperation proposals in the Taipei City Council.",
+  "nobody_explained": "The actual voting regulations for the Taichung City Council speaker and deputy speaker elections, as well as the specific intentions and alignment mechanisms of independent councilors such as Wu Pei-yun (吳佩芸), were not examined in detail by either side.",
+  "source_trail": "The story originated from TPP chair Huang Kuo-chang's disclosures during a morning interview on 21 December 2026, which were first reported by TVBS and UDN.",
+  "reliability_verdict": "Mayor Lu Shiow-yen's planned visit to the TPP and the three-party split in the Taichung City Council are confirmed facts. Claims regarding local KMT branch resistance and grassroots threats to defect are based on the TPP chair's statements without direct balance from the local KMT branch.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised Lu Shiow-yen's active efforts and sincerity in coordinating local support, while noting Huang Kuo-chang's remarks regarding local KMT branch hurdles and lawmaker pushback."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "Fount Media",
+     "Liberty Times",
+     "Mirror Media",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Focused on Huang Kuo-chang's criticism of the KMT central leadership and local party branches, while highlighting commentary ridiculing Huang's political positioning."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "MNews",
+     "NOWnews",
+     "Next TV",
+     "Nextapple News",
+     "Z.Media"
+    ],
+    "summary": "Detailed the Taichung City Council seat distribution and cited TPP councilor Chiang Ho-shu (江和樹) regarding the party's pivotal role and the political calculations of both major parties."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "蘇柏興",
+    "en": "Su Po-hsing",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張清照",
+    "en": "Chang Ching-chao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "顏莉敏",
+    "en": "Yen Li-min",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "江和樹",
+    "en": "Chiang Ho-shu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳靜怡",
+    "en": "Grace Wu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張志豪",
+    "en": "Chang Chih-hao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳炳甫",
+    "en": "Chen Ping-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳佩芸",
+    "en": "Wu Pei-yun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "康仁俊",
+    "en": "Kang Jen-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳敏鳳",
+    "en": "Chen Min-feng",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 84,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 10,
+    "green": 12,
+    "white": 0,
+    "neutral": 8,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 9,
+   "total": 30,
+   "note": "Full article text was read for 9 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "影音／四縣市議長戰握關鍵少數！ 黃國昌稱新竹藍白合示範區 盧秀燕明拜會白營",
+    "url": "https://news.tvbs.com.tw/politics/4068531",
+    "time": "2026-12-21 19:01"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕明偕中市議長副議長拜會民眾黨 江和樹：會有好的結果",
+    "url": "https://udn.com/news/story/125082/9953394",
+    "time": "2026-12-21 15:44"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "黃國昌拒致電鄭麗文 她酸：像分手發限動",
+    "url": "https://www.mirrormedia.mg/external/setn_1959560",
+    "time": "2026-12-22 09:39"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "黃國昌轟鄭麗文「沒要鳥我」 她一句反殺",
+    "url": "https://www.setn.com/news/1959508",
+    "time": "2026-12-21 15:09"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Next TV",
+    "outlet_listed": true,
+    "title_zh": "修補藍白裂痕談2028？ 盧秀燕22日將北上拜會黃國昌",
+    "url": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-21/2562520.html",
+    "time": "2026-12-21 18:34"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "台中議長之爭白營3票成關鍵 盧秀燕將親會黃國昌",
+    "url": "https://www.mnews.tw/story/20261221sot1820001",
+    "time": "2026-12-21 18:20"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chiang Ho-shu 補上 (江和樹)",
+   "Wu Pei-yun 補上 (吳佩芸)",
+   "Lu Shiow-yen 補上 (盧秀燕)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-22 11:45"
+ },
+ {
   "id": "20261222_0359",
   "date_str": "2026-12-22 03:59",
   "period": "早報",
