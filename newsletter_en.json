@@ -1,6 +1,19 @@
 {
  "emails": [
   {
+   "date": "2026-12-23",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_3erd2xsjjg9x9aqp0ch4e7ef14",
+   "subject": "Dec 23: Huang Kuo-chang Wins Re-election as TPP Chair amid Local Council Negotiations (+1 more)",
+   "editions": [
+    "20261223_0745",
+    "20261223_1845"
+   ],
+   "at": "2026-12-23 18:47",
+   "chars": 4562
+  },
+  {
    "date": "2026-12-22",
    "mode": "on",
    "status": "sent",
@@ -181,6 +194,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-23 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-22 18:47",
    "count": 0,
