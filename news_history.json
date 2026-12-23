@@ -1,5 +1,280 @@
 [
   {
+    "id": "20261223_1845",
+    "date_str": "2026-12-23 18:45",
+    "period": "晚報",
+    "topic": "民眾黨主席",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "google": 39,
+      "bing": [
+        7,
+        8
+      ],
+      "bing_new": 10,
+      "relevant": 49,
+      "dropped": 0,
+      "relevance": "ai",
+      "fetchable": 9,
+      "tried": 8,
+      "page": 6,
+      "summary_only": 1,
+      "fail": {
+        "http_403": 1,
+        "timeout": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：民眾黨主席\n**【多方對照事實摘要】**：台灣民眾黨主席改選結果出爐，現任主席黃國昌在同額競選下以6,141票順利連任第三屆黨主席，任期將至2030年底，較上一屆得票數減少逾兩千票。同時，民眾黨近期積極布局地方議會正副議長選舉，除宣佈藍白合作在新竹市取得共識、在台中市獲盧秀燕協助達成「團進團出」支持張顏配外，台北市則因國民黨25位議員反對讓出副議長而陷入卡關。\n**【議題主導陣營】**：⬜ 白營主導戰場｜黃國昌連任黨主席並主導地方議長談判\n**【當事人表態對照】**：\n- ⬜ 黃國昌：順利連任民眾黨主席，任期至2030年底；強調新竹與台中議長選舉藍白合作，但北市若未獲合理對等待遇不排除自推人選。\n- 🟦 盧秀燕：三顧茅廬拜會民眾黨，強調正副議長將嚴謹公正主持議事並尊重民眾黨團，促成台中藍白團進團出支持張顏配。\n- 🟦 陳炳甫：證實北市藍白正副議長密會，但經電話徵詢黨籍議員後，25人反對讓出副議長，坦言整合有難度。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|🟦 泛藍傾向|中時新聞網、TVBS新聞、中國評論新聞、風傳媒|強調在野合作重要性，如趙少康轟國民黨若吃定民眾黨「很混蛋」不理會白營訴求是因小失大（見中時新聞網報導）。|國民黨若在議長選舉打壓民眾黨將導致雙輸，必須妥善禮讓以確保藍白合作。|\n|🟩 泛綠傾向|自由時報、鏡週刊、放言Fount Media|聚焦黃國昌連任得票數較上一屆銳減逾兩千票，並質疑其過去死刑立場反覆與「昨日今非」（見鏡週刊、自由時報報導）。|黃國昌黨內聲望下滑且立場反覆，藍白在北市的議長合作也因國民黨反彈而破局。|\n|⬜ 泛白／第三勢力|民眾新聞網|以黃國昌順利連任至2030年底為核心，並聚焦其對殺警案二審改判無期徒刑的批評（見民眾新聞網報導）。|民眾黨領導核心穩定，並持續強力監督司法改革與社會治安議題。|\n|公媒／通訊社與商業綜合|美麗島電子報、鏡新聞、ETtoday新聞雲、知新聞、中央廣播電臺、mknews、FTNN 新聞網、品傳媒、NOWnews今日新聞、震傳媒、尋夢園聊天室、台灣好新聞、上報Up Media、壹傳媒|詳細記錄盧秀燕三顧茅廬促成台中藍白合，以及蔣萬安出面協調北市議長選舉但遭國民黨議員25比2反對的過程（見知新聞、FTNN新聞網報導）。|藍白地方議長合作因地制宜，台中順利過關但台北遭遇強烈內部阻力。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對台北市議會副議長選舉爭議，泛藍與商業媒體聚焦於蔣萬安與陳炳甫密會協調的過程與趙少康對國民黨內部的痛批（見中時新聞網、FTNN新聞網報導），泛綠媒體則直接點出國民黨內徵詢結果為「25人反對、2人沒意見」，強調藍白權力分配卡關與國民黨議員的強烈抗拒（見放言Fount Media報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由白營黨主席黃國昌的連任動態與地方議長布局主導輿論焦點，綠營藉由得票數減少與死刑立場質疑進行政治夾擊，藍營內部則在「是否禮讓民眾黨副議長」陷入嚴重路線拉鋸。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營媒體與公媒有報導民進黨翻出黃國昌過去簽署「暫停死刑公開信」等3大紀錄，質疑其死刑立場前後矛盾（見自由時報報導），以及國民黨內部經電話徵詢後有25人反對讓出北市副議長的具體反彈數據（見放言Fount Media報導）。\n- **只看泛綠媒體的受眾盲點**：泛藍與公媒有報導台中市長盧秀燕「三顧茅廬」親自拜會民眾黨，促成台中市藍白團進團出支持張顏配的融洽過程（見知新聞報導），以及趙少康痛批國民黨若吃定民眾黨是不理智的「很混蛋」行為（見中時新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月21日由自由時報率先報導新竹市議長選舉藍白合作有共識；22日下午知新聞發布盧秀燕拜會黃國昌達成台中藍白合之獨家/深度進展；23日清晨起各大媒體全面跟進黃國昌同額競選連任黨主席、趙少康評論北市議長局勢，以及綠營質疑其死刑立場。\n- **🔗 真正消息源頭判定**：新聞源頭來自台灣民眾黨中央委員會於23日正式公告黨主席選舉結果之新聞稿，以及各政黨與地方議會黨團針對年底正副議長選舉所進行的公開談話與密會協商。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營多聚焦於黃國昌得票數較上一屆減少兩千餘票的政治解讀，但未深入探討同額競選下黨員實際投票率偏低對黨內民主與權力結構的實質意涵；同時對於各縣市議會若因藍白談不攏而演變成綠營漁翁得利的三方對決風險，亦缺乏完整的席次連動試算。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心談話均來自黃國昌本人、盧秀燕、陳炳甫及趙少康等具名政治人物。\n  - **具體數據與文本（23/25分）**：黨主席得票數（6,141票）、北市議員反對票數（25比2）等具體數字明確可考。\n  - **跨陣營共識（22/25分）**：議長合作卡關與黨主席連任結果獲跨陣營媒體共同證實。\n  - **單一來源風險控管（20/25分）**：部分密會細節依賴特定政界人士轉述，但大體方向已獲當事人證實。\n  - **查證結論**：黃國昌連任黨主席與台中藍白合為「已確認事實」，至於北市藍白副議長談判破局與黨內反彈力道則屬「各陣營角力中的政治攻防與協商中動態」。",
+    "sources": [
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "竹市議會議長、副議長選舉 民眾黨：藍白合作有共識 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/HsinchuCounty/breakingnews/5679653",
+        "time_str": "2026-12-21 18:35",
+        "timestamp": 1797849300.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "盧秀燕3顧茅廬解恩怨！ 黃國昌稱翻頁了：民眾黨團進團出支持「張顏配」 - 知新聞",
+        "link": "https://www.knews.com.tw/news/11FA120C9C13C416F7379B4D5F5165AB",
+        "time_str": "2026-12-22 16:13",
+        "timestamp": 1797927180.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "國民黨吃定民眾黨？趙少康動怒轟「很混蛋」：用心非常壞 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261223001037-260407",
+        "time_str": "2026-12-23 00:01",
+        "timestamp": 1797955260.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "黃國昌6141票連任黨主席 任期至2030年底 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1960548",
+        "time_str": "2026-12-23 01:05",
+        "timestamp": 1797959100.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "硬起來！北市副議長「讓給民眾黨」藍營25：2反對 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261223002862-260407",
+        "time_str": "2026-12-23 05:48",
+        "timestamp": 1797976080.0
+      },
+      {
+        "source": "中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "民眾黨第3屆主席 黃國昌連任至2030年底 - 中央廣播電臺",
+        "link": "https://www.rti.org.tw/news?uid=3&pid=1059235",
+        "time_str": "2026-12-23 08:37",
+        "timestamp": 1797986220.0
+      },
+      {
+        "source": "mknews",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "民眾黨中委會通過黃國昌連任第3屆黨主席 中委選舉1月17日投票 - mknews",
+        "link": "https://mknews.com.tw/2026/12/1053708/",
+        "time_str": "2026-12-23 09:22",
+        "timestamp": 1797988920.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "黃國昌喊沒過半全包太離譜 白6席想拿副議長！藍25席不願禮讓 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95TkQzbE85dVlZN19oWUM4SkY1T0k5ZzNlUEtHUF9XSDdBQXE5eWwwUU04aXp6bm96eURBYWRqOE9BTHY3NmZ3QWMxcVNYd04tOXc?oc=5",
+        "time_str": "2026-12-23 15:43",
+        "timestamp": 1798011780.0
+      },
+      {
+        "source": "民眾新聞網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "六千一百四十一票連任民眾黨主席至2030年 黃國昌轟殺警案二審論理難解 - 民眾新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qeVZuSzlJb2lRdUZYMnRZZVpQWkdNaXRVSVNKbnM1SEZlNWpNSWNYRkp1UHhGZzlIbGhxRmxZSDV1anBoRmM3a2hEQUNEUm54ZFQ2NV83MEg?oc=5",
+        "time_str": "2026-12-23 15:45",
+        "timestamp": 1798011935.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "黃國昌狂嗆鄭麗文「不鳥我」　國民黨：黨內事多少聯繫請見諒 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02MVlRMnBpaTh1cldzOW9vbnVMdXc4eUV3b2loRDNQN1JEcldYY1F4N0VNVTBpbjhtSXVDOXJIaDdweC1qSkdSUllReDRRVUhrU2dCSk5CaHo0T0k3U2fSAUtBVV95cUxNMzBsZUwzWjAtWFlIZVB1TC1mMk8tbmY4YkNRS051d1BkME0xWWdqSXJtYUVWRHdscXdSeFpVbjVVQ3JTbGJBUlhCTXM?oc=5",
+        "time_str": "2026-12-23 15:57",
+        "timestamp": 1798012620.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "昔簽暫停死刑公開信！ 民進黨翻出3大紀錄打臉黃國昌：昨日今非又一樁 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tajZhT201NFZTSnZVWkdzR1RsM2tPcTAwdE1iS2p1OUhBWVg4MlNYSHpra3ZrOFlmQ3k4RTU2WW1ZUjQ3ZXFFaDhNQlgxVTl3V1BvMU1wZGdxSUpwaE0wZjNxV2pQVnZ4b1HSAW9BVV95cUxQSkJ4LWxlUWFVZ2xkVFE2SVF4ZjMxZ3RLbVVVYm9UM2ROLW9nUUhndjB1dV9wYWNrS3NxUWxKZzZFc1ZmOVIycjZmUC1NUWtqdXV0LTNhbXJ6LU9pOUdQWGNYNHM4NGhBSmlrcGFOQXM?oc=5",
+        "time_str": "2026-12-23 16:02",
+        "timestamp": 1798012932.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "民眾黨中央委員會通過選舉結果　黃國昌連任黨主席至2030年底 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1a0pyZVl0NXprT2RxXzN3ZUJ3WC1ISzZQZzZ5UEt3YXozUzcwbVpqUW5uLTM1aTVPMTFWVEU3NEoxSkVTcjRSVV9DM2JlUVk5RmxxSDd6dkdvVzdWNkHSAUtBVV95cUxPX2RXM3ZxUDlYZklPV2hWNjVHQjFjZ0xydkRNYmc5aEFpR2VDV3paa19nel9zblFNamJIMktOZHdIbWtCMTNlUHFZNTg?oc=5",
+        "time_str": "2026-12-23 16:10",
+        "timestamp": 1798013400.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "蔣萬安出面喬北市議會「藍白配」！陳炳甫坦言整合有難度 黃國昌揚言各推人選 - FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LZGVGNEZPMEc4dFFIbmQ2cDREVWs4U3hyS0JyaXRaSE9TakpfRXZpQTdSaUt3OXBEOVlzcHVTQkJqQ1VJQ0c4UWxtZw?oc=5",
+        "time_str": "2026-12-23 16:19",
+        "timestamp": 1798013940.0
+      },
+      {
+        "source": "品傳媒",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "民眾黨中委會通過黃國昌連任第3屆黨主席 中委選舉1月17日投票 - 品傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iQXYwU0dNbl9ZUl9LbUNOMl9LMGRkOVZ2ek5iVnJjSlZfZ0JoWTBYUlZYRWswZ2xEd2N3ZjZxc0dSbnBlYUtHbnd5cWZQMk0?oc=5",
+        "time_str": "2026-12-23 16:26",
+        "timestamp": 1798014385.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "黃國昌喊話藍別僥倖！選2028「趨近0」不是零：我們一定有人 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwX0V1ZEo0MlVrS3ExMzVFWUhiZl8xN19zRkt0RDc3QWEwYlhkaVJjdkVjdGYxVlVNWG9peGNaTEtGRmJoYVkwMmt5RTBicFBUZnRV?oc=5",
+        "time_str": "2026-12-23 16:32",
+        "timestamp": 1798014720.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "黃國昌猛批鄭麗文「不鳥我」 國民黨：黨內議題多、聯繫少請見諒 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PSE5ZZlY3Nkluc3ktd1k2ZzZOSDBvN3FGUHZkWTR0cjZHWFpTOG5lMjBrU0NJNkRQcjE5WGFBbVo1eUtKUUlJNFhTam4?oc=5",
+        "time_str": "2026-12-23 16:32",
+        "timestamp": 1798014733.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "黃國昌控新潮流開價換台中議長 何欣純競辦：幻想無法回應 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50ZzVoTFBXTG9zZFNuMzlSS3N0V3oxZnpQZFZpV051cG1zZkNFUHYzVkZHRFd5YVdSOTNNMm9nLWdMVlpKLVBkVW54bVFzdG5SbzBNYTFPalI0eGs?oc=5",
+        "time_str": "2026-12-23 16:32",
+        "timestamp": 1798014747.0
+      },
+      {
+        "source": "尋夢園聊天室",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "民眾黨拍板黨主席、黨代表選舉結果 黃國昌續任黨主席至2030年底 - 尋夢園聊天室",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04bVQ0OEMyMWZYMnhISVVONTFNMUNiaFV4X01FbEVCS0w2dG9EX0FZRUZTallidkE0NkZiWnhQNGM2RGhBdUxHSkdJNlhHc1RSVkxOMXZJVmlzUQ?oc=5",
+        "time_str": "2026-12-23 16:39",
+        "timestamp": 1798015142.0
+      },
+      {
+        "source": "台灣好新聞",
+        "bias_tag": "商業綜合／地方新聞網路媒體",
+        "title": "民眾黨拍板黨主席、黨代表選舉結果 黃國昌續任黨主席至2030年底 - 台灣好新聞",
+        "link": "https://www.taiwanhot.net/news/1157995/%E6%B0%91%E7%9C%BE%E9%BB%A8%E6%8B%8D%E6%9D%BF%E9%BB%A8%E4%B8%BB%E5%B8%AD%E3%80%81%E9%BB%A8%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%88%89%E7%B5%90%E6%9E%9C+%E9%BB%83%E5%9C%8B%E6%98%8C%E7%BA%8C%E4%BB%BB%E9%BB%A8%E4%B8%BB%E5%B8%AD%E8%87%B32030%E5%B9%B4%E5%BA%95",
+        "time_str": "2026-12-23 16:39",
+        "timestamp": 1798015183.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "藍白今晚正義守夜 黃國昌喊綠色大法官出來面對被害者家屬 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55emdmZ2pPMXpGeW5hRjVsZHhrTnBEZkpEN0VYZXBSdjB4eXBDYk1tbWJRNjRuWWt5STdOTkNvc3lIa2dsNEFFd29hYjZjajdfMVRoaVhMUm9QY0NKQndOVWpR?oc=5",
+        "time_str": "2026-12-23 16:41",
+        "timestamp": 1798015261.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "一邊踩國民黨，一邊喊藍白合 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZcHdRN1RSbDB6SEhNMU5YWWVRUXFNcWNrOXMyRWlDc3VyWjdfZnhQTXktbGlUWkU1Q25mdGFxaFA4WTFyWnFpemx3cTZDZmxJYVhkbDFhN2pFVVpIMVdEcG82SnN2T3ozMzBtSDl3VmVKOVVackVVOThB?oc=5",
+        "time_str": "2026-12-23 16:46",
+        "timestamp": 1798015590.0
+      },
+      {
+        "source": "上報Up Media",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "黃國昌轟鄭麗文「不鳥我」 藍：黨內事務多、聯繫少請見諒 - 上報Up Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBONDNTRWVBRy1Od1hEOU1aSGI3QUljbHQ5VF9xbEN3Q25Vb05mZXZTQVF5Z3RGQ0RZOTl4TXBxcVUtc3BTcjBMdGMzSHdSZFdDbVdUZWVxRzBNY1k?oc=5",
+        "time_str": "2026-12-23 16:52",
+        "timestamp": 1798015920.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "殺警案改判無期徒刑 黃國昌促修法不得假釋 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yZ19TYkRoRjhYNjQxYnlXZnNtUVJMUGtUbmJXdC14TjJXaTJfamxOOFZobnZ1NFk1QTg3bUJFQlRNbEtrYjNNSUY0Wm0xekU0eERPbmhuYjVMUUZIbkJUQXRwaHRhWHRLejEwM3pRMTZjM3VuNldCMk5R?oc=5",
+        "time_str": "2026-12-23 17:05",
+        "timestamp": 1798016712.0
+      },
+      {
+        "source": "壹傳媒",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "順利連任民眾黨主席 黃國昌任期至2030年底 - 壹傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjWGh3TXFRY195aHZQaGlWLUVLZ0pLazh6eWtMZnBqandfQlBGNW5tSF9BVVFOTXNPam1JZ25iX3JPMjFneHJLeExGTWR5czNTVE5PVQ?oc=5",
+        "time_str": "2026-12-23 17:10",
+        "timestamp": 1798017029.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "台北市藍白副議長合作卡關！國民黨25人反對、2人沒意見 民眾黨仍不排除自推人選 - 放言Fount Media",
+        "link": "https://www.fountmedia.io/article/457473",
+        "time_str": "2026-12-23 17:21",
+        "timestamp": 1798017695.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "黃國昌稱選後未獲聯繫 國民黨：盡力維持藍白合作 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ma2trMWVBVXdhcTNxRGhlRUlyMVRyWGUtSGNvbThweFlOaTNZbjdIT1RxWlNZUllOMEdneWpaUkRCbEg3NGUtUG5TZGFOTlc0NndCM1k0NXIyQ3BwMzhxZmVhSld4cEVjd3lVekNfVGx4YW1tZ0hzWF9B?oc=5",
+        "time_str": "2026-12-23 17:25",
+        "timestamp": 1798017950.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "死刑立場遭質疑反覆 黃國昌反批「認知作戰」 網友翻舊紀錄要求說清楚 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVjNDWlBHbUhmSWpVQ0xlU2pBeGZReld2VmxkYWs0ZG1wMDNTLUl5MXM4djc1UjdITmxpcjBHSVFrVndGbHQ5QjlrOHpSWktjZXRvd1hQekQwM3VxeGphTE9ELWpETjFNa3fSAW9BVV95cUxOUGtwbmQxWUtIZW85S25YVEU3SkFkQjNiUVN0T1hsSHBTNDM3dVFFdmJuaENadDJTQ2xzamctUXdSaTJkZkh2Z2Rfa0UyQUdQckJKZC1tVU1KTWgxYW1LQkV3SXF3ZWZEcDFVZEVnOTQ?oc=5",
+        "time_str": "2026-12-23 17:38",
+        "timestamp": 1798018727.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "黃國昌怒噴鄭麗文「不鳥我」 藍指黨內繁忙少聯繫：請民眾黨見諒 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaNmdBaUV5TFg1UXczSG9FRHpFY3QxMW9lT2k1aTZuWDZCajhtTGtITjB1aGNyTXNEQ3k2aUhzbG9sYmg2cnVWaFp2ckRMX3FNeUE?oc=5",
+        "time_str": "2026-12-23 17:54",
+        "timestamp": 1798019640.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "黃國昌怒噴鄭麗文「不鳥我」 藍指黨內繁忙少聯繫：請民眾黨見諒 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KTG04UHNydC1sTHd1cFZuSnBWZjFQUHJGZm5iSUtpWWNYcWRrUVZyU2RpWVlOcDg5WXB5eXVPNHBBM29hcWI3Y2NDTDFIVUU2U0YtTUdqc040MTU5TDRqc3NUNDVucG8?oc=5",
+        "time_str": "2026-12-23 17:54",
+        "timestamp": 1798019640.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "綠爆曾連署暫停死刑！黃國昌怒喊推翻憲判8打臉：忘了劉靜怡是賴清德提名的？ | 李瑋萱 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jYmszMVhoSTlaQzVwd19XNFFLY3JINllCTVNKVXpENkVNTXlYN3RIWXVIQXo5ZHR2V2lteUU3aHc1NGNMNWJ1QTIyYXJXZw?oc=5",
+        "time_str": "2026-12-23 18:24",
+        "timestamp": 1798021440.0
+      }
+    ]
+  },
+  {
     "id": "20261223_1145",
     "date_str": "2026-12-23 11:45",
     "period": "午報",
@@ -7776,283 +8051,6 @@
         "link": "https://www.storm.mg/article/11190471",
         "time_str": "2026-12-14 05:40",
         "timestamp": 1797198000.0
-      }
-    ]
-  },
-  {
-    "id": "20261213_1845",
-    "date_str": "2026-12-13 18:45",
-    "period": "晚報",
-    "topic": "賴清德 落選人",
-    "article_count": 30,
-    "fulltext_count": 9,
-    "excerpt_count": 9,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 8
-      },
-      "google": 25,
-      "bing": [
-        8,
-        8
-      ],
-      "bing_new": 9,
-      "relevant": 34,
-      "dropped": 0,
-      "relevance": "all_match",
-      "fetchable": 13,
-      "tried": 12,
-      "page": 9,
-      "summary_only": 0,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：賴清德 落選人\n**【多方對照事實摘要】**：九合一選舉落幕後民進黨展開整隊，總統兼民進黨主席賴清德於13日晚間在圓山大飯店宴請19位未能當選的縣市長及鄉鎮市長選將慰勉辛勞，共21人受邀（蘇巧慧請假、梁育慈出國），期盼選將持續深耕地方，黨中央將給予協助；行政院長卓榮泰亦出席並勉勵選將「射程有多高，目標就有多遠」（見ETtoday新聞雲、news.nextapple、風傳媒報導）。\n**【議題主導陣營】**：🟩 綠營主導議題｜賴清德圓山宴請落選人展現黨內凝聚力（見ETtoday新聞雲報導）\n**【當事人表態對照】**：\n- 🟩 賴清德：縣市長席次加倍獲支持，盼落選選將深耕地方，黨中央將全力協助（見FTNN新聞網報導）。\n- 🟩 沈伯洋：餐敘聚焦政策延續，深耕在地本是任務，目前未談入閣與2030（見風傳媒報導）。\n- 🏛️ 卓榮泰：落選選將多為一時之選，期許「射程有多高，目標就有多遠」（見TVBS新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|風傳媒、聯合新聞網、中天新聞網、UDN、TVBS新聞|聚焦於沈伯洋被問及「入閣與戰2030」的回應，以及卓榮泰的政治金句「射程有多高，目標就有多遠」（見風傳媒、中天新聞網報導）。|執政黨雖辦感恩餐宴，但實質在為2030地方選舉與中央人事佈局鋪路（見風傳媒報導）。|\n|泛綠傾向|Newtalk新聞、自由時報、民視新聞網、鏡報、三立新聞網、太報 TaiSounds、鏡週刊Mirror Media、三立新聞|強調賴清德對落選戰將的感謝與鼓勵，主打「遺珠持續深耕地方、黨中央相挺」的團結溫馨基調（見自由時報、Newtalk新聞報導）。|民進黨選後展現高度凝聚力，主席親自關懷基層並扎根地方服務（見Newtalk新聞報導）。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、壹蘋新聞網、FTNN 新聞網、知新聞、鏡新聞、NOWnews今日新聞|詳細記錄餐敘名單（21人受邀、蘇巧慧請假、梁育慈出國）與選後黨部「策略營」等整軍規劃（見ETtoday新聞雲、news.nextapple報導）。|客觀報導民進黨選後整軍的完整時程與組織規劃細節（見ETtoday新聞雲報導）。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n- 綠營與商業媒體聚焦於賴清德的「感謝與深耕地方」呼籲，強調民進黨席次翻倍的政績與未來地方佈局（見自由時報、ETtoday新聞雲報導）。\n- 藍營媒體則將焦點延伸至沈伯洋被問及「入閣與戰2030」的回應，以及卓榮泰的政治金句，凸顯執政黨內部的政治企圖與人事揣測（見風傳媒、中天新聞網報導）。\n\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實呈現沈伯洋回應入閣與2030及賴清德期盼深耕地方之談話（見風傳媒、三立新聞網報導）。\n\n**🧭 風向總評**：本期議題由泛綠陣營發動並主導，透過賴清德宴請落選人的公開談話傳遞黨內團結與地方深耕訊息；泛藍與商業媒體則藉由追問沈伯洋等人下一步動向，帶出政壇對2030地方選舉與中央人事佈局的解讀（見ETtoday新聞雲、風傳媒報導）。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍媒體多聚焦於沈伯洋動向與卓榮泰的政治金句，卻忽略了民進黨中央在選後「策略營」等具體組織整隊規劃與跨黨派人才徵詢的完整脈絡(見ETtoday新聞雲報導)。同時也較少深入探討落選選將在艱困選區的實際得票結構與地方服務能量的轉化細節(見FTNN新聞網報導)。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體集中報導賴清德對落選人的慰勉與黨中央相挺承諾，卻淡化了外界對於部分敗選區域的深層檢討與派系平衡問題(見ETtoday新聞雲報導)。此外，對於在野黨可能藉此解讀民進黨提早布局2030、鞏固權力的質疑，亦缺乏進一步的客觀評估(見三立新聞網報導)。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：ETtoday新聞雲於2026-12-12 09:09率先發布民進黨選後整軍、賴清德將邀21落選人餐敘的即時消息；news.nextapple隨後於11:01跟進細節；13日活動當天下午至晚間，各大藍綠與商業媒體（如風傳媒、三立新聞網、聯合新聞網、中天新聞網等）針對餐敘現場與沈伯洋受訪內容進行全面跟進與擴散報導（見ETtoday新聞雲、風傳媒報導）。\n- **🔗 真正消息源頭判定**：源自民進黨黨務高層與黨中央針對九合一選後規劃的公開行程釋出，並在13日圓山大飯店餐敘前由總統賴清德親自發表公開談話，以及與會立委沈伯洋受訪時回應（見ETtoday新聞雲、風傳媒報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於餐敘的溫馨慰勉與政治佈局揣測，但皆未深入說明受邀的21位落選選將中，具體有多少人將接受黨中央實質的財務、政策或組織補助，亦未具體交代落選選將是否有義務投入後續的立委補選或地方黨部改選（見FTNN新聞網、聯合新聞網報導）。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（25/25分）**：核心談話與回應皆來自總統賴清德、行政院長卓榮泰及立委沈伯洋本人具名受訪。\n  - **跨陣營共識（25/25分）**：餐敘事實、出席名單及談話內容獲泛綠、泛藍及商業媒體共同證實。\n  - **具體數據與文本（18/25分）**：有具體的受邀人數（21人）、出席人數（19人）與請假名單，但政策協助的具體細節較少數據文本。\n  - **單一來源風險控管（20/25分）**：多數媒體皆派員至圓山飯店現場採訪，非依賴單一匿名爆料。\n  - **查證結論**：總統賴清德宴請九合一落選選將及沈伯洋回應下一步為「已確認事實」；至於是否為2030提前佈局或入閣揣測，則屬於「政黨推論與媒體解讀」。",
-    "sources": [
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "民進黨選後整軍 賴清德邀21落選人餐敘慰勉 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261212/3287483.htm",
-        "time_str": "2026-12-12 09:09",
-        "timestamp": 1797037740.0
-      },
-      {
-        "source": "news.nextapple",
-        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
-        "title": "賴清德感謝為黨承擔 明晚圓山宴請沈伯洋等21落選人 - news.nextapple",
-        "link": "https://news.nextapple.com/politics/20261212/F1EB49DF115FE9324C103A3D748EB416",
-        "time_str": "2026-12-12 11:01",
-        "timestamp": 1797044460.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "賴清德宴請落選人！沈伯洋被問「入閣、戰2030」親曝下一步 - 風傳媒",
-        "link": "https://www.storm.mg/article/11190476",
-        "time_str": "2026-12-13 00:00",
-        "timestamp": 1797091200.0
-      },
-      {
-        "source": "三立新聞網",
-        "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
-        "title": "綠營落選人備戰2030？沈伯洋：深耕在地是我們的任務 - 三立新聞網",
-        "link": "https://www.setn.com/news/1955117",
-        "time_str": "2026-12-13 03:03",
-        "timestamp": 1797102180.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "宴請19位選將 賴清德：盼遺珠之憾持續深耕地方 黨中央會來協助 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/315038",
-        "time_str": "2026-12-13 03:26",
-        "timestamp": 1797103560.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "落選戰將齊聚圓山 賴清德喊話：深耕地方、黨中央相挺 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-13/1076751",
-        "time_str": "2026-12-13 03:47",
-        "timestamp": 1797104820.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "宴請九合一落選戰將 賴清德總統盼繼續深耕地方 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9937584",
-        "time_str": "2026-12-13 03:48",
-        "timestamp": 1797104880.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "影/賴清德宴請沈伯洋等落選人 卓榮泰：射程有多高！目標就有多遠 - 中天新聞網",
-        "link": "https://ctinews.com/news/items/GVxoMN4bW8",
-        "time_str": "2026-12-13 04:19",
-        "timestamp": 1797106740.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "宴請九合一選戰遺珠 賴清德：黨將助未來爭取鄉親支持、給予建設地方機會 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/604845",
-        "time_str": "2026-12-13 04:32",
-        "timestamp": 1797107520.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "賴清德宴請19名落選戰將 沈伯洋現身圓山飯店民眾飛奔搶合照 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94cWhJejJVVjFtVlItaG1Nelg0dHdxd0xoM081aTU3OHpzdXpsOTlkNnV6WHBPcm55dkhIZFBOS3BxM1FTd2p5MFJwTlQxNUUxU1J3?oc=5",
-        "time_str": "2026-12-13 16:49",
-        "timestamp": 1797151740.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "賴清德宴請失利選將 沈伯洋曝今天宴會主題 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPR3VvTS1jVW5LYTBUWHRFb2k2TFZxa2RlVkcwWER6MDcxcU9GUnBjLW5FUFUxYy1Sd1BjNzZfNGN6dVZWWFhjZ1N6ckE5Y1JnOVZRX1BhRlFMQVNRYmUtWUx2cUpSUFA4bHfSAW9BVV95cUxOMjdOVmhyNGZRMWVTN0YzYU9yaW5vWTd6U3UzMFNINjlCeEllUFRkeDNkaU5ZY0RSNVJ2YTloeEM3RUl3NGtRSWUybk40a1l5My1iRWE0ZnVSYXdvazZLLUxnTnZWVXAxaWhRMlExdXc?oc=5",
-        "time_str": "2026-12-13 17:09",
-        "timestamp": 1797152986.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／賴清德設宴慰勉綠營首長落選人 卓榮泰喊話：都是一時之選 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyWFUwTmk1S181d3Rsc2tudUMxRkc4eWxJWEhGX0lkYVY5Yi1VSHU1akk5dmR5U1ZnNVJNNjVqbThuZGRLQ2twUEswc25EblcxRmJjazhmTzZIcXg5YmFmUw?oc=5",
-        "time_str": "2026-12-13 17:20",
-        "timestamp": 1797153639.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "賴清德宴請落選戰將！備戰2030、入閣沈伯洋這樣說| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZE4xOGxzV01PNTA2QllwdWJhQUF4TThLQUlBZ1pZQm56NEZ6WS1rT0ZaSWdickx5VFZONW1JSjlEMy1ieExTS0NKdUVLNUVPMC1vMDd4MnFfQnM?oc=5",
-        "time_str": "2026-12-13 17:23",
-        "timestamp": 1797153827.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "快新聞／提前布局2030？賴清德宴請19落選戰將 沈伯洋一句話表態了 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4STdsbmwtZWo2ZC0tUFJ3WENUYlpTb1ZJZTFaTEtOZ1BTRUhfMHpreVVYLXI0UWU3Uk55M3ZmSmRTRUppeGpIbFg1clhBd3g3eVZlTnRVX0ZXSG5scEpwMA?oc=5",
-        "time_str": "2026-12-13 17:25",
-        "timestamp": 1797153948.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "賴清德宴請綠遺珠：黨會協助未來爭取鄉親支持　給予建設地方機會 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05WXJqbmtkWE1yaDNBOURPY1loX1BIMVdsQWViNloyVUxWZlRqLXNUNFhlQXktNHRQX1NDUXRDcHQxNV9sSVA1RkhYTk1Kam91dnREVFlTdnIzMUF5MWfSAUtBVV95cUxPYVMtd0tsSlFNYWVFZWFtN2k2Sl9oNlZldTBERnRuYUtZN1RNUFRhdU9YWmdhaGNYNWkwV0RYVUNrOUNvU0dxOERmOGM?oc=5",
-        "time_str": "2026-12-13 17:26",
-        "timestamp": 1797153960.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "賴清德宴請綠落選人！卓榮泰勉勵選將：你的射程有多高　目標就多遠 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnMzJHSkp6dU9LeU9UeVF0bks2eWMxbHZLc1FSVVNxWm1kS0E3UkdQVktVcEVHWktHR056ZWlCVmRVczliNnE3ZE1CenJLcVlCUW5JSGdud1pVOTdnQnfSAUtBVV95cUxQcThCbjBIb1AwVGVzYjVTdGV3aGVoSWZTZEctdUNySnZTUFNrQUczUFZBSUZiX2hCc3hZY1pubHBFNUV0MHJRQzlGRVU?oc=5",
-        "time_str": "2026-12-13 17:27",
-        "timestamp": 1797154020.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "賴清德宴請落選戰將 盼持續深耕地方、爭取鄉親支持 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SNjRoa2tSUzJrem9hOHd6MWpFOGtQTHNtdzdQR3JHRTF5SGN2RmJTX0prb2Ita01JOWZJT0t4ck8taHlwdTBWSjAzNDJCSWJJaVNz?oc=5",
-        "time_str": "2026-12-13 17:27",
-        "timestamp": 1797154020.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "圓山飯店宴請綠落選戰將！賴清德喊遺珠之憾：盼深耕地方、黨中央會給予協助 - 知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55VTFYZjVEY2tvbnNKVUNNWjVnQlB0SWNneUVBSWtkLTE0TUVzTUpPWmVTLVFrYWNUbWFRbXFVRHNxYXMxajB5STlBSGQzdmlVNXYyeWc1TzhvQi13eVNSN2txVkZMNDgzNHRvdHZwMA?oc=5",
-        "time_str": "2026-12-13 17:28",
-        "timestamp": 1797154080.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "賴清德發聲了！圓山大飯店宴請19名落選戰將 親吐1願望內容曝 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xOU9kQkRlcDZWaHF3cEx3SGhCZTFSczdrejg1YUkybUlsSTFSTktqbVIwMGRkZkdMS0VIc1NpT3BmVWFKcHUwaXU3Vk5EbklqelFqcUdEX3NLQktJTEFtTg?oc=5",
-        "time_str": "2026-12-13 17:33",
-        "timestamp": 1797154404.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "感謝付出！賴清德宴請綠營落選縣市長、鄉鎮市長候選人 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xdFA0eFVGb0g3Y3lXMkpLcmZrRzh5MV9pZEZLM0VUeFJIVU5XYUFyQ0RXYV9TNUZyNG1qMWsxaHBNRDl0SlF3em9TQ2NxV1dPdm9LVlhnQ0c?oc=5",
-        "time_str": "2026-12-13 17:36",
-        "timestamp": 1797154560.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "宴請沈伯洋等縣市長落選人 賴清德：黨中央會協助他們深耕地方 | 羅立邦 | 新聞 - 風傳媒",
-        "link": "https://www.storm.mg/article/11190472",
-        "time_str": "2026-12-13 17:38",
-        "timestamp": 1797154680.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "賴清德宴請19名落選戰將 會前曝這期許 - 鏡週刊Mirror Media",
-        "link": "https://www.mirrormedia.mg/external/setn_1955120",
-        "time_str": "2026-12-13 17:39",
-        "timestamp": 1797154740.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "落選戰將齊聚圓山賴清德喊話：深耕地方、黨中央相挺| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sV2JQdHE3dk1MbHZWc3YwZU40SUZSc1VSczlua0JEenRSeGRzbzRMV1gwbTVBYTFndGZEb3NwNFdxQWRybWljY2cwSWJtWlYyUVdSNU5NUnI1OVE?oc=5",
-        "time_str": "2026-12-13 17:47",
-        "timestamp": 1797155265.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "宴請九合一落選戰將賴清德總統盼繼續深耕地方| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vcTBBYU9NTE0tRHQxdHZQbzhyRElkVVBDdzdBNVBqb2xvMXlHak9UM1ZNU1ppazQzLXdYdE9JNE0yRlpJUEl3YmkzejB2ZVdMOFBqTlFSSHM?oc=5",
-        "time_str": "2026-12-13 17:48",
-        "timestamp": 1797155295.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "2028再戰南投立委？ 温世政赴賴清德餐敘：留地方深耕、尊重黨決議 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zUk85LUtxeVpFcjZveVNmZ3UwOVJtR1FUMDdtZUpqSlVXYlBHY2Q3NGtKRjRPRnZNOGxxRFdyTzgyb01rSXZFQU9DLThKRHhBMURYeVYtMlhjRU5sWnZaTUpBOUF1VThQMlHSAW9BVV95cUxQdUdmc3RweVJwWEZ0SVRQbXJoTGJ6UDVkREN5VURmcEs0OTNpdTVpNnpLc0JISFRIdjNVZS1PZTVOVHhBbXJUWW1vdWM0T29VallJQ01NZ3dGUnlKTmdEeFNOSnk3VlB4ZS1IZjRVc2s?oc=5",
-        "time_str": "2026-12-13 17:49",
-        "timestamp": 1797155394.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "宴請沈伯洋等19落選戰將 賴清德：將助遺珠持續爭取地方支持 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CUzVOdnJaWWtnNEZIc0lmb3JlbHRfek1NMHNQRFZpOHdfdk16cTVub0ZqRk90M2djRUpzY1pjMTY2eTJEWDg3UjhYVE4wY09BdVUxa2diZFhmdEZ3d0lhWEoyVjlWQkRpYWfSAW9BVV95cUxON1NEbWptekpqeXhHNl94RHUycHFTT0ZYZXlyMTl6dnU5RjJPM2VmVzVoN0xJcU1qVFBuNnpObzhRalFyUDVmTi1yT3V4cm96YjJ6VGpEZ0ROOHZGS18tZ01ZaVU5R1ZfekZ1VFBDeG8?oc=5",
-        "time_str": "2026-12-13 17:50",
-        "timestamp": 1797155443.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "選輸仍要致謝！賴清德宴請落選19戰將：凝聚黨內向心力 - 壹蘋新聞網",
-        "link": "https://news.nextapple.com/politics/20261213/D01F9604A6F2FA421737BE8936BD3351",
-        "time_str": "2026-12-13 18:00",
-        "timestamp": 1797156000.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "賴清德宴請民進黨落選選將卓榮泰勉勵：射程有多高、目標就有多遠| 政治 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2LXdiMUhMbEVOQl93ZXJkQzU1QTRLZkJvdno1V051SjZuTVlJaEVUdDA0NUk0N0Izc3ZhM2tJa19sV05NWjYyYw?oc=5",
-        "time_str": "2026-12-13 18:01",
-        "timestamp": 1797156060.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "賴清德宴請黨內落選人 親揭民進黨縣市長席次翻倍關鍵 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4064708",
-        "time_str": "2026-12-13 18:05",
-        "timestamp": 1797156300.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "賴清德宴請落選選將　沈伯洋被問入閣、戰2030全說了 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yMFhtSXJPeE5tWGJzWmFEVDM1dFRZUXU1VnJQeTFkSlg4UVBOaC1mQ2hROEsySlVSNXZVQWU2OW9HdUxCMkZUUWFreEnSAVJBVV95cUxPb20xUlY0RUs0d2hWMVBySUUzYjllWTFFX1NkRFo3YzNBazk1U013TnVscE9NZ3Uwa01xMnQtdFlNajJhX0dJbU9kVnBoaFhrOUZB?oc=5",
-        "time_str": "2026-12-13 18:28",
-        "timestamp": 1797157707.0
       }
     ]
   }

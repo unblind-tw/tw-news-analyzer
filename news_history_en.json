@@ -1,5 +1,179 @@
 [
  {
+  "id": "20261223_1845",
+  "date_str": "2026-12-23 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "民眾黨主席",
+  "headline": "Huang Kuo-chang Wins Re-election as TPP Chair amid Local Council Negotiations",
+  "what_all_sides_report": "Taiwan People's Party chair Huang Kuo-chang (黃國昌) has won re-election to a third term running until the end of 2030, securing 6,141 votes. Concurrently, the TPP has been engaged in local council speaker and deputy speaker negotiations with the Kuomintang, achieving a consensus in Hsinchu and securing an agreement in Taichung with the assistance of Lu Shiow-yen (盧秀燕), while facing hurdles in Taipei.",
+  "missed_if_blue_only": "Green-leaning outlets and public media reported that the DPP highlighted three past records, including Huang Kuo-chang's signing of a past open letter to suspend the death penalty, questioning his shifting stance, alongside specific polling data showing 25 KMT members opposed conceding the Taipei deputy speaker position.",
+  "missed_if_green_only": "Blue-leaning outlets and public media reported Taichung Mayor Lu Shiow-yen's personal visits to the TPP to secure a smooth agreement supporting the Chang-Yen ticket, and Jaw Shaw-kong (趙少康) criticizing the KMT's refusal to accommodate the TPP as an unreasonable and foolish move.",
+  "nobody_explained": "The missing piece no camp explained is the substantive implication of low voter turnout among party members under uncontested conditions for internal democracy and power structures, alongside a complete seat-distribution simulation for potential three-way races if blue-white talks collapse.",
+  "source_trail": "The story began when Liberty Times reported on a blue-white consensus for the Hsinchu City council election on 21 December, followed by exclusive developments from Knews on Lu Shiow-yen's meeting on 22 December, and widespread reporting on 23 December regarding the party chair election results and council negotiations.",
+  "reliability_verdict": "Huang Kuo-chang's re-election as party chair and the blue-white agreement in Taichung are confirmed facts. The deadlock in Taipei deputy speaker negotiations and internal KMT opposition remain political maneuvers and dynamic negotiations among the factions involved.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "TVBS",
+     "China Review News Agency",
+     "Storm Media"
+    ],
+    "summary": "Emphasised the importance of opposition cooperation and highlighted warnings that breaking off talks with the TPP would lead to joint losses."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "Fount Media"
+    ],
+    "summary": "Focused on Huang Kuo-chang's decreased vote count compared to the previous election, his shifting positions on the death penalty, and the breakdown of blue-white cooperation in Taipei."
+   },
+   {
+    "camp": "white",
+    "outlets": [],
+    "summary": "Emphasised Huang Kuo-chang's uncontested re-election extending his term to the end of 2030 and his criticism of judicial reform and public safety issues."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "FTNN",
+     "Knews",
+     "MNews",
+     "NOWnews",
+     "Radio Taiwan International (Rti)"
+    ],
+    "summary": "Detailed Lu Shiow-yen's efforts to secure a blue-white agreement in Taichung and Chiang Wan-an (蔣萬安)'s coordination attempts in Taipei encountering resistance from KMT councilors."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "陳炳甫",
+    "en": "Chen Ping-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 5,
+    "green": 6,
+    "white": 1,
+    "neutral": 11,
+    "unclassified": 7
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "硬起來！北市副議長「讓給民眾黨」藍營25：2反對",
+    "url": "https://www.chinatimes.com/realtimenews/20261223002862-260407",
+    "time": "2026-12-23 05:48"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "綠爆曾連署暫停死刑！黃國昌怒喊推翻憲判8打臉：忘了劉靜怡是賴清德提名的？ | 李瑋萱 | 新聞",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jYmszMVhoSTlaQzVwd19XNFFLY3JINllCTVNKVXpENkVNTXlYN3RIWXVIQXo5ZHR2V2lteUU3aHc1NGNMNWJ1QTIyYXJXZw?oc=5",
+    "time": "2026-12-23 18:24"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "台北市藍白副議長合作卡關！國民黨25人反對、2人沒意見 民眾黨仍不排除自推人選",
+    "url": "https://www.fountmedia.io/article/457473",
+    "time": "2026-12-23 17:21"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "黃國昌6141票連任黨主席 任期至2030年底",
+    "url": "https://www.mirrormedia.mg/external/setn_1960548",
+    "time": "2026-12-23 01:05"
+   },
+   {
+    "camp": "white",
+    "outlet": "民眾新聞網",
+    "outlet_listed": false,
+    "title_zh": "六千一百四十一票連任民眾黨主席至2030年 黃國昌轟殺警案二審論理難解",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qeVZuSzlJb2lRdUZYMnRZZVpQWkdNaXRVSVNKbnM1SEZlNWpNSWNYRkp1UHhGZzlIbGhxRmxZSDV1anBoRmM3a2hEQUNEUm54ZFQ2NV83MEg?oc=5",
+    "time": "2026-12-23 15:45"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Taiwan Hot News",
+    "outlet_listed": true,
+    "title_zh": "民眾黨拍板黨主席、黨代表選舉結果 黃國昌續任黨主席至2030年底",
+    "url": "https://www.taiwanhot.net/news/1157995/%E6%B0%91%E7%9C%BE%E9%BB%A8%E6%8B%8D%E6%9D%BF%E9%BB%A8%E4%B8%BB%E5%B8%AD%E3%80%81%E9%BB%A8%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%88%89%E7%B5%90%E6%9E%9C+%E9%BB%83%E5%9C%8B%E6%98%8C%E7%BA%8C%E4%BB%BB%E9%BB%A8%E4%B8%BB%E5%B8%AD%E8%87%B32030%E5%B9%B4%E5%BA%95",
+    "time": "2026-12-23 16:39"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Radio Taiwan International (Rti)",
+    "outlet_listed": true,
+    "title_zh": "民眾黨第3屆主席 黃國昌連任至2030年底",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1059235",
+    "time": "2026-12-23 08:37"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chiang Wan-an 補上 (蔣萬安)",
+   "Lu Shiow-yen 補上 (盧秀燕)",
+   "Jaw Shaw-kong 補上 (趙少康)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-23 18:46"
+ },
+ {
   "id": "20261223_0745",
   "date_str": "2026-12-23 07:45",
   "period": "早報",
