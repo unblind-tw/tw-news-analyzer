@@ -1,0 +1,271 @@
+{
+ "id": "20261223_1145",
+ "date_str": "2026-12-23 11:45",
+ "period": "午報",
+ "topic": "普發1萬",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "google": 35,
+  "bing": [
+   8,
+   9
+  ],
+  "bing_new": 12,
+  "relevant": 47,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 14,
+  "tried": 12,
+  "page": 8,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：普發1萬\n**【多方對照事實摘要】**：立法院日前通過普發現金1萬元先行動支案，行政院秘書長張惇涵23日宣布最新發放時程，規劃偏鄉民眾明年1月8日起登記，1月20日開放全民上網預登記，完成者最快1月26日即可入帳，財政部長莊翠雲預估近6成民眾可在農曆年前領到，ATM及郵局現領則因換鈔與補鈔作業規劃於年後2月15日及22日開放。\n**【議題主導陣營】**：🏛️ 行政院主導時程公布｜立法院通過先行動支案後，政院正式對外公布發放時程。\n**【當事人表態對照】**：\n- 🏛️ 行政院秘書長張惇涵：宣布普發1萬規劃偏鄉1月8日登記、1月20日全民預登記、最快1月26日入帳。\n- 🏛️ 財政部長莊翠雲：預估近6成民眾過年前可領到，因年節換鈔及補鈔考量，ATM領現規劃於2月15日年後開放。\n- 🟦 立委林德福：要求財政部盡速公布發放細節及官方網站，避免民眾受騙。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、工商時報、TVBS新聞、風傳媒、經濟日報|強調普發1萬時程底定與領取細節，並提及張惇涵談及總預算仍有94%未審議，呼籲朝野加強溝通（如風傳媒引述張惇涵說法）。|普發時程已定但總預算審查仍有未竟之功，突顯在野監督與朝野溝通必要性。|\n|泛綠傾向|鏡週刊、自由時報、自由電子報 3C科技、太報 TaiSounds|聚焦立委質詢與財政部說明（如鏡週刊報導李坤城質詢莊翠雲），並搭配防詐宣導與近6成民眾過年前領到之政策利多。|政策推動順利且近六成民眾年前可領到現金，同時須嚴防假訊息詐騙。|\n|泛白／第三勢力|匯流新聞網|以平實客觀筆觸轉述行政院秘書長張惇涵說明之普發時程與偏鄉登記規劃（如匯流新聞網報導）。|民眾關注普發時程已獲政院具體回應，焦點在於各階段登記與領取時程。|\n|公媒／通訊社與商業綜合|FTNN 新聞網、ETtoday財經雲、知新聞、tw.stock、life、hsnews、壹蘋新聞網、美麗島電子報、上報Up Media、天下雜誌、Rti 中央廣播電臺、maygoddejia.com.tw、緯來新聞網、台東最速報、中央社 CNA、NOWnews今日新聞|詳細報導發放時程、財政部長說明ATM為何不能提前領取的關鍵（如知新聞報導銀行忙換新鈔），以及詐騙防範。|發放時程與技術考量（如ATM不提前領乃因換鈔）獲得完整揭露，提供實用資訊。|\n\n**🔍 同一事實陣營框架對照**：針對「ATM領現為何不能提前至農曆年前」，綠營媒體（如鏡週刊）與商業／公媒（如知新聞、ETtoday財經雲）皆引述財政部長莊翠雲原話，指出考量春節前民眾資金需求與銀行換新鈔、補鈔作業，若同步開放ATM領現恐增行員負擔，故規劃於2月15日年後開放；藍白與其他媒體則多聚焦於整體領取時程的整理包與公告。\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆如實報導行政院公布之1月20日預登記與1月26日入帳時程。\n**🧭 風向總評**：本期議題主導權落在行政部門的政策時程公布上，跨陣營媒體多以民生實用資訊、發放時程整理包及財政部說明為主，未出現過度激烈的政治口水。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：未見綠營媒體或公媒所強調的詳細防詐提醒（如手機收到4種訊息別亂點、假網址含有gov等辨識方式）（見自由電子報 3C科技報導）。\n- **只看泛綠媒體的受眾盲點**：未見藍藍傾向與商業媒體所提及的總預算仍有94%尚未審議、政院呼籲朝野加強溝通等政治背景脈絡（見TVBS新聞、風傳媒報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月22日傍晚至夜間，聯合新聞網、FTNN新聞網與自由電子報等率先發布普發1萬時程與防詐新聞；23日上午行政院秘書長張惇涵與財政部長莊翠雲於立法院說明後，各大媒體全面跟進報導登記與領取時程。\n- **🔗 真正消息源頭判定**：行政院秘書長張惇涵與財政部長莊翠雲於12月23日立法院財政委員會及會前受訪時的公開說明與備詢。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各界聚焦於發放時程與ATM領現時間，但對於普發現金所需預算2,357億元在總預算案尚未完全三讀前之先行動支適法性與後續監督機制，報導多半僅帶過，未深入探討法理細節。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心說法來自行政院秘書長張惇涵及財政部長莊翠雲等具名閣員之公開發言。\n  - **具體數據與文本（25/25分）**：報導附有明確的日期（1/8、1/20、1/26）、預估受惠比例（近6成）及具體發放管道。\n  - **跨陣營共識（22/25分）**：發放時程與財長說明獲各陣營媒體共同報導，具高度跨台一致性。\n  - **單一來源風險控管（20/25分）**：高度依賴行政院官方釋出之規劃時程，細節仍待後續正式公告確認。\n  - **查證結論**：行政院公布之普發時程與財政部說明均屬「已確認事實」，至於各政黨對總預算審議進度的政治解讀則屬於「政黨立場詮釋」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "整理包／普發1萬要來了！10類人免登記直接入帳 領取日期、17家ATM名單一次看 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7314/9955479",
+   "time_str": "2026-12-22 19:41",
+   "timestamp": 1797939660.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "普發1萬來了！2027年1月20日啟動「全民上網登記」 26日入帳 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7314/9956989",
+   "time_str": "2026-12-22 19:45",
+   "timestamp": 1797939900.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "普發1萬要來了！1/20開放全民預登記、最快1/26領錢 ATM、郵局年後開放 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/607660",
+   "time_str": "2026-12-22 20:38",
+   "timestamp": 1797943080.0
+  },
+  {
+   "source": "自由電子報 3C科技",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬元要來了！手機收到4種訊息別亂點 網址有gov也可能是詐騙 - 自由電子報 3C科技",
+   "link": "https://3c.ltn.com.tw/news/68770",
+   "time_str": "2026-12-22 20:50",
+   "timestamp": 1797943800.0
+  },
+  {
+   "source": "ETtoday財經雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "普發1萬來了！ 財長：近6成過年前可以領到 - ETtoday財經雲",
+   "link": "https://finance.ettoday.net/news/3293471",
+   "time_str": "2026-12-22 21:33",
+   "timestamp": 1797946380.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "普發1萬年前入帳！ATM為何不能提前領？財長曝關鍵：銀行忙換新鈔 - 知新聞",
+   "link": "https://www.knews.com.tw/news/17D0006299FB32E1DD2E34E12E0988C5",
+   "time_str": "2026-12-22 21:43",
+   "timestamp": 1797946980.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "普發1萬ATM提款能否提早？ 莊翠雲給答案 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1960314",
+   "time_str": "2026-12-23 00:01",
+   "timestamp": 1797955260.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "普發1萬時程出爐！政院規劃1／20開放登記、26日可開始領取 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20261223700747-430101",
+   "time_str": "2026-12-23 00:01",
+   "timestamp": 1797955260.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "普發1萬現金來了 行政院曝發放時程 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1960213",
+   "time_str": "2026-12-23 00:01",
+   "timestamp": 1797955260.0
+  },
+  {
+   "source": "tw.stock",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬來了！ 開放登記、領取時間一次看 - tw.stock",
+   "link": "https://tw.stock.yahoo.com/news/%E6%99%AE%E7%99%BC1%E8%90%AC%E4%BE%86%E4%BA%86-%E9%96%8B%E6%94%BE%E7%99%BB%E8%A8%98-%E9%A0%98%E5%8F%96%E6%99%82%E9%96%93-%E6%AC%A1%E7%9C%8B-020900896.html",
+   "time_str": "2026-12-23 00:01",
+   "timestamp": 1797955260.0
+  },
+  {
+   "source": "life",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬元時程出爐 張惇涵：偏鄉1／8先登記、全民1／20上網預登記 - life",
+   "link": "https://life.tw/article/%E6%99%AE%E7%99%BC1%E8%90%AC%E5%85%83%E6%99%82%E7%A8%8B%E5%87%BA%E7%88%90-%E5%BC%B5%E6%83%87%E6%B6%B5-%E5%81%8F%E9%84%8918%E5%85%88%E7%99%BB%E8%A8%98-%E5%85%A8%E6%B0%91120%E4%B8%8A%E7%B6%B2%E9%A0%90-3278959",
+   "time_str": "2026-12-23 00:01",
+   "timestamp": 1797955260.0
+  },
+  {
+   "source": "hsnews",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬元最快1/26起領取 ! 張惇涵 : 偏鄉1/8起登記、1/20開放全民上網預登記 - hsnews",
+   "link": "https://www.hsnews.com.tw/lifestyle-and-community/pu-fa1wan-yuan-zui-kuai1-26qi-ling-qu-zhang-dun-han-pian-xiang1-8qi-deng-ji-1-20kai-fang-quan-min-shang-wang-yu-deng-ji.html",
+   "time_str": "2026-12-23 00:01",
+   "timestamp": 1797955260.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "「普發1萬」大紅包來了！行政院：1/20上網預登記、1/26開始領 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4069220",
+   "time_str": "2026-12-23 09:50",
+   "timestamp": 1797990600.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "2027年普發1萬元來了！行政院公布登記時間「最快1/26入帳」，ATM、郵局領現時程/6 地加碼進度一次看 - 風傳媒",
+   "link": "https://www.storm.mg/lifestyle/11193641",
+   "time_str": "2026-12-23 10:02",
+   "timestamp": 1797991320.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "年前就可領普發1萬！張惇涵曝時程 1/20上網預登記 最快1/26領錢 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUNMSkk3Q3c0S0U1bU9oSkViYm85TXpNY3VuT1BaaWpYRnExaWZHX1R5OTA3Mm1NTjV5bU55SVdyQ0FBUnBSNC0zdDE4amkySWJTTjRTck5YODBjb1pZVThBOVZDZFhXT1BLRTFaaE5wWVlhV3RHMVlvS3FyZFRwUmI1VQ?oc=5",
+   "time_str": "2026-12-23 10:07",
+   "timestamp": 1797991620.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "普發1萬真的要來了！行政院公布登記、領取時間 最快1/26就能拿到 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05RS1JSHV4N0x0LVdRX1cyaVRIenFoQmYyR2ljS19GazVleGJiM3d1eWpMdmRSTS1oSWFJNHBJUzYtRzg0bGQ1UzlmdHQtTk5qLUZFTTdPblhjMlk?oc=5",
+   "time_str": "2026-12-23 10:20",
+   "timestamp": 1797992400.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "普發現金1萬元　張惇涵：預登記者1/26可開始領取 - 經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXJLVTQxdGxRdURKUXh3U3hoS3ptS1k2UmlRei1PVkl1NUJtMVhQaVJ5a04wekFTZWJmMTNiYXBUWmF2UzBxMVFHeEViajd5R2RZdVROWU42Ny1NWnZ1NWMtQUtxREZ6YkM4M1UyV3B5cms1XzgtdEx2a3hPQXhZNDVKOU1KMUxkVnVhWjU3MmjSAV9BVV95cUxNWllfeUpKTHpIZlk1a3VKcXc5VGU4TV9uNV94N3lIMUcwM2ZlcktBSUp5WmIyaVA4RjBLZXNYWDFTZGpYRHdKYXZKQVk4OXZUM1FpcmczZHl1bTkwNHdxOA?oc=5",
+   "time_str": "2026-12-23 10:20",
+   "timestamp": 1797992409.0
+  },
+  {
+   "source": "美麗島電子報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬元明年1月20日預登記 26日起領取 - 美麗島電子報",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TY0t1eS1lRE5VVzR0bEFQNnNFRFpDQl9Ua2JvalZtaE8ycFpveGFqZGRsWlpkd1VaT0kxN095QlBOWVBRMGRFbVdwUWl0RmxCaEdRU3lTTTFGdFdBX19vZmVsUk02X1MwMC10RXFqSEl5YlhRemo2Q1p3?oc=5",
+   "time_str": "2026-12-23 10:23",
+   "timestamp": 1797992600.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "普發1萬元時程出爐！1/20開放全民登記 最快1/26領錢 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zMTBOTjA0aVFZZS0yZ21lQW9BdC1qWFEyVGdmTzFvT3FIVzNVQnRxRDJGeDVQSEFXZW1FMm9mdHBSSGxueGN1ei01dUQ5dHp6a3BlVkNtVnBZTHc?oc=5",
+   "time_str": "2026-12-23 10:32",
+   "timestamp": 1797993120.0
+  },
+  {
+   "source": "天下雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "普發一萬最新》行政院公布領取時程：偏鄉1/8登記、全民1/20預登記、1/26最快領錢、ATM與郵局領現一次看 - 天下雜誌",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FX0JoZENjQVptNFpuWTc2X0dJeXM0NS1sOFVpSWZSWlp0SXBfbHpWZGNtMkowVWYtcVdRUG5KX0ZFTmxQWWhCV19GUzNKdw?oc=5",
+   "time_str": "2026-12-23 10:37",
+   "timestamp": 1797993420.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "普發1萬元來了！張惇涵：1/20起預先登記、1/26起開放領取 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IaXdFSllnWlhIM3gxREtIOUxsd1YtNFc3akl6SWtVRDdxMWJrOUpldmQ3ZmNYOG1PWlQ0OWdGS0VxcG13cmVPX0dLY1JqdEdIUFctbUtxbFQ?oc=5",
+   "time_str": "2026-12-23 10:43",
+   "timestamp": 1797993825.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "【動畫說時事】普發1萬時程出爐！這天起開放登記| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZNXgwU1RSYlVlSkp3V2R3NXFfNEpuNUNmQ0xldXJnRWRDTEkwSHNPekM3RHh4Q3hCczd1YWN0RHBIRDVhMXJNcTJOOHd5WEpHbjZTWjBlV3hrUncx?oc=5",
+   "time_str": "2026-12-23 10:48",
+   "timestamp": 1797994131.0
+  },
+  {
+   "source": "maygoddejia.com.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬元，政院規劃2027年1月20日開放預登記，最快1月26日領款 - maygoddejia.com.tw",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2bUZHTlM2TWd6NUdBVmtEQ3BEV3VTS1ZPYkNZeF83c2s1bDVfY0hVTlktbHFQTFNvTnBKX2dWNXNTQU16SEs1NmluYmpUNnhUTXVGRU1ETjE2LUFwVUtLSHZBN0p5Z1hUTzNCeXAwMllMNG5rb3c?oc=5",
+   "time_str": "2026-12-23 10:51",
+   "timestamp": 1797994298.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "普發1萬明年1/20上網登記 財長：近6成過年前可以領到 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yQjIwVzFZNlk2Y1JCY2hPRVFBd3dnaVNfZjN6QVN2TmFPSHZva01waElYTUVKb2RaLXFIS3BydkxGdTRMd1B4ZEg1cWpvQmdSY2R2Ni1nbk4?oc=5",
+   "time_str": "2026-12-23 10:56",
+   "timestamp": 1797994614.0
+  },
+  {
+   "source": "緯來新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬確定了！1／20開放登記「最快這天入帳」 - 緯來新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYW1QLTlVcjF3SVM3WWFpa0t1SE0zaUdoRndOQ3B6VjFLLU12ZldkVzJLQ3pwQy12UGNtMUFtdlRpNFdma2lyZGZuOGgtLVNYRHhSdk1PbFBnQ2d4T20wbUlqWVRicEFiVGdTR1Q2RHFYQTdBMXdIVUNZSWpkazFxSVIwZGFfUQ?oc=5",
+   "time_str": "2026-12-23 10:59",
+   "timestamp": 1797994740.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "普發1萬元時程出爐 張惇涵：偏鄉1／8先登記、全民1／20 上網預登記 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DWENma0JncW5BUENVd0ROM3hKbzdsQXFjdkJldTdtNGFmOEtGV3Jadk1laWw0QkFQeXlkaHBNZnBOS1JaLW10SVdB?oc=5",
+   "time_str": "2026-12-23 11:02",
+   "timestamp": 1797994938.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "普發現金1萬1月20日起登記 張惇涵：最快1月26日可領取 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xMU14elNOTXcwMFc5WkFyekZpd0hXdGl0V3RBX1ZPTk1GV293TzBKUXRGb1VxUVZKeEdORy1OZ2swdHlYdDdTbTRnS2VhX1NvSjZTY0MyVUp1OUswb0tZRnZIU3EtZ3NFYkHSAW9BVV95cUxOSXU3Vl9SNlhkTkVFVnlOcU9IVU8tWmUwNFRPYkpXcnkzWWsySEtWNWExMV9IRjE3M2hxTmlVT0V0YmJwN0F5dU0xQnBhcExwRVlOeHh6Ukx4czdzOTVfemQ2NnZwdy1xbGxXeHM5cDg?oc=5",
+   "time_str": "2026-12-23 11:04",
+   "timestamp": 1797995045.0
+  },
+  {
+   "source": "台東最速報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "普發1萬元最快1/26起領取 ! 張惇涵 : 偏鄉1/8起登記、1/20開放全民上網預登記 - 台東最速報",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYU1FdGhjalJ4eWpCUUc0Nm9zc01ldS0tTy1wLWlfZjBUWnYwRFd3U1BJWjFha2FtYUk1Qld2bHgzUEVWSWw2M1FMV0dUa21mMWtEanV0MUo0MUVOYlBWZUF5YmFHdzVBZnc1RzNYNGY0MHZwR0stVEh4dXJ6X19FRlhrRHFnaXNEWHc3M1oySXZLZnhZdWpuMkc5QjR0MnJSd3dzbDdjQUVleEkydWlOQW5JZVNqbmhRcUVzemxBWHl0ajhXUG1IYzFyNDNIdGxlRkZtTkQ2elBTSXMyVFhuYVRNcnUyM1huRVMxeU5UZ2xtajIyZ1VwLW5QRGZ1ZmRVLXhsdw?oc=5",
+   "time_str": "2026-12-23 11:13",
+   "timestamp": 1797995596.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "普發現金1萬張惇涵：明年1/20上網登記、1/26開始領取| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81aUtvOWlncGRzd3V5U21fZ1BOVi1IdnNNSXQxbFJPRmNYVmUxNWNZUU50aXBQcWJHV0JyX2dOQnBOQ0lieFl6WTBnZlk3SlJnOUtGTnlmajdwZU5wSGZN?oc=5",
+   "time_str": "2026-12-23 11:41",
+   "timestamp": 1797997260.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "普發1萬明年1／20上網登記！財長估近6成過年前領 ATM提現難提前 | 產業動態 | 財經 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpZ0JDVkFVQldUTjRRV0NGSlBIZWZOdWVBakNLSVE2NmF0aTl3VU5reUlpZkFqNWVLOGstcmx3NG9TOXRycFN0cEo3ekU?oc=5",
+   "time_str": "2026-12-23 11:42",
+   "timestamp": 1797997361.0
+  }
+ ]
+}
