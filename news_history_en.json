@@ -1,5 +1,201 @@
 [
  {
+  "id": "20261224_0745",
+  "date_str": "2026-12-24 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "正副議長 藍白合",
+  "headline": "Taipei City Council Speaker Race Sparks Blue-White Cooperation Impasse",
+  "what_all_sides_report": "Ahead of the Taipei City Council speaker and deputy speaker elections, KMT speaker candidate Chen Bing-fu (陳炳甫) stated that a telephone poll of party councilors showed 22 to 25 opposing a proposal to cede the deputy speaker position to the Taiwan People's Party (TPP). Meanwhile, KMT councilors Chung Pei-chun (鍾沛君), Chang Ssu-kang (張斯綱) and Wu Shih-cheng (吳世正) voiced support for blue-white cooperation, and TPP chair Huang Kuo-chang (黃國昌) stated the party would continue communicating until the final moment.",
+  "missed_if_blue_only": "Reportage on the political effects of the blue-white cooperation breakdown concerning the pan-green camp, such as potential green scripts to cast votes or manipulate the speaker election.",
+  "missed_if_green_only": "Detailed exploration of Jaw Shaw-kong (趙少康)'s remarks regarding alleged money involvement in the Taipei City Council speaker election and his call for investigative bodies to thoroughly check the matter.",
+  "nobody_explained": "The reports lacked complete regulatory details comparing how KMT councilor Wang Chih-bing (汪志冰), who is detained on charges, can exercise voting rights, or the specific rules for drawing lots if the first round fails to achieve a majority and how runoff rules impact the KMT's seat advantage.",
+  "source_trail": "The story originated from a public interview given by TPP chair Huang Kuo-chang on the morning of 23 December, followed by TVBS and UDN reporting Chen Bing-fu's internal survey results that afternoon.",
+  "reliability_verdict": "Chen Bing-fu's internal survey data and public statements by councilors are confirmed facts, whereas rumors of money involvement and the final status of blue-white cooperation remain unverified political claims.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "Storm Media",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised internal party poll results showing overwhelming opposition to ceding the deputy speaker seat, while highlighting allegations of money involved in the election."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "Mirror Media",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Focused on the impasse over blue-white cooperation and the overwhelming rejection from KMT councilors, while detailing the few dissenting voices supporting the alliance."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "MNews",
+     "ETtoday",
+     "NOWnews",
+     "TTV",
+     "PTS News"
+    ],
+    "summary": "Reported the specific figures from Chen Bing-fu's telephone consultation alongside Huang Kuo-chang's statements and the strategic reasoning of councilors supporting cooperation."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "陳炳甫",
+    "en": "Chen Bing-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張志豪",
+    "en": "Chang Chih-hao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "鍾沛君",
+    "en": "Chung Pei-chun",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張斯綱",
+    "en": "Chang Ssu-kang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳世正",
+    "en": "Wu Shih-cheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "汪志冰",
+    "en": "Wang Chih-bing",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 12,
+    "green": 9,
+    "white": 0,
+    "neutral": 9,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "黨政見用抄的？陳世軒選副議長「複製貼上」張錦豪 地方諷：藍白合變「抄襲合」",
+    "url": "https://www.storm.mg/article/11193948",
+    "time": "2026-12-23 23:41"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "北市正副議長選舉…陳炳甫指22藍議員反對藍白合 黃國昌：還有機會溝通",
+    "url": "https://udn.com/news/story/7323/9958659",
+    "time": "2026-12-23 19:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "正副議長選舉唯3支持藍白合 鍾沛君、張斯綱：選前一起打拚，選後一起做事",
+    "url": "https://www.taisounds.com/news/content/71/316954",
+    "time": "2026-12-23 18:15"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "北市正副議長「藍白合」觸礁！ 鍾沛君、張斯綱逆風力挺",
+    "url": "https://newtalk.tw/news/view/2026-12-23/1078486",
+    "time": "2026-12-23 17:55"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "藍黨團25人反對禮讓副議長 北市議長選舉藍白合卡關",
+    "url": "https://www.upmedia.mg/tw/focus/politics/277661",
+    "time": "2026-12-23 22:05"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "3藍小雞改口挺「藍白合」禮讓民眾黨副議長 鍾沛君、張斯綱這樣說",
+    "url": "https://www.mnews.tw/story/20261223nm027",
+    "time": "2026-12-23 21:31"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chen Bing-fu 補上 (陳炳甫)",
+   "Chung Pei-chun 補上 (鍾沛君)",
+   "Chang Ssu-kang 補上 (張斯綱)",
+   "Wu Shih-cheng 補上 (吳世正)",
+   "Wang Chih-bing 補上 (汪志冰)",
+   "Jaw Shaw-kong 補上 (趙少康)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-24 07:45"
+ },
+ {
   "id": "20261223_1845",
   "date_str": "2026-12-23 18:45",
   "period": "晚報",

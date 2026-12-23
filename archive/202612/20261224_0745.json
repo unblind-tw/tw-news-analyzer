@@ -1,0 +1,278 @@
+{
+ "id": "20261224_0745",
+ "date_str": "2026-12-24 07:45",
+ "period": "早報",
+ "topic": "正副議長 藍白合",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 2
+  },
+  "google": 32,
+  "bing": [
+   8,
+   12
+  ],
+  "bing_new": 14,
+  "relevant": 46,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 15,
+  "tried": 10,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 1,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：正副議長 藍白合\n**【多方對照事實摘要】**：台北市議會正副議長選舉將於25日投票，國民黨議長參選人陳炳甫經電話徵詢黨內議員意見，顯示22至25人反對副議長禮讓民眾黨張志豪，引發藍白合觸礁爭議。不過國民黨議員鍾沛君、張斯綱與吳世正逆風表態支持藍白合作，民眾黨主席黃國昌則表示仍會爭取到最後一刻。\n**【議題主導陣營】**：🟦 藍營黨團主導戰場｜以內部壓倒性反對拒絕副議長禮讓。\n**【當事人表態對照】**：\n- 🟦 陳炳甫：經黨內電話徵詢，顯示多數議員反對正副議長藍白合，盼藍白別成2028大選破口。\n- ⬜ 黃國昌：指出蔣萬安與陳炳甫曾與張志豪會晤，並強調民眾黨將努力溝通爭取到最後一刻。\n- 🟦 鍾沛君：表態支持藍白合，主張擴大支持、議會穩定多數及力拼首輪過半。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、TVBS新聞網、聯合新聞網、風傳媒、udn、中國評論新聞|強調黨內民調顯示「22至25人反對藍白合」，並藉趙少康爆料帶出金錢介入質疑（見TVBS、聯合、風傳媒報導）。|藍營內部對讓出副議長反彈強烈，藍白合卡關主因在於基層與黨團拒絕妥協。|\n|泛綠傾向|自由時報、太報 TaiSounds、Newtalk新聞、鏡週刊Mirror Media、三立新聞|聚焦「藍白合觸礁」與「國民黨議員壓倒性拒絕」，並細數鍾沛君、張斯綱等少數逆風力挺者（見Newtalk、自由時報報導）。|國民黨內部意見分裂，藍白合作破局顯示在野陣營矛盾難解。|\n|公媒／通訊社與商業綜合|華視新聞網、鏡新聞、ETtoday新聞雲、NOWnews今日新聞、台視新聞網、公視新聞網、上報|客觀引述陳炳甫電話徵詢數字與黃國昌說法，並列出鍾沛君主張藍白合的三大理由（見ETtoday、上報報導）。|呈現藍白合觸礁的具體數據與雙方說法，並點出少數派議員的戰略考量。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對陳炳甫公布的黨內調查結果，泛藍與商業綜合媒體多強調「壓倒性反對、陳葉配成定局」（見TVBS、上報報導），泛綠媒體則同步放大「僅3人支持、藍白合觸礁卡關」的破局態勢（見Newtalk、自由時報報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：泛藍與商業綜合媒體主導議題設定，透過具體民調數據與黨內反彈聲浪，凸顯國民黨基層對副議長禮讓白營的強烈排斥。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：報導較少提及泛綠陣營針對藍白合破局的政治效應分析，例如綠營可能採取灌票或操作議長選舉的具體劇本（見NOWnews今日新聞報導）。\n- **只看泛綠媒體的受眾盲點**：報導較少深入探討趙少康指出北市議長選舉傳出「有錢介入」及呼籲檢調徹查的細節（見風傳媒報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：民眾黨主席黃國昌於2026-12-23上午透過專訪率先透露會面與藍營整合困難，TVBS新聞網與聯合新聞網於當日下午15時至16時許跟進發布陳炳甫公布黨內調查結果，隨後各陣營媒體陸續針對鍾沛君等議員表態與破局原因進行擴散報導。\n- **🔗 真正消息源頭判定**：源自民眾黨主席黃國昌的公開專訪爆料，以及國民黨議長參選人陳炳甫公開證實的黨內電話徵詢結果。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方陣營聚焦於副議長席次分配與黨團意向調查，但對於國民黨涉案被羈押議員汪志冰能否行使投票權，以及第一輪投票若未過半的具體抽籤與第二輪投票規則對藍營席次優勢的實際影響，報導中缺乏完整法規細節對照。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自黃國昌、陳炳甫及議員鍾沛君、張斯綱等人具名發言。\n  - **跨陣營共識（23/25分）**：藍白合觸礁與黨內調查數據獲跨陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導明確附有電話調查反對人數（22至25人）及支持人數（3人）等具體數據。\n  - **單一來源風險控管（20/25分）**：部分金錢介入傳聞（如趙少康說法）依賴耳聞，未有司法機關證實。\n  - **查證結論**：陳炳甫公布的黨內調查數據與議員公開表態屬「已確認事實」，至於金錢介入傳聞與藍白最終是否破局則屬於「政黨推論或待查證說法」。",
+ "sources": [
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "北市副議長禮讓白營？陳炳甫揭黨內調查：藍議員壓倒性反對 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4069473",
+   "time_str": "2026-12-23 15:11",
+   "timestamp": 1798009860.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "正副議長選舉藍白合？國民黨北市議會黨團多數不贊成 蔣萬安說話了 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7323/9958165",
+   "time_str": "2026-12-23 16:09",
+   "timestamp": 1798013340.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "北市正副議長「藍白合」觸礁！ 鍾沛君、張斯綱逆風力挺 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-23/1078486",
+   "time_str": "2026-12-23 17:55",
+   "timestamp": 1798019726.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "北市正副議長選舉 藍營張斯綱、鍾沛君表態支持藍白合 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05SWU2eWVqLU1TTEZ4Tk5VaEVpYUdlNzc1QU1wMGpTSXZqTXRfU1RvVUtGbUdJaGR3NXd6TXYxOTlXWThsWFh3cHdtR01fZ2JsZHNZQlFsVzlaTllRNXpPcU9TYkhVdEN5SjRKeUZNZTRQUdIBVkFVX3lxTE5fdWkzSFFjOERsMFIyeWJFTVZ1c3hKUGl4a2hMRTdCWEJOdmpyTnk4WlhQd240MEdBZFo5bUlQdjBwMzd5My0wenN6OWpmTGE4LVA3aHpn?oc=5",
+   "time_str": "2026-12-23 17:57",
+   "timestamp": 1798019860.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "北市正副議長選舉 陳炳甫：22名國民黨議員反對藍白合 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/local/202612/202612233115179.html",
+   "time_str": "2026-12-23 17:58",
+   "timestamp": 1798019880.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "北市藍白合喬不攏！傳藍議員「壓倒性拒絕」把副議長讓給民眾黨 蔣萬安說話了 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZ2FhRDVHZ0wtMXNMS0dEOTBUQUlXbjBnN2pFcDRESHZ4bGlOd1otZERzcXZlQ0FHYjdhQ1R1UHRXeUZlbXdvQ2JjTmtsUjJnNHFCeEd1eXlSQzQ?oc=5",
+   "time_str": "2026-12-23 18:06",
+   "timestamp": 1798020360.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "北市正副議長選舉　陳炳甫：22名國民黨議員反對藍白合 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdG1vZ1lsT25RelIwRlhCaW9RUjJXdGUtMURsb05xQ3U0N3MxeGhGbUhMMzh1VXl3Q0lYTHNIM1RBaDZxRmRWY29manRIcU0xMGpNckE1OXB2a0ljc0NjT3VoRnFMZW5n0gFuQVVfeXFMTXM3bThJaVB5TjlqOW53YWRWeXpseWtsX1YxdXVveXYtV1cyWGxXeEhpVml5OG5rYk5KalNfaE9YVXJSZkxTS2JFTy1iMG1odzdCenZidlF6UnhXcjcyXzZqelI3eXlhcTdEanZ4RWc?oc=5",
+   "time_str": "2026-12-23 18:06",
+   "timestamp": 1798020364.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "支持北市正副議長藍白合 鍾沛君：不同心會被綠營挑撥離間 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBucFZoeEhUby1XdENRcTUxQnRLWXNULTEzb1BzXzkyRDE3VTdRbDRxbnJtWjZzbEh1OFJqeFJUdE11c0FFcUV1V3RIOHIxMmZNLWxfOHR4MHZuR2pvT01DTFEwSTFQT3RxZlJGdHhKTFdhX25mWnhhVVZaNNIBVkFVX3lxTE9XX01QYmhCWnRGaFN5bWdWdm8zUkdlNFZETXo1ZWhPX1Y5c3BSNml2aVVNd3Z3SkdhalNYTGdyTFNwUVpCY0V2YTQzRXBrNzZ6aXViVDdB?oc=5",
+   "time_str": "2026-12-23 18:08",
+   "timestamp": 1798020502.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "正副議長選舉唯3支持藍白合 鍾沛君、張斯綱：選前一起打拚，選後一起做事 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/316954",
+   "time_str": "2026-12-23 18:15",
+   "timestamp": 1798020900.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "選前、選後一起拚 「鍾沛君、張斯綱、吳世正」挺北市正副議長選舉藍白合 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/134/316954",
+   "time_str": "2026-12-23 18:15",
+   "timestamp": 1798020900.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "北市副議長藍白合尚無共識 張志豪：理解藍營困難 願等到最後一刻 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Sb0RKeHpNcERtamNuUDgwVlU3NEpVTDZKSlZJZTdfMmh5SE0zaHNkVHFVSGdNRjVhLWZmTE5tSVM2cDcyRFpVZk9sUllpaW91RUZNTldrVVpsWmJKb19YSnR6R0xXUE9HREHSAW9BVV95cUxNLW14bVc5d0h2UE8wSFo0MGRnMVVKXzRqbHJSV1dFMWJrSGFlQUdsODZ5dnh2MTFxazhHVkNxRl9yWVotUlVYem9ER0dUNUVIcU9OanVJWVpzYWhya0RfQkhJdllwXzJUVmZIREZ0TkU?oc=5",
+   "time_str": "2026-12-23 18:18",
+   "timestamp": 1798021126.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "正副議長選舉藍多挺「陳葉配」 陳炳甫曝：22人反對藍白合 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261223sot1835001",
+   "time_str": "2026-12-23 18:35",
+   "timestamp": 1798022100.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "陳炳甫曝「22藍議員」反對讓副議長　張斯綱 、鍾沛君表態：支持藍白合 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95WUhfQ2FlSjkzbExXbC1UTkREU0RGem5lNEpjdzJqTnhwbml6ZDdkRWg4RllGemU1N3IwbHdodV90X0NyX2c0ddIBTEFVX3lxTE15aUtfSU5yYjBvdTVaaUhwWEtrcTRORTZEM2tQRjdxdzI0VlZHRUJDZnExaTFuNHVuTjRacW5uTEpUWFBlMTJFaG1BZlY?oc=5",
+   "time_str": "2026-12-23 18:43",
+   "timestamp": 1798022580.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "3藍議員轉挺禮讓民眾黨副議長 鍾沛君、張斯綱、吳世正說法曝光 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261223/3293797.htm",
+   "time_str": "2026-12-23 18:55",
+   "timestamp": 1798023300.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "3藍議員挺正副議長藍白合！身分曝光 她驚曝綠劇本：要灌票給白 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903179",
+   "time_str": "2026-12-23 18:55",
+   "timestamp": 1798023348.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "有人跑票！陳炳甫曝藍議員三人改支持議長藍白合 這兩人全說了 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4069689",
+   "time_str": "2026-12-23 19:04",
+   "timestamp": 1798023840.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "陳世軒宣布角逐新北市議會副議長 爭取「藍白合」搭配蔣根煌 - 台視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UbVJiSnkzR1FVcVRhM1JZRHRqZC1sQm1NNE1wOVM3VUtpRFlscUpzUWNDSTFGSHVyZHdxOVk5ZDVZUktWTU9zYlRONDg3clItcDljZTY2OA?oc=5",
+   "time_str": "2026-12-23 19:17",
+   "timestamp": 1798024631.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "北市議會「藍白合」破局？ 藍22人反對禮讓副議長- 政治 - 華視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wN01wQmdXZ2RXWlF6Rzg0TGRfemdXeXAwZEZCR0R5ZXdaYklRUzJNcEIzYXVobURYT2NrUWkwRXZaVHlBS0xIYVhfWlRaNmdma3ctanF3aEZNZ0hJczYtVnJELTBZQmxqZG9ITDQwR3N6UQ?oc=5",
+   "time_str": "2026-12-23 19:30",
+   "timestamp": 1798025400.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 - 公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qam45UXUzY2xnVUgtcDlKX0xyVTJoaVE5blZZMUZxTklKcGU2elNVMjVsN2J0b09MRzJiNDhMVTFHZ0dFRVVkcG5BSEF3QWs?oc=5",
+   "time_str": "2026-12-23 19:39",
+   "timestamp": 1798025979.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "北市正副議長選舉…陳炳甫指22藍議員反對藍白合 黃國昌：還有機會溝通 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7323/9958659",
+   "time_str": "2026-12-23 19:57",
+   "timestamp": 1798027020.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "北市正副議長選舉…陳炳甫指22藍議員反對藍白合 黃國昌：還有機會溝通 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YWWNqWm5rUThhMFFENno1d2dhWVBVWmRxYzA1NkxnaGxTZEhVMFo5UHBOV3lMQ1dNNXJETDhkRGhTMEpCbGtxS3RWSW5OeGlpRTZSWExR0gFWQVVfeXFMTXBfb3F4LU5BNFZXVlE5Mkt0eEt0Mjk2d0U1YS1QRU9NVF9uVHh4ZVczaHJDVUZPZHN2U1J1ckQtZmluTFl5eXh4YjJwMTViNlVKOWtQeFE?oc=5",
+   "time_str": "2026-12-23 19:57",
+   "timestamp": 1798027077.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "3藍小雞改口挺「藍白合」禮讓民眾黨副議長 鍾沛君、張斯綱這樣說 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261223nm027",
+   "time_str": "2026-12-23 21:31",
+   "timestamp": 1798032660.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "北市議長藍白合卡關！黃國昌喊自提 周軒：民眾黨恐被丟包 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VTTUxSjNQQlJPd3AwbjVhWVE1WXdYZ0hrdjVFUVdzdlN0WUNYV3ZsOWhTdHZ5ZExaTU5Nak9xQlptRWpzTVctaTd3S2dEanRXVDZCQXRHb3UzYkhEUEdhRTdmRGx0X3RheVHSAW9BVV95cUxQM0lTT3ZLUmJ1b0FTR0RTUDFUazR6clVic05wbTNZcklLNFdSUkVhS2NQa1hBVEVRZTZJaEdRRzB5V1lWeHY3WTRZUGxyYnJfUExNWm80VnFGTy0wX2lxWFZDWEpNZnI2OWkwb1pEc00?oc=5",
+   "time_str": "2026-12-23 21:59",
+   "timestamp": 1798034393.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "藍黨團25人反對禮讓副議長 北市議長選舉藍白合卡關 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277661",
+   "time_str": "2026-12-23 22:05",
+   "timestamp": 1798034700.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "台北市議長藍白合卡關 趙少康爆「有錢介入」：檢調應該去查 - 風傳媒",
+   "link": "https://www.storm.mg/article/11193943",
+   "time_str": "2026-12-23 22:53",
+   "timestamp": 1798037580.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "黨政見用抄的？陳世軒選副議長「複製貼上」張錦豪 地方諷：藍白合變「抄襲合」 - 風傳媒",
+   "link": "https://www.storm.mg/article/11193948",
+   "time_str": "2026-12-23 23:41",
+   "timestamp": 1798040460.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "雙北議長選舉藍白合都現變數藍：一定團進團出| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xQ1lTeTJaWUhDMmlWRnMyTE1DV0ZIV25fWEFDRlZHWGx0cWlkQ19MWW0tVjl4ckpwQjNOMllQd295NHZtUURrdGo3aXJZam03cm90YTRoWDQ?oc=5",
+   "time_str": "2026-12-24 00:00",
+   "timestamp": 1798041600.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "白爭北市副議長 黃國昌：等到最後一刻 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vRXhwR1F1YzdmUWNrTzQ0c0xPMEViT3Q2N2lPN3JKWklKQ2pfRGZNLUpGTTh5MzVVclA2ZDliT243Tk5jZlh0aHEwdVRLZnh2aEVvN1V0RU_SAVhBVV95cUxPb0V4cEdRdWM3ZlFja080NHNMTzBFYk90NjdpTzdySlpJSkNqX0RmTS1KRk04eTM1VXJQNmQ5Yk9uN05OY2ZYdGhxMHVUS2Z4dmhFbzdVdEVP?oc=5",
+   "time_str": "2026-12-24 00:00",
+   "timestamp": 1798041600.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "關注：黃國昌攤牌綠營開價 等待北市議會藍白合？ - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fOWlERmtDVDd2aXliblNqczVnRk1pWVhHSDRxLVpralNqenFWc2ZFS2FSa2laT05yRWVkTEZXN3M4ZE51OGVMVl9KRVp4TVNOY1dYV2NxS1ZqeDJ3Z2I4aGhn?oc=5",
+   "time_str": "2026-12-24 00:34",
+   "timestamp": 1798043697.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台北市正副議長選舉 陳炳甫：22國民黨議員反對藍白配 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxRXB3WFdoNnRiZmEtN3l1ZXdUNTBvTW44a0hZSGN5VG1KQkIxTkM5Sl9tMHdGTEEyNlVuNWk0MXZ1QXJfNHJueUs0NUpPMnQxVEtMWDh3aWszS01IVG9xU1pWUVYzUdIBZkFVX3lxTFAxRXB3WFdoNnRiZmEtN3l1ZXdUNTBvTW44a0hZSGN5VG1KQkIxTkM5Sl9tMHdGTEEyNlVuNWk0MXZ1QXJfNHJueUs0NUpPMnQxVEtMWDh3aWszS01IVG9xU1pWUVYzUQ?oc=5",
+   "time_str": "2026-12-24 05:30",
+   "timestamp": 1798061400.0
+  }
+ ]
+}
