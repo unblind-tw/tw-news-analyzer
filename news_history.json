@@ -1,5 +1,282 @@
 [
   {
+    "id": "20261224_1845",
+    "date_str": "2026-12-24 18:45",
+    "period": "晚報",
+    "topic": "死刑 修法",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 6,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 1
+      },
+      "google": 26,
+      "bing": [
+        5,
+        6
+      ],
+      "bing_new": 7,
+      "relevant": 33,
+      "dropped": 0,
+      "relevance": "ai",
+      "fetchable": 7,
+      "tried": 7,
+      "page": 6,
+      "summary_only": 0,
+      "fail": {
+        "http_403": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：死刑 修法\n**【多方對照事實摘要】**：台南殺警案二審改判無期徒刑引發朝野強烈反彈，在野黨立委與團體質疑司法形同實質廢死，並赴司法院前守夜抗議。藍白陣營主張修法推翻憲法法庭113年憲判字第8號判決，並推動「無期徒刑不得假釋」；綠營則反擊指憲判8號後仍有死刑定讞案例，行政院也已研議擴大重大犯罪不得假釋範圍。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍白發起反廢死與修法攻勢，綠營則以法理與既有修法反擊。\n**【當事人表態對照】**：\n- 🟦 傅崐萁：在野黨團將推動修法，讓無期徒刑成為終身不得假釋，防堵改判後的假釋空間（見中央社報導）。\n- ⬜ 黃國昌：民眾黨團下會期將推動修法推翻憲判8號，並繼續推動無期徒刑不得假釋（見聯合新聞網報導）。\n- 🟩 莊瑞雄：質疑黃國昌要用什麼法推翻憲法法庭效力，並強調涉及殺人等罪皆有死刑，並無實質廢死（見聯合新聞網、華視新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、中時新聞網、CTWANT、udn、風傳媒|強調殺警案二審改判引發基層憤怒，並聚焦在野黨推動修法推翻憲判8號與終身不得假釋（見聯合新聞網、風傳媒報導）。|現行司法判決與憲判8號已脫離民意，必須透過國會修法補足社會安全網。|\n|泛綠傾向|鏡週刊Mirror Media、自由時報、民視財經網|反擊藍白陣營的政治操作，並指出過去國民黨執政時期也曾大量執行死刑或曾有減刑提案，同時強調政院已提出相關修法（見自由時報、鏡週刊報導）。|在野黨藉殺警案進行政治鬥爭與雙標指控，修法應回到體制理性討論。|\n|公媒／通訊社與商業綜合|華視新聞網、LIFE 生活網、ETtoday新聞雲、www.hkcna.hk、NOWnews今日新聞、中央社 CNA、香港新闻网、台灣事實查核中心|平實報導藍白守夜抗議行動、朝野立委攻防，並引述司法院書面報告澄清憲判8號後仍有死刑案例（見中央社、ETtoday新聞雲報導）。|客觀呈現殺警案判決爭議、司法機關回應及朝野各黨派的攻防主張。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對殺警案改判無期徒刑，泛藍與商業媒體聚焦於民眾不滿及在野黨推動「無期徒刑不得假釋」的修法訴求（見中央社、聯合新聞網報導）；泛綠媒體則進一步回溯歷史，對比國民黨過去執政時期的死刑執行數與昔日提案，質疑在野黨立場前後矛盾（見自由時報、鏡週刊報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實反映各黨團記者會、立委質詢與司法院報告之內容。\n- **🧭 風向總評**：本時段由泛藍與民眾黨透過殺警案二審結果與街頭抗議主導議題設定，強推「無期徒刑不得假釋」與挑戰憲法法庭判決；綠營與行政部門則透過澄清未實質廢死及提出政院修法版本進行防守與反擊。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：報導較少提及司法院在內政委員會書面報告中所指出「憲判8號後各級法院仍有5起判處死刑案例」的具體數據，以及行政院早已將重大犯罪不得假釋修法送交立法院審議的進度。（見ETtoday新聞網、自由時報報導）\n- **只看泛綠媒體的受眾盲點**：報導較少詳細呈現民眾黨團主張推翻憲法法庭113年憲判字第8號的具體法理批評，以及殉職警員家屬面對二審改判無期徒刑時所承受的悲痛與現場抗議訴求。（見聯合新聞網、香港新闻网報導）\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：華視新聞網於 2026-12-23 13:04 率先報導民進黨團回應死刑立場；隨後 20-21 時許，各家媒體集中報導傅崐萁與黃國昌宣布藍白將推動修法及守夜行動（見華視新聞網、聯合新聞網、自由時報報導）；24 日上午起，司法院與行政院相關說法及各陣營進一步的歷史檢視與攻防陸續見報（見ETtoday新聞雲、自由時報電子報報導）。\n- **🔗 真正消息源頭判定**：本波新聞源頭起自台南高分院於 2024 年 12 月 18 日宣判林信吾殺警案二審改判無期徒刑，隨後引發國民黨與民眾黨於 12 月 23 日發起街頭守夜行動與記者會公開表態（見香港新闻网、聯合新聞網報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：朝野政黨與立委雖高度共識推動「無期徒刑不得假釋」，但對於如何解決憲法法庭113年憲判字第8號所設下的嚴格程序要件（如各審級一致決等），在法理上是否能僅憑國會多數修法直接推翻，或仍須透過修憲及聲請釋憲程序解套，各方說法尚未釐清具體可行的憲政路徑。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心發言皆來自黨團幹部（莊瑞雄、傅崐萁、黃國昌）及政府機關（司法院、行政院、法務部）具名回應。\n  - **跨陣營共識（23/25分）**：殺警案改判無期、藍白推動修法及綠營反擊等核心事件獲各陣營媒體共同報導。\n  - **具體數據與文本（22/25分）**：報導包含具體判決背景、司法院舉出的 5 起死刑案例及過往歷史數據（見ETtoday新聞雲、自由時報電子報報導）。\n  - **單一來源風險控管（20/25分）**：部分政黨互相指責與歷史舊案對比帶有強烈政治立場，需交叉比對法條與官方報告。\n  - **查證結論**：殺警案二審改判、藍白推動無期徒刑不得假釋及政院已提修法為「已確認事實」；至於修法能否實質推翻憲法法庭判決則屬「政黨政治攻防與法律見解爭辯」。",
+    "sources": [
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "政治人物死刑立場再被檢視 莊瑞雄：人權價值可攻防勿汙衊 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cna/politics/202612/202612233114995.html",
+        "time_str": "2026-12-23 13:04",
+        "timestamp": 1798002240.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "轟法官扭曲國際公約成笑柄！傅崐萁推修法：無期徒刑終身不得假釋 - LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNV213RUtmemZ2M0dGMzh3WXE1Ri1wa0pkcnI1MXo1VmI4bFVSMFQ0ajVteUgtNlpIaGExNTdfOXhjTjRlOXVUUG5KbGpwSFZBM1Bhb21lejBwYTZmVHZ4Q3BISUx2ZmtFWjJoZnk1ZEF0S1pMZ0pNUzQtcmVQOW4tTzlRSjVTZklwWUNIcXFLZTQybFQ4WUs3ZkdlT04ybmxvUGJCSHp6NXRYcnZhMXZWMDVmdXU3dmd5N3laOVJDbFJSRVdzeUVuSWZMaHRXQjlZbGRsWHhYZFlRVDB5R1l4WWdGdS1fREEwLUg2ODIyV1psS0hTdHVMb0I3aXlabnR6VUhsakx2Z25wempmU211b0c4NVYwdjhfMVVvZHZSWGVVUzNSR0dHOWsyc2IzbXAyaUpHc1c4c25ldmM3d1hyNXIxUEtmdnNKZUoySVRWN01nVThqYWZVcUc0LW1yZUhDSHFhRk5Wbml4U3ZrR0V1VE5fam9nc093RWFUbEVVbFVzaWRVTkNZbW1tdi1kRUZFRHNZbmk4NWRHdw?oc=5",
+        "time_str": "2026-12-23 20:37",
+        "timestamp": 1798029446.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "藍白點燈守夜！傅崐萁擬修法終身監禁不得假釋　嗆警政署長下台 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyRFFvanMtMzYxbTVlVDNsYVFLWjFPbHFTQW9UYURJVG55M2kxZVJEak1XQ2NEUkNVNnE4Q0dwa1g3cW9XTnVoV2kyWENuVEpTRkF4TTRhaUNIaU5oZnfSAUtBVV95cUxQT1puclA0OFhFang0OGlWQVhDdk9CcEdfRDJybWxTOXZaWDFYTno4ZGxtNW5YR1ZnTnRpV3I2NGM4andxMDJBTW5jRDQ?oc=5",
+        "time_str": "2026-12-23 20:44",
+        "timestamp": 1798029840.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "殺警改判 黃國昌嗆修法推翻憲判8 莊瑞雄酸難想像：法學造詣比較高吧 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9959844",
+        "time_str": "2026-12-23 21:48",
+        "timestamp": 1798033680.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "傅崐萁宣布藍白推「終身監禁不得假釋」 黃國昌限賴清德元旦交代 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXh3ODFDYkN1b3lGSWVIMV91MmJVbUI1RzhNdDVXYlJVVmxKTE1feVhxdWZHcEdRQjRRN2FCR21sajlpVTA2V2RHRDNDV21mbDJIM1pUcWVYcEdaVk1vSmNsWktEZ2k2cWFIaNIBbEFVX3lxTE1ybXh3ODFDYkN1b3lGSWVIMV91MmJVbUI1RzhNdDVXYlJVVmxKTE1feVhxdWZHcEdRQjRRN2FCR21sajlpVTA2V2RHRDNDV21mbDJIM1pUcWVYcEdaVk1vSmNsWktEZ2k2cWFIaA?oc=5",
+        "time_str": "2026-12-23 22:01",
+        "timestamp": 1798034479.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "傅崐萁上街轟台灣生病了 喊推修法「無期不得假釋」嗆警政署長：不能改變就下台 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaWYwcmM3V1ZWUUFSVmZQZHhoMEFwMnVfUkxOY0NEazRLOG9ZTFpCMkxfZXRFMXRQcExRM29ib2l1S1dYa0hOUGdrem02Z2E5NnJmc281THFsSUE?oc=5",
+        "time_str": "2026-12-23 22:11",
+        "timestamp": 1798035060.0
+      },
+      {
+        "source": "中央社 CNA",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "藍白為殺警案殉職員警守夜傅崐萁：推修法終身不得假釋| 政治 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pY1FTNFpDOE1rNUtXRXdrYS13ZDcxY1FXY3U4eWN0UTk2MlBXRW9uaTFTMThFMUIyRG5WTDZieUc2ZWxPcDhmMk5RUjA0MDR6ODBjMWJXQWFlRFd0OUVn?oc=5",
+        "time_str": "2026-12-23 22:18",
+        "timestamp": 1798035480.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "死刑修法 應憲法對話 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51cTZRU0dnd1lvVkxpQzhEZVJPNDQwMk00ekg3RG9lOXZUSHRNQmJIdnFyVWVlb1QtYUNtaW5SOFBjQXRpMzZxR2R3anpaNEpNLUU0blJoaXpJXy1vOEtMVVdCZWZPS1pLTnRV?oc=5",
+        "time_str": "2026-12-24 04:10",
+        "timestamp": 1798056600.0
+      },
+      {
+        "source": "自由時報電子報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "89種犯罪曾唯一死刑！3綁匪未撕票仍槍決 林信吾殺警卻逃死 - 自由時報電子報",
+        "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5682756",
+        "time_str": "2026-12-24 07:42",
+        "timestamp": 1798069320.0
+      },
+      {
+        "source": "民視財經網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "快新聞／國民黨雙標？鄭麗文拿死刑議題批民進黨 民進黨揭1事狠打臉 - 民視財經網",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rM1hoQkFzWlJjSmFmc1p1UUNCQ0hiWDIwWHVmaUZfOVdhZnNYNUdKZzRPeDhzS1pTMEl1QzE1MjBQR2piRHVYUmRsaExGdHdpMkVFaEZHbnRQc1d3eXc0czZBMjYxQQ?oc=5",
+        "time_str": "2026-12-24 09:11",
+        "timestamp": 1798074712.0
+      },
+      {
+        "source": "香港新闻网",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "蓝白号召“反废死” 推动修法死刑改判不得假释 - 香港新闻网",
+        "link": "https://www.hkcna.hk/cn/content/s6b2c7422e4b08868105db6b0.html",
+        "time_str": "2026-12-24 09:22",
+        "timestamp": 1798075320.0
+      },
+      {
+        "source": "www.hkcna.hk",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "藍白號召“反廢死” 推動修法死刑改判不得假釋 - www.hkcna.hk",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04cG8wZndQNkZTMWlmSURwVUpKVUpWTmM1cVJoekFnV2RTb1ozS3ZkZmIzcC15ZkhDS2VfeE1VUWFkQXkwS0ZxVTVraXk4dHJxS19Wdlk3enFWbXRNNmpHLUtZc2RSZTdpMkp0dzFpUQ?oc=5",
+        "time_str": "2026-12-24 09:23",
+        "timestamp": 1798075380.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "冷血殺2警竟逃死！司法院駁實質廢死：憲判8號後仍有5人判死刑 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261224/3293979.htm",
+        "time_str": "2026-12-24 10:11",
+        "timestamp": 1798078260.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "「支持死刑何不乾脆修法」？藍委解答4大問 喊話綠趕快修黨綱 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6903283",
+        "time_str": "2026-12-24 10:19",
+        "timestamp": 1798078740.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "「支持死刑何不修法」？藍委答4問！喊話綠：不修黨綱就是打假球 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sTWthZWhKRnU3bWJMRTNzUXktRTJ6SFM0elo4Vng3NEZPTnY3U0hJcmhaZC05OGZhMC11bzE5Q2dvYWNUb3VXTXpVbUU?oc=5",
+        "time_str": "2026-12-24 10:19",
+        "timestamp": 1798078751.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "殺警逃死黃國昌嗆修法推翻憲判8 莊瑞雄酸難想像：法學造詣比較高吧 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuTTZFOVJjODFMM0hDMFhZakRQY2o1OTYxczV1NjNJMnRtUV9rRF9MSEUyWW9RcHgzSWx6Si1rcmxieDJOcXpISUozY0ZuN1kz0gFWQVVfeXFMTVB3MlNMY0pHcEJtTzJCeTh0dEI1TzhRVHcwVHMtTjFVOEMtZzFWZ0pvNHRNc3FOMkRHNmx3ZmRyRGphZTdsYkVHb2dpazVpOU5zZFBvX0E?oc=5",
+        "time_str": "2026-12-24 11:48",
+        "timestamp": 1798084103.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "修法就能判死？陳沂點出關鍵：全卡在憲判8號 - LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMU5SNjBKMnlLSWJtYTVDQTNvR3FfT1ktTWtJTG1vSmhPdE9NY053b3ZDWW1VejhqVlRrd3Q0LUJuVGttbDBsaEhwdUZhMy1CTFN0VVRHTGdNMzdLQnBPLXUyWDVXQnlYZllYNXlRdmdGWXJ3cEVYemk0aGQ3dXllUlJlTTF6VXpqbHpXMGpiV24xaDdTbUp3cWZlMkxSOG9pUm5qYWcxSWoxTk5Qa1RCa2JPNkswdFZlYkQxZ01jbF9FbS0ydU5CbWhOY205VDNFQlJzbTJlR282RUh1ZDlVMElZeWpxeklrdmh6enBrb1dFNDVCc20xRW9ORE9JUl90dnpoWHZGVUw3ajBSejZIQllDdXZZSlUxLWpXakwyTWItTXM?oc=5",
+        "time_str": "2026-12-24 12:59",
+        "timestamp": 1798088397.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "台南殺警案掀無期徒刑假釋爭議　許忠信擬推修法：終身監禁才能替代死刑 | 政治 | CTWANT - CTWANT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IX05xR0RON1dXY3dPS0VnSGk3aTJrNGJBZVNCYTgxSFRwLUJLVjlZY2F3TEUyc2RPaWh3ZmxGTHJDRHVXZkhKZGFpYmhzamPSAVRBVV95cUxPLVhyWU8zVHlVTDd6OERyOEVuRnkwVkpSUW03U0RIQUE1MW9heEF6WXdHNkh0NkJvZng3eW1OUm43c250WGNqTHNoa0luZE93aEw4dXE?oc=5",
+        "time_str": "2026-12-24 13:07",
+        "timestamp": 1798088826.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "國民黨立院黨團：80.3%民眾不滿殺警案二審改判無期- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPUHlPLUF0bkJCZjl3ampESnA2MkxaQ3RTRzNxSE5SOXNIb1ZhNWNJM21UT2NvRnhuRVprSWt1X0dpQVVua0Faa29WLXJnQWltdEc4ZWVNRWc3RHN4dkNBZXZ0QVQyT1VoUUtlUGtQN20wQQ?oc=5",
+        "time_str": "2026-12-24 13:11",
+        "timestamp": 1798089088.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "傅崐萁喊推修法「無期不得假釋」 周軒勸三思：不一定是誰用得到啊 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RY0JtTFdnZGhySElldWw0cm9mWkt5VTY2LWpPTHBLM3VSX3R3QWI3amwxWXhRREZZWE9qMkRmWVROWUlWWWRROFBNXzFxOWEtMWU5S2RrZjR6MFU?oc=5",
+        "time_str": "2026-12-24 13:28",
+        "timestamp": 1798090080.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "林信吾逃死刑 藍民調80.3％民眾不滿判決 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyWmI1V3cyUnJlclZ3NVdULUNqOVRxRmhySFZUUzZmWEcyckZ6dWpUVUtvVGs0V0hGdUtPWUhvY1FHUUdfTEVGaHNRc3FkRTg1a0pTX2ROUTljOVdp?oc=5",
+        "time_str": "2026-12-24 13:56",
+        "timestamp": 1798091760.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "昔52藍委提案「死刑減刑」 盧秀燕也連署 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YZ25veUtlQ2hPOFVaTTZnejBzTVVGa1RoMXQ0Z1lTYXBBTUhWdld3aGJBdl9OTVczeUMtR0dDZ29DX1hpQkR3VjkxSU9yLTFqUFNzdE9aRnlwSGJf?oc=5",
+        "time_str": "2026-12-24 13:56",
+        "timestamp": 1798091760.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "殺警案掀無期徒刑假釋爭議 政院：修法已送立院 研議擴大不得假釋範圍 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2cmd0cUN2VnM1NTdDOUJRZDJFZXlJamtEWDNuM2N0V0VhVS10elVqenctckp1NXNKM0lVX0NBdUxobEpRSVBHcEYybC10Y1dVT0g0T1VB0gFWQVVfeXFMUDZyZ3RxQ3ZWczU1N0M5QlFkMkVleUlqa0RYM24zY3RXRWFVLXR6VWp6dy1ySnU1c0ozSVVfQ0F1TGhsSlFJUEdwRjJsLXRjV1VPSDRPVUE?oc=5",
+        "time_str": "2026-12-24 14:18",
+        "timestamp": 1798093120.0
+      },
+      {
+        "source": "www.hkcna.hk",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "藍白為殉職警員守夜 抗議殺警案二審改判無期 - www.hkcna.hk",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Tc2w0V1ZPajlQbzg0c29HbWk3eXBUbEF1cFByb1BJUHZ4TERHa3VibTkxN3NlU3BvNFFfWlctcXl1NzYtUHdYQUxxdDRLUXhwLXFWNVVSWWpQSU10S3AwXzd4WGdTS3pwRFNub2FmNA?oc=5",
+        "time_str": "2026-12-24 14:21",
+        "timestamp": 1798093260.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "黃國昌曾連署暫停執行死刑 綠批昨是今非 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4Y013djAwX1pvWlZtc0lGeHZhaEVfM1dPNEM4S0czcHNJV0lTRlpnRlpnWnVwX050VlNMSlhPSUFybDI4RnlfeDdtWnhFTmZZNTJkTFBrV3M3d2xY?oc=5",
+        "time_str": "2026-12-24 14:28",
+        "timestamp": 1798093680.0
+      },
+      {
+        "source": "udn",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "殺警案改判免死 謝龍介聲援家屬：藍白將修法推終身不得假釋 - udn",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RaDZ0enhSeFJhX1BMWnJmeWRRYkNEZjNVajU3eEIyelV0eEYzQmZud2p3T2N5cmVTOFo5QkVwTlZQcmtPSENBMmNrZ2U0Nnky0gFWQVVfeXFMT0RlcmYxLUJyREdJekJJWFJIQXRCUW41bWdCQlNEelhKaHc3NmlyY1VtREdPbTFNN2EtMGpQU0d5QnVoZjJCMmloMEtyNV9oYlhwN1ZaUmc?oc=5",
+        "time_str": "2026-12-24 14:42",
+        "timestamp": 1798094533.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "殺2警逃過死刑「改判無期」！立委要推修法： 判無期就該關到死 - 風傳媒",
+        "link": "https://www.storm.mg/lifestyle/11194201",
+        "time_str": "2026-12-24 15:49",
+        "timestamp": 1798098540.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "林信吾殺兩警卻逃死 行政院曝修法方向 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SU1ZS0Q3SEktcFlCMlpqR2tpYWcyS0RWOFdBV0pKY2ZlaW91ekx1N3o1MXBocGE5QWkzQWowekRQYndmd3l6VlNta2tEdGxja2MwbXJiRVBEaTNxNmc?oc=5",
+        "time_str": "2026-12-24 15:53",
+        "timestamp": 1798098780.0
+      },
+      {
+        "source": "台灣事實查核中心",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjUzd3A1UENWbUVYUDlfeWU4a0czRjdMaFpDRmxocVRBLXJoV09yTkZFN2JTQ01tM2V3Wmg5bElFUjRKVE55c2VYXzVTYUdFZkpsV0VOLWF0SjlLSVBqVHdSb3Q5bU56Sl9aTGxKRm1XVXhOOWtxb0tXTjZPamJkb1Vpa0I3RERKX21KUU5LQ2NZc0dsOHdES3h1dEIxQ1pFNWNqR1VoejZUZENBcFE?oc=5",
+        "time_str": "2026-12-24 16:53",
+        "timestamp": 1798102429.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "政院：已提修法聚焦重大犯罪不得假釋　研議擴大適用 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbjkxcGNzWXZIU1RnZ0dBNmxNMmNWaVR6d1dWT3V5M2J0cklLeU1jQ2wxRFpRNXRtV1R2b0dTcGpRMVU1QkkyUFJOMFhoUmFsd3NmNHI2OGFFUTJfczBwaE1SS2IxLThZTHfSAW9BVV95cUxQeXBMQndLUEpUbGtXaXlYc0p1bkxSb2M1RjZfWUNnQXJtVlB5V1F4SkhJZ3R4SWZhLXphNlpuZm9aMUJUOERxem9vVWNYQWs4OU5tbHdwNHZoU2ZURXZaNjB5V2w0b2l3akU4N0dEa0k?oc=5",
+        "time_str": "2026-12-24 17:30",
+        "timestamp": 1798104607.0
+      }
+    ]
+  },
+  {
     "id": "20261224_1145",
     "date_str": "2026-12-24 11:45",
     "period": "午報",
@@ -7804,268 +8081,6 @@
         "link": "https://www.mirrormedia.mg/external/setn_1955797",
         "time_str": "2026-12-15 06:35",
         "timestamp": 1797287700.0
-      }
-    ]
-  },
-  {
-    "id": "20261214_1845",
-    "date_str": "2026-12-14 18:45",
-    "period": "晚報",
-    "topic": "黃國昌 鄭麗文",
-    "article_count": 28,
-    "fulltext_count": 7,
-    "excerpt_count": 9,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 5
-      },
-      "google": 25,
-      "bing": [
-        7,
-        8
-      ],
-      "bing_new": 3,
-      "relevant": 28,
-      "dropped": 0,
-      "relevance": "kept_few",
-      "fetchable": 9,
-      "tried": 9,
-      "page": 7,
-      "summary_only": 2,
-      "fail": {
-        "http_403": 1,
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：黃國昌 鄭麗文\n**【多方對照事實摘要】**：民眾黨主席黃國昌接受專訪談及藍白合僵局，除批評國民黨溝通窗口停擺歇業外，更在節目廣告時間未關麥時脫口爆料國民黨主席鄭麗文選後忙找網軍與KOL洗訊息，引發各界譁然，隨後鄭麗文與國民黨相關動態引發泛藍內部與綠營陣營高度關注與口水交鋒。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜黃國昌爆料藍營主席內幕引爆政壇口水戰\n**【當事人表態對照】**：\n- 🟦 黃國昌：批國民黨聯繫窗口歇業，爆鄭麗文選後忙找網軍洗訊息，質疑藍營無合作誠意。\n- 🟦 鄭麗文：針對遭指控選後忙找網軍洗訊息一事，截稿前未有直接公開回應。\n- 🏛️ 尹乃菁：主持廣播節目時緊急提醒黃國昌該段對話已直播放送出去。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、聯合新聞網、UDN、TVBS新聞|聚焦黃國昌質疑國民黨溝通窗口歇業、兩岸路線需凝聚共識，並提及鄭麗文遭爆找網軍一事（見聯合新聞網、中時新聞網報導）。|藍白合作充滿變數，民眾黨對國民黨中央領導階層存有高度不信任。|\n|泛綠傾向|太報 TaiSounds、Newtalk新聞、自由時報、鏡週刊、鏡報、三立新聞、民視新聞網、放言Fount Media|放大黃國昌廣告時間未關麥脫口「鄭麗文找網軍洗訊息」，批評其翻臉如翻書、捅刀學姊（見鏡週刊、民視新聞網、放言Fount Media報導）。|民眾黨主席黃國昌對國民黨採取割喉割到斷策略，藍白整合徹底破局。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、NOWnews今日新聞、震傳媒、FTNN 新聞網、on.cc東網、信傳媒、上報、華視新聞網|詳實記錄黃國昌專訪逐字與廣告時間突發插曲，並點出藍營地方基層與黨務人士的停擺狀態（見FTNN新聞網、華視新聞網報導）。|事件屬於突發直播放送事故，真實反映藍白私下互動冰凍與互不信任。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對黃國昌在專訪廣告時間脫口批評鄭麗文找網軍一事，泛藍媒體如《中時新聞網》與《TVBS新聞》較多描述主持人提醒「有放出去」的尷尬過程與黃國昌的反應；泛綠媒體如《自由時報》與《放言Fount Media》則放大檢視黃國昌「捅刀學姊」、「背骨仔現形」的政治背叛意涵。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體皆精準扣合黃國昌專訪原話及廣告時間未關麥的爆料內容。\n- **🧭 風向總評**：本時段由民眾黨主席黃國昌的意外爆料主導議題設定，綠營藉機見化藍白心結、打擊藍營領導威信，藍營則陷入被動防守與內部路線分歧的泥沼。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於黃國昌對國民黨中央聯繫窗口歇業的控訴，卻淡化了黃國昌點名國民黨主席鄭麗文與台中市長盧秀燕兩岸路線不一致的實質路線矛盾。同時，公媒查證指出藍營副主席李乾龍與副秘書長李哲華請辭待命的實際政局衝擊，在部分藍營報導中被輕描淡寫以維護黨政形象，見聯合新聞網、FTNN新聞網報導。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體集中火力抨擊黃國昌背叛藍白合、嘲諷其「刀子捅得深」，卻忽略了黃國昌在訪談中同時提及民眾黨內部對於2028是否與國民黨合作仍有強烈雜音的現實。此外，報導多未深入探討綠營自身在地方議長選舉中的政治布局與對民眾黨關鍵少數的拉鋸戰，見自由時報、放言Fount Media報導。\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12-14日凌晨01:01由《FTNN 新聞網》率先以網路報導披露專訪重點；隨後上午至下午各家原生媒體跟進轉載；下午14時至17時間隨著廣播節目播出廣告時間未關麥的片段，各陣營媒體全面爆發即時快訊與轉發，形成跨陣營的大規模輿論擴散。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自民眾黨主席黃國昌接受九八新聞台廣播節目《菁彩12點》主持人尹乃菁專訪時的公開談話及廣告時間未關麥的突發發言。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方在口水戰中皆刻意省略或未談及：第一，九合一敗選後國民黨中央黨務主管集體請辭的法定改組程序尚未完成；第二，黃國昌指控的「網軍KOL洗訊息」屬於政黨間的政治指控與主觀認知，截至報導發布當下並無具體金流、合約等第三方客觀證據予以證實。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（25/25分）**：核心說法皆來自民眾黨主席黃國昌本人在專訪中的公開發言與現場錄音。\n  - **跨陣營共識（20/25分）**：事件本身的「廣告時間爆料畫面」獲各陣營媒體共同證實，但網軍指控內容屬單方說法。\n  - **具體數據與文本（20/25分）**：有完整的節目逐字與影片佐證，但缺乏鄭麗文陣營找網軍的具體數據與文本。\n  - **單一來源風險控管（20/25分）**：事件源於單一專訪現場，雖有直播存檔，但指控內容未獲國民黨官方第一時間證實。\n  - **查證結論**：黃國昌在專訪及廣告時間批評國民黨與鄭麗文的言論屬於「已確認之公開發言事實」；至於鄭麗文選後找網軍洗訊息的指控，則屬於「政治人物的單方主觀指控與未經證實的政黨攻防放話」。",
-    "sources": [
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "不滿國民黨中央「沒有要理」民眾黨！黃國昌再嗆鄭麗文「都在找KOL網軍洗訊息」要如何相信她？ - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/605044",
-        "time_str": "2026-12-14 01:01",
-        "timestamp": 1797181260.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "2028年大選藍白兩岸路線問題 黃國昌：國民黨先凝聚共識再來談 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9939250",
-        "time_str": "2026-12-14 01:20",
-        "timestamp": 1797182400.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "藍白裂痕？黃國昌：有何理由相信鄭麗文？ - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1955542",
-        "time_str": "2026-12-14 07:47",
-        "timestamp": 1797205620.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "柯文哲喊「盧要選總統找黃國昌談」　學者曝3盤算：吃盧秀燕豆腐 - ETtoday新聞雲",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SG5JR1pSNnlRamVLV2ZLRzFfTzVObVlwdFc0WkE4b2JLbW1PV0ROcnlKVUJjakIyWjBOR3huUUd1R21rTnd6dElRWGl3eDItUEtXQ1p4NkxHNy0wWXfSAUtBVV95cUxQcTctV3JFOTIteTVPYVVlZG4wMjZsaDNSSGU4UGYzVlR5el9kWDVneDRHY0RVcV9yQ1lXWks0RkJaS1kwQkRyUVdiMmM?oc=5",
-        "time_str": "2026-12-14 11:00",
-        "timestamp": 1797217200.0
-      },
-      {
-        "source": "on.cc東網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "鄭麗文閉門檢討選情 盧秀燕未找黃國昌談參選2028 - on.cc東網",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXM4ei1RYmdNVFBacTFPcUM4TlFKTFBYUng2RkFvNFVHSDB1d0huQnhzVDdHZ1BqVi1MOEc2bU9RMnlxbTNEaC1rbkd6MG1qWk54MVl0TlZXeklLbEpZclVOZkxlMEZqSnBCcS1OREdDYktoa1B0VGJwUEdMMTAxZ0N0U2xZakRsQ05v?oc=5",
-        "time_str": "2026-12-14 13:23",
-        "timestamp": 1797225783.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "爆鄭麗文選後忙找網軍洗訊息 黃國昌：民眾黨付出那麼多得到什麼？ - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45OE1oZjFlLW56R1lGaHZ5bnN1bVNqUzZJRkU3c0Y3X1BlOFZYM3d6NlctNHpuTHYyTmcyR01ENm81ZGJsbDhodXp4S3pNY2lfMERV?oc=5",
-        "time_str": "2026-12-14 13:52",
-        "timestamp": 1797227520.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "批藍聯繫窗口歇業 白主席突爆：鄭麗文現在忙找網軍洗訊息 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261214002788-260407",
-        "time_str": "2026-12-14 14:12",
-        "timestamp": 1797228733.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "曝黨內有雜音！ 黃國昌力主藍白合怒了「國民黨竟敢欺騙我」還要傻傻信嗎| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yTGdyUVVBdGZ6U0RXZW55UXJTOHlyTTlkTnI0b1Q3NV9uU2Zfb2ZkOWh3T05vd2IxVFlMRElwS0FkWUplTHFaZHptZDBHdjlacWlHUG5VVTJVOVd5?oc=5",
-        "time_str": "2026-12-14 15:05",
-        "timestamp": 1797231922.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "黃國昌廣告爆鄭麗文選後忙找KOL、網軍洗訊息：我聽了真的大搖頭| 政治 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FTE1NUHJwSUhaVEZwb0R1RkRnVE5lNVZMYjlmMjZZbTdqOGZkenJvcW16VER3ekpjRXJhVzZiT2tNY0N3RWFabGNHZG80MmZuZVIzTmUtQXhteE0?oc=5",
-        "time_str": "2026-12-14 15:11",
-        "timestamp": 1797232262.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "2028年大選藍白兩岸路線問題黃國昌：國民黨先凝聚共識再來談| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IYnNhaXVFc0IxTDAzTnpDSmJtcTZKZkpHN3Vhd0NIMGVWWm1BclNiV0lYME41QnV0dkZMNGoxOFRsdlBSQWs2S3BveWFTMFUzaURCb09fVm0?oc=5",
-        "time_str": "2026-12-14 15:20",
-        "timestamp": 1797232800.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "質疑藍不在乎正副議長選舉 白主席：內部出現2028別跟國民黨合作聲音 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Xc2ZHYjRLMkNIVUFIWkZCR29NdXhTMDBlTENydE41aW1BaS1tbzB2Tzl5eEpUS1pJSjZUZ0llZ1FwaG9DQ09PZG83MlEwVlhHUWk2WFpyMlBfOXl5WVRuWnRVdzZGYXQyQml1SnN3?oc=5",
-        "time_str": "2026-12-14 15:20",
-        "timestamp": 1797232855.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "黃國昌廣告時間突開嗆！　「鄭麗文最忙的是找網軍洗訊息」 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261214/3288535.htm",
-        "time_str": "2026-12-14 15:25",
-        "timestamp": 1797233100.0
-      },
-      {
-        "source": "信傳媒",
-        "bias_tag": "商業綜合／財經與政壇觀察導向",
-        "title": "黃國昌轟鄭麗文忙找網軍「洗地」 連正副議長選舉也不在乎 - 信傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DdTNhbV9TbzRNSUpOMXlEZzNNY3JOcjNIYjlqMzBTejJTTkpUaUhweC01WmJSZ2pPODljd1hDLXBUMnFGOWtxRmVBS1M5OE12d0hCZHJxVVRhdw?oc=5",
-        "time_str": "2026-12-14 15:28",
-        "timestamp": 1797233331.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "有何理由信鄭麗文？黃國昌脫口：她選後「忙找網軍洗訊息」我真的大搖頭 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wUExsQV9Id3NSWmNVVU9tdTljRUl6SDI2RWs3RlQ5TXBTdmFLeWxKTzVVY0ZUUy1GMGthNzBPbHpCdWg0eUxfVdIBTEFVX3lxTE9VYVkxdEJBTEQzaTNlcUpDWlZNS2tSRURQYW42S0hic1VFZ29UNnlnZGRsbG1sM29QeF9XdGtLanI1SFlfSlJJS2VrYnY?oc=5",
-        "time_str": "2026-12-14 15:47",
-        "timestamp": 1797234420.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "黃國昌再槓上鄭麗文？進廣告抖出「這內幕」全播送　主持人也傻眼 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNclJ6QXVhZUtlWDhpU1JTZlFwUG5kZWtJamRXUXh1YWtrV0tSX1UtVHV1NWVORm9UTjVEQTF3ZkZ5dWJzUHpnQ3d6djLSAVJBVV95cUxORVd3TkZoSlFVQlYyZjhKWE15MW9feWxmVmgweUw2aWM2dVRmU0g1TTJJLU1zRlQ3Mmd4Rlh1Snl1dkhBb3IxNE5xVl8tZG5TRElR?oc=5",
-        "time_str": "2026-12-14 16:01",
-        "timestamp": 1797235294.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "想選2028先找黃國昌談？學者揭柯文哲「3大算計」：吃盧秀燕豆腐 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GSGRxYU9lUW5CQ0hkLVJpbHlHazA3dkR0ZkhjMklJd0JRLVRoeHU5NU1qR2R5cmZmU3ZZUEgxakNuVXUySkhvWENsX2rSAVJBVV95cUxPMmpsY0hlckZBUHdoZWl5eVdmbVo0MjlOQkZOYmJvNmJ5TU9ZVXlCM0Y4enAwZHM3Z2xOQmpfVW94Ym9WaEJpWWZJa2EzenR6eHV3?oc=5",
-        "time_str": "2026-12-14 16:03",
-        "timestamp": 1797235388.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "兩岸路線民眾黨要藍「先凝聚共識再談」：不認為鄭麗文 盧秀燕一樣 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0YmF5V0lLWnFheGhpdXhaODBTaEE0cDh0VVdBMnZDb3dNbzhiNjVLUlNyY1k3ckduamVPVVJkR0dyNXQ4WEp0R3cyZkJWMkNCZkt0TExwMzRCZUpUOVVVLVBubURXT2VhZVlzM2tR?oc=5",
-        "time_str": "2026-12-14 16:07",
-        "timestamp": 1797235654.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "黃國昌專訪廣告時間「沒關麥」！突爆破「鄭麗文找網軍」下秒道歉喊：以為在休息 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hdk1GSTVJUVhBWWwtTE0tbDRUdzFiSjlrSzN0S0hOdDY3RWx1SjdhY19OM2RlcTNvc2pWaWRVU1BTN0xvUXR5Yk54cU9lVU9zamhTZHJnV0VfTHBOX1VXeQ?oc=5",
-        "time_str": "2026-12-14 16:24",
-        "timestamp": 1797236640.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "批國民黨不在乎議長選舉！黃國昌爆：鄭麗文選後忙著找網軍洗訊息 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ud1JRTnk0MU1ZckJJM0hwTU5XNWRIV0U4QlVndUpEUVloMXIycm1pbjZCWEZ5VEVpbE5pUjdMd0N2ZzBLT0ZTOTVJQ1VEaDVpc3BKMnFuRjlnRDNmaFN3dzhHby1JclR5WWfSAW9BVV95cUxNUXNUSjU0c3Z5eDl1bFp1amNyb2JPVFNTV240WDNqbUU2UERjZTNlREYtM3B0NXdlM2dyZEVZSjlPcVEyOVQ2WkJsc3ZYek4xckRORnFBQWZZOHF0dGlHUkRJQjZOQzRjVEFqcFlFQm8?oc=5",
-        "time_str": "2026-12-14 16:29",
-        "timestamp": 1797236970.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "黃國昌專訪廣告時間「大搖頭」狂噴鄭麗文：選完忙找網軍洗訊息 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4065108",
-        "time_str": "2026-12-14 16:37",
-        "timestamp": 1797237420.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "藍白合陷瓶頸！黃國昌開轟鄭麗文：有何理由相信她？ - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZHJNMmU1eGcwck5jT2xDVjRUZzJ3UVgxNVc5WllFa2loc0lzSkIzeWtLZEZkTFhIZlBUV1pLZUYyMF9jbV9EVzdJZFplVXVkOTV4eUxKUGpwS0U?oc=5",
-        "time_str": "2026-12-14 16:37",
-        "timestamp": 1797237426.0
-      },
-      {
-        "source": "上報",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "黃國昌爆遭藍營夥伴欺騙 開轟鄭麗文忙找KOL、網軍洗訊息 - 上報",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVzNQYjBHZFZEWHRhM2hzRGhEdjFGcmswczJrVnFqYVFwcmZJeUZKdEQ1dWQyS0ZGRWFfaThGa0VhZnpNeW92TUNGV1lnXzZqQUZIRmdaTTBGN0E?oc=5",
-        "time_str": "2026-12-14 17:15",
-        "timestamp": 1797239700.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "黃國昌廣告時間突脫口嗆鄭麗文「忙找網軍洗訊息」 尹乃菁急出聲提醒- 政治 - 華視新聞網",
-        "link": "https://news.cts.com.tw/cts/politics/202612/202612143111866.html",
-        "time_str": "2026-12-14 17:16",
-        "timestamp": 1797239760.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "昔親密喊學姊......黃國昌爆鄭麗文「選後忙找網軍」網譏：背骨仔現形 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DaEtycTRwVHNsUTV4S0pIZVlfR2QtN1lHWWlRQXJWUmJvM29QMjRyd2JxVWRialhjUjAwajl1bmlPblRJR1IzWkYxVHdHbndQb0lpaDRmOGJTb3QyWmlNcVZScDBFaTFNQUHSAW9BVV95cUxOYjN2MHFnQkRNVmdpMVIwNzFsemNjbXhpeC1vbjBtQ1JOSGlBOUtqUUVNLWEyRzNUb1dxSlYwX19XS05zaTVXVTY4aTZKT29xcHlXaEU5UWY4V3lfRUZQcmpLYm5NaGlYUDczbDNoQTQ?oc=5",
-        "time_str": "2026-12-14 17:16",
-        "timestamp": 1797239763.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "黃國昌脫口：鄭麗文選後忙找KOL、網軍洗訊息 嗆問「有何理由相信她？」 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/315142",
-        "time_str": "2026-12-14 18:03",
-        "timestamp": 1797242626.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "黃國昌學姊叫得多甜、刀就捅得多深！詹凌瑀狠批：燈是他送的、關燈的也是他，廣告時間那句才是真心話 - 放言Fount Media",
-        "link": "https://www.fountmedia.io/article/454255",
-        "time_str": "2026-12-14 18:20",
-        "timestamp": 1797243659.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "【震傳媒｜新聞！給問嗎？】EP686｜鄭麗文才喊別「黨內互打」⋯2028立委不提名凌濤 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZlBaY0ZfVVBXV01ReVNnVHNpeVBidS03SnRxWXJmREE1WjZrV0ZVOVZnZkJrdnowRkEyV1JuWktvR05vcU0zd1pNeHRERzE2dEpUNndpWUNzOUE?oc=5",
-        "time_str": "2026-12-14 18:32",
-        "timestamp": 1797244350.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "黃國昌爆鄭麗文「選後忙找網軍」她譏：學姊叫多甜、刀就捅多深、背骨仔是體質 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNbTlfcUdtYUJ4OGktcU5yM0o2WjNwRVcwVDhGNl9aRWxCTmRoVWtaZE9BMnQxODctRTZLZU5tcUpPVGEyQVBCT0pMWFN1YUlvU0tNeFEtakNmeFU?oc=5",
-        "time_str": "2026-12-14 18:35",
-        "timestamp": 1797244535.0
       }
     ]
   }

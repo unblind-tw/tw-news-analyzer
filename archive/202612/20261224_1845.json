@@ -1,0 +1,277 @@
+{
+ "id": "20261224_1845",
+ "date_str": "2026-12-24 18:45",
+ "period": "晚報",
+ "topic": "死刑 修法",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 6,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 1
+  },
+  "google": 26,
+  "bing": [
+   5,
+   6
+  ],
+  "bing_new": 7,
+  "relevant": 33,
+  "dropped": 0,
+  "relevance": "ai",
+  "fetchable": 7,
+  "tried": 7,
+  "page": 6,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：死刑 修法\n**【多方對照事實摘要】**：台南殺警案二審改判無期徒刑引發朝野強烈反彈，在野黨立委與團體質疑司法形同實質廢死，並赴司法院前守夜抗議。藍白陣營主張修法推翻憲法法庭113年憲判字第8號判決，並推動「無期徒刑不得假釋」；綠營則反擊指憲判8號後仍有死刑定讞案例，行政院也已研議擴大重大犯罪不得假釋範圍。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜藍白發起反廢死與修法攻勢，綠營則以法理與既有修法反擊。\n**【當事人表態對照】**：\n- 🟦 傅崐萁：在野黨團將推動修法，讓無期徒刑成為終身不得假釋，防堵改判後的假釋空間（見中央社報導）。\n- ⬜ 黃國昌：民眾黨團下會期將推動修法推翻憲判8號，並繼續推動無期徒刑不得假釋（見聯合新聞網報導）。\n- 🟩 莊瑞雄：質疑黃國昌要用什麼法推翻憲法法庭效力，並強調涉及殺人等罪皆有死刑，並無實質廢死（見聯合新聞網、華視新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、中時新聞網、CTWANT、udn、風傳媒|強調殺警案二審改判引發基層憤怒，並聚焦在野黨推動修法推翻憲判8號與終身不得假釋（見聯合新聞網、風傳媒報導）。|現行司法判決與憲判8號已脫離民意，必須透過國會修法補足社會安全網。|\n|泛綠傾向|鏡週刊Mirror Media、自由時報、民視財經網|反擊藍白陣營的政治操作，並指出過去國民黨執政時期也曾大量執行死刑或曾有減刑提案，同時強調政院已提出相關修法（見自由時報、鏡週刊報導）。|在野黨藉殺警案進行政治鬥爭與雙標指控，修法應回到體制理性討論。|\n|公媒／通訊社與商業綜合|華視新聞網、LIFE 生活網、ETtoday新聞雲、www.hkcna.hk、NOWnews今日新聞、中央社 CNA、香港新闻网、台灣事實查核中心|平實報導藍白守夜抗議行動、朝野立委攻防，並引述司法院書面報告澄清憲判8號後仍有死刑案例（見中央社、ETtoday新聞雲報導）。|客觀呈現殺警案判決爭議、司法機關回應及朝野各黨派的攻防主張。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對殺警案改判無期徒刑，泛藍與商業媒體聚焦於民眾不滿及在野黨推動「無期徒刑不得假釋」的修法訴求（見中央社、聯合新聞網報導）；泛綠媒體則進一步回溯歷史，對比國民黨過去執政時期的死刑執行數與昔日提案，質疑在野黨立場前後矛盾（見自由時報、鏡週刊報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實反映各黨團記者會、立委質詢與司法院報告之內容。\n- **🧭 風向總評**：本時段由泛藍與民眾黨透過殺警案二審結果與街頭抗議主導議題設定，強推「無期徒刑不得假釋」與挑戰憲法法庭判決；綠營與行政部門則透過澄清未實質廢死及提出政院修法版本進行防守與反擊。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：報導較少提及司法院在內政委員會書面報告中所指出「憲判8號後各級法院仍有5起判處死刑案例」的具體數據，以及行政院早已將重大犯罪不得假釋修法送交立法院審議的進度。（見ETtoday新聞網、自由時報報導）\n- **只看泛綠媒體的受眾盲點**：報導較少詳細呈現民眾黨團主張推翻憲法法庭113年憲判字第8號的具體法理批評，以及殉職警員家屬面對二審改判無期徒刑時所承受的悲痛與現場抗議訴求。（見聯合新聞網、香港新闻网報導）\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：華視新聞網於 2026-12-23 13:04 率先報導民進黨團回應死刑立場；隨後 20-21 時許，各家媒體集中報導傅崐萁與黃國昌宣布藍白將推動修法及守夜行動（見華視新聞網、聯合新聞網、自由時報報導）；24 日上午起，司法院與行政院相關說法及各陣營進一步的歷史檢視與攻防陸續見報（見ETtoday新聞雲、自由時報電子報報導）。\n- **🔗 真正消息源頭判定**：本波新聞源頭起自台南高分院於 2024 年 12 月 18 日宣判林信吾殺警案二審改判無期徒刑，隨後引發國民黨與民眾黨於 12 月 23 日發起街頭守夜行動與記者會公開表態（見香港新闻网、聯合新聞網報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：朝野政黨與立委雖高度共識推動「無期徒刑不得假釋」，但對於如何解決憲法法庭113年憲判字第8號所設下的嚴格程序要件（如各審級一致決等），在法理上是否能僅憑國會多數修法直接推翻，或仍須透過修憲及聲請釋憲程序解套，各方說法尚未釐清具體可行的憲政路徑。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心發言皆來自黨團幹部（莊瑞雄、傅崐萁、黃國昌）及政府機關（司法院、行政院、法務部）具名回應。\n  - **跨陣營共識（23/25分）**：殺警案改判無期、藍白推動修法及綠營反擊等核心事件獲各陣營媒體共同報導。\n  - **具體數據與文本（22/25分）**：報導包含具體判決背景、司法院舉出的 5 起死刑案例及過往歷史數據（見ETtoday新聞雲、自由時報電子報報導）。\n  - **單一來源風險控管（20/25分）**：部分政黨互相指責與歷史舊案對比帶有強烈政治立場，需交叉比對法條與官方報告。\n  - **查證結論**：殺警案二審改判、藍白推動無期徒刑不得假釋及政院已提修法為「已確認事實」；至於修法能否實質推翻憲法法庭判決則屬「政黨政治攻防與法律見解爭辯」。",
+ "sources": [
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "政治人物死刑立場再被檢視 莊瑞雄：人權價值可攻防勿汙衊 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612233114995.html",
+   "time_str": "2026-12-23 13:04",
+   "timestamp": 1798002240.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "轟法官扭曲國際公約成笑柄！傅崐萁推修法：無期徒刑終身不得假釋 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNV213RUtmemZ2M0dGMzh3WXE1Ri1wa0pkcnI1MXo1VmI4bFVSMFQ0ajVteUgtNlpIaGExNTdfOXhjTjRlOXVUUG5KbGpwSFZBM1Bhb21lejBwYTZmVHZ4Q3BISUx2ZmtFWjJoZnk1ZEF0S1pMZ0pNUzQtcmVQOW4tTzlRSjVTZklwWUNIcXFLZTQybFQ4WUs3ZkdlT04ybmxvUGJCSHp6NXRYcnZhMXZWMDVmdXU3dmd5N3laOVJDbFJSRVdzeUVuSWZMaHRXQjlZbGRsWHhYZFlRVDB5R1l4WWdGdS1fREEwLUg2ODIyV1psS0hTdHVMb0I3aXlabnR6VUhsakx2Z25wempmU211b0c4NVYwdjhfMVVvZHZSWGVVUzNSR0dHOWsyc2IzbXAyaUpHc1c4c25ldmM3d1hyNXIxUEtmdnNKZUoySVRWN01nVThqYWZVcUc0LW1yZUhDSHFhRk5Wbml4U3ZrR0V1VE5fam9nc093RWFUbEVVbFVzaWRVTkNZbW1tdi1kRUZFRHNZbmk4NWRHdw?oc=5",
+   "time_str": "2026-12-23 20:37",
+   "timestamp": 1798029446.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "藍白點燈守夜！傅崐萁擬修法終身監禁不得假釋　嗆警政署長下台 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyRFFvanMtMzYxbTVlVDNsYVFLWjFPbHFTQW9UYURJVG55M2kxZVJEak1XQ2NEUkNVNnE4Q0dwa1g3cW9XTnVoV2kyWENuVEpTRkF4TTRhaUNIaU5oZnfSAUtBVV95cUxQT1puclA0OFhFang0OGlWQVhDdk9CcEdfRDJybWxTOXZaWDFYTno4ZGxtNW5YR1ZnTnRpV3I2NGM4andxMDJBTW5jRDQ?oc=5",
+   "time_str": "2026-12-23 20:44",
+   "timestamp": 1798029840.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "殺警改判 黃國昌嗆修法推翻憲判8 莊瑞雄酸難想像：法學造詣比較高吧 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9959844",
+   "time_str": "2026-12-23 21:48",
+   "timestamp": 1798033680.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "傅崐萁宣布藍白推「終身監禁不得假釋」 黃國昌限賴清德元旦交代 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXh3ODFDYkN1b3lGSWVIMV91MmJVbUI1RzhNdDVXYlJVVmxKTE1feVhxdWZHcEdRQjRRN2FCR21sajlpVTA2V2RHRDNDV21mbDJIM1pUcWVYcEdaVk1vSmNsWktEZ2k2cWFIaNIBbEFVX3lxTE1ybXh3ODFDYkN1b3lGSWVIMV91MmJVbUI1RzhNdDVXYlJVVmxKTE1feVhxdWZHcEdRQjRRN2FCR21sajlpVTA2V2RHRDNDV21mbDJIM1pUcWVYcEdaVk1vSmNsWktEZ2k2cWFIaA?oc=5",
+   "time_str": "2026-12-23 22:01",
+   "timestamp": 1798034479.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "傅崐萁上街轟台灣生病了 喊推修法「無期不得假釋」嗆警政署長：不能改變就下台 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JaWYwcmM3V1ZWUUFSVmZQZHhoMEFwMnVfUkxOY0NEazRLOG9ZTFpCMkxfZXRFMXRQcExRM29ib2l1S1dYa0hOUGdrem02Z2E5NnJmc281THFsSUE?oc=5",
+   "time_str": "2026-12-23 22:11",
+   "timestamp": 1798035060.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "藍白為殺警案殉職員警守夜傅崐萁：推修法終身不得假釋| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pY1FTNFpDOE1rNUtXRXdrYS13ZDcxY1FXY3U4eWN0UTk2MlBXRW9uaTFTMThFMUIyRG5WTDZieUc2ZWxPcDhmMk5RUjA0MDR6ODBjMWJXQWFlRFd0OUVn?oc=5",
+   "time_str": "2026-12-23 22:18",
+   "timestamp": 1798035480.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "死刑修法 應憲法對話 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51cTZRU0dnd1lvVkxpQzhEZVJPNDQwMk00ekg3RG9lOXZUSHRNQmJIdnFyVWVlb1QtYUNtaW5SOFBjQXRpMzZxR2R3anpaNEpNLUU0blJoaXpJXy1vOEtMVVdCZWZPS1pLTnRV?oc=5",
+   "time_str": "2026-12-24 04:10",
+   "timestamp": 1798056600.0
+  },
+  {
+   "source": "自由時報電子報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "89種犯罪曾唯一死刑！3綁匪未撕票仍槍決 林信吾殺警卻逃死 - 自由時報電子報",
+   "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5682756",
+   "time_str": "2026-12-24 07:42",
+   "timestamp": 1798069320.0
+  },
+  {
+   "source": "民視財經網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "快新聞／國民黨雙標？鄭麗文拿死刑議題批民進黨 民進黨揭1事狠打臉 - 民視財經網",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rM1hoQkFzWlJjSmFmc1p1UUNCQ0hiWDIwWHVmaUZfOVdhZnNYNUdKZzRPeDhzS1pTMEl1QzE1MjBQR2piRHVYUmRsaExGdHdpMkVFaEZHbnRQc1d3eXc0czZBMjYxQQ?oc=5",
+   "time_str": "2026-12-24 09:11",
+   "timestamp": 1798074712.0
+  },
+  {
+   "source": "香港新闻网",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "蓝白号召“反废死” 推动修法死刑改判不得假释 - 香港新闻网",
+   "link": "https://www.hkcna.hk/cn/content/s6b2c7422e4b08868105db6b0.html",
+   "time_str": "2026-12-24 09:22",
+   "timestamp": 1798075320.0
+  },
+  {
+   "source": "www.hkcna.hk",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍白號召“反廢死” 推動修法死刑改判不得假釋 - www.hkcna.hk",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04cG8wZndQNkZTMWlmSURwVUpKVUpWTmM1cVJoekFnV2RTb1ozS3ZkZmIzcC15ZkhDS2VfeE1VUWFkQXkwS0ZxVTVraXk4dHJxS19Wdlk3enFWbXRNNmpHLUtZc2RSZTdpMkp0dzFpUQ?oc=5",
+   "time_str": "2026-12-24 09:23",
+   "timestamp": 1798075380.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "冷血殺2警竟逃死！司法院駁實質廢死：憲判8號後仍有5人判死刑 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261224/3293979.htm",
+   "time_str": "2026-12-24 10:11",
+   "timestamp": 1798078260.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "「支持死刑何不乾脆修法」？藍委解答4大問 喊話綠趕快修黨綱 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903283",
+   "time_str": "2026-12-24 10:19",
+   "timestamp": 1798078740.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "「支持死刑何不修法」？藍委答4問！喊話綠：不修黨綱就是打假球 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sTWthZWhKRnU3bWJMRTNzUXktRTJ6SFM0elo4Vng3NEZPTnY3U0hJcmhaZC05OGZhMC11bzE5Q2dvYWNUb3VXTXpVbUU?oc=5",
+   "time_str": "2026-12-24 10:19",
+   "timestamp": 1798078751.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "殺警逃死黃國昌嗆修法推翻憲判8 莊瑞雄酸難想像：法學造詣比較高吧 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuTTZFOVJjODFMM0hDMFhZakRQY2o1OTYxczV1NjNJMnRtUV9rRF9MSEUyWW9RcHgzSWx6Si1rcmxieDJOcXpISUozY0ZuN1kz0gFWQVVfeXFMTVB3MlNMY0pHcEJtTzJCeTh0dEI1TzhRVHcwVHMtTjFVOEMtZzFWZ0pvNHRNc3FOMkRHNmx3ZmRyRGphZTdsYkVHb2dpazVpOU5zZFBvX0E?oc=5",
+   "time_str": "2026-12-24 11:48",
+   "timestamp": 1798084103.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "修法就能判死？陳沂點出關鍵：全卡在憲判8號 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMU5SNjBKMnlLSWJtYTVDQTNvR3FfT1ktTWtJTG1vSmhPdE9NY053b3ZDWW1VejhqVlRrd3Q0LUJuVGttbDBsaEhwdUZhMy1CTFN0VVRHTGdNMzdLQnBPLXUyWDVXQnlYZllYNXlRdmdGWXJ3cEVYemk0aGQ3dXllUlJlTTF6VXpqbHpXMGpiV24xaDdTbUp3cWZlMkxSOG9pUm5qYWcxSWoxTk5Qa1RCa2JPNkswdFZlYkQxZ01jbF9FbS0ydU5CbWhOY205VDNFQlJzbTJlR282RUh1ZDlVMElZeWpxeklrdmh6enBrb1dFNDVCc20xRW9ORE9JUl90dnpoWHZGVUw3ajBSejZIQllDdXZZSlUxLWpXakwyTWItTXM?oc=5",
+   "time_str": "2026-12-24 12:59",
+   "timestamp": 1798088397.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "台南殺警案掀無期徒刑假釋爭議　許忠信擬推修法：終身監禁才能替代死刑 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IX05xR0RON1dXY3dPS0VnSGk3aTJrNGJBZVNCYTgxSFRwLUJLVjlZY2F3TEUyc2RPaWh3ZmxGTHJDRHVXZkhKZGFpYmhzamPSAVRBVV95cUxPLVhyWU8zVHlVTDd6OERyOEVuRnkwVkpSUW03U0RIQUE1MW9heEF6WXdHNkh0NkJvZng3eW1OUm43c250WGNqTHNoa0luZE93aEw4dXE?oc=5",
+   "time_str": "2026-12-24 13:07",
+   "timestamp": 1798088826.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "國民黨立院黨團：80.3%民眾不滿殺警案二審改判無期- 政治 - 華視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPUHlPLUF0bkJCZjl3ampESnA2MkxaQ3RTRzNxSE5SOXNIb1ZhNWNJM21UT2NvRnhuRVprSWt1X0dpQVVua0Faa29WLXJnQWltdEc4ZWVNRWc3RHN4dkNBZXZ0QVQyT1VoUUtlUGtQN20wQQ?oc=5",
+   "time_str": "2026-12-24 13:11",
+   "timestamp": 1798089088.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "傅崐萁喊推修法「無期不得假釋」 周軒勸三思：不一定是誰用得到啊 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RY0JtTFdnZGhySElldWw0cm9mWkt5VTY2LWpPTHBLM3VSX3R3QWI3amwxWXhRREZZWE9qMkRmWVROWUlWWWRROFBNXzFxOWEtMWU5S2RrZjR6MFU?oc=5",
+   "time_str": "2026-12-24 13:28",
+   "timestamp": 1798090080.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "林信吾逃死刑 藍民調80.3％民眾不滿判決 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyWmI1V3cyUnJlclZ3NVdULUNqOVRxRmhySFZUUzZmWEcyckZ6dWpUVUtvVGs0V0hGdUtPWUhvY1FHUUdfTEVGaHNRc3FkRTg1a0pTX2ROUTljOVdp?oc=5",
+   "time_str": "2026-12-24 13:56",
+   "timestamp": 1798091760.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "昔52藍委提案「死刑減刑」 盧秀燕也連署 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YZ25veUtlQ2hPOFVaTTZnejBzTVVGa1RoMXQ0Z1lTYXBBTUhWdld3aGJBdl9OTVczeUMtR0dDZ29DX1hpQkR3VjkxSU9yLTFqUFNzdE9aRnlwSGJf?oc=5",
+   "time_str": "2026-12-24 13:56",
+   "timestamp": 1798091760.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "殺警案掀無期徒刑假釋爭議 政院：修法已送立院 研議擴大不得假釋範圍 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2cmd0cUN2VnM1NTdDOUJRZDJFZXlJamtEWDNuM2N0V0VhVS10elVqenctckp1NXNKM0lVX0NBdUxobEpRSVBHcEYybC10Y1dVT0g0T1VB0gFWQVVfeXFMUDZyZ3RxQ3ZWczU1N0M5QlFkMkVleUlqa0RYM24zY3RXRWFVLXR6VWp6dy1ySnU1c0ozSVVfQ0F1TGhsSlFJUEdwRjJsLXRjV1VPSDRPVUE?oc=5",
+   "time_str": "2026-12-24 14:18",
+   "timestamp": 1798093120.0
+  },
+  {
+   "source": "www.hkcna.hk",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "藍白為殉職警員守夜 抗議殺警案二審改判無期 - www.hkcna.hk",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Tc2w0V1ZPajlQbzg0c29HbWk3eXBUbEF1cFByb1BJUHZ4TERHa3VibTkxN3NlU3BvNFFfWlctcXl1NzYtUHdYQUxxdDRLUXhwLXFWNVVSWWpQSU10S3AwXzd4WGdTS3pwRFNub2FmNA?oc=5",
+   "time_str": "2026-12-24 14:21",
+   "timestamp": 1798093260.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "黃國昌曾連署暫停執行死刑 綠批昨是今非 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4Y013djAwX1pvWlZtc0lGeHZhaEVfM1dPNEM4S0czcHNJV0lTRlpnRlpnWnVwX050VlNMSlhPSUFybDI4RnlfeDdtWnhFTmZZNTJkTFBrV3M3d2xY?oc=5",
+   "time_str": "2026-12-24 14:28",
+   "timestamp": 1798093680.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "殺警案改判免死 謝龍介聲援家屬：藍白將修法推終身不得假釋 - udn",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RaDZ0enhSeFJhX1BMWnJmeWRRYkNEZjNVajU3eEIyelV0eEYzQmZud2p3T2N5cmVTOFo5QkVwTlZQcmtPSENBMmNrZ2U0Nnky0gFWQVVfeXFMT0RlcmYxLUJyREdJekJJWFJIQXRCUW41bWdCQlNEelhKaHc3NmlyY1VtREdPbTFNN2EtMGpQU0d5QnVoZjJCMmloMEtyNV9oYlhwN1ZaUmc?oc=5",
+   "time_str": "2026-12-24 14:42",
+   "timestamp": 1798094533.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "殺2警逃過死刑「改判無期」！立委要推修法： 判無期就該關到死 - 風傳媒",
+   "link": "https://www.storm.mg/lifestyle/11194201",
+   "time_str": "2026-12-24 15:49",
+   "timestamp": 1798098540.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "林信吾殺兩警卻逃死 行政院曝修法方向 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SU1ZS0Q3SEktcFlCMlpqR2tpYWcyS0RWOFdBV0pKY2ZlaW91ekx1N3o1MXBocGE5QWkzQWowekRQYndmd3l6VlNta2tEdGxja2MwbXJiRVBEaTNxNmc?oc=5",
+   "time_str": "2026-12-24 15:53",
+   "timestamp": 1798098780.0
+  },
+  {
+   "source": "台灣事實查核中心",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "誰主張廢死？還原網傳「國民黨立委提案死刑變無期徒刑」修法脈絡 - 台灣事實查核中心",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjUzd3A1UENWbUVYUDlfeWU4a0czRjdMaFpDRmxocVRBLXJoV09yTkZFN2JTQ01tM2V3Wmg5bElFUjRKVE55c2VYXzVTYUdFZkpsV0VOLWF0SjlLSVBqVHdSb3Q5bU56Sl9aTGxKRm1XVXhOOWtxb0tXTjZPamJkb1Vpa0I3RERKX21KUU5LQ2NZc0dsOHdES3h1dEIxQ1pFNWNqR1VoejZUZENBcFE?oc=5",
+   "time_str": "2026-12-24 16:53",
+   "timestamp": 1798102429.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "政院：已提修法聚焦重大犯罪不得假釋　研議擴大適用 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbjkxcGNzWXZIU1RnZ0dBNmxNMmNWaVR6d1dWT3V5M2J0cklLeU1jQ2wxRFpRNXRtV1R2b0dTcGpRMVU1QkkyUFJOMFhoUmFsd3NmNHI2OGFFUTJfczBwaE1SS2IxLThZTHfSAW9BVV95cUxQeXBMQndLUEpUbGtXaXlYc0p1bkxSb2M1RjZfWUNnQXJtVlB5V1F4SkhJZ3R4SWZhLXphNlpuZm9aMUJUOERxem9vVWNYQWs4OU5tbHdwNHZoU2ZURXZaNjB5V2w0b2l3akU4N0dEa0k?oc=5",
+   "time_str": "2026-12-24 17:30",
+   "timestamp": 1798104607.0
+  }
+ ]
+}

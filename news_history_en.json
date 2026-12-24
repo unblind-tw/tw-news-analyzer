@@ -1,5 +1,154 @@
 [
  {
+  "id": "20261224_1845",
+  "date_str": "2026-12-24 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "死刑 修法",
+  "headline": "Taiwan Death Penalty and Life Imprisonment Reform Sparks Political Debate",
+  "what_all_sides_report": "The second instance ruling changing the sentence of a police officer murder case to life imprisonment sparked strong public dissatisfaction and led opposition lawmakers to hold a vigil outside the Judicial Yuan. Opposition parties announced plans to push for legislative amendments to make life imprisonment sentences ineligible for parole and to overturn Constitutional Court rulings, while the Executive Yuan stated that relevant legislative proposals regarding major crimes have already been submitted.",
+  "missed_if_blue_only": "Specific data from the Judicial Yuan's written report to the Internal Administration Committee showing that courts have handed down five death sentences since the eighth constitutional ruling, as well as the progress of the Executive Yuan's legislative submissions on ineligible parole for major crimes.",
+  "missed_if_green_only": "Specific legal criticisms from the Taiwan People's Party caucus regarding overturning the eighth constitutional ruling by the Constitutional Court, alongside the grief and protests expressed by the family members of the deceased police officer.",
+  "nobody_explained": "While ruling and opposition parties share a high consensus on promoting life imprisonment without parole, parties have not clarified viable constitutional pathways on whether parliamentary majority legislation can directly overturn the strict procedural requirements set by the Constitutional Court without constitutional amendments or a constitutional interpretation petition.",
+  "source_trail": "The story originated from the Tainan Branch of the Taiwan High Court delivering a second-instance ruling on 18 December 2024. Public attention surged after the Kuomintang and Taiwan People's Party launched street vigils and press conferences on 23 December 2026.",
+  "reliability_verdict": "The second-instance sentence reduction, the opposition push for life imprisonment without parole, and the Cabinet's legislative proposals are confirmed facts. Whether legislative amendments can overturn the Constitutional Court ruling remains a matter of political and legal debate.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTWANT",
+     "Storm Media"
+    ],
+    "summary": "Emphasised grassroots anger over the sentence reduction in the police murder case and highlighted opposition efforts to push for legislative amendments on life imprisonment without parole and to overturn Constitutional Court rulings."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media"
+    ],
+    "summary": "Emphasised critiques of the opposition parties' past positions and legislative proposals, while noting that the Cabinet has already submitted proposals to expand the scope of crimes ineligible for parole."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "Central News Agency (CNA)",
+     "ETtoday",
+     "NOWnews"
+    ],
+    "summary": "Reported on the opposition parties' vigil and legislative push, while citing written reports from the Judicial Yuan stating that death penalty cases continue to be handed down by courts."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 10,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 6
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "殺2警逃過死刑「改判無期」！立委要推修法： 判無期就該關到死",
+    "url": "https://www.storm.mg/lifestyle/11194201",
+    "time": "2026-12-24 15:49"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "殺警改判 黃國昌嗆修法推翻憲判8 莊瑞雄酸難想像：法學造詣比較高吧",
+    "url": "https://udn.com/news/story/6656/9959844",
+    "time": "2026-12-23 21:48"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "89種犯罪曾唯一死刑！3綁匪未撕票仍槍決 林信吾殺警卻逃死",
+    "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5682756",
+    "time": "2026-12-24 07:42"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "林信吾殺兩警卻逃死 行政院曝修法方向",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SU1ZS0Q3SEktcFlCMlpqR2tpYWcyS0RWOFdBV0pKY2ZlaW91ekx1N3o1MXBocGE5QWkzQWowekRQYndmd3l6VlNta2tEdGxja2MwbXJiRVBEaTNxNmc?oc=5",
+    "time": "2026-12-24 15:53"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "「支持死刑何不乾脆修法」？藍委解答4大問 喊話綠趕快修黨綱",
+    "url": "https://www.nownews.com/news/6903283",
+    "time": "2026-12-24 10:19"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "冷血殺2警竟逃死！司法院駁實質廢死：憲判8號後仍有5人判死刑",
+    "url": "https://www.ettoday.net/news/20261224/3293979.htm",
+    "time": "2026-12-24 10:11"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-24 18:45"
+ },
+ {
   "id": "20261224_1145",
   "date_str": "2026-12-24 11:45",
   "period": "午報",
