@@ -1,5 +1,180 @@
 [
  {
+  "id": "20261224_1145",
+  "date_str": "2026-12-24 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "台南 議長",
+  "headline": "Tainan Council Speaker Race Sparks DPP Factional Tensions and Reconciliation",
+  "what_all_sides_report": "Ahead of the Tainan City Council speaker and deputy speaker elections, intra-party tensions emerged in the Democratic Progressive Party (DPP) following a preliminary vote that led 13 councilors to walk out. Subsequently, Chen Ting-fei (陳亭妃) led the councilors to announce support for the party central committee's resolution, while legislator Lin Chun-hsien (林俊憲) expressed confidence in party unity.",
+  "missed_if_blue_only": "Chen Ting-fei led 13 councilors to publicly express support for the party central committee's resolution, completing the integration process that defused the split.",
+  "missed_if_green_only": "KMT city councilors criticized Lai Ching-te (賴清德) for visiting Tainan for the speaker election while failing to care for a killed police officer and victim families.",
+  "nobody_explained": "Both sides focused on intra-party factional wrestling and Chen Ting-fei's coordination, but lacked a complete explanation of specific vote allocations regarding whether three independent or pro-green councilors would participate in the voting and their final intentions.",
+  "source_trail": "The story started on 21 December 2026 at 12:40 when CTS and UDN reported on the local party chapter's letter urging an apology and Lin Chun-hsien addressing vote-defection concerns.",
+  "reliability_verdict": "Chen Ting-fei leading councilors to support the party center is a confirmed fact, whereas rumors that Lai Ching-te was confronted directly during his southern trip remain unverified party hearsay.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "TVBS",
+     "Meihua News"
+    ],
+    "summary": "Emphasised factional rifts, rumors of President Lai Ching-te facing pushback during a visit to Tainan, and criticisms from KMT councilors regarding the speaker race."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "Fount Media",
+     "Taiwan News"
+    ],
+    "summary": "Emphasised Chen Ting-fei leading councilors back to support the party central committee, while dismissing rumors of friction and judicial intervention."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "Central News Agency (CNA)",
+     "Up Media",
+     "NOWnews",
+     "Nextapple News",
+     "Taiwan Hot News"
+    ],
+    "summary": "Reported on the local party chapter's letters, Lin Chun-hsien's confidence in party discipline, and Chen Ting-fei's coordination efforts to resolve the dispute."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "林志展",
+    "en": "Lin Chih-chan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "何博文",
+    "en": "Ho Po-wen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "林燕祝",
+    "en": "Lin Yen-chu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 78,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 18,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 13,
+    "green": 9,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "議長選舉做最大退讓？陳亭妃就職前籲黨中央立規則：為4年後準備",
+    "url": "https://www.chinatimes.com/realtimenews/20261224002315-260407",
+    "time": "2026-12-24 00:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "民進黨台南議長化解「分裂」危機 陳亭妃：心疼13名議員遭誤解",
+    "url": "https://udn.com/news/story/6656/9959702",
+    "time": "2026-12-23 21:12"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "賴清德對妃系議員動怒？林俊憲還原現場：標準的捕風捉影",
+    "url": "https://newtalk.tw/news/view/2026-12-23/1078418",
+    "time": "2026-12-23 14:32"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "台南議長改選傳司法介入爭議 民進黨駁斥：完全悖離事實",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3Qy1LcjF2dVA1Zm9TWEZOdWJPOWh5bGU5YllVU3NLOEM3SkFjVFVaajhZZEZPdHFzT2NvS0FldFdwMzI3dWVIdWV6ZHBoWFg2a0pjOThJdk4zbEFPYkhEQU9BaVNxMFhUdUHSAW9BVV95cUxQZFdpNm13RVFwZmVsUlBHcW5LdnVQYm5hc21aNW9TdDM1dkdqTTZmVGhaOFI1bHY1WjhucGZqV204V1lya2JWWjh3SXBUY01jVHNMRnphWnhoc2ZaZkZmYlFjcGc0b3BRbFhya2M1c2s?oc=5",
+    "time": "2026-12-24 11:03"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "綠營台南議長之爭劃句點？13名議員被質疑 陳亭妃心疼抱屈",
+    "url": "https://news.nextapple.com/politics/20261223/77D42D6CE9597894E53E403E89ED434B",
+    "time": "2026-12-23 17:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "民進黨台南議長龍頭有變數？林俊憲：對一致性投票非常有信心",
+    "url": "https://www.nownews.com/news/6902571",
+    "time": "2026-12-21 16:16"
+   }
+  ],
+  "caution": "Our automated check flagged a possible inconsistency in who said what in the underlying analysis; treat attributed remarks with care.",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "flagged",
+   "issues": [
+    "[missed_if_blue_only] 「Chen Ting-fei led 13 councilors to publicly express support for the party central committee's resolution, completing the integration process that defused the split.」：Field missed_if_blue_only does not restate its own Chinese source paragraph correctly (it repeats the integration process instead of the pan-blue blindspot about reporting)."
+   ]
+  },
+  "zh_names_added": [
+   "Lai Ching-te 補上 (賴清德)",
+   "Lin Chun-hsien 補上 (林俊憲)",
+   "Chen Ting-fei 補上 (陳亭妃)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-24 11:46"
+ },
+ {
   "id": "20261224_0745",
   "date_str": "2026-12-24 07:45",
   "period": "早報",
