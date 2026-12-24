@@ -1,5 +1,210 @@
 [
  {
+  "id": "20261225_0745",
+  "date_str": "2026-12-25 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "黨部主委 異動",
+  "headline": "Kuomintang Announces First Post-Election Local Chapter Leadership Changes",
+  "what_all_sides_report": "The Kuomintang announced leadership changes for four local party chapters, including Taipei City, Hsinchu County, Hsinchu City, and Taitung County, effective immediately on 24 December 2026. The party expressed gratitude to departing officials including Dai Shih-chin (戴錫欽), Yang Wen-ke (楊文科), Wang Chih-hao (王志豪), and Wu Hsu-hua (吳秀華), while new chapter heads took over.",
+  "missed_if_blue_only": "The context of the Kuomintang's local election losses across six counties and cities.",
+  "missed_if_green_only": "Specific local political achievements and grassroots service details of the newly appointed chapter heads Chen Yung-te (陳永德), Chiu I-feng (邱一峰), Chen Ching-ling (陳慶齡), and Huang Chien-pin (黃建賓).",
+  "nobody_explained": "The detailed internal reasons behind the resignations of certain local chapter heads, and the actual effectiveness of integrating local factions with the new leadership.",
+  "source_trail": "Mirror Media first reported the party leadership changes around midnight on 24 December 2026, following an earlier report on 23 December by udn regarding DPP preparations, before the Kuomintang officially issued a press release on the afternoon of 24 December.",
+  "reliability_verdict": "The list of four local chapter leadership changes and their effective dates are confirmed facts from official party releases. Speculation regarding the impact on the 2028 elections remains political inference.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the new chapter leadership appointments and local aspirations, highlighting remarks from figures such as Huang Chien-pin on cooperating between central and local levels."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Media",
+     "SETN",
+     "Fount Media",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised the reshuffle as the first post-election leadership changes following recent losses, highlighting comments from Chen Ching-ling regarding the 2028 legislative elections."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Knews",
+     "NOWnews",
+     "ETtoday",
+     "Taiwan Hot News"
+    ],
+    "summary": "Reported the official list of four local chapter leadership changes and reasons for departure, noting the adjustments followed recent local elections."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "戴錫欽",
+    "en": "Dai Shih-chin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "王志豪",
+    "en": "Wang Chih-hao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳秀華",
+    "en": "Wu Hsu-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳永德",
+    "en": "Chen Yung-te",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "邱一峰",
+    "en": "Chiu I-feng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳慶齡",
+    "en": "Chen Ching-ling",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃世杰",
+    "en": "Huang Shih-chieh",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "Vandica",
+    "en": "Vandica",
+    "type": "organisation",
+    "origin": "other"
+   }
+  ],
+  "reliability": {
+   "score": 95,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 19,
+   "counts": {
+    "blue": 7,
+    "green": 7,
+    "white": 0,
+    "neutral": 4,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 19,
+   "note": "Full article text was read for 6 of 19 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Review News Agency",
+    "outlet_listed": true,
+    "title_zh": "選後人事調整 國民黨4縣市黨部主委異動",
+    "url": "https://www.crntt.com/zh-hk/articles/510000000000347",
+    "time": "2026-12-24 17:15"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "立委黃建賓接任國民黨台東縣黨部主委 喊話中央地方攜手拚台東",
+    "url": "https://udn.com/news/story/6656/9960780",
+    "time": "2026-12-24 17:11"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "藍營選後人事異動！陳永德任北市黨部主委",
+    "url": "https://www.mirrormedia.mg/external/setn_1961077",
+    "time": "2026-12-24 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "立委黃建賓接任國民黨台東縣黨部主委 下一步引發揣測",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TM3NfZy01enltWURnb0tWemxrRG1SeVg1WE5uQzJwdHZiSm43RkhUNnIxNDhPUHdwZ0NpYjhWMHVIWlpXSzFWeGFvT3BHTk9TaGtydHJ6S1NkMm9CRUdBbXJma0R1bl83elHSAW9BVV95cUxQd202NU0tYkZNR21KRHU5ZVkwa1ZXdnJGVkUxODJKTXRRMFlkWGNhZ0hXbWlFVk0xYU9zUWFhNnRsVldjelFnUTBCRHBmUFcweW9SbkVkVVk5MGV6LWpRa1VnOHBOcnU0TFYzeXpubmM?oc=5",
+    "time": "2026-12-24 21:35"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Taiwan Hot News",
+    "outlet_listed": true,
+    "title_zh": "國民黨地方黨部主委異動 陳永德接北市、陳慶齡任竹市、邱一峰接竹縣、台東黃建賓接任",
+    "url": "https://www.taiwanhot.net/news/1158163/%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%9C%B0%E6%96%B9%E9%BB%A8%E9%83%A8%E4%B8%BB%E5%A7%94%E7%95%B0%E5%8B%95+%E9%99%B3%E6%B0%B8%E5%BE%B7%E6%8E%A5%E5%8C%97%E5%B8%82%E3%80%81%E9%99%B3%E6%85%B6%E9%BD%A1%E4%BB%BB%E7%AB%B9%E5%B8%82%E3%80%81%E9%82%B1%E4%B8%80%E5%B3%B0%E6%8E%A5%E7%AB%B9%E7%B8%A3%E3%80%81%E5%8F%B0%E6%9D%B1%E9%BB%83%E5%BB%BA%E8%B3%93%E6%8E%A5%E4%BB%BB",
+    "time": "2026-12-24 22:03"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "國民黨敗選首波人事異動！4黨部主委換人 陳永德接北市黨部主委",
+    "url": "https://www.ettoday.net/news/20261224/3294272.htm",
+    "time": "2026-12-24 15:33"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Dai Shih-chin 補上 (戴錫欽)",
+   "Wang Chih-hao 補上 (王志豪)",
+   "Wu Hsu-hua 補上 (吳秀華)",
+   "Chen Yung-te 補上 (陳永德)",
+   "Chiu I-feng 補上 (邱一峰)",
+   "Chen Ching-ling 補上 (陳慶齡)",
+   "Yang Wen-ke 補上 (楊文科)",
+   "Huang Chien-pin 補上 (黃建賓)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-25 07:45"
+ },
+ {
   "id": "20261224_1845",
   "date_str": "2026-12-24 18:45",
   "period": "晚報",
