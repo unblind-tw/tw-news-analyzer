@@ -1,5 +1,220 @@
 [
  {
+  "id": "20261226_0745",
+  "date_str": "2026-12-26 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "基隆 議長選舉",
+  "headline": "Keelung City Council Speaker Election Sparks Defections and Party Turmoil",
+  "what_all_sides_report": "On 25 December 2026, the Keelung City Council speaker election concluded with recently exited Kuomintang member Lan Min-huang (藍敏煌) winning the speaker seat in the second round and another departed member, Tsai Wang-lien (蔡旺璉), winning the deputy speaker seat. The election involved procedural clashes over a proposal by KMT councilor Lu Mei-ling (呂美玲), and cross-party defections that led to multiple councilors leaving their parties.",
+  "missed_if_blue_only": "DPP caucus convener Chang Chih-ha (張之豪) explained that the DPP supported the joint speaker arrangement to achieve the goal of checking the city government, and DPP councilor Chen Yi (陳宜) voted for herself for the deputy speaker position after casting her speaker vote for Lien En-tien (連恩典).",
+  "missed_if_green_only": "KMT councilor Lu Mei-ling insisted before the election on prioritizing the deputy speaker vote, leading to a clash with DPP councilor Chang Chih-ha and causing Lan Min-huang to briefly demand a suspension of the proceedings.",
+  "nobody_explained": "Among the 32 seats in the Keelung City Council, after cross-party defections and withdrawals resulted in five departures, the realignment of independent and cross-party forces and its future impact on legislative voting majorities and executive-legislative interaction mechanisms were largely overshadowed by reports of election conflicts and party discipline.",
+  "source_trail": "Nextapple News first published a flash report at 11:03 on 25 December regarding procedural delays and Lan Min-huang's call for a suspension, followed by midday voting results from multiple outlets and afternoon statements on party departures and institutional reviews.",
+  "reliability_verdict": "The election winners, cross-party voting results, and departure announcements are confirmed facts, whereas political motives and reform commitments remain public statements and political commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "China Times",
+     "United Daily News",
+     "China Review News Agency",
+     "CTi News"
+    ],
+    "summary": "Emphasised internal party divisions, councilor defections, and calls by KMT officials for immediate party reforms and a review of nomination mechanisms."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "TaiSounds",
+     "Fount Media",
+     "SETN",
+     "Newtalk"
+    ],
+    "summary": "Highlighted the KMT's setbacks in the council, the success of cross-party support to achieve the goal of checking the city government, and disciplinary actions against members who voted across party lines."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Central News Agency (CNA)",
+     "Nextapple News",
+     "EBC",
+     "ETtoday",
+     "Radio Taiwan International (Rti)",
+     "NOWnews"
+    ],
+    "summary": "Detailed the voting process, procedural disputes, the departure of councilors from their parties, and the official statements regarding disciplinary measures."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "藍敏煌",
+    "en": "Lan Min-huang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔡旺璉",
+    "en": "Tsai Wang-lien",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "呂美玲",
+    "en": "Lu Mei-ling",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "俞叁發",
+    "en": "Yu San-fa",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "何淑萍",
+    "en": "Ho Shu-ping",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳宜",
+    "en": "Chen Yi",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張之豪",
+    "en": "Chang Chih-ha",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "連恩典",
+    "en": "Lien En-tien",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "謝國樑",
+    "en": "Hsieh Kuo-liang",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 8,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "【即時短評】政黨約束力勢微改革迫在眉睫 基隆議長選戰藍綠釀5議員退黨",
+    "url": "https://udn.com/news/story/125082/9962729",
+    "time": "2026-12-25 21:48"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "基隆議長選舉跑票投藍！綠喊違紀一律開除黨籍 陳宜先宣布退黨",
+    "url": "https://news.tvbs.com.tw/politics/4070558",
+    "time": "2026-12-25 16:58"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "基隆議長、副議長雙雙落馬！林沛祥認了有責任 喊國民黨改革刻不容緩",
+    "url": "https://newtalk.tw/news/view/2026-12-25/1078816",
+    "time": "2026-12-25 23:50"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "議長選舉基隆、嘉縣傳跑票民進黨怒：開除黨籍竹縣、雲林誤投黨團擬不追究| 政治焦點",
+    "url": "https://www.taisounds.com/news/content/71/317318",
+    "time": "2026-12-25 15:23"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "基隆議長選舉藍綠都爆跑票！藍敏煌、蔡旺璉當選藍綠各1人退黨| 要聞",
+    "url": "https://www.nownews.com/news/6903692",
+    "time": "2026-12-25 18:17"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "基隆議長選舉跑票風波 綠營陳宜、藍營何淑萍宣布退黨",
+    "url": "https://www.cna.com.tw/news/aloc/202612250147.aspx",
+    "time": "2026-12-25 15:57"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lan Min-huang 補上 (藍敏煌)",
+   "Tsai Wang-lien 補上 (蔡旺璉)",
+   "Lu Mei-ling 補上 (呂美玲)",
+   "Chen Yi 補上 (陳宜)",
+   "Chang Chih-ha 補上 (張之豪)",
+   "Lien En-tien 補上 (連恩典)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-26 07:46"
+ },
+ {
   "id": "20261225_1845",
   "date_str": "2026-12-25 18:45",
   "period": "晚報",

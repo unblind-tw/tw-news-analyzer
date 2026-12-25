@@ -1,5 +1,282 @@
 [
   {
+    "id": "20261226_0745",
+    "date_str": "2026-12-26 07:45",
+    "period": "早報",
+    "topic": "基隆 議長選舉",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 2
+      },
+      "google": 35,
+      "bing": [
+        7,
+        11
+      ],
+      "bing_new": 7,
+      "relevant": 42,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 15,
+      "tried": 11,
+      "page": 7,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：基隆 議長選舉\n**【多方對照事實摘要】**：2026年12月25日基隆市議會議長選舉落幕，日前因不滿國民黨主席鄭麗文未下台而退黨的藍敏煌，在第二輪投票獲16票當選議長，另一退黨議員蔡旺璉當選副議長。選舉過程因國民黨呂美玲提案先選副議長引發僵局，投票結果國民黨籍議員俞叁發、何淑萍跑票投藍，民進黨籍議員陳宜則違紀投藍，藍綠共釀5人退黨，民進黨團強調將依黨紀處分陳宜（見聯合新聞網、中央社、自由時報報導）。\n**【議題主導陣營】**：🟩 綠營與無黨籍跨派系操作｜成功策反藍營分裂並奪下正副議長席次\n**【當事人表態對照】**：\n- 🟦 藍敏煌：批評國民黨正副議長人選早已內定，以無黨籍身分參選並獲跨黨派支持當選議長（見中央社、聯合新聞網報導）。\n- 🟩 張之豪：強調支持「藍蔡配」成功讓非國民黨籍人士擔任正副議長，達成制衡市政府目的（見ETtoday新聞雲報導）。\n- 🟦 林沛祥：坦承身為市黨部主委有責任，強調黨內改革必須立即啟動且違紀處分絕不迴避（見Newtalk新聞、UDN報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、TVBS新聞、中時新聞網、聯合報、中國評論新聞、中天新聞網|聚焦藍營內部分裂與跑票衝擊，引述林沛祥「深刻檢討、黨內改革立即啟動」，並點出藍綠共釀5人退黨（見聯合報、TVBS新聞報導）。|議長選戰失利主因在於黨內提名與約束力不足，國民黨必須全面檢討改革（見UDN、中天新聞網報導）。|\n|泛綠傾向|自由時報、太報 TaiSounds、放言Fount Media、三立新聞、Newtalk新聞|強調國民黨操盤全盤皆輸、議會變少數，並報導民進黨祭出黨紀開除違紀跑票的陳宜（見自由時報、Newtalk新聞報導）。|綠營成功透過跨黨派支持達成制衡市府目的，國民黨內部矛盾導致地方政壇大洗牌（見太報、三立新聞報導）。|\n|公媒／通訊社與商業綜合|中央社、壹蘋新聞網、東森新聞、ETtoday新聞雲、Rti 中央廣播電臺、NOWnews今日新聞、短新聞SHOTNEWS|詳細記錄投票過程衝突（如呂美玲提案卡關）、單日3人退黨潮及綠營開除黨籍處分（見中央社、壹蘋新聞網報導）。|議長選舉過程僵局與跑票實況，呈現地方派系與政黨紀律的衝突（見東森新聞、ETtoday新聞雲報導）。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對藍敏煌當選議長與綠營動向，泛藍媒體（如聯合新聞網、TVBS新聞）側重於「綠營陳宜跑票投藍」與「藍綠各有跑票、政黨約束力勢微」；泛綠媒體（如三立新聞、Newtalk新聞）則聚焦於「國民黨4議員接連退黨、綠營反超成議會第一大黨」以及林沛祥操盤全盤皆輸。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實報導藍敏煌當選、綠藍議員跑票退黨及林沛祥喊話改革等核心事實。\n\n**🧭 風向總評**：\n本時段由泛綠與無黨籍陣營掌握議題設定權，成功凸顯國民黨分裂與地方派系出走；泛藍媒體則多以檢討黨內提名機制與啟動改革來回應挫敗。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：民進黨團總召張之豪說明民進黨支持「藍蔡配」的目的是為了達成制衡市政府，以及民進黨籍議員陳宜除了議長票投連恩典外，副議長票是投給自己的具體流向細節。（見ETtoday新聞雲、中央社報導）\n- **只看泛綠媒體的受眾盲點**：國民黨籍議員呂美玲在選舉前堅持先選副議長，並與民進黨議員張之豪互槓、導致藍敏煌一度動怒喊出暫停選舉的議事衝突插曲。（見聯合新聞網、TVBS新聞報導）\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：壹蘋新聞網於11:03率先發布呂美玲提案卡關與藍敏煌喊暫停之快訊；隨後聯合新聞網與TVBS於中午12點至1點報導第一輪及第二輪投票結果；下午時段中央社及各大電子媒體陸續跟進陳宜退黨、何淑萍退黨及林沛祥發表檢討聲明。\n- **🔗 真正消息源頭判定**：基隆市議會現場實況轉播、市議員個人臉書聲明（如藍敏煌、陳宜、俞叁發、何淑萍）以及國民黨基隆市黨部主委林沛祥會後公開受訪發言。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：在基隆市議會32席中，藍綠陣營因跑票與退黨共釀5人出走後，無黨籍與跨黨派勢力重新洗牌，議會未來實際的法案表決多數結構與府會互動機制，報導多聚焦於選舉衝突與黨紀處分，較少深入探討對市長謝國樑後續施政的具體衝擊。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心發言與退黨聲明皆來自具名的市議員、黨部主委林沛祥及民進黨團幹部。\n  - **跨陣營共識（25/25分）**：議長選舉投票結果、跑票與退黨人數皆獲各陣營媒體一致證實。\n  - **具體數據與文本（20/25分）**：第一輪與第二輪得票數明確，惟部分無黨籍議員得票細節略有簡化。\n  - **單一來源風險控管（20/25分）**：現場直播與多方媒體同時採訪查證，資訊風險極低。\n  - **查證結論**：正副議長當選名單、跑票與退黨潮為「已確認事實」，黨內改革承諾與派系角力動機則屬政治人物公開表態與評論。",
+    "sources": [
+      {
+        "source": "news.nextapple",
+        "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+        "title": "基隆議長選舉卡關！國民黨呂美玲1提案 藍敏煌怒轟喊暫停 - news.nextapple",
+        "link": "https://news.nextapple.com/politics/20261225/2FCA4824671757E9B606A8D19D048913",
+        "time_str": "2026-12-25 11:03",
+        "timestamp": 1798167780.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／退出國民黨藍敏煌當選基隆議長 獲民進黨支持第二輪勝出 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9962019",
+        "time_str": "2026-12-25 12:15",
+        "timestamp": 1798172100.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "不滿鄭麗文未下台退黨！藍敏煌當選基隆議長 綠營陳宜跑票投藍 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4070461",
+        "time_str": "2026-12-25 12:52",
+        "timestamp": 1798174320.0
+      },
+      {
+        "source": "中央社",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "藍敏煌退出國民黨 以無黨籍當選基隆議長藍敏煌退出國民黨 以無黨籍當選基隆議長 - 中央社",
+        "link": "https://www.cna.com.tw/news/aloc/202612250081.aspx",
+        "time_str": "2026-12-25 13:43",
+        "timestamp": 1798177380.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "藍敏煌退黨僅4天 「獲綠相挺」翻盤奪基隆議長 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/587482",
+        "time_str": "2026-12-25 13:49",
+        "timestamp": 1798177740.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "基隆議長選舉掀風暴！藍綠3議員跑票 2人宣布退黨 - 壹蘋新聞網",
+        "link": "https://news.nextapple.com/politics/20261225/EAA4266584C00181284687188F1570DB",
+        "time_str": "2026-12-25 14:22",
+        "timestamp": 1798179720.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "基隆議長選舉掀退黨潮！單日3議員出走、批黨部一言堂 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/politics/587495",
+        "time_str": "2026-12-25 14:26",
+        "timestamp": 1798179960.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "基隆議長選舉藍綠各有跑票 退黨議員登頂席次將洗牌 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91RDgycmdWNFU5UWNJZHpqTTF2UkE0d2VJbmhVR2ZKY2paa0JJNHhXQkIzeWlLc2pJZG9kajk3XzVjWEJvXzd3SEliM2NfRDJrb2FyVXZGZFpaMlhQQVpKcW5namhLY2lpTlFUS2J3?oc=5",
+        "time_str": "2026-12-25 14:30",
+        "timestamp": 1798180237.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "基隆正副議長選舉跑票後陳宜宣布退黨 民進黨祭出黨紀處分 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dURvbnVtV2N2YWhQRjlCMVliZTJ1ZFRhajZuYi16RDVIWnItSlc3RVBvekhxM0tIcVgxWHhtQl9vNjU4QUpaT2dSaUd4QkpwaldKQ0dCTnlYN2xLWEhQYzhFdzZZZTlhVnfSAW9BVV95cUxNWmdxNHlLc2IwdHdVblBGc1dmWkM1eGpWZU1OZEczZTl5SmRWMklZbm8yOTFmSzNrUHBrdnJFS19SSmhJeUVON1lLVUlZMmE5VllRNHBOVjh5cDNQZ3VtODVhSHVRemdQam04MXgwTFE?oc=5",
+        "time_str": "2026-12-25 14:52",
+        "timestamp": 1798181566.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "議長選舉基隆、嘉縣傳跑票民進黨怒：開除黨籍竹縣、雲林誤投黨團擬不追究| 政治焦點 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/317318",
+        "time_str": "2026-12-25 15:23",
+        "timestamp": 1798183397.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "快訊／基隆議長選舉跑票！陳宜違紀投票民進黨譴責　她宣布退黨 - ETtoday新聞雲",
+        "link": "https://www.ettoday.net/news/20261225/3294761.htm",
+        "time_str": "2026-12-25 15:25",
+        "timestamp": 1798183500.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "「真面目被同黨人揭穿！」林沛祥操盤基隆全盤皆輸：正副議長被退黨者端走、國民黨議會變少數，謝國樑慘成受害者 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcENMaG5jZVpzTFRxNzlZaVlzTGJ3cGVNZ3J1cUZ4RFN2LXBDdHhkWXdVM3BQbnRKYkhLV3BrRnJxZk5DSTVocG5JazJ0OXdzSkE?oc=5",
+        "time_str": "2026-12-25 15:43",
+        "timestamp": 1798184628.0
+      },
+      {
+        "source": "聯合報",
+        "bias_tag": "泛藍傾向（傳統四大報，偏重在野監督與體制穩定）",
+        "title": "圖解地方議長選舉 綠乘隙而入、藍白合恐添變數 - 聯合報",
+        "link": "https://vip.udn.com/vip/story/122664/9962786",
+        "time_str": "2026-12-25 15:50",
+        "timestamp": 1798185000.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "基隆議長選舉跑票風波　綠營陳宜、藍營何淑萍宣布退黨 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yUG9tYkZ6VEtHRjlVTDNKVXJXcGxxOGozaTNrZkYtNjdYSkU5WHYyUDNfSEpvS21zME9kOFU1d1NldEhmTzVzLXBOQ3hRZms0c3hCcklia3NhLTBiRXFJSzREUTd6a3ZN0gFuQVVfeXFMTjljRmxuR2xWWjlzVE1sbFNpc3B2Rmx3V3RySjcza2tYNG1PSF8xYmY5a3ltalZHbHV4bEdoSTZQTDE2Qk9jaFF2XzJTQi1OZjFhUVh6RHhDR3hpXzNZZzBycDdncjhpNVdSaWhuTFE?oc=5",
+        "time_str": "2026-12-25 15:54",
+        "timestamp": 1798185243.0
+      },
+      {
+        "source": "中央社",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "基隆議長選舉跑票風波 綠營陳宜、藍營何淑萍宣布退黨 - 中央社",
+        "link": "https://www.cna.com.tw/news/aloc/202612250147.aspx",
+        "time_str": "2026-12-25 15:57",
+        "timestamp": 1798185420.0
+      },
+      {
+        "source": "Rti 中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "綠營基隆等地議長選舉傳出跑票 民進黨：違者一律開除黨籍 - Rti 中央廣播電臺",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WbmVJSHNVN1pZZzNicTh1ZTRQRC1mVWJFYmw5eEpWY2dJdWVSOGtaR2xtdGtWakVEWXhwTllIRkh0MFRLOEExUUo1UHhncUVTNTJQS0wwQkE?oc=5",
+        "time_str": "2026-12-25 16:04",
+        "timestamp": 1798185852.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "基隆正副議長選舉跑票！陳宜宣布退黨民進黨怒喊祭黨紀| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pWXBRUU9TMmJOb05KYUpLeHZrUnhSUlRuVXJ5Zk1jdHdLY1REUGpDcUg2N3NONnZ2YmFYVTNXSkFLbW44SkVXMHd6ZDJBQlhrS0EwY2k2MlQ0UVdY?oc=5",
+        "time_str": "2026-12-25 16:06",
+        "timestamp": 1798185961.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "基隆政壇大地震！國民黨4議員接連退黨　綠營反超成議會第一大黨 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zVUhMYXMyMzU3YmhHLUNMQW45V2hRS2NhSWdYak84NF8zZ3o2QjVILU8tUjVxVXIydkx2UU14bDF4Um5tdUhlSdIBTEFVX3lxTFBlemxFRER2b2VhTjdrbk5aOUtDblJINWVCT0tHLTJvbjhPNWJLTWdMWDJFWU5yZms2MGZvcENzUWJrenpPSDBmRjBLeTI?oc=5",
+        "time_str": "2026-12-25 16:18",
+        "timestamp": 1798186680.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "基隆議長選舉跑票投藍！綠喊違紀一律開除黨籍 陳宜先宣布退黨 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4070558",
+        "time_str": "2026-12-25 16:58",
+        "timestamp": 1798189080.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "基隆正副議長選舉 國民黨3人退黨敗下陣來 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oemdqLVg2aUc5czRqVDg2ZFZHcVZsc3lnd0loSm9jbW1kWTZBcUp4bzRDVzVTMnQ1aEVsa0tiNE04UFVLNldackVMQmUwdEVvMENZYkR1QXlpS0t4MVYxTnNn?oc=5",
+        "time_str": "2026-12-25 17:54",
+        "timestamp": 1798192451.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "基隆正副議長藍2人倒戈慘敗 林沛祥：深刻檢討、黨內改革必須立即啟動 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FUUtjYkxVUW9hbzNsWjNfNzFYSVhQN0VBSTZUMlY4VXdEOWJKZklYOERlbC1GZjRMVzhUX2Jnd1lWRFhFR05hb05WRGs1TFVSNkdR0gFYQVVfeXFMTk9xUmlXR1N3M0IyZTFEWUNJay1ISnJDRjk0X3hPTF9aV3laYTdjYmZOYlgwU2pxU2FVb1R0bno2c3BOQVFVaTR1SXNWM09HWGVHT2ZqMzg4Zg?oc=5",
+        "time_str": "2026-12-25 17:54",
+        "timestamp": 1798192456.0
+      },
+      {
+        "source": "中央社 CNA",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "22縣市議長選舉結果出爐 藍14席綠3席無黨籍5席 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1td21HSVNSWUE5Y19acThqdUFuRGJvejFVa05FZ2FYMV9jVlhIQW9xVjNueDRnUGttanA0TVVzZklVZTdDdkdaTE1TWlhiVjMxTGhYX2NLY3JLc0VXZzU0?oc=5",
+        "time_str": "2026-12-25 18:01",
+        "timestamp": 1798192860.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "基隆議長選舉藍綠都爆跑票！藍敏煌、蔡旺璉當選藍綠各1人退黨| 要聞 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6903692",
+        "time_str": "2026-12-25 18:17",
+        "timestamp": 1798193832.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "國民黨藍敏煌、蔡旺璉退黨奪下基隆正副議長 林沛祥：坦然接受啟動改革 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1falhEaXI5bUV5X1E5dWtRVWE4WlgyMXpzOWQ4TnVRekUwVEFGM245eDUzOGtXbWg0NjRIc2pwQjQyX0xicEFuRmF2THFaQl8tNjhhTHk2eWMtOWt4LV93SnlLSklaYkVXM0HSAW9BVV95cUxObUtnbWJ1TVBTOHhyeHlyelo1SVpGLVFHdjNzcE5BS2lZX3U1YmpEa2VxTm9rSzltSHBwREtpNTZpV096dkRHSHR0S3RsUzhhck03NDhiWFI3Q05ORXZSQ2JrUUtWSXJZZU85RHRiSUk?oc=5",
+        "time_str": "2026-12-25 19:05",
+        "timestamp": 1798196726.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "基隆議長選舉藍失利！林沛祥：我有責任、立即啟動黨內改革 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41MVVoRGx6c1h0Tjd4c19pOFhFanF0UlZnV2dDM1c0SXJaRHFKeHhvRjhuajRWTTNHOUdhVGxqUElSbm5iWFYycHN4X1gybWJIOGJr?oc=5",
+        "time_str": "2026-12-25 19:10",
+        "timestamp": 1798197001.0
+      },
+      {
+        "source": "短新聞SHOTNEWS",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "基隆議長選舉吵近1小時 退黨藍敏煌勝出 - 短新聞SHOTNEWS",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhZVI4dl9vZG9tVEdjLWMzdldaZkxKS1NTaEsybTMwbEFPMzFIeW9CenJjc2hFRENlYkdtS2ZDUFRVaWZKM1NXam9BbTd3a01kUXdZUA?oc=5",
+        "time_str": "2026-12-25 19:15",
+        "timestamp": 1798197300.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "【即時短評】政黨約束力勢微改革迫在眉睫基隆議長選戰藍綠釀5議員退黨| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzQnRycDhrQWNnX0hpYzJMMUZLbEdNLTk3dE5FcFAzaTJERkhELU1HMEhEN1VGQnZMbDJGU1NYWnlOdU9ON1BkdmVTMFJkdl8tQ3hEYk03MA?oc=5",
+        "time_str": "2026-12-25 21:47",
+        "timestamp": 1798206424.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "【即時短評】政黨約束力勢微改革迫在眉睫 基隆議長選戰藍綠釀5議員退黨 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125082/9962729",
+        "time_str": "2026-12-25 21:48",
+        "timestamp": 1798206480.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "基隆議長、副議長雙雙落馬！林沛祥認了有責任 喊國民黨改革刻不容緩 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-25/1078816",
+        "time_str": "2026-12-25 23:50",
+        "timestamp": 1798213847.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "綠助攻突襲 藍蔡配奪基隆議長 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yeF9HbWxSWGFSd211dU5EcGZxWjNNTFB3dGtiYU5JQjdqQjJINlZ3TEhtNVYxdWxjaFVVOHdicVBlZ0t0cTlhVVBYNzZJbS1GejlCQldn0gFWQVVfeXFMTy1ZaUNmUF9Da2ZUb3RMVDdURjgyUjNMbWQyczU2Tld3ZUhhSHhKaVA0MnZrYXp4OWZzTWdpN3U1YUtJNXhKUloyenBHaXJqYlZJNGVPMmc?oc=5",
+        "time_str": "2026-12-26 00:00",
+        "timestamp": 1798214400.0
+      }
+    ]
+  },
+  {
     "id": "20261225_1845",
     "date_str": "2026-12-25 18:45",
     "period": "晚報",
@@ -7663,287 +7940,6 @@
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BZ1ZGV3RGUUIwWTlsMFpadEIyR1lPa0ZkVkNvRkp2THZpVm92ek5heHlMWlU4cDlOVzN0TEl4OWlQejNRM0FBUUp1Yw?oc=5",
         "time_str": "2026-12-16 11:20",
         "timestamp": 1797391200.0
-      }
-    ]
-  },
-  {
-    "id": "20261216_0745",
-    "date_str": "2026-12-16 07:45",
-    "period": "早報",
-    "topic": "鄭麗文",
-    "article_count": 30,
-    "fulltext_count": 7,
-    "excerpt_count": 7,
-    "fetch_stats": {
-      "topic_check": {
-        "first": "黃國昌 藍白合",
-        "both": 0,
-        "repick": "鄭麗文 融資",
-        "result": "first_word",
-        "final": "鄭麗文"
-      },
-      "google": 35,
-      "bing": [
-        9,
-        11
-      ],
-      "bing_new": 10,
-      "relevant": 45,
-      "dropped": 0,
-      "relevance": "kept_few",
-      "fetchable": 14,
-      "tried": 8,
-      "page": 7,
-      "summary_only": 0,
-      "fail": {
-        "http_403": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：鄭麗文\n**【多方對照事實摘要】**：國民黨主席鄭麗文近期因九合一大選敗選面臨黨內檢討，除南下高雄感恩茶會遭里長當面嗆聲「換掉主席」外，黨中央更爆發12月薪水發不出的財務危機，傳出鄭麗文擬以自有房屋抵押貸款2500萬元應急；同時，政壇高度關注其是否將與台中市長盧秀燕會面，並牽動2028藍白合與總統提名布局。\n**【議題主導陣營】**：⚔️ 泛綠與媒體主導｜透過敗選檢討與財務危機放大黨內矛盾\n**【當事人表態對照】**：\n- 🟦 鄭麗文：呼籲黨內「不要再網內互打」，並面對九合一敗選與財務挑戰積極尋求解方。\n- 🟦 盧秀燕（透過鄭照新）：強調藍白合核心要「海枯石爛」，應由雙方各自提出人選再討論搭配。\n- 🟦 許淑華：認為地方選舉要靠基層努力，將敗選歸咎於鄭麗文一人並不公平。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、TVBS新聞、中國評論、UDN|強調敗選檢討與整合必要，如鄭照新稱藍白合要「海枯石爛」（見聯合新聞網報導），並指歸咎主席不公（見中評網報導）。|黨內雖有雜音，但核心在於前瞻2028與路線調整，非個人責任。|\n|泛綠傾向|自由時報、Newtalk新聞、三立新聞、鏡週刊、太報 TaiSounds、民視運動網|聚焦黨務財務危機與內部宮廷鬥爭，如黃光芹爆料鄭麗文擬明年4月訪中（見鏡週刊報導）及抵押房產籌薪（見自由時報報導）。|國民黨陷入財務與領導危機，2028布局與藍白合充滿變數。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、鏡新聞、FTNN 新聞網、華視新聞網、震傳媒、東森新聞、追光者 Pulse HK News、壹電視|客觀記錄高雄里長嗆聲與黨高層證實抵押房產借錢（見NOWnews報導），以及許宇甄提2028三大勝選方程式（見FTNN報導）。|黨內基層不滿與財務窘境已浮上檯面，亟需確立提名時程與整合。|\n\n- **🔍 同一事實，兩邊怎麼切？** 關於鄭麗文擬抵押房產借2500萬發薪水一事，泛綠媒體（如自由時報、三立新聞）強調柯志恩坦言「國民黨所有人都覺得很丟臉」，藉此突顯黨庫枯竭與領導威信受損；而商業綜合與公媒（如NOWnews、壹電視）則側重黨高層證實慘況與開銷細節。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：綠營與商業媒體透過敗選檢討與財務危機成功設定議題，使「倒鄭」與黨內茶壺風暴成為焦點；藍營則試圖藉由盧秀燕等大咖的路線檢討與藍白合論述轉移焦點。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：未深入報導國民黨中央因「黃復興升格」等因素導致一個月開銷高達2700萬的具體財務結構細節（見自由時報報導），亦未詳加追問黃光芹所爆料之明年4月訪中對黨內提名的確切時序衝擊（見鏡週刊報導）。\n- **只看泛綠媒體的受眾盲點**：較少完整報導藍營基層如南投縣長許淑華力挺鄭麗文、認為將敗選歸咎一人並不公平的平衡說法（見聯合新聞網、台灣中評網報導），以及立委許宇甄對2028提出的具體勝選方程式與農曆年前確定提名的建言（見FTNN新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：TVBS新聞於2026-12-15 08:49率先報導鄭麗文南下高雄挨轟與里長開嗆；隨後聯合新聞網於10:00報導盧秀燕將會鄭麗文檢討路線；鏡週刊於10:36揭露黃光芹爆料；14:49起NOWnews與自由時報等媒體接力爆出鄭麗文抵押房產貸款2500萬發薪水。\n- **🔗 真正消息源頭判定**：高雄里長嗆聲來自公開感恩茶會現場；財務危機則源自黨內高層向媒體證實之消息；訪中傳聞源自資深媒體人黃光芹於政論節目中的爆料。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在爭論黨主席去留與財務窘境時，皆未具體說明國民黨現行黨章中對於主席罷免與黨費、政治獻金法的實際規範限制，亦未公布黨產遭凍結後的具體解套法源依據。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：包含許淑華、鄭照新、許宇甄及柯志恩等政要皆具名發言，但財務危機部分仍多依賴「黨高層」匿名證實。\n  - **跨陣營共識（25/25分）**：里長嗆聲與抵押房產借錢發薪等核心事實，獲各陣營媒體共同報導確認。\n  - **具體數據與文本（20/25分）**：報導包含明確金額（貸款2500萬、月開銷2700萬）與具體時間點。\n  - **單一來源風險控管（20/25分）**：部分政壇內鬥細節與訪中傳聞仍屬政論節目爆料，尚待進一步證實。\n  - **查證結論**：高雄里長抗議與抵押房產籌薪為「已確認事實」；至於黨內人事鬥爭傳聞與2028布局則屬「政黨推論或待查證放話」。",
-    "sources": [
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "鄭麗文南下高雄挨轟！里長茶會突開嗆：換掉主席「全國都當選」 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4065338",
-        "time_str": "2026-12-15 08:49",
-        "timestamp": 1797295740.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "備戰大選…盧秀燕將會鄭麗文 檢討藍營路線 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9942305",
-        "time_str": "2026-12-15 10:00",
-        "timestamp": 1797300000.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "黃光芹爆「傳鄭麗文明年4月再訪中」時機巧妙 盧秀燕已問韓國瑜參選意願 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/mnews_20261215nm030",
-        "time_str": "2026-12-15 10:36",
-        "timestamp": 1797302160.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "許宇甄對鄭麗文提2028「三大勝選方程式」：農曆年前確定總統候選人、提前部署藍白合作 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/605251",
-        "time_str": "2026-12-15 11:16",
-        "timestamp": 1797304560.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "【台語新聞】國民黨主席鄭麗文南下高雄檢討 基層開轟喊換主席 - 華視新聞網",
-        "link": "https://news.cts.com.tw/cts/local/202612/202612153112251.html",
-        "time_str": "2026-12-15 12:30",
-        "timestamp": 1797309000.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "高雄里長當面嗆鄭麗文「換掉」！柯志恩緩頰：她都有聽進意見 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6900948",
-        "time_str": "2026-12-15 14:05",
-        "timestamp": 1797314700.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "鄉民監察院／挺過敗選究責風波！黃揚明：明年三月鄭麗文可能民調最高 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/605322",
-        "time_str": "2026-12-15 14:23",
-        "timestamp": 1797315780.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "國民黨發不出黨工薪資？鄭麗文押房貸款2500萬 黨高層曝慘況 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6900972",
-        "time_str": "2026-12-15 14:49",
-        "timestamp": 1797317340.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "鄭麗文遭砲轟檢討 許淑華說重話：地方靠自己、要她一人承擔不公平 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9941447",
-        "time_str": "2026-12-15 14:53",
-        "timestamp": 1797317580.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "凌濤爆遭封殺提名！陳揮文質疑：鄭麗文有這麼蠢？預言藍兩個太陽2028不利 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-15/1077104",
-        "time_str": "2026-12-15 16:02",
-        "timestamp": 1797321759.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "鄭麗文明年又要訪中？ 鄭照新：目前都是假設性問題 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-15/1077131",
-        "time_str": "2026-12-15 17:01",
-        "timestamp": 1797325289.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "沈伯洋週二冬粉日補償川哥！汪志冰七連霸後遭搜索！蔣萬安小內閣總辭、市府B1獻「水舞秀」？雙北再爆團膳鼠患！黃國昌拋總統綁 ... - 鏡新聞",
-        "link": "https://www.mnews.tw/story/20261215nm031",
-        "time_str": "2026-12-15 17:09",
-        "timestamp": 1797325740.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "鄭麗文擬抵押房產貸款2500萬發薪水 黨內人士：黃復興升格增開銷 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMlBXWVQ5OEZ0UHRmMXl5bE8xNWdKbXpyQmQ3aDFoTHFVeEpNcW84blA4NTM5NVQ5RlhxZzdkVFNoTEFXcy1CX1lEMkRjeFFXWmVUQWtMOS1pVWU5QjJzRW5BZVVBbEhUVWfSAW9BVV95cUxPYm54RXpnNDJPZklWWERGc3U4MnlZOTBiZzkwVUpwM3ExdUFEWWFOb3dBZzhOQ09GanlkX2ZUTFlVbVA3N29iZ1hkNkh5c3cxS3lTQ1dGZTV2Z2dQSmt6MzFYRUlfTUNaWUJzZmZ3eDQ?oc=5",
-        "time_str": "2026-12-15 17:49",
-        "timestamp": 1797328166.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "鄭麗文發不出12月黨工薪水！擬抵押自宅籌2500萬國民黨證實了| 政治焦點 - 太報 TaiSounds",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xbEJkUzZXS0hxZi05UU5DeU1UdW5DcmVZSWhWQmtPYVUxQVFOMGluSFRlY3hEZi15WEJ2NHprMkJtd1d1UnJleWVKWTJZUXd1MUZSQmZqNG9yMjV5?oc=5",
-        "time_str": "2026-12-15 17:57",
-        "timestamp": 1797328667.0
-      },
-      {
-        "source": "台灣中評網",
-        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
-        "title": "許淑華： 國民黨敗選歸咎鄭麗文並不公平 - 台灣中評網",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BbW9WODJVak90R2pRRlhFcXU2eEt4dFZYNFU4ZFdEejRfdDItUUtqbjg1ODhmQXgteFFaQUtWdmp5YjZWOGVpNkFtMnRXUGZDSld4STQ0ZmlsX0s5VDRMM3JILW82SnphdDduaVNpcHFHa0pEZVZFdEp0ekJYUQ?oc=5",
-        "time_str": "2026-12-15 17:59",
-        "timestamp": 1797328757.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "藍委再喊話鄭麗文！ 2028藍白合別等到立委補選後動作 - 鏡新聞",
-        "link": "https://www.mnews.tw/story/20261215sot1828001",
-        "time_str": "2026-12-15 18:28",
-        "timestamp": 1797330480.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "黃光芹爆「傳鄭麗文明年4月再訪中」時機巧妙 盧秀燕已問韓國瑜參選意願 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwVWFwSzNmSWVNMHpDMjdXMDhscGRFV3ZHcEZJX05tbUktVU9VMXpzZWdLMzg1dXRVYVRhbFhJUGstUVZGb19salIwSFgyVnd5cGc?oc=5",
-        "time_str": "2026-12-15 18:36",
-        "timestamp": 1797330960.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
-        "title": "2藍茶壺風暴！傳盧秀燕、鄭麗文將會面「先安內」 - 東森新聞",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56M3R3bXVVWDNVX3NpTndibmUyb01DdXRmQWxMc0tDdHZMbHB2UlJ2MVhOeDd6VVpGSXFlSGp4OVJEMlRJd2U2Q0lLYWdfbHJqdTlDT2ZMWQ?oc=5",
-        "time_str": "2026-12-15 19:00",
-        "timestamp": 1797332400.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "鄭麗文南下高雄選後檢討！ 遭在地里長轟：換主席- 政治 - 華視新聞網",
-        "link": "https://news.cts.com.tw/cts/politics/202612/202612153112315.html",
-        "time_str": "2026-12-15 19:20",
-        "timestamp": 1797333600.0
-      },
-      {
-        "source": "追光者 Pulse HK News",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "選舉結束黨無錢 國民黨主席鄭麗文按樓借錢出糧予黨工 - 追光者 Pulse HK News",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWUwxdGh2bU5KX0l5S1N1bDB6T0pDeUpUdWVvU1pPVEs0UlRxaFJYMWxPWk9SRDV1anh0X2lhZEFsWUtBM0VtaVRlRktmaFJDVV84LVc3d0JpUDRWVldmUXlRS3Y?oc=5",
-        "time_str": "2026-12-15 19:23",
-        "timestamp": 1797333785.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "鄭麗文押房貸款2500萬救急？他秒想起「這大咖」：賣房也在所不惜 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpVGtvZmJRcDZGLUtKY1N6bjZKV2NNMS1CM2lMSDZGWF91bVhub25nODJUQm5EOVlBTFVQN2hhZTdqaXFxRWttTzdDZHbSAVJBVV95cUxNYy01N1p6ZFd1OGZkd084VlZyMHpqa3ZtT1NGakxIb2tiT0tERjVBN0V6NVR0Ry1sZVJUM0JjUkF1bWJyNWpZcnJpQ0ttNS1OZFln?oc=5",
-        "time_str": "2026-12-15 19:43",
-        "timestamp": 1797335035.0
-      },
-      {
-        "source": "壹電視",
-        "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
-        "title": "國民黨12月薪水發不出來？ 傳鄭麗文抵押房產貸款2500萬應急 - 壹電視",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWlJRHhhMEVzNWFINldCcGRqZjl4V2RlTXA2aEJHeDFhU0VnYWxfOUlkeC1xZlJYOEwxNlAzSjBQdE5vQnM0RnJnZUcxR0tvbkFScUppa1lZcWRhS3NNQmJ4NGh2OUtrOEhqU1lEOFdvbURCVTJzT29NVElFNkRuTEpRYw?oc=5",
-        "time_str": "2026-12-15 20:11",
-        "timestamp": 1797336708.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "鄭麗文抵押房子借錢？柯志恩：國民黨所有人都覺得很丟臉 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wdkRnZ004VlBKNkNBRHNCOTFuMHE3bUdldjFxQUF4Z0l5RFJmdWpjWW9EQUJaUTlyUlJaZzhzVV9TbEF3UFV2RkdGS0tsa1Z1VlNLVTJjblVFOWdHWkFyTkdwVXp3TGhVc1HSAW9BVV95cUxPdW5MWWxjeWs0cERTUWh1T0JFejJ3aklfd3BMWW9Ycl9ZcEQ5ZGpJX0FJU2N3eGhKOXNpeHAtUHZUOUQ4bUtIbVJaRnZjZmpiSjdySjRoMk1hWEdXWTFwdklnM09xa1haNWRmaE1wUmc?oc=5",
-        "time_str": "2026-12-15 21:36",
-        "timestamp": 1797341786.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "瞄準2028先安內再攘外？傳鄭麗文、盧秀燕近期見面 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LMkpVdnBraklHNkk0RktMUV8weTFjYWF4QlFOMGxwVVhkZzRDRDlHME10WjZGMlkzYU8wTkpPdzBRNTRGamdfN1dJZEfSAUxBVV95cUxNSzJKVXZwa2pJRzZJNEZLTFFfMHkxY2FheEJRTjBscFVYZGc0Q0Q5RzBNdFo2RjJZM2FPME5KT3cwUTU0RmpnXzdXSWRH?oc=5",
-        "time_str": "2026-12-15 22:08",
-        "timestamp": 1797343680.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "傳鄭麗文抵押房子籌薪水！柯志恩：國民黨所有人都覺得很丟臉 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaRXRSVkJSN2lIdHRVeTlzS3BMWmVjMElmSDhoRkQyaDlUVjRMR0xzOUZOT1E4bFFLSTRCbTV2MkF2UDAxbEZvZ9IBTEFVX3lxTE9QX1RTWHFJNlYtOUFzU1FOamhKRDBwSXl0MWpuR0JXdGhMY3p3ekZQN25wcUliTGNIa002aXlNSjc0X2ZkRF9URmV0LXk?oc=5",
-        "time_str": "2026-12-15 22:24",
-        "timestamp": 1797344640.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "備戰大選…盧秀燕將會鄭麗文 檢討藍營路線 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyQWtEUGo2NGRrbW11THFqQWtuZTlxc3ctUDhzeEwtSDZkZEtKYWMwbmJzd1NyaXFuNjlSZXVDcEh3dVltamFObHlab0RISG9PVFVJ0gFYQVVfeXFMT2dnaFhoaXBEVlhUNS0yTHhEWXM5LVNyNlh1Tk5nZDJzV092cGtBQWNNb2wzZnFWbGtMcUtjZnpjRkVPbGJLZG10b3Fybkx3MFRkbF81cWxuZQ?oc=5",
-        "time_str": "2026-12-16 00:00",
-        "timestamp": 1797350400.0
-      },
-      {
-        "source": "民視運動網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "快新聞／黃國昌爆選後急找網軍！鄭麗文親曝「有SOP」：國民黨不能再毫無設防 - 民視運動網",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ak15SmJhaEhJdms5N3lFb2o3eU1KMGhnN083YTU2ZUFEcnlsYkViajNINXVpX295YjB4VjJjWjBxWFBiYXg4S3g2QjBvZVJxeW00MVlWdlVfRndNZUJVaEJIOA?oc=5",
-        "time_str": "2026-12-16 02:49",
-        "timestamp": 1797360550.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "專訪／立委補選牽動2028？藍營內鬥浮上檯面 陳敏鳳這樣說 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBud2VYYXZQUkExMDB5RG9tbENNa0otVDA0cV8yMlg4UEVZNVJvV2Y3aHRUSEVFLW5QNzBxeXB0VnpwbUxLTV9RT3g4Mmt5Y1hzODBNYTgzd3ZuRTA?oc=5",
-        "time_str": "2026-12-16 04:01",
-        "timestamp": 1797364892.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "專訪／鄭麗文成藍白合破口？黃國昌轟藍營兩岸政策不一！陳敏鳳這樣說 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TM1RwS2w3WXZyN3JWeU9nQmUtNmtRUjZlS3JZaFVHVlIzc05sNjh5d1lhb3dobDJSYjRPVko4dk5KRGlscm81Tm1fS0pLbjRSbHphcmU5TWRoWTQ?oc=5",
-        "time_str": "2026-12-16 04:03",
-        "timestamp": 1797365025.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "黨庫快見底 鄭擬抵押房產貸2500萬發薪 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wSFBNSkdYR3VTLVFPUS1LY0VYbEc0WXFqeTRNRW41R0lJSjctQVp5bTJoMVhSeVFxMGh5ZzN3aG9UT3lvaDQyQ0lYM0lTU0kxWW5yQTFZaGN2TFNkcmVRUNIBZkFVX3lxTE14c0czTVNqT280Y1dWTHpWV2UtSnluODhEeFFGaGZDZDRMemwxV3ZsSXQ3Wmk2TURwclBPZ2oySVN0UEEyelN5NHNLVjZqX0M4YS1Sa2tkcUtWS1VHOVI5dTJjdklrUQ?oc=5",
-        "time_str": "2026-12-16 05:30",
-        "timestamp": 1797370200.0
       }
     ]
   }
