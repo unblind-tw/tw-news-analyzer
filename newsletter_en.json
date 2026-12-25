@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-25",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_5cnm99q4029vrrvpfwkms17gzk",
+   "subject": "Dec 25: Taiwan People's Party Councilor Defies Party to Vote for Kuomintang Candidate (+2 more)",
+   "editions": [
+    "20261225_0745",
+    "20261225_1145",
+    "20261225_1845"
+   ],
+   "at": "2026-12-25 18:47",
+   "chars": 6127
+  },
+  {
    "date": "2026-12-24",
    "mode": "on",
    "status": "sent",
@@ -207,6 +221,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-25 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-24 18:47",
    "count": 0,
