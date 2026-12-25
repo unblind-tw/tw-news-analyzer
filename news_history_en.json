@@ -1,5 +1,187 @@
 [
  {
+  "id": "20261225_1145",
+  "date_str": "2026-12-25 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "議長 選舉",
+  "headline": "Taiwan Holds Local Council Speaker and Deputy Speaker Elections Across 22 Cities and Counties",
+  "what_all_sides_report": "On 25 December 2026, all 22 city and county councils in Taiwan held elections for new speakers and deputy speakers following the local elections. Out of 18 councils where no single party held a majority, cross-party alignment and cooperation involving the Kuomintang (KMT) and the Taiwan People's Party (TPP) influenced the outcomes. Results included the KMT's Chang Ching-chao (張清照) winning 35 votes to retain the Taichung City speaker seat, Chen Ping-fu (陳炳甫) securing 36 votes to win the Taipei City speaker seat in the first round, and Chiang Ken-huang (蔣根煌) winning 37 votes to secure his fourth consecutive term as New Taipei City speaker.",
+  "missed_if_blue_only": "The Democratic Progressive Party (DPP) central party headquarters and party chair Lai Ching-te (賴清德) explicitly demanded beforehand that party councilors vote in alignment with party caucus resolutions, warning that violators would face disciplinary action under party rules.",
+  "missed_if_green_only": "The process by which the Kuomintang (KMT) and the Taiwan People's Party (TPP) reached cooperation agreements through high-level meetings and caucus consultations to ensure bloc voting in electoral districts such as Taichung City and Taipei City.",
+  "nobody_explained": "Reports largely focused on cross-party alliances and winning lists for speakers and deputy speakers, but lacked deeper regulatory and procedural explanations regarding the detailed provisions for roll-call voting under Article 45 of the Local Government Act, or the actual trigger thresholds for second-round votes and drawing lots.",
+  "source_trail": "Global Views Monthly and Up Media first published roundups of the nationwide speaker election situation and potential candidates on the late afternoon of 24 December. CTS and major online outlets subsequently provided live news updates on voting results starting from the evening of 24 December.",
+  "reliability_verdict": "Winning lists and vote counts for speakers and deputy speakers are confirmed facts derived from official council results. Specific motives behind defections within certain camps and pre-election negotiation details remain party and politician statements.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "China Times",
+     "China Review News Agency",
+     "Storm Media"
+    ],
+    "summary": "Emphasised cross-party cooperation and alignment with the third force, highlighting victories such as Chang Ching-chao winning 35 votes in Taichung and Chen Ping-fu securing 36 votes for an absolute majority in Taipei."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "TaiSounds",
+     "Mirror Media",
+     "SETN"
+    ],
+    "summary": "Focused on the speaker election results and cross-party cooperation dynamics, noting outcomes such as Chiang Ken-huang's re-election in New Taipei and internal defections during deputy speaker voting."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "Global Views Monthly",
+     "NOWnews",
+     "Up Media"
+    ],
+    "summary": "Reported on the background of no single party holding a majority across 22 city and county councils and provided real-time coverage of the election results and opposition alliances."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "張清照",
+    "en": "Chang Ching-chao",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳炳甫",
+    "en": "Chen Ping-fu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蔣根煌",
+    "en": "Chiang Ken-huang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳世軒",
+    "en": "Chen Shih-hsuan",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 92,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 15,
+    "green": 9,
+    "white": 0,
+    "neutral": 5,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "2026縣市議長選舉12/25登場！六都席次、各黨人選與當選名單不斷更新",
+    "url": "https://news.tvbs.com.tw/politics/4069591",
+    "time": "2026-12-25 11:20"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "第三勢力靠攏藍軍 張清照拿下35票 中市議長成功3連霸",
+    "url": "https://www.chinatimes.com/realtimenews/20261225001793-260407",
+    "time": "2026-12-25 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "新北議長選舉結果出爐：蔣根煌連任議長",
+    "url": "https://www.mirrormedia.mg/external/setn_1961436",
+    "time": "2026-12-25 00:00"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "新北議會選舉藍白合蔣根煌奪37票連任議長 擊敗綠營李余典締造4連霸",
+    "url": "https://www.taisounds.com/news/content/71/317277",
+    "time": "2026-12-24 21:37"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Up Media",
+    "outlet_listed": true,
+    "title_zh": "【懶人包】22縣市議長明選舉！18縣市無政黨過半 熱門人選、選情一次看【懶人包】22縣市議長明選舉！18縣市無政黨過半 熱門人選 ...",
+    "url": "https://www.upmedia.mg/tw/focus/politics/277713",
+    "time": "2026-12-24 22:08"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "快訊／陳炳甫36票當選北市議長！白營6席票票入軌",
+    "url": "https://www.nownews.com/news/6903574",
+    "time": "2026-12-24 21:34"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chang Ching-chao 補上 (張清照)",
+   "Chen Ping-fu 補上 (陳炳甫)",
+   "Chiang Ken-huang 補上 (蔣根煌)",
+   "Lai Ching-te 補上 (賴清德)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-25 11:45"
+ },
+ {
   "id": "20261225_0745",
   "date_str": "2026-12-25 07:45",
   "period": "早報",

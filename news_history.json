@@ -1,5 +1,284 @@
 [
   {
+    "id": "20261225_1145",
+    "date_str": "2026-12-25 11:45",
+    "period": "午報",
+    "topic": "議長 選舉",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 10
+      },
+      "google": 35,
+      "bing": [
+        8,
+        9
+      ],
+      "bing_new": 11,
+      "relevant": 46,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 14,
+      "tried": 10,
+      "page": 7,
+      "summary_only": 1,
+      "fail": {
+        "http_202": 1,
+        "http_403": 1,
+        "og_only": 1
+      }
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "report": "### 🎯 本時段焦點政治議題：議長 選舉\n**【多方對照事實摘要】**：2026年九合一選舉後全台22縣市議會於12月25日進行新任正副議長選舉，在18個無單一政黨過半的縣市中，跨黨派與藍白合作成為勝負關鍵。其中台中市國民黨張清照獲藍白及無黨支持以35票連任議長；台北市國民黨陳炳甫獲36票首輪過半當選；新北市國民黨蔣根煌獲37票完成4連霸；彰化縣國民黨許原龍獲過半31票當選，台南市與金門等地選情也因在野結盟與跑票出現變局。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜跨黨派與藍白合作左右多縣市議長選局\n**【當事人表態對照】**\n- 🟩 賴清德：要求民進黨籍議員一致依黨團決議投票，違者將依黨紀處分。\n- 🟦 蔣根煌：爭取連任新北市議長，最終在藍白及無黨議員支持下以37票當選。\n- ⬜ 陳世軒：爭取新北市副議長，表態議長支持國民黨蔣根煌，副議長各自努力。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- **表格格式鐵律**：請用最精簡的 Markdown 表格寫法，每個儲存格前後只留 1 個半形空白，嚴禁用空白補齊欄寬或對齊，分隔列只寫 `|---|---|---|---|`。\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、TVBS新聞、中時新聞網、中國評論新聞、風傳媒|強調藍白合作與第三勢力靠攏，如中市張清照獲35票、北市陳炳甫36票過半（見聯合新聞網、中時新聞網報導）。|在野陣營透過跨黨派合作展現強大團結，成功拿下多縣市議會龍頭。|\n|泛綠傾向|自由時報、太報 TaiSounds、鏡週刊、三立新聞|聚焦議長選舉結果與藍白合攻防，如新北蔣根煌37票連任、副議長選舉出現跑票（見自由時報、三立新聞報導）。|藍白合雖在多處奏效，但部分選區如副議長選舉仍出現內部跑票與雜音。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、遠見雜誌、華視新聞網、上報、more-news|客觀呈現22縣市無政黨過半背景與選情即時戰報，如台南在野聯盟共推人選（見華視新聞網、上報報導）。|地方議會版圖因席次未過半而高度依賴跨黨派協商與在野整合。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對台中市議長選舉，泛藍媒體如中時新聞網與聯合新聞網強調「第三勢力7票倒向國民黨，張清照拿下35票成功3連霸」；泛綠與公媒則側重民進黨雖為議會最大黨（29席），但在藍白與無黨合作下孤軍奮戰失利。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：泛藍與商業綜合媒體主導議題設定權，透過即時開票與藍白合戰果展現，凸显地方議會龍頭在在野合作下的勝局，而綠營則著墨於個別選區的跑票狀況與選後競合。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：民進黨中央黨部及黨主席賴清德事前已明確要求黨籍議員必須一致依黨團決議投票，違者將依黨紀處分（見more-news報導）。\n- **只看泛綠媒體的受眾盲點**：國民黨與民眾黨在台中市及台北市等選區透過高層會晤與黨團協商達成「團進團出」的合作協議過程（見聯合新聞網、中時新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：遠見雜誌與上報於12月24日傍晚率先發布全台議長選舉情勢與熱門人選總整理；隨後華視與各大網路媒體自24日晚間起即時快訊更新各地投票結果；25日當天各原生媒體全面跟進各縣市正副議長當選名單與跑票細節。\n- **🔗 真正消息源頭判定**：本波新聞源頭為全台22縣市議會於2026年12月25日舉行的新議員就職典禮及依法進行的正副議長記名投票結果。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：報導多聚焦於正副議長的藍綠白合縱連橫與當選名單，但對於《地方制度法》第45條規定的記名投票細節、第二輪投票與抽籤機制的實際觸發門檻，缺乏更深入的法規程序說明。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心當選名單與票數均來自各縣市議會公開唱票與官方選舉結果。\n  - **跨陣營共識（25/25分）**：各黨派當選席次與票數在藍綠白各家媒體報導中高度一致。\n  - **具體數據與文本（22/25分）**：多數報導附有各候選人得票數與議員席次分布，部分細節如跑票原因有待釐清。\n  - **單一來源風險控管（20/25分）**：現場直播與官方開票結果降低了單一來源誤報風險。\n  - **查證結論**：正副議長當選名單與各黨得票數屬於「已確認事實」，而部分陣營內部的跑票動機與選前協商細節則屬於「政黨與議員說詞」。",
+    "sources": [
+      {
+        "source": "遠見雜誌",
+        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+        "title": "議長選舉12/25登場！議長、副議長各黨推誰？六都席次、各黨人選與當選名單（不斷更新） - 遠見雜誌",
+        "link": "https://www.gvm.com.tw/article/135606",
+        "time_str": "2026-12-24 15:56",
+        "timestamp": 1798098960.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "台南市議長選舉 在野聯盟共推周奕齊搭配林燕祝 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cna/local/202612/202612253115760.html",
+        "time_str": "2026-12-24 20:12",
+        "timestamp": 1798114320.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／中市議長選舉藍營張清照贏何文海連任議長 無黨籍吳佩芸票投自己 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9961885",
+        "time_str": "2026-12-24 21:21",
+        "timestamp": 1798118460.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "金門議長選舉大爆冷！洪若珊橫掃12票出線 洪允典未投票、3議員缺席 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9961913",
+        "time_str": "2026-12-24 21:31",
+        "timestamp": 1798119060.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "快訊／彰化議長選舉揭曉！許原龍獲民進黨支持 過半票數當選 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6903585",
+        "time_str": "2026-12-24 21:32",
+        "timestamp": 1798119120.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "快訊／陳炳甫36票當選北市議長！白營6席票票入軌 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6903574",
+        "time_str": "2026-12-24 21:34",
+        "timestamp": 1798119240.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "北市議長選舉藍白合 藍陳炳甫首輪獲過半36票力壓綠劉耀仁24票勝出 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/317279",
+        "time_str": "2026-12-24 21:36",
+        "timestamp": 1798119360.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "新北議會選舉藍白合蔣根煌奪37票連任議長 擊敗綠營李余典締造4連霸 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/317277",
+        "time_str": "2026-12-24 21:37",
+        "timestamp": 1798119420.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "【懶人包】22縣市議長明選舉！18縣市無政黨過半 熱門人選、選情一次看【懶人包】22縣市議長明選舉！18縣市無政黨過半 熱門人選 ... - 上報",
+        "link": "https://www.upmedia.mg/tw/focus/politics/277713",
+        "time_str": "2026-12-24 22:08",
+        "timestamp": 1798121280.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "新北議長選舉結果出爐：蔣根煌連任議長 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1961436",
+        "time_str": "2026-12-25 00:00",
+        "timestamp": 1798128000.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "第三勢力靠攏藍軍 張清照拿下35票 中市議長成功3連霸 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261225001793-260407",
+        "time_str": "2026-12-25 00:00",
+        "timestamp": 1798128000.0
+      },
+      {
+        "source": "more-news",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "民進黨中常會賴清德盼普發年前入帳 議長選舉要求黨籍議員依黨團投票 - more-news",
+        "link": "https://more-news.tw/801706/",
+        "time_str": "2026-12-25 00:00",
+        "timestamp": 1798128000.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "快訊／新北議長選舉「藍白合」成功！蔣根煌拿37票順利連任 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4070376",
+        "time_str": "2026-12-25 10:52",
+        "timestamp": 1798167120.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "新北市議會議長選舉　國民黨蔣根煌成功連任 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9reGlraHN1Zk1WdTA2OVRaVEVKR0gwajFCOUhRWmVWWlFubGxDTHZOVzBfVTdNS1J6eFZMX2NEQWZUU0RTbUlwVjZWV29RdFl4d0M0SkFWOVBPREo0ckdPajBzWFE3Unh10gFuQVVfeXFMTk1JakxyMXhOTzhxM1ZGR1lNWkNCalVUZWhPb0xFLWVNVkdBVVZQTmlUa1NvWFZfbzB5NENrallmbjZNd0dkTzFvbVMtMWpDeDJnUk1jM1hULUJXYWhFWllqN0FqTHJCUlBfaHl5Rmc?oc=5",
+        "time_str": "2026-12-25 11:00",
+        "timestamp": 1798167604.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "快訊／陳明義跑票投陳世軒！新北副議長藍綠32：31票　首輪投票沒過 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zSE9hYVN5RDFPU1gwUHIyQzVZMmtrVmhLNmNKM0JlLUJvVWVaMlpPRFlOek5yb1p3aEhFVWlyWGpWTWNXSGdJZdIBTEFVX3lxTE9YRUhqZWpZYVkwdi1TUndGc1pQWENsX201UFl0MlQxRDhBSUY1eFlwYU91bTBJVl9kWUR4b25FN2hvUVZOMUtTV1lqSEM?oc=5",
+        "time_str": "2026-12-25 11:18",
+        "timestamp": 1798168680.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／許原龍拿31票過半勝出拿下彰化議長謝家失議會龍頭| 2026九合一選舉 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90djkwOUJhVlZqMEVmRzdGb1hCR2hWb3diWUxqUnpxRDZlS1dIa0d4U215emVBdEpJRDZoSFEtNEJCRGtOUzhJN1FGM2lvZWk2eDQ1NDFTYl8?oc=5",
+        "time_str": "2026-12-25 11:19",
+        "timestamp": 1798168740.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "2026縣市議長選舉12/25登場！六都席次、各黨人選與當選名單不斷更新 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4069591",
+        "time_str": "2026-12-25 11:20",
+        "timestamp": 1798168800.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／中市議長選舉藍營張清照贏何文海連任議長 無黨籍吳佩芸票投自己 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05a0txVW11cWZGMmE5M2Z1MjUtbWR1ZGVEVnN0a3lqRU5GSTRYYUhHZl9RMkhKNVpiWnhlMGFIa05XdU5vQ194aUkwTnhRd1g5amttZmdB0gFWQVVfeXFMT2h1NTBzX0l0c1lZckp1QkR2ME5SYi1XWjJZUzhKbFNTRkpUZF9BbVRMUl85eGl0X0ktNzdLRlU3cXFaTERGZVN5MjRRSVJnYmlKV3JWVkE?oc=5",
+        "time_str": "2026-12-25 11:21",
+        "timestamp": 1798168864.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "新北副議長選舉3人得票均未過半啟動第二輪投票 陳明義跑票挺兒子陳世軒 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNFdvU05VQ2s4ekpsV2JRaEw4c0NubU96aU9iWE9Yb0s1V2hzbzM3VFF2eFJQMWk5VzI0bW9INGxNREM0MWNnVzZzT3BuS2VkZVRKckliLXpNV2llVndDRkxnUnlzbjhxU0HSAW9BVV95cUxPMEtraHQ1NUh1cjY5MGlqMW1qNmhZODRvVWhiVTNIY1RUWFZSZGxieXNWVHBTVGh5WFBzYUZ6Tk9QQWZBeWVMU01RTm1uRnFPUE5JekRIZjVFOTk1c1dNQ2R3QWlkbEt6YnFyUU1scU0?oc=5",
+        "time_str": "2026-12-25 11:21",
+        "timestamp": 1798168884.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／新北市正副議長選舉 陳世軒：副議長藍白各自努力 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfOUpMYjRoeHZrMHBDRXhvbjFhTW5Bcm13dW91S3EyczVEU2VtZERYRHVFUEpYZE1rcHlMTXIyRjV4dS1MRDJXb1ZzRS1wbHlu0gFWQVVfeXFMUHBfQTBEZk01UGdLa0ltcW1uUlc3ZzNDVUpJVXF6OHdrUDBCNVBVWUZ2dEwxY0dCN0I4T2trUnBJZlJuN0lESHM2NWFNZDJiRk1ZWjNFREE?oc=5",
+        "time_str": "2026-12-25 11:22",
+        "timestamp": 1798168969.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "新北副議長選舉藍陳明義跑票投兒子 陳鴻源32票未過半將第二輪投票 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uT1NmU0ZETEpZb25LWWVITmxoOEl5aDlFWFFGZldCd213UGlJNXBObkxTekl2Q1U2T2kyTEdTWDRaVGRZbnBSRWFnWk5zaENN0gFWQVVfeXFMTm45Q0VudDQ4TlZKUEJ3d01ES1JSUVNlck9POXJUdEJtYnEzcHlXWVY3NUZud0E3Ylg0a3hjbXNVVkFpUDVRWXhFMXZWMUIxTVVvSjV0bnc?oc=5",
+        "time_str": "2026-12-25 11:24",
+        "timestamp": 1798169049.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "台北市正副議長選舉 國民黨禮讓民眾黨推派監察員 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VU2o4eWlCYVlDZmthT2ZvYloxelJFOS05VGhtRTZ4OTlIeXB1Q1p3TVJWZ0JpRW16b2U3N2ZESjE4cnA5cUdCdHFXOUZUV2JqdkJMZzhGeHJtUzdzaHRIcjI1X09PYm5BdmfSAW9BVV95cUxNOTNEOUhvSkRNQ1dMaDBIMVhOZGxuSjRucW8tbzB6dU5zOUc1a3pVQlFSaGR0YkU1NDNNdXFoSHQ4ZmQzU2pTZE1NMTFBTHFjS2dDZ05XNlNDdXhQN2QxYUtVMTVvMlpZeWNTeXAyRDQ?oc=5",
+        "time_str": "2026-12-25 11:25",
+        "timestamp": 1798169116.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "桃園市正副議長選舉國民黨完勝 邱奕勝5連霸議長 梁為超當選副議長 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tblEzR3NqX0tQV1d3ZmR2QXVHMU8tZDVtNlZ5Ymc0RUQxbFVSUXVXeHc5Y1FqbmJKQkpRelBhMWpSYjJkR1dwVS0xRkhuU3BTWmJsT2szcDZIQVdvNHM0TWJwLU1iU2FaeVHSAW9BVV95cUxONHMzQ2ltaExnX3Rua1RRb1FOa0ZnM3RVM0JMcTN6SnNvajhjQ0t4WlJRTTJONml5UW9HUlFJLUwxbFpJdEo0MmxfbzBlN0UwT1BEMTJsdzFUOXB6MC1GdFVkb2RmYXNuNDY5UkFHbms?oc=5",
+        "time_str": "2026-12-25 11:26",
+        "timestamp": 1798169200.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "台南議會選舉3無黨議員聲明 議長挺新市長支持人選副議長挺在野黨 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ITnVvdkItRUJxaVRsLXNWT0JodDJPWi1jb1FobHgteEdOVTB5cHE3MFVFd3dIOGZIVWl6amZNRHBkeGxyLUk0UnBicVpBLWJL0gFWQVVfeXFMTkxGQVVXeU96MzNGNW1XeWtoNUlwbE1Vam9KWTVtNWU3M1ByWkdmYTJZdjlJNGJJNHAzMXpXeXRVdDI4YmxxSjhwenE5YTN6WDNyVlRETXc?oc=5",
+        "time_str": "2026-12-25 11:27",
+        "timestamp": 1798169240.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "北市議長選舉「藍白合」國民黨陳炳甫36票「首輪即過半」當選議長| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5OUxpWndfVFg4VUllcnMxLWdKX0NGM3NmUkFSM1lSV0I3OUVQdnVmRUdqTGx1bEZCLTc1VnRTWG9EMWRaQlNSQ2dUNkh5cFFJVVA1OWhB?oc=5",
+        "time_str": "2026-12-25 11:29",
+        "timestamp": 1798169385.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "台北市議長選舉 國民黨陳炳甫36票當選 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGRDZ4OWMxU0NwcFlEVGhGLVRVWlBMV0M4NXh6UlFHTDVHWjd4NXdPampQTFczSHdudlZoUXY5OGxBb2FnTjg1aU83ZU9SdjNINVpfdXRrMF8weWswVEJFVEd2RW9feXpjV2fSAW9BVV95cUxQMy1xam5oa2NOZTlick9SenlWQzVkcmVtZjMtTXd5eG9ZTzB2QzdfUHg0VkJ0Qk94UFpQbENMV2IxamNjdExEU051QWRSZktPYkZsZl9Qam5yUlQyamx0ekJOc19CY1JyeVlSSm4tTDg?oc=5",
+        "time_str": "2026-12-25 11:31",
+        "timestamp": 1798169474.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "金門議長選舉大爆冷！洪若珊橫掃12票出線洪允典未投票、3議員缺席| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HVWVveEhLenNtNXNqQXFVOVNPWHhBWUo3Y1RZQXU4MTA2NjVzZDlyOE1YYld1bEhQY3Y0U2cySlFaVUNYRFNZeG1iWHNtYUJQ?oc=5",
+        "time_str": "2026-12-25 11:31",
+        "timestamp": 1798169480.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "台北市副議長選舉藍白不合 戴錫欽：按黨團決議投票 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wTW5TUnJ4dGVpQzdRRzc4SG96LTRWR3J2TlJPZ0VZRnN6dC1lOUtkS01tRWVEakh2R09GeEs5NkVRUWtpTUtXaDFOTlVJRXYtQmpiMmRNandLNkZKVkJQNmlB?oc=5",
+        "time_str": "2026-12-25 11:31",
+        "timestamp": 1798169498.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "無懸念！花蓮正副議長選舉 國民黨林宗昆、徐子芳當選 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQVHBhME5QNHVvay1VLUNKemJhTlI1Y3VHMlgyZUg0TGhTZVhSMXFrVV9NNzlkVWRBZ1JsTkNVaUJfUG5vb2ZfeDFfU01nV0Yt0gFWQVVfeXFMUGU4ZEVET2h6VzV6SG9jODlXc3pWaVZPOTlVS1ZLTlliWHl2dmttLWc0NTA3MnlKQXNzWTRDSUZSOWZlRTFvd0NlR2xENFBrdTJ1ZFhjSXc?oc=5",
+        "time_str": "2026-12-25 11:32",
+        "timestamp": 1798169545.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "全台22縣市正副議長選舉結果陸續出爐！哪個政黨拿下最多席？ 最新當選名單一覽 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wUVZtYXFBVHdOWGVyejRPdVFnWTlNYlhrTEluYWxqeU5YX0RXaW01MC1ubFBtY1ZPWElZUWI5d3dsRmh4WmRFdlBCVWRVTFk3?oc=5",
+        "time_str": "2026-12-25 11:43",
+        "timestamp": 1798170180.0
+      }
+    ]
+  },
+  {
     "id": "20261225_0745",
     "date_str": "2026-12-25 07:45",
     "period": "早報",
@@ -7713,283 +7992,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80bDJrNFFyLVdDMFh6anRjaXF1b0RaWi0zQ25tWUZEQlVSbVZJc1BCd081b2djb2JCcWlKOVRVVTdCVzE3eFQ3YmowUlc1UFRpVkdSaUZVZkd5Zm4yc3RSVw?oc=5",
         "time_str": "2026-12-15 18:38",
         "timestamp": 1797331091.0
-      }
-    ]
-  },
-  {
-    "id": "20261215_1145",
-    "date_str": "2026-12-15 11:45",
-    "period": "午報",
-    "topic": "汪志冰 搜索",
-    "article_count": 30,
-    "fulltext_count": 7,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 12
-      },
-      "google": 26,
-      "bing": [
-        10,
-        10
-      ],
-      "bing_new": 6,
-      "relevant": 32,
-      "dropped": 0,
-      "relevance": "kept_few",
-      "fetchable": 13,
-      "tried": 11,
-      "page": 7,
-      "summary_only": 1,
-      "fail": {
-        "og_only": 2
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：汪志冰 搜索\n**【多方對照事實摘要】**：國民黨台北市士林北投區7連霸市議員汪志冰驚傳遭到士林地檢署指揮調查局搜索，檢調於15日上午前往其北市議會辦公室進行搜索約談，目前案件持續進行中，士林地檢署對外表示因案件仍在進行中，不便對外說明確切案由與細節。\n**【議題主導陣營】**：⚔️ 司法檢調主導｜檢調突襲搜索市議員辦公室引發媒體關注\n**【當事人表態對照】**：\n- 🏛️ 士林地檢署：案件目前仍在進行中，基於偵查不公開原則，不便對外說明案情與確切案由。\n- 🟦 汪志冰辦公室團隊：截至目前為止尚未對外做出正式回應，辦公室大門緊閉。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、UDN、中天新聞網、TVBS新聞、中時新聞網、中國評論|強調選後不到一個月即遭突襲搜索，並聚焦士檢「案件進行中不便說明」之回應（見聯合新聞網、中時新聞網報導）。|資深藍營民代突遭檢調動作，時機敏感且案情不明。|\n|泛綠傾向|自由時報電子報、Newtalk新聞、三立新聞、民視新聞網、太報 TaiSounds、鏡報、鏡週刊Mirror Media|突出其為「7連霸資深議員」身分，報導檢調直搗議會辦公室搜索約談（見自由時報、鏡報報導）。|司法調查不分黨派與連霸屆數，資深民代涉案備受檢視。|\n|公媒／通訊社與商業綜合|東森新聞、中央社、台視新聞網、鏡新聞、美麗島電子報、ETtoday新聞雲、壹蘋新聞網、FTNN 新聞網、聚財網、知新聞、品傳媒、TEEPR 亮新聞、遠見雜誌|客觀報導士林地檢署指揮調查局前往議會搜索，多數以快訊及案情待釐清處理（見ETtoday新聞雲、FTNN新聞網報導）。|司法機關執行搜索，詳細案由仍待檢調進一步說明。|\n\n- **🔍 同一事實，兩邊怎麼切？**：藍綠媒體對於汪志冰遭搜索一事，皆引用士林地檢署「案件仍在進行中，不便對外說明」之說法；但泛藍媒體如聯合新聞網特別強調「選後不到一個月」的時間點與辦公室大門緊閉之現場狀況（見聯合新聞網報導），泛綠媒體如自由時報與鏡報則鮮明點出其「7連霸」之資深政治資歷（見自由時報、鏡報報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體多以快訊形式如實轉述檢調搜索與士檢不便說明的回應。\n- **🧭 風向總評**：本期議題由突發司法行動主導，各陣營媒體主要依循檢調證實與現場狀況進行事實報導，尚未出現高度政治口水戰，焦點集中於案情發展與檢方後續說明。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（本次報導中各陣營與公媒對此突發司法案件皆以基本事實與士檢回應為主，未見顯著資訊覆蓋落差）。\n- **只看泛綠媒體的受眾盲點**：（本次報導中各陣營與公媒對此突發司法案件皆以基本事實與士檢回應為主，未見顯著資訊覆蓋落差）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：自由時報電子報於2026-12-14 20:55率先發布「國民黨北市7連霸議員汪志冰遭調查 檢調今早搜索議會辦公室」報導（見自由時報電子報報導），隨後聯合新聞網於20:56跟進（見聯合新聞網報導），15日上午各大商業與政黨傾向媒體全面跟進快訊與後續現場狀況。\n- **🔗 真正消息源頭判定**：士林地檢署指揮法務部調查局台北市調查處執行搜索之官方動態，以及士林地檢署對外之簡短回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：檢調搜索的具體案由（例如涉及何種法規或標案、補助款爭議）、是否帶回相關證人或嫌疑人進行筆錄，以及確切的涉案金額或檢舉事由，目前檢方皆以偵查不公開為由未對外透露。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：核心說法來自士林地檢署低調證實與執行搜索之司法機關動作，具備官方實質證實。\n  - **跨陣營共識（25/25分）**：事件本身獲藍綠及各大商業媒體共同報導證實，無基本事實爭議。\n  - **具體數據與文本（15/25分）**：雖有明確時間與議員身分，但因檢方偵查不公開，具體案由與涉案金額等細節尚未公布。\n  - **單一來源風險控管（25/25分）**：有多家媒體赴現場查證並獲得檢調行動之共同確認，非依賴單一匿名爆料。\n  - **查證結論**：屬於「檢調搜索與約談動作已獲證實」之已確認事實，但具體涉案案由與法律指控仍屬「檢調偵辦中、尚待官方後續說明」之未公開細節。",
-    "sources": [
-      {
-        "source": "自由時報電子報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "國民黨北市7連霸議員汪志冰遭調查 檢調今早搜索議會辦公室 - 自由時報電子報",
-        "link": "https://news.ltn.com.tw/news/society/breakingnews/5673042",
-        "time_str": "2026-12-14 20:55",
-        "timestamp": 1797252900.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "北市議員汪志冰議會辦公室傳遭檢調搜索 士檢：案件進行中不便說明 - 聯合新聞網",
-        "link": "https://udn.com/news/story/7321/9940734",
-        "time_str": "2026-12-14 20:56",
-        "timestamp": 1797252960.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "國民黨資深北市議員汪志冰涉案 議員辦公室遭搜索 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-15/1077034",
-        "time_str": "2026-12-14 21:11",
-        "timestamp": 1797253860.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "選後不到一個月...北市資深議員汪志冰今早驚傳遭搜索 辦公室大門緊閉 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9940810",
-        "time_str": "2026-12-14 21:18",
-        "timestamp": 1797254280.0
-      },
-      {
-        "source": "中央社",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "蘋果衝刺服務營收 iCloud+訂閱在台納入影音與遊戲 - 中央社",
-        "link": "https://www.cna.com.tw/news/ait/202612150076.aspx",
-        "time_str": "2026-12-14 21:24",
-        "timestamp": 1797254640.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
-        "title": "Apple重大宣布！iCloud+升級不漲價「3神級服務」免費送 - 東森新聞",
-        "link": "https://news.ebc.net.tw/news/living/585626",
-        "time_str": "2026-12-14 21:32",
-        "timestamp": 1797255120.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "國民黨台北市議員汪志冰涉案 遭檢調搜索 - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5na29WNXpkejB4ZUdXdUxaUkJGbi1Gd1kzWUxYaXJ5cVZjVzNEQTA4QmRRSnU2UDdIZmlvclhvQl9CR3JLZnlxUWVIN2QyRXBHbzdn?oc=5",
-        "time_str": "2026-12-15 10:32",
-        "timestamp": 1797301928.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "快訊／國民黨台北市議員汪志冰遭調查 市議會辦公室也被搜 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51OUt0amctOVFmLTJiRmJnNmFLYlNEd0lnUkN4eXRaLS1ZaGhxVlFBemYtdmJTemRHZlV2MXVGdVQ3NVZaZGVjSDBRZHd2dVE?oc=5",
-        "time_str": "2026-12-15 10:33",
-        "timestamp": 1797301980.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "國民黨資深議員汪志冰涉案 檢調搜索北市議會辦公室 - 台視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XWm5uZFB2MVJVNm5DcTJxaEt3M3A0cXRiWXBwREtMN2Qxb09LbmExSnlKQnZTX1B2Vm1aNlI2cHFRc1JnV3R4NG5TQjJHd2pLQ3dYLWhqTQ?oc=5",
-        "time_str": "2026-12-15 10:33",
-        "timestamp": 1797302030.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "國民黨台北市議員汪志冰涉案　遭檢調搜索 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QQ1RiOVFOcHJQSkU2Z3VmSjRySFQ1dmlLN25oSXpaR2xoTG5IeHJqN2ZHdFlNdVYxcnJFNXNlUTVtSmJ0S2tlSdIBTEFVX3lxTE1NNm5kQjR0MVF3Q3BhOEhhMVBjRkE2TndobEQ1Tnl1cTV0SnprQ09MZGJwdFJhZ2M2SDZ3MTdudUU5bktjejF3c216UWo?oc=5",
-        "time_str": "2026-12-15 10:35",
-        "timestamp": 1797302100.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "國民黨台北市議員汪志冰出事了！驚傳涉案 檢調搜索辦公室 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04d3Jsa1dVYzFtTWtDUnlzXzd2dFZvYXRjbjdzNzRRZm9sMjVRZ19UWEVHc1Z1eHBha1BzYkRjdzlLVnl6THFzSHdXbmVTcGt3VDgwYnRtdDlQZmU3SjMwMQ?oc=5",
-        "time_str": "2026-12-15 10:36",
-        "timestamp": 1797302196.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "國民黨台北市議員汪志冰遭約談 士檢仍搜索中 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qaWthSndyc1ZKcVZkTWhNS2E3YkZhYUZJWE5QdDZHT080MTBIYmlhSjJYckxiTURYeTlCcU4tWlo4blc2UUhxOWNBZ2pCWGItQ2lqQk9mUnE?oc=5",
-        "time_str": "2026-12-15 10:38",
-        "timestamp": 1797302280.0
-      },
-      {
-        "source": "美麗島電子報",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "北市議員汪志冰辦公室遭搜索 士檢暫不說明案情 - 美麗島電子報",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWVk1xWW8xMXA1aTloNXNPcWJpUlZFMGl2MGNKeVNqejNkdVE0dDhpbHlZa1RwVV96ZnU5QVRFMzFpTjItcWRqMjh1c2VzOTV4b01ZcEp6LTNSUXM5VWxqZVZKMUg3dEp2TEN2b05sak40Unh4aHE1NWNB?oc=5",
-        "time_str": "2026-12-15 10:44",
-        "timestamp": 1797302686.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "快訊／國民黨北市議員汪志冰遭搜索！　檢調還在議會辦公室 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261215/3288941.htm",
-        "time_str": "2026-12-15 10:46",
-        "timestamp": 1797302760.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "北市議員汪志冰遭搜索！士林地檢署回應了 - 壹蘋新聞網",
-        "link": "https://news.nextapple.com/politics/20261215/E582ACB1E4F00EF0B1845F1D26958674",
-        "time_str": "2026-12-15 10:54",
-        "timestamp": 1797303240.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "國民黨7連霸台北市議員汪志冰被查 檢調今早搜索議會辦公室 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fNnpqQ3IwcTQxVkM5bGRDSmxlclRGT05iRnhfYUY5bDRYQjJHMUtmX1ZXVnFIUzFNaXlhdVlWUElOekZxbXYtd2ZodE8yV0ZBYzl1YmNWOWN2RWxIaTFxdTFvN2R0UzJoQVHSAW9BVV95cUxQUG80MEZKcTMzZzFxcGpjcE1EcmtKX0ppUXAtT1JuUi1nLWNBRHB2Z1gxalhST1dsUW96dThmWlg5aVlIZ0MtbU03NzVIX2RQYjQzX2RmRnMtNFNhZnljdkdfcXVhenN0ME1kTzNjVzQ?oc=5",
-        "time_str": "2026-12-15 10:55",
-        "timestamp": 1797303347.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "北市議員汪志冰議會辦公室傳遭檢調搜索士檢：案件進行中不便說明| 法律前線| 社會 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvM2tuUTVtUWtwWW1PY3lzVmRDb29hYkstTFRKbXI3VHotSDB1c1J0QXFMSkdjNnJxQjlPcnJqQTA0VTF2UmtVaXJRZmdRV1Bu?oc=5",
-        "time_str": "2026-12-15 10:56",
-        "timestamp": 1797303387.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "快訊／國民黨北市議員汪志冰遭檢調搜索！士檢今早出動 案情待釐清 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/605231",
-        "time_str": "2026-12-15 10:57",
-        "timestamp": 1797303420.0
-      },
-      {
-        "source": "聚財網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨資深議員汪志冰涉案 檢調搜索北市議會辦公室 - 聚財網",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuVnVaODFoaGV6R3kwZExfa0lHcGhvekpWekxIcE1VcVV5bno2ZjJ5dzhCa2tJb1d5REpCbnEyQlhQREt4YjY2dUhSYk4?oc=5",
-        "time_str": "2026-12-15 10:57",
-        "timestamp": 1797303448.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "國民黨北市資深議員汪志冰遭搜索！士林地檢署：調查進行中| 政治焦點 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/315278",
-        "time_str": "2026-12-15 11:01",
-        "timestamp": 1797303679.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "快訊／國民黨北市議員汪志冰遭搜索！檢調今早直搗議會辦公室 - 鏡報",
-        "link": "https://www.mirrordaily.news/story/104022",
-        "time_str": "2026-12-15 11:06",
-        "timestamp": 1797303960.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
-        "title": "快訊／國民黨北市議員汪志冰遭檢調搜索！ - 東森新聞",
-        "link": "https://news.ebc.net.tw/news/politics/585623",
-        "time_str": "2026-12-15 11:07",
-        "timestamp": 1797304020.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "國民黨七連霸議員汪志冰遭搜索！ 檢調赴辦公室蒐證中 - 知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IY2dxQWd2Wl9hUHEzUTExclZsRlM4OVRmeUZhNXRmOVR2d01IcWRraXA4Q29MOXFZc1lyeDl0MzBnWHVYXzBOVnRCX2o3ZlZzT0hMRW5jUU1DakFhWm9DenVqNHpHdS1HcEYzS1p0UQ?oc=5",
-        "time_str": "2026-12-15 11:11",
-        "timestamp": 1797304260.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "檢調突襲台北市議會 資深議員汪志冰辦公室遭搜索 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261215002140-260402",
-        "time_str": "2026-12-15 11:15",
-        "timestamp": 1797304542.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "選後不到一個月...北市資深議員汪志冰今早驚傳遭搜索辦公室大門緊閉| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dkR6Qm1HXzd1dkUwN0VadDJ5VllzcHJRLXJvV09iTWJiSFdXbTBnbXprMjlobmxSd3JBUjlWQVAyd3BlaW41SmFPeG1mbjh4OUVEc3ZIUWo?oc=5",
-        "time_str": "2026-12-15 11:18",
-        "timestamp": 1797304680.0
-      },
-      {
-        "source": "品傳媒",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "北市議員汪志冰議會辦公室遭搜索 士林地檢署稱案件進行中不便說明 - 品傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IOThSeWZUTnp5MlNCbV9GcHZ1Rm5FSy1OV3k1SGpkbHNHMzN5aXZ1RkVUN0xVNzdKQ19hMlliV0tkbnJuR1lHUFVybTVxcDg?oc=5",
-        "time_str": "2026-12-15 11:22",
-        "timestamp": 1797304939.0
-      },
-      {
-        "source": "台灣中評網",
-        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
-        "title": "資深藍議員汪志冰遭檢調搜索北市議會辦公室 - 台灣中評網",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03QnBuOTlTdnV3Y2pWT1FYd0JnVVI3alhjMTQ5VUVBN0ZZOEl5OWhrdzR2bGR2SUcxamVIZUg2Yy1NZ1llM2ppd25Bd3lxY0s3V2VZUXJPLVU1NDhRWlk0QmpPZWJhNWFFc1EwekZWalIxQ0IwN3pVS2Nyc2MtQQ?oc=5",
-        "time_str": "2026-12-15 11:25",
-        "timestamp": 1797305119.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "商業綜合／網路內容媒體",
-        "title": "汪志冰議會辦公室遭搜索！士林地檢署只說「偵辦中」 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNbW90YTVwSjB0VWZoMnNTV0EzVDZ4bTU4SFV3cmp4VldJd3ItMG02dG9IRFpvZEYzVzJ2bGV5YTdlaHJKbldJU3JTQ0V2V0Y4OFBldng3WFV1NEpIMXRFdkpWZDF0aFFfVnRtMGxHMDFjX0ZMamZKZnlIOG5rY0sxUS14emVfbTNvUHNuZ2xTeV81c3pleE9FQlA2c1p5d0ZZU0ZBdEFUdzRMNDdUZmRyblJPYlVEYTcwb3hKclVHRFRsNGQ5Y2psWUpCWFRONjZNdnRXdFVicml0d3h0cUIwQWw3MHlKNl8wbWd3OGppamkzTlh3QjZNdXdKUFFMc3ljMlowRXFoTW9pU3FMbkl1aVczdkZ0dlZBUGRrcS13bDFPNDNqbzJNdEpPZzVGQk9oYTF1eDZpX3ZJWkwzZ0RFbkotVEY4WXRFNXhCcTRLeVBSbzYtNGc?oc=5",
-        "time_str": "2026-12-15 11:26",
-        "timestamp": 1797305185.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "才剛成功連任！ 國民黨北市資深議員汪志冰驚傳辦公室遭搜索 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVGZpSW14bTdTTmhScWozYXBXSElQamVjM3N0LVQtVHplODRrSW5OUlBjY3RJWDRvc0h6WFAwbkc4NEJxTXFncXczcmpBS19rNlN0ZHRWc25SU3c?oc=5",
-        "time_str": "2026-12-15 11:35",
-        "timestamp": 1797305700.0
-      },
-      {
-        "source": "遠見雜誌",
-        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
-        "title": "國民黨台北市議員汪志冰疑涉案，辦公室遭檢調搜索 - 遠見雜誌",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LWFhXQk84UjNHMzhOZ0I0eC1tSUpVYVBSWERNd1lwWjR5Tm9BbWhweWUwQTZvUlY0YUNBUEt6cW5tTDQxVmI0OGo4T2xvZw?oc=5",
-        "time_str": "2026-12-15 11:37",
-        "timestamp": 1797305820.0
       }
     ]
   }

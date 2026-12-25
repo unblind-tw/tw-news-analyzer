@@ -1,0 +1,279 @@
+{
+ "id": "20261225_1145",
+ "date_str": "2026-12-25 11:45",
+ "period": "午報",
+ "topic": "議長 選舉",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 10
+  },
+  "google": 35,
+  "bing": [
+   8,
+   9
+  ],
+  "bing_new": 11,
+  "relevant": 46,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 14,
+  "tried": 10,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "http_202": 1,
+   "http_403": 1,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：議長 選舉\n**【多方對照事實摘要】**：2026年九合一選舉後全台22縣市議會於12月25日進行新任正副議長選舉，在18個無單一政黨過半的縣市中，跨黨派與藍白合作成為勝負關鍵。其中台中市國民黨張清照獲藍白及無黨支持以35票連任議長；台北市國民黨陳炳甫獲36票首輪過半當選；新北市國民黨蔣根煌獲37票完成4連霸；彰化縣國民黨許原龍獲過半31票當選，台南市與金門等地選情也因在野結盟與跑票出現變局。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜跨黨派與藍白合作左右多縣市議長選局\n**【當事人表態對照】**\n- 🟩 賴清德：要求民進黨籍議員一致依黨團決議投票，違者將依黨紀處分。\n- 🟦 蔣根煌：爭取連任新北市議長，最終在藍白及無黨議員支持下以37票當選。\n- ⬜ 陳世軒：爭取新北市副議長，表態議長支持國民黨蔣根煌，副議長各自努力。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- **表格格式鐵律**：請用最精簡的 Markdown 表格寫法，每個儲存格前後只留 1 個半形空白，嚴禁用空白補齊欄寬或對齊，分隔列只寫 `|---|---|---|---|`。\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、TVBS新聞、中時新聞網、中國評論新聞、風傳媒|強調藍白合作與第三勢力靠攏，如中市張清照獲35票、北市陳炳甫36票過半（見聯合新聞網、中時新聞網報導）。|在野陣營透過跨黨派合作展現強大團結，成功拿下多縣市議會龍頭。|\n|泛綠傾向|自由時報、太報 TaiSounds、鏡週刊、三立新聞|聚焦議長選舉結果與藍白合攻防，如新北蔣根煌37票連任、副議長選舉出現跑票（見自由時報、三立新聞報導）。|藍白合雖在多處奏效，但部分選區如副議長選舉仍出現內部跑票與雜音。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、遠見雜誌、華視新聞網、上報、more-news|客觀呈現22縣市無政黨過半背景與選情即時戰報，如台南在野聯盟共推人選（見華視新聞網、上報報導）。|地方議會版圖因席次未過半而高度依賴跨黨派協商與在野整合。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對台中市議長選舉，泛藍媒體如中時新聞網與聯合新聞網強調「第三勢力7票倒向國民黨，張清照拿下35票成功3連霸」；泛綠與公媒則側重民進黨雖為議會最大黨（29席），但在藍白與無黨合作下孤軍奮戰失利。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：泛藍與商業綜合媒體主導議題設定權，透過即時開票與藍白合戰果展現，凸显地方議會龍頭在在野合作下的勝局，而綠營則著墨於個別選區的跑票狀況與選後競合。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：民進黨中央黨部及黨主席賴清德事前已明確要求黨籍議員必須一致依黨團決議投票，違者將依黨紀處分（見more-news報導）。\n- **只看泛綠媒體的受眾盲點**：國民黨與民眾黨在台中市及台北市等選區透過高層會晤與黨團協商達成「團進團出」的合作協議過程（見聯合新聞網、中時新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：遠見雜誌與上報於12月24日傍晚率先發布全台議長選舉情勢與熱門人選總整理；隨後華視與各大網路媒體自24日晚間起即時快訊更新各地投票結果；25日當天各原生媒體全面跟進各縣市正副議長當選名單與跑票細節。\n- **🔗 真正消息源頭判定**：本波新聞源頭為全台22縣市議會於2026年12月25日舉行的新議員就職典禮及依法進行的正副議長記名投票結果。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：報導多聚焦於正副議長的藍綠白合縱連橫與當選名單，但對於《地方制度法》第45條規定的記名投票細節、第二輪投票與抽籤機制的實際觸發門檻，缺乏更深入的法規程序說明。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心當選名單與票數均來自各縣市議會公開唱票與官方選舉結果。\n  - **跨陣營共識（25/25分）**：各黨派當選席次與票數在藍綠白各家媒體報導中高度一致。\n  - **具體數據與文本（22/25分）**：多數報導附有各候選人得票數與議員席次分布，部分細節如跑票原因有待釐清。\n  - **單一來源風險控管（20/25分）**：現場直播與官方開票結果降低了單一來源誤報風險。\n  - **查證結論**：正副議長當選名單與各黨得票數屬於「已確認事實」，而部分陣營內部的跑票動機與選前協商細節則屬於「政黨與議員說詞」。",
+ "sources": [
+  {
+   "source": "遠見雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "議長選舉12/25登場！議長、副議長各黨推誰？六都席次、各黨人選與當選名單（不斷更新） - 遠見雜誌",
+   "link": "https://www.gvm.com.tw/article/135606",
+   "time_str": "2026-12-24 15:56",
+   "timestamp": 1798098960.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "台南市議長選舉 在野聯盟共推周奕齊搭配林燕祝 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/local/202612/202612253115760.html",
+   "time_str": "2026-12-24 20:12",
+   "timestamp": 1798114320.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／中市議長選舉藍營張清照贏何文海連任議長 無黨籍吳佩芸票投自己 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9961885",
+   "time_str": "2026-12-24 21:21",
+   "timestamp": 1798118460.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "金門議長選舉大爆冷！洪若珊橫掃12票出線 洪允典未投票、3議員缺席 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9961913",
+   "time_str": "2026-12-24 21:31",
+   "timestamp": 1798119060.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "快訊／彰化議長選舉揭曉！許原龍獲民進黨支持 過半票數當選 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903585",
+   "time_str": "2026-12-24 21:32",
+   "timestamp": 1798119120.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "快訊／陳炳甫36票當選北市議長！白營6席票票入軌 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903574",
+   "time_str": "2026-12-24 21:34",
+   "timestamp": 1798119240.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "北市議長選舉藍白合 藍陳炳甫首輪獲過半36票力壓綠劉耀仁24票勝出 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/317279",
+   "time_str": "2026-12-24 21:36",
+   "timestamp": 1798119360.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "新北議會選舉藍白合蔣根煌奪37票連任議長 擊敗綠營李余典締造4連霸 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/317277",
+   "time_str": "2026-12-24 21:37",
+   "timestamp": 1798119420.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "【懶人包】22縣市議長明選舉！18縣市無政黨過半 熱門人選、選情一次看【懶人包】22縣市議長明選舉！18縣市無政黨過半 熱門人選 ... - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277713",
+   "time_str": "2026-12-24 22:08",
+   "timestamp": 1798121280.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "新北議長選舉結果出爐：蔣根煌連任議長 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1961436",
+   "time_str": "2026-12-25 00:00",
+   "timestamp": 1798128000.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "第三勢力靠攏藍軍 張清照拿下35票 中市議長成功3連霸 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261225001793-260407",
+   "time_str": "2026-12-25 00:00",
+   "timestamp": 1798128000.0
+  },
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "民進黨中常會賴清德盼普發年前入帳 議長選舉要求黨籍議員依黨團投票 - more-news",
+   "link": "https://more-news.tw/801706/",
+   "time_str": "2026-12-25 00:00",
+   "timestamp": 1798128000.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "快訊／新北議長選舉「藍白合」成功！蔣根煌拿37票順利連任 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4070376",
+   "time_str": "2026-12-25 10:52",
+   "timestamp": 1798167120.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "新北市議會議長選舉　國民黨蔣根煌成功連任 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9reGlraHN1Zk1WdTA2OVRaVEVKR0gwajFCOUhRWmVWWlFubGxDTHZOVzBfVTdNS1J6eFZMX2NEQWZUU0RTbUlwVjZWV29RdFl4d0M0SkFWOVBPREo0ckdPajBzWFE3Unh10gFuQVVfeXFMTk1JakxyMXhOTzhxM1ZGR1lNWkNCalVUZWhPb0xFLWVNVkdBVVZQTmlUa1NvWFZfbzB5NENrallmbjZNd0dkTzFvbVMtMWpDeDJnUk1jM1hULUJXYWhFWllqN0FqTHJCUlBfaHl5Rmc?oc=5",
+   "time_str": "2026-12-25 11:00",
+   "timestamp": 1798167604.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "快訊／陳明義跑票投陳世軒！新北副議長藍綠32：31票　首輪投票沒過 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zSE9hYVN5RDFPU1gwUHIyQzVZMmtrVmhLNmNKM0JlLUJvVWVaMlpPRFlOek5yb1p3aEhFVWlyWGpWTWNXSGdJZdIBTEFVX3lxTE9YRUhqZWpZYVkwdi1TUndGc1pQWENsX201UFl0MlQxRDhBSUY1eFlwYU91bTBJVl9kWUR4b25FN2hvUVZOMUtTV1lqSEM?oc=5",
+   "time_str": "2026-12-25 11:18",
+   "timestamp": 1798168680.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／許原龍拿31票過半勝出拿下彰化議長謝家失議會龍頭| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90djkwOUJhVlZqMEVmRzdGb1hCR2hWb3diWUxqUnpxRDZlS1dIa0d4U215emVBdEpJRDZoSFEtNEJCRGtOUzhJN1FGM2lvZWk2eDQ1NDFTYl8?oc=5",
+   "time_str": "2026-12-25 11:19",
+   "timestamp": 1798168740.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "2026縣市議長選舉12/25登場！六都席次、各黨人選與當選名單不斷更新 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4069591",
+   "time_str": "2026-12-25 11:20",
+   "timestamp": 1798168800.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／中市議長選舉藍營張清照贏何文海連任議長 無黨籍吳佩芸票投自己 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05a0txVW11cWZGMmE5M2Z1MjUtbWR1ZGVEVnN0a3lqRU5GSTRYYUhHZl9RMkhKNVpiWnhlMGFIa05XdU5vQ194aUkwTnhRd1g5amttZmdB0gFWQVVfeXFMT2h1NTBzX0l0c1lZckp1QkR2ME5SYi1XWjJZUzhKbFNTRkpUZF9BbVRMUl85eGl0X0ktNzdLRlU3cXFaTERGZVN5MjRRSVJnYmlKV3JWVkE?oc=5",
+   "time_str": "2026-12-25 11:21",
+   "timestamp": 1798168864.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "新北副議長選舉3人得票均未過半啟動第二輪投票 陳明義跑票挺兒子陳世軒 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNFdvU05VQ2s4ekpsV2JRaEw4c0NubU96aU9iWE9Yb0s1V2hzbzM3VFF2eFJQMWk5VzI0bW9INGxNREM0MWNnVzZzT3BuS2VkZVRKckliLXpNV2llVndDRkxnUnlzbjhxU0HSAW9BVV95cUxPMEtraHQ1NUh1cjY5MGlqMW1qNmhZODRvVWhiVTNIY1RUWFZSZGxieXNWVHBTVGh5WFBzYUZ6Tk9QQWZBeWVMU01RTm1uRnFPUE5JekRIZjVFOTk1c1dNQ2R3QWlkbEt6YnFyUU1scU0?oc=5",
+   "time_str": "2026-12-25 11:21",
+   "timestamp": 1798168884.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／新北市正副議長選舉 陳世軒：副議長藍白各自努力 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfOUpMYjRoeHZrMHBDRXhvbjFhTW5Bcm13dW91S3EyczVEU2VtZERYRHVFUEpYZE1rcHlMTXIyRjV4dS1MRDJXb1ZzRS1wbHlu0gFWQVVfeXFMUHBfQTBEZk01UGdLa0ltcW1uUlc3ZzNDVUpJVXF6OHdrUDBCNVBVWUZ2dEwxY0dCN0I4T2trUnBJZlJuN0lESHM2NWFNZDJiRk1ZWjNFREE?oc=5",
+   "time_str": "2026-12-25 11:22",
+   "timestamp": 1798168969.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "新北副議長選舉藍陳明義跑票投兒子 陳鴻源32票未過半將第二輪投票 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uT1NmU0ZETEpZb25LWWVITmxoOEl5aDlFWFFGZldCd213UGlJNXBObkxTekl2Q1U2T2kyTEdTWDRaVGRZbnBSRWFnWk5zaENN0gFWQVVfeXFMTm45Q0VudDQ4TlZKUEJ3d01ES1JSUVNlck9POXJUdEJtYnEzcHlXWVY3NUZud0E3Ylg0a3hjbXNVVkFpUDVRWXhFMXZWMUIxTVVvSjV0bnc?oc=5",
+   "time_str": "2026-12-25 11:24",
+   "timestamp": 1798169049.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台北市正副議長選舉 國民黨禮讓民眾黨推派監察員 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VU2o4eWlCYVlDZmthT2ZvYloxelJFOS05VGhtRTZ4OTlIeXB1Q1p3TVJWZ0JpRW16b2U3N2ZESjE4cnA5cUdCdHFXOUZUV2JqdkJMZzhGeHJtUzdzaHRIcjI1X09PYm5BdmfSAW9BVV95cUxNOTNEOUhvSkRNQ1dMaDBIMVhOZGxuSjRucW8tbzB6dU5zOUc1a3pVQlFSaGR0YkU1NDNNdXFoSHQ4ZmQzU2pTZE1NMTFBTHFjS2dDZ05XNlNDdXhQN2QxYUtVMTVvMlpZeWNTeXAyRDQ?oc=5",
+   "time_str": "2026-12-25 11:25",
+   "timestamp": 1798169116.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "桃園市正副議長選舉國民黨完勝 邱奕勝5連霸議長 梁為超當選副議長 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tblEzR3NqX0tQV1d3ZmR2QXVHMU8tZDVtNlZ5Ymc0RUQxbFVSUXVXeHc5Y1FqbmJKQkpRelBhMWpSYjJkR1dwVS0xRkhuU3BTWmJsT2szcDZIQVdvNHM0TWJwLU1iU2FaeVHSAW9BVV95cUxONHMzQ2ltaExnX3Rua1RRb1FOa0ZnM3RVM0JMcTN6SnNvajhjQ0t4WlJRTTJONml5UW9HUlFJLUwxbFpJdEo0MmxfbzBlN0UwT1BEMTJsdzFUOXB6MC1GdFVkb2RmYXNuNDY5UkFHbms?oc=5",
+   "time_str": "2026-12-25 11:26",
+   "timestamp": 1798169200.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台南議會選舉3無黨議員聲明 議長挺新市長支持人選副議長挺在野黨 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ITnVvdkItRUJxaVRsLXNWT0JodDJPWi1jb1FobHgteEdOVTB5cHE3MFVFd3dIOGZIVWl6amZNRHBkeGxyLUk0UnBicVpBLWJL0gFWQVVfeXFMTkxGQVVXeU96MzNGNW1XeWtoNUlwbE1Vam9KWTVtNWU3M1ByWkdmYTJZdjlJNGJJNHAzMXpXeXRVdDI4YmxxSjhwenE5YTN6WDNyVlRETXc?oc=5",
+   "time_str": "2026-12-25 11:27",
+   "timestamp": 1798169240.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "北市議長選舉「藍白合」國民黨陳炳甫36票「首輪即過半」當選議長| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5OUxpWndfVFg4VUllcnMxLWdKX0NGM3NmUkFSM1lSV0I3OUVQdnVmRUdqTGx1bEZCLTc1VnRTWG9EMWRaQlNSQ2dUNkh5cFFJVVA1OWhB?oc=5",
+   "time_str": "2026-12-25 11:29",
+   "timestamp": 1798169385.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "台北市議長選舉 國民黨陳炳甫36票當選 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGRDZ4OWMxU0NwcFlEVGhGLVRVWlBMV0M4NXh6UlFHTDVHWjd4NXdPampQTFczSHdudlZoUXY5OGxBb2FnTjg1aU83ZU9SdjNINVpfdXRrMF8weWswVEJFVEd2RW9feXpjV2fSAW9BVV95cUxQMy1xam5oa2NOZTlick9SenlWQzVkcmVtZjMtTXd5eG9ZTzB2QzdfUHg0VkJ0Qk94UFpQbENMV2IxamNjdExEU051QWRSZktPYkZsZl9Qam5yUlQyamx0ekJOc19CY1JyeVlSSm4tTDg?oc=5",
+   "time_str": "2026-12-25 11:31",
+   "timestamp": 1798169474.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "金門議長選舉大爆冷！洪若珊橫掃12票出線洪允典未投票、3議員缺席| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HVWVveEhLenNtNXNqQXFVOVNPWHhBWUo3Y1RZQXU4MTA2NjVzZDlyOE1YYld1bEhQY3Y0U2cySlFaVUNYRFNZeG1iWHNtYUJQ?oc=5",
+   "time_str": "2026-12-25 11:31",
+   "timestamp": 1798169480.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "台北市副議長選舉藍白不合 戴錫欽：按黨團決議投票 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wTW5TUnJ4dGVpQzdRRzc4SG96LTRWR3J2TlJPZ0VZRnN6dC1lOUtkS01tRWVEakh2R09GeEs5NkVRUWtpTUtXaDFOTlVJRXYtQmpiMmRNandLNkZKVkJQNmlB?oc=5",
+   "time_str": "2026-12-25 11:31",
+   "timestamp": 1798169498.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "無懸念！花蓮正副議長選舉 國民黨林宗昆、徐子芳當選 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQVHBhME5QNHVvay1VLUNKemJhTlI1Y3VHMlgyZUg0TGhTZVhSMXFrVV9NNzlkVWRBZ1JsTkNVaUJfUG5vb2ZfeDFfU01nV0Yt0gFWQVVfeXFMUGU4ZEVET2h6VzV6SG9jODlXc3pWaVZPOTlVS1ZLTlliWHl2dmttLWc0NTA3MnlKQXNzWTRDSUZSOWZlRTFvd0NlR2xENFBrdTJ1ZFhjSXc?oc=5",
+   "time_str": "2026-12-25 11:32",
+   "timestamp": 1798169545.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "全台22縣市正副議長選舉結果陸續出爐！哪個政黨拿下最多席？ 最新當選名單一覽 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wUVZtYXFBVHdOWGVyejRPdVFnWTlNYlhrTEluYWxqeU5YX0RXaW01MC1ubFBtY1ZPWElZUWI5d3dsRmh4WmRFdlBCVWRVTFk3?oc=5",
+   "time_str": "2026-12-25 11:43",
+   "timestamp": 1798170180.0
+  }
+ ]
+}
