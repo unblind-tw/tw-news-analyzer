@@ -1,0 +1,229 @@
+{
+ "id": "20261225_1845",
+ "date_str": "2026-12-25 18:45",
+ "period": "晚報",
+ "topic": "民眾黨 張雪如",
+ "article_count": 24,
+ "fulltext_count": 6,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 9
+  },
+  "google": 21,
+  "bing": [
+   5,
+   9
+  ],
+  "bing_new": 7,
+  "relevant": 24,
+  "dropped": 4,
+  "relevance": "ai",
+  "fetchable": 10,
+  "tried": 8,
+  "page": 6,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 2
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "report": "### 🎯 本時段焦點政治議題：民眾黨 張雪如\n**【多方對照事實摘要】**：彰化縣議會正副議長選舉落幕，民眾黨籍議員張雪如無視黨中央決議，跑票支持國民黨籍議員曾温泉，事後坦言是為償還謝家恩情。民眾黨中央黨部隨即接獲彰化縣黨部報告，迅速將全案移請中央評議委員會，建請依紀律評議裁決準則予以除名處分，恐導致民眾黨全台黨團席次減至5個。\n**【議題主導陣營】**：⬜ 民眾黨主導戰場｜迅速祭出黨紀建請除名，防範地方跑票骨牌效應。\n**【當事人表態對照】**：\n- ⬜ 張雪如：坦言謝家對其家族有恩，基於有恩必報且在謝家有難時償還人情而跑票。\n- ⬜ 張彤：強調黨內已簽署切結書，張雪如違紀跑票絕無例外，建請中評會除名。\n- 🟦 温宗諭：強調制度與紀律是政黨根基，將完整彙整事證移送中央啟動黨紀處分。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、TVBS新聞、風傳媒|聚焦張雪如為「報恩謝家」而跑票的動機，並引述民眾黨發言人張彤說法強調「違紀跑票絕無例外，建請除名」。（見聯合新聞網、TVBS新聞報導）|強調地方政治人情義理與政黨紀律的衝突，凸顯民眾黨明快開鍘的強硬態度。|\n|泛綠傾向|鏡週刊、自由時報、三立新聞、Newtalk新聞、民視新聞網|強調張雪如冒著被開除黨籍與「白營無法組黨團」的風險跑票，點出民眾黨全台黨團恐剩5個。（見自由時報、民視新聞網報導）|凸顯民眾黨地方組織脆弱與紀律危機，聚焦政黨板圖可能縮減的政治衝擊。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、華視新聞網、知新聞、天天上新聞、東森新聞|客觀報導彰化正副議長選舉結果（許原龍31票當選），並詳細引述張雪如臉書「堅持初心、有恩必報」及民眾黨黨部處分程序。（見知新聞、ETtoday新聞雲報導）|提供事件全貌，兼顧藍綠合選情背景與民眾黨內部處分程序之平衡報導。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對張雪如跑票原因，泛藍媒體如《聯合新聞網》側重描繪「償還人情投給藍議員」，強調地方家族恩怨的特殊脈絡；泛綠媒體如《自由時報》則聚焦於「冒被開除黨籍、白營無法組黨團風險」，放大對民眾黨整體組織發展的殺傷力。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。如《鏡週刊》標題「民眾黨議員違紀跑票 黨部：最重開除黨籍」與內文引述地方黨部主委温宗諭說法一致；《ETtoday新聞雲》標題與內文引述發言人張彤之說法亦相符，無明顯斷章取義。\n- **🧭 風向總評**：本時段由泛綠與公媒／商業綜合媒體較早且密集掌握議長選舉結果與民眾黨黨紀處分動向，議題主導權落在民眾黨因應跑票危機的黨紀決策及其對全台黨團席次的實際影響上。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次收集到的泛藍報導較少提及民眾黨全台黨團席次可能因此從6個減為5個的具體衝擊，相關席次變動與組織風險主要由泛綠及公媒商業媒體深入報導（見自由時報、ETtoday新聞雲報導）。\n- **只看泛綠媒體的受眾盲點**：本次收集到的泛綠報導較少提及民眾黨中央黨部於12月18日已正式作成決議、要求彰化縣議員候選人在正式提名前皆已簽署切結書的完整法規與黨內前置作業細節，相關切結書與事前溝通程序主要由公媒與泛藍媒體報導（見知新聞、聯合新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-25 01:41起由聯合新聞網率先發布彰化縣議員張雪如跑票並遭民眾黨移送中評會建請除名的快訊；隨後華視新聞網於03:59、鏡週刊於07:12陸續跟進；中午過後自由時報、ETtoday、三立等跨陣營媒體針對張雪如「報恩謝家」及黨團席次影響展開擴散報導；傍晚時段TVBS、風傳媒與東森新聞則聚焦張雪如臉書回應與黨部處分細節。\n- **🔗 真正消息源頭判定**：本波新聞之原始起點為彰化縣議會正副議長選舉之投開票結果，以及民眾黨彰化縣黨部與中央黨部發言人張彤針對跑票事件發布的正式新聞稿與處分說明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方及各家媒體多聚焦於張雪如個人動機與民眾黨黨紀處分，但對於民眾黨中央評議委員會預計召開的確切日期、張雪如是否行使申訴權，以及彰化縣議會後續黨團登記的法定截止期限等細節，報導中尚未有明確時程交待。\n- **🛡️ 消息可靠度評分**：93分\n  - **具名來源（25/25分）**：核心說法皆來自民眾黨發言人張彤、彰化縣黨部主委温宗諭及當事人張雪如本人公開發言與臉書貼文。\n  - **跨陣營共識（25/25分）**：跑票事實、移送中評會與建請除名之處分決定，獲跨陣營各類媒體共同報導與證實。\n  - **具體數據與文本（23/25分）**：報導明確提及簽署切結書、紀律評議裁決準則及全台黨團席次變動（由3席減為2席、全台剩5個黨團），具體細節清晰。\n  - **單一來源風險控管（20/25分）**：事件發展迅速，部分細節依賴黨部官方說法與當事人臉書聲明，尚待中評會實際開會決議程序檢驗。\n  - **查證結論**：張雪如跑票投給曾温泉及民眾黨建請除名處分為「已確認事實」；張雪如個人報恩動機與後續中評會是否通過除名，則屬「當事人說態與黨政後續程序」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "償還人情投給藍議員！彰化縣議員張雪如跑票 民眾黨移送中評會建請除名 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9962391",
+   "time_str": "2026-12-25 01:41",
+   "timestamp": 1798134060.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "張雪如彰化議長選舉跑票 民眾黨縣黨部送中央啟動黨紀處分 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9962418",
+   "time_str": "2026-12-25 02:00",
+   "timestamp": 1798135200.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "彰化正副議長選舉 藍分裂投票是否違規擬考紀會處理 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/local/202612/202612253115958.html",
+   "time_str": "2026-12-25 03:59",
+   "timestamp": 1798142340.0
+  },
+  {
+   "source": "華視",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "打破謝家政治版圖！彰議會首現「藍綠配」 許原龍31票奪議長大位 - 華視",
+   "link": "https://news.cts.com.tw/cts/politics/202612/202612253115965.html",
+   "time_str": "2026-12-25 04:30",
+   "timestamp": 1798144200.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "民眾黨議員違紀跑票 黨部：最重開除黨籍 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1961551",
+   "time_str": "2026-12-25 07:12",
+   "timestamp": 1798153920.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "張雪如跑票挺藍議員！民眾黨怒：建請除名 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1961569",
+   "time_str": "2026-12-25 07:48",
+   "timestamp": 1798156080.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "國民黨開放投票加綠營16票助攻許原龍31票當選彰化議長| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FM3RHd2tGSHRoWGQ4aDJUR25nN0MwbUtiWmdSd0xJcnlUT0pCUG5FbXpFMzFuYjZ4ZkpMM2xQNVJidkkxZjEtSTI3TktNYmVCS2VnLWFFYTA?oc=5",
+   "time_str": "2026-12-25 12:05",
+   "timestamp": 1798171529.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "冒被開除黨籍、白營無法組黨團風險 民眾黨張雪如跑票挺曾温泉 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuSUZhZF9JdWdwNTRtcG53YTlDa1k5ZzRRMU5vTUt0QlNsbXBtNnBBVVI5R1RMTXBYTnUxblJOdGV0d1pNc21sV1RqNlAteWkyYzdZUGZZTzF3NWNua3lxT0diTWx3TjFDM2fSAW9BVV95cUxOZ0s2bnFoaF9KMV93eWRoRGxjd2FfWC1VRG9JcGZiY1FKa213SDZSc2R4MTJBLTVtN3BkbmNnaDd3OE1sczRFQW5mb2JrWVFENHhJZ25FQ2FxLS14UDRiT0Q2ZWZVZ0E3X2NpMEYtSmM?oc=5",
+   "time_str": "2026-12-25 12:32",
+   "timestamp": 1798173146.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "藍綠結盟！許原龍拿下31票當選彰化議長　曾温泉僅拿19票落敗 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zVFAwTTZmS21iVkZKLUwzdTU5aTF2YnNyOEtqc0pRdWdDMW0wQzd5M0dUcDNzc0tjeUN1UXdZaUpTRGZucEYzMW9TbXZ4QUJoWWRFWGVSRE9LNUdZQXfSAUtBVV95cUxOcUVyY2MydmFiTmJhT3B2Wi0yQUY5RzBOcnFVME9ndzJ2aV81elozWVQ5NHcwSFRBUktCUkMxb0N4aU45XzdRLTBWQVU?oc=5",
+   "time_str": "2026-12-25 12:33",
+   "timestamp": 1798173180.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "跑票報恩代價大！民眾黨張雪如不甩黨紀　黨部：不排除開除黨籍 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PQmQyWHNnX2RiX0lpbmN6N1JUeG1ocGd3QVZtZ20yY1U0Rkl6c1ZhOERYSFV1ZVFwYVkxc3c1YXFUVXdFU2x5MnZCeEFVXzV0eHY3MDNvTmZPWGlvWkHSAUtBVV95cUxPOVdlQjI0cEZvRzUzQ09KRTd3b2VrbmRBUWtLdlFTZ1dHaXZ3MkZldTM3aHo3YmY4LWYyQTU2TVpWNW9ELVN3NXdwUzQ?oc=5",
+   "time_str": "2026-12-25 14:00",
+   "timestamp": 1798178400.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "民眾黨張雪如不甩命令違紀投票　彰化黨部喊最重開除黨籍 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KbU5ubExHVXJ5R182LWhTanNhVXBhbmNjV1Rpb2IyWUU0Umphd3R5OGRtMU1Hc1hHVFhOVWVza1dEWE1SMk9WV0lPTERWRUNwcGp4TXBwRXp4ZkJKN2fSAUtBVV95cUxOY2ZzSmxFdmtWdkxpS3RGcEMzLW5ieEJYUm45bE50SlQzWEl0b3Uwcm56MWtKd2pKMkhuMFY2bE9lMmwxejdqa08xc00?oc=5",
+   "time_str": "2026-12-25 14:40",
+   "timestamp": 1798180800.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "張雪如為「報恩」跑票挺藍議員　民眾黨：最重開除黨籍 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ycWJ3dGVyR1dMbTY2aUc4ZndfVlBCOUVPWWoyQXNrajlRZ1d1RFg1QVpBX3BtLXVyVXVxVTlvb3VWZWdpb0FXRNIBTEFVX3lxTE5MMERkUTZNR3FUVi1yRHF1SDZUVklhUmhmNTg2OVAwTUtsNTk3c2IxUThlNEI1UHBiN1QwcmNvcDJFTWtsUGxtcElhQm4?oc=5",
+   "time_str": "2026-12-25 15:12",
+   "timestamp": 1798182720.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "償還人情投給藍議員！彰化縣議員張雪如跑票 民眾黨移送中評會建請除名 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmQ1RPWVFjTjZ6eEhOMDhfR2paZkxhTENSdVJqMUFnR2VWYVVaN0tSaGRzVTMwWTRGaFpNWm1vV0dYa2VWQjNsanNMSE8tMlY3N2E00gFYQVVfeXFMUHpEN04zcFhjcklnNmlUZFFwWVU0RG9CQ1h4WkxzLUxmTXd1Ykw1MFM3M2p0Tkt3WW15cVBTRGZlUEQyQk55UDc4OEZBNG1ld2dvQnVjaUhHZg?oc=5",
+   "time_str": "2026-12-25 15:42",
+   "timestamp": 1798184533.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "彰化張雪如跑票挺國民黨議員！民眾黨怒：最短時間開中評會「建請除名」 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GT0ZPZjk3VnUxQ1FEN1c3SGlkVzVBTjcwOS11S0ZNVEsxMHhLNXhCUXFiWWcxT20xWHF5VkhmcjM0dW1QaHg2YtIBTEFVX3lxTE82ZnhKNmU4SlBOZzh2QXNsTXRrNUx5MFNyeGZWSmpZeWplbGFUa0E2MU9qenYxWS1qTlJRMEJxdXlyVjYxdG9yNU52c0U?oc=5",
+   "time_str": "2026-12-25 15:48",
+   "timestamp": 1798184880.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "彰化議長選舉張雪如跑票 民眾黨：送中評會建議除名處分 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Oa2xLc3FzMElUMERBb2g0ZTltUkM4QnZWZW9ma2d3dm5tRGJFeThLenR1MmpNMkRDZkxvRGFpcFJJdkZ6TjM3VkZpX1d6VTg3TFRKTURBcE9YTzAwSjZ5eHRwZ0RwUnN5UVHSAW9BVV95cUxQRUNDOHFmSXpnalJneGlFTUJSSVY5NUdCZ0NFazduV3VNb1c4ejFDNThhc2xsMGhtQVI4enRjTTVqWnZJUDdGWGNWeHdnajZRaVEzbW5fYmtRdXl0TkhRS3BQSjViQmE5UU02bkFjU3M?oc=5",
+   "time_str": "2026-12-25 15:50",
+   "timestamp": 1798185022.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "張雪如彰化議長選舉跑票民眾黨縣黨部送中央啟動黨紀處分| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zOFVmckNnVjY2QjFaUDc2enRieHl3UGFvck5BT2czekRyWHRYZWQ0RlR4Qlk5TE9hcGNWMEd2R1BDZktkaEJ3V3psMG9jaW9iLUtfM3RB?oc=5",
+   "time_str": "2026-12-25 16:00",
+   "timestamp": 1798185611.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "彰化議長選戰爆藍綠合！她認「謝家有難要還人情」 民眾黨祭除名處分 - 知新聞",
+   "link": "https://www.knews.com.tw/news/CEBA8F4522509E0AECDC494E6F6A2347",
+   "time_str": "2026-12-25 16:10",
+   "timestamp": 1798186200.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "白議員為「報恩」謝家跑票！民眾黨：建請予以除名處分 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43NHdtRWtOc1pKZjJOMW4taUlXaXRmWWY1Qi1qZmVQQmh3ZU5xV1VIRlhqejVWcDNSU20zbm4wa3hTbG8ydG8tcXZXNEkzNXVYdWxURUJDa1JxYTA?oc=5",
+   "time_str": "2026-12-25 16:22",
+   "timestamp": 1798186978.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "黨團少一個！張雪如跑票「報恩」謝家　民眾黨怒祭除名處分 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261225/3294833.htm",
+   "time_str": "2026-12-25 17:07",
+   "timestamp": 1798189620.0
+  },
+  {
+   "source": "天天上新聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "民眾黨張雪如議長選舉跑票 黨中央送中評會建請除名 - 天天上新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53NG5hUzlMR2pLUWVkUmpMMW1lYUVPXzFhaHhzQkhHM1VSaWN6VnczVkdENE1pUDB1QWlnMk5WTmRSNjV5NWRVMDlvSjVHQXc?oc=5",
+   "time_str": "2026-12-25 17:21",
+   "timestamp": 1798190469.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "民眾黨開鍘！張雪如為「報恩」跑票投藍 彰化黨部移送中評會建請除名 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4070623",
+   "time_str": "2026-12-25 17:30",
+   "timestamp": 1798191000.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "民眾黨「全台黨團恐減1」！全因她跑票「挺藍」本人2句全說了 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vUXdOaU95T1RPVnhESlVUczdsYjhiVExXdlhGN3RwWkhQMjViY0xIT2lQSUcwbGxnN1VQbzZsY2I0aFpQbHV1aHM0M3NWVE81N01ZNWRkYVF6eU1oYlFJUw?oc=5",
+   "time_str": "2026-12-25 17:35",
+   "timestamp": 1798191300.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "白議員張雪如為「報恩謝家」跑票國民黨！民眾黨怒了要開鍘：建請除名 | 張大任 | 新聞 - 風傳媒",
+   "link": "https://www.storm.mg/article/11194511",
+   "time_str": "2026-12-25 17:45",
+   "timestamp": 1798191900.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "民眾黨議員張雪如跑票！黨中央擬開鍘除名 本人回應了 - 東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OSFpzS08xeEV6eUJTb3BJNHFVU1d4R0Zic01xdDRJVDd4cURhWXh5TDhtMVRwS280cW1tVk1GZnR5VE5jX0d3T1otX2twMFJRNGpITXpJWQ?oc=5",
+   "time_str": "2026-12-25 18:37",
+   "timestamp": 1798195020.0
+  }
+ ]
+}

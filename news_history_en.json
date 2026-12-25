@@ -1,5 +1,181 @@
 [
  {
+  "id": "20261225_1845",
+  "date_str": "2026-12-25 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "民眾黨 張雪如",
+  "headline": "Taiwan People's Party Councilor Defies Party to Vote for Kuomintang Candidate",
+  "what_all_sides_report": "During the Changhua County Council speaker and deputy speaker elections, Taiwan People's Party councilor Chang Hsu-ju (張雪如) voted for Kuomintang councilor Tseng Wen-chuan despite a party directive. Chang stated that she did so to repay a favor to the Hsieh family. The Taiwan People's Party central party headquarters referred the case to the Central Disciplinary Committee, proposing expulsion.",
+  "missed_if_blue_only": "The specific impact that the defection could reduce the Taiwan People's Party's total number of legislative caucuses nationwide from six to five.",
+  "missed_if_green_only": "The detailed regulatory and preparatory procedural steps, including that the Taiwan People's Party central party headquarters formally adopted a resolution on 18 December requiring all Changhua County Council candidates to sign a written undertaking before formal nomination.",
+  "nobody_explained": "The exact date when the Taiwan People's Party Central Disciplinary Committee will convene, whether Chang Hsu-ju will exercise her right to appeal, and the statutory deadline for registering legislative caucuses in the Changhua County Council.",
+  "source_trail": "The story began with the Changhua County Council speaker and deputy speaker election results and official announcements from the Taiwan People's Party Changhua County branch and central party spokesperson Chang Tung (張彤), with UDN breaking the news at 01:41 on 25 December.",
+  "reliability_verdict": "Chang Hsu-ju's vote for Tseng Wen-chuan and the Taiwan People's Party's disciplinary referral proposing expulsion are confirmed facts. Chang's personal motivation and whether the Central Disciplinary Committee will approve her expulsion remain statements of intent and pending party procedures.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "TVBS",
+     "Storm Media"
+    ],
+    "summary": "Emphasised Chang Hsu-ju's personal motivation of repaying a favor to the Hsieh family and cited Taiwan People's Party spokesperson Chang Tung stating that disciplinary action for violating party rules brooks no exceptions and expulsion has been proposed."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Liberty Times",
+     "SETN",
+     "Newtalk",
+     "FTV News"
+    ],
+    "summary": "Highlighted that Chang Hsu-ju risked expulsion and the potential loss of the Taiwan People's Party's legislative caucus status, underscoring the political impact on the party's organizational footprint."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "CTS",
+     "Knews",
+     "EBC"
+    ],
+    "summary": "Reported the Changhua speaker election results alongside Chang Hsu-ju's public statements and the Taiwan People's Party's disciplinary procedures."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "張雪如",
+    "en": "Chang Hsu-ju",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "曾溫泉",
+    "en": "Tseng Wen-chuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "張彤",
+    "en": "Chang Tung",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "溫宗諭",
+    "en": "Wen Tsung-yu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 93,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 24,
+   "counts": {
+    "blue": 7,
+    "green": 8,
+    "white": 0,
+    "neutral": 8,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 24,
+   "note": "Full article text was read for 6 of 24 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Storm Media",
+    "outlet_listed": true,
+    "title_zh": "白議員張雪如為「報恩謝家」跑票國民黨！民眾黨怒了要開鍘：建請除名 | 張大任 | 新聞",
+    "url": "https://www.storm.mg/article/11194511",
+    "time": "2026-12-25 17:45"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "民眾黨開鍘！張雪如為「報恩」跑票投藍 彰化黨部移送中評會建請除名",
+    "url": "https://news.tvbs.com.tw/politics/4070623",
+    "time": "2026-12-25 17:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "張雪如跑票挺藍議員！民眾黨怒：建請除名",
+    "url": "https://www.mirrormedia.mg/external/setn_1961569",
+    "time": "2026-12-25 07:48"
+   },
+   {
+    "camp": "green",
+    "outlet": "FTV News",
+    "outlet_listed": true,
+    "title_zh": "民眾黨「全台黨團恐減1」！全因她跑票「挺藍」本人2句全說了",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vUXdOaU95T1RPVnhESlVUczdsYjhiVExXdlhGN3RwWkhQMjViY0xIT2lQSUcwbGxnN1VQbzZsY2I0aFpQbHV1aHM0M3NWVE81N01ZNWRkYVF6eU1oYlFJUw?oc=5",
+    "time": "2026-12-25 17:35"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "黨團少一個！張雪如跑票「報恩」謝家 民眾黨怒祭除名處分",
+    "url": "https://www.ettoday.net/news/20261225/3294833.htm",
+    "time": "2026-12-25 17:07"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "彰化議長選戰爆藍綠合！她認「謝家有難要還人情」 民眾黨祭除名處分",
+    "url": "https://www.knews.com.tw/news/CEBA8F4522509E0AECDC494E6F6A2347",
+    "time": "2026-12-25 16:10"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Chang Hsu-ju 補上 (張雪如)",
+   "Chang Tung 補上 (張彤)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-25 18:46"
+ },
+ {
   "id": "20261225_1145",
   "date_str": "2026-12-25 11:45",
   "period": "午報",
