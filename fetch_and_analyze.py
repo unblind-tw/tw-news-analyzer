@@ -12,6 +12,7 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 import requests
 
+import blindspot
 import grounding
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
@@ -1341,6 +1342,13 @@ def fix_scores(report_md):
 # 舊版讓 AI 依當篇用詞調整陣營，12/6 早報把壹蘋放進泛綠列、12/6 晚報把三立放進公媒列，
 # 和官網光譜條、LINE 機器人、英文版（都照 media_spectrum.json 算）不一致。
 CAMP_KEY_BY_LABEL = {v: k for k, v in CAMP_LABELS.items()}
+
+
+def camp_key_of(source_name):
+    """媒體名稱 → blue／green／white／neutral。"""
+    return CAMP_KEY_BY_LABEL.get(classify_camp_bucket(source_name), "neutral")
+
+
 CAMP_ROW_HINTS = (
     ("blue", ("泛藍",)),
     ("green", ("泛綠",)),
@@ -1513,13 +1521,34 @@ C. 同一個人在報告不同地方被寫成不同職稱（例如一處寫「�
         return [], False
 
 
-def run_consistency(report_md, timeline_text, excerpts_text):
+def blindspot_plain_names():
+    """盲點對照時不算數的詞：人名、職稱、政黨和機關名。"""
+    names = set(PEOPLE_PARTY) | set(PARTY_ZH.values()) | {"行政院", "立法院", "總統府", "主席", "小內閣", "內閣", "局長", "部長", "院長", "立委", "議員", "市長", "縣長", "發言人"}
+    for p in ROLES.get("positions", []):
+        names |= {p["position"], p["holder"], *p.get("aliases", [])}
+    return names | {f["name"] for f in ROLES.get("former", [])}
+
+
+def find_blindspot_seen_problems(report_md, camp_texts, topic=""):
+    """20261226：盲點說某陣營的受眾看不到，但該陣營自己的標題、導言或摘錄就有寫。檢查出錯不擋報告。"""
+    try:
+        found = blindspot.find_seen(_report_section(report_md, 2), camp_texts or {}, topic, blindspot_plain_names())
+    except Exception as e:  # noqa: BLE001
+        print(f"⚠️ 盲點對照未完成：{e}")
+        return []
+    return [{"quote": f["label"], "by": "rule", "kind": "blindspot_seen",
+             "source_says": f"[{f['source']}] {f['text']}",
+             "problem": f"寫「{f['sentence'][:60]}」，但同陣營的{f['source']}有報「{'、'.join(f['shared'])}」"} for f in found]
+
+
+def run_consistency(report_md, timeline_text, excerpts_text, camp_texts=None, topic=""):
     """回傳 (問題清單, AI 檢查是否完成)。程式內建比對一定會跑；AI 檢查可關閉，失敗也不擋報告。"""
     suspects = find_quote_conflicts(report_md) + find_title_conflicts(report_md)
     camp_issues = find_camp_label_mismatches(report_md)  # 依媒體光譜判斷，結果確定，不必再問 AI
     camp_issues += find_score_problems(report_md)          # 評分分項超過 25 或加總不符，也是程式就能確定
     camp_issues += find_role_problems(report_md)           # 20261214：現任職位寫成別人、卸任者寫成現任
     camp_issues += find_blindspot_citation_problems(report_md)  # 20261214：盲點引同陣營媒體當證據
+    camp_issues += find_blindspot_seen_problems(report_md, camp_texts, topic)  # 20261226：同陣營其實有報
     if not CONSISTENCY_CHECK_AI or not API_KEY:
         return suspects + camp_issues, False
     ai_issues, ok = check_consistency_ai(report_md, timeline_text, excerpts_text, suspects)
@@ -1553,6 +1582,12 @@ def build_feedback(missing, issues):
             lines.append(
                 f"- 職稱寫錯：{it['problem']}。請照上方【人物現任職務與黨籍】和資料一、資料二的寫法；"
                 "已卸任的人要寫「前○○」，不要寫成現任。"
+            )
+            continue
+        if kind == "blindspot_seen":
+            lines.append(
+                f"- 盲點不成立：「{it['quote']}」{it['problem']}（{says}）。請刪掉這一點，改寫該陣營報導真的都沒提到的事實；"
+                "找不到就寫「本期兩邊報導重點相近，未見明顯資訊落差。」"
             )
             continue
         if kind == "blindspot":
@@ -1616,7 +1651,7 @@ def remove_quote_sentences(report_md, quotes):
     return "\n".join(out), removed
 
 
-def generate_report(analysis_prompt, timeline_text, excerpts_text):
+def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=None, topic=""):
     """
     產生報告並檢查。回傳 (報告, 一致性紀錄)。
     - 格式不完整（太短、缺段落、缺評分）：重新產生，連續兩次不完整就中止、保留上一期（與舊版相同）。
@@ -1631,12 +1666,20 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
 
     while calls < 3:
         calls += 1
-        raw_report = call_gemini(
-            analysis_prompt + feedback,
-            model=ANALYSIS_MODEL,
-            thinking_budget=ANALYSIS_THINKING_BUDGET,
-            max_output_tokens=ANALYSIS_MAX_OUTPUT_TOKENS
-        )
+        try:
+            raw_report = call_gemini(
+                analysis_prompt + feedback,
+                model=ANALYSIS_MODEL,
+                thinking_budget=ANALYSIS_THINKING_BUDGET,
+                max_output_tokens=ANALYSIS_MAX_OUTPUT_TOKENS
+            )
+        except Exception as e:  # noqa: BLE001
+            if valid is None:
+                raise
+            # 重寫時 Gemini 失敗：第一版格式完整，照樣採用，不可以整期缺刊
+            print(f"⚠️ 重寫時呼叫失敗（{e}），改用前一版")
+            rewritten = False
+            break
         report_md = sanitize_report(raw_report)
         if len(raw_report) - len(report_md) > 2000:
             print(f"⚠️ 偵測到 AI 輸出暴衝空白，已清除 {len(raw_report) - len(report_md):,} 個字元")
@@ -1653,7 +1696,7 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
             continue
 
         missing = find_missing_markers(report_md)
-        issues, ai_done = run_consistency(report_md, timeline_text, excerpts_text)
+        issues, ai_done = run_consistency(report_md, timeline_text, excerpts_text, camp_texts, topic)
         cand = (report_md, missing, issues, ai_done)
         if not missing and not issues:
             valid = cand
@@ -1665,7 +1708,8 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
         if valid is not None:
             # 這已經是重寫版，仍有問題：留問題比較少的那一版
             def score(c):
-                return len(c[1]) * 10 + len(c[2])
+                # 盲點對照的問題算得很輕：不可以為了它丟掉已改正引述或職稱的重寫版
+                return len(c[1]) * 10 + sum(0.1 if it.get("kind") == "blindspot_seen" else 1 for it in c[2])
             valid = cand if score(cand) <= score(valid) else valid
             break
         valid = cand
@@ -1676,6 +1720,12 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text):
 
     report_md, missing, issues, ai_done = valid
     info = {"status": "ok", "ai_checked": ai_done}
+    # 盲點對照只留在自己的欄位：flagged 會讓英文版登「誰說了什麼可能不一致」的警語、LINE 每週精選跳過這一期
+    blindspot_left = [it["problem"][:140] for it in issues if it.get("kind") == "blindspot_seen"]
+    if blindspot_left:
+        print(f"⚠️ 仍有 {len(blindspot_left)} 點盲點和同陣營的報導矛盾，只留紀錄")
+        info["blindspot_left"] = blindspot_left[:3]
+        issues = [it for it in issues if it.get("kind") != "blindspot_seen"]
     if any(it.get("kind") == "score" for it in issues):
         # 最後手段：評分仍有誤，把超過 25 的分項改成 25、總分改成四項加總
         fixed = fix_scores(report_md)
@@ -1900,13 +1950,9 @@ def main():
         excerpts_text = "（本時段未能取得額外內文，請嚴格依據上方清單標題與導言進行分析，切勿腦補未出現的數字或細節。）"
 
     # 20261214：盲點要有根據——把各陣營自己的標題列在一起，AI 寫「某陣營漏掉」前先對照
-    camp_title_lines = []
-    for camp_key, label in CAMP_LABELS.items():
-        titles = [a["title"] for a in topic_articles
-                  if CAMP_KEY_BY_LABEL.get(classify_camp_bucket(a.get("source", ""))) == camp_key][:15]
-        if titles:
-            camp_title_lines.append(f"〈{label}〉" + "／".join(t.split(" - ")[0][:40] for t in titles))
-    camp_titles_text = "\n".join(camp_title_lines) or "（無）"
+    # 20261226：每個陣營的標題全部列出（原本最多 15 則、每則 40 字），並用程式對照盲點
+    camp_titles_text = blindspot.titles_by_camp(topic_articles, camp_key_of, CAMP_LABELS)
+    camp_texts = blindspot.camp_texts(topic_articles, fulltext_excerpts, camp_key_of)
     roles_text = roles_context(timeline_text + "\n" + excerpts_text)
 
     if page_count > 0:
@@ -1951,6 +1997,7 @@ def main():
 9. **說話的人要寫對**：引述只能歸給資料中明確寫出的發言者；發言人代表機關說的話，要寫「總統府發言人○○表示」「行政院發言人○○說」，不要寫成總統或院長本人說的。資料看不出是誰說的，就寫「府方」「政院」「有立委」，不要猜。
 10. **當事人陣營符號看黨籍，不看立場**：🟦＝國民黨、🟩＝民進黨、⬜＝民眾黨（含第三勢力政黨）、🏛️＝政府機關、無黨籍或民間團體。民眾黨的人即使和國民黨同一陣線，也標 ⬜；上方【人物現任職務與黨籍】有寫的人，照那裡的符號。
 11. **盲點要有根據（第 2 段）**：
+   - 寫每一點之前，先逐則看完資料三裡「該陣營」的全部標題；程式會拿你寫的盲點和這些文字比對，同陣營有報就退回重寫。
    - 只有在某陣營的報導（資料三的標題、資料一的導言、資料二的摘錄）**都沒提到**時，才能說它的受眾看不到；該陣營任何一家有提到，就換別的事實寫。
    - 出處括號要寫「其他陣營或公媒」有報導這件事的媒體，**不可以**拿同陣營媒體當出處（藍白盲點不引泛藍／泛白媒體，綠營盲點不引泛綠媒體）。
    - 我們只看得到標題、導言和少數摘錄，看不到全文：沒把握時寫「本次收集到的○○報導較少提到…」，不要寫成「完全沒報」。資料沒有寫出查證過程，就不要寫「公媒查證」「經查證」。
@@ -1993,7 +2040,7 @@ def main():
   - **查證結論**：簡潔區分哪些屬於「已確認事實」，哪些屬於「政黨推論或待查證放話」。
 """
 
-    report_md, consistency = generate_report(analysis_prompt, timeline_text, excerpts_text)
+    report_md, consistency = generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts, hot_topic)
     # 表格【本次上榜媒體】欄以程式分組為準，確保和官網光譜條、LINE 機器人、英文版一致
     report_md, leak_removed = strip_group_leak(report_md)
     if leak_removed:
@@ -2168,15 +2215,18 @@ def check_entry(entry_id):
         f"時間：{a.get('time_str', '')} | 媒體：{a.get('source', '')} | 標題：{a.get('title', '')}"
         for a in entry.get("sources", [])
     )
-    issues, ai_done = run_consistency(entry.get("report", ""), timeline_text, "（未保存當期摘錄）")
+    camp_texts = blindspot.camp_texts(entry.get("sources", []), [], camp_key_of)  # 封存只有標題
+    issues, ai_done = run_consistency(entry.get("report", ""), timeline_text, "（未保存當期摘錄）",
+                                      camp_texts, entry.get("topic", ""))
     lines = [f"### 一致性檢查：{entry_id} {entry.get('topic', '')}",
              f"- AI 檢查：{'已完成' if ai_done else '未執行（沒有金鑰或已關閉）'}",
              f"- 缺少的必要欄位：{'、'.join(find_missing_markers(entry.get('report', ''))) or '無'}"]
     if issues:
-        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營", "score": "評分", "role": "現任職務", "blindspot": "盲點出處"}
+        kind_name = {"quote": "引述", "title": "職稱", "camp": "媒體陣營", "score": "評分", "role": "現任職務", "blindspot": "盲點出處",
+                     "blindspot_seen": "盲點對照"}
         lines += [f"- ⚠️（{it['by']}／{kind_name.get(it.get('kind', 'quote'), '引述')}）「{it['quote']}」{it['problem']}｜資料顯示：{it.get('source_says') or '—'}" for it in issues]
     else:
-        lines.append("- 沒有發現引述、職稱、現任職務、媒體陣營、盲點出處或評分的問題")
+        lines.append("- 沒有發現引述、職稱、現任職務、媒體陣營、盲點或評分的問題")
     _, emoji_notes = fix_party_emoji(entry.get("report", ""))[1:]
     lines.append(f"- 當事人表態陣營符號和黨籍不合：{'、'.join(emoji_notes) or '無'}")
     lines.append(f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(entry.get('report', ''))) or '無'}")

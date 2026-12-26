@@ -1,0 +1,182 @@
+# -*- coding: utf-8 -*-
+"""盲點對照（blindspot.py）：報告說某陣營看不到，但該陣營自己有報 → 抓出來、退回重寫一次。
+用法：python tests/run_tests.py；或 python tests/test_blindspot.py <程式資料夾> <資料資料夾>
+"""
+import json
+import os
+import sys
+
+SRC, DATA = sys.argv[1], sys.argv[2]
+os.environ.pop("GEMINI_API_KEY", None)
+os.environ.pop("GITHUB_STEP_SUMMARY", None)
+sys.path.insert(0, SRC)
+import blindspot as bs  # noqa: E402
+import fetch_and_analyze as fx  # noqa: E402
+
+results = []
+
+
+def check(name, cond, detail=""):
+    results.append(bool(cond))
+    print(("✅" if cond else "❌"), name, detail)
+
+
+def section(blue="本期兩邊報導重點相近，未見明顯資訊落差。", green="本期兩邊報導重點相近，未見明顯資訊落差。"):
+    return (f"- **只看泛藍／泛白媒體的受眾盲點**：{blue}\n"
+            f"- **只看泛綠媒體的受眾盲點**：{green}\n")
+
+
+def art(source, title, snippet=""):
+    return {"source": source, "title": title, "snippet": snippet}
+
+
+def seen(sec, articles, excerpts=(), topic=""):
+    return bs.find_seen(sec, bs.camp_texts(articles, excerpts, fx.camp_key_of), topic, fx.blindspot_plain_names())
+
+
+# ---------- 真實案例（2026-12 稽核確認「同陣營其實有報」） ----------
+CASES = [
+    ("12/22 藍：udn 標題就寫了", dict(blue="本次收集到的泛藍與泛白媒體報導較少提及民進黨團已正式決議自推人選，且不放棄尋求與各黨派合作可能性的具體策略（見三立新聞報導）。"),
+     art("udn", "國民黨基隆2議員退黨民進黨提前開會：不放棄尋求跟各黨派合作可能性")),
+    ("12/22 綠：自由時報標題就寫了", dict(green="本次收集到的泛綠媒體報導較少深入提及國民黨「違反黨團決議一律開除黨籍」的具體黨紀處分細節（見聯合新聞網報導）。"),
+     art("自由時報", "正副議長選舉憂掀骨牌效應 國民黨中央：違反黨團決議者開除黨籍")),
+    ("12/24 藍：聯合新聞網標題就寫了", dict(blue="本次收集到的泛藍報導較少詳細提及陳亭妃率領13名議員公開表態、化解分裂危機的完整整合過程（見中央社報導）。"),
+     art("聯合新聞網", "民進黨台南議長化解「分裂」危機 陳亭妃：心疼13名議員遭誤解")),
+]
+for name, kw, a in CASES:
+    hits = seen(section(**kw), [a])
+    check("抓得到 " + name, len(hits) == 1 and hits[0]["source"] == a["source"], str([h["shared"] for h in hits]))
+
+LINE = CASES[0][1]["blue"]
+TITLE = CASES[0][2]["title"]
+check("同一標題出自泛綠或公媒 → 不算", not seen(section(blue=LINE), [art("自由時報", TITLE), art("中央社", TITLE)]))
+check("只出現在導言也抓得到", len(seen(section(blue=LINE), [art("udn", "基隆議長選舉", "民進黨團說不放棄尋求與各黨派合作可能性。")])) == 1)
+check("只出現在摘錄也抓得到", len(seen(section(blue=LINE), [], [
+    {"source": "TVBS新聞網", "title": "基隆", "excerpt": "昨晚開會。民進黨團表示不放棄尋求與各黨派合作可能性。"}])) == 1)
+
+# ---------- 不誤判 ----------
+A = [art("自由時報", "國民黨拿「奶昔大哥」推廣入黨！周軒怒轟：麥當勞的法務在路上了")]
+check("描述同陣營有報什麼的前半句不比對（未…）", not seen(section(
+    green="泛綠媒體集中報導網路上「麥當勞法務在路上」的酸民反應，未深入探討該入黨活動的實際成效（見聯合新聞網報導）。"), A))
+B = [art("聯合新聞網", "藍白合作！周榆修任新北副市長 喊出「聯合治理」")]
+check("「多聚焦於…」子句不比對", not seen(section(
+    blue="泛藍及白營報導多聚焦於周榆修任新北副市長的藍白合作，較少提及黃國昌得票數減少了2762票（見自由時報報導）。"), B))
+check("前半句已經在說「較少」就照樣比對", len(seen(section(
+    blue="泛藍報導較少提及周榆修任新北副市長喊出聯合治理，未說明得票數變化（見自由時報報導）。"), B)) == 1)
+check("前半句講的是其他陣營報了什麼 → 照樣比對", len(seen(section(
+    blue="綠營媒體報導周榆修任新北副市長喊出聯合治理，但泛藍報導多聚焦於人事（見自由時報報導）。"), B)) == 1)
+common = [art("聯合新聞網", f"民眾黨台北市議長選舉第{i}則") for i in "甲乙丙丁戊己庚辛"]
+check("很多報導都有的詞不算", not seen(section(blue="未提及民眾黨台北市議長選舉的內部協商（見自由時報報導）。"), common))
+check("只有議題關鍵詞相同不算", not seen(section(blue="未提及死刑憲法法庭判決的法理依據（見自由時報報導）。"),
+                             [art("聯合新聞網", "死刑憲法法庭判決 藍營批評")], topic="死刑憲法法庭判決"))
+check("「未見明顯資訊落差」不會被抓", not seen(section(), [art("udn", "藍白媒體報導重點 兩邊大不同")]))
+check("沒有資料、沒有盲點段都不出錯", bs.find_seen("", {}) == [] and bs.find_seen(section(blue=LINE), {}) == [])
+
+check("只有案名相同（單一短片段）不算", not seen(section(blue="未詳細提及徐永明曾涉SOGO收賄案之一審判刑7年4月至二審改判無罪的審理脈絡（見自由時報報導）。"),
+                                 [art("TVBS新聞", "曾捲SOGO收賄案退時力！徐永明合體黃國昌")], topic="徐永明 民眾黨"))
+check("只有職稱加人名相同不算", not seen(section(blue="未提及民眾黨主席黃國昌過去簽署「暫停死刑公開信」（見自由時報報導）。"),
+                               [art("聯合新聞網", "民眾黨主席黃國昌：支持藍白合作")]))
+check("引號裡的「沒有」不算在說沒報", not seen(section(
+    green="泛綠媒體雖點出國民黨「已沒有任何優勢」且藍白分裂，但較少深入探討國民黨內部的檢討方向（見中時新聞網報導）。"),
+    [art("自由時報", "黃暐瀚：藍白分裂 國民黨已沒有任何優勢")]))
+check("整句都在描述該陣營報了什麼 → 不比對", not seen(section(
+    green="泛綠媒體詳細報導了民進黨成立緊急應變小組並盤點各縣市災情。然而，較少提及在野黨的質疑（見聯合新聞網報導）。"),
+    [art("太報", "民進黨成立緊急應變小組 盤點各縣市災情")]))
+check("描述句的新聞內容含「未提出」不算在說沒報", not seen(section(
+    green="泛綠媒體集中報導國民黨未提出黨產清冊遭批，較少提及藍營主張的程序疑義（見聯合新聞網報導）。"),
+    [art("自由時報", "國民黨未提出黨產清冊遭批")]))
+check("「媒體報導較少提及」照樣比對", len(seen(section(
+    blue="泛藍媒體報導較少提及民進黨不放棄尋求與各黨派合作可能性的策略（見三立新聞報導）。"), [CASES[0][2]])) == 1)
+check("導言不同句的零散詞不湊在一起", not seen(section(blue="未提及內政部長劉世芳要求各縣市清查宮廟補助（見自由時報報導）。"),
+                                 [art("聯合新聞網", "議會質詢", "內政部長今天出席活動。劉世芳致詞後離席。議員談到宮廟補助。")]))
+check("沒報的內容含「強調」「聚焦」也照樣比對", len(seen(section(
+    blue="未聚焦於民進黨強調不放棄尋求與各黨派合作可能性的策略（見三立新聞報導）。"), [CASES[0][2]])) == 1)
+check("越多家報同一件事，照樣抓得到", len(seen(section(blue=LINE), [
+    art(m, TITLE, TITLE) for m in ("udn", "中時新聞網", "TVBS新聞網", "聯合新聞網")])) == 1)
+SUB = section().replace("本期兩邊報導重點相近，未見明顯資訊落差。", "\n  - " + LINE, 1)
+check("AI 換行寫成次層清單也抓得到", len(seen(SUB, [CASES[0][2]])) == 1)
+
+P1 = "民進黨翻出黃國昌過去簽署「暫停死刑公開信」的紀錄（見自由時報報導）"
+P2 = "國民黨內部電話徵詢後25人反對讓出北市副議長給民眾黨的數據（見放言Fount Media報導）"
+T2 = art("中時新聞網", "硬起來！藍營25人反對讓出北市副議長")
+two = seen(section(blue=f"{P1}，以及{P2}。"), [T2])
+check("一句寫兩點，只指出有問題的那一點", len(two) == 1 and P2 in two[0]["sentence"] and P1 not in two[0]["sentence"], str(two)[:80])
+check("局長、小內閣這類通稱加人名不算（12/19 晚報）", not seen(section(
+    green="較少提及李四川小內閣中留任多位侯友宜市府團隊成員、拔擢多位8年級生局長的細節（見知新聞報導）。"),
+    [art("鏡週刊Mirror Media", "黃國昌未入閣、最年輕局長30歲 李四川小內閣藏3大用人密碼")]))
+check("跨逗號的「未提出」也不算在說沒報", not seen(section(
+    green="泛綠媒體集中報導黨產爭議，國民黨未提出黨產清冊遭批，較少提及藍營主張的程序疑義（見聯合新聞網報導）。"),
+    [art("自由時報", "國民黨未提出黨產清冊遭批")]))
+
+# ---------- 提示詞資料三 ----------
+many = [art("自由時報", f"很長的標題{i}" + "字" * 50 + " - 自由時報") for i in range(30)] + [art("聯合新聞網", "藍營標題")]
+t = bs.titles_by_camp(many, fx.camp_key_of, fx.CAMP_LABELS)
+check("資料三列出全部標題、不截斷、照陣營分開", t.count("- [自由時報]") == 30 and "字" * 50 in t and "共 30 則" in t and "- [聯合新聞網] 藍營標題" in t)
+check("資料三沒有資料時寫（無）", bs.titles_by_camp([], fx.camp_key_of, fx.CAMP_LABELS) == "（無）")
+
+# ---------- 接到產生流程 ----------
+texts = bs.camp_texts([CASES[0][2]], [], fx.camp_key_of)
+full = "### 2. 盲點\n" + section(blue=LINE)
+issues, _ = fx.run_consistency(full, "", "", texts, "")
+mine = [i for i in issues if i["kind"] == "blindspot_seen"]
+check("run_consistency 有跑盲點對照", len(mine) == 1)
+check("不給陣營資料時照舊（舊呼叫方式相容）", not [i for i in fx.run_consistency(full, "", "")[0] if i["kind"] == "blindspot_seen"])
+fb = fx.build_feedback([], mine)
+check("退回訊息寫明哪一家報過", "盲點不成立" in fb and "udn" in fb and "未見明顯資訊落差" in fb)
+
+
+def run_generate(outputs):
+    """用假的 AI 回應跑 generate_report，看重寫和最後手段。回傳 (報告, 紀錄, 呼叫次數)。"""
+    calls = []
+    keep = (fx.call_gemini, fx.validate_report, fx.find_missing_markers)
+    fx.call_gemini = lambda prompt, **k: (calls.append(prompt), outputs[min(len(calls), len(outputs)) - 1])[1]
+    fx.validate_report = lambda r: ""
+    fx.find_missing_markers = lambda r: []
+    try:
+        r, info = fx.generate_report("提示", "", "", texts, "")
+    finally:
+        fx.call_gemini, fx.validate_report, fx.find_missing_markers = keep
+    return r, info, calls
+
+
+r, info, calls = run_generate([full, "### 2. 盲點\n" + section()])
+check("重寫後改好 → rewritten", info["status"] == "rewritten" and len(calls) == 2 and "盲點不成立" in calls[1])
+r, info, calls = run_generate([full])
+check("重寫後仍矛盾 → 內容不動、只留紀錄，不標 flagged", r.strip() == full.strip() and info["status"] == "rewritten" and "issues" not in info
+      and "udn" in str(info["blindspot_left"]), str(info))
+
+
+
+def boom(prompt, **k):
+    if "盲點不成立" in prompt:
+        raise RuntimeError("Gemini 429")
+    return full
+
+
+keep = fx.call_gemini, fx.validate_report, fx.find_missing_markers
+fx.call_gemini, fx.validate_report, fx.find_missing_markers = boom, lambda r: "", lambda r: []
+try:
+    r, info = fx.generate_report("提示", "", "", texts, "")
+except RuntimeError as e:
+    r, info = "", {"error": str(e)}
+fx.call_gemini, fx.validate_report, fx.find_missing_markers = keep
+check("重寫時 Gemini 失敗 → 採用第一版，不缺刊", r.strip() == full.strip() and info["status"] == "ok" and info["blindspot_left"], str(info)[:80])
+
+# 重寫版改正了引述，但盲點還有問題：不可以選回有錯的第一版
+keep_ai = fx.check_consistency_ai, fx.API_KEY
+fx.check_consistency_ai = lambda rep, *a: ([{"quote": "絕對不讓步", "problem": "說話者矛盾", "source_says": "卓榮泰", "by": "ai",
+                                             "kind": "quote"}] if "蔣萬安說" in rep else [], True)
+fx.API_KEY = "測試用假值"
+r, info, calls = run_generate([section() + "蔣萬安說「絕對不讓步」。", full.replace(LINE, LINE + LINE) + "卓榮泰說「絕對不讓步」。"])
+fx.check_consistency_ai, fx.API_KEY = keep_ai
+check("盲點對照不會讓程式選回有錯的第一版", "卓榮泰說" in r and "蔣萬安說" not in r, str(info))
+
+# ---------- 快照 ----------
+history = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
+hits = [(e["id"], h) for e in history
+        for h in seen(fx._report_section(e["report"], 2), e["sources"], topic=e["topic"])]
+check("切成一點一點後接起來一字不差", all("".join(bs._split_points(e["report"])) == e["report"] for e in history))
+check("快照 30 期跑得完，抓到的都有共同文字", all(sum(map(len, h["shared"])) >= bs.MIN_TOTAL for _, h in hits), f"抓到 {len(hits)} 句")
+
+print(f"\n{sum(results)}/{len(results)} 通過")
+sys.exit(0 if all(results) else 1)
