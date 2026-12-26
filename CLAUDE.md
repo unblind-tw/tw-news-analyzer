@@ -46,7 +46,7 @@
 3. **開 PR 到 main，先開草稿**：標題寫清楚改了什麼；內文寫原因、測試結果、怎麼回復。
    - **獨立審查**：另一個 Claude（獨立上下文）跑 `/code-review medium <PR 編號>`，規則見 REVIEW.md。確定的錯誤要修；修完的新版本要再審一次。
    - 內文加「## 獨立審查」（格式見 `scripts/review_gate.py`），寫目前這一版的 commit，再轉成正式 PR。沒寫、沒通過、或審完又改過，自動合併會擋下。
-   - 只改 `*.md` 不用審查。省用量：小改動用 `low`。
+   - 只改一般 `*.md` 不用審查；CLAUDE.md、REVIEW.md、`.claude/` 是規則，要審。省用量：小改動用 `low`。
 4. **自動合併**（claude_automerge.yml 負責，不用手動合併）：
    - 只處理同一個 repo、`claude/` 開頭、非草稿的 PR。
    - 改到根目錄的 news_history.json 或 news_history_en.json 就擋下。

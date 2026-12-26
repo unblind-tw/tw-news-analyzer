@@ -13,7 +13,8 @@ permissions:
 
 concurrency:
   group: claude-automerge-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  # 改內文（edited）觸發的不取消正在跑的那次，避免剛合併完、還沒打 tag 就被取消
+  cancel-in-progress: ${{ github.event.action != 'edited' }}
 
 jobs:
   check-and-merge:
@@ -52,10 +53,12 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          PR_BODY: ${{ github.event.pull_request.body }}
         run: |
-          CHANGED=$(git diff --name-only "$BASE"..."$HEAD_SHA"); export CHANGED
-          # 用 main 上的關卡程式，PR 不能改掉自己的關卡；main 還沒有時才用 PR 裡的
+          CHANGED=$(git diff --name-only --no-renames "$BASE"..."$HEAD_SHA"); export CHANGED
+          # 內文讀目前最新的，不用事件當時的（重跑舊的執行時，審查結果可能已經改了）
+          PR_BODY=$(gh pr view "$PR" -R "$REPO" --json body -q .body); export PR_BODY
+          # 關卡程式用 main 上的；main 還沒有時才用 PR 裡的。
+          # 限制：這個流程檔本身仍是 PR 的版本，所以改流程檔或關卡的 PR，審查時要特別看（REVIEW.md 第 6 點）
           git show origin/main:scripts/review_gate.py > "$RUNNER_TEMP/review_gate.py" 2>/dev/null \
             || cp scripts/review_gate.py "$RUNNER_TEMP/review_gate.py"
           python3 "$RUNNER_TEMP/review_gate.py"
@@ -97,7 +100,12 @@ jobs:
         env:
           TITLE: ${{ github.event.pull_request.title }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
+          # 可能等了很久才輪到合併：再確認一次審查結果沒有被改掉
+          CHANGED=$(git diff --name-only --no-renames "$BASE"..."$HEAD_SHA") \
+            PR_BODY=$(gh pr view "$PR" -R "$REPO" --json body -q .body) \
+            python3 "$RUNNER_TEMP/review_gate.py"
           gh pr merge "$PR" -R "$REPO" --squash --delete-branch \
             --match-head-commit "$HEAD_SHA" \
             --subject "claude-automerge: ${TITLE} (#${PR})"
