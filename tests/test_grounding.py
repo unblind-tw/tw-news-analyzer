@@ -106,6 +106,8 @@ check("媒體簡稱認得，中央社仍不等於中央廣播電臺",
 check("顧立雄認得",
       ("title", "副部長顧立雄") in kinds("副部長顧立雄說。", [{"source": "中央社", "title": "國防部長顧立雄受訪"}]))
 check("錯誤訊息是空字串也不會中斷", "未完成" in g.summary_line({"error": ""}))
+check("十人＝10人、一一三席＝113席、一二五〇億＝1250億、一百零五人＝105人",
+      kinds("共10人、113席、1250億元、105人。", [{"source": "中央社", "title": "十人 一一三席 一二五〇億 一百零五人"}]) == [])
 # 快照與格式
 hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
 runs = [g.check_grounding(e["report"], e["sources"], [], fa.same_outlet) for e in hist]
