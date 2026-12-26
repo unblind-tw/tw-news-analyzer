@@ -1,6 +1,26 @@
 {
  "posts": [
   {
+   "request_id": "S04-20261226",
+   "kind": "幕後文",
+   "at": "2026-12-26 10:36",
+   "dry_run": false,
+   "text_sha": "910005f168ca2bfa",
+   "topic_tag": "SideProject",
+   "weight": {
+    "main": 407,
+    "reply": 115
+   },
+   "status": "main_posted",
+   "main": {
+    "id": "18092554820333693",
+    "permalink": "https://www.threads.com/@unblindnews/post/DhZS1FalRFN",
+    "text_match": true
+   },
+   "reply": {},
+   "errors": []
+  },
+  {
    "request_id": "S04-20261226-dry",
    "kind": "幕後文",
    "at": "2026-12-26 10:34",
