@@ -2006,10 +2006,11 @@ def main():
     # 20261226：出處檢查（數字、職稱、「見○○報導」有沒有本期資料佐證），先只記錄、不擋報告
     try:
         grounding_info = grounding.check_grounding(report_md, topic_articles, fulltext_excerpts, same_outlet)
+        grounding_line = grounding.summary_line(grounding_info)
     except Exception as e:  # noqa: BLE001  檢查本身出錯不影響本期報告
         print(f"⚠️ 出處檢查未完成：{e}")
-        grounding_info = {"mode": "record", "error": str(e)[:120]}
-    grounding_line = grounding.summary_line(grounding_info)
+        grounding_info = {"mode": "record", "error": str(e)[:120] or type(e).__name__}
+        grounding_line = f"- 出處檢查（只記錄）：未完成（{grounding_info['error']}）"
 
     now_tw = datetime.now(TW_TZ)
     period = current_period  # 以開始執行的時段為準，與上方防重複檢查一致

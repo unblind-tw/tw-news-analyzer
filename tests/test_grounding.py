@@ -97,6 +97,15 @@ check("4.35兆＝4兆3500億（沒有浮點誤差）", kinds("共4.35兆元。",
 check("準台中市長、代理花蓮縣長不拿來比對",
       kinds("準台中市長江啟臣說，代理花蓮縣長顏新章說。",
             [{"source": "中央社", "title": "立法院副院長江啟臣 副縣長顏新章"}]) == [])
+check("3萬5＝3.5萬", kinds("月薪3.5萬元、35000元。", [{"source": "中央社", "title": "月薪3萬5"}]) == [])
+check("前原民會副主任委員：資料端不當成現任",
+      kinds("縣長陳某某說。", [{"source": "中央社", "title": "前原民會副主任委員陳某某"}]) == [])
+SHORT = [{"source": s, "title": "x"} for s in ("聯合新聞網", "中時新聞網", "民視新聞網", "中央廣播電臺")]
+check("媒體簡稱認得，中央社仍不等於中央廣播電臺",
+      kinds("有人說（見聯合、中時、民視報導）。", SHORT) == [] and ("cite", "見中央社報導") in kinds("有人說（見中央社報導）。", SHORT))
+check("顧立雄認得",
+      ("title", "副部長顧立雄") in kinds("副部長顧立雄說。", [{"source": "中央社", "title": "國防部長顧立雄受訪"}]))
+check("錯誤訊息是空字串也不會中斷", "未完成" in g.summary_line({"error": ""}))
 # 快照與格式
 hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
 runs = [g.check_grounding(e["report"], e["sources"], [], fa.same_outlet) for e in hist]

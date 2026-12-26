@@ -16,7 +16,7 @@ import re
 UNITS = "元|%|席|票|人|名|歲|件|架|艘|公里|公噸|坪|戶"
 CITE_RE = re.compile(r"[（(]見([^（）()。\n]{2,80})[）)]")
 # 常見姓氏：職稱後面接的三個字，第一個字是姓氏才當人名（避免「議長選舉未」）
-SURNAMES = set("陳林黃張李王吳劉蔡楊許鄭謝郭洪曾邱廖賴周徐蘇葉莊呂江何蕭羅高潘簡朱鍾游詹胡施沈余盧趙梁柯顏翁魏孫戴范方宋鄧杜侯曹薛傅丁卓馬溫董藍石蔣唐馮姚連康姜古童湯白涂尤巫韓龔嚴程孔倪歐阮管邵柳鄒伍牛瞿苗駱雷")
+SURNAMES = set("陳林黃張李王吳劉蔡楊許鄭謝郭洪曾邱廖賴周徐蘇葉莊呂江何蕭羅高潘簡朱鍾游詹胡施沈余盧趙梁柯顏翁魏孫戴范方宋鄧杜侯曹薛傅丁卓馬溫董藍石蔣唐馮姚連康姜古童湯白涂尤巫韓龔嚴程孔倪歐阮管邵柳鄒伍牛瞿苗駱雷顧樊閻祝席饒焦俞虞簫裴殷辛梅耿")
 # 出處常寫在句號後面：「事實。（見○○報導）」，要算在同一句
 SENT_RE = re.compile(r"[^。；\n]+(?:[。；](?:\s*[（(]見[^（）()\n]*[）)][。；]?)?)?")
 # 長的在前：「副署長」要比「署長」先比到
@@ -40,7 +40,7 @@ SAME = [{"主任委員", "主委"}, {"副主任委員", "副主委"},
 # 「前台北市長」「前民眾黨主席」：前和職稱之間可以夾機關、縣市名
 FORMER_RE = re.compile(r"(?:(?<![日目先之以稍早])前[一-鿿]{0,6}|前任[一-鿿]{0,6}|時任[一-鿿]{0,6}|曾任[一-鿿]{0,6}|(?:卸任|(?<!標)準|代理)[一-鿿]{0,6})$")
 # 姓氏開頭但不是人名的詞（「議長藍白合作」）
-NOT_NAME_RE = re.compile(r"^(?:藍[白綠營委軍]|江山|高[層度]|王牌|黃[牌金]|白[營委]|連[任署線續同]|施[政壓]|高[票喊調雄]|游說|程序|管[理制]|石油|方[案式面]|溫[和情]|歐[盟洲美]|湯匙)")
+NOT_NAME_RE = re.compile(r"^(?:藍[白綠營委軍]|江山|高[層度]|王牌|黃[牌金]|白[營委]|連[任署線續同]|施[政壓]|高[票喊調雄]|游說|程序|管[理制]|石油|方[案式面]|溫[和情]|歐[盟洲美]|湯匙|顧[問及慮])")
 MAX_PER_KIND = {"title": 4, "cite": 4, "number": 6}
 
 
@@ -61,6 +61,10 @@ def _norm(text):
 
 def _value(token):
     """「1億2000萬」「3千萬」「兩千五百萬」→ 數值；看不懂回傳 None。"""
+    m = re.fullmatch(r"(.*[千萬億兆])([\d一二三四五六七八九])", token)
+    if m:  # 「3萬5」＝3萬5千
+        digit = _CN.get(m.group(2)) or int(m.group(2))
+        return _value(m.group(1)) + digit * {**_SMALL, **_BIG}[m.group(1)[-1]] / 10
     total, section, num = 0.0, 0.0, None
     for part in re.findall(r"\d+(?:\.\d+)?|.", token):
         if part[0].isdigit():
@@ -121,7 +125,7 @@ def _titles_near(name, text):
     """資料裡緊接在人名前、後的職稱。回傳 (職稱集合)。"""
     found = set()
     for m in re.finditer(re.escape(name), text):
-        before = text[max(0, m.start() - 8):m.start()]
+        before = text[max(0, m.start() - 16):m.start()]
         after = text[m.end():m.end() + 6]
         hits = [t for t in TITLES if before.endswith(t)]
         if hits and not FORMER_RE.search(before[:-len(hits[0])]):
@@ -136,7 +140,7 @@ def find_title_mismatch(body, source_text):
     issues, seen = [], set()
     for m in TITLE_RE.finditer(body):
         title, start = m.group(0), m.start()
-        if title not in EXCLUSIVE or FORMER_RE.search(body[max(0, start - 12):start]):
+        if title not in EXCLUSIVE or FORMER_RE.search(body[max(0, start - 10):start]):
             continue
         name = re.match(r"[一-鿿]{3}", body[m.end():m.end() + 3])
         if not name:
@@ -173,11 +177,14 @@ def _same_name(a, b):
 
 
 # 報紙和自家網站名稱不同，但報導互通，出處檢查當成同一家（媒體光譜維持分開，不影響分組）
-FAMILY = ({"聯合報", "聯合新聞網", "udn"},)
+FAMILY = ({"聯合報", "聯合新聞網", "udn"}, {"中時", "中國時報"})
 
 
 def _is_cited_outlet(cited, source, same_outlet):
     a, b = cited.lower(), source.lower()
+    # 簡稱：「聯合」「中時」「民視」是來源名稱的開頭；「中央」分不出是中央社還是中央廣播電臺，不用這條
+    if len(a) >= 2 and a != "中央" and b.startswith(a):
+        return True
     return same_outlet(cited, source) or any(any(k in a for k in f) and any(k in b for k in f) for f in FAMILY)
 
 
@@ -225,7 +232,7 @@ def check_grounding(report_md, articles, excerpts, same_outlet=_same_name):
 
 def summary_line(info):
     """Actions Summary 用的一行。"""
-    if info.get("error"):
+    if "error" in info:
         return f"- 出處檢查（只記錄）：未完成（{info['error']}）"
     c = info["counts"]
     line = f"- 出處檢查（只記錄）：數字 {c['number']}、職稱 {c['title']}、出處 {c['cite']} 個可疑（共查數字 {info['numbers']}、媒體 {info['cites']}）"
