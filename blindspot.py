@@ -43,6 +43,8 @@ _LACK_RE = re.compile(r"較少|較為淡化|淡化|漏掉|漏了|忽略|省略|�
 _DESCRIBE_RE = re.compile(r"聚焦|關注於|多關注|多集中|著重|著墨於|多強調|僅強調|僅由|側重|只會看到|只看到|帶過")
 _OWN_MEDIA_RE = {"blue": re.compile(r"(?:泛藍|藍白|藍營|藍媒|泛白|白營)[^，；]{0,8}(?:媒體|報導|陣營)"),
                  "green": re.compile(r"(?:泛綠|綠營|綠媒)[^，；]{0,8}(?:媒體|報導|陣營)")}
+# 「泛綠媒體集中報導○○未提出清冊」：先出現報導動詞，後面的「未」是新聞內容，不是在說沒報
+_REPORT_VERB_RE = re.compile(r"報導|聚焦|關注|集中|強調|點出|批評|著重|著墨|側重|描述|引述|質疑|指出")
 _PUNCT_RE = re.compile(r"[\W_]+")
 _SENTENCE_RE = re.compile(r"[。！？!?\n]")
 
@@ -138,9 +140,11 @@ def _claim_text(point, camp):
     kept, claiming = [], True
     for clause in _cut(s, lambda i: s[i] in "，；"):
         plain = _QUOTED_RE.sub("", clause)
-        if _LACK_RE.search(plain):
+        own, lack = _OWN_MEDIA_RE[camp].search(plain), _LACK_RE.search(plain)
+        verb = own and _REPORT_VERB_RE.search(plain, own.end())
+        if lack and not (verb and verb.start() < lack.start()):
             claiming = True
-        elif _OWN_MEDIA_RE[camp].search(plain) or _DESCRIBE_RE.search(plain):
+        elif own or _DESCRIBE_RE.search(plain):
             claiming = False
         elif re.match(r"\s*(?:但|卻|然而|惟|不過)", plain):
             claiming = True
