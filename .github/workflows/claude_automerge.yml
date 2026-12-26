@@ -102,6 +102,11 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
+          # 排隊等待時可能已經被另一次執行合併（或被關閉、改回草稿）：看目前狀態，不重複合併、不重複打 tag
+          state=$(gh pr view "$PR" -R "$REPO" --json state,isDraft -q '"\(.state) \(.isDraft)"')
+          if [ "$state" != "OPEN false" ]; then
+            echo "PR 目前狀態是「$state」，這次不合併"; exit 0
+          fi
           # 可能等了很久才輪到合併：再確認一次審查結果沒有被改掉
           CHANGED=$(git diff --name-only --no-renames "$BASE"..."$HEAD_SHA") \
             PR_BODY=$(gh pr view "$PR" -R "$REPO" --json body -q .body) \
