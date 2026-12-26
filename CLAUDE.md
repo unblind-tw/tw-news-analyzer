@@ -13,6 +13,7 @@
 | 檔案 | 用途 |
 |---|---|
 | fetch_and_analyze.py | 早中晚報：選題、抓 Google／Bing 新聞、呼叫 Gemini 分析，寫入 news_history.json |
+| grounding.py | 出處檢查：報告的數字、職稱、「見○○報導」和本期抓到的資料比對，結果存在每期的 grounding 欄位。2026-12-26 起**只記錄、不擋報告** |
 | english_edition.py、glossary_en.json | 英文版：從中文報告產生英文版，寫入 news_history_en.json；glossary 是人名與用詞對照表 |
 | media_spectrum.json | 媒體光譜（藍／綠／白／公媒商業），官網、英文版、LINE 機器人共用 |
 | app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |
