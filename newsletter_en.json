@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-26",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_3ry93yaj6d8hvvb1mpesnnba24",
+   "subject": "Dec 26: Taiwan People's Party to Draft Wu Huang-sheng for Taichung Legislative By-Election (+2 more)",
+   "editions": [
+    "20261226_0745",
+    "20261226_1145",
+    "20261226_1845"
+   ],
+   "at": "2026-12-26 18:47",
+   "chars": 5958
+  },
+  {
    "date": "2026-12-25",
    "mode": "on",
    "status": "sent",
@@ -221,6 +235,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-26 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-25 18:47",
    "count": 0,
