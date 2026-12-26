@@ -4,7 +4,7 @@ name: Claude Auto Merge
 # 只處理同一個 repo、claude/ 開頭、非草稿的 PR；別人 fork 來的 PR 一律不碰。
 on:
   pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
+    types: [opened, synchronize, reopened, ready_for_review, edited]  # edited：補上審查結果後會重跑
 
 permissions:
   contents: write
@@ -20,7 +20,8 @@ jobs:
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
       startsWith(github.event.pull_request.head.ref, 'claude/') &&
-      github.event.pull_request.draft == false
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.state == 'open'
     runs-on: ubuntu-latest
     # 最多會等報告時段 75 分鐘，加上測試
     timeout-minutes: 100
@@ -46,6 +47,18 @@ jobs:
             echo "::error::PR 不可以改根目錄的 news_history.json／news_history_en.json（機器人每天自動更新）"
             exit 1
           fi
+
+      - name: 獨立審查關卡（另一個 Claude 用 /code-review 審過目前這一版）
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          CHANGED=$(git diff --name-only "$BASE"..."$HEAD_SHA"); export CHANGED
+          # 用 main 上的關卡程式，PR 不能改掉自己的關卡；main 還沒有時才用 PR 裡的
+          git show origin/main:scripts/review_gate.py > "$RUNNER_TEMP/review_gate.py" 2>/dev/null \
+            || cp scripts/review_gate.py "$RUNNER_TEMP/review_gate.py"
+          python3 "$RUNNER_TEMP/review_gate.py"
 
       - name: Set up Python
         uses: actions/setup-python@v5

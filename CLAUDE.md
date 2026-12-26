@@ -22,6 +22,7 @@
 | news_history.json、news_history_en.json | **報告資料，機器人每天自動推 3 次，PR 不可以改** |
 | archive/ | 每期報告的永久封存（archive/YYYYMM/<id>.json＋archive/index.json），機器人每期自動寫入；官網單期報告頁 /r/<id> 和網站地圖讀這裡。**PR 一般不要改**（12/10 第一次從 git 歷史補齊，用 scripts/backfill_archive.py） |
 | tests/ | 離線測試；tests/data 是固定的資料快照 |
+| .claude/skills/verify/ | 驗收技能：報告和程式怎樣才算合格、怎麼實測 |
 | .github/workflows/ | auto_news（早中晚報）、english_distribution（早中晚報跑完後接著發英文版）、english_weekly（每週一 10:17 追蹤）、threads_manual（手動貼文）、threads_insights（每週一 10:27 讀 Threads 成效）、analysis_diagnose（手動診斷）、claude_automerge、claude_autorevert 等 |
 
 ## 開關（GitHub Variables，不在程式裡）
@@ -42,11 +43,14 @@
 2. **改完先跑測試**：`python tests/run_tests.py`，全部通過才推。
    - 改了行為，就補測試或更新測試；不可以為了讓測試通過而刪掉檢查。
    - 需要真實網路或 Gemini 的驗證，用 Actions 的 **Analysis Diagnose**（手動執行）：抓取診斷、`--check-entry`、`--dry-run`、英文版 `--entry ID --dry-run`。
-3. **開 PR 到 main**：標題寫清楚改了什麼；內文寫原因、測試結果、怎麼回復。
+3. **開 PR 到 main，先開草稿**：標題寫清楚改了什麼；內文寫原因、測試結果、怎麼回復。
+   - **獨立審查**：另一個 Claude（獨立上下文）跑 `/code-review medium <PR 編號>`，規則見 REVIEW.md。確定的錯誤要修；修完的新版本要再審一次。
+   - 內文加「## 獨立審查」（格式見 `scripts/review_gate.py`），寫目前這一版的 commit，再轉成正式 PR。沒寫、沒通過、或審完又改過，自動合併會擋下。
+   - 只改 `*.md` 不用審查。省用量：小改動用 `low`。
 4. **自動合併**（claude_automerge.yml 負責，不用手動合併）：
    - 只處理同一個 repo、`claude/` 開頭、非草稿的 PR。
    - 改到根目錄的 news_history.json 或 news_history_en.json 就擋下。
-   - 測試全過才合併；避開報告產生時段（台灣時間 07:35–08:25、11:35–12:50、18:35–19:25），也會等正在跑的早中晚報結束。
+   - 獨立審查和測試都過才合併；避開報告產生時段（台灣時間 07:35–08:25、11:35–12:50、18:35–19:25），也會等正在跑的早中晚報結束。
    - 用 squash 合併，commit 標題開頭是 `claude-automerge:`，並打 tag `vYYYYMMDD-N`。
 5. **自動還原**（claude_autorevert.yml）：合併後 24 小時內，早中晚報流程失敗、而且合併後還沒成功跑過，就自動還原最近一次 `claude-automerge:` 的合併，commit 標題開頭是 `claude-autorevert:`。
 6. **版本**：檔名固定，不加日期版號；版本靠 commit 訊息和 tag。
