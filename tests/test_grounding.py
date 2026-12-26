@@ -89,6 +89,10 @@ check("有空格、多、成的寫法都認得",
             [{"source": "中央社", "title": "3,000 萬元 2700多萬元 6成民眾 四成五"}]) == [])
 check("中文逗號不會把兩個數字黏起來",
       kinds("去年的2026，120人未投票。", [{"source": "中央社", "title": "120人未投票"}]) == [])
+check("「300億 2026年」不會黏成一個數字；「1 億 2000 萬」會合併",
+      kinds("砍300億元、1.2億元。", [{"source": "中央社", "title": "預算砍300億 2026年上路 1 億 2000 萬"}]) == [])
+check("副部長寫成部長會記錄",
+      ("title", "部長徐斯儉") in kinds("國防部長徐斯儉說。", [{"source": "中央社", "title": "國防部副部長徐斯儉受訪"}]))
 # 快照與格式
 hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
 runs = [g.check_grounding(e["report"], e["sources"], [], fa.same_outlet) for e in hist]
