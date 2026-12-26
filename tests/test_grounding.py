@@ -45,9 +45,36 @@ check("職稱相同不報", kinds("動員署副署長吳來益表示。", ARTS) 
 check("資料沒寫職稱不猜", kinds("立委王小明表示。", [{"source": "中央社", "title": "王小明：會再討論"}]) == [])
 check("前立委不報", kinds("前立委吳來益表示。", ARTS) == [])
 check("職稱後面不是人名不報", kinds("副議長選舉未定。", [{"source": "中央社", "title": "議長選舉未定"}]) == [])
+check("「日前」不當成卸任", ("title", "副總長吳來益") in kinds("日前副總長吳來益表示。", ARTS))
+check("正副寫錯抓得到：副主任委員／主任委員",
+      ("title", "主任委員梁文傑") in kinds("陸委會主任委員梁文傑說。", [{"source": "中央社", "title": "陸委會副主任委員梁文傑受訪"}]))
+check("副主任委員＝副主委", kinds("陸委會副主任委員梁文傑說。", [{"source": "中央社", "title": "副主委梁文傑受訪"}]) == [])
+check("行政院長和立法院長不是同一個職稱",
+      ("title", "行政院長韓國瑜") in kinds("行政院長韓國瑜說。", [{"source": "中央社", "title": "立法院長韓國瑜受訪"}]))
+check("資料只寫「前立委」：不拿來比對", kinds("主席黃國昌說。", [{"source": "中央社", "title": "前立委黃國昌受訪"}]) == [])
+check("「議長藍白合」不當成人名", kinds("副議長藍白合破局。", [{"source": "中央社", "title": "議長藍白合談判"}]) == [])
+# 數字寫法
+check("1億2000萬＝1.2億；三千萬＝3000萬；全形數字",
+      kinds("共1.2億元、3000萬元、45%。", [{"source": "中央社", "title": "1億2000萬元 三千萬元 ４５％"}]) == [])
+# 出處
+check("同一家的另一篇標題有這個數字：不報",
+      kinds("律師費2700萬（見自由時報報導）。", ARTS + [{"source": "自由時報", "title": "2700萬律師費"}], PAGES) == [])
+check("引用兩家、有一家沒抓到內文：不猜",
+      kinds("律師費2700萬（見自由時報、中央社報導）。", ARTS,
+            PAGES + [{"source": "自由時報電子報", "title": "x", "excerpt": "y", "kind": "page"}]) == [])
+check("數字問題很多時，職稱問題還留在清單",
+      ("title", "副總長吳來益") in kinds("".join(f"{n}萬、" for n in range(50, 70)) + "副總長吳來益說。", ARTS))
+import fetch_and_analyze as fa  # noqa: E402
+check("主流程的媒體比對：中央社不等於中央廣播電臺，UDN 不分大小寫",
+      not fa.same_outlet("中央社", "中央廣播電臺") and fa.same_outlet("UDN", "udn"))
+check("媒體別名：用主流程的比對不誤報",
+      g.check_grounding("有人說（見ETtoday新聞網報導）。", [{"source": "ETtoday新聞雲", "title": "x"}], [], fa.same_outlet)["issues"] == [])
+check("聯合報＝聯合新聞網＝UDN",
+      kinds("有人說（見聯合報報導）。", [{"source": "聯合新聞網", "title": "x"}]) == []
+      and kinds("有人說（見UDN報導）。", [{"source": "聯合新聞網", "title": "x"}]) == [])
 # 快照與格式
 hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
-runs = [g.check_grounding(e["report"], e["sources"], []) for e in hist]
+runs = [g.check_grounding(e["report"], e["sources"], [], fa.same_outlet) for e in hist]
 check("快照 30 期都能跑，欄位齊全", all({"mode", "numbers", "cites", "counts", "issues"} <= set(r) for r in runs))
 check("只記錄模式", all(r["mode"] == "record" for r in runs))
 check("快照：職稱、出處誤報很少（30 期合計 3 個以下）", sum(r["counts"]["title"] + r["counts"]["cite"] for r in runs) <= 3,

@@ -13,8 +13,7 @@
 """
 import re
 
-UNITS = "萬|億|兆|元|%|％|席|票|人|名|歲|件|架|艘|公里|公噸|坪|戶"
-NUM_RE = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*(" + UNITS + r")")
+UNITS = "元|%|席|票|人|名|歲|件|架|艘|公里|公噸|坪|戶"
 CITE_RE = re.compile(r"[（(]見([^（）()。\n]{2,60}?)(?:等)?報導")
 # 常見姓氏：職稱後面接的三個字，第一個字是姓氏才當人名（避免「議長選舉未」）
 SURNAMES = set("陳林黃張李王吳劉蔡楊許鄭謝郭洪曾邱廖賴周徐蘇葉莊呂江何蕭羅高潘簡朱鍾游詹胡施沈余盧趙梁柯顏翁魏孫戴范方宋鄧杜侯曹薛傅丁卓馬溫董藍石蔣唐馮姚連康姜古童湯白涂尤巫韓龔嚴程孔倪歐阮管邵柳鄒伍牛瞿苗駱雷")
@@ -22,44 +21,73 @@ SENT_RE = re.compile(r"[^。；\n]+[。；]?")
 # 長的在前：「副署長」要比「署長」先比到
 TITLES = sorted([
     "副總統", "總統", "行政院副院長", "行政院長", "立法院副院長", "立法院長", "副院長", "院長", "秘書長", "副秘書長",
-    "部長", "次長", "政務次長", "常務次長", "署長", "副署長", "局長", "副局長", "處長", "參謀總長", "副總長", "總長",
-    "主任委員", "副主委", "主委", "委員", "發言人", "市長", "副市長", "縣長", "副縣長", "議長", "副議長", "立委",
+    "部長", "次長", "政務次長", "常務次長", "署長", "副署長", "局長", "副局長", "處長", "副參謀總長", "參謀總長", "副總長", "總長",
+    "副主任委員", "主任委員", "副主委", "主委", "委員", "發言人", "市長", "副市長", "縣長", "副縣長", "議長", "副議長", "立委",
     "市議員", "縣議員", "議員", "黨主席", "副主席", "主席", "總召", "副總召", "幹事長", "書記長", "律師", "教授",
     "檢察官", "法官", "檢察總長", "董事長", "總經理", "里長", "醫師",
 ], key=len, reverse=True)
 TITLE_RE = re.compile("|".join(TITLES))
 # 同一個職位的不同寫法，不算不一樣
-SAME = [{"主任委員", "主委"}, {"主席", "黨主席"}, {"院長", "行政院長", "立法院長"}, {"次長", "政務次長", "常務次長"},
-        {"議員", "市議員", "縣議員"}, {"副議長", "議員", "市議員", "縣議員"}, {"議長", "議員", "市議員", "縣議員"},
-        {"總統", "黨主席", "主席"}, {"總長", "參謀總長", "檢察總長"}, {"副院長", "行政院副院長", "立法院副院長"},
-        {"總召", "委員", "立委", "幹事長", "書記長", "副總召"}]
-FORMER = ("前", "前任", "時任", "曾任", "卸任", "準", "代理")
-MAX_ITEMS = 8
+SAME = [{"主任委員", "主委"}, {"副主任委員", "副主委"}, {"主席", "黨主席"}, {"總統", "主席"}, {"總統", "黨主席"},
+        {"院長", "行政院長"}, {"院長", "立法院長"}, {"副院長", "行政院副院長"}, {"副院長", "立法院副院長"},
+        {"次長", "政務次長"}, {"次長", "常務次長"}, {"總長", "參謀總長"}, {"總長", "檢察總長"}, {"副總長", "副參謀總長"},
+        {"議員", "市議員"}, {"議員", "縣議員"},
+        # 兼職：議長也是議員，黨團幹部也是立委
+        {"議長", "議員"}, {"議長", "市議員"}, {"議長", "縣議員"}, {"副議長", "議員"}, {"副議長", "市議員"}, {"副議長", "縣議員"},
+        {"立委", "委員"}, {"立委", "總召"}, {"立委", "副總召"}, {"立委", "幹事長"}, {"立委", "書記長"},
+        {"委員", "總召"}, {"委員", "幹事長"}, {"委員", "書記長"}]
+FORMER_RE = re.compile(r"(?:(?<![日目先之以稍])(?<!早)前|前任|時任|曾任|卸任|準|代理)$")
+# 姓氏開頭但不是人名的詞（「議長藍白合作」）
+NOT_NAME_RE = re.compile(r"^(?:藍[白綠營委軍]|江山|高[層度]|王牌|黃[牌金]|白[營委])")
+MAX_PER_KIND = {"title": 4, "cite": 4, "number": 6}
+
+
+_FULL = str.maketrans("０１２３４５６７８９．，％", "0123456789.,%")
+_CN = {"零": 0, "〇": 0, "一": 1, "二": 2, "兩": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+_SMALL = {"十": 10, "百": 100, "千": 1000}
+_BIG = {"萬": 10 ** 4, "億": 10 ** 8, "兆": 10 ** 12}
+VALUE_RE = re.compile(r"(?:\d+(?:\.\d+)?[千百]?[兆億萬]?)+|[零〇一二兩三四五六七八九十百千萬億兆]{2,}")
 
 
 def _norm(text):
-    return (text or "").replace(",", "").replace("％", "%")
+    """全形數字轉半形、拿掉千分位。"""
+    return re.sub(r"(?<=\d),(?=\d{3})", "", (text or "").translate(_FULL))
+
+
+def _value(token):
+    """「1億2000萬」「3千萬」「兩千五百萬」→ 數值；看不懂回傳 None。"""
+    total, section, num = 0.0, 0.0, None
+    for part in re.findall(r"\d+(?:\.\d+)?|.", token):
+        if part[0].isdigit():
+            num = float(part)
+        elif part in _CN:
+            num = _CN[part]
+        elif part in _SMALL:
+            section += (1 if num is None else num) * _SMALL[part]
+            num = None
+        elif part in _BIG:
+            section += num or 0
+            total += (section or 1) * _BIG[part]
+            section, num = 0.0, None
+        else:
+            return None
+    return round(total + section + (num or 0), 4)
+
+
+def _values(text):
+    """一段文字裡所有數字的數值。"""
+    return {v for v in (_value(m.group(0)) for m in VALUE_RE.finditer(_norm(text))) if v is not None}
 
 
 def _numbers(text):
-    """[(數字字串, 單位)]；去千分位、去小數尾端的 0。"""
+    """報告裡要查的數字：[(顯示文字, 數值)]。只查有單位、兩位數以上的。"""
     out = []
-    for m in NUM_RE.finditer(text or ""):
-        n = m.group(1).replace(",", "")
-        if "." in n:
-            n = n.rstrip("0").rstrip(".")
-        out.append((n, m.group(2).replace("％", "%")))
-    return out
-
-
-def _digit_set(text):
-    """資料裡所有阿拉伯數字（不看單位），用來判斷報告的數字有沒有依據。"""
-    out = set()
-    for m in re.finditer(r"\d[\d,]*(?:\.\d+)?", text or ""):
-        n = m.group(0).replace(",", "").rstrip(",")
-        if "." in n:
-            n = n.rstrip("0").rstrip(".")
-        out.add(n)
+    for m in re.finditer(r"((?:\d+(?:\.\d+)?[千百]?[兆億萬]?)+)\s*(" + UNITS + r")?", _norm(text)):
+        token, unit = m.group(1), m.group(2) or ""
+        if not unit and token[-1].isdigit():
+            continue
+        if len(re.sub(r"\D", "", token)) >= 2:
+            out.append((token + unit, _value(token)))
     return out
 
 
@@ -84,7 +112,7 @@ def _titles_near(name, text):
         before = text[max(0, m.start() - 8):m.start()]
         after = text[m.end():m.end() + 6]
         hits = [t for t in TITLES if before.endswith(t)]
-        if hits:
+        if hits and not FORMER_RE.search(before[:-len(hits[0])]):
             found.add(hits[0])
         am = TITLE_RE.match(after)
         if am:
@@ -96,13 +124,13 @@ def find_title_mismatch(body, source_text):
     issues, seen = [], set()
     for m in TITLE_RE.finditer(body):
         title, start = m.group(0), m.start()
-        if body[:start].endswith(FORMER):
+        if FORMER_RE.search(body[:start]):
             continue
         name = re.match(r"[一-鿿]{3}", body[m.end():m.end() + 3])
         if not name:
             continue
         name = name.group(0)
-        if name[0] not in SURNAMES:
+        if name[0] not in SURNAMES or NOT_NAME_RE.match(name):
             continue
         if (title, name) in seen:
             continue
@@ -121,51 +149,61 @@ def _cited(text):
     return out
 
 
-def _outlet_match(name, source):
-    a, b = name.replace(" ", ""), (source or "").replace(" ", "")
-    return bool(a) and (a in b or b in a or (len(a) >= 2 and a[:2] == b[:2]))
+def _same_name(a, b):
+    """沒有提供媒體對照時用的簡單比對。"""
+    a, b = a.replace(" ", "").lower(), (b or "").replace(" ", "").lower()
+    return bool(a and b) and (a in b or b in a)
 
 
-def check_grounding(report_md, articles, excerpts):
+# 報紙和自家網站名稱不同，但報導互通，出處檢查當成同一家（媒體光譜維持分開，不影響分組）
+FAMILY = ({"聯合報", "聯合新聞網", "udn"},)
+
+
+def _is_cited_outlet(cited, source, same_outlet):
+    a, b = cited.lower(), source.lower()
+    return same_outlet(cited, source) or any(any(k in a for k in f) and any(k in b for k in f) for f in FAMILY)
+
+
+def check_grounding(report_md, articles, excerpts, same_outlet=_same_name):
     """articles：[{source, title, snippet}]；excerpts：[{source, title, excerpt, kind}]。
-    回傳 {"checked": {...}, "issues": [...], "counts": {...}}。"""
-    body = _body(report_md)
-    by_article = [(a.get("source", ""), f"{a.get('title', '')} {a.get('snippet') or ''}") for a in articles or []]
-    by_excerpt = [(e.get("source", ""), f"{e.get('title', '')} {e.get('excerpt', '')}", e.get("kind") == "page")
-                  for e in excerpts or []]
-    all_text = _norm("\n".join([t for _, t in by_article] + [t for _, t, _ in by_excerpt]))
-    digits = _digit_set(all_text)
-    issues, seen = [], set()
+    same_outlet(報告寫的媒體, 來源名稱)：判斷是不是同一家。
+    回傳 {"mode", "numbers", "cites", "counts", "issues"}。"""
+    body = _norm(_body(report_md))
+    texts = [(a.get("source") or "", f"{a.get('title', '')} {a.get('snippet') or ''}", False) for a in articles or []]
+    texts += [(e.get("source") or "", f"{e.get('title', '')} {e.get('excerpt', '')}", e.get("kind") == "page")
+              for e in excerpts or []]
+    texts = [(s, _norm(t), _values(t), page) for s, t, page in texts if s]
+    known = set().union(*(v for _, _, v, _ in texts)) if texts else set()
+    found, seen = {"title": [], "cite": [], "number": []}, set()
+
+    def add(kind, quote, problem):
+        if (kind, quote) not in seen:
+            seen.add((kind, quote))
+            found[kind].append({"kind": kind, "quote": quote, "problem": problem})
 
     n_numbers = 0
     for line in body.split("\n"):
         for sent in SENT_RE.findall(line):
-            nums = [(n, u) for n, u in _numbers(sent) if len(n.replace(".", "")) >= 2]
             cites = _cited(sent)
-            pages = [(s, _digit_set(_norm(t))) for s, t, is_page in by_excerpt if is_page]
-            for n, u in nums:
+            for shown, value in _numbers(sent):
                 n_numbers += 1
-                if n not in digits:
-                    if ("number", n, u) not in seen:
-                        seen.add(("number", n, u))
-                        issues.append({"kind": "number", "quote": f"{n}{u}", "problem": "本期資料找不到這個數字"})
+                if value not in known:
+                    add("number", shown, "本期資料找不到這個數字")
                     continue
-                # 被引的每一家都有抓到內文、內文都沒有這個數字，但別家內文有：出處可能寫錯
-                got = [d for c in cites for s, d in pages if _outlet_match(c, s)]
-                if cites and len(got) >= len(cites) and not any(n in d for d in got) and any(n in d for _, d in pages):
-                    if ("cite", n, u) not in seen:
-                        seen.add(("cite", n, u))
-                        issues.append({"kind": "cite", "quote": f"{n}{u}（見{'、'.join(cites)}報導）",
-                                       "problem": "被引媒體的內文沒有這個數字，別家內文才有"})
-    n_cites = 0
-    outlets = [s for s, _ in by_article] + [s for s, _, _ in by_excerpt]
-    for c in dict.fromkeys(_cited(body)):
-        n_cites += 1
-        if outlets and not any(_outlet_match(c, s) for s in outlets):
-            issues.append({"kind": "cite", "quote": f"見{c}報導", "problem": "這家媒體不在本期來源清單"})
-    issues += find_title_mismatch(body, all_text)
-    counts = {k: sum(i["kind"] == k for i in issues) for k in ("number", "title", "cite")}
-    return {"mode": "record", "numbers": n_numbers, "cites": n_cites, "counts": counts, "issues": issues[:MAX_ITEMS]}
+                # 被引的每一家都有抓到內文，那幾家的標題、導言、內文都沒有這個數字，別家內文才有：出處可能寫錯
+                own = [[(v, p) for s, _, v, p in texts if _is_cited_outlet(c, s, same_outlet)] for c in cites]
+                if cites and all(any(p for _, p in o) for o in own) \
+                        and not any(value in v for o in own for v, _ in o) \
+                        and any(value in v for _, _, v, p in texts if p):
+                    add("cite", f"{shown}（見{'、'.join(cites)}報導）", "被引媒體的內文沒有這個數字，別家內文才有")
+    cited = list(dict.fromkeys(_cited(body)))
+    for c in cited:
+        if texts and not any(_is_cited_outlet(c, s, same_outlet) for s, _, _, _ in texts):
+            add("cite", f"見{c}報導", "這家媒體不在本期來源清單")
+    found["title"] = find_title_mismatch(body, "\n".join(t for _, t, _, _ in texts))
+    counts = {k: len(v) for k, v in found.items()}
+    return {"mode": "record", "numbers": n_numbers, "cites": len(cited), "counts": counts,
+            "issues": [i for k, n in MAX_PER_KIND.items() for i in found[k][:n]]}
 
 
 def summary_line(info):
