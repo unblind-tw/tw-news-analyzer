@@ -65,12 +65,31 @@ check("前半句已經在說「較少」就照樣比對", len(seen(section(
     blue="泛藍報導較少提及周榆修任新北副市長喊出聯合治理，未說明得票數變化（見自由時報報導）。"), B)) == 1)
 check("前半句講的是其他陣營報了什麼 → 照樣比對", len(seen(section(
     blue="綠營媒體報導周榆修任新北副市長喊出聯合治理，但泛藍報導多聚焦於人事（見自由時報報導）。"), B)) == 1)
-common = [art("聯合新聞網", f"民眾黨台北市議長選舉第{i}則") for i in "甲乙丙丁戊"]
+common = [art("聯合新聞網", f"民眾黨台北市議長選舉第{i}則") for i in "甲乙丙丁戊己庚辛"]
 check("很多報導都有的詞不算", not seen(section(blue="未提及民眾黨台北市議長選舉的內部協商（見自由時報報導）。"), common))
 check("只有議題關鍵詞相同不算", not seen(section(blue="未提及死刑憲法法庭判決的法理依據（見自由時報報導）。"),
                              [art("聯合新聞網", "死刑憲法法庭判決 藍營批評")], topic="死刑憲法法庭判決"))
 check("「未見明顯資訊落差」不會被抓", not seen(section(), [art("udn", "藍白媒體報導重點 兩邊大不同")]))
 check("沒有資料、沒有盲點段都不出錯", bs.find_seen("", {}) == [] and bs.find_seen(section(blue=LINE), {}) == [])
+
+check("只有案名相同（單一短片段）不算", not seen(section(blue="未詳細提及徐永明曾涉SOGO收賄案之一審判刑7年4月至二審改判無罪的審理脈絡（見自由時報報導）。"),
+                                 [art("TVBS新聞", "曾捲SOGO收賄案退時力！徐永明合體黃國昌")], topic="徐永明 民眾黨"))
+check("引號裡的「沒有」不算在說沒報", not seen(section(
+    green="泛綠媒體雖點出國民黨「已沒有任何優勢」且藍白分裂，但較少深入探討國民黨內部的檢討方向（見中時新聞網報導）。"),
+    [art("自由時報", "黃暐瀚：藍白分裂 國民黨已沒有任何優勢")]))
+check("整句都在描述該陣營報了什麼 → 不比對", not seen(section(
+    green="泛綠媒體詳細報導了民進黨成立緊急應變小組並盤點各縣市災情。然而，較少提及在野黨的質疑（見聯合新聞網報導）。"),
+    [art("太報", "民進黨成立緊急應變小組 盤點各縣市災情")]))
+check("導言不同句的零散詞不湊在一起", not seen(section(blue="未提及內政部長劉世芳要求各縣市清查宮廟補助（見自由時報報導）。"),
+                                 [art("聯合新聞網", "議會質詢", "內政部長今天出席活動。劉世芳致詞後離席。議員談到宮廟補助。")]))
+check("沒報的內容含「強調」「聚焦」也照樣比對", len(seen(section(
+    blue="未聚焦於民進黨強調不放棄尋求與各黨派合作可能性的策略（見三立新聞報導）。"), [CASES[0][2]])) == 1)
+check("越多家報同一件事，照樣抓得到", len(seen(section(blue=LINE), [
+    art(m, TITLE, TITLE) for m in ("udn", "中時新聞網", "TVBS新聞網", "聯合新聞網")])) == 1)
+SUB = section().replace("本期兩邊報導重點相近，未見明顯資訊落差。", "\n  - " + LINE, 1)
+sub_hits = seen(SUB, [CASES[0][2]])
+check("AI 換行寫成次層清單也抓得到、拿得掉", len(sub_hits) == 1
+      and bs.remove_seen(SUB, {h["sentence"] for h in sub_hits})[0] == section(blue=bs.REMOVED_TEXT), str(sub_hits)[:80])
 
 # ---------- 拿掉 ----------
 other = "未提及柯美蘭參選黨代表的初衷（見自由時報報導）。"
@@ -80,11 +99,23 @@ fixed, n = bs.remove_seen(rep, {h["sentence"] for h in hit})
 check("只拿掉有問題的那句", n == 1 and "各黨派合作" not in fixed and other in fixed)
 rep = section(blue=LINE)
 fixed, n = bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [CASES[0][2]])})
-check("整行都拿掉 → 改成未見明顯資訊落差", n == 1 and fixed == section())
+check("整行都拿掉 → 改成「未能確認」", n == 1 and fixed == section(blue=bs.REMOVED_TEXT))
 rep = section(blue=LINE.replace("（見三立新聞報導）。", "。（見三立新聞報導）"))
 fixed, n = bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [CASES[0][2]])})
 check("出處在句號後面也一起拿掉", n == 1 and "三立" not in fixed, fixed[:60])
 check("沒有要拿掉的句子 → 一字不差", bs.remove_seen(rep, set()) == (rep, 0))
+
+P1 = "民進黨翻出黃國昌過去簽署「暫停死刑公開信」的紀錄（見自由時報報導）"
+P2 = "國民黨內部電話徵詢後25人反對讓出北市副議長給民眾黨的數據（見放言Fount Media報導）"
+T2 = art("中時新聞網", "硬起來！藍營25人反對讓出北市副議長")
+for name, body, want in (("後一點", f"{P1}，以及{P2}。", P1 + "。"), ("前一點", f"{P2}，以及{P1}。", P1 + "。")):
+    rep = section(blue=body)
+    fixed, n = bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [T2])})
+    check(f"一句寫兩點，只拿掉有問題的{name}", n == 1 and fixed == section(blue=want), fixed.split("\n")[0])
+QUOTE = "較少提及民進黨說「不放棄尋求跟各黨派合作可能性。會繼續努力」的說法（見三立新聞報導）。"
+rep = section(blue=QUOTE)
+check("引號裡的句號不切，不留殘文", bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [CASES[0][2]])})[0]
+      == section(blue=bs.REMOVED_TEXT))
 
 # ---------- 提示詞資料三 ----------
 many = [art("自由時報", f"很長的標題{i}" + "字" * 50 + " - 自由時報") for i in range(30)] + [art("聯合新聞網", "藍營標題")]
@@ -121,13 +152,19 @@ r, info, calls = run_generate([full, "### 2. 盲點\n" + section()])
 check("重寫後改好 → rewritten，不用拿掉", info["status"] == "rewritten" and "blindspot_removed" not in info and len(calls) == 2
       and "盲點不成立" in calls[1])
 r, info, calls = run_generate([full])
-check("重寫後仍矛盾 → 拿掉並留紀錄", info.get("blindspot_removed") == 1 and "各黨派合作" not in r and bs.NO_GAP_TEXT in r
+check("重寫後仍矛盾 → 拿掉並留紀錄", info.get("blindspot_removed") == 1 and "各黨派合作" not in r and bs.REMOVED_TEXT in r
       and info["status"] == "rewritten", str(info))
+
+cite_same = full.replace("見三立新聞報導", "見聯合新聞網報導")
+r, info, calls = run_generate([cite_same])
+check("拿掉後，同一點引起的出處問題也不留", info["status"] == "rewritten" and "issues" not in info, str(info))
+check("替代句通過必要欄位檢查", not [m for m in fx.find_missing_markers("### 2. x\n" + section(blue=bs.REMOVED_TEXT)) if "盲點" in m])
 
 # ---------- 快照 ----------
 history = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
 hits = [(e["id"], h) for e in history
         for h in seen(fx._report_section(e["report"], 2), e["sources"], topic=e["topic"])]
+check("切成一點一點後接起來一字不差", all("".join(bs._split_points(e["report"])) == e["report"] for e in history))
 check("快照 30 期跑得完，抓到的都有共同文字", all(sum(map(len, h["shared"])) >= bs.MIN_TOTAL for _, h in hits), f"抓到 {len(hits)} 句")
 
 print(f"\n{sum(results)}/{len(results)} 通過")

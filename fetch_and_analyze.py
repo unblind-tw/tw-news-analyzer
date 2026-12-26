@@ -1530,7 +1530,7 @@ def find_blindspot_seen_problems(report_md, camp_texts, topic=""):
         return []
     return [{"quote": f["label"], "by": "rule", "kind": "blindspot_seen", "sentence": f["sentence"],
              "source_says": f"[{f['source']}] {f['text']}",
-             "problem": f"寫「{f['sentence'][:60]}」，但同陣營的{f['source']}有報"} for f in found]
+             "problem": f"寫「{f['sentence'][:60]}」，但同陣營的{f['source']}有報「{'、'.join(f['shared'])}」"} for f in found]
 
 
 def run_consistency(report_md, timeline_text, excerpts_text, camp_texts=None, topic=""):
@@ -1724,9 +1724,12 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
         # 最後手段：重寫後盲點仍和同陣營的報導矛盾，拿掉那幾句
         fixed, n_seen = blindspot.remove_seen(report_md, {it["sentence"] for it in seen})
         if n_seen and not validate_report(fixed) and not (set(find_missing_markers(fixed)) - set(missing)):
-            print(f"重寫後仍有 {n_seen} 句盲點其實同陣營有報，已拿掉")
+            print(f"重寫後仍有 {n_seen} 點盲點其實同陣營有報，已拿掉")
             report_md = fixed
-            issues = [it for it in issues if it.get("kind") != "blindspot_seen"]
+            # 那幾點引起的其他問題（出處、引述）也跟著消失，留下的問題才算數
+            issues = [it for it in issues if it.get("kind") not in ("blindspot_seen", "blindspot")
+                      and (it.get("kind", "quote") != "quote" or not it["quote"] or it["quote"] in fixed)]
+            issues += find_blindspot_citation_problems(fixed)
             info["blindspot_removed"] = n_seen
     # 當事人表態的 🟦🟩⬜ 照黨籍改正（程式確定，不必重寫）
     report_md, n_emoji, emoji_notes = fix_party_emoji(report_md)
