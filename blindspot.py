@@ -4,13 +4,14 @@
 2026-12-26 稽核：盲點是最常見的錯誤，多半是「同陣營其實有報」。提示詞已要求 AI 先對照，但仍會漏看，
 所以由程式把盲點和該陣營的每一則文字逐一比對。
 
-做法（寧可少抓，不要誤判，因為重寫後仍矛盾的會被刪掉）：
+做法（寧可少抓，不要誤判）：
 - 盲點一點一點看：以句號、分號、換行，或「（見○○報導），以及…」分開；引號和括號裡的標點不切。
 - 描述該陣營「有報什麼」的子句（「泛藍媒體詳細報導了…」「多聚焦於…」）不比對，只比對說它「沒報」的內容。
 - 和同陣營的一句文字比，找出兩邊都有的連續文字；很多報導都有的短詞（政黨名、議題詞）不算。
 - 共同文字合計至少 MIN_TOTAL 個字、最長一段至少 MIN_LONGEST 個字；只有一段時，那段至少要 MIN_SINGLE 個字。
   扣掉人名、職稱、政黨名和議題詞後，還要有 MIN_CORE 個字（只有案名或人名相同，不代表細節有報）。
 
+抓到就附上證據退回重寫一次；重寫後仍矛盾只留紀錄（consistency 標 flagged），程式不自動刪句。
 只看得到標題、導言和少數摘錄，沒被抓到不代表盲點一定成立。
 """
 import re
@@ -22,7 +23,6 @@ MIN_SINGLE = 8
 MIN_CORE = 5
 COMMON_RATIO = 0.15
 COMMON_MAX_LEN = 5   # 比這長的共同文字要一半以上的資料都有才算常見詞：同一件事越多家報，越不能漏抓
-REMOVED_TEXT = "本期收集到的報導中，未能確認明確的資訊落差。"
 
 LABELS = (("blue", "只看泛藍／泛白媒體的受眾盲點", ("blue", "white")),
           ("green", "只看泛綠媒體的受眾盲點", ("green",)))
@@ -33,12 +33,11 @@ _LINE_RE = {"blue": re.compile(r"(只看泛藍[^：:\n]*?[：:]\**[ \t]*)" + _BO
 _CITE_PAREN_RE = re.compile(r"[（(]\s*見[^（）()]*[）)]")
 _CITE_TAIL_RE = re.compile(r"[，、]?\s*見[^，。；（）()]{2,60}報導")
 _QUOTED_RE = re.compile(r"「[^」]*」|『[^』]*』|《[^》]*》")
-_JOIN_RE = re.compile(r"[，、；\s]*(?:以及|並且|此外|同時|然而|但|而)?(?:也|亦)?[，、\s]*")
 _OPEN, _CLOSE = "「『（(《", "」』）)》"
 # 說「沒報」的寫法（引號內的字不算）
-_LACK_RE = re.compile(r"較少|較為淡化|淡化|漏掉|漏了|忽略|省略|錯過|看不到|沒有(?:提|報|寫|說明)|"
+_LACK_RE = re.compile(r"較少|較為淡化|淡化|漏掉|漏了|忽略|省略|錯過|看不到|沒有(?:提(?![出供名告案起升前撥])|報|寫|說明)|"
                       r"未(?:能|曾|見|被)?(?:充分|詳細|深入|完整|大規模|特別|明確|具體|進一步)*"
-                      r"(?:提|報導|呈現|詳述|說明|著墨|探討|強調|聚焦|整理|觸及|納入|交代|見)")
+                      r"(?:提(?![出供名告案起升前撥])|報導|呈現|詳述|說明|著墨|探討|強調|聚焦|整理|觸及|納入|交代|見)")
 # 說「有報什麼」的寫法
 _DESCRIBE_RE = re.compile(r"聚焦|關注於|多關注|多集中|著重|著墨於|多強調|僅強調|僅由|側重|只會看到|只看到|帶過")
 _OWN_MEDIA_RE = {"blue": re.compile(r"(?:泛藍|藍白|藍營|藍媒|泛白|白營)[^，；]{0,8}?(?:媒體|報導|陣營)"),
@@ -197,27 +196,3 @@ def find_seen(report_section, texts, topic="", names=()):
                 found.append({"label": label, "camp": camp, "sentence": point.strip(),
                               "source": best[1], "text": best[2][:120], "shared": best[3]})
     return found
-
-
-def remove_seen(report_md, sentences):
-    """最後手段：重寫後同陣營仍然有報，就拿掉那幾點；全部拿掉時改寫「未能確認」。回傳 (報告, 拿掉幾點)。"""
-    removed = 0
-
-    def fix(m):
-        nonlocal removed
-        parts = _split_points(m.group(2))
-        kept = [p for p in parts if p.strip() not in sentences]
-        if len(kept) == len(parts):
-            return m.group(0)
-        removed += len(parts) - len(kept)
-        body = "".join(kept).strip()
-        if not normalize(_CITE_PAREN_RE.sub("", body)):
-            return m.group(1) + REMOVED_TEXT
-        if parts[0].strip() in sentences:
-            body = body[_JOIN_RE.match(body).end():]
-        body = body.rstrip("，、；")
-        return m.group(1) + (body if body.endswith("。") else body + "。")
-
-    for rx in _LINE_RE.values():
-        report_md = rx.sub(fix, report_md, count=1)
-    return report_md, removed

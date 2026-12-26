@@ -1523,7 +1523,7 @@ C. 同一個人在報告不同地方被寫成不同職稱（例如一處寫「�
 
 def blindspot_plain_names():
     """盲點對照時不算數的詞：人名、職稱、政黨和機關名。"""
-    names = set(PEOPLE_PARTY) | set(PARTY_ZH.values()) | {"行政院", "立法院", "總統府", "主席", "立委", "議員", "市長", "縣長", "發言人"}
+    names = set(PEOPLE_PARTY) | set(PARTY_ZH.values()) | {"行政院", "立法院", "總統府", "主席", "小內閣", "內閣", "局長", "部長", "院長", "立委", "議員", "市長", "縣長", "發言人"}
     for p in ROLES.get("positions", []):
         names |= {p["position"], p["holder"], *p.get("aliases", [])}
     return names | {f["name"] for f in ROLES.get("former", [])}
@@ -1536,15 +1536,9 @@ def find_blindspot_seen_problems(report_md, camp_texts, topic=""):
     except Exception as e:  # noqa: BLE001
         print(f"⚠️ 盲點對照未完成：{e}")
         return []
-    return [{"quote": f["label"], "by": "rule", "kind": "blindspot_seen", "sentence": f["sentence"],
+    return [{"quote": f["label"], "by": "rule", "kind": "blindspot_seen",
              "source_says": f"[{f['source']}] {f['text']}",
              "problem": f"寫「{f['sentence'][:60]}」，但同陣營的{f['source']}有報「{'、'.join(f['shared'])}」"} for f in found]
-
-
-def find_rule_problems(report_md):
-    """程式就能確定的問題（不問 AI、不需要本期資料）：引述、職稱、媒體陣營、評分、現任職務、盲點出處。"""
-    return (find_quote_conflicts(report_md) + find_title_conflicts(report_md) + find_camp_label_mismatches(report_md)
-            + find_score_problems(report_md) + find_role_problems(report_md) + find_blindspot_citation_problems(report_md))
 
 
 def run_consistency(report_md, timeline_text, excerpts_text, camp_texts=None, topic=""):
@@ -1706,7 +1700,8 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
         if valid is not None:
             # 這已經是重寫版，仍有問題：留問題比較少的那一版
             def score(c):
-                return len(c[1]) * 10 + len(c[2])
+                # 盲點對照的問題算得很輕：不可以為了它丟掉已改正引述或職稱的重寫版
+                return len(c[1]) * 10 + sum(0.1 if it.get("kind") == "blindspot_seen" else 1 for it in c[2])
             valid = cand if score(cand) <= score(valid) else valid
             break
         valid = cand
@@ -1733,23 +1728,6 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
             report_md = fixed
             issues = [it for it in issues if it.get("kind") != "role" or it["quote"] in left]
             info["former_title_fixed"] = True
-    # 用目前的報告重查（上面可能改過職稱，存下來的句子會對不上）
-    seen = find_blindspot_seen_problems(report_md, camp_texts, topic)
-    if seen:
-        # 最後手段：重寫後盲點仍和同陣營的報導矛盾，拿掉那幾句
-        fixed, n_seen = blindspot.remove_seen(report_md, {it["sentence"] for it in seen})
-        if n_seen and not validate_report(fixed) and not (set(find_missing_markers(fixed)) - set(missing)):
-            print(f"重寫後仍有 {n_seen} 點盲點其實同陣營有報，已拿掉")
-            # 程式能確定的問題用新報告重算；AI 列的問題保留，但引述只剩拿掉的那幾點才有時就不算
-            gone = {it["quote"] for it in issues if it.get("kind", "quote") == "quote" and it["quote"]
-                    and report_md.count(it["quote"]) > fixed.count(it["quote"])}
-            issues = [it for it in issues if it["by"] == "ai" and not (it["quote"] in gone and it["quote"] not in fixed)]
-            ai_quotes = {it["quote"] for it in issues}
-            issues += [it for it in find_rule_problems(fixed) if it["quote"] not in ai_quotes]
-            # 拿掉的那幾點也有同一句引述：矛盾可能已經消失，不再據此刪掉其他地方的句子
-            first_issue_quotes -= gone
-            report_md = fixed
-            info["blindspot_removed"] = n_seen
     # 當事人表態的 🟦🟩⬜ 照黨籍改正（程式確定，不必重寫）
     report_md, n_emoji, emoji_notes = fix_party_emoji(report_md)
     if n_emoji:

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""盲點對照（blindspot.py）：報告說某陣營看不到，但該陣營自己有報 → 抓出來、退回重寫、最後手段拿掉。
+"""盲點對照（blindspot.py）：報告說某陣營看不到，但該陣營自己有報 → 抓出來、退回重寫一次。
 用法：python tests/run_tests.py；或 python tests/test_blindspot.py <程式資料夾> <資料資料夾>
 """
 import json
@@ -94,35 +94,19 @@ check("沒報的內容含「強調」「聚焦」也照樣比對", len(seen(sect
 check("越多家報同一件事，照樣抓得到", len(seen(section(blue=LINE), [
     art(m, TITLE, TITLE) for m in ("udn", "中時新聞網", "TVBS新聞網", "聯合新聞網")])) == 1)
 SUB = section().replace("本期兩邊報導重點相近，未見明顯資訊落差。", "\n  - " + LINE, 1)
-sub_hits = seen(SUB, [CASES[0][2]])
-check("AI 換行寫成次層清單也抓得到、拿得掉", len(sub_hits) == 1
-      and bs.remove_seen(SUB, {h["sentence"] for h in sub_hits})[0] == section(blue=bs.REMOVED_TEXT), str(sub_hits)[:80])
-
-# ---------- 拿掉 ----------
-other = "未提及柯美蘭參選黨代表的初衷（見自由時報報導）。"
-rep = "### 2. 盲點\n" + section(blue=LINE + other)
-hit = seen(rep, [CASES[0][2]])
-fixed, n = bs.remove_seen(rep, {h["sentence"] for h in hit})
-check("只拿掉有問題的那句", n == 1 and "各黨派合作" not in fixed and other in fixed)
-rep = section(blue=LINE)
-fixed, n = bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [CASES[0][2]])})
-check("整行都拿掉 → 改成「未能確認」", n == 1 and fixed == section(blue=bs.REMOVED_TEXT))
-rep = section(blue=LINE.replace("（見三立新聞報導）。", "。（見三立新聞報導）"))
-fixed, n = bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [CASES[0][2]])})
-check("出處在句號後面也一起拿掉", n == 1 and "三立" not in fixed, fixed[:60])
-check("沒有要拿掉的句子 → 一字不差", bs.remove_seen(rep, set()) == (rep, 0))
+check("AI 換行寫成次層清單也抓得到", len(seen(SUB, [CASES[0][2]])) == 1)
 
 P1 = "民進黨翻出黃國昌過去簽署「暫停死刑公開信」的紀錄（見自由時報報導）"
 P2 = "國民黨內部電話徵詢後25人反對讓出北市副議長給民眾黨的數據（見放言Fount Media報導）"
 T2 = art("中時新聞網", "硬起來！藍營25人反對讓出北市副議長")
-for name, body, want in (("後一點", f"{P1}，以及{P2}。", P1 + "。"), ("前一點", f"{P2}，以及{P1}。", P1 + "。")):
-    rep = section(blue=body)
-    fixed, n = bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [T2])})
-    check(f"一句寫兩點，只拿掉有問題的{name}", n == 1 and fixed == section(blue=want), fixed.split("\n")[0])
-QUOTE = "較少提及民進黨說「不放棄尋求跟各黨派合作可能性。會繼續努力」的說法（見三立新聞報導）。"
-rep = section(blue=QUOTE)
-check("引號裡的句號不切，不留殘文", bs.remove_seen(rep, {h["sentence"] for h in seen(rep, [CASES[0][2]])})[0]
-      == section(blue=bs.REMOVED_TEXT))
+two = seen(section(blue=f"{P1}，以及{P2}。"), [T2])
+check("一句寫兩點，只指出有問題的那一點", len(two) == 1 and P2 in two[0]["sentence"] and P1 not in two[0]["sentence"], str(two)[:80])
+check("局長、小內閣這類通稱加人名不算（12/19 晚報）", not seen(section(
+    green="較少提及李四川小內閣中留任多位侯友宜市府團隊成員、拔擢多位8年級生局長的細節（見知新聞報導）。"),
+    [art("鏡週刊Mirror Media", "黃國昌未入閣、最年輕局長30歲 李四川小內閣藏3大用人密碼")]))
+check("跨逗號的「未提出」也不算在說沒報", not seen(section(
+    green="泛綠媒體集中報導黨產爭議，國民黨未提出黨產清冊遭批，較少提及藍營主張的程序疑義（見聯合新聞網報導）。"),
+    [art("自由時報", "國民黨未提出黨產清冊遭批")]))
 
 # ---------- 提示詞資料三 ----------
 many = [art("自由時報", f"很長的標題{i}" + "字" * 50 + " - 自由時報") for i in range(30)] + [art("聯合新聞網", "藍營標題")]
@@ -156,32 +140,18 @@ def run_generate(outputs):
 
 
 r, info, calls = run_generate([full, "### 2. 盲點\n" + section()])
-check("重寫後改好 → rewritten，不用拿掉", info["status"] == "rewritten" and "blindspot_removed" not in info and len(calls) == 2
-      and "盲點不成立" in calls[1])
+check("重寫後改好 → rewritten", info["status"] == "rewritten" and len(calls) == 2 and "盲點不成立" in calls[1])
 r, info, calls = run_generate([full])
-check("重寫後仍矛盾 → 拿掉並留紀錄", info.get("blindspot_removed") == 1 and "各黨派合作" not in r and bs.REMOVED_TEXT in r
-      and info["status"] == "rewritten", str(info))
+check("重寫後仍矛盾 → 內容不動，標 flagged 並留紀錄", r.strip() == full.strip() and info["status"] == "flagged" and "udn" in str(info["issues"]), str(info))
 
-cite_same = full.replace("見三立新聞報導", "見聯合新聞網報導")
-r, info, calls = run_generate([cite_same])
-check("拿掉後，同一點引起的出處問題也不留", info["status"] == "rewritten" and "issues" not in info, str(info))
+# 重寫版改正了引述，但盲點還有問題：不可以選回有錯的第一版
 keep_ai = fx.check_consistency_ai, fx.API_KEY
-fx.check_consistency_ai = lambda *a: ([{"quote": "和報告差一個字的引述", "problem": "說話者矛盾", "source_says": "", "by": "ai", "kind": "quote"}], True)
+fx.check_consistency_ai = lambda rep, *a: ([{"quote": "絕對不讓步", "problem": "說話者矛盾", "source_says": "卓榮泰", "by": "ai",
+                                             "kind": "quote"}] if "蔣萬安說" in rep else [], True)
 fx.API_KEY = "測試用假值"
-r, info, calls = run_generate([full])
+r, info, calls = run_generate([section() + "蔣萬安說「絕對不讓步」。", full.replace(LINE, LINE + LINE) + "卓榮泰說「絕對不讓步」。"])
 fx.check_consistency_ai, fx.API_KEY = keep_ai
-check("和盲點無關的引述問題要留著（flagged）", info["status"] == "flagged" and info.get("blindspot_removed") == 1
-      and "差一個字" in str(info.get("issues")), str(info))
-conflict = ("【多方對照事實摘要】：綠委說「這是殺人又誅心」。\n\n" + full.replace(
-    "（見三立新聞報導）", "，藍委說「這是殺人又誅心」（見三立新聞報導）"))
-check("（前提）同一句引述在摘要和盲點寫成不同陣營", bool(fx.find_quote_conflicts(conflict)))
-r, info, calls = run_generate([conflict])
-check("矛盾隨盲點消失後，不再刪摘要裡正確的句子", "綠委說「這是殺人又誅心」" in r and info["status"] == "rewritten"
-      and info.get("blindspot_removed") == 1, str(info))
-former = full.replace("較少提及民進黨團", "較少提及民眾黨主席柯文哲批評民進黨團")
-r, info, calls = run_generate([former])
-check("職稱修正後，同一點盲點照樣拿得掉", info.get("blindspot_removed") == 1 and "各黨派合作" not in r, str(info))
-check("替代句通過必要欄位檢查", not [m for m in fx.find_missing_markers("### 2. x\n" + section(blue=bs.REMOVED_TEXT)) if "盲點" in m])
+check("盲點對照不會讓程式選回有錯的第一版", "卓榮泰說" in r and "蔣萬安說" not in r, str(info))
 
 # ---------- 快照 ----------
 history = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
