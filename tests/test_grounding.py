@@ -1,0 +1,61 @@
+# -*- coding: utf-8 -*-
+"""出處檢查（grounding.py）的離線測試：不連網路、不呼叫 AI。
+用法：python tests/run_tests.py；或 python tests/test_grounding.py <程式資料夾> <資料資料夾>"""
+import json
+import os
+import sys
+
+SRC, DATA = sys.argv[1], sys.argv[2]
+sys.path.insert(0, SRC)
+import grounding as g  # noqa: E402
+
+results = []
+
+
+def check(name, cond, detail=""):
+    results.append(bool(cond))
+    print(("✅" if cond else "❌"), name, "" if cond else detail)
+
+
+def kinds(rep, arts=(), exs=()):
+    return [(i["kind"], i["quote"]) for i in g.check_grounding(rep, list(arts), list(exs))["issues"]]
+
+
+ARTS = [{"source": "自由時報", "title": "國民黨發不出薪水 每月開銷約3,000萬元", "snippet": ""},
+        {"source": "中央社", "title": "全民防衛動員署副署長吳來益說明教召新制", "snippet": "12.50%的人受影響"}]
+PAGES = [{"source": "自由時報", "title": "國民黨發不出薪水", "excerpt": "每月開銷約3000萬元", "kind": "page"},
+         {"source": "聯合報", "title": "律師費", "excerpt": "前朝留下2700萬律師費", "kind": "page"}]
+
+# 數字
+check("找不到的數字會記錄", ("number", "8888萬") in kinds("月開銷8888萬。", ARTS))
+check("千分位和小數尾端的 0 視為同一個數字", kinds("月開銷3000萬元，12.5%受影響。", ARTS) == [])
+check("評分的（20/25分）和時間軸不算新聞數字",
+      kinds("- **具名來源（20/25分）**：說明\n- **🕒 傳播時間軸還原**：共99人", ARTS) == [])
+check("一位數不查", kinds("共5人出席。", ARTS) == [])
+# 出處
+check("數字只在別家內文：記成出處可疑（12/16 早報「2700萬」）",
+      any(k == "cite" and "2700萬" in q for k, q in kinds("月開銷高達2700萬（見自由時報報導）。", ARTS, PAGES)))
+check("被引媒體的內文有這個數字：不報", kinds("月開銷3000萬（見自由時報報導）。", ARTS, PAGES) == [])
+check("被引媒體沒抓到內文：不猜", kinds("律師費2700萬（見中央社報導）。", ARTS, PAGES) == [])
+check("媒體不在來源清單會記錄", ("cite", "見鏡週刊報導") in kinds("有人爆料（見鏡週刊報導）。", ARTS))
+check("「見各家皆如實報導」這類句子不當成媒體", kinds("未見明顯標題黨扭曲，各家皆如實報導。", ARTS) == [])
+# 職稱
+check("職稱和資料不同會記錄（12/16 午報吳來益）", ("title", "副總長吳來益") in kinds("動員署副總長吳來益表示。", ARTS))
+check("職稱相同不報", kinds("動員署副署長吳來益表示。", ARTS) == [])
+check("資料沒寫職稱不猜", kinds("立委王小明表示。", [{"source": "中央社", "title": "王小明：會再討論"}]) == [])
+check("前立委不報", kinds("前立委吳來益表示。", ARTS) == [])
+check("職稱後面不是人名不報", kinds("副議長選舉未定。", [{"source": "中央社", "title": "議長選舉未定"}]) == [])
+# 快照與格式
+hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
+runs = [g.check_grounding(e["report"], e["sources"], []) for e in hist]
+check("快照 30 期都能跑，欄位齊全", all({"mode", "numbers", "cites", "counts", "issues"} <= set(r) for r in runs))
+check("只記錄模式", all(r["mode"] == "record" for r in runs))
+check("快照：職稱、出處誤報很少（30 期合計 3 個以下）", sum(r["counts"]["title"] + r["counts"]["cite"] for r in runs) <= 3,
+      str([r["issues"] for r in runs if r["counts"]["title"] + r["counts"]["cite"]]))
+check("空報告、沒有來源不會出錯", g.check_grounding("", [], [])["issues"] == [])
+check("Summary 行：正常和失敗都寫得出來", "出處檢查" in g.summary_line(runs[0]) and "未完成" in g.summary_line({"error": "x"}))
+src = open(os.path.join(SRC, "fetch_and_analyze.py"), encoding="utf-8").read()
+check("主流程有接上，而且出錯不擋報告", "grounding.check_grounding(report_md" in src and '"grounding": grounding_info' in src)
+
+print(f"=== test_grounding：{sum(results)}/{len(results)} 通過")
+sys.exit(0 if all(results) else 1)

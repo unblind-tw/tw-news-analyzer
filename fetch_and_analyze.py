@@ -12,6 +12,8 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 import requests
 
+import grounding
+
 API_KEY = os.environ.get("GEMINI_API_KEY")
 TW_TZ = timezone(timedelta(hours=8))
 DATA_FILE = "news_history.json"
@@ -2001,6 +2003,14 @@ def main():
         print(f"第 1 段表格有 {table_rows_fixed} 列的上榜媒體改成依媒體光譜分組")
     table_note = f"{table_rows_fixed} 列" + (f"；拿掉照抄的分組清單 {leak_removed} 行" if leak_removed else "")
 
+    # 20261226：出處檢查（數字、職稱、「見○○報導」有沒有本期資料佐證），先只記錄、不擋報告
+    try:
+        grounding_info = grounding.check_grounding(report_md, topic_articles, fulltext_excerpts)
+    except Exception as e:  # noqa: BLE001  檢查本身出錯不影響本期報告
+        print(f"⚠️ 出處檢查未完成：{e}")
+        grounding_info = {"mode": "record", "error": str(e)[:120]}
+    grounding_line = grounding.summary_line(grounding_info)
+
     now_tw = datetime.now(TW_TZ)
     period = current_period  # 以開始執行的時段為準，與上方防重複檢查一致
 
@@ -2028,6 +2038,7 @@ def main():
         "excerpt_count": len(fulltext_excerpts),
         "fetch_stats": dict(FETCH_STATS),
         "consistency": consistency,
+        "grounding": grounding_info,
         "report": report_md,
         "sources": compact_sources
     }
@@ -2053,6 +2064,7 @@ def main():
             relevance_line,
             f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
             f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+            grounding_line,
             f"- 表格上榜媒體依光譜改寫：{table_note}",
             roles_line,
             f"- 缺少的必要欄位：{'、'.join(find_missing_markers(report_md)) or '無'}",
@@ -2092,6 +2104,7 @@ def main():
         relevance_line,
         f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
         f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+        grounding_line,
         f"- 表格上榜媒體依光譜改寫：{table_note}",
         roles_line,
         f"- 非繁體字（不在 Big5）：{'、'.join(find_non_traditional_chars(report_md)) or '無'}",
