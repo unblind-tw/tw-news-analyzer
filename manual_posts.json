@@ -1,6 +1,23 @@
 {
  "posts": [
   {
+   "request_id": "S04-20261226-dry",
+   "kind": "幕後文",
+   "at": "2026-12-26 10:34",
+   "dry_run": true,
+   "text_sha": "910005f168ca2bfa",
+   "topic_tag": "SideProject",
+   "weight": {
+    "main": 407,
+    "reply": 115
+   },
+   "status": "dry_run_ok",
+   "main": {},
+   "reply": {},
+   "errors": [],
+   "insights": "可以讀：views=152、likes=0、replies=1、reposts=0、quotes=0"
+  },
+  {
    "request_id": "S04-20261219",
    "kind": "幕後文",
    "at": "2026-12-19 22:01",
