@@ -1666,12 +1666,20 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
 
     while calls < 3:
         calls += 1
-        raw_report = call_gemini(
-            analysis_prompt + feedback,
-            model=ANALYSIS_MODEL,
-            thinking_budget=ANALYSIS_THINKING_BUDGET,
-            max_output_tokens=ANALYSIS_MAX_OUTPUT_TOKENS
-        )
+        try:
+            raw_report = call_gemini(
+                analysis_prompt + feedback,
+                model=ANALYSIS_MODEL,
+                thinking_budget=ANALYSIS_THINKING_BUDGET,
+                max_output_tokens=ANALYSIS_MAX_OUTPUT_TOKENS
+            )
+        except Exception as e:  # noqa: BLE001
+            if valid is None:
+                raise
+            # 重寫時 Gemini 失敗：第一版格式完整，照樣採用，不可以整期缺刊
+            print(f"⚠️ 重寫時呼叫失敗（{e}），改用前一版")
+            rewritten = False
+            break
         report_md = sanitize_report(raw_report)
         if len(raw_report) - len(report_md) > 2000:
             print(f"⚠️ 偵測到 AI 輸出暴衝空白，已清除 {len(raw_report) - len(report_md):,} 個字元")
@@ -1712,6 +1720,12 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
 
     report_md, missing, issues, ai_done = valid
     info = {"status": "ok", "ai_checked": ai_done}
+    # 盲點對照只留在自己的欄位：flagged 會讓英文版登「誰說了什麼可能不一致」的警語、LINE 每週精選跳過這一期
+    blindspot_left = [it["problem"][:140] for it in issues if it.get("kind") == "blindspot_seen"]
+    if blindspot_left:
+        print(f"⚠️ 仍有 {len(blindspot_left)} 點盲點和同陣營的報導矛盾，只留紀錄")
+        info["blindspot_left"] = blindspot_left[:3]
+        issues = [it for it in issues if it.get("kind") != "blindspot_seen"]
     if any(it.get("kind") == "score" for it in issues):
         # 最後手段：評分仍有誤，把超過 25 的分項改成 25、總分改成四項加總
         fixed = fix_scores(report_md)

@@ -142,7 +142,25 @@ def run_generate(outputs):
 r, info, calls = run_generate([full, "### 2. 盲點\n" + section()])
 check("重寫後改好 → rewritten", info["status"] == "rewritten" and len(calls) == 2 and "盲點不成立" in calls[1])
 r, info, calls = run_generate([full])
-check("重寫後仍矛盾 → 內容不動，標 flagged 並留紀錄", r.strip() == full.strip() and info["status"] == "flagged" and "udn" in str(info["issues"]), str(info))
+check("重寫後仍矛盾 → 內容不動、只留紀錄，不標 flagged", r.strip() == full.strip() and info["status"] == "rewritten" and "issues" not in info
+      and "udn" in str(info["blindspot_left"]), str(info))
+
+
+
+def boom(prompt, **k):
+    if "盲點不成立" in prompt:
+        raise RuntimeError("Gemini 429")
+    return full
+
+
+keep = fx.call_gemini, fx.validate_report, fx.find_missing_markers
+fx.call_gemini, fx.validate_report, fx.find_missing_markers = boom, lambda r: "", lambda r: []
+try:
+    r, info = fx.generate_report("提示", "", "", texts, "")
+except RuntimeError as e:
+    r, info = "", {"error": str(e)}
+fx.call_gemini, fx.validate_report, fx.find_missing_markers = keep
+check("重寫時 Gemini 失敗 → 採用第一版，不缺刊", r.strip() == full.strip() and info["status"] == "ok" and info["blindspot_left"], str(info)[:80])
 
 # 重寫版改正了引述，但盲點還有問題：不可以選回有錯的第一版
 keep_ai = fx.check_consistency_ai, fx.API_KEY

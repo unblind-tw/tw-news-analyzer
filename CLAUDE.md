@@ -14,7 +14,7 @@
 |---|---|
 | fetch_and_analyze.py | 早中晚報：選題、抓 Google／Bing 新聞、呼叫 Gemini 分析，寫入 news_history.json |
 | grounding.py | 出處檢查：報告的數字、職稱、「見○○報導」和本期抓到的資料比對，結果存在每期的 grounding 欄位。2026-12-26 起**只記錄、不擋報告** |
-| blindspot.py | 盲點對照：把各陣營全部標題分開給 AI，並用程式比對「說某陣營看不到、其實同陣營有報」的句子；抓到就附證據退回重寫一次，仍矛盾只留紀錄（consistency 標 flagged），不自動刪句 |
+| blindspot.py | 盲點對照：把各陣營全部標題分開給 AI，並用程式比對「說某陣營看不到、其實同陣營有報」的句子；抓到就附證據退回重寫一次，仍矛盾只留紀錄（consistency 的 blindspot_left），不自動刪句 |
 | english_edition.py、glossary_en.json | 英文版：從中文報告產生英文版，寫入 news_history_en.json；glossary 是人名與用詞對照表 |
 | media_spectrum.json | 媒體光譜（藍／綠／白／公媒商業），官網、英文版、LINE 機器人共用 |
 | app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |
