@@ -72,6 +72,23 @@ check("媒體別名：用主流程的比對不誤報",
 check("聯合報＝聯合新聞網＝UDN",
       kinds("有人說（見聯合報報導）。", [{"source": "聯合新聞網", "title": "x"}]) == []
       and kinds("有人說（見UDN報導）。", [{"source": "聯合新聞網", "title": "x"}]) == [])
+two = [{"source": "自由時報", "title": "a", "excerpt": "月開銷3000萬元", "kind": "page"},
+       {"source": "聯合報", "title": "b", "excerpt": "2700萬律師費", "kind": "page"}]
+check("出處寫在句號後面：配到正確的句子",
+      kinds("月開銷3000萬。（見自由時報報導）律師費2700萬。（見聯合報報導）", [], two) == []
+      and any(k == "cite" for k, _ in kinds("律師費2700萬。（見自由時報報導）", [], two)))
+check("「報導者」是媒體名，不會切掉",
+      kinds("共2700萬（見自由時報、報導者報導）。", [], two + [{"source": "報導者", "title": "c", "excerpt": "2700萬", "kind": "page"}]) == [])
+check("一個括號寫兩次報導：兩家都查",
+      ("cite", "見鏡週刊報導") in kinds("有人說（見自由時報報導、鏡週刊報導）。", [], two))
+check("前台北市長不拿來比對", kinds("部長柯文哲說。", [{"source": "中央社", "title": "前台北市長柯文哲受訪"}]) == [])
+check("兼職常見的職稱不比對", kinds("發言人吳來益說，議長吳來益說。", [{"source": "中央社", "title": "議員吳來益受訪"}]) == [])
+check("「市長連任成功」不當成人名", kinds("市長連任成功。", [{"source": "中央社", "title": "議長連任成功"}]) == [])
+check("有空格、多、成的寫法都認得",
+      kinds("共3000萬元、2700萬元、60%、45%。",
+            [{"source": "中央社", "title": "3,000 萬元 2700多萬元 6成民眾 四成五"}]) == [])
+check("中文逗號不會把兩個數字黏起來",
+      kinds("去年的2026，120人未投票。", [{"source": "中央社", "title": "120人未投票"}]) == [])
 # 快照與格式
 hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
 runs = [g.check_grounding(e["report"], e["sources"], [], fa.same_outlet) for e in hist]

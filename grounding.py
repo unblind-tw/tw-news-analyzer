@@ -4,7 +4,7 @@
 2026-12-26 起先「只記錄、不擋報告」：結果存在每期的 grounding 欄位，累積後和品質稽核對照，
 誤報夠少才考慮退回重寫。不呼叫 AI、不連網路。
 
-抓三種問題（寧可少報）：
+抓三種問題（寧可少報；立委、發言人、主席等常兼任的職稱不比對）：
 - number：報告寫的「數字＋單位」，本期所有標題、導言、摘錄都找不到同一個數字。
 - title ：資料裡這個人的職稱只有別種寫法，報告卻寫成另一個職稱（例：資料寫「副署長吳來益」，報告寫「副總長吳來益」）。
 - cite  ：「見○○報導」的媒體不在本期來源清單；或同一句的數字只出現在別家媒體的內文，被引的那家抓到的內文沒有。
@@ -14,10 +14,11 @@
 import re
 
 UNITS = "元|%|席|票|人|名|歲|件|架|艘|公里|公噸|坪|戶"
-CITE_RE = re.compile(r"[（(]見([^（）()。\n]{2,60}?)(?:等)?報導")
+CITE_RE = re.compile(r"[（(]見([^（）()。\n]{2,80})[）)]")
 # 常見姓氏：職稱後面接的三個字，第一個字是姓氏才當人名（避免「議長選舉未」）
 SURNAMES = set("陳林黃張李王吳劉蔡楊許鄭謝郭洪曾邱廖賴周徐蘇葉莊呂江何蕭羅高潘簡朱鍾游詹胡施沈余盧趙梁柯顏翁魏孫戴范方宋鄧杜侯曹薛傅丁卓馬溫董藍石蔣唐馮姚連康姜古童湯白涂尤巫韓龔嚴程孔倪歐阮管邵柳鄒伍牛瞿苗駱雷")
-SENT_RE = re.compile(r"[^。；\n]+[。；]?")
+# 出處常寫在句號後面：「事實。（見○○報導）」，要算在同一句
+SENT_RE = re.compile(r"[^。；\n]+(?:[。；](?:\s*[（(]見[^（）()\n]*[）)][。；]?)?)?")
 # 長的在前：「副署長」要比「署長」先比到
 TITLES = sorted([
     "副總統", "總統", "行政院副院長", "行政院長", "立法院副院長", "立法院長", "副院長", "院長", "秘書長", "副秘書長",
@@ -27,22 +28,22 @@ TITLES = sorted([
     "檢察官", "法官", "檢察總長", "董事長", "總經理", "里長", "醫師",
 ], key=len, reverse=True)
 TITLE_RE = re.compile("|".join(TITLES))
+# 只比對這些「一個人通常只會有一個」的首長職稱；立委、議員、發言人、主席等常常兼任，不比
+EXCLUSIVE = {"總統", "副總統", "行政院長", "行政院副院長", "立法院長", "立法院副院長", "院長", "副院長", "部長", "次長", "政務次長",
+             "常務次長", "署長", "副署長", "局長", "副局長", "處長", "參謀總長", "副參謀總長", "檢察總長", "總長", "副總長",
+             "主任委員", "副主任委員", "主委", "副主委", "市長", "副市長", "縣長", "副縣長", "議長", "副議長"}
 # 同一個職位的不同寫法，不算不一樣
-SAME = [{"主任委員", "主委"}, {"副主任委員", "副主委"}, {"主席", "黨主席"}, {"總統", "主席"}, {"總統", "黨主席"},
+SAME = [{"主任委員", "主委"}, {"副主任委員", "副主委"},
         {"院長", "行政院長"}, {"院長", "立法院長"}, {"副院長", "行政院副院長"}, {"副院長", "立法院副院長"},
-        {"次長", "政務次長"}, {"次長", "常務次長"}, {"總長", "參謀總長"}, {"總長", "檢察總長"}, {"副總長", "副參謀總長"},
-        {"議員", "市議員"}, {"議員", "縣議員"},
-        # 兼職：議長也是議員，黨團幹部也是立委
-        {"議長", "議員"}, {"議長", "市議員"}, {"議長", "縣議員"}, {"副議長", "議員"}, {"副議長", "市議員"}, {"副議長", "縣議員"},
-        {"立委", "委員"}, {"立委", "總召"}, {"立委", "副總召"}, {"立委", "幹事長"}, {"立委", "書記長"},
-        {"委員", "總召"}, {"委員", "幹事長"}, {"委員", "書記長"}]
-FORMER_RE = re.compile(r"(?:(?<![日目先之以稍])(?<!早)前|前任|時任|曾任|卸任|準|代理)$")
+        {"次長", "政務次長"}, {"次長", "常務次長"}, {"總長", "參謀總長"}, {"總長", "檢察總長"}, {"副總長", "副參謀總長"}]
+# 「前台北市長」「前民眾黨主席」：前和職稱之間可以夾機關、縣市名
+FORMER_RE = re.compile(r"(?:(?<![日目先之以稍早])前[一-鿿]{0,6}|前任[一-鿿]{0,6}|時任[一-鿿]{0,6}|曾任[一-鿿]{0,6}|卸任|準|代理)$")
 # 姓氏開頭但不是人名的詞（「議長藍白合作」）
-NOT_NAME_RE = re.compile(r"^(?:藍[白綠營委軍]|江山|高[層度]|王牌|黃[牌金]|白[營委])")
+NOT_NAME_RE = re.compile(r"^(?:藍[白綠營委軍]|江山|高[層度]|王牌|黃[牌金]|白[營委]|連[任署線續同]|施[政壓]|高[票喊調雄]|游說|程序|管[理制]|石油|方[案式面]|溫[和情]|歐[盟洲美]|湯匙)")
 MAX_PER_KIND = {"title": 4, "cite": 4, "number": 6}
 
 
-_FULL = str.maketrans("０１２３４５６７８９．，％", "0123456789.,%")
+_FULL = str.maketrans("０１２３４５６７８９．％", "0123456789.%")
 _CN = {"零": 0, "〇": 0, "一": 1, "二": 2, "兩": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
 _SMALL = {"十": 10, "百": 100, "千": 1000}
 _BIG = {"萬": 10 ** 4, "億": 10 ** 8, "兆": 10 ** 12}
@@ -51,7 +52,10 @@ VALUE_RE = re.compile(r"(?:\d+(?:\.\d+)?[千百]?[兆億萬]?)+|[零〇一二兩
 
 def _norm(text):
     """全形數字轉半形、拿掉千分位。"""
-    return re.sub(r"(?<=\d),(?=\d{3})", "", (text or "").translate(_FULL))
+    text = (text or "").translate(_FULL)
+    text = re.sub(r"(?<![\d,，])\d{1,3}(?:[,，]\d{3})+(?!\d)", lambda m: re.sub("[,，]", "", m.group(0)), text)
+    text = re.sub(r"(?<=[\d千百萬億兆])\s*[多餘]?\s*(?=[千百萬億兆])", "", text)  # 「2,000 萬」「2700多萬」
+    return re.sub(r"(?<=[萬億兆])\s+(?=\d)", "", text)
 
 
 def _value(token):
@@ -76,7 +80,13 @@ def _value(token):
 
 def _values(text):
     """一段文字裡所有數字的數值。"""
-    return {v for v in (_value(m.group(0)) for m in VALUE_RE.finditer(_norm(text))) if v is not None}
+    text = _norm(text)
+    out = {v for v in (_value(m.group(0)) for m in VALUE_RE.finditer(text)) if v is not None}
+    # 「4成」「四成五」＝40%、45%
+    digit = {**_CN, **{str(n): n for n in range(10)}}
+    for m in re.finditer(r"(?<![\d.])([\d一二兩三四五六七八九])成([\d一二三四五六七八九])?", text):
+        out.add(float(digit[m.group(1)] * 10 + (digit[m.group(2)] if m.group(2) else 0)))
+    return out
 
 
 def _numbers(text):
@@ -124,7 +134,7 @@ def find_title_mismatch(body, source_text):
     issues, seen = [], set()
     for m in TITLE_RE.finditer(body):
         title, start = m.group(0), m.start()
-        if FORMER_RE.search(body[:start]):
+        if title not in EXCLUSIVE or FORMER_RE.search(body[max(0, start - 12):start]):
             continue
         name = re.match(r"[一-鿿]{3}", body[m.end():m.end() + 3])
         if not name:
@@ -136,7 +146,7 @@ def find_title_mismatch(body, source_text):
             continue
         seen.add((title, name))
         near = _titles_near(name, source_text)
-        if near and not any(_same_title(title, t) for t in near):
+        if near and near <= EXCLUSIVE and not any(_same_title(title, t) for t in near):
             issues.append({"kind": "title", "quote": f"{title}{name}", "problem": f"本期資料寫的是{'、'.join(sorted(near))}"})
     return issues
 
@@ -145,7 +155,12 @@ def _cited(text):
     """「見A、B報導」→ [A, B]"""
     out = []
     for m in CITE_RE.finditer(text):
-        out += [x.strip() for x in re.split(r"[、，,及與和]|以及", m.group(1)) if x.strip()]
+        if not re.search(r"報導(?!者)", m.group(1)):
+            continue
+        for x in re.split(r"[、，,及與和]|以及", m.group(1)):
+            x = re.sub(r"(?:等)?(?:媒體)?(?:的)?(?:報導(?!者).*)?$", "", x.strip()).removeprefix("見").strip()
+            if len(x) >= 2:
+                out.append(x)
     return out
 
 
