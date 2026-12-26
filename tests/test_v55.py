@@ -37,8 +37,8 @@ check("CURRENT ROLES：卓榮泰＝current Premier", "- Cho Jung-tai: current Pr
 check("CURRENT ROLES：柯文哲＝founder and former chair、不是現任", "- Ko Wen-je: Taiwan People's Party (TPP) founder and former chair — NOT the current holder" in ctx)
 check("CURRENT ROLES：本期沒出現的人不列", "Cheng Li-wun" not in ctx and "Han Kuo-yu" not in ctx)
 check("CURRENT ROLES：沒人時有說明", "none of the listed" in ee.roles_context_en({"report": "無關", "sources": []}, gl, roles, TODAY))
-ctx_late = ee.roles_context_en(entry, gl, roles, "2027-01-01")
-check("過了 review_by（行政院長 12/31）就不寫現任", "Cho Jung-tai" not in ctx_late and "Huang Kuo-chang: current TPP chair" in ctx_late, ctx_late)
+ctx_late = ee.roles_context_en(entry, gl, roles, "2027-01-21")
+check("過了 review_by（行政院長 1/20）就不寫現任", "Cho Jung-tai" not in ctx_late and "Huang Kuo-chang: current TPP chair" in ctx_late, ctx_late)
 
 def probs(t, today=TODAY):
     return ee.role_problems_en(t, gl, roles, today)
@@ -54,7 +54,7 @@ for t, who in [("KMT chairman Eric Chu said", "Eric Chu"), ("Premier Lai Ching-t
                ("President Hsiao Bi-khim", "Hsiao Bi-khim"), ("Kuomintang (KMT) chairwoman Lu Shiow-yen", "Lu Shiow-yen")]:
     if any(x["en"] == who for x in gl["people"]):
         check(f"抓到：{t}", probs(t) and who in probs(t)[0], probs(t))
-check("過了 review_by：1/1 寫 Premier Lai Ching-te 不檢查", not probs("Premier Lai Ching-te said", "2027-01-01"))
+check("過了 review_by：1/21 寫 Premier Lai Ching-te 不檢查", not probs("Premier Lai Ching-te said", "2027-01-21"))
 check("同一個錯只列一次", len(probs(bad + " " + bad)) == 1)
 
 # validate 會把 role 問題放進退回清單（用 12/15 早報的英文版當 AI 輸出）

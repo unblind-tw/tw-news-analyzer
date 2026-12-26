@@ -48,10 +48,10 @@ check("黨籍：黃國昌、江和樹是民眾黨", fx.PEOPLE_PARTY.get("黃國�
 
 act, stale = fx.active_positions("2026-12-15")
 check("12/15：8 個職位都有效", len(act) == len(roles["positions"]) and not stale, f"{len(act)}/{len(stale)}")
-act2, stale2 = fx.active_positions("2027-01-01")
-check("1/1：行政院長、行政院發言人過期不檢查", {p["position"] for p in stale2} == {"行政院長", "行政院發言人"},
+act2, stale2 = fx.active_positions("2027-01-21")
+check("1/21：行政院長、行政院發言人過期不檢查", {p["position"] for p in stale2} == {"行政院長", "行政院發言人"},
       "、".join(p["position"] for p in stale2))
-check("過期職位不檢查（1/1 寫別人當行政院長不報錯）", not fx.find_role_problems("行政院長賴清德", "2027-01-01")
+check("過期職位不檢查（1/21 寫別人當行政院長不報錯）", not fx.find_role_problems("行政院長賴清德", "2027-01-21")
       and fx.find_role_problems("行政院長賴清德", "2026-12-15"))
 
 # ---------- 2. 提示詞人物清單 ----------
@@ -62,7 +62,7 @@ check("清單：柯文哲 寫創黨主席（前主席）", "柯文哲：民眾�
 check("清單：江和樹 只有黨籍", "- 江和樹：民眾黨（當事人表態用 ⬜）" in ctx)
 check("清單：每人只列一次", len(ctx.splitlines()) == 4, str(len(ctx.splitlines())))
 check("清單：沒人時有提示", fx.roles_context("沒有任何人名") == "（本期資料沒有對照表裡的人物）")
-ctx_late = fx.roles_context("卓榮泰", "2027-01-01")
+ctx_late = fx.roles_context("卓榮泰", "2027-01-21")
 check("清單：過期職位不寫現任", "現任行政院長" not in ctx_late and "民進黨" in ctx_late, ctx_late)
 
 # ---------- 3. 當事人陣營符號 ----------
