@@ -30,6 +30,9 @@ FILLED = rg.TEMPLATE.replace("（目前這一版的 commit，至少 7 碼）", S
 check("空白範本、只填 commit 的範本都不會通過", rg.problems(rg.TEMPLATE, SHA) and len(rg.problems(FILLED, SHA)) == 2)
 check("發現寫成縮排清單也通過", rg.problems(OK.replace("發現與處理：沒有發現", "發現與處理：\n  - 修了 A\n  - 修了 B"), SHA) == [])
 check("只改 md 不用審查", not rg.needs_review(["README.md", "docs/a.md"]))
+wf = open(os.path.join(ROOT, ".github/workflows/claude_automerge.yml"), encoding="utf-8").read()
+check("流程列檔名時不跳脫中文（中文檔名的 .md 才會免審）",
+      wf.count("core.quotePath=false diff --name-only --no-renames") == 2 and not rg.needs_review(["docs/說明.md"]))
 check("有程式就要審查", rg.needs_review(["README.md", "app.py"]) and rg.needs_review([".github/workflows/x.yml"]))
 check("規則檔要審查", all(rg.needs_review([f]) for f in ("CLAUDE.md", "REVIEW.md", ".claude/skills/verify/SKILL.md")))
 check("讀不到檔案清單時要審查", rg.needs_review([]))

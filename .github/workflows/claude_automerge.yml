@@ -54,7 +54,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          CHANGED=$(git diff --name-only --no-renames "$BASE"..."$HEAD_SHA"); export CHANGED
+          CHANGED=$(git -c core.quotePath=false diff --name-only --no-renames "$BASE"..."$HEAD_SHA"); export CHANGED
           # 內文讀目前最新的，不用事件當時的（重跑舊的執行時，審查結果可能已經改了）
           PR_BODY=$(gh pr view "$PR" -R "$REPO" --json body -q .body); export PR_BODY
           # 關卡程式用 main 上的；main 還沒有時才用 PR 裡的。
@@ -108,7 +108,7 @@ jobs:
             echo "PR 目前狀態是「$state」，這次不合併"; exit 0
           fi
           # 可能等了很久才輪到合併：再確認一次審查結果沒有被改掉
-          CHANGED=$(git diff --name-only --no-renames "$BASE"..."$HEAD_SHA") \
+          CHANGED=$(git -c core.quotePath=false diff --name-only --no-renames "$BASE"..."$HEAD_SHA") \
             PR_BODY=$(gh pr view "$PR" -R "$REPO" --json body -q .body) \
             python3 "$RUNNER_TEMP/review_gate.py"
           gh pr merge "$PR" -R "$REPO" --squash --delete-branch \
