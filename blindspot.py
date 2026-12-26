@@ -41,9 +41,10 @@ _LACK_RE = re.compile(r"較少|較為淡化|淡化|漏掉|漏了|忽略|省略|�
                       r"(?:提|報導|呈現|詳述|說明|著墨|探討|強調|聚焦|整理|觸及|納入|交代|見)")
 # 說「有報什麼」的寫法
 _DESCRIBE_RE = re.compile(r"聚焦|關注於|多關注|多集中|著重|著墨於|多強調|僅強調|僅由|側重|只會看到|只看到|帶過")
-_OWN_MEDIA_RE = {"blue": re.compile(r"(?:泛藍|藍白|藍營|藍媒|泛白|白營)[^，；]{0,8}(?:媒體|報導|陣營)"),
-                 "green": re.compile(r"(?:泛綠|綠營|綠媒)[^，；]{0,8}(?:媒體|報導|陣營)")}
-# 「泛綠媒體集中報導○○未提出清冊」：先出現報導動詞，後面的「未」是新聞內容，不是在說沒報
+_OWN_MEDIA_RE = {"blue": re.compile(r"(?:泛藍|藍白|藍營|藍媒|泛白|白營)[^，；]{0,8}?(?:媒體|報導|陣營)"),
+                 "green": re.compile(r"(?:泛綠|綠營|綠媒)[^，；]{0,8}?(?:媒體|報導|陣營)")}
+# 「泛綠媒體集中報導○○未提出清冊」：報導動詞後面隔了新聞內容才出現的「未」，不是在說沒報；
+# 「泛綠媒體報導較少提及」緊接著（最多隔 2 個字）才是
 _REPORT_VERB_RE = re.compile(r"報導|聚焦|關注|集中|強調|點出|批評|著重|著墨|側重|描述|引述|質疑|指出")
 _PUNCT_RE = re.compile(r"[\W_]+")
 _SENTENCE_RE = re.compile(r"[。！？!?\n]")
@@ -142,7 +143,7 @@ def _claim_text(point, camp):
         plain = _QUOTED_RE.sub("", clause)
         own, lack = _OWN_MEDIA_RE[camp].search(plain), _LACK_RE.search(plain)
         verb = own and _REPORT_VERB_RE.search(plain, own.end())
-        if lack and not (verb and verb.start() < lack.start()):
+        if lack and not (verb and lack.start() - verb.end() > 2):
             claiming = True
         elif own or _DESCRIBE_RE.search(plain):
             claiming = False
