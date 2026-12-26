@@ -1,0 +1,285 @@
+{
+ "id": "20261227_0746",
+ "date_str": "2026-12-27 07:46",
+ "period": "早報",
+ "topic": "盧秀燕 藍白合",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 2
+  },
+  "google": 34,
+  "bing": [
+   8,
+   11
+  ],
+  "bing_new": 10,
+  "relevant": 44,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 12,
+  "tried": 11,
+  "page": 7,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 5,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "report": "### 🎯 本時段焦點政治議題：盧秀燕 藍白合\n**【多方對照事實摘要】**：前台中市長盧秀燕啟動「聽台灣之旅」首站回故鄉基隆拜會跨黨派人士，表態總統立委提名宜早不宜晚，並強調藍白合與在野整合是正確道路，雖面臨議長選舉跑票等摩擦仍須堅定決心，同時證實獲AIT邀請訪美並籌組台北辦公室，引發各界對2028總統大選布局的高度關注。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以盧秀燕啟動聽台灣之旅定調2028與在野整合\n**【當事人表態對照】**：\n- 🟦 盧秀燕：總統立委提名宜早不宜晚，藍白合是正確道路，國民黨重返執政需掌握民意、團結與勇敢。\n- 🟦 謝國樑：基隆為藍白合良好示範區，與副市長邱佩琳跨黨派合作無間獲市民認同。\n- 🟦 柯志恩：建議有意參選2028者應於農曆年後大方表態，以利研擬選戰策略。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、風傳媒、聯合影音、經濟日報、TVBS新聞網|聚焦盧秀燕強調「我走在藍白合正確路上」與重返執政三關鍵，如聯合新聞網引述其言「藍白合是絕對正確道路，我就走在這條路上」。|盧秀燕具備跨黨派整合能力與總統大選氣勢，在野唯有堅定團結才能重返執政。|\n|泛綠傾向|自由時報、Newtalk新聞、三立新聞、民視新聞網、鏡週刊Mirror Media|關注議長選舉跑票風波與藍白摩擦，如三立新聞與民視新聞網提及黨中央撂話黨紀開除時，盧秀燕回應「不只國民黨有…」。|藍白合作裂痕不斷且內部潛藏焦慮，盧秀燕的佈局能否成功仍充滿變數與挑戰。|\n|公媒／通訊社與商業綜合|鏡新聞、中華新聞雲、知新聞、NOWnews今日新聞、理財周刊、上報、壹蘋新聞網、公視新聞網、元丰傳媒、澳門日報|平實記錄盧秀燕基隆行程，如中華新聞雲報導其證實獲AIT邀請訪美與籌組台北辦公室。|盧秀燕正逐步跨足國際外交與全國布局，聽台灣之旅實為角逐2028的起手式。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對「藍白合面臨議長選舉摩擦」一事，泛藍傾向的聯合新聞網同時帶入蔣萬安與盧秀燕的說法，強調在野應積極協調並堅定走在正確道路上（見聯合新聞網報導）；泛綠傾向的三立新聞與民視新聞網則聚焦於各地議會跑票風波與黨中央開除黨紀的危機，凸顯藍白合作不順的矛盾（見三立新聞、民視新聞網報導）。\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：本時段由泛藍陣營主導議題設定，藉由盧秀燕展開「聽台灣之旅」首站基隆的行程，成功將焦點拉抬至2028大選與藍白合路線的檢驗，綠媒則側重於內部跑票與摩擦以凸顯在野整合的難度。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：部分泛綠報導較少提及盧秀燕同時獲AIT邀請訪美及具體籌組台北辦公室的完整國安與外事布局規劃（見公視新聞、知新聞報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月26日上午10點由聯合新聞網率先發布盧秀燕喊出重返執政與走在藍白合道路上的報導；隨後中午至下午各大商業、公媒與泛綠媒體紛紛跟進報導基隆首站談話與「宜早不宜晚」的表態；下午至傍晚風傳媒、UDN與各電視台則針對藍白摩擦與2028潛在人選進行深度評論。\n- **🔗 真正消息源頭判定**：此波新聞源自前台中市長盧秀燕於2026年12月26日在基隆展開「聽台灣之旅」首站受訪時的公開談話。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於2028大選表態與藍白合口號時，皆未具體說明立委補選（如彰化選區）與各地方議會正副議長選舉中，民眾黨與國民黨基層黨部實際的利益分配與提名協調機制將如何克服法規與地方派系阻礙。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法皆來自盧秀燕本人公開受訪、謝國樑及地方立委的具名發言。\n  - **跨陣營共識（20/25分）**：盧秀燕談話內容獲各陣營媒體共同證實，但在解讀上略有立場差異。\n  - **具體數據與文本（25/25分）**：報導明確指出時程（距2028剩1年多）、行程規劃與具體人名。\n  - **單一來源風險控管（20/25分）**：綜合多家不同光譜媒體現場採訪，無過度依賴單一獨家之風險。\n  - **查證結論**：盧秀燕啟動聽台灣之旅、主張藍白合及「宜早不宜晚」為已確認事實；至於2028最終提名機制與藍白合能否實質整合，則屬於政黨角力與各界推論。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "盧秀燕喊國民黨重返執政：我走在藍白合正確路上 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9964016",
+   "time_str": "2026-12-26 10:08",
+   "timestamp": 1798250880.0
+  },
+  {
+   "source": "中華新聞雲",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕聽台灣之旅 首站抵基隆 - 中華新聞雲",
+   "link": "https://www.cdns.com.tw/articles/1511533",
+   "time_str": "2026-12-26 12:51",
+   "timestamp": 1798260660.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "2028人選何時出爐？盧秀燕喊宜早不宜晚 籲堅持藍白合 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-26/1078861",
+   "time_str": "2026-12-26 14:52",
+   "timestamp": 1798267953.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／「聽台灣之旅」首站基隆 盧秀燕：藍白合是正確的道路 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9963602",
+   "time_str": "2026-12-26 15:28",
+   "timestamp": 1798270080.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "盧秀燕曝受美國邀請訪問 強調：2028提名宜早不宜遲、藍白合是正確道路 - 知新聞",
+   "link": "https://www.knews.com.tw/news/2B573C5304F5DB52880D4DF666024D5C",
+   "time_str": "2026-12-26 15:40",
+   "timestamp": 1798270800.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "盧秀燕「聽台灣」首站回娘家基隆！認了2028人選宜早不宜晚 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903847",
+   "time_str": "2026-12-26 15:49",
+   "timestamp": 1798271353.0
+  },
+  {
+   "source": "理財周刊",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕啟動「聽台灣之旅」 籲藍白合「絕對是一條正確的道路」 - 理財周刊",
+   "link": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/274180",
+   "time_str": "2026-12-26 15:58",
+   "timestamp": 1798271880.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "正副議長選舉爆跑票「黨中央撂話黨紀開除」！盧秀燕：不只國民黨有… - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zdG1xUVRiVzNkQWVfYVRRZUhsbkRnRGhjUlFMcDljeGc3QWRQalJiUk5pUHhUYlYyc2VmVThYMzhCS3FHYmZ3b9IBTEFVX3lxTE01TDRIOVVMQ3ZWd2EtbzB1MmNrSThTcUtBT1FMeFlDWWFHczZfYlo0eG9Uc3RwcE9qYndxZ2x6Y293LUwwdlJLNVpJSFo?oc=5",
+   "time_str": "2026-12-26 16:13",
+   "timestamp": 1798272780.0
+  },
+  {
+   "source": "聯合影音",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2028人選何時出爐？\"宜早不宜晚\" 盧秀燕籲藍白合| 生活 - 聯合影音",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUS2VKd1U5OGJ0OVV5NXBhMTdCa0NfWFY1SHJ3YzdhdmQ5Q05nTGdsdzJGVWZzZjltZ1dkUUJXdTJkOEhyOGg2TV9R?oc=5",
+   "time_str": "2026-12-26 16:14",
+   "timestamp": 1798272840.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "盧秀燕啟動「聽台灣之旅」第一站到基隆 籲藍白合「絕對是一條正確的道路」 | 王秀禾 | 地方新聞 - 風傳媒",
+   "link": "https://www.storm.mg/article/11194663",
+   "time_str": "2026-12-26 16:20",
+   "timestamp": 1798273200.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "遭柯志恩點名表態參選2028意願 盧秀燕僅吐「宜早不宜晚」 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277856",
+   "time_str": "2026-12-26 16:24",
+   "timestamp": 1798273440.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "2028總統大選，盧秀燕表態了！拋國民黨重返執政3關鍵 她一句話建言黨中央 | 李瑋萱 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jNWl1ZnIwU2pFVmpXanE3UGRyZEljNGZiSWtWc3ZFSmNDWlB4Q2VyMkRDZVQ0SDNOVHFCX2RVc0w5OXVVdzY5bk4wWm5NQQ?oc=5",
+   "time_str": "2026-12-26 16:27",
+   "timestamp": 1798273620.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "喊國民黨要重返執政團結很重要 盧秀燕：我走在藍白合這條正確道路上 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YZ2pKTjR3OF9iTU81UF9MczlLZExBQ2ZBdkdnTWtTeGpFZGZ1SkNDVUlzR0Q3MWI2YzlMQ25NYTg5M1B3SjF5blBwNlBLTHg50gFWQVVfeXFMTVBiY3VLRUlZdVJDcC1lTVhQZmc3UF8wME9Vanltc3N6Q3AzbnpQOXVXWFl1RU1oUnFmaWVUYUloNTlDdGg3VzdEaXVVOHh5NnBvNzlVbUE?oc=5",
+   "time_str": "2026-12-26 17:01",
+   "timestamp": 1798275690.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "各地議會爆跑票風波！黨中央下重話「黨紀開除」盧秀燕：不只國民黨有… - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QYm5LZFdhT1dkRlhnckhlc3RpRkJBRkdzWGM0TloyRHFYdFVZX3M0ODRZaHdfOTZRclpKS1gxZVI3SFF1RHVHYkJFemVycGhqY1k3b1A3SXJldFN2N0ttUg?oc=5",
+   "time_str": "2026-12-26 17:07",
+   "timestamp": 1798276065.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌彰化座談拍板人選？將由賴銀柱投入立委補選考驗藍白整合| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Q3ZuaTNqNEZQR2VJLVptTkVlOHZNMEI0LWx3d0pTdFV0a2p0MnpDTUUycHZ3UnBFbVI4S2lJa0w0UU0xNVpzNWZxajFwVnhP?oc=5",
+   "time_str": "2026-12-26 17:31",
+   "timestamp": 1798277513.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "【即時短評】盧侯互為變數藍營還在等「周天子」號令？ | 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NT2tYRFNBMEJQSC1ZZXRCNnQyYzJ3ZGZIZnczQ0hIaTZjcENabHNYRnI5T2RXUll5SXpUaVBJZlNwUG1vQ1J6SlRqdHZEckpI?oc=5",
+   "time_str": "2026-12-26 17:34",
+   "timestamp": 1798277649.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "國民黨2028若要重返執政 盧秀燕：有三件事很重要 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFZwaWFnZW4yVWdSQkhkRE9PVEVNNmxTSDM4Vlg1RWpYdzFTLUZ4b3p6QW1INU1HRlcybVNLbFV4QVktZ182cnVGaU5nNEdtQXNyUy05U19kNnlweE5zTDZVeEoydEk1NDZrRjdsb0xMYjlnaUlrOFNGTTdERmM2dUdsaw?oc=5",
+   "time_str": "2026-12-26 18:01",
+   "timestamp": 1798279260.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "鄭麗文、黃國昌關係冷「藍白生變」？ 盧：我主張藍白合 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261226sot1820001",
+   "time_str": "2026-12-26 18:20",
+   "timestamp": 1798280400.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "（影）盧秀燕聽台灣之旅首站到基隆 明天下一站苗栗訪縣長議長 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ObkVzS0VJMWZabW5LN2djUmhzLW9rd3VqRkdIS2x1aVdLajJqMGZmNjg0T0o5MFhxWjBsUzdKNGJiTXhwdE1TQ1duaG5URy01aVR6c1U5UWJOTDQ?oc=5",
+   "time_str": "2026-12-26 18:48",
+   "timestamp": 1798282127.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "藍白合危機難解 2028總統誰出戰？3／藍委點名表態參選2028意願 盧：各樣聲音都有聽見 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xRHBlWUZQZXZpYjVTbENZOUJaY3V6a1NrN2dCUDVGSnhUY2wwdzdOUVdyV3JlYV9PSDI0YjhfOTV1bUpwb1I2Yi03MGVTODdyQUhjWGFtWUU?oc=5",
+   "time_str": "2026-12-26 19:10",
+   "timestamp": 1798283400.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "盧秀燕證實獲AIT邀請訪美 啟動聽台灣之旅首赴基隆 - 公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82NnpjWUMwNlg0WmJiMDRFNF81Y1VYcGZjVXVMbThlNXIyQmFOeUJpWGVBWVZ0MGhFYldKX2ZfS2JIY1VneG05UDRmQlU1RG8?oc=5",
+   "time_str": "2026-12-26 19:13",
+   "timestamp": 1798283616.0
+  },
+  {
+   "source": "元丰傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕啟動「聽台灣之旅」，籲藍白合「絕對是一條正確的道路」 - 元丰傳媒",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaUxqTy1XTlpqdC1XSHRJNVZBUlJrVmJ0NzJiYXJQUm5GalRuOEdBUHRxbUlXMzdXaHlNMnBWU28xMFRORTFReEs2M2JiLWJjSWV6VW1vTDdYUmdfWk81aGhXSEV1d29RZHA2bEIxNjNTM3hjdkVkTE9DR0lzU1RUVA?oc=5",
+   "time_str": "2026-12-26 20:35",
+   "timestamp": 1798288531.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "盧秀燕：國民黨若要重返執政　在野團結很重要 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9963873",
+   "time_str": "2026-12-26 21:07",
+   "timestamp": 1798290433.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "曝盧秀燕「還沒站穩」！黃光芹揭藍備戰內幕 預言這大咖可能參戰 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4071077",
+   "time_str": "2026-12-26 23:30",
+   "timestamp": 1798299000.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "白營肯定盧秀燕 重市政不凸顯個人 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pN25jWG52VXNfMGhzY2hfOGNvZ25JY2RkSW8zelNQOEtrc3VfZzBPS3B1VjBLcEJCRzRBQ09GT2lpWHVRdWhQa3dZM3lpSHVYUkFz0gFYQVVfeXFMTmhfd1JlTUNDMW5yZ2tlZEhOUDllSUhSeExaZjNDZVFZelZvZGVTMVkzMDREUVgybTBYV3dHaDRTTEZHeVlpR0YtQ2J1dTR3T3M5NzBuQUREQg?oc=5",
+   "time_str": "2026-12-27 00:15",
+   "timestamp": 1798301718.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "快評》盧秀燕能當國民黨的造局者嗎？ - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OdTBjcEFZeU12QlFQWjROaHJrZU9xMnE3S2ZYTkMxNFZYS20yaWtUd0MwcXVZTkQxUEdoSVIyd1lGVU1iQ1ltUHI3WWJQaXV4QTVnVUVDLXJLVUhxWUxXY2NueW4xZnZoemfSAW9BVV95cUxPLWhBQ0x4eUN1eGdnODRZZGUtMmVFOFVWS1YwRWhpa25BbUlaVGw0VHE3VHlDUm9oMUxYZHVwYXREOXcyaEhva0RVU2IwbVdGZGtGRS1sVkI0Tm9FVV9CUHVGaWZJR0pYMVJEcFI5YVE?oc=5",
+   "time_str": "2026-12-27 00:26",
+   "timestamp": 1798302378.0
+  },
+  {
+   "source": "澳門日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕：“藍白合”是正確道路 - 澳門日報",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Tb3FkV2JpNVQxYk9WUkN2Z1NZQ1luRUpscFVvZ0wxVXMzZlNhbVdRY0t6SkVhbW9hRGNxdDdvOUhJOXdIdEdSQ01odm5xVHJQNXhSak5XMVpMOGIzZGdsSXhIRXJoa2Vk?oc=5",
+   "time_str": "2026-12-27 04:01",
+   "timestamp": 1798315280.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "「聽台灣之旅」啟動 盧秀燕：藍白合絕對是正確道路 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BSWNaTVZSTW5fR2hRaGFacGFTT1JrSS1oclhFaWlGNTNzUl9ZUHhJTGxmWmlDb0FkUUd4c0xJVjNlcVVsRjQ4RC1fTEJXbjB5Sm1HaGRuNl9yRk56RGtEc9IBZkFVX3lxTFBfcS1ZSGhsZ3pHSXBXUzlwam1JZURwRGh6QnZDUjZ2RmY0SGc3MXByYmNfZGg2N3dGeGltbngzSWpXRDBrT0xzTDR2dGNJUktrZ0FTRDJDZVRiUnBfNHk2OXJEZFZ6dw?oc=5",
+   "time_str": "2026-12-27 05:30",
+   "timestamp": 1798320600.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "冷眼集》造王者或造亡者 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1Vmk0emE3a1AxM0hwQWthd29pVm05Ung5UG1IMGRveEYwSHRKNkNWVy1fT1VOTnlCajM0UkNIci1PTWtjcTNrMFd5MkF0eV91Ykd6Vm9TOExMckpfa0pmd9IBZkFVX3lxTE9NcnU1Q3pQTEU5TG5RYkprcXFkeW5YZEw4Nkg1bzlkb0ZTUG5RRDlOSk1nZHpRbUs2bmpJelZUMXVDeVFzaW1ZWHJsNl9HeXBQczhwZ1owazhsQkR1TU9HNi1ZT3huZw?oc=5",
+   "time_str": "2026-12-27 05:30",
+   "timestamp": 1798320600.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "時事焦點／不倒鄭！廣結盟友 盧秀燕備戰2028雙線並進 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UNy1CNUdQZjBZeS1HNmVHamZHejJmazZ4Y1d2ajZDRkpaQUljRVNDQUpEWWh0OW00VHBKdDNqOFhFVnpaRE9ZNEZVbXdlSHdhTERiM0NZYlVkdlU?oc=5",
+   "time_str": "2026-12-27 06:28",
+   "timestamp": 1798324139.0
+  }
+ ]
+}
