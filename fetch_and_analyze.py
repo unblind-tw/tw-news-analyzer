@@ -1541,6 +1541,12 @@ def find_blindspot_seen_problems(report_md, camp_texts, topic=""):
              "problem": f"寫「{f['sentence'][:60]}」，但同陣營的{f['source']}有報「{'、'.join(f['shared'])}」"} for f in found]
 
 
+def find_rule_problems(report_md):
+    """程式就能確定的問題（不問 AI、不需要本期資料）：引述、職稱、媒體陣營、評分、現任職務、盲點出處。"""
+    return (find_quote_conflicts(report_md) + find_title_conflicts(report_md) + find_camp_label_mismatches(report_md)
+            + find_score_problems(report_md) + find_role_problems(report_md) + find_blindspot_citation_problems(report_md))
+
+
 def run_consistency(report_md, timeline_text, excerpts_text, camp_texts=None, topic=""):
     """回傳 (問題清單, AI 檢查是否完成)。程式內建比對一定會跑；AI 檢查可關閉，失敗也不擋報告。"""
     suspects = find_quote_conflicts(report_md) + find_title_conflicts(report_md)
@@ -1734,10 +1740,14 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
         fixed, n_seen = blindspot.remove_seen(report_md, {it["sentence"] for it in seen})
         if n_seen and not validate_report(fixed) and not (set(find_missing_markers(fixed)) - set(missing)):
             print(f"重寫後仍有 {n_seen} 點盲點其實同陣營有報，已拿掉")
-            # 那幾點引起的其他問題（出處、引述）也跟著消失，留下的問題才算數
-            issues = [it for it in issues if it.get("kind") not in ("blindspot_seen", "blindspot")
-                      and (it.get("kind", "quote") != "quote" or it["quote"] not in report_md or it["quote"] in fixed)]
-            issues += find_blindspot_citation_problems(fixed)
+            # 程式能確定的問題用新報告重算；AI 列的問題保留，但引述只剩拿掉的那幾點才有時就不算
+            gone = {it["quote"] for it in issues if it.get("kind", "quote") == "quote" and it["quote"]
+                    and report_md.count(it["quote"]) > fixed.count(it["quote"])}
+            issues = [it for it in issues if it["by"] == "ai" and not (it["quote"] in gone and it["quote"] not in fixed)]
+            ai_quotes = {it["quote"] for it in issues}
+            issues += [it for it in find_rule_problems(fixed) if it["quote"] not in ai_quotes]
+            # 拿掉的那幾點也有同一句引述：矛盾可能已經消失，不再據此刪掉其他地方的句子
+            first_issue_quotes -= gone
             report_md = fixed
             info["blindspot_removed"] = n_seen
     # 當事人表態的 🟦🟩⬜ 照黨籍改正（程式確定，不必重寫）

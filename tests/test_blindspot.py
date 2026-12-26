@@ -167,6 +167,12 @@ r, info, calls = run_generate([full])
 fx.check_consistency_ai, fx.API_KEY = keep_ai
 check("和盲點無關的引述問題要留著（flagged）", info["status"] == "flagged" and info.get("blindspot_removed") == 1
       and "差一個字" in str(info.get("issues")), str(info))
+conflict = ("【多方對照事實摘要】：綠委說「這是殺人又誅心」。\n\n" + full.replace(
+    "（見三立新聞報導）", "，藍委說「這是殺人又誅心」（見三立新聞報導）"))
+check("（前提）同一句引述在摘要和盲點寫成不同陣營", bool(fx.find_quote_conflicts(conflict)))
+r, info, calls = run_generate([conflict])
+check("矛盾隨盲點消失後，不再刪摘要裡正確的句子", "綠委說「這是殺人又誅心」" in r and info["status"] == "rewritten"
+      and info.get("blindspot_removed") == 1, str(info))
 former = full.replace("較少提及民進黨團", "較少提及民眾黨主席柯文哲批評民進黨團")
 r, info, calls = run_generate([former])
 check("職稱修正後，同一點盲點照樣拿得掉", info.get("blindspot_removed") == 1 and "各黨派合作" not in r, str(info))
