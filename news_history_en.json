@@ -1,5 +1,162 @@
 [
  {
+  "id": "20261226_1845",
+  "date_str": "2026-12-26 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "台中市立委補選 吳皇昇",
+  "headline": "Taiwan People's Party to Draft Wu Huang-sheng for Taichung Legislative By-Election",
+  "what_all_sides_report": "The Taichung City seventh district legislative seat left vacant after Lu Shiow-yen (盧秀燕) took office will hold a by-election on 13 March 2026. The Taiwan People's Party is moving to draft policy research department executive director Wu Huang-sheng (吳皇昇) to run, with Wu confirming he faced strong consultation and stating a soldier has no right to choose a battlefield. Meanwhile, the Democratic Progressive Party is reviewing potential candidates through its coordination group.",
+  "missed_if_blue_only": "The Democratic Progressive Party legislative by-election nomination coordination group's factional composition details and the complete review progress in other constituencies such as Chiayi County and Yunlin County.",
+  "missed_if_green_only": "Specific election strategy considerations and cross-party interaction details regarding the Taiwan People's Party local branch confirming it would not wait for the Kuomintang and would have the party center directly draft Wu Huang-sheng.",
+  "nobody_explained": "The extreme time pressure that the official candidate registration dates set by the Central Election Commission from 4 January to 8 January place on internal party polling and final nomination procedures.",
+  "source_trail": "The story began on 23 December 2026 when Newtalk and Up Media reported on the Democratic Progressive Party nomination coordination group, followed by reports on 26 December from outlets including UDN, China Times and TVBS regarding the Taiwan People's Party drafting Wu Huang-sheng.",
+  "reliability_verdict": "It is confirmed that the Taiwan People's Party will draft Wu Huang-sheng for the Taichung legislative by-election and that the Democratic Progressive Party is reviewing candidates. Claims regarding the breakdown of opposition integration remain subject to formal party announcements.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "TVBS",
+     "UDN"
+    ],
+    "summary": "Emphasised that the Taiwan People's Party decided to move ahead and draft Wu Huang-sheng without waiting for opposition integration, citing a lack of contact from the Kuomintang and tight scheduling."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Newtalk",
+     "Taiwan News"
+    ],
+    "summary": "Focused on the Democratic Progressive Party's internal nomination coordination group meetings and the review of potential candidates across various constituencies."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "吳皇昇",
+    "en": "Wu Huang-sheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "翁章梁",
+    "en": "Weng Chang-liang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蘇治芬",
+    "en": "Su Chih-fen",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 84,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 17,
+   "counts": {
+    "blue": 10,
+    "green": 2,
+    "white": 0,
+    "neutral": 4,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 17,
+   "note": "Full article text was read for 7 of 17 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "民眾黨不等了！傳徵召吳皇昇補選台中立委 陳清龍證實了",
+    "url": "https://www.chinatimes.com/realtimenews/20261226002591-260407",
+    "time": "2026-12-26 17:55"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "不等藍白合？傳獲白徵召戰台中立委補選 吳皇昇：全力以赴",
+    "url": "https://news.tvbs.com.tw/politics/4071011",
+    "time": "2026-12-26 17:53"
+   },
+   {
+    "camp": "green",
+    "outlet": "Taiwan News",
+    "outlet_listed": true,
+    "title_zh": "綠營立委補選盤點人選 蘇治芬、翁章梁、陳世凱等人被點名 估12/30中執會正式提名",
+    "url": "https://www.taiwannews.com.tw/zh/news/6492664",
+    "time": "2026-12-24 16:21"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "民進黨立委補選討論名單曝光！翁章梁、蘇治芬幾乎確定出線、王義川參戰機率高",
+    "url": "https://newtalk.tw/news/view/2026-12-24/1078521",
+    "time": "2026-12-23 20:18"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "FTNN",
+    "outlet_listed": true,
+    "title_zh": "民眾黨台中立委補選人傳將徵召吳皇昇 吳受訪證實：被強力徵詢",
+    "url": "https://www.ftnn.com.tw/news/608556",
+    "time": "2026-12-26 17:40"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "ETtoday",
+    "outlet_listed": true,
+    "title_zh": "盧秀燕卸任致詞被噓爆 吳皇昇質疑：說好的民主素養？",
+    "url": "https://www.ettoday.net/news/20261225/3294638.htm",
+    "time": "2026-12-25 11:55"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Wu Huang-sheng 補上 (吳皇昇)",
+   "Lu Shiow-yen 補上 (盧秀燕)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-26 18:45"
+ },
+ {
   "id": "20261226_1145",
   "date_str": "2026-12-26 11:45",
   "period": "午報",

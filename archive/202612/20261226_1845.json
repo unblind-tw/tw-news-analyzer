@@ -1,0 +1,184 @@
+{
+ "id": "20261226_1845",
+ "date_str": "2026-12-26 18:45",
+ "period": "晚報",
+ "topic": "台中市立委補選 吳皇昇",
+ "article_count": 17,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 5
+  },
+  "google": 30,
+  "bing": [
+   6,
+   10
+  ],
+  "bing_new": 7,
+  "relevant": 17,
+  "dropped": 20,
+  "relevance": "ai",
+  "fetchable": 10,
+  "tried": 9,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 3,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "report": "### 🎯 本時段焦點政治議題：台中市立委補選 吳皇昇\n**【多方對照事實摘要】**：台中市長何欣純就職後留下的第七選區立委缺額將於2026年3月13日進行補選。民眾黨中央加快布局，傳將徵召政策會執行長吳皇昇參選，吳受訪證實遭強力徵詢並表示「戰士沒有選擇戰場的權利」。民眾黨地方黨部證實因補選時間緊迫且黨有自身選戰步調，將不再等待藍白整合。民進黨方面則由協調小組盤點潛在人選，國民黨亦有地方人士表態爭取，選戰態勢逐漸升溫。\n**【議題主導陣營】**：⬜ 民眾黨主導節奏｜以補選時間緊迫為由率先徵召吳皇昇參戰\n**【當事人表態對照】**：\n- ⬜ 吳皇昇：證實確有被黨內強力徵詢，強調黨若有需要，戰士沒有選擇戰場的權利，將全力以赴。\n- ⬜ 陳清龍：證實民眾黨不等藍白合，將於下周一經中央委員會通過後正式公布徵召吳皇昇。\n- 🟩 吳崢：表示民進黨立委補選徵召提名協調小組已召開首次會議，預計30日中執會拍板人選。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n----|---|---|---\n- 泛藍傾向 | UDN、聯合新聞網、中時新聞網、TVBS新聞 | 強調民眾黨「不等了」，因國民黨未主動聯繫且補選時間緊迫，決定提前布局徵召吳皇昇（見中時新聞網報導） | 凸顯民眾黨在在野整合破局後，展現自主選戰步調與果斷決策能力。\n- 泛綠傾向 | Newtalk新聞、Taiwan News | 聚焦民進黨立委補選協調小組首次會議進度，盤點各縣市潛在人選如翁章梁、蘇治芬與王義川（見Newtalk新聞報導） | 突顯執政黨面對多區補選採取審慎盤點與按部就班的提名作業。\n- 公媒／通訊社與商業綜合 | 上報、ETtoday新聞雲、中華新聞雲、FTNN 新聞網、CMoney | 同步關注民進黨提名時程與民眾黨吳皇昇受訪證實被強力徵詢的動態（見中華新聞雲報導） | 提供跨陣營補選時程與各黨派初步人選布局的客觀對照。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對民眾黨針對台中市立委補選的布局，泛藍傾向的《中時新聞網》與《TVBS新聞》側重於「藍白整合破局／不等藍白合」，強調民眾黨主席黃國昌抱怨雙方窗口歇業及國民黨未接觸，進而帶出民眾黨地方黨部主委陳清龍證實「不等了」；而公媒性質的《中華新聞雲》則平衡報導藍白原本主張合作但未達共識，導致民眾黨加快中央提名作業。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n本時段由民眾黨藉由率先傳出並證實徵召吳皇昇參戰台中市立委補選，成功掌握議題主導權，迫使外界關注藍白整合是否破局；執政黨民進黨則按既定時程由協調小組盤點全台八席補選名單，雙方攻防聚焦於在野整合動向與提名節奏。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於民眾黨將徵召吳皇昇及藍白整合僵局，較少詳細報導民進黨立委補選提名協調小組的派系組成細節與其他選區（如嘉義縣翁章梁、雲林縣蘇治芬幾近底定）的完整盤點進度（見Newtalk新聞報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體多報導民進黨內部的補選協調與人選討論，較少深入報導民眾黨地方黨部（如陳清龍）證實不等待國民黨、直接由黨中央徵召吳皇昇的具體選戰考量與藍白互動細節（見中時新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  - 2026-12-23：Newtalk新聞與上報率先報導民進黨立委補選協調小組召開第一次會議及潛在人選。\n  - 2026-12-25：ETtoday新聞雲報導吳皇昇針對盧秀燕卸任致詞遭噓發聲質疑。\n  - 2026-12-26 凌晨至傍晚：聯合新聞網、中時新聞網與TVBS新聞接連「獨家」傳出民眾黨將徵召吳皇昇參戰台中市立委補選，隨後吳皇昇受訪證實遭強力徵詢，民眾黨地方黨部主委陳清龍亦出面證實。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自民眾黨內部放話與地方黨部主委陳清龍針對補選時程的公開證實，以及吳皇昇本人對媒體詢問的回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠陣營與媒體多聚焦於政黨徵召人選與藍白合破局的政治口水，但皆未詳細提及中選會訂定的正式候選人登記日期（1月4日至8日）對於各政黨內部民調與最終提名程序的極端時間壓力。\n- **🛡️ 消息可靠度評分**：84分\n  - **具名來源（22/25分）**：核心當事人吳皇昇與民眾黨台中市黨部主委陳清龍皆具名受訪證實，民進黨部分亦由發言人吳崢轉述。\n  - **跨陣營共識（21/25分）**：補選時程與民眾黨啟動徵召程序獲多家不同立場媒體共同報導與證實。\n  - **具體數據與文本（21/25分）**：報導明確指出投開票日期（3月13日）、登記時程與黨內提名會議時間（12月30日）。\n  - **單一來源風險控管（20/25分）**：部分「藍白整合破局」之細節多來自匿名知情人士或單一黨政高層說法。\n  - **查證結論**：民眾黨將徵召吳皇昇參戰台中市立委補選及民進黨進行補選盤點為「已確認事實」；至於藍白整合破局之責任歸屬與各黨最終提名名單，仍須以各政黨中央委員會正式公告為準。",
+ "sources": [
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "民進黨立委補選討論名單曝光！翁章梁、蘇治芬幾乎確定出線、王義川參戰機率高 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-24/1078521",
+   "time_str": "2026-12-23 20:18",
+   "timestamp": 1798028280.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "綠營立委補選名單12/30拍板 陳世凱、黃偉哲及翁章梁都被點名綠營立委補選名單12/30拍板 陳世凱、黃偉哲及翁章梁都被點名 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/277684",
+   "time_str": "2026-12-23 22:39",
+   "timestamp": 1798036740.0
+  },
+  {
+   "source": "台灣英文新聞",
+   "bias_tag": "泛綠傾向（Taiwan News 的中文名稱）",
+   "title": "綠營立委補選盤點人選 蘇治芬、翁章梁、陳世凱等人被點名 估12/30中執會正式提名 - 台灣英文新聞",
+   "link": "https://www.taiwannews.com.tw/zh/news/6492664",
+   "time_str": "2026-12-24 16:21",
+   "timestamp": 1798100460.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "盧秀燕卸任致詞被噓爆 吳皇昇質疑：說好的民主素養？ - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261225/3294638.htm",
+   "time_str": "2026-12-25 11:55",
+   "timestamp": 1798170900.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "獨／民眾黨不等了 傳徵召吳皇昇戰台中立委補選、彰化也有人選 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9963675",
+   "time_str": "2026-12-26 02:48",
+   "timestamp": 1798224480.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "傳民眾黨徵召投入台中立委補選 吳皇昇：戰士沒有選擇戰場的權利 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9963729",
+   "time_str": "2026-12-26 03:53",
+   "timestamp": 1798228380.0
+  },
+  {
+   "source": "中華新聞雲",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台中彰化立委補選 藍白加速人選布局 - 中華新聞雲",
+   "link": "https://www.cdns.com.tw/articles/1511417",
+   "time_str": "2026-12-26 10:26",
+   "timestamp": 1798251960.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "獨／民眾黨不等了 傳徵召吳皇昇戰台中立委補選、彰化也有人選 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GSG52MngtUGhuSlVmZE9oaERPSGViWnFYVE81VGhvQnZVeDAtRFdyOGp5emQ0UHpwZkV0bld6dk5mbGQyRVVKd3ZyQ2xVZm40emFN0gFYQVVfeXFMTkdMRUd4Qll5S2RqSE1VLXdXQWx1SXJkVmdiekdYRlVwWnNRTmlndnB5OTl1WE5FMXRIRmU2WFp1am9Kb0RZSWhkekxhSnU4U05TMkFialVPNw?oc=5",
+   "time_str": "2026-12-26 16:48",
+   "timestamp": 1798274899.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "彰化立委補選開始卡位！ 張建豐宣布爭取國民黨提名 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bUtIc2tYTUk0X18tTjVsNkFFeGJ6cDlza0Z0U3NHRnJ0WlBtY1FaemVVMXZ6UXpEOWl5Qno4STlzbkR6WXBVdzE1TTFHeWZpSzgyWUNVNzdDSEVxazdCUmZVLTh0VGFfZjh6VzdB?oc=5",
+   "time_str": "2026-12-26 16:54",
+   "timestamp": 1798275291.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰化縣第四選區立委補選第一人宣布參加 張建豐爭取藍提名 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HNU9raUlkTWxOdVd1WjhjRW5tckxCNkp3bDhXd2o2UXphQzVPaVJ6dDEzUTFZaDkxS1JqVWp2UXZob3VzcWFkX0FTR2hPYkRfQ2JN0gFYQVVfeXFMT25DNEM3RnNsY2JybGtQSjdsQ1o1NmxzLXRkLUlSSEUwMS03bF9pNGFUcDk3SVp1SGhXQkZlTmhLTERYTENRVlBwVEpXdU1aTUh1d1lmWVdSNg?oc=5",
+   "time_str": "2026-12-26 16:59",
+   "timestamp": 1798275575.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "張雪如遭除名…彰化第四選區立委補選 民眾黨推「台灣第一筷」創辦人 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbllXWWNTSVdUa0QxaU1pN0F6RDFoV1c5TlNKRnVQN0xHMkFnNHdPY1JxTkhrM2VwcEV0Q18weXRqX0UxUHpaZjRfLWhzdWVCOHBB0gFYQVVfeXFMTjJCc0RwUTBJS0ktYjdITjBkVV9QTEVEbmk5ZXJjNmRmcWJFcWRmOWhSeDdJd2c2UnhDd3BRT3BZTVFEVWV3dVJjTV85VHpoWHNTY29XZzlNcg?oc=5",
+   "time_str": "2026-12-26 17:25",
+   "timestamp": 1798277133.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌彰化座談拍板人選？將由賴銀柱投入立委補選 考驗藍白整合 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MYm9tY0dYdzgwa2lacHhNNWhac2p5RlVtUlA4TkhaWkVpNkpvWVZnelBveFBYc0dMWTV3TmQ3YUxhOTh3ZFlFVUZEYnByN0E1ZlhV0gFYQVVfeXFMTzJIX2doendRREREd1UxWjVTYVZZVzgxUVlvZTB0YmZPcGtYRHFXUWVtX21nT0xGV01uTnkwTnllaFRXb29lWFFEMTZhdk05czIzZlowZG9TZQ?oc=5",
+   "time_str": "2026-12-26 17:31",
+   "timestamp": 1798277513.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "民眾黨台中立委補選人傳將徵召吳皇昇 吳受訪證實：被強力徵詢 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/608556",
+   "time_str": "2026-12-26 17:40",
+   "timestamp": 1798278000.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "傳民眾黨徵召投入台中立委補選吳皇昇：戰士沒有選擇戰場的權利| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYbFVDT052R1lLYkVBOVF1Vkd4eTRBYnprSU1PT0d2SFVEZDhWS3ZOaWhySkNnSHUzVTlwMWZMSkd5TVZHRXlweTIyVmFtR19hSXJmcjRUVVQ?oc=5",
+   "time_str": "2026-12-26 17:52",
+   "timestamp": 1798278721.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "不等藍白合？傳獲白徵召戰台中立委補選 吳皇昇：全力以赴 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4071011",
+   "time_str": "2026-12-26 17:53",
+   "timestamp": 1798278780.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "民眾黨不等了！傳徵召吳皇昇補選台中立委 陳清龍證實了 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261226002591-260407",
+   "time_str": "2026-12-26 17:55",
+   "timestamp": 1798278905.0
+  },
+  {
+   "source": "CMoney",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "傳民眾黨徵召投入台中立委補選吳皇昇：戰士沒有選擇戰場的權利- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pRkQ2OEl3X3l6MUZZR1lXbEt3dVdsNnVTQ3V1aThveTZjZlFzU1d5MTdxc3czNy1laHRlOW1lTzM5U2V1SVhyUVhTSnYydVAzby1VUDFyZEo?oc=5",
+   "time_str": "2026-12-26 17:57",
+   "timestamp": 1798279033.0
+  }
+ ]
+}
