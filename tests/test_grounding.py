@@ -93,6 +93,10 @@ check("「300億 2026年」不會黏成一個數字；「1 億 2000 萬」會合
       kinds("砍300億元、1.2億元。", [{"source": "中央社", "title": "預算砍300億 2026年上路 1 億 2000 萬"}]) == [])
 check("副部長寫成部長會記錄",
       ("title", "部長徐斯儉") in kinds("國防部長徐斯儉說。", [{"source": "中央社", "title": "國防部副部長徐斯儉受訪"}]))
+check("4.35兆＝4兆3500億（沒有浮點誤差）", kinds("共4.35兆元。", [{"source": "中央社", "title": "4兆3500億元"}]) == [])
+check("準台中市長、代理花蓮縣長不拿來比對",
+      kinds("準台中市長江啟臣說，代理花蓮縣長顏新章說。",
+            [{"source": "中央社", "title": "立法院副院長江啟臣 副縣長顏新章"}]) == [])
 # 快照與格式
 hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
 runs = [g.check_grounding(e["report"], e["sources"], [], fa.same_outlet) for e in hist]
