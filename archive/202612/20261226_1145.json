@@ -1,0 +1,229 @@
+{
+ "id": "20261226_1145",
+ "date_str": "2026-12-26 11:45",
+ "period": "午報",
+ "topic": "徐永明 民眾黨",
+ "article_count": 23,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 14
+  },
+  "google": 16,
+  "bing": [
+   7,
+   8
+  ],
+  "bing_new": 7,
+  "relevant": 23,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 11,
+  "tried": 8,
+  "page": 8,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 4,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "report": "### 🎯 本時段焦點政治議題：徐永明 民眾黨\n**【多方對照事實摘要】**：前時代力量主席徐永明於2026年12月底宣布加入台灣民眾黨，透露本月初獲民眾黨主席黃國昌親自邀請。徐永明回顧6年前捲入SOGO收賄案遭羈押的遭遇，感嘆青春時支持的民進黨變得陌生，並強調加入民眾黨的首要目標是推動司法改革，盼與對台灣民主有期待的朋友共同前行。\n**【議題主導陣營】**：⬜ 第三勢力／民眾黨陣營｜以前時力主席轉投白營與司改訴求成功創造聲量與話題。\n**【當事人表態對照】**：\n- ⬜ 徐永明：感嘆民進黨變得陌生，因不滿過去遭司法追殺的遭遇，宣布加入民眾黨並將推動司法改革。\n- ⬜ 黃國昌：在徐永明貼文下方留言回應歡迎，並表示將繼續一起為台灣的民主法治與司法改革奮戰。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、聯合新聞網、UDN、TVBS新聞|聚焦徐永明感慨曾無悔支持的民進黨變得陌生，並合體黃國昌提及SOGO案二審無罪及推動司法改革。（見聯合新聞網報導）|執政黨濫用司法追殺異議者，在野陣營持續集結抗衡。|\n|泛綠傾向|自由時報、Newtalk新聞、鏡週刊、鏡報、民視新聞網、三立新聞|強調徐永明曾涉SOGO收賄案背景與「重返政壇」動向，並批民進黨模糊陌生。（見自由時報報導）|昔日政壇盟友轉投民眾黨，政治版圖與政治立場轉變引發關注。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、壹蘋新聞網、CMoney、NOWnews今日新聞、知新聞、品傳媒|客觀報導徐永明宣布線上入黨過程，並引述其「難忘6年前被上銬失望到發抖」的自白。（見壹蘋新聞網報導）|前時力黨主席重回政壇動向明確，轉投民眾黨鎖定司法改革。|\n\n- **🔍 同一事實，兩邊怎麼切？**：針對徐永明宣布加入民眾黨並批評民進黨一事，泛藍媒體與公媒（如聯合新聞網、壹蘋新聞網）多聚焦於其回憶「在北檢被戴上手鐐腳銬……失望到發抖」的受害感性訴求；泛綠媒體（如自由時報、Newtalk新聞）則同步強調其曾涉SOGO收賄案的一審判刑與二審無罪背景，凸顯其政治形象的爭議性。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體皆如實引述徐永明臉書貼文與黃國昌回應。\n- **🧭 風向總評**：本次議題由民眾黨及徐永明發布入黨消息主導議題設定，藍綠媒體各自根據政治立場解讀其對民進黨之批評及對在野陣營板塊的影響。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：部分藍白與商業媒體未詳細提及徐永明曾涉SOGO收賄案之一審判刑7年4月至二審改判無罪的完整司法審理脈絡，僅強調其無罪翻轉與對執政黨之批判（見自由時報、民視新聞網報導）。\n- **只看泛綠媒體的受眾盲點**：綠營媒體多聚焦於徐永明曾涉貪與轉投民眾黨的政治戲劇性，較少完整呈現其細數廢除刑法100條、419大遊行等早期黨外與民主運動資歷的感性自白（見聯合新聞網、壹蘋新聞網報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-25 18:59由 CMoney 率先發布（股市爆料同學會理財社群轉發），隨後 20:36 聯合新聞網發布深度導言，20:44聯合新聞網與ETtoday、Newtalk（21:17）跟進，隔日（12-26）各大主流媒體與網媒全面大舉報導。\n- **🔗 真正消息源頭判定**：前時代力量主席徐永明個人的臉書公開貼文與民眾黨主席黃國昌的回應互動。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：徐永明雖經二審改判無罪，但該案是否已全案定局（三審最高法院判決結果）以及時代力量黨內對其入黨白營的實際反應與評論，報導中均未有進一步說明。\n- **🛡️ 消息可靠度評分**：89分\n  - **具名來源（25/25分）**：徐永明本人臉書公開貼文與黃國昌公開留言回應。\n  - **跨陣營共識（23/25分）**：藍、綠、公媒皆大篇幅報導此事件，事實本身無爭議。\n  - **具體數據與文本（21/25分）**：引用徐永明臉書原話與SOGO案司法審理背景。\n  - **單一來源風險控管（20/25分）**：多數基於當事人臉書發文，屬於公開政治表態，無匿名放話風險。\n  - **查證結論**：徐永明入黨民眾黨及黃國昌回應均為「已確認事實」，其對民進黨之批評與司改訴求則屬「當事人政治立場與主觀評價」。",
+ "sources": [
+  {
+   "source": "CMoney",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "時力前主席徐永明加入民眾黨黃國昌：歡迎一起為司法改革奮戰- 股市爆料同學會 - CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DUXBwdXV1NUVGcW5Mb0htY0F2OHY5Mm1xa25mczhkTGI1bU9zTUdYUXMxTTIwRkk2SWxwNzgwRC1sbnpDSTVZTFQxUXRrN3F5WGotMmF2NlI?oc=5",
+   "time_str": "2026-12-25 18:59",
+   "timestamp": 1798196352.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "徐永明宣布加入民眾黨 感慨曾無悔支持的民進黨變得如此陌生 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9963190",
+   "time_str": "2026-12-25 20:36",
+   "timestamp": 1798202160.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "時力前主席徐永明加入民眾黨 黃國昌：歡迎一起為司法改革奮戰 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9963213",
+   "time_str": "2026-12-25 20:44",
+   "timestamp": 1798202640.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "表態不選2028總統！ 蔣萬安重申做完任期：別再把我放到調查人選中 - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261226/3295043.htm",
+   "time_str": "2026-12-25 20:49",
+   "timestamp": 1798202940.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "徐永明宣布加入民眾黨！曝黃國昌親邀：首要目標推動司法改革 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-26/1078839",
+   "time_str": "2026-12-25 21:17",
+   "timestamp": 1798204620.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "黃國昌親邀！徐永明宣布加入民眾黨 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1961838",
+   "time_str": "2026-12-26 00:01",
+   "timestamp": 1798214460.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "加入民眾黨鎖定司法改革！徐永明 ：沒有人應受我或柯文哲一樣對待 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261226001324-260407",
+   "time_str": "2026-12-26 00:01",
+   "timestamp": 1798214460.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "嘉市政黨輪替藍營喊監督不打折 王美惠拋「都是嘉義黨」 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261226001422-260407",
+   "time_str": "2026-12-26 00:01",
+   "timestamp": 1798214460.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "徐永明宣布加入民眾黨！揭黃國昌親自邀請曝重返政壇原因| 要聞 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ndG1HTjZRX2xWMElpMy0yLWQ3QTJURXdkZFNhMUtUSG80VHFFRDNka3d2enlod0kxY0dsTkVwNXJEck92U3l0YTVVMnU?oc=5",
+   "time_str": "2026-12-26 10:15",
+   "timestamp": 1798251334.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "快訊／前時力黨主席徐永明轉入民眾黨 批民進黨變得模糊而陌生 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhcmZzcFpQUlpxbkhCU184RF9SODlvaE54QUdPTlBldmE5Q0hjMHpTN1hzbFNTeVdUd1RIakE4WkpYcVdEelhRdzZlemhpcEhzWDdv?oc=5",
+   "time_str": "2026-12-26 10:22",
+   "timestamp": 1798251720.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "看清民進黨變得陌生！徐永明宣布加入民眾黨　推動司改為首要目標 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBydnY4LUhzelNJc29KNTAwYzFaYjhKNmtZYnQ5OE9SMXBXSTJFdVI2UGVHZThGaUh5cFFrcUJXQXZxSWRTZVNCR2VOdDF0R3NmNEtSTGxIdU5PRlVwc0HSAUtBVV95cUxOb0JYTDlpMDFaQVZVQVBQbkJnUlJBOENaM0UzOGFDYm13Ny1hY1hTLUExcUNYQzJJN2ppdDlsNkhUNHY1aEJZMzdhdUE?oc=5",
+   "time_str": "2026-12-26 10:30",
+   "timestamp": 1798252200.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "徐永明宣布加入民眾黨：看清民進黨的改變 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261226/550335598D7E06210F249EEE02C2EEB1",
+   "time_str": "2026-12-26 10:35",
+   "timestamp": 1798252500.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "徐永明宣布加入民眾黨 感慨曾無悔支持的民進黨變得如此陌生 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ca0Z1REtUV000cDBsUmF3WDM0eWhQb2Vna0t6SG1WUVhYdlBicDNiYXRYakNOV2VJUXNCcTllcGZUT3BXanl1LW9Pb0JZVlhS0gFWQVVfeXFMUEZwVVk3N0pjZFFld1JiWU9udnpveGRWR0hwYXRHOHcxb2lkU0tfcXFJWUZJN3k1eXhOZWF3NkI4bzl4WDJ5OWpCc0lBZjJtTGdjalVpUWc?oc=5",
+   "time_str": "2026-12-26 10:35",
+   "timestamp": 1798252533.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "時力前主席徐永明加入民眾黨 黃國昌：歡迎一起為司法改革奮戰 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZMVExX3FWOU9mMnU1eVBtdzRfRWs1SXdHQUxyLUY4SENweWpZempBMjhiQmU1Y1ZFeDhOQVluYk04d3ZIMkNDRXNYdWM0Wl910gFWQVVfeXFMTlJ3VURoWEV4NW4wYjV0Z19Nd1FwTm9XWjJieUxhdkFSdm9kQ1hQMENFd1VzWGVhaXRWYlZxUmtzY3paNEhUbUlEZGw3Ty1SUFFKa0FjSkE?oc=5",
+   "time_str": "2026-12-26 10:44",
+   "timestamp": 1798253085.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "曾捲SOGO收賄案退時力！徐永明合體黃國昌 宣布加入民眾黨 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4070791",
+   "time_str": "2026-12-26 10:45",
+   "timestamp": 1798253100.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "前時代力量猛將「重返政壇」炸裂加入民眾黨！黃國昌親邀請 他驚拋2028總統組合 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSndtVG1vM3ZEZ0NxU1gwUDRqMmNKRlBJQVpnd05TcHNDLVJRcjg0LXNRdWw2a2M0WWhYck9KdG5zVExybVpYUFZHQURmV1Q2TEFxS2hBNmRsUngxbGN1Tg?oc=5",
+   "time_str": "2026-12-26 10:46",
+   "timestamp": 1798253186.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "黃轉白＋1！徐永明宣布入民眾黨 跟黃國昌同陣線「推動司改」 - 知新聞",
+   "link": "https://www.knews.com.tw/news/6EAD2A7E8670562A11D834E434DC901E",
+   "time_str": "2026-12-26 10:51",
+   "timestamp": 1798253460.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "徐永明宣布加入民眾黨！難忘6年前被上銬失望到發抖 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261226/C90AB811C1FCDC80CBF48DBEF7946D74",
+   "time_str": "2026-12-26 10:55",
+   "timestamp": 1798253700.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "徐永明宣布加入民眾黨 批民進黨變得模糊而陌生 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BX1FYakhMM0psbXJfclBtNlpxdWQzQk9FY0FraWJVM3NDdkxtak9XVGVzVnROVkNCbFBEN1ZEVlk4a3JaeGdyNTRvZGd5eF9kd1RhTS01WFZnVGx5eGEzMmltVTZOc0syMGfSAW9BVV95cUxPWUNhTGVlV1BXaGZfX2NkZXZOc01VbzU2elBlN1dXVVZsQjR5SWtaeWV3TnpYU2E2WWk1MC05WDJsbkZFaDMxcE0tNUNoWG5STDNsV2NNSV92cEd4Y3Y1WXBlZC1hTXlKU21taTB1OVE?oc=5",
+   "time_str": "2026-12-26 11:02",
+   "timestamp": 1798254125.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "徐永明加入民眾黨 稱首要目標是推動司法改革 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhYzRrT1hHajNBUzBVdWdQb0Y4VWIwNy13ZjhQTHFUNnRnNkx4dU9SSEtWN0FJb2NqamUxQTdERFNQS2ZhTUQ4Z0RsTWNxaUZBcFAyanVuejluZkxVYzYzR2UwbFI0aWhuWkHSAW9BVV95cUxQcV9LNWY2Z1BPR2RpaGNBM1JHSk12ZzdFR0lGdEFENnFVeHlHX1lHWDRGRmhnY1RIMnRwcG1GZGZaUGRxczc3UGNUZFp4VjdmcGhpRDdYRHVXTUY5ZnRudmQxRzFPNmg4MllVY2M0T1k?oc=5",
+   "time_str": "2026-12-26 11:07",
+   "timestamp": 1798254461.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "加入民眾黨鎖定司法改革！徐永明嘆曾支持的民進黨變得如此陌生 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTlA5LXl1dk1TSFdQbVRtTVJ4bVFiN29yMUppSkFTRk5kbm9Fa0VPSFpnVXlYM0JKcUlGZnFTaWlhNGhvNFlzczFRQmNVUndCZEVnQmNRd2xWaEhONUdoVTQxOFVBR0N5RS1WQjBn?oc=5",
+   "time_str": "2026-12-26 11:11",
+   "timestamp": 1798254661.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "徐永明宣布加入民眾黨 黃國昌留言歡迎 前時力主席稱將推動司法改革 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iTlZZMi12ZlhaRHliTk5BQ2NrOFlXem5VbGtOYzcxYmdqX0hrU0FQUU5kYmU2ME9zc3oxR050dWJEUUhoQU9Zc3RIX3VySkk?oc=5",
+   "time_str": "2026-12-26 11:21",
+   "timestamp": 1798255275.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "徐永明重返政壇！親曝加入民眾黨原因　他拋「2028驚人組合」引熱議 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50cWtNQUdoNXpkTWtseEtkbzFBa3hYY3lWRFJHTk1LVVdVd1pwcUZ5cnFCNTFzdU9oTy1qMHItWFZTaGhzMFhjcdIBTEFVX3lxTE1nZWotdnhiUmdQZjhiTlptQ191NFVacUtSM1E3NWR6YkZONFNyc2xrQ0l1QWd1UEo0T0ZITTlRanFqdjVudURnM0VKX0U?oc=5",
+   "time_str": "2026-12-26 11:40",
+   "timestamp": 1798256400.0
+  }
+ ]
+}

@@ -1,5 +1,165 @@
 [
  {
+  "id": "20261226_1145",
+  "date_str": "2026-12-26 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "徐永明 民眾黨",
+  "headline": "Former NPP Chair Hsu Yung-ming Joins Taiwan People's Party",
+  "what_all_sides_report": "Former New Power Party chair Hsu Yung-ming (徐永明) announced his decision to join the Taiwan People's Party after receiving a personal invitation from TPP chair Huang Kuo-chang (黃國昌) earlier in the month. Hsu criticised the Democratic Progressive Party, stating it had become unfamiliar, and declared that his primary objective in joining the TPP is to promote judicial reform. TPP chair Huang Kuo-chang welcomed Hsu in a social media comment, stating they would continue to fight together for Taiwan's democracy, rule of law, and judicial reform.",
+  "missed_if_blue_only": "Part of the judicial proceedings background regarding Hsu Yung-ming's first-instance sentence of 7 years and 4 months in the SOGO bribery case prior to his second-instance acquittal.",
+  "missed_if_green_only": "Hsu Yung-ming's emotional account detailing his early involvement in democratic movements, such as the campaign to abolish Article 100 of the Criminal Code and the April 19 protests.",
+  "nobody_explained": "Whether the SOGO bribery case has reached a final conclusion following the Supreme Court's third-instance ruling, and what the actual reactions and comments within the New Power Party are regarding his joining the TPP.",
+  "source_trail": "The story originated on 25 December 2026 at 18:59, when CMoney first published the news on its stock market discussion platform, followed by reports from UDN, ETtoday, and Newtalk later that evening.",
+  "reliability_verdict": "Hsu Yung-ming joining the TPP and Huang Kuo-chang's response are confirmed facts based on public social media posts. Hsu's criticisms of the DPP and his judicial reform goals represent his personal political stance and subjective evaluations.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS"
+    ],
+    "summary": "Emphasised Hsu's remarks regarding the Democratic Progressive Party becoming unfamiliar, alongside his appearance alongside Huang Kuo-chang and references to the SOGO bribery case second-instance acquittal and judicial reform."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "Mirror Media",
+     "Mirror Daily",
+     "FTV News",
+     "SETN"
+    ],
+    "summary": "Emphasised Hsu's background involving the SOGO bribery case and his political return, focusing on the shift in his political stance and the drama of his move to the TPP."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CMoney",
+     "ETtoday",
+     "NOWnews",
+     "Nextapple News",
+     "Knews"
+    ],
+    "summary": "Reported on Hsu's online joining process and his personal account of being deeply disappointed by his experiences six years prior, alongside his focus on judicial reform."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "徐永明",
+    "en": "Hsu Yung-ming",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 89,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 21,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 23,
+   "counts": {
+    "blue": 8,
+    "green": 7,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 23,
+   "note": "Full article text was read for 8 of 23 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "曾捲SOGO收賄案退時力！徐永明合體黃國昌 宣布加入民眾黨",
+    "url": "https://news.tvbs.com.tw/politics/4070791",
+    "time": "2026-12-26 10:45"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "加入民眾黨鎖定司法改革！徐永明 ：沒有人應受我或柯文哲一樣對待",
+    "url": "https://www.chinatimes.com/realtimenews/20261226001324-260407",
+    "time": "2026-12-26 00:01"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "黃國昌親邀！徐永明宣布加入民眾黨",
+    "url": "https://www.mirrormedia.mg/external/setn_1961838",
+    "time": "2026-12-26 00:01"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "徐永明宣布加入民眾黨！曝黃國昌親邀：首要目標推動司法改革",
+    "url": "https://newtalk.tw/news/view/2026-12-26/1078839",
+    "time": "2026-12-25 21:17"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "徐永明宣布加入民眾黨！難忘6年前被上銬失望到發抖",
+    "url": "https://news.nextapple.com/politics/20261226/C90AB811C1FCDC80CBF48DBEF7946D74",
+    "time": "2026-12-26 10:55"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "黃轉白＋1！徐永明宣布入民眾黨 跟黃國昌同陣線「推動司改」",
+    "url": "https://www.knews.com.tw/news/6EAD2A7E8670562A11D834E434DC901E",
+    "time": "2026-12-26 10:51"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Hsu Yung-ming 補上 (徐永明)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-26 11:45"
+ },
+ {
   "id": "20261226_0745",
   "date_str": "2026-12-26 07:45",
   "period": "早報",
