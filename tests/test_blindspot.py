@@ -31,7 +31,7 @@ def art(source, title, snippet=""):
 
 
 def seen(sec, articles, excerpts=(), topic=""):
-    return bs.find_seen(sec, bs.camp_texts(articles, excerpts, fx.camp_key_of), topic)
+    return bs.find_seen(sec, bs.camp_texts(articles, excerpts, fx.camp_key_of), topic, fx.blindspot_plain_names())
 
 
 # ---------- 真實案例（2026-12 稽核確認「同陣營其實有報」） ----------
@@ -74,6 +74,8 @@ check("沒有資料、沒有盲點段都不出錯", bs.find_seen("", {}) == [] a
 
 check("只有案名相同（單一短片段）不算", not seen(section(blue="未詳細提及徐永明曾涉SOGO收賄案之一審判刑7年4月至二審改判無罪的審理脈絡（見自由時報報導）。"),
                                  [art("TVBS新聞", "曾捲SOGO收賄案退時力！徐永明合體黃國昌")], topic="徐永明 民眾黨"))
+check("只有職稱加人名相同不算", not seen(section(blue="未提及民眾黨主席黃國昌過去簽署「暫停死刑公開信」（見自由時報報導）。"),
+                               [art("聯合新聞網", "民眾黨主席黃國昌：支持藍白合作")]))
 check("引號裡的「沒有」不算在說沒報", not seen(section(
     green="泛綠媒體雖點出國民黨「已沒有任何優勢」且藍白分裂，但較少深入探討國民黨內部的檢討方向（見中時新聞網報導）。"),
     [art("自由時報", "黃暐瀚：藍白分裂 國民黨已沒有任何優勢")]))
@@ -158,6 +160,16 @@ check("重寫後仍矛盾 → 拿掉並留紀錄", info.get("blindspot_removed")
 cite_same = full.replace("見三立新聞報導", "見聯合新聞網報導")
 r, info, calls = run_generate([cite_same])
 check("拿掉後，同一點引起的出處問題也不留", info["status"] == "rewritten" and "issues" not in info, str(info))
+keep_ai = fx.check_consistency_ai, fx.API_KEY
+fx.check_consistency_ai = lambda *a: ([{"quote": "和報告差一個字的引述", "problem": "說話者矛盾", "source_says": "", "by": "ai", "kind": "quote"}], True)
+fx.API_KEY = "測試用假值"
+r, info, calls = run_generate([full])
+fx.check_consistency_ai, fx.API_KEY = keep_ai
+check("和盲點無關的引述問題要留著（flagged）", info["status"] == "flagged" and info.get("blindspot_removed") == 1
+      and "差一個字" in str(info.get("issues")), str(info))
+former = full.replace("較少提及民進黨團", "較少提及民眾黨主席柯文哲批評民進黨團")
+r, info, calls = run_generate([former])
+check("職稱修正後，同一點盲點照樣拿得掉", info.get("blindspot_removed") == 1 and "各黨派合作" not in r, str(info))
 check("替代句通過必要欄位檢查", not [m for m in fx.find_missing_markers("### 2. x\n" + section(blue=bs.REMOVED_TEXT)) if "盲點" in m])
 
 # ---------- 快照 ----------

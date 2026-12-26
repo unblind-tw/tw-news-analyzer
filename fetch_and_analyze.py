@@ -1521,10 +1521,18 @@ C. 同一個人在報告不同地方被寫成不同職稱（例如一處寫「�
         return [], False
 
 
+def blindspot_plain_names():
+    """盲點對照時不算數的詞：人名、職稱、政黨和機關名。"""
+    names = set(PEOPLE_PARTY) | set(PARTY_ZH.values()) | {"行政院", "立法院", "總統府", "主席", "立委", "議員", "市長", "縣長", "發言人"}
+    for p in ROLES.get("positions", []):
+        names |= {p["position"], p["holder"], *p.get("aliases", [])}
+    return names | {f["name"] for f in ROLES.get("former", [])}
+
+
 def find_blindspot_seen_problems(report_md, camp_texts, topic=""):
     """20261226：盲點說某陣營的受眾看不到，但該陣營自己的標題、導言或摘錄就有寫。檢查出錯不擋報告。"""
     try:
-        found = blindspot.find_seen(_report_section(report_md, 2), camp_texts or {}, topic)
+        found = blindspot.find_seen(_report_section(report_md, 2), camp_texts or {}, topic, blindspot_plain_names())
     except Exception as e:  # noqa: BLE001
         print(f"⚠️ 盲點對照未完成：{e}")
         return []
@@ -1719,17 +1727,18 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
             report_md = fixed
             issues = [it for it in issues if it.get("kind") != "role" or it["quote"] in left]
             info["former_title_fixed"] = True
-    seen = [it for it in issues if it.get("kind") == "blindspot_seen"]
+    # 用目前的報告重查（上面可能改過職稱，存下來的句子會對不上）
+    seen = find_blindspot_seen_problems(report_md, camp_texts, topic)
     if seen:
         # 最後手段：重寫後盲點仍和同陣營的報導矛盾，拿掉那幾句
         fixed, n_seen = blindspot.remove_seen(report_md, {it["sentence"] for it in seen})
         if n_seen and not validate_report(fixed) and not (set(find_missing_markers(fixed)) - set(missing)):
             print(f"重寫後仍有 {n_seen} 點盲點其實同陣營有報，已拿掉")
-            report_md = fixed
             # 那幾點引起的其他問題（出處、引述）也跟著消失，留下的問題才算數
             issues = [it for it in issues if it.get("kind") not in ("blindspot_seen", "blindspot")
-                      and (it.get("kind", "quote") != "quote" or not it["quote"] or it["quote"] in fixed)]
+                      and (it.get("kind", "quote") != "quote" or it["quote"] not in report_md or it["quote"] in fixed)]
             issues += find_blindspot_citation_problems(fixed)
+            report_md = fixed
             info["blindspot_removed"] = n_seen
     # 當事人表態的 🟦🟩⬜ 照黨籍改正（程式確定，不必重寫）
     report_md, n_emoji, emoji_notes = fix_party_emoji(report_md)

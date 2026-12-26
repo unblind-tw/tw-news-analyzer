@@ -8,8 +8,8 @@
 - 盲點一點一點看：以句號、分號、換行，或「（見○○報導），以及…」分開；引號和括號裡的標點不切。
 - 描述該陣營「有報什麼」的子句（「泛藍媒體詳細報導了…」「多聚焦於…」）不比對，只比對說它「沒報」的內容。
 - 和同陣營的一句文字比，找出兩邊都有的連續文字；很多報導都有的短詞（政黨名、議題詞）不算。
-- 共同文字合計至少 MIN_TOTAL 個字、最長一段至少 MIN_LONGEST 個字；只有一段時，那段至少要 MIN_SINGLE 個字
-  （只有案名或人名相同，不代表細節有報）。
+- 共同文字合計至少 MIN_TOTAL 個字、最長一段至少 MIN_LONGEST 個字；只有一段時，那段至少要 MIN_SINGLE 個字。
+  扣掉人名、職稱、政黨名和議題詞後，還要有 MIN_CORE 個字（只有案名或人名相同，不代表細節有報）。
 
 只看得到標題、導言和少數摘錄，沒被抓到不代表盲點一定成立。
 """
@@ -19,6 +19,7 @@ MIN_SEGMENT = 2
 MIN_LONGEST = 4
 MIN_TOTAL = 8
 MIN_SINGLE = 8
+MIN_CORE = 5
 COMMON_RATIO = 0.15
 COMMON_MAX_LEN = 5   # 比這長的共同文字要一半以上的資料都有才算常見詞：同一件事越多家報，越不能漏抓
 REMOVED_TEXT = "本期收集到的報導中，未能確認明確的資訊落差。"
@@ -148,20 +149,25 @@ def _claim_text(point, camp):
     return normalize("".join(kept))
 
 
-def find_seen(report_section, texts, topic=""):
-    """回傳盲點裡同陣營其實有報的點：[{label, camp, sentence, source, text, shared}]。"""
+def find_seen(report_section, texts, topic="", names=()):
+    """回傳盲點裡同陣營其實有報的點：[{label, camp, sentence, source, text, shared}]。
+    names：人名、職稱、政黨名，相同不代表報的是同一件事。"""
     everything = {normalize(t) for items in texts.values() for _, t in items}
     limit = max(2, len(everything) * COMMON_RATIO)
     long_limit = max(5, len(everything) * 0.5)
     topic_words = [w for w in re.split(r"\s+", topic or "") if w]
 
     def is_common(seg):
-        rest = seg
-        for w in topic_words:
-            rest = rest.replace(w, "")
-        if seg.isdigit() or len(rest) < MIN_SEGMENT or any(seg in w for w in topic_words):
+        if seg.isdigit() or any(seg in w for w in topic_words):
             return True
         return sum(seg in t for t in everything) > (limit if len(seg) <= COMMON_MAX_LEN else long_limit)
+
+    plain_words = sorted({normalize(w) for w in (*topic_words, *names)} - {""}, key=len, reverse=True)
+
+    def core_len(seg):
+        for w in plain_words:
+            seg = seg.replace(w, "")
+        return len(seg)
 
     found = []
     for camp, label, own in LABELS:
@@ -177,7 +183,8 @@ def find_seen(report_section, texts, topic=""):
                 shared = sorted((s for s in segs if not is_common(s) and not any(s != t and s in t for t in segs)),
                                 key=claim.find)
                 total, longest = sum(map(len, shared)), max(map(len, shared), default=0)
-                if total < MIN_TOTAL or longest < (MIN_LONGEST if len(shared) > 1 else MIN_SINGLE):
+                if total < MIN_TOTAL or longest < (MIN_LONGEST if len(shared) > 1 else MIN_SINGLE) \
+                        or sum(map(core_len, shared)) < MIN_CORE:
                     continue
                 if best is None or total > best[0]:
                     best = (total, source, text, shared)
