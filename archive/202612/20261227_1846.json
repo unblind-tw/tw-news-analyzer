@@ -1,0 +1,285 @@
+{
+ "id": "20261227_1846",
+ "date_str": "2026-12-27 18:46",
+ "period": "晚報",
+ "topic": "徐永明 民眾黨",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 17
+  },
+  "google": 34,
+  "bing": [
+   7,
+   7
+  ],
+  "bing_new": 6,
+  "relevant": 40,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 10,
+  "tried": 9,
+  "page": 8,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 5,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "report": "### 🎯 本時段焦點政治議題：徐永明 民眾黨\n**【多方對照事實摘要】**：時代力量前主席徐永明宣布加入台灣民眾黨，並出任政策會副主任委員，首要目標鎖定推動司法改革。民眾黨主席黃國昌證實已邀請徐永明入黨，並宣布擬在彰化徵召賴銀柱、台中徵召吳皇昇投入區域立委補選。此舉引發各界熱議，綠營質疑其過去司法案件與立場轉變，網路上也翻出其7年前曾批柯文哲「去呷賽」的言論。\n**【議題主導陣營】**：⬜ 白營主導議題｜主動宣佈徐永明入黨並佈局立委補選\n**【當事人表態對照】**：\n- ⬜ 徐永明：坦言曾有不好司法經驗，期望推動司法改革，並將協助民眾黨中部立委補選。\n- ⬜ 黃國昌：盛讚徐永明學術學養深厚，邀其任政策會副主委以補足政策與司改能量。\n- 🟩 黃帝穎：批評徐永明拿個人司法個案進行政治操作，指控司法追殺在法律上站不住腳。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、中時新聞網、TVBS新聞、風傳媒、UDN|聚焦徐永明宣布入白營並為中部立委補選獻策，中時報導徐永明批評民進黨「變得模糊而陌生」。（見聯合新聞網報導）|在野陣營擴大整合，民進黨執政引發不滿導致政治人物轉向。|\n|泛綠傾向|民視新聞網、三立新聞、Newtalk新聞、鏡週刊、放言Fount Media、太報 TaiSounds、自由時報、鏡報|聚焦徐永明7年前曾嗆柯文哲「去呷賽」，律師黃帝穎批評其喊「司法追殺異己」說法矛盾。（見放言Fount Media報導）|徐永明立場反覆、為個人司法案件政治操作，毫無政治原則。|\n|泛白／第三勢力|匯流新聞網|報導徐永明入黨遭網友狠酸，學者沈榮欽批其「只談利益」。（見匯流新聞網報導）|第三勢力內部與外部輿論對此人事案高度質疑。|\n|公媒／通訊社與商業綜合|鏡新聞、ETtoday新聞雲、FTNN 新聞網、世界新聞網、壹蘋新聞網、NOWnews今日新聞、知新聞、上報Up Media|整理徐永明入黨脈絡，壹蘋新聞網翻出10年舊帳對比黃國昌與徐永明的立場轉變。（見壹蘋新聞網報導）|政治人物為求政治利益，昔日改革訴求與立場前後不一。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**\n- **關於徐永明加入民眾黨並任職政策會副主委**：泛藍與商業媒體多著墨於黃國昌佈局中部立委補選及徐永明協助輔選（見聯合新聞網報導），泛綠媒體則集中砲火翻出徐永明7年前嗆柯文哲「去呷賽」的舊帳，強調其立場反覆（見FTNN新聞網報導）。\n\n**📰 標題 vs. 標題與內文落差抓包**\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**\n本期議題主導權由白營發動人事案取得聲量，但輿論焦點隨即被綠營與網路社群導向對徐永明過去言論（如「去呷賽」）及司法案件的檢驗，形成白營拓展補選佈局與外界質疑其政治誠信的攻防拉鋸。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體多聚焦於人事佈局與徐永明批評民進黨之言論，較少提及律師黃帝穎指出其「司法追殺異己」說法在法律上站不住腳且時間點對不上之具體法理批判（見放言Fount Media報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體集中報導徐永明過去嗆柯文哲的爭議與律師反擊，較少詳細報導民眾黨針對中部立委補選具體徵召賴銀柱與吳皇昇的選戰佈局細節（見聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：徐永明於2026年12月26日透過臉書宣布線上申請入黨，聯合新聞網於當日22時06分率先發布第一篇報導；隨後各陣營媒體於27日跟進報導黃國昌證實人事案、徵召立委補選人選及各界反應。\n- **🔗 真正消息源頭判定**：徐永明個人公開臉書貼文及民眾黨主席黃國昌隨後的公開回應與證實。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：徐永明涉入之SOGO貪瀆案目前二審雖改判無罪，但檢察官已上訴至最高法院，全案尚未三審定讞，其法律責任仍待司法最終裁決。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（25/25分）**：核心說法來自徐永明本人臉書聲明、民眾黨主席黃國昌公開證實及律師黃帝穎具名受訪。\n  - **跨陣營共識（20/25分）**：徐永明入黨與接任職務一事獲各陣營媒體共同證實，但對其政治動機解讀分歧。\n  - **具體數據與文本（20/25分）**：報導包含繳交終身黨費金額、立委補選擬徵召人選及過去言論等具體文本。\n  - **單一來源風險控管（20/25分）**：事件起因於當事人公開貼文，各媒體後續皆進行多方評論與查證。\n  - **查證結論**：徐永明入黨及民眾黨人事佈局為已確認事實；至於其關於司法追殺之指控與政治誠信評價，則屬各政黨與評論員之政治攻防與意見表達。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "徐永明才申請入黨就現身民眾黨中央黨部 為中部區域立委補選獻策 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9964477",
+   "time_str": "2026-12-26 22:06",
+   "timestamp": 1798293960.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立委補選黃國昌擬徵召賴銀柱、吳皇昇 邀徐永明任政策會副主委 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9964820",
+   "time_str": "2026-12-27 02:45",
+   "timestamp": 1798310700.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "改革司法 徐永明宣布加入白營 - 中時新聞網",
+   "link": "https://www.chinatimes.com/newspapers/20261227000396-260121",
+   "time_str": "2026-12-27 04:10",
+   "timestamp": 1798315800.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "徐永明加入民眾黨 黃國昌公布他新職位 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1962364",
+   "time_str": "2026-12-27 07:52",
+   "timestamp": 1798329120.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "2020年被訴時賴政府還沒上任！徐永明入民眾黨喊「司法追殺異己」，黃帝穎拆穿：說法矛盾、法律上站不住腳 - 放言Fount Media",
+   "link": "https://www.fountmedia.io/article/458534",
+   "time_str": "2026-12-27 08:36",
+   "timestamp": 1798331760.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "徐永明加入民眾黨！網翻出7年前曾罵柯文哲「去呷賽」酸爆：現在一起吃真香 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/608632",
+   "time_str": "2026-12-27 09:52",
+   "timestamp": 1798336320.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "昔罵「柯主席去呷賽」徐永明今加入民眾黨 網酸：一起吃很香 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4071124",
+   "time_str": "2026-12-27 10:41",
+   "timestamp": 1798339260.0
+  },
+  {
+   "source": "世界新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "嘆民進黨變了… 時力前黨主席徐永明入白營推司改 - 世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcmlXV3p6RXhyU0ZsSXBNV1Z6QjJ4Y09NNTB0OUVyMlF0UEFQeFI0ZmdURzdEaHBhUDJBM3B2ODh3SW9WOGVJdlVaMGVGRVNYLUp1bDAzN1cxR1BsRnFlVFpKWDRXZjDSAWdBVV95cUxPV3JpV1d6ekV4clNGbElwTVdWekIyeGNPTTUwdDlFcjJRdFBBUHhSNGZnVEc3RGhwYVAyQTNwdjg4d0lvVjhlSXZVWjBlRkVTWC1KdWwwMzdXMUdQbEZxZVRaSlg0V2Yw?oc=5",
+   "time_str": "2026-12-27 14:19",
+   "timestamp": 1798352340.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "徐永明入民眾黨有任務？鬆口「台中、彰化立委補選」將做這事 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mMC1acXR3amdkWHF4VTVXVVFwbk9FdTd3TFp1SFpnR2ZyZTNOVDBNNFVTY25wSjhzU1R3ODduNHV1aW45U2FEZ21pWERqYmoxR1M3MWttUkExOElJUXY2TQ?oc=5",
+   "time_str": "2026-12-27 14:35",
+   "timestamp": 1798353304.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "時力轉白營再+1！徐永明自曝獲黃國昌親邀入黨 痛斥民進黨變得陌生 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FQms4SndoN0dzYXE2VWlrc2tVUm9tQ2ljb2Y3X2hQcmhVMVNTVXZQU3prUnpUd3d1eHNOeVZNZ25MZHRYSFhkOXgyWHBuNGFTdmlhTENTdw?oc=5",
+   "time_str": "2026-12-27 14:40",
+   "timestamp": 1798353613.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "徐永明昔嗆柯文哲「去吃X」今加入民眾黨　許甫喊熱烈歡迎：如虎添翼 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JdVF2aWVSUEJ4NGdQOExlTm1vZEk4SnBFS2pFaVY4Smpib0RRekpYMDlqQkVhQXBhRmhIWVZVcENnazgtdHZOTtIBTEFVX3lxTE9sT0l5NnR1LVV0UzBiY2VvWk5LN2tmRlB4eHNMNDZfM3FDWndaZGVlNGNISVBwNXpGS2JELVZTY0ZjVzM0S1hCRHVJbGE?oc=5",
+   "time_str": "2026-12-27 15:13",
+   "timestamp": 1798355580.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "徐永明入民眾黨 他翻10年舊帳酸「屠龍者終究成為惡龍」 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261227/5CB3C90964EAF6663FE8D57222919DE9",
+   "time_str": "2026-12-27 15:18",
+   "timestamp": 1798355880.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "昔嗆柯文哲「去呷賽」！徐永明加入民眾黨 自爆遭媽媽痛罵 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904036",
+   "time_str": "2026-12-27 15:29",
+   "timestamp": 1798356565.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "邀徐永明任民眾黨政策會副主委　黃國昌：有跟柯文哲交換過意見 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Idnl3cWZSeHZRc1kwVzZ0SXVmSTBPVEFMeV9JMUhBVm9xQ2ZEMUctTU1Ba0ZoZmRxU2NyWWZHRkhQRnQ4UGRxbFFXbWxtbFRpd1R1MzBBOXQxeXJYUkHSAUtBVV95cUxPemJvSGdBLUd5Yy1JcXF6YmgwMmU4SmVrUGZFNVREZ1ZhTmk5MG9ULUhvOXI2cVhFa2V5TG1PR1BIb0Z1Qm5MNmVrSU0?oc=5",
+   "time_str": "2026-12-27 15:46",
+   "timestamp": 1798357560.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "昔嗆柯文哲「去吃X」 徐永明今入民眾黨！黃國昌公布他新職位：進政策會 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aT3Q0SElfSXd6amhYQWNNSEVlWThmYzFZWEJVZ0tsbWd0UWhnbUdLRVBvdzJSN1hoSXUtcF90YjdjU0FSV2ZTU9IBTEFVX3lxTFBjMEhxREhCZHNQdWZ2VWdJWTFyLW9mTjFuSTlKbjVHVzh2SHNCSjdkYndKVmFHdVlpNUdBRlJhTmFHQjVrNjVfcWtobk4?oc=5",
+   "time_str": "2026-12-27 15:52",
+   "timestamp": 1798357920.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "徐永明昔嗆「去呷賽」！柯文哲出面緩頰黃國昌公布他新職務| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tQXRveVJoRGhFRGJJQ0otdWdtX3VMTmFQOEJWRzFKcVIzQkVFQ3M4cXBRUjhINEQ4VGdJenpxT3lURVBjeDlieHotMHNJclJQeFdCZ242eGRhNV81?oc=5",
+   "time_str": "2026-12-27 16:08",
+   "timestamp": 1798358899.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "徐永明加入民眾黨「秒繳1萬」！黃國昌留言「辛苦了」她挖舊事酸：誰害的？ - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYN2ZpYmt3cEUyZzNGenpsQkx4b2w0V3NTbHI4MkdOUmplOG5tMGJuOXZBZTVpLV91SGFPS19OdDVnTi14Y1RPVG54YlhVcTZnVHljTHpsN0dYbnZIYlF1RA?oc=5",
+   "time_str": "2026-12-27 16:18",
+   "timestamp": 1798359483.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "黃國昌宣布徐永明任民眾黨政策會副主委 明徵召賴銀柱、吳皇昇戰立委補選 | 羅立邦 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBraU1DMlNGcUlkYVo0YWZIb2lfR1p5Q3lZWEI3a2ZwQl9jeE05ZGhjVnkxcFRaLUhXTUlDaEVibm8tUjR5WkpQTjhPNXRpdw?oc=5",
+   "time_str": "2026-12-27 16:20",
+   "timestamp": 1798359600.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "徐永明加入民眾黨下一步曝光！黃國昌證實邀接政策會副主委 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RNkJxRE41S1E2dUV0QzVGVFdyUHJ5RTJQMXVFQXE0bzlXSkU5Y1pmaGpJMm00cUYyVDRLLUFOQVV6LVRrUlJMamt1Z20tRVdJdU9MdS1TTnBDWG8?oc=5",
+   "time_str": "2026-12-27 16:23",
+   "timestamp": 1798359787.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "徐永明昔嗆柯「去呷賽」、今入民眾黨 柯文哲緩頰：很正常 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jYTg0NFAtUjRkbmZhVG5LTEZUa09HTUhmV1pWNGpJcGhjSE5xTWx2eFNmRWh3UExBaTA4MEVvN0lvNjBIZ3pRMUhFbi1RdnhFNkdISEtwb19EVmM?oc=5",
+   "time_str": "2026-12-27 16:30",
+   "timestamp": 1798360236.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "民眾黨布局立委補選「彰化賴盈助、台中吳皇昇」 徐永明出任政策會副主委 - 知新聞",
+   "link": "https://www.knews.com.tw/news/DDE1F30325CC9C8CFAC34B01BE0C0BC5",
+   "time_str": "2026-12-27 16:31",
+   "timestamp": 1798360260.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "徐永明宣布加入民眾黨！時隔6年重返政壇 首波目標鎖定司改 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKNkFQa1lKTzliV3pQM2w2TE5kb1luU3FHVWVuR2NxcktfbFByMENhSThDa295WGZyNjEwajdCMXRWUll6VTlXUV84X2VhQW1TdWNad0RMTGplQ0lZbmEtNkF3?oc=5",
+   "time_str": "2026-12-27 16:40",
+   "timestamp": 1798360814.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "立委補選黃國昌擬徵召賴銀柱、吳皇昇 邀徐永明任政策會副主委 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kSzN4WXBadG56RkY3MTRfdU1leUtZV211cGJEeGVkaUg4QnNfVXVRekc4YlFxY1FtVjFYTWF3TFoyc2oxdjkzVkk1eHFVT2xRb0VvQ0plUW5WUUtsazZtd3FBOGpJVG_SAVhBVV95cUxQNmNhTE83NEZ5V1lETWNnOW9uVTRSOXMzOUlrTmJyMnVQbE9xa1U5TWhZSTlCaHZCaU9rTkEyNGd4Z1A5Y2hIVmlQOXlYbEl4NUtpOXliMEND?oc=5",
+   "time_str": "2026-12-27 16:45",
+   "timestamp": 1798361124.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "徐永明入民眾黨遭網友狠酸 學者沈榮欽批「只談利益」 - 匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Qb191VTVzYWdYQzU3ZzB2N1JMeEJwRVBxcDhHdncwTjdXUEc5WnJyZExvUUVLMl9fOFpkWnBneklnQ1JuX29qelNB?oc=5",
+   "time_str": "2026-12-27 16:54",
+   "timestamp": 1798361646.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／徐永明昔嗆「去呷賽」！7年後竟加入民眾黨 柯文哲回應了 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43Wk9aUWRLRGtkOWxIeFA5Yk5kX3k1OWotVk1peUNiVFdmWHZBSlYwRERqbkZxM3dmNUs5bkN0ajFia3BkN182b1d0cFJ2NmFUdUhTX3lCYnNaajA5Y25JZQ?oc=5",
+   "time_str": "2026-12-27 16:55",
+   "timestamp": 1798361737.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "徐永明加入民眾黨　他翻4大轉彎嘆：屠龍者終究成為惡龍 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zT0NkR01PS3JPVmJRcF9XMm9raGNiRjVJMUtUTGpjYzNyYVY0bGxzSmMzQTI5NDB6NTRRVE1GMG5YbGd4aGlDdWhLaVIyUUs5ZWx2ZExmQXhqTEg4QlHSAUtBVV95cUxPemtWc3dDZkkyQVFwWmRibjN5UGp6LWVnVHBOUHpoZy1RdjJYMHdVUXZXaDBmZ2xVTzVULTNsbU02MnNpTjJLaDVuVlE?oc=5",
+   "time_str": "2026-12-27 16:58",
+   "timestamp": 1798361880.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "徐永明昔嗆柯文哲「去吃X」如今加入民眾黨 黃國昌宣布新職 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VZ19HVjRlV1V6VnQ5c0laRzEteEUtS3NpTW5scU9DVUMxc1lrc1RmZzIzdDFwcmgzSThzSEZyelpkZGw0VVlaSDV6UUtQY2R6elg2THMwRVRaODA?oc=5",
+   "time_str": "2026-12-27 17:01",
+   "timestamp": 1798362060.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌邀徐永明任政策會副主委 柯文哲談曾被徐嗆「呷賽」：很正常 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtM1VSbzliRktGWjVRYVc2OG84b3NUcDJSbUpzNElVbFJMRU1CODFaTTFzdzVDMWMxVFA3NDlyeDNpRDlVQnBsNWdIMExJbW9PaXg4RnIwUmh6R2pNUTdUT2FUbWk5ZURzeWfSAW9BVV95cUxOSVZMSVVZV3BmZ0lKcGhPSkxhUndMTnE0TEljTGw1bzVsVk1Fbm9tREZIM19Mc1VoajhDTk01Yjdxa25qakpMdzYtdTNIRXRYb3VOMlJveTEwdVl5MXlhVnlQYWtsd1BSeFJwOFVhRkk?oc=5",
+   "time_str": "2026-12-27 17:06",
+   "timestamp": 1798362416.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "昔嗆柯文哲「去呷賽」！ 徐永明曝加入民眾黨遭媽媽痛罵 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aF9IS2pMUXhUMXBtZklMVlVzVXRDenl2eDJ1RTU3OXloWFJvWVZhMmV5WmNPRTlYNXlQR2kwUUYxUkkxTUx3a1NKN0pUdGpZQ0hXTnkzd3c?oc=5",
+   "time_str": "2026-12-27 17:22",
+   "timestamp": 1798363320.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "邀徐永明入民眾黨任政策會副主委 黃國昌：已事先和柯文哲交換意見 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GUFQ1X21vQ0hmdnZrXzNGQVpqYVZHWWNzemlyamhacHhHdDVVTTZXOWRCU3RnLVo5UVpHRHBGMTZmejNBa2lGWjd5TW90YTBhX1Nn?oc=5",
+   "time_str": "2026-12-27 17:27",
+   "timestamp": 1798363620.0
+  }
+ ]
+}

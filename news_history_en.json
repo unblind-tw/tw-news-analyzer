@@ -1,5 +1,211 @@
 [
  {
+  "id": "20261227_1846",
+  "date_str": "2026-12-27 18:46",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "徐永明 民眾黨",
+  "headline": "Former New Power Party Chair Hsu Yung-ming Joins Taiwan People's Party",
+  "what_all_sides_report": "Former New Power Party chair Hsu Yung-ming (徐永明) has announced his decision to join the opposition Taiwan People's Party (TPP) and take on the role of deputy director of the policy committee. TPP chair Huang Kuo-chang (黃國昌) confirmed the invitation and announced plans to recruit candidates for upcoming regional legislative by-elections in central Taiwan. The move has drawn widespread public discussion and media attention regarding past political remarks and alignments.",
+  "missed_if_blue_only": "Lawyer Huang Di-ying (黃帝穎) pointing out that Hsu Yung-ming's claim of judicial persecution is legally untenable and that the timing does not align.",
+  "missed_if_green_only": "The specific details of the Taiwan People's Party's candidate recruitment strategy for the central Taiwan legislative by-elections, including Lai Yin-chu (賴銀柱) and Wu Huang-sheng (吳皇昇).",
+  "nobody_explained": "Although Hsu Yung-ming's SOGO corruption case resulted in an acquittal in the second instance, prosecutors have appealed to the Supreme Court, meaning the case has not yet reached a final third-instance verdict and his legal responsibility remains subject to final judicial ruling.",
+  "source_trail": "The story began when Hsu Yung-ming posted an online application announcement on Facebook on 26 December 2026 at 22:06, which was first reported by UDN.",
+  "reliability_verdict": "Hsu Yung-ming joining the party and the TPP's personnel arrangements are confirmed facts. Assessments of political motives and claims of judicial persecution remain matters of political debate.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "TVBS",
+     "Storm Media"
+    ],
+    "summary": "Emphasised Hsu Yung-ming joining the TPP and assisting with the legislative by-election strategy in central Taiwan, while highlighting his criticism of the ruling party."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "SETN",
+     "Newtalk",
+     "Mirror Media",
+     "Fount Media",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised Hsu Yung-ming's past criticisms of TPP figures and highlighted legal criticisms regarding his claims of political targeting."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Reported on the negative online reactions and criticisms from commentators regarding Hsu Yung-ming joining the party."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "MNews",
+     "ETtoday",
+     "FTNN",
+     "Nextapple News",
+     "NOWnews",
+     "Knews"
+    ],
+    "summary": "Reported on the background of Hsu Yung-ming joining the party, highlighting the contrast between his past remarks and current political alignment."
+   }
+  ],
+  "context_notes": [
+   "The opposition Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "徐永明",
+    "en": "Hsu Yung-ming",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃帝穎",
+    "en": "Huang Di-ying",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴銀柱",
+    "en": "Lai Yin-chu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳皇昇",
+    "en": "Wu Huang-sheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "沈榮欽",
+    "en": "Shen Jung-chin",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 6,
+    "green": 12,
+    "white": 1,
+    "neutral": 10,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "昔罵「柯主席去呷賽」徐永明今加入民眾黨 網酸：一起吃很香",
+    "url": "https://news.tvbs.com.tw/politics/4071124",
+    "time": "2026-12-27 10:41"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "改革司法 徐永明宣布加入白營",
+    "url": "https://www.chinatimes.com/newspapers/20261227000396-260121",
+    "time": "2026-12-27 04:10"
+   },
+   {
+    "camp": "green",
+    "outlet": "Fount Media",
+    "outlet_listed": true,
+    "title_zh": "2020年被訴時賴政府還沒上任！徐永明入民眾黨喊「司法追殺異己」，黃帝穎拆穿：說法矛盾、法律上站不住腳",
+    "url": "https://www.fountmedia.io/article/458534",
+    "time": "2026-12-27 08:36"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "徐永明加入民眾黨 黃國昌公布他新職位",
+    "url": "https://www.mirrormedia.mg/external/setn_1962364",
+    "time": "2026-12-27 07:52"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "徐永明入民眾黨遭網友狠酸 學者沈榮欽批「只談利益」",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Qb191VTVzYWdYQzU3ZzB2N1JMeEJwRVBxcDhHdncwTjdXUEc5WnJyZExvUUVLMl9fOFpkWnBneklnQ1JuX29qelNB?oc=5",
+    "time": "2026-12-27 16:54"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "民眾黨布局立委補選「彰化賴盈助、台中吳皇昇」 徐永明出任政策會副主委",
+    "url": "https://www.knews.com.tw/news/DDE1F30325CC9C8CFAC34B01BE0C0BC5",
+    "time": "2026-12-27 16:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "昔嗆柯文哲「去呷賽」！徐永明加入民眾黨 自爆遭媽媽痛罵 | 政治快訊 | 要聞",
+    "url": "https://www.nownews.com/news/6904036",
+    "time": "2026-12-27 15:29"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Hsu Yung-ming 補上 (徐永明)",
+   "Huang Di-ying 補上 (黃帝穎)",
+   "Lai Yin-chu 補上 (賴銀柱)",
+   "Wu Huang-sheng 補上 (吳皇昇)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-27 18:46"
+ },
+ {
   "id": "20261226_1845",
   "date_str": "2026-12-26 18:45",
   "period": "晚報",
