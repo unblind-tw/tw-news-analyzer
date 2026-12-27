@@ -1,0 +1,293 @@
+{
+ "id": "20261227_1145",
+ "date_str": "2026-12-27 11:45",
+ "period": "午報",
+ "topic": "蔣萬安",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "first": "蔣萬安 跨年封路",
+   "both": 0,
+   "repick": "蔣萬安",
+   "result": "repick",
+   "final": "蔣萬安"
+  },
+  "google": 35,
+  "bing": [
+   7,
+   9
+  ],
+  "bing_new": 13,
+  "relevant": 48,
+  "dropped": 0,
+  "relevance": "ai",
+  "fetchable": 13,
+  "tried": 10,
+  "page": 6,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 1,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 5,
+  "cites": 7,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "report": "### 🎯 本時段焦點政治議題：蔣萬安\n**【多方對照事實摘要】**：台北市長蔣萬安展開第二任期，宣誓就職並提出打破本位主義與AI優化行政流程3大改革，同時鄭麗君代表政院邀其出席行政院會；針對民調顯示其2028對決賴清德差距最小，蔣萬安重申做滿8年市長任期不選2028，並呼籲黨中央儘速決定提名辦法。（見東森新聞、風傳媒報導）\n**【議題主導陣營】**：🟦 藍營主導戰場｜以民調數據與就職表態聚焦2028與市政改革。\n**【當事人表態對照】**：\n- 🟦 蔣萬安：重申一定做完未來4年台北市長任期，未來相關民調不用再把他放入可能人選裡面。\n- 🟩 鄭麗君：代表行政院長卓榮泰歡迎蔣萬安多多出席每一週的行政院院會，讓中央、地方直接溝通。\n- 🟦 徐巧芯：認為蔣萬安把話講清楚有助團結，且其絕對不會參選2028。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類：泛藍傾向\n  本次上榜媒體：風傳媒、聯合新聞網、UDN、中天新聞網、中時新聞網、TVBS新聞\n  主打敘事框架與具體引述：聚焦蔣萬安民調表現與不選2028的表態，強調其為野營重要戰力與「復仇者聯盟」關鍵成員（見聯合新聞網報導），並報導綠營支持者對延吉街紅鋪面的爭議與市府回應（見聯合新聞網報導）。\n  試圖引導受眾相信的結論：蔣萬安應專注市政與扮演輔選角色，黨內應盡速協調2028人選。\n\n- 立場分類：泛綠傾向\n  本次上榜媒體：三立新聞、自由時報、Newtalk新聞、鏡報、放言Fount Media、民視新聞網\n  主打敘事框架與具體引述：聚焦跨年封路塞車與延吉街紅鋪面等民怨，質疑北市府將民怨批為「政治操作」（見放言Fount Media報導），並解讀蔣萬安的表態是否為「欲拒還迎」（見三立新聞報導）。\n  試圖引導受眾相信的結論：蔣萬安雖民調看好，但基層施政如交管與跨年規畫仍面臨民怨挑戰。\n\n- 立場分類：公媒／通訊社與商業綜合\n  本次上榜媒體：東森新聞、華視新聞網、公視新聞網 PNN、壹電視、NOWnews今日新聞、FTNN 新聞網、新唐人亞太電視台、ETtoday新聞雲、芋傳媒 TaroNews\n  主打敘事框架與具體引述：平衡報導蔣萬安就職典禮提出的跨局處合作與行政改革方向（見公視新聞網 PNN報導），並客觀記錄學者分析其2028民調優勢及本人表態（見NOWnews今日新聞報導）。\n  試圖引導受眾相信的結論：蔣萬安第二任期首要考驗為落實行政改革與處理民生交管問題。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對《美麗島電子報》民調顯示賴清德對上蔣萬安差距僅6.6%、為藍營最近者，泛藍媒體風傳媒強調蔣萬安重申「一定會做滿8年市長任期，未來相關調查不用再把我放入可能人選裡面」；泛綠媒體三立新聞則將其解讀為「重演馬英九當年欲拒還迎？國民黨醞釀另一場黃袍加身？」\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：本期議題主導權由藍綠雙方分立，藍營媒體主打蔣萬安的政治動向表態與民調優勢，綠營媒體則聚焦基層跨年交管與紅鋪面等民怨議題，檢視市府執政細節。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，泛藍媒體如聯合新聞網已涵蓋延吉街紅鋪面爭議與跨年交管民怨，未見明顯單向資訊落差。\n- **只看泛綠媒體的受眾盲點**：綠營報導多聚焦民怨與政治解讀，較少深入探討蔣萬安在就職典禮中具體提出的跨局處協作機制與AI分案改善行政流程之細節（見公視新聞網 PNN報導）。\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月25日上午，Newtalk新聞與東森新聞率先發布蔣萬安就職典禮及鄭麗君喊話出席行政院會之報導；隨後26日《美麗島電子報》民調公布後，各家媒體接力報導蔣萬安表態不選2028及各界反應。\n- **🔗 真正消息源頭判定**：源自台北市長蔣萬安第二任期就職典禮談話，以及《美麗島電子報》公布之最新12月國政民調數據。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方多聚焦政治口水與民調數字，對於蔣萬安要求各局處落實跨單位協作的具體KPI考核機制，以及跨年交管細節的實質影響評估，報導中缺乏進一步的追蹤與數據驗證。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（22/25分）**：核心說法皆來自蔣萬安本人受訪原話、鄭麗君公開談話及《美麗島電子報》正式公布之民調數據。\n  - **跨陣營共識（22/25分）**：蔣萬安不選2028與就職改革方向獲各陣營媒體共同證實。\n  - **具體數據與文本（21/25分）**：民調數據（如支持度46%對39.4%、差距6.6%）及就職談話有具體引述。\n  - **單一來源風險控管（20/25分）**：部分政論與解讀（如黃袍加身說）較多為媒體推論。\n  - **查證結論**：蔣萬安就職談話與民調數據為已確認事實，關於2028動向的政治解讀與揣測則屬待查證的政黨推論。",
+ "sources": [
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "鄭麗君喊話多出席行政院會 蔣萬安：會的 透過各管道緊密合作 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-25/1078731",
+   "time_str": "2026-12-25 10:32",
+   "timestamp": 1798165920.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "蔣萬安第二任期就職喊「台北隊」提3大改革方向 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/587442",
+   "time_str": "2026-12-25 10:36",
+   "timestamp": 1798166160.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "鄭麗君邀多參與行政院會 蔣萬安：與中央緊密合作 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/587467",
+   "time_str": "2026-12-25 11:38",
+   "timestamp": 1798169880.0
+  },
+  {
+   "source": "公視新聞網 PNN",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "蔣萬安就任典禮 要求局處改革不便民行政流程 - 公視新聞網 PNN",
+   "link": "https://news.pts.org.tw/article/841714",
+   "time_str": "2026-12-25 20:26",
+   "timestamp": 1798201560.0
+  },
+  {
+   "source": "nexttv",
+   "bias_tag": "商業綜合／電視新聞台（壹電視的網域名稱）",
+   "title": "台北市議會就職晚宴 蔣萬安親臨獻唱《告白氣球》 - nexttv",
+   "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-26/2566643.html",
+   "time_str": "2026-12-26 00:16",
+   "timestamp": 1798215360.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "北市議會就職晚宴 蔣萬安高歌盼府會齊打拚 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cts/politics/202612/202612253116046.html",
+   "time_str": "2026-12-26 09:05",
+   "timestamp": 1798247100.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "總統民調和賴清德最近！蔣萬安感謝厚愛：不用再把我放入人選裡 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903779",
+   "time_str": "2026-12-26 10:57",
+   "timestamp": 1798253820.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "蔣萬安談2028總統大選 盼黨中央盡快決定提名辦法及人選 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612263116066.html",
+   "time_str": "2026-12-26 11:11",
+   "timestamp": 1798254660.0
+  },
+  {
+   "source": "mirrordaily",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
+   "title": "黨中央應對敗選負責？蔣萬安喊話：不能對問題視而不見 - mirrordaily",
+   "link": "https://www.mirrordaily.news/story/106222",
+   "time_str": "2026-12-26 12:11",
+   "timestamp": 1798258260.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "2028他最能打賴清德！2年後選不選總統 蔣萬安表態了：不用再把我列民調 - 風傳媒",
+   "link": "https://www.storm.mg/article/11194632",
+   "time_str": "2026-12-26 13:47",
+   "timestamp": 1798264020.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "2028推蔣萬安、鄭麗文「100%是綠營臥底」 Cheap點名藍營2大咖該出線：好好談在野合作 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/608542",
+   "time_str": "2026-12-26 16:35",
+   "timestamp": 1798274100.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "蔣萬安重申不選2028 藍委肯定：仍是「復仇者聯盟」關鍵成員 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9963767",
+   "time_str": "2026-12-26 18:20",
+   "timestamp": 1798280400.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "「青鳥」轟蔣萬安延吉街紅鋪面方便敵軍....殷瑋轟太誇張了曝政策本意 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7323/9964216",
+   "time_str": "2026-12-26 19:28",
+   "timestamp": 1798284480.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "94要客訴 &sol; 洋流衝西門町！營養午餐出包？蔣萬安蓋牌？ - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mRUhYSWt4UXE0ZElXNXh4d0JPaldTaGRUV3hybC11X0ZnaFFjV2RKY1BueE5pckZNVG9GeVRQVXZ1cW8xaVVJaFBrMWUza0NPWkJB?oc=5",
+   "time_str": "2026-12-26 19:41",
+   "timestamp": 1798285299.0
+  },
+  {
+   "source": "新唐人亞太電視台",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "出戰台總統大選？蔣萬安表態：做完市長任期 - 新唐人亞太電視台",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMUw1VjNmc1pKWGxFZzF6c0xXQXZRSnFsYVoxR2dpbVJGRTBiTTN4bGtFekEwUUFBSjQ5RndLd0RtQ0VTOTBwQTJRTU9aLTRQZjlXR1NidTRyX24ySTVuQ1luaWtJR3RYcWh1S2xSWWx0eWNtUTBwNHFoUlRrbF80X0lyZ2NiY3dMeEd4YVcydGxIRXZKeU1UWkZ4eXBFb3BXVDZVakdTZmlvakJ1Y25yM25aeGlPVmt0ZEZMRVJjb1FyeF9Ka2xjbEZlTUZfa3hTWVpJR2E4MjRhSjZpSzJFRkVIVEQyMnFyaExodmtoZ0ZWeXQ0X2QzNVJKOUFzbHZReFA2Ql8xalFmdkdudU0yWE9tTk4taTZWUTBQWkNJbkVzNW1NOC1PbGZEZW1xSTAzLU01SmlOdDdRRmlVUVNvbWh2SVVFMWFia21fMy10ei1RRmRpbGc?oc=5",
+   "time_str": "2026-12-26 20:18",
+   "timestamp": 1798287481.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "「小水滴」罵蔣萬安延吉街紅色鋪面醜、方便敵軍「大翻車」！綠民代也讚賞 殷瑋都說了 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSX1BRdkhzbXZuU20yUkRVSkdQcUdqUnZTT2VzekxSd0lyYmd5MmkyRVpWeGtzZzFvdC1XT3R3dmVMa3UyNUUxVXgzV0hNNjk0LUpv?oc=5",
+   "time_str": "2026-12-26 23:10",
+   "timestamp": 1798297804.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "不選2028 蔣萬安：一定做滿8年市長| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuYjJZaUwyejh3VDRzMHlRdEhZZld0anBwNTgtQ19EQUVvQjN2TmRmdDVrNUgwX2JDaHpMQkJVMzNpX1hvelFmWFZLQUNlOG94RjZyV2J3?oc=5",
+   "time_str": "2026-12-27 01:55",
+   "timestamp": 1798307714.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "藍敗選檢討 蔣萬安重話：別對問題視而不見 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wNWdkZ25obzNfdFRsSnhUUTgyTm5IYUVVbVhLRnlfVjJfbHdibU1Nb2FiRVl1UWhYRVpybGxWTnlqZlBLdHZvajQ3Q0RraUlTcnZtUEgxTG9DUUdMVWtVM0FESDI1NE5tVHRv?oc=5",
+   "time_str": "2026-12-27 04:10",
+   "timestamp": 1798315800.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "台北市民怨跨年封路塞車！慘被北市府嗆「政治操作」　他1句酸爆蔣萬安 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oWFRnZHBtYzh3Rm9YUEUyY01GT3lQem9aOU9UVWxCYmJ0RjBoLUlUaEJwRlV6NWU5REc2b2xLNlR6c3pEbjlTU9IBTEFVX3lxTE1LS2xuTDBIVUg3TEZiVEdOcXgxYlJPcGVnSkpDYzdRdGNtNU9HRk5XbkhQcVNEUllRWm5ELWlaOFhadVhsOHFHZnZOTkE?oc=5",
+   "time_str": "2026-12-27 05:29",
+   "timestamp": 1798320540.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "蔣萬安：我的3建議 盼鄭麗文聽進去 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43R0l3Wks4UjJ6V2laNklqQkVoM2FfXzVFMEYweEdYYUU3OWU2cy1MTUlLTTNBN2ZCT2FOTV90d01JaG9xT01mNmJqWV9GUmI2QVJoQ3FadHlzYnVTZWVkdtIBZkFVX3lxTE1tYkpqRWh0WGdvVWFlUVE0eUlvNklfZ2pzcWNtNFl1X2pzME4takRfN2MyNHpYR21FV0pCdTNnV2pNM0xrclM4c0ZiMHotR3ctYTdxT0dmeDd0NktKYTBfSjBrMG1VZw?oc=5",
+   "time_str": "2026-12-27 05:30",
+   "timestamp": 1798320600.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "《看問題》戰鬥內閣還是戰鬥市民 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0cE5DemM1RGJfcWdRZHpTSExuY2FfZlhkLUFnamRzRkNDVGFYRVBPdU5VQmFjWTRwMzlPd2h4TGN6OVNrOWZhTXFycmhVMWpGWWZ3eTY5Y1RnMlNWRnFOSdIBZkFVX3lxTE9UU0h3OFo2RnVTbjdUZy0xU2tlUjcwcXBaSy01cGFJRzdyWXNpYXpUV0dmQUlLaEYwQjg4NGVHRjhtWGJPTTdKWU9tNFJEWGFrSU5tMkVTZTk5ZWxPRHlLamRHeExTQQ?oc=5",
+   "time_str": "2026-12-27 05:30",
+   "timestamp": 1798320600.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "市民抱怨塞車也算「政治操作」？觀傳局嗆網友炎上，洪健益、許淑華接力轟蔣萬安：市長的責任是解決問題，不是檢討市民 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMUkhkQ0xVU19GdFlpcVdKR1g2bzRiU1ppMnYyR0YzOXVocEhPZmR0dV8wTEhyeDM4VDYteUx6LVB0Y090X3hsTzIzRVR2OVlXNlE?oc=5",
+   "time_str": "2026-12-27 07:30",
+   "timestamp": 1798327816.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "揭最新民調細節！學者點名藍營2人「最可能參戰」 對決優勢曝光 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xNXdNcUR0clYyVTVCOUVFZnR2YUF0Y0xHZFV3Q2VIMWdrUlZTcGprdWxwS05jUUFKdWZhMmpaUzVIR0lRdXoyQ211alQwZ05TZGE0?oc=5",
+   "time_str": "2026-12-27 08:30",
+   "timestamp": 1798331400.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "新聞幕後／蔣萬安重演馬英九當年欲拒還迎？國民黨醞釀另一場黃袍加身？ - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yUHBEMVZrQTRPNXE3VUNyLVpZWUZGWmx6MFExT1R1THhpWGFVRHU3RllWcnVfeER6QUFya3JLZnRPOWJ4c2dPRw?oc=5",
+   "time_str": "2026-12-27 08:46",
+   "timestamp": 1798332360.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "「青鳥」轟蔣萬安延吉街紅鋪面方便敵軍....殷瑋轟太誇張了曝政策本意 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlakxQYzZaS3pPRWdJVGgwdDFObVFKRndDNWNnVGJQSVhQdFdqYW4zbHRyYVkzb1FDc1VlYmpGWlpsa011cmQ5QVM2M0pNYVF50gFWQVVfeXFMTXUtUWxhWFZJeVlzUk5NaUhyMThOX3J3NTRNR0ljZ05VN2w4dFo0NkttWm9ad3ZoeUJCWld5SDY2ZjJNTW5lQWZodmdpSjZzVE9BMzlMelE?oc=5",
+   "time_str": "2026-12-27 09:28",
+   "timestamp": 1798334897.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "學者：蔣萬安2028勝率較高　侯友宜、盧秀燕「是藍營優先選擇」 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JbE93SXA3QTV6NVk3bzJXWXI4T2h0Q05WWXBNNE8yX2lyczZ4d0gySEx3cUxERjBVX1ZHY043WDdnSXl3a3pvQk9mczNjU01iYzBoWUlpRi1jMF95dFHSAUtBVV95cUxPa2xYUS1kTEZBVDllbkdleXJWQ2pKeW1QbnNIc3dIa2I2M2c0N1p3LVVWZmJ1OXNOaWFId2VvTTFpR0V2WVNCWjZ1a00?oc=5",
+   "time_str": "2026-12-27 10:03",
+   "timestamp": 1798336980.0
+  },
+  {
+   "source": "芋傳媒 TaroNews",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "《曾韋禎專欄》我早就說過台北市跨年要封路7天 - 芋傳媒 TaroNews",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NS2kzVm5GZ01jTmQwREpSNXNiZWVsaDNVVkpaRHZjOElBWUUzQWdfYm5ybWw3ekg5OFV6TEtBRWs0UGVLVTFDXzlMdTYyaVlf?oc=5",
+   "time_str": "2026-12-27 10:09",
+   "timestamp": 1798337370.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "賴清德2028最大威脅不是盧秀燕？學者點名藍營2大咖最可能出線：美方仍有期待| 張庭維 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sZk5SdkJhbFAzY1VWWXNRTl85UVFfVUd0eVhZRXE0czJrSExLSDcyckpIWUV0LVlSRkFRTWhkWFJEVldrX2VCaXpXZ2hvQQ?oc=5",
+   "time_str": "2026-12-27 10:17",
+   "timestamp": 1798337820.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "揭最新民調！學者：蔣萬安2028勝率較高　點名藍營2人「最可能參戰」 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4Wjd6a3Ntb1Ftel9sTS02RkVCN1JfdlVrazQwUWdvU2dkVDUtOXMzWnFhTWd5clhpR3h0dlk5dzJTc1gxdE1IZdIBTEFVX3lxTFA1cVF2TWlrT2VSY3RHcjRQRGhsNV9yQnVKSXhtdW9vb3ltOE9hRGQzZmtZR00xaU9YeS15V1hiaGZ2NlhZcFFKTUtlTkM?oc=5",
+   "time_str": "2026-12-27 10:48",
+   "timestamp": 1798339680.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "蔣萬安才就職！北市跨年交管「遭網挖羅智強、徐巧芯迴力鏢打中」 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlQV9Qc1NuNHBDYndtUFZzRXBRNjdwSDZnUUtZQk5jYUc0WTd3djF0VHk1dkUyUDRzWWtQNl9EUjE3Z1FjVERhdHBORGdhU2ZaTGlvSkZIOHVoWllfN0FWUg?oc=5",
+   "time_str": "2026-12-27 11:07",
+   "timestamp": 1798340871.0
+  }
+ ]
+}
