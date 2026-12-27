@@ -1,6 +1,18 @@
 {
  "emails": [
   {
+   "date": "2026-12-27",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_3yvmw3hd7p8zk8nc4hvzx4e0gp",
+   "subject": "Dec 27: Former New Power Party Chair Hsu Yung-ming Joins Taiwan People's Party",
+   "editions": [
+    "20261227_1846"
+   ],
+   "at": "2026-12-27 18:47",
+   "chars": 2310
+  },
+  {
    "date": "2026-12-26",
    "mode": "on",
    "status": "sent",
@@ -235,6 +247,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-27 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-26 18:47",
    "count": 0,
