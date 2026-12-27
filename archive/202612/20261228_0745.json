@@ -1,0 +1,302 @@
+{
+ "id": "20261228_0745",
+ "date_str": "2026-12-28 07:45",
+ "period": "早報",
+ "topic": "黃國昌 藍白合",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "first": "總預算 凍結",
+   "both": 0,
+   "repick": "黃國昌 藍白合",
+   "result": "repick",
+   "repick_both": 1,
+   "final": "黃國昌 藍白合"
+  },
+  "google": 35,
+  "bing": [
+   10,
+   9
+  ],
+  "bing_new": 11,
+  "relevant": 46,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 12,
+  "tried": 11,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true,
+  "blindspot_left": [
+   "寫「泛綠媒體較少詳細報導新北市副市長李四川具體說明新北藍白合在選前、選中、選後皆不變的基層協調細節，見聯合新聞網報導。」，但同陣營的自由時報有報「新北市、市長李四川、新北藍白合在選前選中選後」"
+  ]
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 5,
+  "counts": {
+   "title": 1,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": [
+   {
+    "kind": "title",
+    "quote": "副市長李四川",
+    "problem": "本期資料寫的是市長"
+   }
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：黃國昌 藍白合\n**【多方對照事實摘要】**：全台縣市正副議長選舉落幕後，民眾黨主席黃國昌不滿白營席次失利並指控藍營部分縣市「藍綠配」，開嗆國民黨情勒；對此，前台中市長盧秀燕拋出2028在野「聯合執政」構想，呼籲在野合作，引發藍綠白三方針對議會合作與未來大選布局展開激烈攻防。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜黃國昌藉議會選舉失利與藍綠配質疑藍白合作基礎\n**【當事人表態對照】**：\n- ⬜ 黃國昌：質疑國民黨真想藍白聯合執政嗎？反嗆藍營若沒解釋為何正副議長藍綠配，就沒資格情勒民眾黨。\n- 🟦 盧秀燕：拋出2028在野若有機會中央執政，聯合執政是一個可以思考採取的模式。\n- 🟦 李四川：認為新北正副議長藍白合在選前、選中、選後都不會改變，雙方對新北藍白合有信心。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n----|---|---|---\n- 泛藍傾向 | UDN、中國評論新聞、聯合新聞網、TVBS新聞、聯合影音 | 強調黃國昌以戰逼合墊高談判籌碼，並聚焦盧秀燕的聯合執政呼籲，指出黃國昌反嗆國民黨藍綠配（見聯合新聞網報導） | 藍白合作雖遇波折，但在野仍需尋求大局整合與聯合治理空間。\n- 泛綠傾向 | 自由時報、Newtalk新聞、三立新聞、鏡週刊、鏡報 | 聚焦白營正副議長選舉全倒、黃國昌見鄭麗文零互動與開嗆情勒，並分析藍白合本質上無法單靠整合獲勝（見Newtalk新聞、三立新聞報導） | 民眾黨基層實力受挫，藍白合破局且內部矛盾浮現難以對抗執政黨。\n- 公媒／通訊社與商業綜合 | NOWnews今日新聞、鏡新聞、more-news、知新聞、ETtoday新聞雲、壹蘋新聞網、台視新聞網、台灣好新聞、公視新聞網、東森新聞 | 客觀報導鄭麗文與黃國昌出席就職典禮互動，以及黃國昌針對盧秀燕聯合執政提議的反擊與防守邏輯（見ETtoday新聞雲、more-news報導） | 呈現黃國昌質疑國民黨誠意與各方對2028布局的交鋒現況。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**\n- **盧秀燕拋出聯合執政與黃國昌反嗆藍綠配**：泛藍媒體（如聯合新聞網）側重盧秀燕提出在野聯合執政是可以思考的模式，並記錄黃國昌質疑國民黨為何與民進黨搭配正副議長；泛綠媒體（如鏡週刊）則強調黃國昌「反嗆國民黨情勒」，並將焦點放在白營正副議長全倒的困境上。\n\n**📰 標題 vs. 內文落差抓包**\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體對於黃國昌發言與盧秀燕談話的摘錄均具體對應其受訪原話。\n\n**🧭 風向總評**：本時段議題主導權由在野內部的攻防拉鋸主導，黃國昌藉由議長選舉結果向國民黨施壓，逼迫藍營對「藍綠配」與2028合作表態，綠營則藉此擴大檢視在野整合的破口與矛盾。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差，泛藍媒體對於黃國昌的強硬反擊與綠營評論均有一定程度涵蓋。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體較少詳細報導新北市副市長李四川具體說明新北藍白合在選前、選中、選後皆不變的基層協調細節，見聯合新聞網報導。\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早於2026-12-25由more-news報導新北市長就職典禮與藍白互動；隨後中國評論新聞於26日分析黃國昌以戰逼合策略；27日隨著盧秀燕發表聯合執政談話與黃國昌下午受訪反擊，各陣營媒體全面跟進擴散相關言論。\n- **🔗 真正消息源頭判定**：源自前台中市長盧秀燕27日展開「聽台灣之旅」公開談話，以及民眾黨主席黃國昌27日下午於黨員見面會聯訪時的公開回應。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方口水攻防中未深入探討各縣市議會正副議長選舉中，地方黨部因特殊政治生態（如親情或地方實力考量）導致分裂投票或跨黨派合作的實際地方考量。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法皆來自黃國昌、盧秀燕、李四川等政治人物本人公開受訪發言。\n  - **跨陣營共識（25/25分）**：核心事件（黃國昌開嗆與盧秀燕拋聯合執政）獲各大陣營媒體共同證實。\n  - **具體數據與文本（20/25分）**：有具體引述發言原話，但部分地方議會合作細節缺乏完整票數統計。\n  - **單一來源風險控管（20/25分）**：多數報導建基於公開記者會與聯訪，少數評論涉及政黨競合推論。\n  - **查證結論**：黃國昌針對藍綠配的反擊與盧秀燕拋出的聯合執政主張屬於「已確認事實」，至於2028藍白整合能否成局則屬於「政黨互動與政治效應推論」。",
+ "sources": [
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "新北成藍白合示範區？鄭麗文、黃國昌出席李四川就職典禮 - more-news",
+   "link": "https://more-news.tw/802286/",
+   "time_str": "2026-12-25 11:37",
+   "timestamp": 1798169820.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "關注：黃國昌以戰逼合 墊高藍白談判籌碼 - 中國評論新聞",
+   "link": "https://www.crntt.com/zh-hk/articles/510000000000435",
+   "time_str": "2026-12-26 00:38",
+   "timestamp": 1798216680.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "評黃國昌恐嚇牌失效！他曝藍白合有好戲看：民眾黨恐節節敗退 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6903886",
+   "time_str": "2026-12-26 18:20",
+   "timestamp": 1798280400.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "鄭麗文、黃國昌關係冷「藍白生變」？ 盧：我主張藍白合 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261226sot1820001",
+   "time_str": "2026-12-26 18:20",
+   "timestamp": 1798280400.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "盧秀燕拋藍白聯合執政 黃國昌反嗆國民黨情勒：先解釋為何正副議長「藍綠合」 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/mirrordaily_106414",
+   "time_str": "2026-12-27 02:20",
+   "timestamp": 1798309200.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "國民黨還在研究如何整合黃國昌、柯文哲選票 吳靜怡：只靠藍白合不會贏！ - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-27/1078949",
+   "time_str": "2026-12-27 14:48",
+   "timestamp": 1798354080.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "藍白合破裂？黃國昌嗆國民黨情勒：不解釋藍綠配就沒資格質問白營 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-27/1078967",
+   "time_str": "2026-12-27 16:02",
+   "timestamp": 1798358533.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "盧秀燕拋2028聯合治理！黃國昌不爽議會藍綠合 開嗆國民黨情勒：為何跟民進黨合作？ - 知新聞",
+   "link": "https://www.knews.com.tw/news/48AFD6695356099C415DC9E01DA280A2",
+   "time_str": "2026-12-27 16:10",
+   "timestamp": 1798359000.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "潑盧秀燕冷水　黃國昌舉議會藍綠合嗆：國民黨真想藍白聯合執政？ - ETtoday新聞雲",
+   "link": "https://www.ettoday.net/news/20261227/3295526.htm",
+   "time_str": "2026-12-27 16:14",
+   "timestamp": 1798359240.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "盧秀燕提藍白聯合執政 黃國昌嗆國民黨：為何又跟民進黨搭配正副議長 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9964798",
+   "time_str": "2026-12-27 16:25",
+   "timestamp": 1798359900.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌、鄭麗文零互動 李四川：新北藍白合不變 - 自由時報",
+   "link": "https://news.ltn.com.tw/news/NewTaipei/breakingnews/5685120",
+   "time_str": "2026-12-27 16:28",
+   "timestamp": 1798360087.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "黃國昌隔空猛嗆鄭麗文 見了卻狂低頭！被狠酸：嫌肉不好還要打包 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YaHB3ZjkwT0RmVk9zaWd2eVZsMG41T2FjTW13aW96WWFmcnJHOHVkWWtzaHQzWjUyWDA1WUJSOVJjeVVsQkRIaEN5NFk?oc=5",
+   "time_str": "2026-12-27 16:53",
+   "timestamp": 1798361594.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "白營正副議長全倒！2縣市「藍綠配」　黃國昌翻臉嗆國民黨：這怎麼回事 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aV0Vza0RPWW1ST1NqdklCTkh6el9mQXJQUGpMMFItWHFYdDI5WHYzamNtalI0R09Xd0VMdFdIUXFhSjRma2EydtIBTEFVX3lxTE5jZFpCem5xMVJOVXRRTnZFZV82Y0F0WjVyX3VJdHYwTWdwd2l0OVd4U1hWZXhYVVFKbEhBX1p6eC1CLUlySEEwck5GZzU?oc=5",
+   "time_str": "2026-12-27 16:54",
+   "timestamp": 1798361640.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "宜蘭彰化「藍綠配」！黃國昌反嗆國民黨：憑什麼質問民眾黨跟誰合作 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjU0WTM3M1hiODZIaWg5NFN6QUJySzBDeTg0ODVmSzRhdGhlWnFCMnpQbld0MmFvNHZVbXJ5Y0dBdFZ6Y05DODBwZmJFaDJtV3BLVm0taW5WWVkxclhWbk9oVDlSRE5WaUpCb2JCbENqOF9ZV2hPTzRaYUZ4Smt6di0tTQ?oc=5",
+   "time_str": "2026-12-27 17:04",
+   "timestamp": 1798362240.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "盧秀燕拋藍白聯合執政 黃國昌嗆國民黨：為何和綠搭配正副議長？ - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jN3hqRzhjM0xSOTNKMF9qenZHMmYycV9oVDZKSE1IRjBwWUstM3A0ZVhwUDZsZVhMcjZjUl80VU1jcGdmRVNZTkprWEZaMlhlTnFV?oc=5",
+   "time_str": "2026-12-27 17:10",
+   "timestamp": 1798362600.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "隔空嗆鄭麗文「見面0互動」！鍾小平開酸黃國昌：烤肉不帶吐司還打包 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nQXNDMHM1dnRQT1FqTTdLWExfZWFvUmVNczBkRmVkWU9USklpejZzMlI3U2UzZkliaW04a1dxNWFJYU8wNVNORNIBTEFVX3lxTE0weWd2TkQxVW5PbGozWjFybVMtWndqNmZUS0dkcHg4YU9XYklhRmItZmJjbVYzR1Vzd25xeW9wYzJvRTBTdDNMN2plMnQ?oc=5",
+   "time_str": "2026-12-27 17:32",
+   "timestamp": 1798363920.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "盧秀燕拋藍白聯合執政 黃國昌反嗆國民黨情勒：先解釋為何正副議長「藍綠合」 - 鏡報",
+   "link": "https://www.mirrordaily.news/story/106414",
+   "time_str": "2026-12-27 17:46",
+   "timestamp": 1798364760.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "盧秀燕拋2028聯合執政 黃國昌開嗆：先解釋為何正副議長藍綠合 - 台視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4eERqaWpxcU1HRHExVTZDamRSNm4zNWJ2aWJFOWNIc1FwLXVvZkNfMnFSVVp5dHZodUFYM3lCOW9WWnQwWE5VcXZIcTVrSUNGaUh2d05YQQ?oc=5",
+   "time_str": "2026-12-27 17:50",
+   "timestamp": 1798365018.0
+  },
+  {
+   "source": "聯合影音",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕提藍白聯合執政黃國昌嗆國民黨：為何又跟民進黨搭配正副議長| 生活 - 聯合影音",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB3eVZBTEdfWUViVEpQNmVfMFo0M1drRFJHSnJaRmRGMlZfemVqTTM5TkphVUpOQ0ZmQmZlNF9vX1paZzhJc3BSSVBn?oc=5",
+   "time_str": "2026-12-27 18:19",
+   "timestamp": 1798366740.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／黃國昌批藍「情勒」 請國民黨說清楚為何正副議長藍綠配 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LVDA5YmlIUlVvaWVZOGdFUGlNWE5qcnNQUzl3VkNmRm1jeXlmX251U3ZkUXpSdnZoZ21wQmhIUFF0VXV1dWVjc01IeGZER2hGbXgyZUcwc3DSAVhBVV95cUxNS1QwOWJpSFJVb2llWThnRVBpTVhOanJzUFM5d1ZDZkZtY3l5Zl9udVN2ZFF6UnZ2aGdtcEJoSFBRdFV1dXVlY3NNSHhmREdoRm14MmVHMHNw?oc=5",
+   "time_str": "2026-12-27 18:25",
+   "timestamp": 1798367143.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "「藍綠合」還敢情勒白？ 黃國昌怒嗆國民黨：你們跟民進黨合作又算什麼！ - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQS2RUVnZBSWRjUmVzSllkZ2xmZm9Eemh4YWNIb2tuNktqQUlkeWNNV2sta3pEM1RyemtsdzdpdFMta21ickRQaHYyN2NOZE1aVndiVV9YZXk5QWQwMFhIQ2Y0UGZEQ0JVT0pqMmNEXzc2Q1ctRUJPOHhjdGpuQ2Yxcnp0SU9xaUtBM1BQa1JNc2ZOZEk4eDM5a19meHk0WnNhT3JEYkMxU3pKMGlYVzJrbi1vV2ZpWnYzbUZ0R3dqQVJaeWRoQlUzRnpuWnQ0V2N1WkpQMW0yODlnZ2hPcUFDODVZTHlZTWJILW1jRXpRUXNWLWlYOHVIZGhkaUczaExJVVR6dV9QM1NUWWlFX3VwUkZFR3ZuSWl1NDR2cUp0OGdLYjdpVHJ6WElSWXc0SEwyS1U4MWFvLXpmRzlBNk40cGtmeTBOdjZHeTU4NHNHVHhoZm9BN3VTRHd6RmdFX182N0p6TzNnamkwZ0RKYm80dnlSQTA1RzVzNEFUOW9fakMwYmJUcUFfblRQMXA4bnpPSXFBOVZ2WUlnQTAxNXVVeFByU0M0czJMVzBXSVpIZlpQdEhiWDVJdERTSHo1QTBXQVhOZDlvSWtoUzg4QXpWbmhDYlZFRnBwRk84ZmtR?oc=5",
+   "time_str": "2026-12-27 18:30",
+   "timestamp": 1798367410.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "藍營盼在野盡早推2028總統人選 黃國昌：問題應該不在民眾黨 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wZzFjSmhQTFZuR295YnZQXzB5UUtMOGpiRGNLWEhJSWVtenVtT2w0di1iX3FkUzI3SDNyWmp1Q1JtZ0VKUzVfVTlRTXQ2ZElQWjJRRGw3U09Qa1BPVUdHQWVqWmdveDBPNmfSAW9BVV95cUxPTGZHanhjaDE1V1B3a2JDRk9yR3dpdDNPRXpzVE9JXzl5S0ozWE1YUmw0M01jZ19WcnRGTXhDVWFEckp1QWtBcWNfa2dTZHpZa2E2UUU4NG1HV1VpY0xkVi1KUlY3VURjaVFHUWtoV2M?oc=5",
+   "time_str": "2026-12-27 18:35",
+   "timestamp": 1798367727.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "李四川稱「新北繼續藍白合」 陳世軒：民眾黨團只為市民福祉努力 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPakhxRkZGbzl6d2swVzA1N0VIdGNqRGRKWEx6THRreUhlV0pETFp6aFJxZkwwWWk1SGRROHU3ZUE4cXNJNnJaYXc4cGhIekZvUlQxZk44b3p0ZjNmb0JDaXA1R3FDRFBESGfSAW9BVV95cUxQMUwzMVlHSXQwQkt0akR2bnpTRlpyZHA1ZzVSYTQ3SU80N2JEU0EzbndXWE84WWIzU1BwMmtlLU4tYjVtbEtHMG92YlZvUzlHY3lQVGdpRmhoQWFHc1NLNEpmODFTTTJSUDl1V2xUNlk?oc=5",
+   "time_str": "2026-12-27 18:40",
+   "timestamp": 1798368043.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "「明天不再是藍白合」 陳世軒透露綠營曾釋副議長爭取合作| 九合一選後焦點| 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xODBidlZDejJFdVBqNktZNndvVkJrSXlEMk1DdFNCVFJSQmQ2c0VrQmEzVS1mZDBPZGlNUG9TWU1RM3NGa0NnY0ZkdER3SEFZVjhv?oc=5",
+   "time_str": "2026-12-27 18:45",
+   "timestamp": 1798368340.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "侯傳2028再戰總統 白「等嘸盧」忙布局2／盧秀燕盼「2028聯合執政」 黃國昌嗆：藍營情勒我們 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WWTZjSGVhSlI1YTlKc0J6UVRlZk54Z21RbDFvajEzUEpBZTZZd3czZUdvODRXdl9pV0FPU0pzX1BMLTdyY0RGNlAxWTFaRDNNQ2VjQ1dRTTQ?oc=5",
+   "time_str": "2026-12-27 19:00",
+   "timestamp": 1798369200.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "綠營週三拍板立委補選人選 藍營台中黨部稱樂見藍白合 - 公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LYXJ1NzZTNG1Tek9ZSE5fN0RTdnppMDlqaVVJTHpya3lHcEZIM244X29BMzNXSXNWdU9YMmtFbVl3bmswem1hb0QtaVhlY0U?oc=5",
+   "time_str": "2026-12-27 19:07",
+   "timestamp": 1798369632.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "盧拋2028聯合執政 黃國昌：國民黨真這樣想？ - 東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uVFNUMmp1UFZYUTNoSE5vZEVmXzdGdDJYWUpveG1URl9fMlJvQ2F4RlNOQmhuX2V5dXZMU08wa1oyM2N2Yjg1ZW1wMWprbmp4T3V1a0F4cw?oc=5",
+   "time_str": "2026-12-27 19:21",
+   "timestamp": 1798370460.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "黃國昌嗆藍稱答應綠白合至少拿3都副議長 周軒：你那張臉沒票！ - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yd2NJRzY1X1pjcnlySjdtU0JpaXdyNmxNUnlXajBLdFJfOGdqek5POVVzSDNyS2x2eUxGS1REOGgtQVg1SC14dDdSY3k3Rm1rcXNLLUVzUWRyY1RSdjhlSUlabzgtSlE1TFHSAW9BVV95cUxNb3I3blo3cDBQS0VWOHlndEdGUDFFWUl1aVM2TjlnT0dtMlE0b0VJdWR1OTZCQVlJTlZvU2F4dGlIdnFGd0hzd3VCd2dyNXl0MWpzcnRuSi1UWnlzNkxGZXJsdDF3SUJZbmpNQzhzSGs?oc=5",
+   "time_str": "2026-12-27 21:39",
+   "timestamp": 1798378799.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "聯合執政藍白2024觸及類似主張| 2026九合一選舉 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95eFZDMENCTFNhcmZpR1RlVHRyM2xOM1BfdUc5RDBEM2FoRGZ5OVpJcDMxZkpTMmVBcGhTRTE0NGZGWjRYLUpGUE1xRG5vQUxNMFMySmd0VjQ?oc=5",
+   "time_str": "2026-12-28 03:21",
+   "timestamp": 1798399299.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "盧秀燕：2028藍白聯合執政可思考 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sZ1VWVklHdV85WDJFUTBDMHFId19JTWdDcnFrbFNIMnhGd2YzMVJkQUJBdmpYQ1Bpb3RHODRMMzRDWHd3WmdvdWJQbmFHRklBU3FxZ19CTGx3ZG5STzVmWtIBZkFVX3lxTFBMdmJzQnZUd3FoWkYwbXkzZGhiRUliTGJzVFNFcjd3RFJ3X25Kcmlqd0JxdVJNbmtRREhaMjlQSC1yVU9HczFZdy1CMi1UVzNXR2J4VC12RVVxQTk5NHJJTWdEMkhRZw?oc=5",
+   "time_str": "2026-12-28 05:30",
+   "timestamp": 1798407000.0
+  }
+ ]
+}
