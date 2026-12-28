@@ -134,6 +134,11 @@ check("縮短版：漏寫出處會補回，而且只留有根據的媒體",
       == "泛藍報導較少提到民眾黨恐剩5個黨團（見自由時報報導）。")
 check("「風向總評」換行寫的內容不查", not [u for u in ev.parse("- **🧭 風向總評**：\n本時段藍營質疑外交成效。\n- **🔍 切**：甲表示乙事很重要。")[1] if "藍營質疑" in u["text"]])
 check("AI 自己編的原句不算", ev.find_article("温宗諭表示絕對不會移送中央處理", "A3", arts) is None)
+check("用「…」接起來的兩句都對得上才算",
+      ev.find_article("温宗諭表示，將把完整事證移送中央處理...打電話過去是熱臉貼冷屁股", "A3", arts) is arts[2]
+      and ev.find_article("温宗諭表示...民眾黨決定全面退出縣議會並解散地方黨部", "A3", arts) is None)
+for shape in ("- 🟩 泛綠傾向：自由時報｜強調甲說乙很重要｜結論主張丙很好", "- 泛綠傾向 | 自由時報 | 強調甲說乙很重要 | 結論主張丙很好"):
+    check("清單寫法的光譜表：只查框架那一欄", [u["text"].strip() for u in ev.parse(shape)[1]] == ["強調甲說乙很重要"])
 check("太短的原句不算", ev.find_article("民眾黨議員", "A3", arts) is None)
 check("標點、全形數字不同仍找得到", ev.find_article("張雪如跑票，民眾黨恐剩５個黨團！", "A9", arts)["id"] == "A2")
 check("機關簡稱、並列的人", ev.who_in("監察院", ev.plain("監察院發布三點聲明")) and not ev.who_in("司法院", ev.plain("監察院發布聲明"))

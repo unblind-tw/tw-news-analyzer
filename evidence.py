@@ -139,11 +139,15 @@ def parse(report_md):
         elif not line.strip() or line.lstrip().startswith("#") or SKIP_LINE_RE.search(line[:40]) or re.fullmatch(r"[\s|:\-]+", line):
             skipping = bool(SKIP_LINE_RE.search(line[:40])) or (skipping and not line.strip())
             rows.append({"kind": "raw", "line": line})
-        elif line.lstrip().startswith("|") or line.count("｜") >= 2:
+        elif line.lstrip().startswith("|") or line.count("｜") >= 2 or line.count("|") >= 2:
             # AI 有時把表格寫成「- 🟦 泛藍傾向：媒體｜框架｜結論」的清單
             # 只查「主打敘事框架與具體引述」那一欄；「試圖引導受眾相信的結論」本來就是我們的推論
             header = "立場分類" in line
-            sep, first = ("|", 3) if line.lstrip().startswith("|") else ("｜", 1)
+            sep = "|" if line.count("|") >= 2 else "｜"
+            if line.lstrip().startswith("|"):
+                first = 3
+            else:  # 「- 陣營：媒體｜框架｜結論」或「- 陣營｜媒體｜框架｜結論」
+                first = 1 if re.search(r"[：:]", line.split(sep)[0]) else 2
             rows.append({"kind": "table", "sep": sep, "cells": [cell_of(c, "table") if n == first and not header else [{"text": c, "drop": False}]
                                                                 for n, c in enumerate(line.split(sep))]})
         else:
@@ -235,20 +239,25 @@ def build_prompt(units, arts):
 """
 
 
+def _matched(piece, art_plain, fuzzy):
+    if piece in art_plain:
+        return True
+    if not fuzzy or len(piece) < 12:
+        return False
+    m = difflib.SequenceMatcher(None, piece, art_plain, autojunk=False).find_longest_match(0, len(piece), 0, len(art_plain))
+    return m.size >= 12 and m.size >= 0.8 * len(piece)
+
+
 def find_article(quote, art_id, arts):
-    """AI 抄的原句在哪一則報導：先看它說的那一則，再看其他則。允許極少數抄錯的字。找不到回傳 None。"""
-    q = plain(quote)
-    if len(q) < MIN_QUOTE:
+    """AI 抄的原句在哪一則報導：先看它說的那一則，再看其他則。找不到回傳 None。
+    AI 常把同一則的兩三句用「…」接起來：一句一句比，六成以上的字對得上才算；它指定的那一則允許極少數抄錯的字。"""
+    pieces = [p for p in (plain(x) for x in re.split(r"…+|\.{3,}|⋯+|[。！？!?\n]", quote)) if len(p) >= 4]
+    total = sum(map(len, pieces))
+    if total < MIN_QUOTE:
         return None
-    ordered = sorted(arts, key=lambda a: a["id"] != art_id)
-    for a in ordered:
-        if q in a["plain"]:
-            return a
-    for a in ordered[:1]:
-        if a["id"] != art_id:
-            break
-        m = difflib.SequenceMatcher(None, q, a["plain"], autojunk=False).find_longest_match(0, len(q), 0, len(a["plain"]))
-        if m.size >= 12 and m.size >= 0.8 * len(q):
+    for a in sorted(arts, key=lambda a: a["id"] != art_id):
+        hit = [p for p in pieces if _matched(p, a["plain"], a["id"] == art_id)]
+        if sum(map(len, hit)) >= 0.6 * total and max(map(len, hit)) >= MIN_QUOTE:
             return a
     return None
 
@@ -287,7 +296,7 @@ def clean_fix(unit, answer, arts):
     if unit["where"] == "stance":
         new = re.sub(r"^(?:〔[^〕]*〕|[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r")\s*[：:]\s*", "", new)
     new = new.replace("|", "").replace("｜", "").replace("**", "")
-    if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)):
+    if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)) + 6:
         return ""
     allowed = _pairs(old)
     for e in answer.get("evidence") or []:
