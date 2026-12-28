@@ -22,6 +22,7 @@ NOTE_STANCE = "（本期沒有找到可對照報導原文的當事人發言，�
 NOTE_BLIND = "本次沒有找到能對照報導原文的資訊落差，因此不列。"
 NOTE_OTHER = "這部分找不到報導原文根據，因此不列。"
 MIN_SUMMARY = 15   # 事實摘要拿掉後至少要剩這麼多字（Threads、LINE 的下限），否則改列報導原標題
+WRONG_OUTLET = "根據不在它引的媒體"
 MIN_QUOTE = 8      # AI 抄的原句至少幾個字（不含標點）
 MIN_MARKED = 6     # 報告引號裡至少幾個字才檢查是不是原文
 
@@ -244,7 +245,7 @@ def build_prompt(units, arts):
 「某陣營媒體多強調甲事，較少提到乙事（見○○報導）」這種句子，要查「甲事有沒有報導寫到」和「○○有沒有報導乙事」，不用查「較少」這個判斷。
 「某媒體聚焦、強調某事」這種句子，用那家媒體的標題或內文當根據；「聚焦」「強調」是我們的形容，不用在原文找到這兩個字。
 比較各家媒體寫法的句子、說新聞從哪裡開始的句子，也是有事實可以查的，不可以只因為「屬於分析評論」就回答 none 或 opinion；要查裡面提到的事實有沒有原文。
-句子引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段 evidence。
+句子有「（見○○報導）」時，evidence 至少要有一段抄自○○的報導（標題也可以）；別家報導有寫、○○沒寫，不算。引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段。
 
 只輸出 JSON，每一句都要有：
 {{"units":[{{"id":"S1","verdict":"ok","speaker":"只有〔說話者待填〕的句子才寫","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"fix":"verdict 是 fix 時才寫","why":"verdict 是 none 或 fix 時用 20 字以內說明"}}]}}
@@ -439,7 +440,7 @@ def judge(unit, answer, arts, same_outlet):
             end = body[-1:] if body[-1:] in "。；！？" else ""
             return True, "", body[:len(body) - len(end)] + f"（見{'、'.join(dict.fromkeys(a['source'] for a in found))}報導）" + end
         if not ok:
-            return False, "根據不在它引的媒體", text
+            return False, WRONG_OUTLET, text
         if len(ok) < len(cites):
             text = keep_cites(text, ok)
     return True, "", text
@@ -544,7 +545,9 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     if len(answers) * 2 < len(units):
         raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
     # AI 有時把「比較各家寫法」整批當成評論不查：只針對這些句子再問一次，仍要過同樣的核對
-    again = [u for u in units if u["where"] != "stance" and _dodged(answers.get(u["id"]), u)]
+    # 句子引甲媒體、AI 卻抄乙媒體的，也再問一次甲媒體有沒有寫
+    again = [u for u in units if u["where"] != "stance" and (_dodged(answers.get(u["id"]), u)
+                                                             or judge(u, answers.get(u["id"]), arts, same_outlet)[1] == WRONG_OUTLET)]
     if again:
         info["asked_again"] = len(again)
         try:

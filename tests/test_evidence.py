@@ -163,6 +163,21 @@ for e in hist[:5]:
         check(f"{e['id']}：全部拿掉後必要欄位仍在", False, str(fx.find_missing_markers(r)) + fx.validate_report(r))
 check("快照全部拿掉後必要欄位仍在（上面沒有 ❌ 就是通過）", True)
 
+seq2 = []
+
+
+def other_outlet(prompt):
+    seq2.append(prompt)
+    d = json.loads(fake(REPORT))
+    for x in d["units"]:
+        if len(seq2) == 1 and any(e["a"] == "A2" for e in x["evidence"]) and len(x["evidence"]) == 1:
+            x["evidence"] = E1
+    return json.dumps(d)
+
+
+rep_o, inf_o = ev.enforce(REPORT, ARTS, EXC, other_outlet, fx.same_outlet, fx.PEOPLE_PARTY)
+check("AI 抄了別家媒體：再問一次它引的那家", len(seq2) == 2 and "恐剩5個黨團（見自由時報報導）" in rep_o and "300人" not in rep_o)
+
 # ---------- 獨立審查找到的情況（2026-12-28） ----------
 for t in ("民進黨籲王大明道歉", "民進黨質疑王大明", "民進黨要求王大明說明", "國民黨與王大明協商破局", "國民黨告王大明", "民進黨籲桃園市議員王大明道歉"):
     check(f"黨籍不亂認：{t}", not ev.party_from_text("王大明", [{"text": t}]))
