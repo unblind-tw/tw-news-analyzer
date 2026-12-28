@@ -23,14 +23,20 @@ NOTE_BLIND = "本次沒有找到能對照報導原文的資訊落差，因此不
 NOTE_OTHER = "這部分找不到報導原文根據，因此不列。"
 MIN_SUMMARY = 15   # 事實摘要拿掉後至少要剩這麼多字（Threads、LINE 的下限），否則改列報導原標題
 WRONG_OUTLET = "根據不在它引的媒體"
+NO_NUMBER = "根據的報導沒有這個數字"
+NO_SPEAKER = "AI 沒有填原文的說話者"
+ONE_DIGIT_RE = re.compile(r"(?<![\d.,])(\d)(席|票|人|個|件|案|名|成)")
 MIN_QUOTE = 8      # AI 抄的原句至少幾個字（不含標點）
 MIN_MARKED = 6     # 報告引號裡至少幾個字才檢查是不是原文
 
 STANCE_RE = re.compile(r"(【當事人表態對照】[^\n]*\n)([\s\S]*?)(?=\n\s*---|\n###|\Z)")
-STANCE_ITEM_RE = re.compile(r"^(\s*[-*]\s*)(🟦|🟩|⬜|🏛️|🏛)(\s*)([^：:\n]{1,40})([：:])(.*)$")
-SPEECH_RE = re.compile(r"表示|指出|強調|認為|呼籲|坦言|回應|質疑|喊話|痛批|批評|直言|怒轟|砲轟|主張|宣布|透露|反駁|澄清|譏諷|諷刺|引述|聲明|說明")
+STANCE_ITEM_RE = re.compile(r"^(\s*(?:[-*•]\s*)?(?:\*\*)?)((?:[🟦🟩⬜🟨🏛⚖🗣]\ufe0f?)*)(\s*)([^：:\n]{1,40})([：:])(.*)$")
+SPEECH_RE = re.compile(r"表示|指出|強調|認為|呼籲|坦言|回應|質疑|喊話|痛批|批評|直言|怒轟|砲轟|主張|宣布|透露|反駁|澄清|譏諷|諷刺|引述|聲明|說明"
+                       r"|(?<![小傳學])說(?![明法服])|(?<![名職簡俗統堪])稱(?![為號呼])|抨擊|要求|嗆|籲|轟|斥|承諾|否認|反對|指控|拋出|譴責|警告|建議|道歉"
+                       r"|(?<![一這首大])批(?![次准發量示])")
+HEDGE_RE = re.compile(r"[不未沒無非否拒反尚擬恐疑若涉傳假]|可能|如果|除非")
 # 「沒有人說明」不是在引述誰說的話
-NOT_SAID_RE = re.compile(r"(?:未|沒有|沒人|無人|缺乏|缺少|不)[^，。；]{0,12}?(?:" + SPEECH_RE.pattern + ")")
+NOT_SAID_RE = re.compile(r"(?:未|沒有|沒人|無人|缺乏|缺少)[^，。；並而且但]{0,12}?(?:" + SPEECH_RE.pattern + ")")
 # AI 有時不加括號：「……，見三立新聞報導。」（「見到」「見諸」不是出處）
 CITE_BARE_RE = re.compile(r"[，,]\s*見(?![到諸證解識])([^，,。；（）()\n]{2,40}?報導)[）)]?(?=[。；，,\s]|$)")
 CITE_PAREN_RE = re.compile(r"[（(]\s*見([^（）()\n]*)[）)]")
@@ -43,6 +49,8 @@ PARTY_WORDS = {"國民黨": "🟦", "藍委": "🟦", "民進黨": "🟩", "綠�
 COUNTIES = "台北|臺北|新北|桃園|台中|臺中|台南|臺南|高雄|基隆|新竹|苗栗|彰化|南投|雲林|嘉義|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|連江"
 # 政黨和名字中間只能是空的、職稱、機關或縣市，才算這個人的黨籍（「民進黨籲王大明道歉」不算）
 PARTY_GAP_RE = re.compile(r"(?:籍|的|團|黨團|立院|立法院|中央|黨部|" + COUNTIES + "|市|縣|" + grounding.TITLE_RE.pattern + ")*")
+ORG_RE = re.compile(r"[黨院府部會局署團營]|媒體|智庫")
+OWN_TITLE = r"(?:立委|委員|議員|市長|縣長|主席|院長|部長|議長|總統|主委|女士|先生)$"
 _PUNCT_RE = re.compile(r"[\W_]+")
 
 
@@ -120,6 +128,12 @@ def _needs_evidence(sent, head=""):
     return bool(_cites(sent) or SPEECH_RE.search(sent) or _marked(sent))
 
 
+def _skipped(line):
+    """只看欄位名稱（粗體標籤，或第一個冒號前面），內容提到「跨陣營共識」不算。"""
+    label = LABEL_RE.match(line).group(1) or (re.split(r"[：:]", line)[0] if re.search(r"[：:]", line) else "")
+    return bool(SKIP_LINE_RE.search(label[:40]))
+
+
 def _field_of(label):
     if "事實摘要" in label:
         return "summary"
@@ -155,8 +169,8 @@ def parse(report_md):
                     "head": sm.group(4).strip().strip("*").strip()}
             units.append(part)
             rows.append({"kind": "stance", "pre": [sm.group(1), sm.group(2), sm.group(3) + sm.group(4) + sm.group(5)], "parts": [part]})
-        elif not line.strip() or line.lstrip().startswith("#") or SKIP_LINE_RE.search(line[:40]) or re.fullmatch(r"[\s|:\-]+", line):
-            skipping = bool(SKIP_LINE_RE.search(line[:40])) or (skipping and not line.strip())
+        elif not line.strip() or line.lstrip().startswith("#") or _skipped(line) or re.fullmatch(r"[\s|:\-]+", line):
+            skipping = _skipped(line) or (skipping and not line.strip())
             rows.append({"kind": "raw", "line": line})
         elif line.lstrip().startswith("|") or line.count("｜") >= 2 or line.count("|") >= 2:
             # AI 有時把表格寫成「- 🟦 泛藍傾向：媒體｜框架｜結論」的清單
@@ -234,7 +248,7 @@ def build_prompt(units, arts):
 - "none"：主要內容找不到支持它的原文，或說話的人根本不對。
 - "opinion"：整句只是分析或評論，沒有提到誰說了什麼、沒有引號、沒有出處，也沒有可以查的事實。
 
-「〔說話者待填〕」的句子：speaker 填原文裡說這些話的人或機關，照原文寫名字；如果是好幾個不同的人說的，或看不出是誰說的，就回答 "none"。
+句子寫到誰說了、主張、批評、要求什麼，都要填 speaker：填原文裡說這些話的人或機關，照原文寫名字（律師、發言人、家屬代為說的，就填律師、發言人、家屬）；好幾位用「、」分開。「〔說話者待填〕」的句子，如果是好幾個不同的人說的，或看不出是誰說的，就回答 "none"。
 
 以下情況不可以回答 "ok"（改得好就用 "fix"，改不了就用 "none"），寧可嚴格：
 1. 說話的人不同：原文是甲說的，句子寫成乙說的；原文是機關、發言人或記者寫的，句子寫成某位政治人物、某陣營或「評論員」說的。
@@ -245,10 +259,10 @@ def build_prompt(units, arts):
 「某陣營媒體多強調甲事，較少提到乙事（見○○報導）」這種句子，要查「甲事有沒有報導寫到」和「○○有沒有報導乙事」，不用查「較少」這個判斷。
 「某媒體聚焦、強調某事」這種句子，用那家媒體的標題或內文當根據；「聚焦」「強調」是我們的形容，不用在原文找到這兩個字。
 比較各家媒體寫法的句子、說新聞從哪裡開始的句子，也是有事實可以查的，不可以只因為「屬於分析評論」就回答 none 或 opinion；要查裡面提到的事實有沒有原文。
-句子有「（見○○報導）」時，evidence 至少要有一段抄自○○的報導（標題也可以）；別家報導有寫、○○沒寫，不算。引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段。
+句子裡的每個數字都要出現在你抄的那幾則報導。句子有「（見○○報導）」時，evidence 至少要有一段抄自○○的報導（標題也可以）；別家報導有寫、○○沒寫，不算。引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段。
 
 只輸出 JSON，每一句都要有：
-{{"units":[{{"id":"S1","verdict":"ok","speaker":"只有〔說話者待填〕的句子才寫","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"fix":"verdict 是 fix 時才寫","why":"verdict 是 none 或 fix 時用 20 字以內說明"}}]}}
+{{"units":[{{"id":"S1","verdict":"ok","speaker":"原文裡說話的人；句子沒有寫誰說話就留空","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"fix":"verdict 是 fix 時才寫","why":"verdict 是 none 或 fix 時用 20 字以內說明"}}]}}
 
 【待查句子】
 {sents}
@@ -325,45 +339,44 @@ def _pairs(text):
     return {t[i:i + 2] for i in range(len(t) - 1)}
 
 
-def _twisted(new, sources):
-    """縮短版把意思弄反：原本否定的事少了「不、未、沒」，或多了否定，或兩個名字前後對調。"""
-    new, sources = plain(CITE_PAREN_RE.sub("", new)), [plain(CITE_PAREN_RE.sub("", s)) for s in sources]
-    neg = r"(?:不|未|沒有|沒|無|非|拒絕|反對)"
-    for i in range(len(new) - 1):  # 每兩個字，前面有沒有否定詞，要和某一段來源一樣
-        word = new[i:i + 2]
-        mine = bool(re.search(neg + "$", new[max(0, i - 2):i]))
-        seen = {bool(re.search(neg + "$", s[max(0, m.start() - 2):m.start()])) for s in sources for m in re.finditer(re.escape(word), s)}
-        if seen and mine not in seen:
-            return True
-    grams = [new[i:i + 3] for i in range(len(new) - 2)]
-    first = {g: i for i, g in reversed(list(enumerate(grams)))}
-    if not sources:
+def _clauses(text):
+    """逗號、句號切開的小句（數字裡的千分位逗號不切），拿掉出處和開頭的連接詞。"""
+    out = [plain(LEAD_RE.sub("", c.strip())) for c in re.split(r"[，。；！？!?;\n]|,(?!\d)|…+|\.{3,}", CITE_PAREN_RE.sub("", text))]
+    return [c for c in out if c]
+
+
+def _only_cut(new, old, quotes, stance):
+    """縮短版只能「刪」：每一小句要整句照原句，或是原句、原文裡某一小句的一段，
+    而且刪掉的部分不能有否定、保留語氣或「誰說的」，免得意思變了。"""
+    if not stance and SPEECH_RE.search(old) and not SPEECH_RE.search(new):
         return False
-    old = sources[0]
-    shared = [g for g in first if old.count(g) == 1 and new.count(g) == 1]
-    for a in shared:
-        for b in shared:
-            if first[a] + 3 <= first[b] and old.find(a) > old.find(b) \
-                    and not any(-1 < s.find(a) < s.find(b) for s in sources[1:]):
-                return True
-    return False
+    base = _clauses(old)
+    source = base + [c for q in quotes for c in _clauses(q)]
+    for c in base:  # 「若協商破局，」這種條件不能刪
+        if re.match(r"若|如果|除非|一旦|假如", c) and c not in _clauses(new):
+            return False
+    for c in _clauses(new):
+        if c in source:
+            continue
+        rest = [s.replace(c, "", 1) for s in source if c in s]
+        if not any(not HEDGE_RE.search(r) and (stance or not SPEECH_RE.search(r)) for r in rest):
+            return False
+    return True
 
 
 def clean_fix(unit, answer, arts):
-    """AI 提出的縮短版能不能用：不可以更長，用字要來自原句或它抄的原文。不能用回傳空字串。"""
+    """AI 提出的縮短版能不能用：不可以更長，只能刪，不能改寫。不能用回傳空字串。"""
     old, new = paren_cites(unit["text"]), paren_cites(str(answer.get("fix") or "").strip().replace("\n", ""))
     if unit["where"] == "stance":
         new = re.sub(r"^(?:〔[^〕]*〕|[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r")\s*[：:]\s*", "", new)
     new = new.replace("|", "").replace("｜", "").replace("**", "")
     if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)) + 6:
         return ""
-    allowed, sources = _pairs(old), [old]
+    quotes = []
     for e in answer.get("evidence") or []:
         if isinstance(e, dict) and find_article(str(e.get("quote") or ""), str(e.get("a") or "").strip("[] "), arts):
-            allowed |= _pairs(str(e["quote"]))
-            sources.append(str(e["quote"]))
-    pairs = _pairs(CITE_PAREN_RE.sub("", new))
-    if len(pairs & allowed) < 0.85 * len(pairs) or _twisted(new, sources):
+            quotes.append(str(e["quote"]))
+    if not _only_cut(new, old, quotes, unit["where"] == "stance"):
         return ""
     if unit["where"] == "blind" and not re.search(r"較少|未|沒有|淡化", new):
         return ""
@@ -390,13 +403,34 @@ def same_speaker(who, speaker):
     """報告寫的當事人，和 AI 從原文填的說話者是不是同一個。"""
     said, core = plain(speaker), _who_core(who)
     if len(_who_list(who)) > 1:  # 並列好幾位：每一位都要在原文的說話者裡
-        return who_in(who, said)
+        return all(same_speaker(n, speaker) for n in _who_list(who))
+    if 2 <= len(core) <= 4 and not ORG_RE.search(core):
+        # 人名：說話者要以這個名字結尾；「柯文哲律師鄭深元」「賴清德辦公室發言人」不是本人
+        pieces = re.split(r"[、，,；;／/]", _no_paren(speaker)) + _who_list(speaker)
+        return any(re.sub(OWN_TITLE, "", plain(_no_paren(p))).endswith(core) for p in pieces)
     if len(said) < 2 or not core:
         return False
     return who_in(who, said) or _who_core(speaker) == core or (len(core) > 4 and len(said) >= 3 and said in core and _same_place(core, said))
 
 
-def judge(unit, answer, arts, same_outlet):
+def speakers_in(text, arts, known_people=()):
+    """句子寫誰說了話：名字（對照表裡的人，或職稱後面的人名）後面緊接著發言動詞。"""
+    names = {n for n in known_people if len(n) >= 2 and n in text}
+    for m in grounding.TITLE_RE.finditer(text):
+        after = re.match(r"[\u4e00-\u9fff]{2,3}", text[m.end():])
+        if after and after.group(0)[0] in grounding.SURNAMES and not grounding.NOT_NAME_RE.match(after.group(0)):
+            tries = [after.group(0), after.group(0)[:2]]
+            names.add(next((t for t in tries if any(t in a["plain"] for a in arts)), tries[0]))
+    out = []
+    for n in sorted(names):
+        for m in re.finditer(re.escape(n) + r"(?=[^，。；「」（）]{0,10}?(?:" + SPEECH_RE.pattern + "))", text):
+            if not re.search(r"(?:對|向|遭|被|給|替|批評|痛批|質疑|要求|呼籲|支持|反對|批|轟|嗆|籲)[^，。；]{0,6}$", text[:m.start()]):
+                out.append(n)
+                break
+    return out
+
+
+def judge(unit, answer, arts, same_outlet, known_people=()):
     """回傳 (要不要留, 原因, 新文字)。"""
     text = paren_cites(unit["text"])
     verdict = str((answer or {}).get("verdict") or "").strip().lower()
@@ -428,10 +462,22 @@ def judge(unit, answer, arts, same_outlet):
             return False, f"原文的說話者是「{speaker[:20] or '看不出來'}」", text
         if not any(who_in(unit["head"], a["plain"]) for a in found):
             return False, "報導裡沒有這位當事人的名字", text
+    else:
+        who = speakers_in(text, arts, known_people)
+        speaker = str(answer.get("speaker") or "").strip()
+        if who and not speaker:
+            return False, NO_SPEAKER, text
+        wrong = [n for n in who if not same_speaker(n, speaker) or not any(n in a["plain"] for a in found)]
+        if wrong:
+            return False, f"句子寫「{'、'.join(wrong)}」說的，原文的說話者是「{speaker[:20]}」", text
     known = set().union(*(grounding._values(a["text"]) for a in found))
     lost = [shown for shown, value in grounding._numbers(text) if value not in known]
+    for m in ONE_DIGIT_RE.finditer(text):  # 出處檢查只看兩位數以上；席次、票差常是一位數
+        same = [m.group(1), "零一二三四五六七八九"[int(m.group(1))]] + (["兩"] if m.group(1) == "2" else [])
+        if not any(d + m.group(2) in a["plain"] or d + "個" + m.group(2) in a["plain"] for d in same for a in found):
+            lost.append(m.group(0))
     if lost:
-        return False, f"根據的報導沒有這個數字：{'、'.join(lost[:3])}", text
+        return False, f"{NO_NUMBER}：{'、'.join(lost[:3])}", text
     if cites:
         ok = [c for c in cites if any(grounding._is_cited_outlet(c, a["source"], same_outlet) for a in found)]
         # 事情有根據、只是引錯媒體：摘要、當事人表態、消息源頭和陣營比較無關，出處直接改成真正有報的
@@ -441,6 +487,8 @@ def judge(unit, answer, arts, same_outlet):
             return True, "", body[:len(body) - len(end)] + f"（見{'、'.join(dict.fromkeys(a['source'] for a in found))}報導）" + end
         if not ok:
             return False, WRONG_OUTLET, text
+        if any(not any(c in ok for c in _cites(m.group(0))) for m in CITE_PAREN_RE.finditer(text)):
+            return False, WRONG_OUTLET, text  # 兩件事各引一家、只有一家對得上：另一件事沒有根據
         if len(ok) < len(cites):
             text = keep_cites(text, ok)
     return True, "", text
@@ -545,9 +593,9 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     if len(answers) * 2 < len(units):
         raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
     # AI 有時把「比較各家寫法」整批當成評論不查：只針對這些句子再問一次，仍要過同樣的核對
-    # 句子引甲媒體、AI 卻抄乙媒體的，也再問一次甲媒體有沒有寫
-    again = [u for u in units if u["where"] != "stance" and (_dodged(answers.get(u["id"]), u)
-                                                             or judge(u, answers.get(u["id"]), arts, same_outlet)[1] == WRONG_OUTLET)]
+    # 句子引甲媒體、AI 卻抄乙媒體，或抄的那幾則沒有句子裡的數字、沒填說話者：也再問一次
+    again = [u for u in units if not answers.get(u["id"]) or (u["where"] != "stance" and _dodged(answers[u["id"]], u))
+             or judge(u, answers[u["id"]], arts, same_outlet, known_people)[1].startswith((WRONG_OUTLET, NO_SPEAKER, NO_NUMBER))]
     if again:
         info["asked_again"] = len(again)
         try:
@@ -558,7 +606,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     unquoted = cite_fixed = 0
     fixed = []
     for u in units:
-        keep, why, text = judge(u, answers.get(u["id"]), arts, same_outlet)
+        keep, why, text = judge(u, answers.get(u["id"]), arts, same_outlet, known_people)
         if trace is not None:
             a = answers.get(u["id"]) or {}
             trace.append(f"{'留' if keep else '刪'}｜{a.get('verdict')}｜{u['head'] + '：' if u['where'] == 'stance' else ''}{u['text'].strip()[:160]}"
@@ -584,7 +632,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
             continue
         who = r["parts"][0]["head"]
         want = "" if any(n in who for n in known_people) else party_from_text(who, arts)
-        if want and want != r["pre"][1]:
+        if want and r["pre"][1] in ("🟦", "🟩", "⬜", "🟨") and want != r["pre"][1]:
             party.append(f"{who} {r['pre'][1]}→{want}")
             r["pre"][1] = want
     info["removed"] = [{"where": u["where"], "text": ((u["head"] + "：") if u["where"] == "stance" else "") + u["text"].strip()[:80],
@@ -614,8 +662,8 @@ def summary_lines(info):
         f"  - 縮短（{r['where']}）「{r['old']}」→「{r['new']}」" for r in info.get("fixed", [])]
 
 
-def plant_errors(report_md):
-    """試跑用：故意把報告改錯，看檢查抓不抓得到。當事人的話互換、數字加 7。
+def plant_errors(report_md, known_people=()):
+    """試跑用：故意把報告改錯，看檢查抓不抓得到。當事人的話互換、其他欄位換掉說話的人、數字加 7。
     回傳 (改錯的報告, [(當事人或空字串, 改錯的內容)])。只在 --dry-run 使用，結果不會寫進任何檔案。"""
     rows, units = parse(report_md)
     planted = []
@@ -627,6 +675,12 @@ def plant_errors(report_md):
             planted.append((u["head"], t.strip()))
     for u in units:
         if u["where"] == "stance":
+            continue
+        who = speakers_in(u["text"], [], known_people)
+        other = next((n for n in known_people if len(n) == 3 and n not in report_md and all(n != p[1] for p in planted)), "")
+        if who and other:
+            u["text"] = u["text"].replace(who[0], other)
+            planted.append(("", other))
             continue
         m = re.search(r"(?<![\d.])(\d{2,})((?:\.\d+)?(?:%|席|票|人|億|萬|件|案|元))", u["text"])
         if m and f"{int(m.group(1)) + 7}{m.group(2)}" not in report_md:

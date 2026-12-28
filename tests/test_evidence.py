@@ -76,7 +76,7 @@ def fake(report):
         n = seen[u["where"]] = seen.get(u["where"], -1) + 1
         key = u["head"] if u["where"] == "stance" else (f"{u['where']}{n}" if u["where"] in ("summary", "blind") else u["where"])
         v, evs = ANS[key]
-        out.append({"id": u["id"], "verdict": v, "speaker": {"王小明": "民眾黨彰化縣黨部主委温宗諭"}.get(u["head"], u["head"]), "evidence": [{"a": a, "quote": q} for a, q in evs]})
+        out.append({"id": u["id"], "verdict": v, "speaker": {"王小明": "民眾黨彰化縣黨部主委温宗諭"}.get(u["head"], u["head"]) if u["where"] == "stance" else "民眾黨彰化縣黨部主委温宗諭、黃國昌", "evidence": [{"a": a, "quote": q} for a, q in evs]})
     return json.dumps({"units": out}, ensure_ascii=False)
 
 
@@ -122,7 +122,7 @@ check("AI 用「屬於評論」帶過：只把那幾句再問一次", len(seq) =
 check("「（見鏡週刊）」沒寫報導也算出處", ev._cites("甲（見鏡週刊）。乙（見三立新聞、民視報導）") == ["鏡週刊", "三立新聞", "民視"])
 U = {"where": "stance", "head": "江和樹", "text": "絕不考慮退讓，要求對方先道歉。"}
 E1 = [{"a": "A1", "quote": "江和樹受訪表示，退讓不是不可能，但要顧全大局"}]
-check("縮短版：用字來自原文就採用", ev.judge(U, {"verdict": "fix", "fix": "江和樹：退讓不是不可能，但要顧全大局。", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)
+check("縮短版：照抄原文就採用", ev.judge(U, {"verdict": "fix", "fix": "江和樹：退讓不是不可能，但要顧全大局。", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)
       == (True, "", "退讓不是不可能，但要顧全大局。"))
 check("縮短版：加了原文沒有的內容、或比原句長，都不採用",
       not ev.judge(U, {"verdict": "fix", "fix": "願意全面支持國民黨提名人", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)[0]
@@ -214,6 +214,43 @@ f6 = [tp.extract_fields(e) for e in none_h]
 check("Threads：兩邊盲點都不列就不發，說明文字不會少括號", all(not f or (not ("因此不列" in f["blue"] and "因此不列" in f["green"]) and f["gap"].count("（") == f["gap"].count("）")) for f in f6))
 check("GitHub Variables 的關閉開關有傳進流程", "EVIDENCE_CHECK: ${{ vars.EVIDENCE_CHECK }}" in open(os.path.join(SRC, ".github/workflows/auto_news.yml"), encoding="utf-8").read()
       if os.path.exists(os.path.join(SRC, ".github/workflows/auto_news.yml")) else True)
+
+# ---------- 第二輪獨立審查 ----------
+for t in ("黃國昌說將提告柯建銘到底。", "王鴻薇抨擊行政院濫用預算。", "賴清德稱國會已經失控。", "卓榮泰要求藍白道歉。"):
+    check(f"發言動詞要送查：{t}", len(ev.parse("**【多方對照事實摘要】**：" + t)[1]) == 1)
+A9 = ev.article_list([{"source": "聯合新聞網", "title": "預算攻防", "snippet": "王大明表示預算不應該刪減，剩下5個黨團。"}], [])
+E9 = [{"a": "A1", "quote": "王大明表示預算不應該刪減，剩下5個黨團"}]
+J9 = lambda t, sp="王大明", v="ok", w="summary": ev.judge({"where": w, "head": "", "text": t}, {"verdict": v, "speaker": sp, "evidence": E9}, A9, fx.same_outlet, ["黃國昌", "王大明"])  # noqa: E731
+check("摘要寫錯說話的人：拿掉；寫對：留", not J9("黃國昌表示預算不應該刪減。")[0] and J9("王大明表示預算不應該刪減。")[0])
+check("摘要沒填說話者：先再問", J9("王大明表示預算不應該刪減。", "")[1] == ev.NO_SPEAKER)
+check("職稱後面的陌生人名也核對", not J9("立委陳小華表示預算不應該刪減。")[0])
+check("一位數也核對", not J9("恐怕只剩3個黨團。")[0] and J9("恐怕只剩5個黨團。")[0])
+check("兩件事各引一家、只有一家對得上：不留", J9("王大明表示預算不應該刪減（見聯合新聞網報導），另外有收賄疑雲（見自由時報報導）。")[1] == ev.WRONG_OUTLET)
+for a, b in (("柯文哲", "柯文哲律師鄭深元"), ("賴清德", "賴清德辦公室發言人"), ("柯文哲", "柯文哲的妻子陳佩琪")):
+    check(f"代為說話的不算本人：{b}", not ev.same_speaker(a, b))
+check("本人：職稱在前在後、並列都認得", all(ev.same_speaker(a, b) for a, b in (("羅智強", "國民黨立委羅智強"), ("羅智強", "羅智強委員"), ("羅智強", "許宇甄、羅智強"), ("江和樹", "江和樹"), ("國民黨立委羅智強", "羅智強"))))
+for old, bad_fix in (("王大明表示不會支持預算全數退回，也要求院長說明。", "王大明表示支持預算全數退回。"), ("尚未決定是否支持預算案通過，將再討論說明。", "支持預算案通過，將再討論說明。"),
+                     ("王大明批評李小華收賄三千萬。", "李小華收賄三千萬。"), ("若協商破局，民眾黨將退出談判。", "民眾黨將退出談判。")):
+    check(f"縮短版改變意思不採用：{bad_fix}", ev.clean_fix({"where": "other", "text": old}, {"fix": bad_fix, "evidence": []}, arts) == "")
+check("「不滿…並表示」不算沒人說", len(ev.parse(gap + "王大明不滿預算遭刪並表示將提告。")[1]) == 1)
+for t in ("- **🟦 王大明**：反對預算案通過", "🟦 王大明：反對預算案通過", "• 🟨 王大明：反對預算案通過", "- ⚖️ 王大明：反對預算案通過"):
+    r = "**【當事人表態對照】**：\n" + t + "\n\n---"
+    check(f"表態各種寫法都查：{t[:9]}", [u["head"] for u in ev.parse(r)[1]] == ["王大明"] and ev.render(ev.parse(r)[0]) == r)
+check("內容提到「跨陣營共識」照樣查", len(ev.parse("**【多方對照事實摘要】**：藍綠達成跨陣營共識，王大明表示有300人。")[1]) == 1)
+seq3 = []
+rep_n, _ = ev.enforce(REPORT, ARTS, EXC, lambda p: (seq3.append(p), json.dumps({"units": [x for x in json.loads(fake(REPORT))["units"] if len(seq3) > 1 or x["speaker"] != "温宗諭"]}))[1], fx.same_outlet, fx.PEOPLE_PARTY)
+check("AI 漏答的表態會再問一次", len(seq3) == 2 and "温宗諭：將把完整事證" in rep_n)
+import ast  # noqa: E402
+import re as _re  # noqa: E402
+tree = ast.parse(open(os.path.join(SRC, "app.py"), encoding="utf-8").read())
+ns = {"re": _re}
+exec(compile(ast.Module([n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == "extract_stances"], []), "app.py", "exec"), ns)  # noqa: S102
+REP_S = "**【當事人表態對照】**：\n- ⬜ 民眾黨：未表態\n\n---"
+SUM_S = {"summary": "國民黨立委質疑預算編列不當。行政院長卓榮泰回應依法行政。"}
+check("儀表板：查過的期別不從摘要拼湊立場，舊期別照舊", ns["extract_stances"]({"report": REP_S, "evidence": {"units": 5}}, SUM_S) == [] and ns["extract_stances"]({"report": REP_S}, SUM_S))
+import english_edition as ee  # noqa: E402
+src_en = open(os.path.join(SRC, "english_edition.py"), encoding="utf-8").read()
+check("英文版：拿掉的欄位不可自己補", "{unlisted_rule}" in src_en and ev.NOTE_OTHER.endswith("因此不列。") and ev.NOTE_BLIND.endswith("因此不列。"))
 
 wrong, planted = ev.plant_errors(REPORT)
 check("故意改錯：當事人的話互換、數字改掉", "温宗諭：絕不考慮退讓" in wrong and "307人" in wrong and len(planted) == 4, str(planted))

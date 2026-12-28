@@ -2096,7 +2096,7 @@ def main():
     evidence_lines = evidence.summary_lines(evidence_info)
     if DRY_RUN:  # 試跑：印出每一句的原文根據，再故意改錯幾句，看抓不抓得到
         print("【原文根據明細】\n" + "\n".join(trace))
-        wrong, planted = evidence.plant_errors(before_evidence)
+        wrong, planted = evidence.plant_errors(before_evidence, PEOPLE_PARTY)
         trace2 = []
         after_wrong, _ = enforce_evidence(wrong, topic_articles, fulltext_excerpts, trace2)
         kept_wrong = evidence.still_wrong(planted, after_wrong)

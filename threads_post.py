@@ -139,8 +139,8 @@ def extract_fields(entry):
     }
     if any(len(fields[k]) < 15 for k in ("fact", "blue", "green", "gap")) or not fields["topic"]:
         return None
-    # 藍綠兩邊的盲點都因為沒有原文根據而不列（evidence.py 的 NOTE_BLIND）：沒有重點可發，這期不發
-    if "因此不列" in fields["blue"] and "因此不列" in fields["green"]:
+    # 藍綠兩邊的盲點、或缺失拼圖因為沒有原文根據而不列（evidence.py 的說明文字）：主文會寫「還有一件事兩邊都沒講清楚」，沒內容就不發
+    if "因此不列" in fields["gap"] or ("因此不列" in fields["blue"] and "因此不列" in fields["green"]):
         return None
     return fields
 
