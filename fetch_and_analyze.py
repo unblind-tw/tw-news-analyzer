@@ -1783,8 +1783,8 @@ def enforce_evidence(report_md, articles, excerpts, trace=None):
         return report_md, {"mode": "off", "error": "已關閉或沒有金鑰"}
 
     def ask(prompt):
-        return parse_json_loose(call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=EVIDENCE_THINKING_BUDGET,
-                                            max_output_tokens=EVIDENCE_MAX_OUTPUT_TOKENS, json_mode=True))
+        return call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=EVIDENCE_THINKING_BUDGET,
+                           max_output_tokens=EVIDENCE_MAX_OUTPUT_TOKENS, json_mode=True)
 
     def check(text):
         missing = find_missing_markers(text)
@@ -2091,8 +2091,8 @@ def main():
         print("【原文根據明細】\n" + "\n".join(trace))
         wrong, planted = evidence.plant_errors(before_evidence)
         trace2 = []
-        enforce_evidence(wrong, topic_articles, fulltext_excerpts, trace2)
-        kept_wrong = [p for p in planted if any(t.startswith("留") and p[:60] in t for t in trace2)]
+        after_wrong, _ = enforce_evidence(wrong, topic_articles, fulltext_excerpts, trace2)
+        kept_wrong = [p for p in planted if p in after_wrong]
         evidence_lines.append(f"- 故意改錯測試：改錯 {len(planted)} 句，抓到 {len(planted) - len(kept_wrong)} 句"
                               + "".join(f"\n  - 沒抓到：{p[:100]}" for p in kept_wrong))
         print("【故意改錯明細】\n" + "\n".join(trace2))

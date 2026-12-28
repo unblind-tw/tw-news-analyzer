@@ -13,6 +13,7 @@
 只能證明「報導有寫」，不能證明報導本身是對的。
 """
 import difflib
+import json
 import re
 
 import grounding
@@ -34,6 +35,15 @@ QUOTED_RE = re.compile(r"「([^「」\n]+)」")
 LEAD_RE = re.compile(r"^(?:但是|但|然而|此外|同時|對此|而且|並且|因此)[，,]?")
 PARTY_WORDS = {"國民黨": "🟦", "藍委": "🟦", "民進黨": "🟩", "綠委": "🟩", "民眾黨": "⬜", "白委": "⬜"}
 _PUNCT_RE = re.compile(r"[\W_]+")
+
+
+def _cites(text):
+    """「（見A、B報導）」「（見A）」→ [A, B]"""
+    out = []
+    for m in CITE_PAREN_RE.finditer(text):
+        inner = m.group(1).strip()
+        out += grounding._cited(f"（見{inner}{'' if '報導' in inner else '報導'}）")
+    return out
 
 
 def plain(text):
@@ -131,8 +141,10 @@ def parse(report_md):
             rows.append({"kind": "raw", "line": line})
         elif line.lstrip().startswith("|") or line.count("｜") >= 2:
             # AI 有時把表格寫成「- 🟦 泛藍傾向：媒體｜框架｜結論」的清單
+            # 只查「主打敘事框架與具體引述」那一欄；「試圖引導受眾相信的結論」本來就是我們的推論
+            header = "立場分類" in line
             sep, first = ("|", 3) if line.lstrip().startswith("|") else ("｜", 1)
-            rows.append({"kind": "table", "sep": sep, "cells": [cell_of(c, "table") if n >= first else [{"text": c, "drop": False}]
+            rows.append({"kind": "table", "sep": sep, "cells": [cell_of(c, "table") if n == first and not header else [{"text": c, "drop": False}]
                                                                 for n, c in enumerate(line.split(sep))]})
         else:
             lm = LABEL_RE.match(line)
@@ -187,7 +199,9 @@ def render(rows):
 
 
 def build_prompt(units, arts):
-    sents = "\n".join(f"{u['id']}｜{(u['head'] + '：') if u['head'] else ''}{u['text'].strip()}" for u in units)
+    # 當事人表態不告訴 AI 報告寫的是誰，請它從原文填說話者，再由程式核對是不是同一個人
+    sents = "\n".join(f"{u['id']}｜" + ("〔說話者待填〕：" if u["where"] == "stance" else f"{u['head']}：" if u["head"] else "") + u["text"].strip()
+                      for u in units)
     data = "\n\n".join(f"[{a['id']}] {a['source']}\n{a['text'].strip()}" for a in arts)
     return f"""你是查證編輯。下面有【待查句子】和【報導資料】。請替每一句找出報導裡的原文根據，不要評論、不要改寫。
 
@@ -195,7 +209,9 @@ def build_prompt(units, arts):
 - "ok"：報導原文支持這一句。一句可以由好幾段原文合起來支持，每個部分各抄一段就好，不需要有一段原文包含整句。evidence 要從報導資料**逐字照抄**原文（每段 10～60 字，不可改字、不可省略中間的字、不可自己拼接），並寫出是哪一則（例如 A3）。
 - "fix"：只有一部分有原文支持，或有小地方和原文不同。fix 寫縮短後的句子：刪掉沒有根據的部分、把寫錯的地方改成原文的說法，不可加入新內容，也不要更長；原本有「（見○○報導）」就要保留。evidence 是支持 fix 的原文。
 - "none"：主要內容找不到支持它的原文，或說話的人根本不對。
-- "opinion"：整句只是分析或評論，沒有提到誰說了什麼、沒有引號、也沒有可以查的事實。
+- "opinion"：整句只是分析或評論，沒有提到誰說了什麼、沒有引號、沒有出處，也沒有可以查的事實。
+
+「〔說話者待填〕」的句子：speaker 填原文裡說這些話的人或機關，照原文寫名字；如果是好幾個不同的人說的，或看不出是誰說的，就回答 "none"。
 
 以下情況不可以回答 "ok"（改得好就用 "fix"，改不了就用 "none"），寧可嚴格：
 1. 說話的人不同：原文是甲說的，句子寫成乙說的；原文是機關、發言人或記者寫的，句子寫成某位政治人物、某陣營或「評論員」說的。
@@ -205,10 +221,11 @@ def build_prompt(units, arts):
 
 「某陣營媒體多強調甲事，較少提到乙事（見○○報導）」這種句子，要查「甲事有沒有報導寫到」和「○○有沒有報導乙事」，不用查「較少」這個判斷。
 「某媒體聚焦、強調某事」這種句子，用那家媒體的標題或內文當根據；「聚焦」「強調」是我們的形容，不用在原文找到這兩個字。
+比較各家媒體寫法的句子、說新聞從哪裡開始的句子，也是有事實可以查的，不可以只因為「屬於分析評論」就回答 none 或 opinion；要查裡面提到的事實有沒有原文。
 句子引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段 evidence。
 
 只輸出 JSON，每一句都要有：
-{{"units":[{{"id":"S1","verdict":"ok","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"fix":"verdict 是 fix 時才寫","why":"verdict 是 none 或 fix 時用 20 字以內說明"}}]}}
+{{"units":[{{"id":"S1","verdict":"ok","speaker":"只有〔說話者待填〕的句子才寫","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"fix":"verdict 是 fix 時才寫","why":"verdict 是 none 或 fix 時用 20 字以內說明"}}]}}
 
 【待查句子】
 {sents}
@@ -268,7 +285,7 @@ def clean_fix(unit, answer, arts):
     """AI 提出的縮短版能不能用：不可以更長，用字要來自原句或它抄的原文。不能用回傳空字串。"""
     old, new = unit["text"], str(answer.get("fix") or "").strip().replace("\n", "")
     if unit["where"] == "stance":
-        new = re.sub(r"^[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r"\s*[：:]\s*", "", new)
+        new = re.sub(r"^(?:〔[^〕]*〕|[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r")\s*[：:]\s*", "", new)
     new = new.replace("|", "").replace("｜", "").replace("**", "")
     if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)):
         return ""
@@ -281,14 +298,22 @@ def clean_fix(unit, answer, arts):
         return ""
     if unit["where"] == "blind" and not re.search(r"較少|未|沒有|淡化", new):
         return ""
-    cites = grounding._cited(old)
+    cites = _cites(old)
     if cites:  # 出處只能用原本就有的媒體；漏寫就補回來，後面再核對有沒有根據
-        keep = [c for c in grounding._cited(new) if c in cites] or cites
+        keep = [c for c in _cites(new) if c in cites] or cites
         new = CITE_PAREN_RE.sub("", new).rstrip("。； ") + f"（見{'、'.join(keep)}報導）。"
-    elif grounding._cited(new):
+    elif _cites(new):
         return ""
     lead = old[:len(old) - len(old.lstrip())]
     return lead + new + old[len(old.rstrip()):]
+
+
+def same_speaker(who, speaker):
+    """報告寫的當事人，和 AI 從原文填的說話者是不是同一個。"""
+    said, core = plain(speaker), _who_core(who)
+    if len(said) < 2 or not core:
+        return False
+    return who_in(who, said) or _who_core(speaker) == core or (len(core) > 4 and len(said) >= 3 and said in core)
 
 
 def judge(unit, answer, arts, same_outlet):
@@ -296,16 +321,18 @@ def judge(unit, answer, arts, same_outlet):
     text = unit["text"]
     verdict = str((answer or {}).get("verdict") or "").strip().lower()
     marked = any(len(plain(q)) >= MIN_MARKED for q in QUOTED_RE.findall(text))
-    cites = grounding._cited(text)
+    cites = _cites(text)
     if not answer:
         return False, "AI 沒有回答這一句", text
     if verdict == "opinion" and unit["where"] != "stance" and not marked and not cites:
-        return True, "", text
+        known = set().union(*(grounding._values(a["text"]) for a in arts))
+        lost = [shown for shown, value in grounding._numbers(text) if value not in known]
+        return (False, f"本期報導沒有這個數字：{'、'.join(lost[:3])}", text) if lost else (True, "", text)
     if verdict == "fix":
         text = clean_fix(unit, answer, arts)
         if not text:
             return False, str(answer.get("why") or "找不到原文")[:60] + "（縮短版不能用）", unit["text"]
-        cites = grounding._cited(text)
+        cites = _cites(text)
     elif verdict != "ok":
         return False, str(answer.get("why") or "找不到原文")[:60], text
     found = []
@@ -316,19 +343,25 @@ def judge(unit, answer, arts, same_outlet):
                 found.append(a)
     if not found:
         return False, "AI 抄的原句不在報導裡", text
-    if unit["where"] == "stance" and not any(who_in(unit["head"], a["plain"]) for a in found):
-        return False, "報導裡沒有這位當事人的名字", text
+    if unit["where"] == "stance":
+        speaker = str(answer.get("speaker") or "").strip()
+        if not same_speaker(unit["head"], speaker):
+            return False, f"原文的說話者是「{speaker[:20] or '看不出來'}」", text
+        if not any(who_in(unit["head"], a["plain"]) for a in found):
+            return False, "報導裡沒有這位當事人的名字", text
     known = set().union(*(grounding._values(a["text"]) for a in found))
     lost = [shown for shown, value in grounding._numbers(text) if value not in known]
     if lost:
         return False, f"根據的報導沒有這個數字：{'、'.join(lost[:3])}", text
     if cites:
         ok = [c for c in cites if any(grounding._is_cited_outlet(c, a["source"], same_outlet) for a in found)]
+        if not ok and "源頭" in unit["head"]:  # 事情有根據、只是引錯媒體；這一欄和陣營比較無關，直接改成真正有報的
+            return True, "", CITE_PAREN_RE.sub(f"（見{'、'.join(dict.fromkeys(a['source'] for a in found))}報導）", text, count=1)
         if not ok:
             return False, "根據不在它引的媒體", text
         if len(ok) < len(cites):
             def fix(m):
-                keep = [c for c in grounding._cited(m.group(0)) if c in ok]
+                keep = [c for c in _cites(m.group(0)) if c in ok]
                 return f"（見{'、'.join(keep)}報導）" if keep else ""
             text = CITE_PAREN_RE.sub(fix, text)
     return True, "", text
@@ -368,8 +401,31 @@ def party_from_text(who, arts):
     return seen.pop() if len(seen) == 1 else ""
 
 
+def parse_answers(raw):
+    """AI 的 JSON 有時少一個逗號或尾巴多字：逐句撿出完整的物件，壞掉的那句不算。回傳 {句子編號: 回答}。"""
+    try:
+        items = json.loads(raw).get("units") or []
+    except (ValueError, AttributeError):
+        items, dec = [], json.JSONDecoder()
+        for m in re.finditer(r'\{\s*"id"', raw or ""):
+            try:
+                items.append(dec.raw_decode(raw, m.start())[0])
+            except ValueError:
+                continue
+    return {str(x.get("id")): x for x in items if isinstance(x, dict)}
+
+
+def _dodged(answer, unit):
+    if not answer:
+        return True
+    verdict = str(answer.get("verdict") or "").lower()
+    if verdict == "opinion":
+        return bool(_cites(unit["text"]) or any(len(plain(q)) >= MIN_MARKED for q in QUOTED_RE.findall(unit["text"])))
+    return verdict == "none" and bool(re.search(r"評論|分析|觀察|框架|綜合|單一", str(answer.get("why") or "")))
+
+
 def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, known_people=(), check=None, trace=None):
-    """拿掉沒有原文根據的句子。ask(prompt) 回傳解析好的 JSON；check(report) 回傳問題描述（空字串＝可以用）。
+    """拿掉沒有原文根據的句子。ask(prompt) 回傳 AI 的回答文字（JSON）；check(report) 回傳問題描述（空字串＝可以用）。
     trace 是清單時，把每一句的判斷和原文放進去（試跑時人工核對用）。
     回傳 (新報告, 紀錄)。"""
     rows, units = parse(report_md)
@@ -377,10 +433,18 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     if not units:
         return report_md, info
     arts = article_list(articles, excerpts)
-    data = ask(build_prompt(units, arts))
-    answers = {str(x.get("id")): x for x in (data.get("units") or []) if isinstance(x, dict)}
+    answers = parse_answers(ask(build_prompt(units, arts)))
     if len(answers) * 2 < len(units):
         raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
+    # AI 有時把「比較各家寫法」整批當成評論不查：只針對這些句子再問一次，仍要過同樣的核對
+    again = [u for u in units if u["where"] != "stance" and _dodged(answers.get(u["id"]), u)]
+    if again:
+        info["asked_again"] = len(again)
+        try:
+            second = parse_answers(ask(build_prompt(again, arts)))
+            answers.update({u["id"]: second[u["id"]] for u in again if u["id"] in second})
+        except Exception as e:  # noqa: BLE001  第二次失敗就用第一次的回答
+            print(f"⚠️ 原文根據再問一次失敗：{e}")
     unquoted = cite_fixed = 0
     fixed = []
     for u in units:

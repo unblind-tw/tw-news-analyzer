@@ -76,16 +76,17 @@ def fake(report):
         n = seen[u["where"]] = seen.get(u["where"], -1) + 1
         key = u["head"] if u["where"] == "stance" else (f"{u['where']}{n}" if u["where"] in ("summary", "blind") else u["where"])
         v, evs = ANS[key]
-        out.append({"id": u["id"], "verdict": v, "evidence": [{"a": a, "quote": q} for a, q in evs]})
-    return {"units": out}
+        out.append({"id": u["id"], "verdict": v, "speaker": {"王小明": "民眾黨彰化縣黨部主委温宗諭"}.get(u["head"], u["head"]), "evidence": [{"a": a, "quote": q} for a, q in evs]})
+    return json.dumps({"units": out}, ensure_ascii=False)
 
 
 prompts = []
 new, info = ev.enforce(REPORT, ARTS, EXC, lambda p: (prompts.append(p), fake(REPORT))[1], fx.same_outlet, fx.PEOPLE_PARTY)
 why = {r["text"][:3]: r["why"] for r in info["removed"]}
+check("提示詞不透露報告寫的當事人是誰", "〔說話者待填〕：絕不考慮退讓" in prompts[0] and "王小明" not in prompts[0])
 check("提示詞有每一則報導和內文", "[A3] 鏡週刊" in prompts[0] and "熱臉貼冷屁股" in prompts[0] and "[A4]" not in prompts[0])
 check("找不到原文的人物表態拿掉", "絕不考慮" not in new and "江和樹" not in new)
-check("原句是真的、但那則沒有這個人：拿掉", "王小明" not in new and "名字" in why.get("王小明", ""), str(why))
+check("原句是真的、但那則沒有這個人：拿掉", "王小明" not in new and "說話者是" in why.get("王小明", ""), str(why))
 check("有根據的表態留著，黨籍照報導改成民眾黨", "- ⬜ 温宗諭：將把完整事證移送中央處理。" in new, str(info.get("party_fixed")))
 check("說話者寫錯的表格句子拿掉、換成說明，表格欄數不變", "評論員譏諷「" not in new and f"| {ev.NOTE_OTHER} |凸顯危機|" in new)
 check("摘要只拿掉沒根據的那一句", "評論員譏諷民眾黨" not in new and "張雪如在正副議長選舉跑票" in new)
@@ -96,13 +97,36 @@ check("沒有逐句檢查的段落不動", "80分" in new and "祭出黨紀" in 
 
 # ---------- 3. 邊界 ----------
 arts = ev.article_list(ARTS, EXC)
+check("說話者核對", ev.same_speaker("羅智強", "國民黨立委羅智強") and ev.same_speaker("民進黨", "民進黨發言人韓瑩")
+      and ev.same_speaker("監察院", "監察院") and not ev.same_speaker("盧秀燕", "民進黨") and not ev.same_speaker("民進黨立委王定宇", "民進黨"))
+good = ev.parse_answers('{"units":[{"id":"S1","verdict":"ok"} {"id":"S2","verdict":"none","why":"a"}]} 多的字')
+check("JSON 壞掉時撿回完整的句子", set(good) == {"S1", "S2"})
+seq = []
+
+
+def dodge(prompt):
+    seq.append(prompt)
+    units = [u["id"] for u in ev.parse(REPORT)[1] if u["where"] == "table"]
+    if len(seq) == 1:
+        d = json.loads(fake(REPORT))
+        for x in d["units"]:
+            if x["id"] in units:
+                x["why"] = "屬於框架分析評論"
+        return json.dumps(d)
+    return json.dumps({"units": [{"id": units[0], "verdict": "ok", "evidence": [{"a": "A3", "quote": "打電話過去是熱臉貼冷屁股"}]}]})
+
+
+rep_d, inf_d = ev.enforce(REPORT, ARTS, EXC, dodge, fx.same_outlet, fx.PEOPLE_PARTY)
+check("AI 用「屬於評論」帶過：只把那幾句再問一次", len(seq) == 2 and inf_d["asked_again"] == 1 and "評論員譏諷「熱臉貼冷屁股」" in rep_d
+      and "江和樹" not in rep_d)
+check("「（見鏡週刊）」沒寫報導也算出處", ev._cites("甲（見鏡週刊）。乙（見三立新聞、民視報導）") == ["鏡週刊", "三立新聞", "民視"])
 U = {"where": "stance", "head": "江和樹", "text": "絕不考慮退讓，要求對方先道歉。"}
 E1 = [{"a": "A1", "quote": "江和樹受訪表示，退讓不是不可能，但要顧全大局"}]
-check("縮短版：用字來自原文就採用", ev.judge(U, {"verdict": "fix", "fix": "江和樹：退讓不是不可能，但要顧全大局。", "evidence": E1}, arts, fx.same_outlet)
+check("縮短版：用字來自原文就採用", ev.judge(U, {"verdict": "fix", "fix": "江和樹：退讓不是不可能，但要顧全大局。", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)
       == (True, "", "退讓不是不可能，但要顧全大局。"))
 check("縮短版：加了原文沒有的內容、或比原句長，都不採用",
-      not ev.judge(U, {"verdict": "fix", "fix": "願意全面支持國民黨提名人", "evidence": E1}, arts, fx.same_outlet)[0]
-      and not ev.judge(U, {"verdict": "fix", "fix": "退讓不是不可能，但要顧全大局，退讓不是不可能，但要顧全大局", "evidence": E1}, arts, fx.same_outlet)[0])
+      not ev.judge(U, {"verdict": "fix", "fix": "願意全面支持國民黨提名人", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)[0]
+      and not ev.judge(U, {"verdict": "fix", "fix": "退讓不是不可能，但要顧全大局，退讓不是不可能，但要顧全大局", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)[0])
 UB = {"where": "blind", "head": "", "text": "泛藍報導較少提到民眾黨恐剩5個黨團及內部會議紀錄（見自由時報、鏡週刊報導）。"}
 E2 = [{"a": "A2", "quote": "民眾黨恐剩5個黨團"}]
 check("縮短版：漏寫出處會補回，而且只留有根據的媒體",
@@ -119,13 +143,13 @@ check("黨籍：看最靠近名字的政黨", ev.party_from_text("王大明", P)
 check("黨籍：前黨員、批評對象、說法不一致都不判斷",
       not ev.party_from_text("王大明", [{"text": "前民進黨王大明"}, {"text": "民進黨轟王大明"}][:2])
       and not ev.party_from_text("王大明", [{"text": "民進黨立委王大明"}, {"text": "國民黨立委王大明"}]))
-none_all = {"units": [{"id": u["id"], "verdict": "none"} for u in ev.parse(REPORT)[1]]}
+none_all = json.dumps({"units": [{"id": u["id"], "verdict": "none"} for u in ev.parse(REPORT)[1]]})
 new2, info2 = ev.enforce(REPORT, ARTS, EXC, lambda p: none_all)
 check("全部沒根據：表態寫說明、摘要保留並留紀錄", ev.NOTE_STANCE in new2 and info2.get("summary_left") and "張雪如在正副" in new2)
 new3, info3 = ev.enforce(REPORT, ARTS, EXC, lambda p: none_all, check=lambda r: "太短")
 check("拿掉後不能用：改回原報告", new3 == REPORT and info3["reverted"] == "太短")
 for e in hist[:5]:
-    r, _ = ev.enforce(e["report"], e["sources"], [], lambda p, e=e: {"units": [{"id": u["id"], "verdict": "none"} for u in ev.parse(e["report"])[1]]})
+    r, _ = ev.enforce(e["report"], e["sources"], [], lambda p, e=e: json.dumps({"units": [{"id": u["id"], "verdict": "none"} for u in ev.parse(e["report"])[1]]}))
     if fx.find_missing_markers(e["report"]) == [] and (fx.find_missing_markers(r) or fx.validate_report(r)):
         check(f"{e['id']}：全部拿掉後必要欄位仍在", False, str(fx.find_missing_markers(r)) + fx.validate_report(r))
 check("快照全部拿掉後必要欄位仍在（上面沒有 ❌ 就是通過）", True)
