@@ -526,6 +526,9 @@ def extract_stances(current, parsed):
     )
     if block_m:
         raw_block = block_m.group(1).strip()
+        # 找不到原文根據、整段不列的期別：不要改從摘要拼湊誰說了什麼（evidence.py 的 NOTE_STANCE）
+        if "當事人發言，因此不列" in raw_block:
+            return []
         items = re.split(r"(?:\n\s*[\*\-•]\s*|\s+\*\s+)", raw_block)
         for item in items:
             line = item.strip().lstrip("*-• ").strip("*")

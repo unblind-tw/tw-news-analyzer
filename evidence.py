@@ -1,0 +1,384 @@
+# -*- coding: utf-8 -*-
+"""原文根據檢查：報告裡的人物發言、引述和「見○○報導」，找不到報導原句就不寫。
+
+2026-12-28 使用者決定「要，寧可少寫」。做法：
+1. 程式把報告拆成一句一句，挑出要有根據的句子（當事人表態每一行、有引號、有發言動詞、有「見○○報導」）。
+2. 請 AI 替每一句從本期資料裡逐字抄出原句，並註明是哪一則報導。
+3. 程式核對：抄出來的句子真的在那則報導裡、當事人的名字在同一則、句子裡的數字在那幾則。對不上就拿掉那一句。
+4. 出處括號只留有根據的媒體；引號裡的字不是原文就拿掉引號；對照表沒有的人，黨籍照報導寫的標。
+
+規則對藍、綠、白完全一樣。AI 呼叫失敗，或拿掉後缺必要欄位時，保留原報告並留紀錄，不讓整期產不出來。
+只能證明「報導有寫」，不能證明報導本身是對的。
+"""
+import difflib
+import re
+
+import grounding
+
+NOTE_STANCE = "（本期沒有找到可對照報導原文的當事人發言，因此不列。）"
+NOTE_BLIND = "本次沒有找到能對照報導原文的資訊落差，因此不列。"
+NOTE_OTHER = "（這部分找不到報導原文根據，因此不列。）"
+MIN_SUMMARY = 40   # 事實摘要拿掉後至少要剩這麼多字，否則保留原文並留紀錄
+MIN_QUOTE = 8      # AI 抄的原句至少幾個字（不含標點）
+MIN_MARKED = 6     # 報告引號裡至少幾個字才檢查是不是原文
+
+STANCE_RE = re.compile(r"(【當事人表態對照】[^\n]*\n)([\s\S]*?)(?=\n\s*---|\n###|\Z)")
+STANCE_ITEM_RE = re.compile(r"^(\s*[-*]\s*)(🟦|🟩|⬜|🏛️|🏛)(\s*)([^：:\n]{1,40})([：:])(.*)$")
+SPEECH_RE = re.compile(r"表示|指出|強調|認為|呼籲|坦言|回應|質疑|喊話|痛批|批評|直言|怒轟|砲轟|主張|宣布|透露|反駁|澄清|譏諷|諷刺|引述|聲明|說明")
+CITE_PAREN_RE = re.compile(r"[（(]\s*見([^（）()\n]*)[）)]")
+LABEL_RE = re.compile(r"^(\s*(?:[-*]\s+)?(?:\*\*[^\n]*?\*\*\s*[：:]\s*|\*\*[^\n]*?[：:]\s*\*\*\s*)?)(.*)$")
+SKIP_LINE_RE = re.compile(r"傳播時間軸|可靠度評分|具名來源|跨陣營共識|具體數據與文本|單一來源風險控管|查證結論|議題主導陣營|焦點政治議題|風向總評")
+QUOTED_RE = re.compile(r"「([^「」\n]+)」")
+LEAD_RE = re.compile(r"^(?:但是|但|然而|此外|同時|對此|而且|並且|因此)[，,]?")
+PARTY_WORDS = {"國民黨": "🟦", "藍委": "🟦", "民進黨": "🟩", "綠委": "🟩", "民眾黨": "⬜", "白委": "⬜"}
+_PUNCT_RE = re.compile(r"[\W_]+")
+
+
+def plain(text):
+    """拿掉標點空白、全形數字轉半形，比對用。"""
+    return _PUNCT_RE.sub("", (text or "").translate(grounding._FULL)).lower()
+
+
+def split_sentences(text):
+    """用句號、分號、驚嘆號、問號切句；引號和括號裡的不切；句號後面的出處括號算在前一句。串起來等於原文。"""
+    out, cur, depth = [], "", 0
+    for ch in text:
+        cur += ch
+        if ch in "「『（(《【":
+            depth += 1
+        elif ch in "」』）)》】":
+            depth = max(0, depth - 1)
+        elif depth == 0 and ch in "。；！？":
+            out.append(cur)
+            cur = ""
+    if cur:
+        out.append(cur)
+    merged = []
+    for s in out:
+        m = re.match(r"\s*[（(]\s*見[^（）()\n]*[）)][。；]?", s)
+        if m and merged:
+            merged[-1] += m.group(0)
+            s = s[m.end():]
+        if s:
+            merged.append(s)
+    return merged
+
+
+def article_list(articles, excerpts):
+    """每一則報導一筆：[{id, source, title, text}]。同一則的標題、導言、內文放在一起。"""
+    out, by_key = [], {}
+    for a in articles or []:
+        title = (a.get("title") or "").split(" - ")[0].strip()
+        item = {"source": a.get("source") or "", "title": title, "text": f"{a.get('title') or ''}\n{a.get('snippet') or ''}"}
+        by_key.setdefault((item["source"], title), item)
+        out.append(item)
+    for e in excerpts or []:
+        key = (e.get("source") or "", (e.get("title") or "").strip())
+        if key in by_key:
+            by_key[key]["text"] += "\n" + (e.get("excerpt") or "")
+        else:
+            out.append({"source": key[0], "title": key[1], "text": f"{key[1]}\n{e.get('excerpt') or ''}"})
+    for i, item in enumerate(out, 1):
+        item["id"] = f"A{i}"
+        item["plain"] = plain(item["text"])
+    return out
+
+
+def _needs_evidence(sent):
+    return bool(CITE_PAREN_RE.search(sent) or SPEECH_RE.search(sent)
+                or any(len(plain(q)) >= MIN_MARKED for q in QUOTED_RE.findall(sent)))
+
+
+def _field_of(label):
+    if "事實摘要" in label:
+        return "summary"
+    return "blind" if "只看泛" in label else "other"
+
+
+def parse(report_md):
+    """把報告拆成可以逐句拿掉的結構。回傳 (rows, units)；render(rows) 不拿掉任何東西時和原文一字不差。"""
+    text = report_md or ""
+    m = STANCE_RE.search(text)
+    stance_lines = range(0)
+    if m:
+        first = text[:m.start(2)].count("\n")
+        stance_lines = range(first, first + m.group(2).count("\n") + 1)
+    rows, units = [], []
+
+    def cell_of(body, where, head=""):
+        parts = []
+        for s in split_sentences(body):
+            part = {"text": s, "drop": False}
+            if _needs_evidence(s) and len(plain(s)) >= 6:
+                part["id"] = f"S{len(units) + 1}"
+                part["where"], part["head"] = where, head
+                units.append(part)
+            parts.append(part)
+        return parts
+
+    for i, line in enumerate(text.split("\n")):
+        sm = STANCE_ITEM_RE.match(line) if i in stance_lines else None
+        if sm:
+            part = {"text": sm.group(6), "drop": False, "id": f"S{len(units) + 1}", "where": "stance",
+                    "head": sm.group(4).strip().strip("*").strip()}
+            units.append(part)
+            rows.append({"kind": "stance", "pre": [sm.group(1), sm.group(2), sm.group(3) + sm.group(4) + sm.group(5)], "parts": [part]})
+        elif not line.strip() or line.lstrip().startswith("#") or SKIP_LINE_RE.search(line[:40]) or re.fullmatch(r"[\s|:\-]+", line):
+            rows.append({"kind": "raw", "line": line})
+        elif line.lstrip().startswith("|") or line.count("｜") >= 2:
+            # AI 有時把表格寫成「- 🟦 泛藍傾向：媒體｜框架｜結論」的清單
+            sep, first = ("|", 3) if line.lstrip().startswith("|") else ("｜", 1)
+            rows.append({"kind": "table", "sep": sep, "cells": [cell_of(c, "table") if n >= first else [{"text": c, "drop": False}]
+                                                                for n, c in enumerate(line.split(sep))]})
+        else:
+            lm = LABEL_RE.match(line)
+            field = _field_of(lm.group(1))
+            rows.append({"kind": "text", "field": field, "pre": lm.group(1), "parts": cell_of(lm.group(2), field, lm.group(1).strip(" -*：:"))})
+    return rows, units
+
+
+def _join(parts):
+    out, dropped = "", False
+    for p in parts:
+        if p["drop"]:
+            dropped = True
+            if out.endswith("；"):
+                out = out[:-1] + "。"
+            continue
+        out += LEAD_RE.sub("", p["text"].lstrip()) if dropped else p["text"]
+        dropped = False
+    return out
+
+
+def render(rows):
+    out = []
+    has_stance = any(r["kind"] == "stance" for r in rows)
+    stance_left = any(r["kind"] == "stance" and not r["parts"][0]["drop"] for r in rows)
+    noted = False
+    for r in rows:
+        if r["kind"] == "raw":
+            out.append(r["line"])
+        elif r["kind"] == "stance":
+            if not r["parts"][0]["drop"]:
+                out.append("".join(r["pre"]) + r["parts"][0]["text"])
+            elif has_stance and not stance_left and not noted:
+                out.append(NOTE_STANCE)
+                noted = True
+        elif r["kind"] == "table":
+            cells = []
+            for parts in r["cells"]:
+                text = _join(parts)
+                cells.append(f" {NOTE_OTHER} " if any(p["drop"] for p in parts) and not plain(text) else text)
+            out.append(r["sep"].join(cells))
+        else:
+            body = _join(r["parts"])
+            if any(p["drop"] for p in r["parts"]) and not plain(body):
+                body = NOTE_BLIND if r["field"] == "blind" else NOTE_OTHER
+            out.append(r["pre"] + body)
+    return "\n".join(out)
+
+
+def build_prompt(units, arts):
+    sents = "\n".join(f"{u['id']}｜{(u['head'] + '：') if u['head'] else ''}{u['text'].strip()}" for u in units)
+    data = "\n\n".join(f"[{a['id']}] {a['source']}\n{a['text'].strip()}" for a in arts)
+    return f"""你是查證編輯。下面有【待查句子】和【報導資料】。請替每一句找出報導裡的原文根據，不要評論、不要改寫。
+
+對每一句回答 verdict：
+- "ok"：報導原文明確支持這一句。evidence 要從報導資料**逐字照抄**原文（每段 10～60 字，不可改字、不可省略中間的字、不可自己拼接），並寫出是哪一則（例如 A3）。
+- "none"：找不到支持它的原文，或原文和句子不一樣。
+- "opinion"：整句只是分析或評論，沒有提到誰說了什麼、沒有引號、也沒有可以查的事實。
+
+以下情況一律回答 "none"，寧可嚴格：
+1. 說話的人不同：原文是甲說的，句子寫成乙說的；原文是機關、發言人或記者寫的，句子寫成某位政治人物、某陣營或「評論員」說的。
+2. 意思變了：原文語氣有保留，句子寫得更絕對；原文是質疑或指控，句子寫成已經發生的事實；把不同場合的話接在一起。
+3. 句子裡的人名、黨籍、職稱、數字、日期，和原文不同，或原文沒有寫。
+4. 句子有好幾個說法，只有一部分找得到原文。
+
+「某陣營媒體較少提到某事（見○○報導）」這種句子，只要查「○○有沒有報導這件事」，不用查另一個陣營有沒有報。
+「某媒體聚焦、強調某事」這種句子，用那家媒體的標題或內文當根據。
+句子引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段 evidence。
+
+只輸出 JSON，每一句都要有：
+{{"units":[{{"id":"S1","verdict":"ok","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"why":"verdict 是 none 時用 20 字以內說明"}}]}}
+
+【待查句子】
+{sents}
+
+【報導資料】
+{data}
+"""
+
+
+def find_article(quote, art_id, arts):
+    """AI 抄的原句在哪一則報導：先看它說的那一則，再看其他則。允許極少數抄錯的字。找不到回傳 None。"""
+    q = plain(quote)
+    if len(q) < MIN_QUOTE:
+        return None
+    ordered = sorted(arts, key=lambda a: a["id"] != art_id)
+    for a in ordered:
+        if q in a["plain"]:
+            return a
+    for a in ordered[:1]:
+        if a["id"] != art_id:
+            break
+        m = difflib.SequenceMatcher(None, q, a["plain"], autojunk=False).find_longest_match(0, len(q), 0, len(a["plain"]))
+        if m.size >= 12 and m.size >= 0.8 * len(q):
+            return a
+    return None
+
+
+def _who_core(who):
+    """「民眾黨彰化縣黨部主委温宗諭（白）」→ 用來在報導裡找的名字；機關就用機關名。"""
+    who = re.sub(r"[（(][^（）()]*[）)]", "", who).strip(" *")
+    hits = list(grounding.TITLE_RE.finditer(who))
+    if hits and len(who) - hits[-1].end() >= 2:
+        who = who[hits[-1].end():]
+    return plain(who)
+
+
+def who_in(who, text_plain):
+    """當事人有沒有出現在這則報導。機關名常有簡稱，相同的連續字要過半。"""
+    core = _who_core(who)
+    if not core or core in text_plain:
+        return bool(core)
+    names = [plain(n) for n in re.split(r"[、／/與和及]", who) if len(plain(n)) >= 2]
+    if len(names) > 1:
+        return all(who_in(n, text_plain) for n in names)
+    if len(core) <= 3:
+        return False
+    m = difflib.SequenceMatcher(None, core, text_plain, autojunk=False).find_longest_match(0, len(core), 0, len(text_plain))
+    return m.size >= 3 and m.size * 2 >= len(core)
+
+
+def judge(unit, answer, arts, same_outlet):
+    """回傳 (要不要留, 原因, 新文字)。"""
+    text = unit["text"]
+    verdict = str((answer or {}).get("verdict") or "").strip().lower()
+    marked = any(len(plain(q)) >= MIN_MARKED for q in QUOTED_RE.findall(text))
+    cites = grounding._cited(text)
+    if not answer:
+        return False, "AI 沒有回答這一句", text
+    if verdict == "opinion" and unit["where"] != "stance" and not marked and not cites:
+        return True, "", text
+    if verdict != "ok":
+        return False, str(answer.get("why") or "找不到原文")[:60], text
+    found = []
+    for ev in answer.get("evidence") or []:
+        if isinstance(ev, dict):
+            a = find_article(str(ev.get("quote") or ""), str(ev.get("a") or "").strip().strip("[]"), arts)
+            if a and a not in found:
+                found.append(a)
+    if not found:
+        return False, "AI 抄的原句不在報導裡", text
+    if unit["where"] == "stance" and not any(who_in(unit["head"], a["plain"]) for a in found):
+        return False, "報導裡沒有這位當事人的名字", text
+    known = set().union(*(grounding._values(a["text"]) for a in found))
+    lost = [shown for shown, value in grounding._numbers(text) if value not in known]
+    if lost:
+        return False, f"根據的報導沒有這個數字：{'、'.join(lost[:3])}", text
+    if cites:
+        ok = [c for c in cites if any(grounding._is_cited_outlet(c, a["source"], same_outlet) for a in found)]
+        if not ok:
+            return False, "根據不在它引的媒體", text
+        if len(ok) < len(cites):
+            def fix(m):
+                keep = [c for c in grounding._cited(m.group(0)) if c in ok]
+                return f"（見{'、'.join(keep)}報導）" if keep else ""
+            text = CITE_PAREN_RE.sub(fix, text)
+    return True, "", text
+
+
+def unquote(text, arts):
+    """引號裡的字不是報導原文（標題或內文都沒有）就拿掉引號：意思有根據，但不能當成原話。回傳 (新文字, 幾處)。"""
+    n = 0
+
+    def repl(m):
+        nonlocal n
+        pieces = [p for p in (plain(x) for x in re.split(r"…+|\.{3,}|⋯+", m.group(1))) if p]
+        if sum(map(len, pieces)) < MIN_MARKED or all(any(p in a["plain"] for a in arts) for p in pieces):
+            return m.group(0)
+        n += 1
+        return m.group(1)
+
+    return QUOTED_RE.sub(repl, text), n
+
+
+def party_from_text(who, arts):
+    """對照表沒有的人：報導在名字前面寫的政黨。說法不一致、或寫「前」「退出」就不判斷。"""
+    core = _who_core(who)
+    if not 2 <= len(core) <= 4 or any(w in core for w in ("黨", "院", "府", "部", "會", "局", "署")):
+        return ""
+    seen = set()
+    for a in arts:
+        for m in re.finditer(re.escape(core), a["text"]):
+            before = re.split(r"[，。；！？、\n「」]", a["text"][max(0, m.start() - 16):m.start()])[-1]
+            hits = [(before.rfind(w), w) for w in PARTY_WORDS if w in before]
+            if not hits:
+                continue
+            pos, word = max(hits)
+            if re.search(r"前$|退出$|退$|脫離$", before[:pos]) or re.search(r"批|轟|槓|嗆|酸|找|挺|對", before[pos:]):
+                continue
+            seen.add(PARTY_WORDS[word])
+    return seen.pop() if len(seen) == 1 else ""
+
+
+def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, known_people=(), check=None):
+    """拿掉沒有原文根據的句子。ask(prompt) 回傳解析好的 JSON；check(report) 回傳問題描述（空字串＝可以用）。
+    回傳 (新報告, 紀錄)。"""
+    rows, units = parse(report_md)
+    info = {"mode": "enforce", "units": len(units), "removed": []}
+    if not units:
+        return report_md, info
+    arts = article_list(articles, excerpts)
+    data = ask(build_prompt(units, arts))
+    answers = {str(x.get("id")): x for x in (data.get("units") or []) if isinstance(x, dict)}
+    if len(answers) * 2 < len(units):
+        raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
+    unquoted = cite_fixed = 0
+    for u in units:
+        keep, why, text = judge(u, answers.get(u["id"]), arts, same_outlet)
+        if not keep:
+            u["drop"], u["why"] = True, why
+            continue
+        cite_fixed += text != u["text"]
+        u["text"], n = unquote(text, arts)
+        unquoted += n
+    # 事實摘要是必要欄位：拿掉後剩太少就保留，另外記錄
+    for r in rows:
+        if r.get("field") == "summary" and any(p["drop"] for p in r["parts"]) and len(plain(_join(r["parts"]))) < MIN_SUMMARY:
+            info["summary_left"] = [p["why"] for p in r["parts"] if p["drop"]]
+            for p in r["parts"]:
+                p["drop"] = False
+    party = []
+    for r in rows:
+        if r["kind"] != "stance" or r["parts"][0]["drop"] or r["pre"][1].startswith("🏛"):
+            continue
+        who = r["parts"][0]["head"]
+        want = "" if any(n in who for n in known_people) else party_from_text(who, arts)
+        if want and want != r["pre"][1]:
+            party.append(f"{who} {r['pre'][1]}→{want}")
+            r["pre"][1] = want
+    info["removed"] = [{"where": u["where"], "text": ((u["head"] + "：") if u["where"] == "stance" else "") + u["text"].strip()[:80],
+                        "why": u["why"]} for u in units if u["drop"]]
+    info.update({k: v for k, v in (("cite_fixed", cite_fixed), ("unquoted", unquoted), ("party_fixed", party)) if v})
+    new = render(rows)
+    problem = check(new) if check else ""
+    if problem:
+        info["reverted"] = problem
+        return report_md, info
+    return new, info
+
+
+def summary_lines(info):
+    """Actions Summary 用。"""
+    if "error" in info:
+        return [f"- ⚠️ 原文根據檢查：未完成，報告照原樣（{info['error']}）"]
+    head = f"- 原文根據檢查：{info['units']} 句，拿掉 {len(info['removed'])} 句"
+    head += "".join(f"；{name} {info[k]}" for k, name in (("cite_fixed", "修正出處"), ("unquoted", "拿掉引號")) if k in info)
+    if "party_fixed" in info:
+        head += f"；黨籍照報導改正：{'、'.join(info['party_fixed'])}"
+    if "summary_left" in info:
+        head += f"；⚠️ 事實摘要有疑慮但保留：{'、'.join(info['summary_left'])}"
+    if "reverted" in info:
+        head += f"；⚠️ 拿掉後{info['reverted']}，改回原報告"
+    return [head] + [f"  - 拿掉（{r['where']}）「{r['text']}」：{r['why']}" for r in info["removed"]]

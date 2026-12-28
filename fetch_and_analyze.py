@@ -13,6 +13,7 @@ from datetime import datetime, timezone, timedelta
 import requests
 
 import blindspot
+import evidence
 import grounding
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
@@ -39,7 +40,7 @@ DRY_RUN = os.environ.get("DRY_RUN", "").strip().lower() == "true"
 # 內文抓取上限（跨 4 陣營各最多 3 篇、總計最多 12 篇；20261204 由 2 篇／8 篇提高）
 MAX_FULLTEXT_PER_CAMP = 3
 MAX_FULLTEXT_TOTAL = 12
-MAX_EXCERPT_CHARS = 750
+MAX_EXCERPT_CHARS = 2000  # 20261228：750 → 2000，發言多半在內文後段，抓太短就找不到原文根據
 
 # 內文抓取：單頁最多讀取位元組數、並行執行緒數、每陣營最多嘗試幾家媒體
 MAX_PAGE_BYTES = 400_000
@@ -55,6 +56,11 @@ FETCHABLE_PRIORITY_MAX_AGE_HOURS = 72
 CONSISTENCY_CHECK_AI = os.environ.get("CONSISTENCY_CHECK", "on").strip().lower() != "off"
 CHECK_THINKING_BUDGET = 1024
 CHECK_MAX_OUTPUT_TOKENS = 2048
+
+# 原文根據檢查（evidence.py，20261228）：找不到報導原句就不寫；環境變數 EVIDENCE_CHECK=off 可關閉
+EVIDENCE_CHECK = os.environ.get("EVIDENCE_CHECK", "on").strip().lower() != "off"
+EVIDENCE_THINKING_BUDGET = 4096
+EVIDENCE_MAX_OUTPUT_TOKENS = 16384
 
 BROAD_QUERY = "(政治 OR 立法院 OR 行政院 OR 總統府 OR 國民黨 OR 民進黨 OR 民眾黨) when:18h"
 
@@ -1771,6 +1777,29 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
     return report_md, info
 
 
+def enforce_evidence(report_md, articles, excerpts):
+    """拿掉找不到報導原文根據的句子（evidence.py）。回傳 (報告, 紀錄)；檢查失敗時報告照原樣，不讓整期缺刊。"""
+    if not EVIDENCE_CHECK or not API_KEY:
+        return report_md, {"mode": "off", "error": "已關閉或沒有金鑰"}
+
+    def ask(prompt):
+        return parse_json_loose(call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=EVIDENCE_THINKING_BUDGET,
+                                            max_output_tokens=EVIDENCE_MAX_OUTPUT_TOKENS, json_mode=True))
+
+    def check(text):
+        missing = find_missing_markers(text)
+        return validate_report(text) or (f"缺少{'、'.join(missing)}" if missing and not find_missing_markers(report_md) else "")
+
+    last = ""
+    for _ in range(2):  # 回答格式壞掉時再問一次
+        try:
+            return evidence.enforce(report_md, articles, excerpts, ask, same_outlet, PEOPLE_PARTY, check)
+        except Exception as e:  # noqa: BLE001
+            last = str(e)[:120] or type(e).__name__
+            print(f"⚠️ 原文根據檢查未完成：{last}")
+    return report_md, {"mode": "enforce", "error": last}
+
+
 def write_summary(lines):
     """把重點寫到 GitHub Actions 的 Summary（本機執行時只印出來）。"""
     text = "\n".join(lines)
@@ -2002,6 +2031,10 @@ def main():
    - 出處括號要寫「其他陣營或公媒」有報導這件事的媒體，**不可以**拿同陣營媒體當出處（藍白盲點不引泛藍／泛白媒體，綠營盲點不引泛綠媒體）。
    - 我們只看得到標題、導言和少數摘錄，看不到全文：沒把握時寫「本次收集到的○○報導較少提到…」，不要寫成「完全沒報」。資料沒有寫出查證過程，就不要寫「公媒查證」「經查證」。
    - 找不到真正的落差，就直接寫「本期兩邊報導重點相近，未見明顯資訊落差。」，不要硬湊。
+12. **找不到原句就不寫**：完成後會逐句核對，誰說了什麼、數字、出處，在資料一、資料二找不到原文的句子會被刪掉。
+   - 當事人表態只列資料裡明確寫出「這個人說了什麼」的人，優先選資料二內文有原話的；意思和語氣照原文，不要寫得更絕對，也不要把不同場合的話接在一起。
+   - 引號「」只能放資料裡逐字出現的字；自己濃縮的說法不要加引號。
+   - 一句只寫一件事；出處只寫資料裡真的有寫這件事的媒體。
 
 請嚴格依照以下標題與格式輸出繁體中文 Markdown 報告（不要在開頭加任何問候語）：
 
@@ -2050,6 +2083,10 @@ def main():
         print(f"第 1 段表格有 {table_rows_fixed} 列的上榜媒體改成依媒體光譜分組")
     table_note = f"{table_rows_fixed} 列" + (f"；拿掉照抄的分組清單 {leak_removed} 行" if leak_removed else "")
 
+    # 20261228：找不到報導原文根據的句子不寫（使用者決定）
+    report_md, evidence_info = enforce_evidence(report_md, topic_articles, fulltext_excerpts)
+    evidence_lines = evidence.summary_lines(evidence_info)
+
     # 20261226：出處檢查（數字、職稱、「見○○報導」有沒有本期資料佐證），先只記錄、不擋報告
     try:
         grounding_info = grounding.check_grounding(report_md, topic_articles, fulltext_excerpts, same_outlet)
@@ -2087,6 +2124,7 @@ def main():
         "fetch_stats": dict(FETCH_STATS),
         "consistency": consistency,
         "grounding": grounding_info,
+        "evidence": evidence_info,
         "report": report_md,
         "sources": compact_sources
     }
@@ -2112,6 +2150,7 @@ def main():
             relevance_line,
             f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
             f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+            *evidence_lines,
             grounding_line,
             f"- 表格上榜媒體依光譜改寫：{table_note}",
             roles_line,
@@ -2152,6 +2191,7 @@ def main():
         relevance_line,
         f"- 抓取統計：{json.dumps(FETCH_STATS, ensure_ascii=False)}",
         f"- 一致性檢查：{json.dumps(consistency, ensure_ascii=False)}",
+        *evidence_lines,
         grounding_line,
         f"- 表格上榜媒體依光譜改寫：{table_note}",
         roles_line,
