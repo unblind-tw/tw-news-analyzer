@@ -1,5 +1,302 @@
 [
   {
+    "id": "20261229_0746",
+    "date_str": "2026-12-29 07:46",
+    "period": "早報",
+    "topic": "古巴 空襲",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 6,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 4
+      },
+      "google": 35,
+      "bing": [
+        8,
+        11
+      ],
+      "bing_new": 17,
+      "relevant": 52,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 15,
+      "tried": 11,
+      "page": 6,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "ok",
+      "ai_checked": true
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 0,
+      "cites": 4,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "evidence": {
+      "mode": "enforce",
+      "units": 14,
+      "removed": [
+        {
+          "where": "summary",
+          "text": "古巴批美違反國際法並宣布斷交，美股多收黑，引發台灣政壇與國際社會高度關注美中台地緣連鎖效應。",
+          "why": "原文未提及「台灣政壇與國際社會高度關注美中台地緣連鎖效應」，須刪除。（縮短版不能用）"
+        }
+      ],
+      "cite_fixed": 2
+    },
+    "report": "### 🎯 本時段焦點政治議題：古巴 空襲\n**【多方對照事實摘要】**：美國總統川普下令對古巴哈瓦那軍事設施發動精準空襲，摧毀攻擊型無人機與飛彈設施，引發地緣政治震盪與國際譴責。\n**【議題主導陣營】**：🏛️ 國際地緣衝突｜美國突襲古巴牽動全球金融與台海安全連鎖效應\n**【當事人表態對照】**：\n- 🏛️ 美國總統 川普：下令美軍對古巴發動精準打擊摧毀無人機與飛彈設施，並警告古巴切勿報復。\n- 🏛️ 古巴總統 狄亞士－卡奈：駁斥美方進攻意圖，痛批企圖消滅古巴並宣布全面備戰與美國斷交。\n- 🏛️ 美國參議員 加列戈：質疑對古巴動武理由站不住腳，擔憂中國仿效恐成犯台藉口。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類：泛藍傾向\n- 本次上榜媒體：UDN、經濟日報、風傳媒、TVBS新聞\n- 主打敘事框架與具體引述：聚焦美軍空襲古巴之正當性遭質疑（如經濟日報回顧甘迺迪古巴飛彈危機），以及美股震盪與台指期夜盤急殺（如TVBS新聞報導台指期夜盤一度跳水近500點）。\n- 試圖引導受眾相信的結論：川普突襲古巴缺乏迫切威脅證據，恐加劇地緣政治風險並對金融市場與台海穩定造成衝擊。\n\n- 立場分類：泛綠傾向\n- 本次上榜媒體：鏡週刊Mirror Media\n- 主打敘事框架與具體引述：聚焦哈瓦那居民遭遇空襲的現場驚險畫面（如鏡週刊報導碎片穿牆擊穿住家牆壁），並記錄古巴總統首發聲反擊絕不攻擊美國。\n- 試圖引導受眾相信的結論：凸顯美軍空襲對當地平民造成的實質衝擊與恐慌，以及古巴官方的反擊姿態。\n\n- 立場分類：公媒／通訊社與商業綜合\n- 本次上榜媒體：ETtoday新聞雲、東森新聞、上報、中央社、inews.setn、NOWnews今日新聞、tw.stock、鏡新聞、大紀元新聞網、中央廣播電臺、鉅亨網、天下雜誌、商傳媒 - SUN MEDIA、CMoney投資網誌、FTNN 新聞網\n- 主打敘事框架與具體引述：平實報導空襲事件全貌、各國外交回應、聯合國安理會緊急會議，以及美國國會議員擔憂中國仿效成為犯台藉口（如NOWnews今日新聞報導）。\n- 試圖引導受眾相信的結論：提供完整的國際外交衝突反應、市場數據與地緣政治連鎖風險分析。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對川普空襲古巴的理由，經濟日報（泛藍）引述歷史質疑川普未提出證明古巴構成迫切威脅的具體證據；而中央社（公媒）則平實引述美國國務卿盧比歐與防長赫格塞斯的說法，強調古巴無人機計畫對美構成威脅。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風-向總評**：\n本期由商業與公媒主導國際地緣政治與金融市場影響的議程設定，泛藍與泛綠則分別延伸至歷史正當性檢討與在地居民受創畫面。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營或公媒有報導美國參議員加列戈擔心中國仿效、恐成犯台藉口的美國國內政治爭議（見NOWnews今日新聞報導）；亦有報導聯合國安理會召開緊急會議與中俄譴責細節（見中央廣播電臺報導）。\n- **只看泛綠媒體的受眾盲點**：（藍媒與公媒有報導回顧甘迺迪古巴飛彈危機以檢討川普空襲正當性的法理與歷史脈絡（見經濟日報報導）；亦有詳細美股四大指數與台指期夜盤急殺的財經衝擊數據（見TVBS新聞報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由東森新聞於 2026-12-28 17:14 報導美軍空襲古巴加劇地緣政治不確定性；隨後 NOWnews今日新聞、東森新聞於傍晚接力報導美參議員擔憂與古巴總統電視露面；晚間至隔日清晨，中央社、上報、經濟日報與各大財經媒體全面跟進美中俄反應、歷史回顧與美股盤勢。\n- **🔗 真正消息源頭判定**：美國總統川普透過個人社群平台「真實社群」（Truth Social）發布聲明並公布照片，隨後接受《華爾街日報》訪問，為此波軍事行動的原始消息源。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各大報導雖聚焦軍事行動與外交斷交，但對於川普所指控的無人機與飛彈設施之具體數量、是否真具備跨海攻擊能力，目前僅依賴美方單方面說法，尚未有第三方獨立國際軍事專家團隊的實地查證數據。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自美國總統川普、古巴總統及各國外交部官方發言與社群聲明。\n  - **跨陣營共識（23/25分）**：空襲發生事實與古巴斷交獲全球各大通訊社與跨陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含美股指數跌幅、時間點與官方發言原話，但美方指控之武器威脅細節缺乏具體技術數據。\n  - **單一來源風險控管（20/25分）**：軍事攻擊動機與威脅評估高度依賴川普政府說法。\n  - **查證結論**：美軍空襲哈瓦那與古巴宣布斷交為「已確認事實」；至於古巴無人機威脅是否構成迫切危機及是否引發中國仿效犯台，則屬於「各方政治人物與評論員的推論」。",
+    "sources": [
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "古巴遭空襲加劇地緣政治不確定性！美股3大指數收黑 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/business/588029",
+        "time_str": "2026-12-28 17:14",
+        "timestamp": 1798449240.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "空襲古巴惹議！美國參議員擔心中國仿效：恐成犯台藉口 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6904398",
+        "time_str": "2026-12-28 17:24",
+        "timestamp": 1798449840.0
+      },
+      {
+        "source": "東森新聞",
+        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+        "title": "古巴總統首度在空襲後於電視露面！稱無意攻擊美國 - 東森新聞",
+        "link": "https://news.ebc.net.tw/news/world/588030",
+        "time_str": "2026-12-28 17:36",
+        "timestamp": 1798450560.0
+      },
+      {
+        "source": "tw.stock",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "川普放行晶片管制法＋美軍空襲古巴！美股多收黑「費半逆勢漲0.84％」 - tw.stock",
+        "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%94%BE%E8%A1%8C%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%BB%91-%E8%B2%BB%E5%8D%8A%E9%80%86%E5%8B%A2%E6%BC%B20-84-221500441.html",
+        "time_str": "2026-12-28 22:14",
+        "timestamp": 1798467240.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "美軍空襲古巴！中國軍方：帝國野心曝 俄批公然入侵 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261228sot2233001",
+        "time_str": "2026-12-28 22:33",
+        "timestamp": 1798468380.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "美國空襲古巴各國回應一次看 中俄譴責、南美兩國叫好 - 上報",
+        "link": "https://www.upmedia.mg/tw/international/headlines/278010",
+        "time_str": "2026-12-28 22:44",
+        "timestamp": 1798469040.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "美空襲古巴！碎片穿牆…從居民頭旁邊飛過 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1963143",
+        "time_str": "2026-12-28 22:50",
+        "timestamp": 1798469400.0
+      },
+      {
+        "source": "大紀元新聞網",
+        "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+        "title": "美空襲古巴 邁阿密古巴裔社群走上街頭慶祝 - 大紀元新聞網",
+        "link": "https://www.epochtimes.com/b5/26/12/28/n14915598.htm",
+        "time_str": "2026-12-28 22:54",
+        "timestamp": 1798469640.0
+      },
+      {
+        "source": "中央社",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "美空襲哈瓦那軍事設施 古巴批違反國際法並與美斷交 - 中央社",
+        "link": "https://www.cna.com.tw/news/aopl/202612280317.aspx",
+        "time_str": "2026-12-28 22:58",
+        "timestamp": 1798469880.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "川普記者會談空襲古巴 控庇護中俄等美國對手「助長反美運動」 - 上報",
+        "link": "https://www.upmedia.mg/tw/international/headlines/278013",
+        "time_str": "2026-12-28 23:02",
+        "timestamp": 1798470120.0
+      },
+      {
+        "source": "inews.setn",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "美軍空襲古巴震撼市場！股市卻沒崩？專家曝原因：接下來盯緊3件事 - inews.setn",
+        "link": "https://inews.setn.com/news/1963088",
+        "time_str": "2026-12-28 23:14",
+        "timestamp": 1798470840.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "回顧甘迺迪處理古巴飛彈危機 川普空襲古巴正當性遭質疑 - 經濟日報",
+        "link": "https://money.udn.com/money/story/5599/9967383",
+        "time_str": "2026-12-28 23:39",
+        "timestamp": 1798472340.0
+      },
+      {
+        "source": "中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "美軍空襲哈瓦那 古巴要求聯合國安理會開緊急會議 - 中央廣播電臺",
+        "link": "https://www.rti.org.tw/news?uid=3&pid=1060183",
+        "time_str": "2026-12-28 23:45",
+        "timestamp": 1798472700.0
+      },
+      {
+        "source": "inews.setn",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "古巴遭美空襲！地緣政治不確定性 美股3大指數收黑「那指、道瓊小跌」 - inews.setn",
+        "link": "https://inews.setn.com/news/1963142",
+        "time_str": "2026-12-28 23:45",
+        "timestamp": 1798472700.0
+      },
+      {
+        "source": "鉅亨網",
+        "bias_tag": "商業綜合／財經新聞網站",
+        "title": "川普空襲古巴後喊話「還沒結束」！分析師揭美軍下一步 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaEJSVk1KQTRaOUxNNUd4QVhGYzd6MUtOTGlSbVo0QlJPTUdYTnNLd0x6a3Boc1FHOG9NT2NEUVZyRUN3QmZmVDcxeDlQdE0?oc=5",
+        "time_str": "2026-12-29 05:50",
+        "timestamp": 1798494617.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9reDFzMUt6ZlJ6a3N1V0IwZjVkMWc0NlhzMXVCQTN5elVNRkpMbmowY05NR041eE5RdFF2OXhNaTQ4OVdLOWlNMlllQ3BSZmdtX2ZSYlNIc3ZlQ2Z4bEHSAUtBVV95cUxQQ0lzajVjOTc5TTd0bVdzM3FhWGpWUWlyRVlDcE5sWXVjOWl3TTRUa0lsdV9XSjlvdm43UVJEZ2M3UWlHM1o1eHE5Slk?oc=5",
+        "time_str": "2026-12-29 05:54",
+        "timestamp": 1798494840.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "古巴總統空襲後首露面　發表電視談話 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZdHY0OGF0bFR5VFVZMUxlTmRGZTRxR2ExVl9BTWVFMjNNTzF5cUxUaF9hRXdKZHhFS2RqaVBCN3BPUHZKdEZYSGhBajNTelF2bm1MN2x1NWZhZ1lhLWfSAUtBVV95cUxNSThTRGgtTV9waDhTRXJ2elZoZE1xOHZuYWw2SXRGdzQyazRHTzV6bkF1WndPQmoyTlRCUUpVWVE2X25wWjhETzBsNU0?oc=5",
+        "time_str": "2026-12-29 06:03",
+        "timestamp": 1798495380.0
+      },
+      {
+        "source": "天下雜誌",
+        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+        "title": "天下晨間新聞：古巴遭美國空襲，美股小幅收黑，投資人更怕什麼？ - 天下雜誌",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4NGZDcW9mbjcxa1NEX2JVZ0hiYnhaQ3ZWSG91NlZtbDV2RFJkZTl2bU5veWlqam5aTmFMZEZIaVJ1ekQwdXptZFBDNFJrUQ?oc=5",
+        "time_str": "2026-12-29 06:06",
+        "timestamp": 1798495560.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "美軍空襲哈瓦那後，古巴宣布與美國斷交並逐出外交官！川普警告「我們還沒完」 | 國際中心 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uQkwxZnlnRVAxSjRFRUxZRjlMcmN5bFJLbjUyWTdKcE5GaW9YVFBFQkN2NWQ0MElGX1ZSYXp1WWVsejgtalMxM1h4NGg3QQ?oc=5",
+        "time_str": "2026-12-29 06:07",
+        "timestamp": 1798495620.0
+      },
+      {
+        "source": "中央社 CNA",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "古巴遭空襲加劇地緣政治不確定性美股多小幅收低| 證券 - 中央社 CNA",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56eFRZZThtMHN6bUtueC1nU1Y4aGpLZGpmWVdoQUtFQzg1d2pOZW82Uzk5eEhZNnpOYWN6WF95cFh4SnM1MEEzWWc2U2Rkdm1EaThCcktkcGNNUUtkcEE?oc=5",
+        "time_str": "2026-12-29 06:14",
+        "timestamp": 1798496040.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "古巴遭空襲加劇地緣政治不確定性美股多小幅收低| 全球財經| 全球 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwSlI4NDBFMHdoNGg4Vl9KT3JmUG5wbVUtMFBXemFjSlllUDk5dG04Z3otZVVaeTJYMFZsVWJkNjVsYXJLMXRYWDBuZGtwblZz?oc=5",
+        "time_str": "2026-12-29 06:25",
+        "timestamp": 1798496730.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "川普稱空襲前已通知古巴高層　警告勿報復 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZ0ZkdnR5S3hPWkNaQWxwRjBwVi1aOGVMRXRqbUZsSWFYWk5OVkdIakgwVXhqWkE3Q21uV1N6cjdHWmtZekpDb2N3S2hXUUd5RWlDdTVFY0hvQU1VNnfSAUtBVV95cUxONHZPVEFlUVBtMDNWZ0ZsSFZ2QW8wOHl6LVR4ejNaVTRmcTEwTHZoR1FVMTJZY0pRVktCOVh5VHYwYTNibE9menNERU0?oc=5",
+        "time_str": "2026-12-29 06:43",
+        "timestamp": 1798497780.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "美軍空襲哈瓦那！古巴總統首發聲反擊：絕不攻擊美國 痛批企圖消滅古巴 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vdDd0eGpYblN4SmJWYXlQZFRtTkg5RlRpUC1mM2ZhdHpCMktsd3JJM1VkRHV0TjdkVEktblVuM2xtQWFlbXpmR0FLVTdsUkYyRkt2X29rN09IRkE?oc=5",
+        "time_str": "2026-12-29 06:52",
+        "timestamp": 1798498320.0
+      },
+      {
+        "source": "商傳媒 - SUN MEDIA",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "美股週一期指挫跌 空襲古巴疊加晶片出口新禁令重擊科技股 - 商傳媒 - SUN MEDIA",
+        "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVTVEMDQyUnBpZldZY0hidDVtYTBtMENsXzZicjdRY2VOVFd6M1RWc0F3YnM3aUN0WllOWHZNeE0wS2pEN3d0Rlh3b0dtSE9ZSWcteVFQYllIaS1wR252SVIxbllQQmlxbENUX05HaGRlQVc5WUVfWVJTYXczbTFhd1dUWWxqUXN4bVgxck5PUlctcF9FU0ZaYzZtTFNDWUdXRjRHZ2owS1QxbldVWmVuTnZBSDRjY0ZhLWZoRTNwaW1TREQwdm5ELXdzT2xTVVlTWXhuNTFnY1VjQUJvVEZYUWx2OEtpUkY4ZDhXZnZCcVpieXlES0lWSnI5YWFZM0ttbWNzWmF1cGRPdWpHbXdPRlppUElUeGVsZktmbFpBUUJaUWZuYkU0YjlpOGdTajNHeHh3V2FldlRKMy1tWjIzeWg4Y2Zxa0Fsak13TEdnU0NreC12aEpGaW1YcFhSd2x3TWpjOF92YUlzOFktcV9qNHlZSW85Y2w3WFRxMTFnM3BBRWRpY0NPWWJqVkZKc2lXa2NFc0FrNE5xUlU?oc=5",
+        "time_str": "2026-12-29 06:55",
+        "timestamp": 1798498519.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "時隔65年美軍空襲古巴！今年3度對海外發動軍事行動 川普親揭攻打理由 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFc1NFT3U3VWtmV0NkWkc0cDYwSElwdElYLTY5UnRSdGd1WFdOeGx6UWttaHo2cDBTWU9mZXBXc0pLSjFVNm5MWGFqanRwTEREV3ViWVJ1YjNTR00?oc=5",
+        "time_str": "2026-12-29 06:57",
+        "timestamp": 1798498620.0
+      },
+      {
+        "source": "CMoney投資網誌",
+        "bias_tag": "商業綜合／投資理財網站",
+        "title": "【美股盤勢】古巴空襲壓市，費半逆勢撐盤？（2026.12.29） - CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnFyRklKS1Z6NHR1V3pUUzNIQTJ3bWE1OWU3MDV4S2xGSEhHT0FjZUFocGJhX25rRi0xNVlSeHFLWEYwZlYwZVVEblpNMGhFNzVqLXlCLUNGZUFiYnQ5Q3dZTlA4YWRGS2VmVTBTMHZMNTNvTkEwaldZUjA0S2o3MUVoZ1l2c1d0YTl3bFNB?oc=5",
+        "time_str": "2026-12-29 07:02",
+        "timestamp": 1798498949.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "美國空襲古巴！美股3大指數收黑 費半逆勢小漲0.84% - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/world/4071914",
+        "time_str": "2026-12-29 07:06",
+        "timestamp": 1798499160.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "美軍空襲古巴　中俄要求聯合國安理會今召開緊急會議 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCQXVpU1A2blhnZkNmT2xwclRNMVMyd2VnbXg4VGR5M2pBeEJFZ3hPWExncXZuTHNvazdSZkRZODh5Tlp2Q3JVaXNuSXNaQzdWcHNfcEVtZUpHTVVKNGfSAUtBVV95cUxOU2hua0o2d25keXJiRUgyNGl2WDV1aWVnN1lXWlh6dTBLdnJIVVg5QVlPQ2FfQnN0SG5zNkxyT0VvQ2lZWVRsOE1Yc1E?oc=5",
+        "time_str": "2026-12-29 07:07",
+        "timestamp": 1798499220.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "美股收盤／ 三大指數小幅收跌美空襲古巴打壞耶誕行情費半奮力翻紅| 全球財經| 全球 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3k0YVZmc0dvYWU1MldhdFo1SWMwbHh1SmFFMW5paE1GTW9qOGVma2xGWFlERXBfWVVBTVA4N3F5U3F1YjlpZ0VQUloweWVPYklyZGJ0SzhiMlBFQVI4MHpDeVhCeTNDMWZWZmFJUVpJRjl6U01oQzhZMzlkU1RXSQ?oc=5",
+        "time_str": "2026-12-29 07:09",
+        "timestamp": 1798499399.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "美國空襲古巴首都！中俄要求聯合國安理會今開緊急會議 - FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54bzFkUUhSZ3N5RTR4QmZBc1A5YW44R3dQaldHcEhteWY3eU52YUs1VEltV3lIaFgweG94TjZzNExzWGdnMXBYd3Awcw?oc=5",
+        "time_str": "2026-12-29 07:42",
+        "timestamp": 1798501320.0
+      }
+    ]
+  },
+  {
     "id": "20261228_1845",
     "date_str": "2026-12-28 18:45",
     "period": "晚報",
@@ -7650,287 +7947,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wY0pQc05MWlB6UE9nYnZweXZWakx6Vmw1LWZJbl8zcm9hX043NDZSdjhlMThfYlRzMHEyS3pNWWZ2ZzJnZ001M1lrb0V4SnBIOG1HX2Z1RTlzcGZw?oc=5",
         "time_str": "2026-12-19 11:24",
         "timestamp": 1797650640.0
-      }
-    ]
-  },
-  {
-    "id": "20261219_0745",
-    "date_str": "2026-12-19 07:45",
-    "period": "早報",
-    "topic": "柯美蘭",
-    "article_count": 30,
-    "fulltext_count": 7,
-    "excerpt_count": 7,
-    "fetch_stats": {
-      "topic_check": {
-        "first": "國民黨 選後檢討",
-        "both": 0,
-        "repick": "柯美蘭",
-        "result": "repick",
-        "final": "柯美蘭"
-      },
-      "google": 32,
-      "bing": [
-        10,
-        11
-      ],
-      "bing_new": 12,
-      "relevant": 42,
-      "dropped": 2,
-      "relevance": "ai",
-      "fetchable": 15,
-      "tried": 12,
-      "page": 7,
-      "summary_only": 0,
-      "fail": {
-        "http_403": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：柯美蘭\n**【多方對照事實摘要】**：民眾黨創黨主席柯文哲胞妹、眼科醫師柯美蘭於2026年12月18日正式宣布由醫轉政，辭去醫療工作並投入民眾黨第四屆黨代表選舉，同時坦言哥哥柯文哲遭羈押一年徹底改變其人生觀，地方政壇普遍推測此舉正為2028年新竹縣立委選戰鋪路。\n**【議題主導陣營】**：⬜ 白營與第三方主導｜以親人遭遇與基層承諾為訴求宣布由醫轉政\n**【當事人表態對照】**：\n- ⬜ 柯美蘭：哥哥柯文哲遭羈押一年徹底改變人生，為完成父親臨終承諾並守護民主法治，決定辭去醫療工作全面投入民眾黨與公共事務。\n- ⬜ 陳昭姿：對柯美蘭棄醫從政不感到驚訝，強調她正式入列加入團隊，小草們應會非常支持與歡迎。\n- ⬜ 黃國昌：大讚柯美蘭是非常棒的人才，認為其參選黨代表將成為民眾黨2028年重要的力量。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 聯合新聞網、UDN、經濟日報、中時新聞網、TVBS新聞、中國評論 | 聚焦柯美蘭參選黨代表及「哥哥需要我」的家族情感訴求，並深度分析其轉戰2028新竹縣立委對地方藍白選局的衝擊。 | 柯美蘭參政不僅是為家族復仇，更是白營布局2028立委及修補藍白裂痕的政治棋局。 |\n| 泛綠傾向 | 鏡週刊Mirror Media、自由時報、自由電子報影音頻道 | 強調柯美蘭「不當醫師了」的震撼彈效果，並引述黨內立委說法指其為「步上哥哥後塵」與小草歡迎態度。 | 柯家成員全面向政治靠攏，民眾黨正凝聚核心支持者（小草）以對抗司法調查。 |\n| 公媒／通訊社與商業綜合 | TEEPR 亮新聞、mknews、知新聞、華視新聞網、中央社 CNA、FTNN 新聞網、壹蘋新聞網、www.hkcna.hk、香港新聞網、NOWnews今日新聞、上報Up Media、CMoney、震傳媒、世界新聞網、信報網站 | 平實報導柯美蘭臉書全文、民眾黨「尊重黨內民主」之回應，並提及父親臨終承諾與退休計畫。 | 事件為個人職涯重大轉折與黨內民主程序，重點在於其參選動機與後續黨職角色。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n- 藍綠兩陣營對柯美蘭「哥哥需要我」的解讀不同：泛藍與公媒側重於家族情感與父親臨終前承諾（見聯合新聞網、上報報導），泛綠與部分財經綜合媒體則強化柯文哲遭羈押一年對其心理的衝擊，將其轉化為對抗司法與制度的政治宣示（見鏡週刊、FTNN新聞網報導）。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。各家媒體皆精準抓出柯美蘭「離開醫療界」、「哥哥需要我」及「投入黨代表與公共事務」等核心宣告。\n\n**🧭 風向總評**：\n本期議題主導權由白營家屬宣告與泛藍地方選情分析共同主導。藍綠媒體皆高度聚焦柯美蘭從醫界轉戰政壇的象徵意義，泛藍進一步延伸至2028新竹縣立委藍白協調空間，綠營則凸顯其緊貼柯文哲遭羈押案的政治動機。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營與公媒報導詳細記錄了民眾黨立委陳昭姿指出柯美蘭過去一直透過群組參與黨務、此次參選黨代表是「正式入列」並預期小草會非常支持與歡迎的內部動態，見自由時報、上報報導\n- **只看泛綠媒體的受眾盲點**：藍白與公媒報導詳細分析了新竹縣地方政壇對2028年立委布局的推敲，包括竹市藍白已有合作基礎、竹縣需彌補過去選舉裂痕，以及民眾黨新竹縣議員林碩彥強調藍白合牽涉整體總統大選規畫的審慎評估，見聯合新聞網、中時新聞網報導\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  - 2026-12-18 00:00：mknews 率先聚合社群與相關報導發布柯美蘭由醫轉政消息。\n  - 2026-12-18 09:41 - 12:31：知新聞、聯合新聞網、華視新聞網、中央社等陸續跟進柯美蘭臉書全文與民眾黨回應。\n  - 2026-12-18 13:00 - 18:00：鏡週刊、自由時報、中時新聞網等展開立委選情評估與黨內立委（陳昭姿）訪問。\n  - 2026-12-18 18:43起：黃國昌公開表態力挺，各界進一步聚焦2028年政局影響。\n- **🔗 真正消息源頭判定**：柯美蘭本人於其個人臉書粉絲專頁發布的正式聲明，以及民眾黨第四屆黨代表選舉公報（見mknews、上報報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：柯美蘭雖宣布投入黨代表選舉並表態明年積極參與公共事務，但截至目前為止，民眾黨中央或其本人尚未正式宣佈將投入2028年哪一個具體選區的區域立委選舉，地方推測仍屬政壇與媒體的邏輯推演（見mknews、中時新聞網報導）。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法來自柯美蘭本人公開臉書貼文、民眾黨發言人張彤及黨籍立委陳昭姿、黃國昌具名受訪。\n  - **具體數據與文本（25/25分）**：報導引用了黨代表選舉公報、2024年立委得票數（5萬多票）及具體發言原話。\n  - **跨陣營共識（20/25分）**：事件本身（參選黨代表、棄醫從政）獲各陣營媒體共同證實，但在立委選區布局與政治動機解讀上呈現陣營差異。\n  - **單一來源風險控管（20/25分）**：雖有部分選情推測為地方政壇說法，但當事人動向與黨內回應均有公開紀錄，風險極低。\n  - **查證結論**：柯美蘭棄醫從政、參選民眾黨黨代表及「哥哥需要我」的宣言屬「已確認事實」；至於轉戰新竹縣立委與藍白裂痕彌補則屬於「政壇推論與地方觀察」。",
-    "sources": [
-      {
-        "source": "mknews",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "柯文哲胞妹柯美蘭宣布由醫轉政 稱明年起更積極參與民眾黨與公共事務 - mknews",
-        "link": "https://mknews.com.tw/2026/12/1035415/",
-        "time_str": "2026-12-18 00:00",
-        "timestamp": 1797523200.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "柯美蘭參選！被柯文哲改變看法「他需要我」 2028年退休全力投入1事 - 知新聞",
-        "link": "https://www.knews.com.tw/news/FA25D05B9095C00AC17DD12A3C4FADAB",
-        "time_str": "2026-12-18 09:41",
-        "timestamp": 1797558060.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "柯文哲妹妹棄醫從政 柯美蘭：哥哥需要我 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9949415",
-        "time_str": "2026-12-18 10:00",
-        "timestamp": 1797559200.0
-      },
-      {
-        "source": "華視新聞網",
-        "bias_tag": "公媒／公共化媒體",
-        "title": "柯文哲胞妹柯美蘭參選黨代表 民眾黨：尊重黨內民主 - 華視新聞網",
-        "link": "https://news.cts.com.tw/cna/politics/202612/202612183113343.html",
-        "time_str": "2026-12-18 12:23",
-        "timestamp": 1797567780.0
-      },
-      {
-        "source": "中央社 CNA",
-        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
-        "title": "柯文哲胞妹柯美蘭參選黨代表民眾黨：尊重黨內民主| 政治 - 中央社 CNA",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2QXlNZ2MtSlMxeEJmQmpMM191SUxvUHhiU2RCRkZ1UC1pUEF1Njg4QWhrWnVHNk94NXBoX0VXRUJXQTk5dHhPTFVvX3NUVmJaV0d5VWNpcG52RGJCSkNv?oc=5",
-        "time_str": "2026-12-18 12:23",
-        "timestamp": 1797567780.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "柯文哲胞妹柯美蘭參選黨代表　民眾黨：尊重黨內民主 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREUyMFZXd3RrQ1VlWnk4WkxkZ2RIb1lxUkVhbmJJcjN2NTVlSG1UYm4yWGQxTmxKV25OVnZzUUJRQ0wwMFlmdFFleFM0aENDVklZdEZIa21HWnBINzQ0UV93T2VabS1KNDRPQUdxMGtENUlucWYxdUMwWi1zNU56RNIBX0FVX3lxTE9tS0FsQzljNWFFVjEwelE5VTh5TGNDQWlWQXhNWUFyWk16QXMxRVF1YlhVMW5aY2hMSzc3YkZrRmZVc282SlFlSUVVTXdIQjNFSnBHZDZUazZHQ3hQWHBr?oc=5",
-        "time_str": "2026-12-18 12:31",
-        "timestamp": 1797568263.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "不當醫師了！柯文哲胞妹突拋震撼彈 柯美蘭親曝未來動向：哥哥需要我的支持 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IR1JPZ0hNbUxEa2JucTNvc3BDd1hwSkdiRW91THcwc1E0T3Y0OGd0STMzUzFYWTVlcmF1NXBFWjdsalk3UkVwcjVZekgxTGZNeVpLWk1GTXplc3c?oc=5",
-        "time_str": "2026-12-18 13:09",
-        "timestamp": 1797570540.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "柯文哲遭羈押一年改變她的人生！柯美蘭宣布離醫域轉投政治路 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/606343",
-        "time_str": "2026-12-18 13:33",
-        "timestamp": 1797571980.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "柯文哲胞妹突宣布「離開醫界」！柯美蘭：哥哥需要我 - 壹蘋新聞網",
-        "link": "https://news.nextapple.com/politics/20261218/5BDE96AD70FF4D53EB585BD2F1454166",
-        "time_str": "2026-12-18 14:42",
-        "timestamp": 1797576120.0
-      },
-      {
-        "source": "www.hkcna.hk",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "柯文哲妹妹宣布將由醫轉政：哥哥需要我的支持 - www.hkcna.hk",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UczJNaVhuU1NTdG9wbjU2VlBDQllJZDJFc2s5b0JSb0tNcmFqRzd0WENuTEhaaXZOZDNRV0Zydi05ZGFsQ0dEYzZWWWduM1R5QVJZUHRJTFZDRHc1akpicU85QW5lbmJTTXlSYWVfVQ?oc=5",
-        "time_str": "2026-12-18 14:44",
-        "timestamp": 1797576240.0
-      },
-      {
-        "source": "香港新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "柯文哲妹妹宣布將由醫轉政：哥哥需要我的支持 - 香港新聞網",
-        "link": "https://www.hkcna.hk/h5/hk/content/s6b24d653e4b0077d8768e084.html",
-        "time_str": "2026-12-18 14:45",
-        "timestamp": 1797576300.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "柯美蘭宣布棄醫從政 陳昭姿不驚訝：小草應會支持與歡迎 - 自由時報",
-        "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5676939",
-        "time_str": "2026-12-18 15:13",
-        "timestamp": 1797577997.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "柯美蘭拋震撼彈！宣布離開醫療界從政曝父親臨終前承諾| 要聞 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6901913",
-        "time_str": "2026-12-18 15:28",
-        "timestamp": 1797578933.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "柯美蘭宣布從政牽動竹縣立委布局 白營地方：藍白裂痕應盡快彌補 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9948880",
-        "time_str": "2026-12-18 16:33",
-        "timestamp": 1797582780.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "柯美蘭宣布從政牽動竹縣立委布局白營地方：藍白裂痕應盡快彌補| 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YV2lDVU1BRVF2OXp6cW5aRk5WWlprTHJuWmhTclkwVExobXllUXVXblRzWnY0VE1TOEtiWHdiQ3BhOU9TaTZLMTFZOHA5bTh4ZFpobVJjR0cwRkRqVmc3RE9NLXVwZ1VsMUlhdmdvLVdDV0ZzOGcyNF9kZw?oc=5",
-        "time_str": "2026-12-18 16:33",
-        "timestamp": 1797582819.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "柯美蘭棄醫從政「哥哥需要我的支持」 陳昭姿：小草應該非常歡迎 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cHctMHgyYkdFaVFFQzlxdnlRbmE1TkpIdExWM3RBYVdBSWlaRXFvOXJMdFhNNkZlUHEzcFRXZy03NHNhWDlZNFlBSTlMajdseFE0TzBoSVk1VVU?oc=5",
-        "time_str": "2026-12-18 16:44",
-        "timestamp": 1797583440.0
-      },
-      {
-        "source": "上報Up Media",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "柯美蘭宣布離開醫界投入黨代表選舉 民眾黨：尊重 - 上報Up Media",
-        "link": "https://www.upmedia.mg/tw/focus/politics/277293",
-        "time_str": "2026-12-18 16:46",
-        "timestamp": 1797583560.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "柯美蘭臉書發文將棄醫從政 地方推測應是為立委選舉鋪路 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261218003706-260407",
-        "time_str": "2026-12-18 17:08",
-        "timestamp": 1797584933.0
-      },
-      {
-        "source": "自由電子報影音頻道",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "柯美蘭宣布棄醫從政 陳昭姿不驚訝：小草應會支持與歡迎 - 自由電子報影音頻道",
-        "link": "https://video.ltn.com.tw/article/id5TRRMJOhE/PLI7xntdRxhw1rpX3OIi9nX4jeQoPimc9q",
-        "time_str": "2026-12-18 17:12",
-        "timestamp": 1797585120.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "商業綜合／網路內容媒體",
-        "title": "柯美蘭脫下白袍從政！父親臨終前的「承諾」成關鍵 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTUdEZExFRVdBdzBMOHNfWWZHeWRQcTZhMlJ3NnNsaHYtNVJnZUNPSmwxY2U3bkxIbDNjdEIzWE8xdXpuNWJ3VWRraGl6TjcwRnVXZmVYN2o4cTNuMG9oR3RjbHR2aWlyNV9vMENQRHd6cWl4RnNaMndraGFwOENpeVdTSHdfUVdsS3V2ZU5OQmx6N1psRHJwenRiN0g1eHNRbjdESHVlbUJVaVppMWc3WmxvMzZnRDk2aG5Da2VoSjVuX09CM3JTc0xOZEE3eER0UUE3Z1RJOEhCdmEzb0ZXNGxCQmZ4THpOVWZaV0d6ZkhMbTA0WnlwV3J4NHhueEtWSXhrYVpQUXZLMFNhaHBHdDNjcDZNZkhxUWc?oc=5",
-        "time_str": "2026-12-18 17:20",
-        "timestamp": 1797585615.0
-      },
-      {
-        "source": "CMoney",
-        "bias_tag": "商業綜合／投資理財網站",
-        "title": "柯美蘭脫下白袍從政！父親臨終前的「承諾」成關鍵- 股市爆料同學會 - CMoney",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HdkhITjBJZUkxMVU3LUR1alh3X3VZQ01ZQ0dTaXVyM1JFcTBqdFJNOVlnbHJPc3BNc1hkcDNHYTNpaTFnTVpOZGlnZ29FT2ZpVllFSVRqUGQ?oc=5",
-        "time_str": "2026-12-18 17:49",
-        "timestamp": 1797587374.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "柯文哲胞妹宣布離開醫界參選黨代表 民眾黨：尊重每位黨員權利 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvRktGeVAtMXhhd2R6QzJ4OGdLMEhFTlBYWGRlVDRWUmxDaG52ZTlLY3dyNlhQd2FpSUJPelJFX1NFbFhvMTZ2bzEwZnRpZ3lhTmVEMzFCMzlPVTQ?oc=5",
-        "time_str": "2026-12-18 17:59",
-        "timestamp": 1797587975.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "柯文哲胞妹柯美蘭參選黨代表 黃國昌：會成為民眾黨2028重要力量 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9949180",
-        "time_str": "2026-12-18 18:43",
-        "timestamp": 1797590580.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "柯文哲胞妹柯美蘭參選黨代表黃國昌：會成為民眾黨2028重要力量| 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ua0hZS1JiTm92VGdpVUk3TzdfeTh0ekFJdjVNLTY4NFkycVdsdkRrNVlFMUhWY1I3V1prVWRRZFN5WHppVkRkaldxN3FpelNk?oc=5",
-        "time_str": "2026-12-18 18:43",
-        "timestamp": 1797590601.0
-      },
-      {
-        "source": "世界新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "柯文哲胞妹宣布從政牽動立委選局 地方促藍白彌補裂痕 - 世界新聞網",
-        "link": "https://www.worldjournal.com/wj/story/121475/9949669",
-        "time_str": "2026-12-18 18:48",
-        "timestamp": 1797590880.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "商業綜合／網路內容媒體",
-        "title": "柯美蘭棄醫從政！「義無反顧站在哥哥身旁」陳昭姿：小草會歡迎 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZDZTc19sNWRLQ3MydHhfZFlvNmdTS0JNOHpHcWVSWXZCVDRITHpybU1DUXRjUFd0Q0VMUjU4c1RHSjhyRVFJVkdFRVRLUlQzY3lRREE2czRYcjRvY3J4emREQU02ZGNyb0lJaHprZTJHLXZIb0R1QmlDVnV0bVpSMGMwYWZaWXBGam5GR0RCeUpoQ3JydGtESkF4ZXZqVGdyZU1rOUZqa0k2eXF3c2lFdGxuVGN1Y18yNXVmZFY3Z1ZGWlVYZU5nQzh3ZlhQMS1aZXNWa1ZWbm8tWEdKNHUzVmN6QTdTOGZLbUluNmluejByX3lxanlBUWJSOUxpbGZZT0M5ZWlTRU5lWEhvZUVjYVZEUGp2VE5YTWRUNFZJVGVpYmZ1ZlgzQkhWdlpNc00za0NPcldFTkNOYWZZM2xWc3hiZ19tRWdHQ09rRXJLZHNOX19jVGc?oc=5",
-        "time_str": "2026-12-18 20:15",
-        "timestamp": 1797596115.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "「哥哥需要我支持」柯文哲胞妹柯美蘭「醫轉政」｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMEFoZEd4WlFjNS1iVURfY01kRFZwanlyUnZ4ZzJDQ0o0SmpTUEIzSWVoc3FiYU1TWVpoRFpUSlpvQ3dzRGM4ZEcwSjY5dEFfbmhjQmZn?oc=5",
-        "time_str": "2026-12-18 21:24",
-        "timestamp": 1797600284.0
-      },
-      {
-        "source": "台灣中評網",
-        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社）",
-        "title": "關注： 柯文哲妹拋從政震撼彈民眾黨活棋 - 台灣中評網",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSeEZFTE8yMDAzRGNqUHkzenVSRmJjOEVIeG1KNmpkRTFaaGFFUVVmaHpMQThsNUJERU1RbFpmTHdfd1UzXzJzTHI2MjdibmQtWHRxQzFMUm9vNUo3RmhVamhvcGRqaklIVnljYk5oQXJTVXBOWjVoVkYxMUg2UQ?oc=5",
-        "time_str": "2026-12-19 01:19",
-        "timestamp": 1797614380.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "柯文哲妹妹棄醫從政 柯美蘭：哥哥需要我 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xaGtkQWV2Z3doMy12NTUydWpjbEVFSWNzU1I3MDk1MjhseEgyNTRTdUtoM3M0OUJ0Y2I3TEtUMm9hdW9oeFZ4X0hTeEZ2dUxSVWRXYU1R0gFWQVVfeXFMTTFnbDdmNjlnbVd6Ry1sbE5MMnl1NTZZMXhXS1Y5ajd3UVVOM3JNeU5rQ0xVMHpGSUQxZ0g3UjBVV1ZWMnpXRWZlWHg3ckk4em1RWUpBRlE?oc=5",
-        "time_str": "2026-12-19 02:52",
-        "timestamp": 1797619970.0
-      },
-      {
-        "source": "信報網站",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "柯文哲妹棄醫從政 鋪路下屆立委選舉 - 信報網站",
-        "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQdWRDVmlMc2x5Ty1vU01NTVRtT01sLVU5MXp5SnMzczhlcUh5TFB4T0ZsUlNXcTZRUE5rYzNqOTRfTUExWmIzTUtmbkEtYnJjNnhKdk1KU0NHU3JfWWU0aWdkUHdOdmZCVGFwR0dDai1HR3ZXZ3o0Y3NHQm4yRXNmQ0FDUVNRVS1EN1VLMmtZWFRQZG1BdW81eUE0d3lxcnlwSWZ3WW1WdEFlM2E0SWthUnJhWjdqRnB2RmZDQ1k5VW15UWRDcWZBaDhVZ0NrMU1oUFpzN3hJMDl6RVZRaFoyWmlueEd5TDdibkhQLV8xTEpSQ1ZpOVRKMWRIMzRvN3JhN05JemcxV05sSFFYM28wMzAwamRfM3JwZktpMzFES0xzc1dOaWFjVm02Z3dDWEJaLUpqVHpJcVdselVvdHBiWVVTZ0h4QlVzT1kwSzBCRzdDX3BrVER5aFFaaEdFZTB3cDNkNmw5V25HRks4MW1WdnhvRVkxeUFtUV96RzVkM3ZqN0cyOHo2T2luTVA2SlYybThIM3lwMkJxNy0zbFpBZlo4LUw?oc=5",
-        "time_str": "2026-12-19 02:57",
-        "timestamp": 1797620243.0
       }
     ]
   }

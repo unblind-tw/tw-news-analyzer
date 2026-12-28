@@ -1,0 +1,297 @@
+{
+ "id": "20261229_0746",
+ "date_str": "2026-12-29 07:46",
+ "period": "早報",
+ "topic": "古巴 空襲",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 6,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 4
+  },
+  "google": 35,
+  "bing": [
+   8,
+   11
+  ],
+  "bing_new": 17,
+  "relevant": 52,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 15,
+  "tried": 11,
+  "page": 6,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "ok",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 4,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 14,
+  "removed": [
+   {
+    "where": "summary",
+    "text": "古巴批美違反國際法並宣布斷交，美股多收黑，引發台灣政壇與國際社會高度關注美中台地緣連鎖效應。",
+    "why": "原文未提及「台灣政壇與國際社會高度關注美中台地緣連鎖效應」，須刪除。（縮短版不能用）"
+   }
+  ],
+  "cite_fixed": 2
+ },
+ "report": "### 🎯 本時段焦點政治議題：古巴 空襲\n**【多方對照事實摘要】**：美國總統川普下令對古巴哈瓦那軍事設施發動精準空襲，摧毀攻擊型無人機與飛彈設施，引發地緣政治震盪與國際譴責。\n**【議題主導陣營】**：🏛️ 國際地緣衝突｜美國突襲古巴牽動全球金融與台海安全連鎖效應\n**【當事人表態對照】**：\n- 🏛️ 美國總統 川普：下令美軍對古巴發動精準打擊摧毀無人機與飛彈設施，並警告古巴切勿報復。\n- 🏛️ 古巴總統 狄亞士－卡奈：駁斥美方進攻意圖，痛批企圖消滅古巴並宣布全面備戰與美國斷交。\n- 🏛️ 美國參議員 加列戈：質疑對古巴動武理由站不住腳，擔憂中國仿效恐成犯台藉口。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類：泛藍傾向\n- 本次上榜媒體：UDN、經濟日報、風傳媒、TVBS新聞\n- 主打敘事框架與具體引述：聚焦美軍空襲古巴之正當性遭質疑（如經濟日報回顧甘迺迪古巴飛彈危機），以及美股震盪與台指期夜盤急殺（如TVBS新聞報導台指期夜盤一度跳水近500點）。\n- 試圖引導受眾相信的結論：川普突襲古巴缺乏迫切威脅證據，恐加劇地緣政治風險並對金融市場與台海穩定造成衝擊。\n\n- 立場分類：泛綠傾向\n- 本次上榜媒體：鏡週刊Mirror Media\n- 主打敘事框架與具體引述：聚焦哈瓦那居民遭遇空襲的現場驚險畫面（如鏡週刊報導碎片穿牆擊穿住家牆壁），並記錄古巴總統首發聲反擊絕不攻擊美國。\n- 試圖引導受眾相信的結論：凸顯美軍空襲對當地平民造成的實質衝擊與恐慌，以及古巴官方的反擊姿態。\n\n- 立場分類：公媒／通訊社與商業綜合\n- 本次上榜媒體：ETtoday新聞雲、東森新聞、上報、中央社、inews.setn、NOWnews今日新聞、tw.stock、鏡新聞、大紀元新聞網、中央廣播電臺、鉅亨網、天下雜誌、商傳媒 - SUN MEDIA、CMoney投資網誌、FTNN 新聞網\n- 主打敘事框架與具體引述：平實報導空襲事件全貌、各國外交回應、聯合國安理會緊急會議，以及美國國會議員擔憂中國仿效成為犯台藉口（如NOWnews今日新聞報導）。\n- 試圖引導受眾相信的結論：提供完整的國際外交衝突反應、市場數據與地緣政治連鎖風險分析。\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對川普空襲古巴的理由，經濟日報（泛藍）引述歷史質疑川普未提出證明古巴構成迫切威脅的具體證據；而中央社（公媒）則平實引述美國國務卿盧比歐與防長赫格塞斯的說法，強調古巴無人機計畫對美構成威脅。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風-向總評**：\n本期由商業與公媒主導國際地緣政治與金融市場影響的議程設定，泛藍與泛綠則分別延伸至歷史正當性檢討與在地居民受創畫面。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營或公媒有報導美國參議員加列戈擔心中國仿效、恐成犯台藉口的美國國內政治爭議（見NOWnews今日新聞報導）；亦有報導聯合國安理會召開緊急會議與中俄譴責細節（見中央廣播電臺報導）。\n- **只看泛綠媒體的受眾盲點**：（藍媒與公媒有報導回顧甘迺迪古巴飛彈危機以檢討川普空襲正當性的法理與歷史脈絡（見經濟日報報導）；亦有詳細美股四大指數與台指期夜盤急殺的財經衝擊數據（見TVBS新聞報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由東森新聞於 2026-12-28 17:14 報導美軍空襲古巴加劇地緣政治不確定性；隨後 NOWnews今日新聞、東森新聞於傍晚接力報導美參議員擔憂與古巴總統電視露面；晚間至隔日清晨，中央社、上報、經濟日報與各大財經媒體全面跟進美中俄反應、歷史回顧與美股盤勢。\n- **🔗 真正消息源頭判定**：美國總統川普透過個人社群平台「真實社群」（Truth Social）發布聲明並公布照片，隨後接受《華爾街日報》訪問，為此波軍事行動的原始消息源。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各大報導雖聚焦軍事行動與外交斷交，但對於川普所指控的無人機與飛彈設施之具體數量、是否真具備跨海攻擊能力，目前僅依賴美方單方面說法，尚未有第三方獨立國際軍事專家團隊的實地查證數據。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自美國總統川普、古巴總統及各國外交部官方發言與社群聲明。\n  - **跨陣營共識（23/25分）**：空襲發生事實與古巴斷交獲全球各大通訊社與跨陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含美股指數跌幅、時間點與官方發言原話，但美方指控之武器威脅細節缺乏具體技術數據。\n  - **單一來源風險控管（20/25分）**：軍事攻擊動機與威脅評估高度依賴川普政府說法。\n  - **查證結論**：美軍空襲哈瓦那與古巴宣布斷交為「已確認事實」；至於古巴無人機威脅是否構成迫切危機及是否引發中國仿效犯台，則屬於「各方政治人物與評論員的推論」。",
+ "sources": [
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "古巴遭空襲加劇地緣政治不確定性！美股3大指數收黑 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/business/588029",
+   "time_str": "2026-12-28 17:14",
+   "timestamp": 1798449240.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "空襲古巴惹議！美國參議員擔心中國仿效：恐成犯台藉口 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904398",
+   "time_str": "2026-12-28 17:24",
+   "timestamp": 1798449840.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "古巴總統首度在空襲後於電視露面！稱無意攻擊美國 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/world/588030",
+   "time_str": "2026-12-28 17:36",
+   "timestamp": 1798450560.0
+  },
+  {
+   "source": "tw.stock",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "川普放行晶片管制法＋美軍空襲古巴！美股多收黑「費半逆勢漲0.84％」 - tw.stock",
+   "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%94%BE%E8%A1%8C%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%BB%91-%E8%B2%BB%E5%8D%8A%E9%80%86%E5%8B%A2%E6%BC%B20-84-221500441.html",
+   "time_str": "2026-12-28 22:14",
+   "timestamp": 1798467240.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "美軍空襲古巴！中國軍方：帝國野心曝 俄批公然入侵 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261228sot2233001",
+   "time_str": "2026-12-28 22:33",
+   "timestamp": 1798468380.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "美國空襲古巴各國回應一次看 中俄譴責、南美兩國叫好 - 上報",
+   "link": "https://www.upmedia.mg/tw/international/headlines/278010",
+   "time_str": "2026-12-28 22:44",
+   "timestamp": 1798469040.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "美空襲古巴！碎片穿牆…從居民頭旁邊飛過 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1963143",
+   "time_str": "2026-12-28 22:50",
+   "timestamp": 1798469400.0
+  },
+  {
+   "source": "大紀元新聞網",
+   "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+   "title": "美空襲古巴 邁阿密古巴裔社群走上街頭慶祝 - 大紀元新聞網",
+   "link": "https://www.epochtimes.com/b5/26/12/28/n14915598.htm",
+   "time_str": "2026-12-28 22:54",
+   "timestamp": 1798469640.0
+  },
+  {
+   "source": "中央社",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "美空襲哈瓦那軍事設施 古巴批違反國際法並與美斷交 - 中央社",
+   "link": "https://www.cna.com.tw/news/aopl/202612280317.aspx",
+   "time_str": "2026-12-28 22:58",
+   "timestamp": 1798469880.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "川普記者會談空襲古巴 控庇護中俄等美國對手「助長反美運動」 - 上報",
+   "link": "https://www.upmedia.mg/tw/international/headlines/278013",
+   "time_str": "2026-12-28 23:02",
+   "timestamp": 1798470120.0
+  },
+  {
+   "source": "inews.setn",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "美軍空襲古巴震撼市場！股市卻沒崩？專家曝原因：接下來盯緊3件事 - inews.setn",
+   "link": "https://inews.setn.com/news/1963088",
+   "time_str": "2026-12-28 23:14",
+   "timestamp": 1798470840.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "回顧甘迺迪處理古巴飛彈危機 川普空襲古巴正當性遭質疑 - 經濟日報",
+   "link": "https://money.udn.com/money/story/5599/9967383",
+   "time_str": "2026-12-28 23:39",
+   "timestamp": 1798472340.0
+  },
+  {
+   "source": "中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "美軍空襲哈瓦那 古巴要求聯合國安理會開緊急會議 - 中央廣播電臺",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1060183",
+   "time_str": "2026-12-28 23:45",
+   "timestamp": 1798472700.0
+  },
+  {
+   "source": "inews.setn",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "古巴遭美空襲！地緣政治不確定性 美股3大指數收黑「那指、道瓊小跌」 - inews.setn",
+   "link": "https://inews.setn.com/news/1963142",
+   "time_str": "2026-12-28 23:45",
+   "timestamp": 1798472700.0
+  },
+  {
+   "source": "鉅亨網",
+   "bias_tag": "商業綜合／財經新聞網站",
+   "title": "川普空襲古巴後喊話「還沒結束」！分析師揭美軍下一步 - 鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iaEJSVk1KQTRaOUxNNUd4QVhGYzd6MUtOTGlSbVo0QlJPTUdYTnNLd0x6a3Boc1FHOG9NT2NEUVZyRUN3QmZmVDcxeDlQdE0?oc=5",
+   "time_str": "2026-12-29 05:50",
+   "timestamp": 1798494617.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9reDFzMUt6ZlJ6a3N1V0IwZjVkMWc0NlhzMXVCQTN5elVNRkpMbmowY05NR041eE5RdFF2OXhNaTQ4OVdLOWlNMlllQ3BSZmdtX2ZSYlNIc3ZlQ2Z4bEHSAUtBVV95cUxQQ0lzajVjOTc5TTd0bVdzM3FhWGpWUWlyRVlDcE5sWXVjOWl3TTRUa0lsdV9XSjlvdm43UVJEZ2M3UWlHM1o1eHE5Slk?oc=5",
+   "time_str": "2026-12-29 05:54",
+   "timestamp": 1798494840.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "古巴總統空襲後首露面　發表電視談話 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZdHY0OGF0bFR5VFVZMUxlTmRGZTRxR2ExVl9BTWVFMjNNTzF5cUxUaF9hRXdKZHhFS2RqaVBCN3BPUHZKdEZYSGhBajNTelF2bm1MN2x1NWZhZ1lhLWfSAUtBVV95cUxNSThTRGgtTV9waDhTRXJ2elZoZE1xOHZuYWw2SXRGdzQyazRHTzV6bkF1WndPQmoyTlRCUUpVWVE2X25wWjhETzBsNU0?oc=5",
+   "time_str": "2026-12-29 06:03",
+   "timestamp": 1798495380.0
+  },
+  {
+   "source": "天下雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "天下晨間新聞：古巴遭美國空襲，美股小幅收黑，投資人更怕什麼？ - 天下雜誌",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4NGZDcW9mbjcxa1NEX2JVZ0hiYnhaQ3ZWSG91NlZtbDV2RFJkZTl2bU5veWlqam5aTmFMZEZIaVJ1ekQwdXptZFBDNFJrUQ?oc=5",
+   "time_str": "2026-12-29 06:06",
+   "timestamp": 1798495560.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "美軍空襲哈瓦那後，古巴宣布與美國斷交並逐出外交官！川普警告「我們還沒完」 | 國際中心 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uQkwxZnlnRVAxSjRFRUxZRjlMcmN5bFJLbjUyWTdKcE5GaW9YVFBFQkN2NWQ0MElGX1ZSYXp1WWVsejgtalMxM1h4NGg3QQ?oc=5",
+   "time_str": "2026-12-29 06:07",
+   "timestamp": 1798495620.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "古巴遭空襲加劇地緣政治不確定性美股多小幅收低| 證券 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56eFRZZThtMHN6bUtueC1nU1Y4aGpLZGpmWVdoQUtFQzg1d2pOZW82Uzk5eEhZNnpOYWN6WF95cFh4SnM1MEEzWWc2U2Rkdm1EaThCcktkcGNNUUtkcEE?oc=5",
+   "time_str": "2026-12-29 06:14",
+   "timestamp": 1798496040.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "古巴遭空襲加劇地緣政治不確定性美股多小幅收低| 全球財經| 全球 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwSlI4NDBFMHdoNGg4Vl9KT3JmUG5wbVUtMFBXemFjSlllUDk5dG04Z3otZVVaeTJYMFZsVWJkNjVsYXJLMXRYWDBuZGtwblZz?oc=5",
+   "time_str": "2026-12-29 06:25",
+   "timestamp": 1798496730.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "川普稱空襲前已通知古巴高層　警告勿報復 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZ0ZkdnR5S3hPWkNaQWxwRjBwVi1aOGVMRXRqbUZsSWFYWk5OVkdIakgwVXhqWkE3Q21uV1N6cjdHWmtZekpDb2N3S2hXUUd5RWlDdTVFY0hvQU1VNnfSAUtBVV95cUxONHZPVEFlUVBtMDNWZ0ZsSFZ2QW8wOHl6LVR4ejNaVTRmcTEwTHZoR1FVMTJZY0pRVktCOVh5VHYwYTNibE9menNERU0?oc=5",
+   "time_str": "2026-12-29 06:43",
+   "timestamp": 1798497780.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "美軍空襲哈瓦那！古巴總統首發聲反擊：絕不攻擊美國 痛批企圖消滅古巴 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vdDd0eGpYblN4SmJWYXlQZFRtTkg5RlRpUC1mM2ZhdHpCMktsd3JJM1VkRHV0TjdkVEktblVuM2xtQWFlbXpmR0FLVTdsUkYyRkt2X29rN09IRkE?oc=5",
+   "time_str": "2026-12-29 06:52",
+   "timestamp": 1798498320.0
+  },
+  {
+   "source": "商傳媒 - SUN MEDIA",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "美股週一期指挫跌 空襲古巴疊加晶片出口新禁令重擊科技股 - 商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVTVEMDQyUnBpZldZY0hidDVtYTBtMENsXzZicjdRY2VOVFd6M1RWc0F3YnM3aUN0WllOWHZNeE0wS2pEN3d0Rlh3b0dtSE9ZSWcteVFQYllIaS1wR252SVIxbllQQmlxbENUX05HaGRlQVc5WUVfWVJTYXczbTFhd1dUWWxqUXN4bVgxck5PUlctcF9FU0ZaYzZtTFNDWUdXRjRHZ2owS1QxbldVWmVuTnZBSDRjY0ZhLWZoRTNwaW1TREQwdm5ELXdzT2xTVVlTWXhuNTFnY1VjQUJvVEZYUWx2OEtpUkY4ZDhXZnZCcVpieXlES0lWSnI5YWFZM0ttbWNzWmF1cGRPdWpHbXdPRlppUElUeGVsZktmbFpBUUJaUWZuYkU0YjlpOGdTajNHeHh3V2FldlRKMy1tWjIzeWg4Y2Zxa0Fsak13TEdnU0NreC12aEpGaW1YcFhSd2x3TWpjOF92YUlzOFktcV9qNHlZSW85Y2w3WFRxMTFnM3BBRWRpY0NPWWJqVkZKc2lXa2NFc0FrNE5xUlU?oc=5",
+   "time_str": "2026-12-29 06:55",
+   "timestamp": 1798498519.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "時隔65年美軍空襲古巴！今年3度對海外發動軍事行動 川普親揭攻打理由 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFc1NFT3U3VWtmV0NkWkc0cDYwSElwdElYLTY5UnRSdGd1WFdOeGx6UWttaHo2cDBTWU9mZXBXc0pLSjFVNm5MWGFqanRwTEREV3ViWVJ1YjNTR00?oc=5",
+   "time_str": "2026-12-29 06:57",
+   "timestamp": 1798498620.0
+  },
+  {
+   "source": "CMoney投資網誌",
+   "bias_tag": "商業綜合／投資理財網站",
+   "title": "【美股盤勢】古巴空襲壓市，費半逆勢撐盤？（2026.12.29） - CMoney投資網誌",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnFyRklKS1Z6NHR1V3pUUzNIQTJ3bWE1OWU3MDV4S2xGSEhHT0FjZUFocGJhX25rRi0xNVlSeHFLWEYwZlYwZVVEblpNMGhFNzVqLXlCLUNGZUFiYnQ5Q3dZTlA4YWRGS2VmVTBTMHZMNTNvTkEwaldZUjA0S2o3MUVoZ1l2c1d0YTl3bFNB?oc=5",
+   "time_str": "2026-12-29 07:02",
+   "timestamp": 1798498949.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "美國空襲古巴！美股3大指數收黑 費半逆勢小漲0.84% - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/world/4071914",
+   "time_str": "2026-12-29 07:06",
+   "timestamp": 1798499160.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "美軍空襲古巴　中俄要求聯合國安理會今召開緊急會議 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCQXVpU1A2blhnZkNmT2xwclRNMVMyd2VnbXg4VGR5M2pBeEJFZ3hPWExncXZuTHNvazdSZkRZODh5Tlp2Q3JVaXNuSXNaQzdWcHNfcEVtZUpHTVVKNGfSAUtBVV95cUxOU2hua0o2d25keXJiRUgyNGl2WDV1aWVnN1lXWlh6dTBLdnJIVVg5QVlPQ2FfQnN0SG5zNkxyT0VvQ2lZWVRsOE1Yc1E?oc=5",
+   "time_str": "2026-12-29 07:07",
+   "timestamp": 1798499220.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "美股收盤／ 三大指數小幅收跌美空襲古巴打壞耶誕行情費半奮力翻紅| 全球財經| 全球 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3k0YVZmc0dvYWU1MldhdFo1SWMwbHh1SmFFMW5paE1GTW9qOGVma2xGWFlERXBfWVVBTVA4N3F5U3F1YjlpZ0VQUloweWVPYklyZGJ0SzhiMlBFQVI4MHpDeVhCeTNDMWZWZmFJUVpJRjl6U01oQzhZMzlkU1RXSQ?oc=5",
+   "time_str": "2026-12-29 07:09",
+   "timestamp": 1798499399.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "美國空襲古巴首都！中俄要求聯合國安理會今開緊急會議 - FTNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54bzFkUUhSZ3N5RTR4QmZBc1A5YW44R3dQaldHcEhteWY3eU52YUs1VEltV3lIaFgweG94TjZzNExzWGdnMXBYd3Awcw?oc=5",
+   "time_str": "2026-12-29 07:42",
+   "timestamp": 1798501320.0
+  }
+ ]
+}
