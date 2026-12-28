@@ -364,7 +364,8 @@ def judge(unit, answer, arts, same_outlet):
         return False, f"根據的報導沒有這個數字：{'、'.join(lost[:3])}", text
     if cites:
         ok = [c for c in cites if any(grounding._is_cited_outlet(c, a["source"], same_outlet) for a in found)]
-        if not ok and "源頭" in unit["head"]:  # 事情有根據、只是引錯媒體；這一欄和陣營比較無關，直接改成真正有報的
+        # 事情有根據、只是引錯媒體：摘要、當事人表態、消息源頭和陣營比較無關，出處直接改成真正有報的
+        if not ok and (unit["where"] in ("stance", "summary") or "源頭" in unit["head"]):
             return True, "", CITE_PAREN_RE.sub(f"（見{'、'.join(dict.fromkeys(a['source'] for a in found))}報導）", text, count=1)
         if not ok:
             return False, "根據不在它引的媒體", text

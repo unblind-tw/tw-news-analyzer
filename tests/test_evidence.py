@@ -134,6 +134,10 @@ check("縮短版：漏寫出處會補回，而且只留有根據的媒體",
       == "泛藍報導較少提到民眾黨恐剩5個黨團（見自由時報報導）。")
 check("「風向總評」換行寫的內容不查", not [u for u in ev.parse("- **🧭 風向總評**：\n本時段藍營質疑外交成效。\n- **🔍 切**：甲表示乙事很重要。")[1] if "藍營質疑" in u["text"]])
 check("AI 自己編的原句不算", ev.find_article("温宗諭表示絕對不會移送中央處理", "A3", arts) is None)
+check("當事人表態引錯媒體：改成真正有報的；盲點引錯媒體：拿掉",
+      ev.judge({"where": "stance", "head": "江和樹", "text": "退讓不是不可能（見三立新聞報導）。"}, {"verdict": "ok", "speaker": "江和樹", "evidence": E1}, arts, fx.same_outlet)[2]
+      == "退讓不是不可能（見聯合新聞網報導）。"
+      and not ev.judge({"where": "blind", "head": "", "text": "泛綠報導較少提到退讓不是不可能（見三立新聞報導）。"}, {"verdict": "ok", "evidence": E1}, arts, fx.same_outlet)[0])
 check("用「…」接起來的兩句都對得上才算",
       ev.find_article("温宗諭表示，將把完整事證移送中央處理...打電話過去是熱臉貼冷屁股", "A3", arts) is arts[2]
       and ev.find_article("温宗諭表示...民眾黨決定全面退出縣議會並解散地方黨部", "A3", arts) is None)
