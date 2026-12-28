@@ -61,6 +61,7 @@ CHECK_MAX_OUTPUT_TOKENS = 2048
 EVIDENCE_CHECK = os.environ.get("EVIDENCE_CHECK", "on").strip().lower() != "off"
 EVIDENCE_THINKING_BUDGET = 4096
 EVIDENCE_MAX_OUTPUT_TOKENS = 16384
+EVIDENCE_TOTAL_SECONDS = 240   # 整個檢查最多用這麼久：流程上限 20 分鐘，不能為了檢查害整期沒發
 
 BROAD_QUERY = "(政治 OR 立法院 OR 行政院 OR 總統府 OR 國民黨 OR 民進黨 OR 民眾黨) when:18h"
 
@@ -757,7 +758,8 @@ class GeminiError(RuntimeError):
     """可重試的 Gemini 錯誤（限流、暫時故障、空白回應）。"""
 
 
-def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_tokens=None, json_mode=False):
+def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_tokens=None, json_mode=False,
+                timeout=300, attempts=GEMINI_MAX_ATTEMPTS):
     """呼叫 Gemini：金鑰放在 x-goog-api-key 標頭（官方寫法）；限流或暫時錯誤時退避重試。"""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     headers = {"x-goog-api-key": API_KEY, "Content-Type": "application/json"}
@@ -774,9 +776,9 @@ def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_toke
         payload["generationConfig"]["responseMimeType"] = "application/json"
 
     last_err = None
-    for attempt in range(GEMINI_MAX_ATTEMPTS):
+    for attempt in range(attempts):
         try:
-            resp = SESSION.post(url, json=payload, headers=headers, timeout=300)
+            resp = SESSION.post(url, json=payload, headers=headers, timeout=timeout)
             if resp.status_code in (429, 500, 502, 503, 504):
                 raise GeminiError(f"Gemini 暫時無法服務（HTTP {resp.status_code}）：{resp.text[:200]}")
             if resp.status_code != 200:
@@ -798,7 +800,7 @@ def call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=0, max_output_toke
             return text
         except (requests.exceptions.RequestException, GeminiError) as e:
             last_err = e
-            if attempt < GEMINI_MAX_ATTEMPTS - 1:
+            if attempt < attempts - 1:
                 wait = GEMINI_BACKOFF_SECONDS[min(attempt, len(GEMINI_BACKOFF_SECONDS) - 1)]
                 print(f"Gemini 第 {attempt + 1} 次呼叫失敗，{wait} 秒後重試…（{e}）")
                 time.sleep(wait)
@@ -1782,16 +1784,21 @@ def enforce_evidence(report_md, articles, excerpts, trace=None):
     if not EVIDENCE_CHECK or not API_KEY:
         return report_md, {"mode": "off", "error": "已關閉或沒有金鑰"}
 
+    deadline = time.monotonic() + EVIDENCE_TOTAL_SECONDS
+
     def ask(prompt):
+        left = deadline - time.monotonic()
+        if left < 20:
+            raise TimeoutError("檢查時間用完")
         return call_gemini(prompt, model=ANALYSIS_MODEL, thinking_budget=EVIDENCE_THINKING_BUDGET,
-                           max_output_tokens=EVIDENCE_MAX_OUTPUT_TOKENS, json_mode=True)
+                           max_output_tokens=EVIDENCE_MAX_OUTPUT_TOKENS, json_mode=True, timeout=min(120, left), attempts=1)
 
     def check(text):
         missing = find_missing_markers(text)
         return validate_report(text) or (f"缺少{'、'.join(missing)}" if missing and not find_missing_markers(report_md) else "")
 
     last = ""
-    for _ in range(2):  # 回答格式壞掉時再問一次
+    for _ in range(2):  # 回答格式壞掉或暫時連不上時再問一次，總時間有上限
         try:
             return evidence.enforce(report_md, articles, excerpts, ask, same_outlet, PEOPLE_PARTY, check, trace)
         except Exception as e:  # noqa: BLE001
@@ -2092,7 +2099,7 @@ def main():
         wrong, planted = evidence.plant_errors(before_evidence)
         trace2 = []
         after_wrong, _ = enforce_evidence(wrong, topic_articles, fulltext_excerpts, trace2)
-        kept_wrong = [p for p in planted if p in after_wrong]
+        kept_wrong = evidence.still_wrong(planted, after_wrong)
         evidence_lines.append(f"- 故意改錯測試：改錯 {len(planted)} 句，抓到 {len(planted) - len(kept_wrong)} 句"
                               + "".join(f"\n  - 沒抓到：{p[:100]}" for p in kept_wrong))
         print("【故意改錯明細】\n" + "\n".join(trace2))

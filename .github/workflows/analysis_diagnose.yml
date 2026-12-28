@@ -64,6 +64,7 @@ jobs:
         if: inputs.mode == 'full'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVIDENCE_CHECK: ${{ vars.EVIDENCE_CHECK }}
         run: python fetch_and_analyze.py --dry-run
 
       - name: 試產英文版（不寫入）

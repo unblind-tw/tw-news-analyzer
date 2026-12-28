@@ -46,6 +46,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE_RUN: ${{ github.event.inputs.force }}
+          EVIDENCE_CHECK: ${{ vars.EVIDENCE_CHECK }}
         run: python fetch_and_analyze.py
 
       # ===== 英文版（開關：Variables 的 ENGLISH_EDITION = off／preview／on；目前只產檔、不發布）=====

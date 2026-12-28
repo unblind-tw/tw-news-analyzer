@@ -563,6 +563,10 @@ def extract_stances(current, parsed):
     summary = parsed.get("summary", "")
     sentences = [s.strip() for s in re.split(r"[。；]", summary) if len(s.strip()) > 6]
 
+    # 有做原文根據檢查的期別：只顯示報告裡留下來的表態，不從摘要補
+    if stances and (current.get("evidence") or {}).get("units"):
+        return stances[:4]
+
     if len(stances) == 1 and len(sentences) >= 2:
         stances.append(("⚖️ 媒體解讀與事件背景", sentences[-1] + "。"))
         return stances

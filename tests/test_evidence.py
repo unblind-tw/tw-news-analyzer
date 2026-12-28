@@ -154,7 +154,7 @@ check("黨籍：前黨員、批評對象、說法不一致都不判斷",
       and not ev.party_from_text("王大明", [{"text": "民進黨立委王大明"}, {"text": "國民黨立委王大明"}]))
 none_all = json.dumps({"units": [{"id": u["id"], "verdict": "none"} for u in ev.parse(REPORT)[1]]})
 new2, info2 = ev.enforce(REPORT, ARTS, EXC, lambda p: none_all)
-check("全部沒根據：表態寫說明、摘要保留並留紀錄", ev.NOTE_STANCE in new2 and info2.get("summary_left") and "張雪如在正副" in new2)
+check("全部沒根據：表態寫說明、摘要改列原標題", ev.NOTE_STANCE in new2 and info2.get("summary_titles") and "張雪如在正副" not in new2 and "原標題：「江和樹稱整合不是不可能」（聯合新聞網）" in new2)
 new3, info3 = ev.enforce(REPORT, ARTS, EXC, lambda p: none_all, check=lambda r: "太短")
 check("拿掉後不能用：改回原報告", new3 == REPORT and info3["reverted"] == "太短")
 for e in hist[:5]:
@@ -163,8 +163,46 @@ for e in hist[:5]:
         check(f"{e['id']}：全部拿掉後必要欄位仍在", False, str(fx.find_missing_markers(r)) + fx.validate_report(r))
 check("快照全部拿掉後必要欄位仍在（上面沒有 ❌ 就是通過）", True)
 
+# ---------- 獨立審查找到的情況（2026-12-28） ----------
+for t in ("民進黨籲王大明道歉", "民進黨質疑王大明", "民進黨要求王大明說明", "國民黨與王大明協商破局", "國民黨告王大明", "民進黨籲桃園市議員王大明道歉"):
+    check(f"黨籍不亂認：{t}", not ev.party_from_text("王大明", [{"text": t}]))
+check("黨籍：緊接職稱、縣市才算", ev.party_from_text("王大明", [{"text": "國民黨籍桃園市議員王大明說"}]) == "🟦" and ev.party_from_text("王大明", [{"text": "民進黨立委王大明"}]) == "🟩")
+wrong_party = [(e["id"], n) for e in hist for n, p in fx.PEOPLE_PARTY.items() if len(n) >= 3
+               for got in [ev.party_from_text(n, [{"text": a["title"]} for a in e["sources"]])] if got and fx.PARTY_EMOJI[p] != got]
+check("黨籍：對照表裡的人拿快照標題測，沒有認錯", not wrong_party, str(wrong_party[:5]))
+for a, b in (("民進黨立院黨團", "國民黨立院黨團"), ("民眾黨立院黨團", "國民黨立院黨團"), ("國民黨發言人", "民進黨發言人"), ("台北市政府", "新北市政府"),
+             ("總統府發言人", "行政院發言人"), ("國民黨立委王鴻薇、民眾黨主席黃國昌", "黃國昌"), ("王鴻薇、黃國昌", "黃國昌")):
+    check(f"不是同一個說話者：{a}／{b}", not ev.same_speaker(a, b))
+check("機關簡稱、並列都對得上", ev.same_speaker("國民黨立法院黨團", "國民黨立院黨團") and ev.same_speaker("王鴻薇、黃國昌", "王鴻薇與黃國昌"))
+UO = {"where": "other", "head": "", "text": "綠委王大明痛批藍營賣台。"}
+check("指名發言不接受「只是評論」，而且會再問一次", not ev.judge(UO, {"verdict": "opinion"}, arts, fx.same_outlet)[0] and ev._dodged({"verdict": "opinion"}, UO))
+two = ev.judge({"where": "summary", "head": "", "text": "江和樹表示退讓不是不可能（見TVBS報導），但要顧全大局（見三立新聞報導）。"}, {"verdict": "ok", "evidence": E1}, arts, fx.same_outlet)[2]
+check("引錯媒體有兩處：都改掉", two == "江和樹表示退讓不是不可能，但要顧全大局（見聯合新聞網報導）。", two)
+bare = ev.judge({"where": "blind", "head": "", "text": "泛綠報導較少提到退讓不是不可能，見三立新聞報導。"}, {"verdict": "ok", "evidence": E1}, arts, fx.same_outlet)
+check("沒加括號的出處也核對", not bare[0] and ev._cites("甲，見三立新聞報導）。") == ["三立新聞"] and not ev._cites("甲，見到多家媒體報導。"), str(bare))
+check("縮短版：出處留在各自的位置",
+      ev.clean_fix({"where": "other", "text": "江和樹說退讓不是不可能（見聯合新聞網報導），黃國昌說熱臉貼冷屁股而且很生氣（見鏡週刊報導）。"},
+                   {"fix": "江和樹說退讓不是不可能（見聯合新聞網報導），黃國昌說熱臉貼冷屁股（見鏡週刊報導）。", "evidence": E1}, arts)
+      == "江和樹說退讓不是不可能（見聯合新聞網報導），黃國昌說熱臉貼冷屁股（見鏡週刊報導）。")
+for old, bad_fix in (("王大明表示不支持預算全數退回，也要求院長說明。", "王大明表示支持預算全數退回。"), ("國民黨批評民進黨杯葛預算審查，要求道歉。", "民進黨批評國民黨杯葛預算審查。")):
+    check(f"縮短版意思相反不採用：{bad_fix}", ev.clean_fix({"where": "other", "text": old}, {"fix": bad_fix, "evidence": []}, arts) == "")
+check("縮短版正常刪減可用", ev.clean_fix({"where": "other", "text": "王大明表示不支持預算全數退回，也要求院長說明。"}, {"fix": "王大明表示不支持預算全數退回。", "evidence": []}, arts))
+gap = "- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**："
+check("缺失拼圖：「沒人說明」不查，指名發言和數字仍查", not ev.parse(gap + "各方均未說明預算來源。")[1] and len(ev.parse(gap + "王大明表示預算不足。")[1]) == 1 and len(ev.parse(gap + "未說明300人從哪裡來。")[1]) == 1)
+part = lambda t, d=False: {"text": t, "drop": d, "why": ""}  # noqa: E731
+row = [{"kind": "text", "field": "other", "pre": "", "parts": [part("王大明支持。"), part("李四痛批。", True), part("他並質疑官員。")]}]
+check("前一句拿掉，代名詞開頭的下一句一起拿掉", len(ev.drop_orphans(row)) == 1 and ev.render(row) == "王大明支持。")
+check("連接詞不切壞字", ev._join([part("甲。", True), part("此外交部表示遺憾。")]) == "此外交部表示遺憾。" and ev._join([part("甲。", True), part("此外，乙說好。")]) == "乙說好。")
+import threads_post as tp  # noqa: E402
+none_h = [dict(e, report=ev.enforce(e["report"], e["sources"], [], lambda p, e=e: json.dumps({"units": [{"id": u["id"], "verdict": "none"} for u in ev.parse(e["report"])[1]]}))[0]) for e in hist[:6]]
+f6 = [tp.extract_fields(e) for e in none_h]
+check("Threads：兩邊盲點都不列就不發，說明文字不會少括號", all(not f or (not ("因此不列" in f["blue"] and "因此不列" in f["green"]) and f["gap"].count("（") == f["gap"].count("）")) for f in f6))
+check("GitHub Variables 的關閉開關有傳進流程", "EVIDENCE_CHECK: ${{ vars.EVIDENCE_CHECK }}" in open(os.path.join(SRC, ".github/workflows/auto_news.yml"), encoding="utf-8").read()
+      if os.path.exists(os.path.join(SRC, ".github/workflows/auto_news.yml")) else True)
+
 wrong, planted = ev.plant_errors(REPORT)
 check("故意改錯：當事人的話互換、數字改掉", "温宗諭：絕不考慮退讓" in wrong and "307人" in wrong and len(planted) == 4, str(planted))
+check("故意改錯的統計：錯句還在就算沒抓到，只少引號也一樣", len(ev.still_wrong(planted, wrong.replace("「", "").replace("」", ""))) == 4 and not ev.still_wrong(planted, REPORT))
 
 # ---------- 4. 接到主程式 ----------
 check("沒有金鑰時不檢查、報告照原樣", fx.enforce_evidence(REPORT, ARTS, EXC)[0] == REPORT)
