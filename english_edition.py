@@ -516,6 +516,11 @@ def build_prompt(entry, glossary, outlets, basis, scores, caution):
     src = field_sources(entry)
     src_text = "\n".join(f"[{k}] {v}" for k, v in src.items()) or "(not found)"
     camps_rule = framing_camps_rule(entry)
+    unlisted_rule = ("" if "因此不列" not in (entry.get("report") or "") else
+                     '\n23. Where the Chinese says 「找不到報導原文根據，因此不列」 or 「沒有找到能對照報導原文的資訊落差，因此不列」, the content was removed on purpose. '
+                     'Never fill it in from other paragraphs or headlines. For a framing item write "Covered the story; no framing could be traced to a source article." '
+                     'For "missed_if_blue_only" or "missed_if_green_only" write "nothing that could be traced to a source article in this edition". '
+                     'For "nobody_explained" write "No missing piece could be traced to source articles in this edition."')
     return f"""You are the English editor of "{PUBLICATION}", a daily brief that compares how Taiwanese media outlets of different political leanings frame the same news story. Rewrite the Chinese analysis below into a concise English brief for foreign journalists, researchers and diplomats.
 
 STRICT RULES
@@ -540,7 +545,7 @@ STRICT RULES
 19. Keep separate criticisms separate: do not merge criticisms made by different people, or aimed at different targets or issues, into one sentence or one claim.
 20. Party bodies: write the party exactly as the Chinese does (民進黨中常會 = DPP Central Standing Committee, 國民黨中常會 = KMT Central Standing Committee, 民進黨中執會 = DPP Central Executive Committee); never move a meeting, caucus or spokesperson to another party.
 21. Cause and sequence: do not link two facts with words such as "prompting", "led to", "resulting in", "in response to", "because of", "sparked" or "after" unless the Chinese analysis itself states that link in the same sentence. If the Chinese simply lists two facts, write them as two separate facts.
-22. Job titles: follow CURRENT ROLES below. Only the person listed as the current holder may be given that title; a person who no longer holds an office is written as "former ..." (for example "TPP founder and former chair Ko Wen-je"). Never give two different people the same single office (such as two TPP chairs).
+22. Job titles: follow CURRENT ROLES below. Only the person listed as the current holder may be given that title; a person who no longer holds an office is written as "former ..." (for example "TPP founder and former chair Ko Wen-je"). Never give two different people the same single office (such as two TPP chairs).{unlisted_rule}
 
 OUTPUT: a single JSON object with exactly these keys:
 {{

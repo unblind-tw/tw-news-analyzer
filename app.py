@@ -526,6 +526,9 @@ def extract_stances(current, parsed):
     )
     if block_m:
         raw_block = block_m.group(1).strip()
+        # 找不到原文根據、整段不列的期別：不要改從摘要拼湊誰說了什麼（evidence.py 的 NOTE_STANCE）
+        if "當事人發言，因此不列" in raw_block:
+            return []
         items = re.split(r"(?:\n\s*[\*\-•]\s*|\s+\*\s+)", raw_block)
         for item in items:
             line = item.strip().lstrip("*-• ").strip("*")
@@ -559,6 +562,10 @@ def extract_stances(current, parsed):
 
     summary = parsed.get("summary", "")
     sentences = [s.strip() for s in re.split(r"[。；]", summary) if len(s.strip()) > 6]
+
+    # 有做原文根據檢查的期別：只顯示報告裡留下來的表態，不從摘要補
+    if (current.get("evidence") or {}).get("units"):
+        return stances[:4]
 
     if len(stances) == 1 and len(sentences) >= 2:
         stances.append(("⚖️ 媒體解讀與事件背景", sentences[-1] + "。"))
