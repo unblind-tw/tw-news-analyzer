@@ -4,7 +4,9 @@
 2026-12-28 使用者決定「要，寧可少寫」。做法：
 1. 程式把報告拆成一句一句，挑出要有根據的句子（當事人表態每一行、有引號、有發言動詞、有「見○○報導」）。
 2. 請 AI 替每一句從本期資料裡逐字抄出原句，並註明是哪一則報導。
-3. 程式核對：抄出來的句子真的在那則報導裡、當事人的名字在同一則、句子裡的數字在那幾則。對不上就拿掉那一句。
+   只有一部分有根據時，AI 可以提出縮短版（fix），只留有根據的部分。
+3. 程式核對：抄出來的句子真的在那則報導裡、當事人的名字在同一則、句子裡的數字在那幾則；縮短版的用字要來自原句或原文。
+   對不上就拿掉那一句。
 4. 出處括號只留有根據的媒體；引號裡的字不是原文就拿掉引號；對照表沒有的人，黨籍照報導寫的標。
 
 規則對藍、綠、白完全一樣。AI 呼叫失敗，或拿掉後缺必要欄位時，保留原報告並留紀錄，不讓整期產不出來。
@@ -104,6 +106,7 @@ def parse(report_md):
         first = text[:m.start(2)].count("\n")
         stance_lines = range(first, first + m.group(2).count("\n") + 1)
     rows, units = [], []
+    skipping = False  # 「風向總評」等不查的欄位換行寫時，後面沒有欄位名稱的行也不查
 
     def cell_of(body, where, head=""):
         parts = []
@@ -124,6 +127,7 @@ def parse(report_md):
             units.append(part)
             rows.append({"kind": "stance", "pre": [sm.group(1), sm.group(2), sm.group(3) + sm.group(4) + sm.group(5)], "parts": [part]})
         elif not line.strip() or line.lstrip().startswith("#") or SKIP_LINE_RE.search(line[:40]) or re.fullmatch(r"[\s|:\-]+", line):
+            skipping = bool(SKIP_LINE_RE.search(line[:40])) or (skipping and not line.strip())
             rows.append({"kind": "raw", "line": line})
         elif line.lstrip().startswith("|") or line.count("｜") >= 2:
             # AI 有時把表格寫成「- 🟦 泛藍傾向：媒體｜框架｜結論」的清單
@@ -132,6 +136,10 @@ def parse(report_md):
                                                                 for n, c in enumerate(line.split(sep))]})
         else:
             lm = LABEL_RE.match(line)
+            skipping = skipping and "**" not in line
+            if skipping:
+                rows.append({"kind": "raw", "line": line})
+                continue
             field = _field_of(lm.group(1))
             rows.append({"kind": "text", "field": field, "pre": lm.group(1), "parts": cell_of(lm.group(2), field, lm.group(1).strip(" -*：:"))})
     return rows, units
@@ -184,22 +192,23 @@ def build_prompt(units, arts):
     return f"""你是查證編輯。下面有【待查句子】和【報導資料】。請替每一句找出報導裡的原文根據，不要評論、不要改寫。
 
 對每一句回答 verdict：
-- "ok"：報導原文明確支持這一句。evidence 要從報導資料**逐字照抄**原文（每段 10～60 字，不可改字、不可省略中間的字、不可自己拼接），並寫出是哪一則（例如 A3）。
-- "none"：找不到支持它的原文，或原文和句子不一樣。
+- "ok"：報導原文支持這一句。一句可以由好幾段原文合起來支持，每個部分各抄一段就好，不需要有一段原文包含整句。evidence 要從報導資料**逐字照抄**原文（每段 10～60 字，不可改字、不可省略中間的字、不可自己拼接），並寫出是哪一則（例如 A3）。
+- "fix"：只有一部分有原文支持，或有小地方和原文不同。fix 寫縮短後的句子：刪掉沒有根據的部分、把寫錯的地方改成原文的說法，不可加入新內容，也不要更長；原本有「（見○○報導）」就要保留。evidence 是支持 fix 的原文。
+- "none"：主要內容找不到支持它的原文，或說話的人根本不對。
 - "opinion"：整句只是分析或評論，沒有提到誰說了什麼、沒有引號、也沒有可以查的事實。
 
-以下情況一律回答 "none"，寧可嚴格：
+以下情況不可以回答 "ok"（改得好就用 "fix"，改不了就用 "none"），寧可嚴格：
 1. 說話的人不同：原文是甲說的，句子寫成乙說的；原文是機關、發言人或記者寫的，句子寫成某位政治人物、某陣營或「評論員」說的。
 2. 意思變了：原文語氣有保留，句子寫得更絕對；原文是質疑或指控，句子寫成已經發生的事實；把不同場合的話接在一起。
 3. 句子裡的人名、黨籍、職稱、數字、日期，和原文不同，或原文沒有寫。
 4. 句子有好幾個說法，只有一部分找得到原文。
 
-「某陣營媒體較少提到某事（見○○報導）」這種句子，只要查「○○有沒有報導這件事」，不用查另一個陣營有沒有報。
-「某媒體聚焦、強調某事」這種句子，用那家媒體的標題或內文當根據。
+「某陣營媒體多強調甲事，較少提到乙事（見○○報導）」這種句子，要查「甲事有沒有報導寫到」和「○○有沒有報導乙事」，不用查「較少」這個判斷。
+「某媒體聚焦、強調某事」這種句子，用那家媒體的標題或內文當根據；「聚焦」「強調」是我們的形容，不用在原文找到這兩個字。
 句子引了好幾家媒體，或提到好幾件事，就每家、每件事各給一段 evidence。
 
 只輸出 JSON，每一句都要有：
-{{"units":[{{"id":"S1","verdict":"ok","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"why":"verdict 是 none 時用 20 字以內說明"}}]}}
+{{"units":[{{"id":"S1","verdict":"ok","evidence":[{{"a":"A3","quote":"逐字照抄的原文"}}],"fix":"verdict 是 fix 時才寫","why":"verdict 是 none 或 fix 時用 20 字以內說明"}}]}}
 
 【待查句子】
 {sents}
@@ -250,6 +259,38 @@ def who_in(who, text_plain):
     return m.size >= 3 and m.size * 2 >= len(core)
 
 
+def _pairs(text):
+    t = plain(text)
+    return {t[i:i + 2] for i in range(len(t) - 1)}
+
+
+def clean_fix(unit, answer, arts):
+    """AI 提出的縮短版能不能用：不可以更長，用字要來自原句或它抄的原文。不能用回傳空字串。"""
+    old, new = unit["text"], str(answer.get("fix") or "").strip().replace("\n", "")
+    if unit["where"] == "stance":
+        new = re.sub(r"^[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r"\s*[：:]\s*", "", new)
+    new = new.replace("|", "").replace("｜", "").replace("**", "")
+    if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)):
+        return ""
+    allowed = _pairs(old)
+    for e in answer.get("evidence") or []:
+        if isinstance(e, dict) and find_article(str(e.get("quote") or ""), str(e.get("a") or "").strip("[] "), arts):
+            allowed |= _pairs(str(e["quote"]))
+    pairs = _pairs(CITE_PAREN_RE.sub("", new))
+    if len(pairs & allowed) < 0.85 * len(pairs):
+        return ""
+    if unit["where"] == "blind" and not re.search(r"較少|未|沒有|淡化", new):
+        return ""
+    cites = grounding._cited(old)
+    if cites:  # 出處只能用原本就有的媒體；漏寫就補回來，後面再核對有沒有根據
+        keep = [c for c in grounding._cited(new) if c in cites] or cites
+        new = CITE_PAREN_RE.sub("", new).rstrip("。； ") + f"（見{'、'.join(keep)}報導）。"
+    elif grounding._cited(new):
+        return ""
+    lead = old[:len(old) - len(old.lstrip())]
+    return lead + new + old[len(old.rstrip()):]
+
+
 def judge(unit, answer, arts, same_outlet):
     """回傳 (要不要留, 原因, 新文字)。"""
     text = unit["text"]
@@ -260,7 +301,12 @@ def judge(unit, answer, arts, same_outlet):
         return False, "AI 沒有回答這一句", text
     if verdict == "opinion" and unit["where"] != "stance" and not marked and not cites:
         return True, "", text
-    if verdict != "ok":
+    if verdict == "fix":
+        text = clean_fix(unit, answer, arts)
+        if not text:
+            return False, str(answer.get("why") or "找不到原文")[:60] + "（縮短版不能用）", unit["text"]
+        cites = grounding._cited(text)
+    elif verdict != "ok":
         return False, str(answer.get("why") or "找不到原文")[:60], text
     found = []
     for ev in answer.get("evidence") or []:
@@ -335,12 +381,16 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     if len(answers) * 2 < len(units):
         raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
     unquoted = cite_fixed = 0
+    fixed = []
     for u in units:
         keep, why, text = judge(u, answers.get(u["id"]), arts, same_outlet)
         if not keep:
             u["drop"], u["why"] = True, why
             continue
-        cite_fixed += text != u["text"]
+        if str(answers[u["id"]].get("verdict")).strip().lower() == "fix":
+            fixed.append({"where": u["where"], "old": u["text"].strip()[:120], "new": text.strip()[:120]})
+        else:
+            cite_fixed += text != u["text"]
         u["text"], n = unquote(text, arts)
         unquoted += n
     # 事實摘要是必要欄位：拿掉後剩太少就保留，另外記錄
@@ -360,7 +410,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
             r["pre"][1] = want
     info["removed"] = [{"where": u["where"], "text": ((u["head"] + "：") if u["where"] == "stance" else "") + u["text"].strip()[:80],
                         "why": u["why"]} for u in units if u["drop"]]
-    info.update({k: v for k, v in (("cite_fixed", cite_fixed), ("unquoted", unquoted), ("party_fixed", party)) if v})
+    info.update({k: v for k, v in (("fixed", fixed), ("cite_fixed", cite_fixed), ("unquoted", unquoted), ("party_fixed", party)) if v})
     new = render(rows)
     problem = check(new) if check else ""
     if problem:
@@ -373,7 +423,7 @@ def summary_lines(info):
     """Actions Summary 用。"""
     if "error" in info:
         return [f"- ⚠️ 原文根據檢查：未完成，報告照原樣（{info['error']}）"]
-    head = f"- 原文根據檢查：{info['units']} 句，拿掉 {len(info['removed'])} 句"
+    head = f"- 原文根據檢查：{info['units']} 句，拿掉 {len(info['removed'])} 句、縮短 {len(info.get('fixed', []))} 句"
     head += "".join(f"；{name} {info[k]}" for k, name in (("cite_fixed", "修正出處"), ("unquoted", "拿掉引號")) if k in info)
     if "party_fixed" in info:
         head += f"；黨籍照報導改正：{'、'.join(info['party_fixed'])}"
@@ -381,4 +431,5 @@ def summary_lines(info):
         head += f"；⚠️ 事實摘要有疑慮但保留：{'、'.join(info['summary_left'])}"
     if "reverted" in info:
         head += f"；⚠️ 拿掉後{info['reverted']}，改回原報告"
-    return [head] + [f"  - 拿掉（{r['where']}）「{r['text']}」：{r['why']}" for r in info["removed"]]
+    return [head] + [f"  - 拿掉（{r['where']}）「{r['text']}」：{r['why']}" for r in info["removed"]] + [
+        f"  - 縮短（{r['where']}）「{r['old']}」→「{r['new']}」" for r in info.get("fixed", [])]

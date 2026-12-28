@@ -96,6 +96,19 @@ check("沒有逐句檢查的段落不動", "80分" in new and "祭出黨紀" in 
 
 # ---------- 3. 邊界 ----------
 arts = ev.article_list(ARTS, EXC)
+U = {"where": "stance", "head": "江和樹", "text": "絕不考慮退讓，要求對方先道歉。"}
+E1 = [{"a": "A1", "quote": "江和樹受訪表示，退讓不是不可能，但要顧全大局"}]
+check("縮短版：用字來自原文就採用", ev.judge(U, {"verdict": "fix", "fix": "江和樹：退讓不是不可能，但要顧全大局。", "evidence": E1}, arts, fx.same_outlet)
+      == (True, "", "退讓不是不可能，但要顧全大局。"))
+check("縮短版：加了原文沒有的內容、或比原句長，都不採用",
+      not ev.judge(U, {"verdict": "fix", "fix": "願意全面支持國民黨提名人", "evidence": E1}, arts, fx.same_outlet)[0]
+      and not ev.judge(U, {"verdict": "fix", "fix": "退讓不是不可能，但要顧全大局，退讓不是不可能，但要顧全大局", "evidence": E1}, arts, fx.same_outlet)[0])
+UB = {"where": "blind", "head": "", "text": "泛藍報導較少提到民眾黨恐剩5個黨團及內部會議紀錄（見自由時報、鏡週刊報導）。"}
+E2 = [{"a": "A2", "quote": "民眾黨恐剩5個黨團"}]
+check("縮短版：漏寫出處會補回，而且只留有根據的媒體",
+      ev.judge(UB, {"verdict": "fix", "fix": "泛藍報導較少提到民眾黨恐剩5個黨團。", "evidence": E2}, arts, fx.same_outlet)[2]
+      == "泛藍報導較少提到民眾黨恐剩5個黨團（見自由時報報導）。")
+check("「風向總評」換行寫的內容不查", not [u for u in ev.parse("- **🧭 風向總評**：\n本時段藍營質疑外交成效。\n- **🔍 切**：甲表示乙事很重要。")[1] if "藍營質疑" in u["text"]])
 check("AI 自己編的原句不算", ev.find_article("温宗諭表示絕對不會移送中央處理", "A3", arts) is None)
 check("太短的原句不算", ev.find_article("民眾黨議員", "A3", arts) is None)
 check("標點、全形數字不同仍找得到", ev.find_article("張雪如跑票，民眾黨恐剩５個黨團！", "A9", arts)["id"] == "A2")
