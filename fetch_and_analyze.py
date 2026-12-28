@@ -1777,7 +1777,7 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
     return report_md, info
 
 
-def enforce_evidence(report_md, articles, excerpts):
+def enforce_evidence(report_md, articles, excerpts, trace=None):
     """拿掉找不到報導原文根據的句子（evidence.py）。回傳 (報告, 紀錄)；檢查失敗時報告照原樣，不讓整期缺刊。"""
     if not EVIDENCE_CHECK or not API_KEY:
         return report_md, {"mode": "off", "error": "已關閉或沒有金鑰"}
@@ -1793,7 +1793,7 @@ def enforce_evidence(report_md, articles, excerpts):
     last = ""
     for _ in range(2):  # 回答格式壞掉時再問一次
         try:
-            return evidence.enforce(report_md, articles, excerpts, ask, same_outlet, PEOPLE_PARTY, check)
+            return evidence.enforce(report_md, articles, excerpts, ask, same_outlet, PEOPLE_PARTY, check, trace)
         except Exception as e:  # noqa: BLE001
             last = str(e)[:120] or type(e).__name__
             print(f"⚠️ 原文根據檢查未完成：{last}")
@@ -2084,8 +2084,18 @@ def main():
     table_note = f"{table_rows_fixed} 列" + (f"；拿掉照抄的分組清單 {leak_removed} 行" if leak_removed else "")
 
     # 20261228：找不到報導原文根據的句子不寫（使用者決定）
-    report_md, evidence_info = enforce_evidence(report_md, topic_articles, fulltext_excerpts)
+    before_evidence, trace = report_md, [] if DRY_RUN else None
+    report_md, evidence_info = enforce_evidence(report_md, topic_articles, fulltext_excerpts, trace)
     evidence_lines = evidence.summary_lines(evidence_info)
+    if DRY_RUN:  # 試跑：印出每一句的原文根據，再故意改錯幾句，看抓不抓得到
+        print("【原文根據明細】\n" + "\n".join(trace))
+        wrong, planted = evidence.plant_errors(before_evidence)
+        trace2 = []
+        enforce_evidence(wrong, topic_articles, fulltext_excerpts, trace2)
+        kept_wrong = [p for p in planted if any(t.startswith("留") and p[:60] in t for t in trace2)]
+        evidence_lines.append(f"- 故意改錯測試：改錯 {len(planted)} 句，抓到 {len(planted) - len(kept_wrong)} 句"
+                              + "".join(f"\n  - 沒抓到：{p[:100]}" for p in kept_wrong))
+        print("【故意改錯明細】\n" + "\n".join(trace2))
 
     # 20261226：出處檢查（數字、職稱、「見○○報導」有沒有本期資料佐證），先只記錄、不擋報告
     try:

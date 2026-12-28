@@ -368,8 +368,9 @@ def party_from_text(who, arts):
     return seen.pop() if len(seen) == 1 else ""
 
 
-def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, known_people=(), check=None):
+def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, known_people=(), check=None, trace=None):
     """拿掉沒有原文根據的句子。ask(prompt) 回傳解析好的 JSON；check(report) 回傳問題描述（空字串＝可以用）。
+    trace 是清單時，把每一句的判斷和原文放進去（試跑時人工核對用）。
     回傳 (新報告, 紀錄)。"""
     rows, units = parse(report_md)
     info = {"mode": "enforce", "units": len(units), "removed": []}
@@ -384,6 +385,10 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     fixed = []
     for u in units:
         keep, why, text = judge(u, answers.get(u["id"]), arts, same_outlet)
+        if trace is not None:
+            a = answers.get(u["id"]) or {}
+            trace.append(f"{'留' if keep else '刪'}｜{a.get('verdict')}｜{u['head'] + '：' if u['where'] == 'stance' else ''}{u['text'].strip()[:160]}"
+                         + "".join(f"\n    ← {e.get('a')} {e.get('quote')}" for e in a.get("evidence") or [] if isinstance(e, dict)))
         if not keep:
             u["drop"], u["why"] = True, why
             continue
@@ -433,3 +438,24 @@ def summary_lines(info):
         head += f"；⚠️ 拿掉後{info['reverted']}，改回原報告"
     return [head] + [f"  - 拿掉（{r['where']}）「{r['text']}」：{r['why']}" for r in info["removed"]] + [
         f"  - 縮短（{r['where']}）「{r['old']}」→「{r['new']}」" for r in info.get("fixed", [])]
+
+
+def plant_errors(report_md):
+    """試跑用：故意把報告改錯，看檢查抓不抓得到。當事人的話互換、數字加 7。
+    回傳 (改錯的報告, [改錯的句子])。只在 --dry-run 使用，結果不會寫進任何檔案。"""
+    rows, units = parse(report_md)
+    planted = []
+    stance = [u for u in units if u["where"] == "stance"]
+    if len(stance) >= 2:
+        texts = [u["text"] for u in stance]
+        for u, t in zip(stance, texts[1:] + texts[:1]):
+            u["text"] = t
+            planted.append(u["head"] + "：" + t.strip())
+    for u in units:
+        if u["where"] == "stance":
+            continue
+        new = re.sub(r"(?<![\d.])(\d{2,})(?=(?:\.\d+)?(?:%|席|票|人|億|萬|件|案|元))", lambda m: str(int(m.group(1)) + 7), u["text"], count=1)
+        if new != u["text"]:
+            u["text"] = new
+            planted.append(new.strip())
+    return render(rows), planted

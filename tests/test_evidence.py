@@ -130,6 +130,9 @@ for e in hist[:5]:
         check(f"{e['id']}：全部拿掉後必要欄位仍在", False, str(fx.find_missing_markers(r)) + fx.validate_report(r))
 check("快照全部拿掉後必要欄位仍在（上面沒有 ❌ 就是通過）", True)
 
+wrong, planted = ev.plant_errors(REPORT)
+check("故意改錯：當事人的話互換、數字改掉", "温宗諭：絕不考慮退讓" in wrong and "307人" in wrong and len(planted) == 4, str(planted))
+
 # ---------- 4. 接到主程式 ----------
 check("沒有金鑰時不檢查、報告照原樣", fx.enforce_evidence(REPORT, ARTS, EXC)[0] == REPORT)
 keep = fx.API_KEY, fx.call_gemini
