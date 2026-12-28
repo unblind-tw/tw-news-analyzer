@@ -1,5 +1,157 @@
 [
  {
+  "id": "20261228_1845",
+  "date_str": "2026-12-28 18:45",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "柯美蘭 政治獻金",
+  "headline": "Control Yuan Investigates Ko Mei-lan Political Donations, Prompting TPP Backlash",
+  "what_all_sides_report": "The Control Yuan sent a letter to investigate the 2024 legislative election political donations of Ko Mei-lan (柯美蘭). TPP chair Huang Kuo-chang (黃國昌) criticised the move as political targeting and questioned why a family case involving Su Chiao-hui (蘇巧慧) was not investigated. In response, the Control Yuan issued a three-point statement denying political motives and stating that checks are conducted impartially according to established procedures and schedule.",
+  "missed_if_blue_only": "The execution progress and staffing allocation details regarding the Control Yuan's review of one hundred and fifty cases.",
+  "missed_if_green_only": "Ko Mei-lan's question asking how many people the Democratic Progressive Party has investigated and her demand for the Control Yuan to publish complete candidate selection principles.",
+  "nobody_explained": "The discussions did not delve into the statutory prescription periods under the Political Donations Act for unresolved historical cases, nor the ratio between the Control Yuan's actual staffing establishment and the total number of prospective candidates nationwide.",
+  "source_trail": "Mirror Media first reported on 28 December at 00:00 that Ko Mei-lan stated she was being investigated by the Control Yuan and reported Huang Kuo-chang's remarks, after which other outlets followed up throughout the day.",
+  "reliability_verdict": "The Control Yuan issuing an official letter to inspect political donations and the responses from the parties involved are confirmed facts. Whether the action constitutes political targeting remains a matter of political interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "UDN",
+     "TVBS",
+     "Storm Media",
+     "CTWANT",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised Ko Mei-lan's criticism of the timing as suspicious, her question regarding how many Democratic Progressive Party members have been investigated, and Huang Kuo-chang's condemnation of the Control Yuan."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Liberty Times",
+     "Newtalk",
+     "TaiSounds",
+     "FTV News"
+    ],
+    "summary": "Focused on Ko Mei-lan facing investigation over political donations and Huang Kuo-chang's criticism, while highlighting the Control Yuan's formal statements rejecting accusations of political targeting."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "柯美蘭",
+    "en": "Ko Mei-lan",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 9,
+    "green": 9,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "遭查政治獻金…柯美蘭喊「太巧了」 反問監院：民進黨查了幾個？ | 政治 | 要聞",
+    "url": "https://udn.com/news/story/6656/9966826",
+    "time": "2026-12-28 18:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "CTWANT",
+    "outlet_listed": true,
+    "title_zh": "柯美蘭3年前政治獻金遭查引爭議 遭批政治追殺 監察院駁：依法例行查核 | 政治 | CTWANT",
+    "url": "https://www.ctwant.com/article/513368/",
+    "time": "2026-12-28 17:57"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "遭控政治追殺柯美蘭獻金 監察院嚴正聲明",
+    "url": "https://www.mirrormedia.mg/external/setn_1962867",
+    "time": "2026-12-28 15:36"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "柯美蘭遭監院查政治獻金 黃國昌嗆：吃飽太閒？怎不查蘇巧慧家族",
+    "url": "https://newtalk.tw/news/view/2026-12-28/1079005",
+    "time": "2026-12-28 08:18"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "黃國昌轟吃飽太閒查柯美蘭政治獻金 監院斥：排定順序查核 | 政治快訊 | 要聞",
+    "url": "https://www.nownews.com/news/6904343",
+    "time": "2026-12-28 18:21"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Radio Taiwan International (Rti)",
+    "outlet_listed": true,
+    "title_zh": "查核柯美蘭政治獻金遭質疑 監院：去年已排定查核",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1060083",
+    "time": "2026-12-28 16:37"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Ko Mei-lan 補上 (柯美蘭)",
+   "Su Chiao-hui 補上 (蘇巧慧)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-28 18:45"
+ },
+ {
   "id": "20261228_1145",
   "date_str": "2026-12-28 11:45",
   "period": "午報",
