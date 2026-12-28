@@ -1,5 +1,189 @@
 [
  {
+  "id": "20261228_1145",
+  "date_str": "2026-12-28 11:45",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "鄭正鈐 搜索",
+  "headline": "KMT Lawmaker Cheng Cheng-chien Office Searched by Prosecutors",
+  "what_all_sides_report": "The congressional office and Hsinchu service office of KMT legislator Cheng Cheng-chien (鄭正鈐) were searched by investigators directed by the New Taipei District Prosecutors Office. The Legislative Yuan confirmed that it was notified and sent personnel to accompany the search, stating it had no knowledge of the case details due to the principle of non-disclosure of investigations. The case is being investigated under the Anti-Corruption Act.",
+  "missed_if_blue_only": "Cheng Cheng-chien was reported by public media as having been accused in 2025 by Hsinchu dual recall spokesperson Lin Chih-chieh (林志潔) and lead petitioner Tai Chen-po (戴振博) at the Taipei District Prosecutors Office of violating the Anti-Corruption Act.",
+  "missed_if_green_only": "The reporting focus across camps was similar, with no obvious information gap.",
+  "nobody_explained": "The exact case details and alleged amounts involving the six-pronged search and the planned questioning of six defendants had not been further confirmed by prosecutors due to non-disclosure rules, leaving the specific legal provisions and evidence awaiting official explanation.",
+  "source_trail": "The story began on 28 December 2026 at 00:00 when Z.Media, CNEWS, China Times and Mirror Media first broke news of the search of Cheng Cheng-chien's office via flash reports, followed by continuous updates from morning onwards across multiple outlets.",
+  "reliability_verdict": "The search of the legislator's office and service office is a confirmed fact backed by official statements from the Legislative Yuan and the New Taipei District Prosecutors Office. Specific case details and political sparring remain interpretations and political readings based on party stances.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "Storm Media",
+     "CTWANT",
+     "China Review News Agency",
+     "TVBS",
+     "UDN"
+    ],
+    "summary": "Emphasised the investigative actions and the KMT legislative caucus's strong criticism of alleged judicial double standards, highlighting claims that investigators move at lightning speed against the opposition and at turtle speed against the governing party."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Mirror Media",
+     "Liberty Times",
+     "SETN",
+     "Newtalk"
+    ],
+    "summary": "Emphasised the judicial procedures of the search directed by the New Taipei prosecutors and cited the DPP legislative caucus stance that the legislature cannot be placed outside the law as long as statutory procedures are complete."
+   },
+   {
+    "camp": "white",
+    "outlets": [
+     "CNEWS"
+    ],
+    "summary": "Reported comprehensively on the legislature cooperating with procedures, Cheng Cheng-chien stating he will understand the situation, and mentioned the KMT's calls for presumption of innocence and questioning of judicial fairness."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Z.Media",
+     "Radio Taiwan International (Rti)",
+     "Knews",
+     "MNews",
+     "Up Media",
+     "ETtoday"
+    ],
+    "summary": "Reported the search of the legislative study room and Hsinchu service office while detailing past political contribution allegations and complaints against Cheng Cheng-chien."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "林志潔",
+    "en": "Lin Chih-chieh",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "戴振博",
+    "en": "Tai Chen-po",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 85,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 11,
+    "white": 1,
+    "neutral": 7,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "影／立委鄭正鈐國會辦公室遭檢調搜索新竹服務處現場畫面曝光| 法律前線| 社會",
+    "url": "https://udn.com/news/story/7321/9965876",
+    "time": "2026-12-28 11:30"
+   },
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "鄭正鈐辦公室遭檢調搜索 藍黨團批：光速辦在野、龜速辦執政黨",
+    "url": "https://news.tvbs.com.tw/politics/4071467",
+    "time": "2026-12-28 11:15"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "快訊／國民黨立委鄭正鈐辦公室遭檢調搜索 傳新北檢指揮辦案",
+    "url": "https://www.setn.com/news/1962621",
+    "time": "2026-12-28 09:30"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "新北檢清晨突擊！ 今早搜索藍委鄭正鈐國會辦公室",
+    "url": "https://www.mirrormedia.mg/external/mnews_20261228nm004",
+    "time": "2026-12-28 01:26"
+   },
+   {
+    "camp": "white",
+    "outlet": "CNEWS",
+    "outlet_listed": true,
+    "title_zh": "鄭正鈐國會辦公室遭搜索 立院稱不知案情、藍黨團籲無罪推定",
+    "url": "https://cnews.com.tw/174261228a02/",
+    "time": "2026-12-28 00:00"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "藍委鄭正鈐遭搜索！ 檢調赴立院辦公室蒐證",
+    "url": "https://www.knews.com.tw/news/0F49EB2067810E627B448790603D05BF",
+    "time": "2026-12-28 10:36"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Radio Taiwan International (Rti)",
+    "outlet_listed": true,
+    "title_zh": "鄭正鈐辦公室遭搜索 立法院：偵查不公開對案情毫無所悉",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1059981",
+    "time": "2026-12-28 09:38"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lin Chih-chieh 補上 (林志潔)",
+   "Tai Chen-po 補上 (戴振博)",
+   "Cheng Cheng-chien 補上 (鄭正鈐)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-28 11:45"
+ },
+ {
   "id": "20261227_1846",
   "date_str": "2026-12-27 18:46",
   "period": "晚報",

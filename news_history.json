@@ -1,5 +1,295 @@
 [
   {
+    "id": "20261228_1145",
+    "date_str": "2026-12-28 11:45",
+    "period": "午報",
+    "topic": "鄭正鈐 搜索",
+    "article_count": 30,
+    "fulltext_count": 8,
+    "excerpt_count": 9,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 13
+      },
+      "google": 33,
+      "bing": [
+        9,
+        10
+      ],
+      "bing_new": 9,
+      "relevant": 42,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 15,
+      "tried": 12,
+      "page": 8,
+      "summary_only": 1,
+      "fail": {
+        "http_403": 1,
+        "og_only": 2,
+        "timeout": 1
+      }
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 0,
+      "cites": 0,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "report": "### 🎯 本時段焦點政治議題：鄭正鈐 搜索\n**【多方對照事實摘要】**：國民黨立委鄭正鈐國會辦公室及新竹服務處於28日上午驚傳遭新北地檢署指揮調查局兵分多路搜索，全案朝貪汙治罪條例偵辦中；立法院證實檢方依法通知後派員陪同，基於偵查不公開對案情無所悉，而國民黨團則批評司法辦在野迅速、辦執政黨龜速，民進黨團則強調程序完備下國會不置外於法律。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜朝野立委針對檢調搜索立委辦公室與司法程序展開攻防。\n**【當事人表態對照】**：\n- 🟦 鄭正鈐：透過幕僚與媒體回應目前人在台北，將於下午質詢完畢後再行到案了解。\n- 🟦 國民黨立法院黨團：主張司法應公正、勿枉勿縱並依無罪推定辦理，批評檢調辦在野光速、辦執政黨龜速。\n- 🟩 民進黨立法院黨團：表示若法定程序完備，朝野標準應一致，強調國會不置外於法律、尊重司法辦案。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、風傳媒、CTWANT、中國評論新聞、TVBS新聞、聯合新聞網|聚焦檢調搜索動作與國民黨團對司法雙標的強烈抨擊，如TVBS引述藍營「光速辦在野、龜速辦執政黨」說法。|檢調搜索行動帶有政治敏感性，司法標準引發在野黨強烈質疑。|\n|泛綠傾向|鏡週刊、自由時報、三立新聞、Newtalk新聞|強調新北檢指揮搜索的司法程序，並引述民進黨團幹事長莊瑞雄說法「國會不能置外於法律」。|司法偵辦不分政黨且程序完備，在野黨不應以政治口水轉移焦點。|\n|泛白／第三勢力|匯流新聞網|綜合報導立院配合程序、鄭正鈐將了解狀況，並提及藍營呼籲無罪推定與質疑司法不公。|事件應回歸司法程序與無罪推定，同時凸顯社會對司法公正性的疑慮。|\n|公媒／通訊社與商業綜合|zmedia、tw.sports、Rti 中央廣播電臺、知新聞、鏡新聞、美麗島電子報、LIFE 生活網、上報Up Media、震傳媒、ETtoday新聞雲、華視新聞網|客觀報導檢調搜索立院研究室與新竹服務處，並詳細梳理鄭正鈐過往遭指控之政治獻金與告發背景（如知新聞報導）。|事件具體細節尚待釐清，媒體著重於客觀還原搜索事實與過往爭議脈絡。|\n\n- **🔍 同一事實，兩邊怎麼切？**：面對檢調搜索鄭正鈐辦公室，泛藍與公媒陣營（如中時新聞網、TVBS新聞、知新聞）特別凸顯國民黨團「辦藍委迅速、辦綠委龜速」的質疑；泛綠陣營（如自由時報、鏡週刊）則選擇同步凸顯民進黨團「只要程序完備，國會不置外於法律」的立場。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由泛藍與公媒陣營率先掌握突發事件的資訊發布與藍營政治攻防的主導權，泛綠陣營則快速跟進強調司法程序與國會法律適用性，形成突發司法案件的標準朝野攻防格局。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（知新聞等公媒詳細報導了鄭正鈐在2025年曾遭新竹雙罷發言人林志潔、領銜人戴振博到台北地檢署按鈴告發違反《貪污治罪條例》的具體背景，見知新聞報導）。\n- **只看泛綠媒體的受眾盲點**：（本期兩邊報導重點相近，未見明顯資訊落差）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12-28 00:00由zmedia、匯流新聞網、中時新聞網與鏡週刊等原生媒體率先以快訊與深夜報導披露鄭正鈐國會辦公室遭搜索；隨後上午9點起三立新聞、聯合新聞網及各大商業與公媒持續更新新竹服務處現場畫面與各黨團回應。\n- **🔗 真正消息源頭判定**：本波新聞源頭為新北地檢署指揮調查局台北市調查處於28日上午前往立法院青島一館及新竹服務處執行搜索之司法行動，經立法院證實後由各媒體發布。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：檢調此次兵分六路搜索及預計帶回六名被告的確切案由與涉案金額細節，截至報導當下仍因偵查不公開而未獲檢方進一步證實，外界對於具體涉案法條與事證尚待檢調說明。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（20/25分）**：立法院官方聲明、新北地檢署證實指揮辦案及國民、民進黨團幹事長均具名發言。\n  - **跨陣營共識（25/25分）**：搜索事實本身獲得各陣營媒體及立法院官方共同證實，無重大事實出入。\n  - **具體數據與文本（20/25分）**：報導指出兵分6路、帶回6名被告及涉案朝貪污治罪條例偵辦，並提及過往告發背景。\n  - **單一來源風險控管（20/25分）**：雖有部分案情細節來自媒體掌握之「據悉」，但核心搜索行動已獲官方證實。\n  - **查證結論**：檢調搜索立委辦公室與新竹服務處為「已確認事實」，至於涉案具體情節與藍綠陣營的政治口水攻防，則屬於「各黨派基於自身立場之政治解讀與推論」。",
+    "sources": [
+      {
+        "source": "zmedia",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "鄭正鈐國會辦公室遭搜索 藍黨團批：辦藍委迅速、辦綠委龜速 - zmedia",
+        "link": "https://www.zmedia.com.tw/Document/Detail/45856",
+        "time_str": "2026-12-28 00:00",
+        "timestamp": 1798387200.0
+      },
+      {
+        "source": "匯流新聞網",
+        "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+        "title": "鄭正鈐國會辦公室遭搜索 立院稱不知案情、藍黨團籲無罪推定 - 匯流新聞網",
+        "link": "https://cnews.com.tw/174261228a02/",
+        "time_str": "2026-12-28 00:00",
+        "timestamp": 1798387200.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "疑涉貪遭六路搜索國會辦公室 鄭正鈐發聲：「下午質詢完」再到案 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261228001929-260407",
+        "time_str": "2026-12-28 00:00",
+        "timestamp": 1798387200.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "鄭正鈐國會辦公室遭搜索 民進黨團發聲 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1962651",
+        "time_str": "2026-12-28 00:00",
+        "timestamp": 1798387200.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "鄭正鈐被搜！藍黨團喊勿枉勿縱秒鬼轉嗆綠 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1962667",
+        "time_str": "2026-12-28 00:00",
+        "timestamp": 1798387200.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "快訊》鄭正鈐國會辦公室遭搜索 立法院最新發聲：案情毫無所悉 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261228001420-260407",
+        "time_str": "2026-12-28 00:00",
+        "timestamp": 1798387200.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "新北檢清晨突擊！ 今早搜索藍委鄭正鈐國會辦公室 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/mnews_20261228nm004",
+        "time_str": "2026-12-28 01:26",
+        "timestamp": 1798392360.0
+      },
+      {
+        "source": "tw.sports",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "證實鄭正鈐國會辦公室遭搜索！立院：對案情無所悉 - tw.sports",
+        "link": "https://tw.sports.yahoo.com/tv/ftv/%E8%AD%89%E5%AF%A6%E9%84%AD%E6%AD%A3%E9%88%90%E5%9C%8B%E6%9C%83%E8%BE%A6%E5%85%AC%E5%AE%A4%E9%81%AD%E6%90%9C%E7%B4%A2-%E7%AB%8B%E9%99%A2-%E5%B0%8D%E6%A1%88%E6%83%85%E7%84%A1%E6%89%80%E6%82%89-015502147.html",
+        "time_str": "2026-12-28 02:35",
+        "timestamp": 1798396500.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "快訊／國民黨立委鄭正鈐辦公室遭檢調搜索　傳新北檢指揮辦案 - 三立新聞",
+        "link": "https://www.setn.com/news/1962621",
+        "time_str": "2026-12-28 09:30",
+        "timestamp": 1798421400.0
+      },
+      {
+        "source": "Rti 中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "鄭正鈐辦公室遭搜索 立法院：偵查不公開對案情毫無所悉 - Rti 中央廣播電臺",
+        "link": "https://www.rti.org.tw/news?uid=3&pid=1059981",
+        "time_str": "2026-12-28 09:38",
+        "timestamp": 1798421938.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "快訊》藍委鄭正鈐國會辦公室遭搜索 立法院證實：對案情毫無所悉 | 張庭維 | 新聞 - 風傳媒",
+        "link": "https://www.storm.mg/article/11194937",
+        "time_str": "2026-12-28 10:00",
+        "timestamp": 1798423200.0
+      },
+      {
+        "source": "CTWANT",
+        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+        "title": "藍委鄭正鈐辦公室遭搜索　立法院回應了 | 政治 | CTWANT - CTWANT",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45eld3OGlHZWRhUXNudnJSM0NTc1pjbTV0cndRNEc3V21MT0hzcWlVTXJLNzJaV0pnWlJxbGktMVl1Qm5HOHYxVERQYVZsTjTSAVRBVV95cUxQNzdLLTNHbGpJRFpZUHJnVWhkTlFUWmR5MzZnUDdvNFZOX3pXRFFCVzBhSFEzbWxWZUVMWm13dnVUNUkxUVBhNzRUM09rd1JqZTItdGI?oc=5",
+        "time_str": "2026-12-28 10:06",
+        "timestamp": 1798423562.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "國民黨立委鄭正鈐國會辦公室遭搜索 新北檢指揮辦案 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTVd5VThoMmN1LWg2UWxzNURsV2o3RUwwX2tlbDNUVTVVYkJjQ1NJZnBUTVkwRDlqd3ltWllJZDdHdTFuM1JCMnRGN0ZFcWN3VDNiYUYzMVdLWjA?oc=5",
+        "time_str": "2026-12-28 10:08",
+        "timestamp": 1798423680.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "國民黨立委鄭正鈐立院辦公室遭搜索新北檢暫不回應| 社會 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43VHJQemFrWDQzQ2FfRnRuRmUxaXc3cERVRVpucW5BZXVMY25sR1VxQjBWbk1jdEV5Ujh2T1kxdUFUN19MakVsYQ?oc=5",
+        "time_str": "2026-12-28 10:19",
+        "timestamp": 1798424340.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "國民黨鄭正鈐立院辦公室遭搜索 立院：派員陪同 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cDBPb3pqNFVxMjRwb01BYkpudlRkbFE3UEZrNmVhMWZweFRJVUtkeFNGRTN4cXU5UnpBbUFwVnI1empBTURZX3IyTXhETW5KVUtXOWZOQVRwWVk?oc=5",
+        "time_str": "2026-12-28 10:22",
+        "timestamp": 1798424523.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "藍委鄭正鈐“立院”辦公室遭搜索 本人接電話相當錯愕 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ySVE5V1BfVGFzT3NrMFRCUy0zdGVRd19hcWduQ3NDTUxwblIwbkVSeFYwY3BXODRhbmlJWUZCZ04zcjQ0OFlaQTNfa0JoNXZmOFRlT0lma2IyUVc5SFBOSnBR?oc=5",
+        "time_str": "2026-12-28 10:25",
+        "timestamp": 1798424703.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "藍委鄭正鈐遭搜索！ 檢調赴立院辦公室蒐證 - 知新聞",
+        "link": "https://www.knews.com.tw/news/0F49EB2067810E627B448790603D05BF",
+        "time_str": "2026-12-28 10:36",
+        "timestamp": 1798425360.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "鄭正鈐國會辦公室遭搜索 由新北地檢指揮 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHendBSVA5WjVfRDhUVTM0c244YTJvMmhzMk9VQkttVFVPN1ppZnJpb1BxTDBONW84M2tMRnNSMUhDUlliVHVUWTVLanNSU0VXN2E2MnlUQ2o?oc=5",
+        "time_str": "2026-12-28 10:46",
+        "timestamp": 1798425960.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "鄭正鈐國會辦公室遭檢調搜索 立法院證實 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45eUhJQllqYjQ2a1VlUV9VMXpzT3puVmRya3BuNWJNcTAzN3huQ1dhWG56emJMS1ZucDdvMV9XN2tEWk45YXRpUEVHSHpXejNOaEFOc1YtcWRnVFFHV2FWUkM1QVlnLXBRVTk1NUVIa0F1VEFHRkJSa2VR?oc=5",
+        "time_str": "2026-12-28 10:49",
+        "timestamp": 1798426150.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "檢調搜索鄭正鈐辦公室 國民黨團籲司法公正辦案 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Da1RCbGdPVlFpXzBjQXJUTTQtMkdfbFQzSWVWWVZ2cXc5VXRxb1ZXeUtPQnpnUUtxU0ViQ1pLNzloYlRWdFE1dnEtdTlObmlQcERDUmIzTkxrNGRXeEs5eUltSmxLOFZYVXfSAW9BVV95cUxObGJubDNQdFBpcUg1enB1VkYzRmt0Y3pwWEVxLUdjVjhZbUR3ZkZmVkV0NFZlV3YtNWZUa05URkgyanRocUU5QUFxb2NsWHlOVFlkSXBQRHZsV1k1d1A1aHBuTDcteThTWC1obHFTakU?oc=5",
+        "time_str": "2026-12-28 11:02",
+        "timestamp": 1798426932.0
+      },
+      {
+        "source": "LIFE 生活網",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "國民黨立委鄭正鈐辦公室爆「遭搜索」 立院證實 - LIFE 生活網",
+        "link": "https://life.tw/article/國民黨立委鄭正鈐辦公室爆-遭搜索-立院證實-3286141",
+        "time_str": "2026-12-28 11:05",
+        "timestamp": 1798427100.0
+      },
+      {
+        "source": "上報Up Media",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "藍委鄭正鈐辦公室「遭突擊搜索」 立院證實 - 上報Up Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2V3Y3dnhOVUtFakRXNGtGMjktNUFKZ256azkyTTNqZktYTHR3UU1tUlpBRDF5YWV6MGxqSWFhR0pwUE14cUJjX2JHWEZrdmpPd0JpTXlIRjFhZXc?oc=5",
+        "time_str": "2026-12-28 11:05",
+        "timestamp": 1798427100.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "檢調搜索鄭正鈐辦公室 民進黨團：只要程序完備國會不置外法律 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOTFZjTWZONHpjc3hUZ3lsem5XSDcycGZVSWVwanV5X281M1p3QUIxcEd4ckswWW1lcjhLdkkxZ2hQOVZYQWY3ZlQwNnZncVMyZU0tbFVuTUNRWURQSFZIZU1wMXBPYWxvclHSAW9BVV95cUxOb0JFQ01xUWJVanRncFFYTnpvZmVObTYtTkxCQzBLZmdBSjNxOU5fQVNYYkZ3QkZSb1hydDUzNExPYmdzelhibTVrdzZZUEowaVpYSVRDenlXTkVwV1cwc3BLSUI0NmQ2eTBPYXlJQWc?oc=5",
+        "time_str": "2026-12-28 11:05",
+        "timestamp": 1798427108.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "鄭正鈐國會辦公室遭搜索 藍黨團批：辦藍委迅速、辦綠委龜速 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DTlNCM2lJMkxvSUZ6Y1lFc1RWTUhmbDhnY1Vrc2MwVHpGOGx2QXJyWXRDd0FEX3JjZTM1ZEM3bVdBNHROQ1Rnd05hMGx3ZFAwdDdnTzVVU3I0T1k?oc=5",
+        "time_str": "2026-12-28 11:12",
+        "timestamp": 1798427572.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "鄭正鈐辦公室遭檢調搜索 藍黨團批：光速辦在野、龜速辦執政黨 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/politics/4071467",
+        "time_str": "2026-12-28 11:15",
+        "timestamp": 1798427700.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "鄭正鈐國會辦公室遭搜索　綠黨團尊重司法辦案空間：國會不置外法律 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RT1o1aVlQSkhyTVp0V0pqV2EyOHAzN09Ua25VV3NNN2Q4WEhuR2JUZFpRcXFQNHdJNmVZcnJZcy1fWXBfdmlzMUE5bHhKaXRUMjhOSTh6aDUyWW9ZVUHSAUtBVV95cUxNNUVtaFVEVl9QdHctakd4M3lPa2wxTFRKalVyOFc0WUpuWTRnNHZJS1M2eTJuS0U3LWJ6UWgtdElrMU5SQ0RaUWlLZGs?oc=5",
+        "time_str": "2026-12-28 11:22",
+        "timestamp": 1798428120.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "藍委鄭正鈐國會辦公室遭搜索國民黨團批：「光速」辦在野、「龜速」辦綠- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWYy1nMU5QWGpMZFJGb1NWTHF4SzktUHJZZWR6RTNQdGRiTThXLTFiQ2VlWDgxQVFvRVJrbUN3X3hJVi1tNXJ0eS1GRTN5bEpSbzZua09lc1FiZ293bkZ1S282dUFtRUZZdFpsTHJIUEUwdw?oc=5",
+        "time_str": "2026-12-28 11:25",
+        "timestamp": 1798428300.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "鄭正鈐國會辦公室遭搜索　立法院：對案情無所悉 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IZlNGeWdyYUIxSHNkcmRXeV96TmZIVzVqN0JDb3VELW4zX0diX0QyRDdfVmpZSlJvX0FiN2lrSXpFUDNFX3NkRzFtV09udm9VS0NpQnpHRHpnOG9Ub3BRZDliSVNlOWhjX3fSAW9BVV95cUxQc19GalVaZS1MbF9PTEtNX2ZwYnBMN3YzLXN4bEdmSXgtdzJscUtjc3dmdk9FTDJ1cHg1TmFmU0FIemdhNDh1RGoyOGNjSHVncnQyUXFJeXFmanBMYldSSWRYUi0xbU84QXpadzNXTDQ?oc=5",
+        "time_str": "2026-12-28 11:30",
+        "timestamp": 1798428604.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "影／立委鄭正鈐國會辦公室遭檢調搜索新竹服務處現場畫面曝光| 法律前線| 社會 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7321/9965876",
+        "time_str": "2026-12-28 11:30",
+        "timestamp": 1798428646.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "鄭正鈐國會辦公室遭搜索 許宇甄酸：辦在野黨快速、辦執政黨龜速 - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAydWJRR3RFaFJQcU5pdWxhWmVmTmFWaC1aWlhIdHNEVDMzaFB3UTE5QUdCQnNhUGNIN0E3R3FLLTNJQjJXeVZDaHY0TVJweUh2NUJibkJBNGRyem8?oc=5",
+        "time_str": "2026-12-28 11:35",
+        "timestamp": 1798428900.0
+      }
+    ]
+  },
+  {
     "id": "20261228_0745",
     "date_str": "2026-12-28 07:45",
     "period": "早報",
@@ -7628,245 +7918,6 @@
         "link": "https://www.taiwannews.com.tw/zh/news/6490427",
         "time_str": "2026-12-18 17:39",
         "timestamp": 1797586740.0
-      }
-    ]
-  },
-  {
-    "id": "20261218_1145",
-    "date_str": "2026-12-18 11:45",
-    "period": "午報",
-    "topic": "普發一萬",
-    "article_count": 26,
-    "fulltext_count": 8,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "google": 34,
-      "bing": [
-        8,
-        10
-      ],
-      "bing_new": 11,
-      "relevant": 26,
-      "dropped": 19,
-      "relevance": "rule",
-      "fetchable": 13,
-      "tried": 9,
-      "page": 8,
-      "summary_only": 0
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：普發一萬\n**【多方對照事實摘要】**：行政院於116年度總預算編列2,357億元普發每人1萬元，總統賴清德與行政院力拚農曆年前發放，前提為總預算須在2027年1月5日前三讀通過，並於1月20日前總統公布，最快1月26日首批入帳；在野黨則建議依《預算法》先行動支預算，但財政部與主計總處持保留態度希望總預算整體審議。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜執政黨力守總預算期程，在野黨則拋出預算先行動支方案。\n**【當事人表態對照】**：\n- 🏛️ 賴清德：呼籲立法院加快總預算審查，若進度延宕將嚴重影響各項政策與公共建設推動時程。\n- 🟦 林德福：建議依《預算法》第54條由立法院同意普發預算先行動支免予凍結，以提早啟動發放。\n- 🏛️ 莊翠雲：希望總預算於明年1月5日前通過，讓民眾在農曆春節前領到普發現金1萬元。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|風傳媒、TVBS新聞網、聯合新聞網、經濟日報|強調立委林德福建議依《預算法》第54條讓普發預算先行動支免予凍結，並指出總預算若延宕恐影響年前領現（見聯合新聞網、風傳媒報導）。|執政黨總預算卡關非不可解，若行政部門願意接受立委建議先行動支即可解套。|\n|泛綠傾向|鏡週刊Mirror Media、Newtalk新聞、三立新聞、自由財經|聚焦總統賴清德呼籲立法院加快總預算審查，並轉述民進黨團評估要在1月5日前三讀「看起來很困難」（見Newtalk新聞、今周刊報導）。|普發一萬能否在農曆年前入帳的關鍵在於立法院審查效率，延宕責任在於在野黨。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、東森新聞、TEEPR 亮新聞、Marie Claire 美麗佳人、今周刊、聚財網、FTNN 新聞網|詳細整理普發一萬的5種領取方式、時程條件（1月5日三讀、1月20日公布、1月26日首批入帳）與地方加碼資訊（見Marie Claire、TVBS、NOWnews報導）。|提供客觀時程與辦理程序，提醒民眾注意各項法定條件與防詐重點。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對總預算卡關與農曆年前能否發放，綠營媒體（如 Newtalk新聞）強調賴清德呼籲立院加速審查、黨團評估期程困難；泛藍媒體（如 聯合新聞網、風傳媒）則強調國民黨立委林德福提出依《預算法》第54條先行動支的解方，凸顯行政部門若有意願可提前發放。\n\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實呈現財政部規劃的關鍵日期與立法院審查進度。\n\n**🧭 風向總評**：本期議題主導權由朝野雙方拉鋸，綠營藉由總統府與黨政高層發聲定調時程死線在立院；藍營則透過立委質詢提出預算先行動支的法源建議，形成「程序延宕責任歸屬」的輿論攻防。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營與公媒報導提及民進黨中常會中總統賴清德強調總預算案涵蓋國家經濟韌性與國防預算等多重施政項目，不只普發一萬一項，見Newtalk新聞、今周刊報導）。\n- **只看泛綠媒體的受眾盲點**：（藍營與公媒報導提及國民黨立委林德福主張比照115年度718億元新興計畫預算提前動支的前例，並建議普發預算免予凍結，見風傳媒、聯合新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由 Marie Claire 美麗佳人於 2026-12-15 05:34 發布普發一萬時程與條件整理；隨後 NOWnews、TVBS 於當日跟進最新進度；12月16日立法院財委會質詢後，聯合新聞網、Newtalk、今周刊與 TVBS 擴大報導立委建議先行動支及民進黨中常會賴清德談話；12月17日至18日各家媒體持續針對總預算死線與地方加碼進行追蹤報導。\n- **🔗 真正消息源頭判定**：源自行政院與財政部先前公布之116年度總預算編列規劃，以及立法院財政委員會公開質詢與民進黨中常會轉述內容。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在政治口水與時程攻防中，較少深入探討若未能在1月5日前三讀通過，後續若進入春節後才完成三讀，實際各項系統整備與郵局、ATM領現的法定作業時間將如何具體遞延。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自財政部長莊翠雲、總統賴清德及立委林德福等具名官員與民代發言。\n  - **跨陣營共識（23/25分）**：普發金額、2,357億元預算編列及1月5日三讀關鍵死線獲跨陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導包含明確金額、預算法條與時程規劃，具備具體文本基礎。\n  - **單一來源風險控管（20/25分）**：部分政黨攻防與黨團內部評估依據引述說法，但整體時程有官方公開說法對照。\n  - **查證結論**：財政部規劃時程、預算金額與立委質詢建議屬於「已確認事實」，而農曆年前能否如期發放則屬於「政治協商與審查進度之推論」。",
-    "sources": [
-      {
-        "source": "Marie Claire 美麗佳人",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "普發一萬什麼時候領？最快2027年這天入帳，最新進度一次看 - Marie Claire 美麗佳人",
-        "link": "https://www.marieclaire.com.tw/lifestyle/news/97687",
-        "time_str": "2026-12-15 05:34",
-        "timestamp": 1797284040.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "普發一萬最新進度！領取3000元今12/15截止 賴清德催審拚年前發 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6900873",
-        "time_str": "2026-12-15 13:36",
-        "timestamp": 1797312960.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "普發一萬何時領？最快1/26入帳、ATM與郵局領現時間及資格一覽 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/life/4065664",
-        "time_str": "2026-12-15 16:43",
-        "timestamp": 1797324180.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "普發一萬最新進度！每人6000元加碼 新竹市府通過追加預算送議會 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6901192",
-        "time_str": "2026-12-16 11:19",
-        "timestamp": 1797391140.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "政院版本普發一萬何時可以領？立委建議提先動支預算 - 聯合新聞網",
-        "link": "https://udn.com/news/story/7243/9943747",
-        "time_str": "2026-12-16 14:23",
-        "timestamp": 1797402180.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "綠評農曆年前普發一萬有困難 賴清德：立法院要加快總預算審查 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-16/1077321",
-        "time_str": "2026-12-16 15:25",
-        "timestamp": 1797405900.0
-      },
-      {
-        "source": "今周刊",
-        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
-        "title": "普發一萬延後？農曆年前普發現金、總預算還躺立院委員會…賴清德呼籲加快審查、綠黨團為何喊難？ - 今周刊",
-        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612160078/",
-        "time_str": "2026-12-16 16:36",
-        "timestamp": 1797410160.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "藍委喊先普發一萬 財政部、主計總處：總預算一起過較好 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4066059",
-        "time_str": "2026-12-16 17:29",
-        "timestamp": 1797413340.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
-        "title": "普發1萬春節恐領嘸？賴清德喊話：儘速審查總預算 - 東森新聞",
-        "link": "https://news.ebc.net.tw/news/politics/585928",
-        "time_str": "2026-12-16 21:41",
-        "timestamp": 1797428460.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "普發一萬能先發？財長、主計總處這樣說 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1957007",
-        "time_str": "2026-12-17 00:00",
-        "timestamp": 1797436800.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "普發1萬農曆年前入帳有變數？行政院喊話：立法院加速總預算審查進度 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51cXA1ME9wRlQ1S1hkdUlEMnBfeTA3SnZDbE5kUXFDNWtDWkRraU5hclY1b0xjbWRnTllYbVVmbUF6OW5fdzNJLdIBTEFVX3lxTFBhV3JCVzlDeUZqTzBXVS1qbnhhMmNKTUhqY2Fpd29XcllyOEh2bmZlQWRtSFl5NkNBT0dyaDB3OVZEZFZHSGE3RklWcjE?oc=5",
-        "time_str": "2026-12-17 13:29",
-        "timestamp": 1797485340.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "行政院不副署老農津貼1.5萬元修法 改採「這方式」發1萬：依法執行不限於法律 | 劉庭宇 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42LUNRdHZ5c1hoREFWR2dFSWhjYnRSckoyT2hGckxhamVTMldVOTJIbjhocGk3Rk1oZkRvSUFseEpWcFd2MGFZeFZ6dXFIdw?oc=5",
-        "time_str": "2026-12-17 13:29",
-        "timestamp": 1797485340.0
-      },
-      {
-        "source": "自由財經",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台股跌跌不休影響明年普發1萬？行政院回應了 - 自由財經",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fUG5KRHNCVWRUYW5WYlJpb2hzQlpMT3AtcXAyZ1ZVazZFX3BNbTZ2U0FFbHRCd0FITzFKOFpHVnVvVm5HeUhZd0F2c09fUEJTTV9KUWotV01rVkJjNlNZ0gFkQVVfeXFMTkhldDBTMGdEQjd6enRmWWFzWFJLTmp2WG5TRVk1ZzRrdFZjQS14alJWa1dzNmxUQllTdGtxNFBmTDRrU1BYbTRkZ1FndlRGSE4yZDF0SUV5UW1UYWlNNDhxamlsMg?oc=5",
-        "time_str": "2026-12-17 14:03",
-        "timestamp": 1797487402.0
-      },
-      {
-        "source": "聚財網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "台股跌跌不休影響明年普發1萬？行政院回應了 - 聚財網",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IaTV5MGEtdGlMLXFaV1BSODU3bFM4WDVPTzZzNEdYeXNQMlRYZUpBMkJUTnZVa0F6X09zbHpFZFFOZ1Z0eVNaODNnZHI?oc=5",
-        "time_str": "2026-12-17 14:12",
-        "timestamp": 1797487926.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "幫領普發1萬卻暗槓！嘉義男下場曝光 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzTkw1UVgyejByNGNNZEZBMTVGbTZNY0Q0MEJDbzNybnJQR1JRaEZnUUNGS29vcTlOLXFsakNyZUQyMEZ6YW5GOExobThvUGdmdlFNa2JPbEg4Ynk2?oc=5",
-        "time_str": "2026-12-17 15:32",
-        "timestamp": 1797492720.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "商業綜合／網路內容媒體",
-        "title": "台股重挫「普發1萬」會跳票？行政院回應了 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSlZodWJCelZmVVBjeEQ2X1VIZU56ejBpQjd5bFVjTlpHYmtsUEhoWVIyQWVBQ3VRZ0txc1Fsa2VLMktmVFNPdWNvaXJHcmRZVjFhYy01WlB2TThQN1NQYkxRcmFjUWpfSkJyNTVqMFR0N1dSSDJ0NFVEQ3lTaDlJcXhn?oc=5",
-        "time_str": "2026-12-17 15:44",
-        "timestamp": 1797493497.0
-      },
-      {
-        "source": "TEEPR 亮新聞",
-        "bias_tag": "商業綜合／網路內容媒體",
-        "title": "春節「普發1萬」恐泡湯？賴清德說話了 - TEEPR 亮新聞",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORllGT0k1LWhwY2dzb2w0eUMwbGJMVDVmWnowOHNUckJnM1VZTDdLWFdBMVRiWUliaFZoSDBuVmVXZXMzUFVrS0IwX0laYjFjM3VjaXJlcERQU1hKRmk1VF9ibXpKZzdXbzNWT3IzVVpCbVNfSG9Vak5LZ09YWElCdlVR?oc=5",
-        "time_str": "2026-12-17 17:01",
-        "timestamp": 1797498110.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "總統府公布紅包袋！普發一萬紅包還卡在立院 府：盼盡速完成總預算三讀 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-18/1077664",
-        "time_str": "2026-12-17 21:14",
-        "timestamp": 1797513240.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "全國普發一萬來了！行政院宣布最快入帳時間「郵局ATM領現時程曝」，5地區加碼最高多領10000元 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTW9ZTWlGX1ltQ3d4M1Y3NlBLNEQ5dXN2V0U3cXFKZWgwZ24yUHVtSmlsTUFHMjdCOFlHM1d5ZjVnQ3dFODZOcHNHMUFLcm5h?oc=5",
-        "time_str": "2026-12-18 08:30",
-        "timestamp": 1797553800.0
-      },
-      {
-        "source": "東森新聞",
-        "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
-        "title": "農曆年前「普發1萬」有變數？ 行政院揭關鍵時程 - 東森新聞",
-        "link": "https://news.ebc.net.tw/news/politics/586196",
-        "time_str": "2026-12-18 08:35",
-        "timestamp": 1797554100.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "全民普發1萬農曆年前能入帳嗎？財長曝2關鍵日期！5大領取方式、ATM領現時程、 資格期限一次看 - 風傳媒",
-        "link": "https://www.storm.mg/lifestyle/11191761",
-        "time_str": "2026-12-18 09:00",
-        "timestamp": 1797555600.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "全國普發一萬現金來了！行政院公布入帳時間「ATM郵局領現時程曝」，5地區加碼最高再領10000元 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fYlBnM2U4VS0zZ0l1WDlONmo4WlpIbzJmbTNJYklhZVo4X0UwcS00a3VzSnVZdUZuVG5kQ0tILVh5cGJmSFFWamNydXhuMm5i?oc=5",
-        "time_str": "2026-12-18 09:00",
-        "timestamp": 1797555600.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "鄉民監察院／普發2萬不要、1萬卻急著發！葉元之轟民進黨：這標準怎麼那麼奇怪 - FTNN 新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sM2VoeDYzS1hKbmNsRXNvM0ExZy1QSWRnbEJjN2ZYVFJjU3ZWOF9KczlmYzV1RzZqQm1zajNwdktJX004eHhzY2JwYw?oc=5",
-        "time_str": "2026-12-18 10:38",
-        "timestamp": 1797561480.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "總統府紅包袋來了！普發1萬何時發？府揭「關鍵死線」向立院喊話 | 政治快訊 | 要聞 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MUXBmQnFFTmV3MGJQS3NWakdwalkxTGZpQjZPdlFYMFU5ZmRFTHhaaWk1M2JkRjRfYXpubmZYTC1uR2d0UlNKS2lrRGY?oc=5",
-        "time_str": "2026-12-18 10:49",
-        "timestamp": 1797562151.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "農曆年前普發一萬？府：盼立院速審總預算 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yTzZwakthMTBqdjlEc0tlXzVDbzlMOW40UFk0ckxTVzFqdXpYbml6VGtvMXR0b1ptUFZVMmlHZHlqc1BZcHFRa185Mzc2WUR3b1JZdk5WUkV6LUI0?oc=5",
-        "time_str": "2026-12-18 11:33",
-        "timestamp": 1797564780.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "拚春節前普發1萬元　總統府盼總預算明年1月5日前三讀 - 經濟日報",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41eDVsY2hWV09fTVgxVTMtZHZxMERLWUE2Y2ZWOHQ2bERxcnFKVkxZSlVmNUYwVW05NHZiTU9ENHlZMXdOaHNyVDVuc09VMy1lUTVldS16Z3JSNEFVVzFORHcyT3dDdWtRTHRic3BBaGlUbDZ2a2F6VlVzZ9IBX0FVX3lxTE5yT2JiUERPclJpSlJvT25SX3J3eUY2WFdwaFpoOFBNSVE3VHZLNzQ2elVhUzYwZkdfaDJTOTlPOE9vVHJHblB4aEZPMF9Ld2t1N1lUUWlsUlpXVklLLU5j?oc=5",
-        "time_str": "2026-12-18 11:37",
-        "timestamp": 1797565029.0
       }
     ]
   }
