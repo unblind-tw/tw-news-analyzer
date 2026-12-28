@@ -125,6 +125,8 @@ def _marked(sent):
 def _needs_evidence(sent, head=""):
     if "拼圖" in head:  # 「缺失拼圖」寫的是沒有人講的事，本來就沒有原句；裡面的引述、出處、數字仍要查
         return bool(_cites(sent) or _marked(sent) or grounding._numbers(sent) or SPEECH_RE.search(NOT_SAID_RE.sub("", sent)))
+    if "無相關內容可供檢視" in sent:  # 提示詞規定的固定說明：某陣營本期沒有報導
+        return False
     return bool(_cites(sent) or SPEECH_RE.search(sent) or _marked(sent))
 
 

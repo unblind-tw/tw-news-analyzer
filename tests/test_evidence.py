@@ -117,7 +117,7 @@ def dodge(prompt):
 
 
 rep_d, inf_d = ev.enforce(REPORT, ARTS, EXC, dodge, fx.same_outlet, fx.PEOPLE_PARTY)
-check("AI 用「屬於評論」帶過：只把那幾句再問一次", len(seq) == 2 and inf_d["asked_again"] == 1 and "評論員譏諷「熱臉貼冷屁股」" in rep_d
+check("AI 用「屬於評論」帶過、或數字不在根據裡（300人）：只把那幾句再問一次", len(seq) == 2 and inf_d["asked_again"] == 2 and "評論員譏諷「熱臉貼冷屁股」" in rep_d
       and "江和樹" not in rep_d)
 check("「（見鏡週刊）」沒寫報導也算出處", ev._cites("甲（見鏡週刊）。乙（見三立新聞、民視報導）") == ["鏡週刊", "三立新聞", "民視"])
 U = {"where": "stance", "head": "江和樹", "text": "絕不考慮退讓，要求對方先道歉。"}
@@ -236,6 +236,7 @@ check("「不滿…並表示」不算沒人說", len(ev.parse(gap + "王大明�
 for t in ("- **🟦 王大明**：反對預算案通過", "🟦 王大明：反對預算案通過", "• 🟨 王大明：反對預算案通過", "- ⚖️ 王大明：反對預算案通過"):
     r = "**【當事人表態對照】**：\n" + t + "\n\n---"
     check(f"表態各種寫法都查：{t[:9]}", [u["head"] for u in ev.parse(r)[1]] == ["王大明"] and ev.render(ev.parse(r)[0]) == r)
+check("「某陣營無相關報導」的固定說明不查", not ev.parse("- **只看泛藍媒體的受眾盲點**：本次收集到的泛綠報導尚無相關內容可供檢視（見各陣營無相關報導）。")[1])
 check("內容提到「跨陣營共識」照樣查", len(ev.parse("**【多方對照事實摘要】**：藍綠達成跨陣營共識，王大明表示有300人。")[1]) == 1)
 seq3 = []
 rep_n, _ = ev.enforce(REPORT, ARTS, EXC, lambda p: (seq3.append(p), json.dumps({"units": [x for x in json.loads(fake(REPORT))["units"] if len(seq3) > 1 or x["speaker"] != "温宗諭"]}))[1], fx.same_outlet, fx.PEOPLE_PARTY)
