@@ -1,0 +1,310 @@
+{
+ "id": "20261229_1846",
+ "date_str": "2026-12-29 18:46",
+ "period": "晚報",
+ "topic": "立委補選",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 6,
+ "fetch_stats": {
+  "google": 35,
+  "bing": [
+   7,
+   8
+  ],
+  "bing_new": 13,
+  "relevant": 48,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 13,
+  "tried": 8,
+  "page": 6,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true,
+  "blindspot_left": [
+   "寫「本期泛藍報導較少提及民進黨協調小組決策過程中，經徵詢台中市長何欣純意見後才由黨主席賴清德拍板的完整程序說明（見中央社報導」，但同陣營的TVBS新聞網有報「協調小組、經徵詢台中市長何欣純意見後、黨主席賴清德」"
+  ]
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 5,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 13,
+  "removed": [
+   {
+    "where": "summary",
+    "text": "民進黨立委補選徵召提名協調小組建議徵召台中市劉方慈、彰化縣吳音寧、雲林縣蘇治芬、嘉義縣翁章梁、嘉義市曾錦源、台南市王義川、高雄市高閔琳等7人，名單將送交30日中",
+    "why": "根據的報導沒有這個數字：7人"
+   },
+   {
+    "where": "blind",
+    "text": "本期泛藍報導較少提及民進黨協調小組決策過程中，經徵詢台中市長何欣純意見後才由黨主席賴清德拍板的完整程序說明（見中央社報導）。",
+    "why": "中央社報導已詳細提及徵詢何欣純意見及賴拍板程序"
+   }
+  ],
+  "asked_again": 2,
+  "fixed": [
+   {
+    "where": "stance",
+    "old": "表態個人支持前議員何明杰，認為劉方慈未入黨且為外部尋找，主張將名單交給總統討論。",
+    "new": "表態個人支持前議員何明杰，認為劉方慈未入黨，主張將名單交給總統討論。"
+   }
+  ],
+  "cite_fixed": 1
+ },
+ "report": "### 🎯 本時段焦點政治議題：立委補選\n**【多方對照事實摘要】**：2026年九合一選後共有8席區域立委出缺，中選會定於2027年3月13日進行補選投票。其中台中市徵召民視主播劉方慈引發黨內正國會中常委陳茂松與基層異音，而國民黨與民眾黨亦陸續布局相關選區。\n**【議題主導陣營】**：🟩 綠營主導戰場｜公布7席立委補選徵召名單引發跨陣營關注\n**【當事人表態對照】**：\n- 🟩 劉方慈：證實接獲徵召電話，坦言既意外又感恩，目前正以正向、積極、謹慎態度評估中。\n- 🟩 鄭光峰：針對高雄立委補選尊重黨中央徵召決定，表示「成功不必在我」，將繼續努力。\n- 🟩 陳茂松：表態個人支持前議員何明杰，認為劉方慈未入黨，主張將名單交給總統討論。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n- 泛藍傾向 | 聯合新聞網、UDN、中時新聞網、工商時報、TVBS新聞網、經濟日報、風傳媒、TVBS新聞、中國評論新聞 | 聚焦綠營內部對於徵召非黨員主播劉方慈的雜音與正國會的反彈，引述資深黨員憂心「心臟真大顆」（見聯合新聞網報導） | 民進黨提名未經黨內充分討論且空降政治小白，恐難以應付基層選戰\n- 泛綠傾向 | 自由時報、三立新聞 | 強調民進黨協調小組提出的補選名單與人選表態，引述王義川喊出「全力以赴」面對不容易的選舉（見三立新聞報導） | 執政黨積極布局立委補選，人選展現團結與承擔態度\n- 公媒／通訊社與商業綜合 | 今周刊、中央社、知新聞、華視新聞網、ETtoday新聞雲、壹蘋新聞網、鏡新聞 | 平實報導中選會期程與民進黨協調小組建議名單，引述中央社報導經徵詢台中市長何欣純意見後由賴清德拍板（見中央社報導） | 補選時程已定且執政黨提名程序經黨政高層協調拍板定案\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對民進黨台中市立委補選徵召民視主播劉方慈一事，泛藍媒體如聯合新聞網與TVBS新聞網強調黨內正國會中常委陳茂松反對、未入黨以及基層擔憂缺乏選舉經驗（見聯合新聞網報導）；泛綠媒體如自由時報則同時報導基層基於勝選考量允全力輔選並提及部分抱怨（見自由時報報導）；公媒與商業綜合如中央社則詳細還原協調小組討論過程與經徵詢台中市長何欣純意見後由黨主席賴清德拍板的決策程序（見中央社報導）。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n本時段議題設定權由執政黨民進黨公布7席立委補選建議名單主導，泛藍媒體聚焦於黨內派系異音與空降人選的爭議，公媒與通訊社則側重於選務時程與決策程序的完整還原。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次沒有找到能對照報導原文的資訊落差，因此不列。\n- **只看泛綠媒體的受眾盲點**：本期泛綠報導較少深入報導黨內正國會中常委陳茂松公開質疑劉方慈未入黨且未經基層討論的具體批評（見TVBS新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月28日深夜由今周刊率先報導民進黨立委補選將爆黑馬徵召劉方慈；29日清晨起聯合新聞網、工商時報、TVBS新聞網等泛藍與財經媒體陸續跟進報導台中與其他選區布局；29日白天中央社與自由時報等公媒及綠媒發布協調小組開會結果與當事人回應。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自民進黨立委補選徵召提名協調小組於2026年12月29日召開會議後對外公布的建議徵召名單與黨內人士轉述。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營多聚焦於民進黨的徵召名單與黨內人事爭議，較少提及立委補選投票率通常較低對候選人動員能力的實際考驗，以及民眾黨與國民黨在各該選區的具體提名整合進度。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自民進黨協調小組成員陳培瑜、中常委陳茂松及當事人劉方慈、鄭光峰等人之具名發言與報導。\n  - **跨陣營共識（23/25分）**：補選時程與民進黨建議徵召名單獲各大陣營媒體共同報導與證實。\n  - **具體數據與文本（22/25分）**：報導包含中選會發布的登記與投票具體日期，以及各選區擬徵召人選。\n  - **單一來源風險控管（20/25分）**：部分台中選區內幕轉述依賴與會人士匿名說法，但已有多家媒體交叉印證。\n  - **查證結論**：中選會立委補選時程與民進黨建議徵召7人名單為已確認事實；至於黨內派系協調過程與地方基層反應則屬於政治評論與各方立場表達。",
+ "sources": [
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "8席立委補選爆黑馬！民視美女主播劉方慈證實接獲徵召，民進黨30日拍板…對決民眾黨吳皇昇？ - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612290021/",
+   "time_str": "2026-12-28 22:05",
+   "timestamp": 1798466700.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "民進黨拍板7席立委補選！劉方慈、吳音寧、王義川入列…陳茂松怒轟「別假了」？ - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612290048/",
+   "time_str": "2026-12-29 03:07",
+   "timestamp": 1798484820.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰化第四選區立委補選 綠營鎖定兩人、吳音寧還沒接獲通知 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7325/9969040",
+   "time_str": "2026-12-29 03:14",
+   "timestamp": 1798485240.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "民進黨立委補選七名戰將明拍板 台中擬徵召主播劉方慈現雜音 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20261229701843-430104",
+   "time_str": "2026-12-29 03:22",
+   "timestamp": 1798485720.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "確定了！高閔琳將投入高雄立委補選 對手鄭光峰：成功不必在我 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125103/9969102",
+   "time_str": "2026-12-29 03:44",
+   "timestamp": 1798487040.0
+  },
+  {
+   "source": "TVBS新聞網",
+   "bias_tag": "泛藍／商業綜合傾向",
+   "title": "綠營派「美女主播」戰台中立委補選！周玉蔻酸：推薦人在想什麼 - TVBS新聞網",
+   "link": "https://news.tvbs.com.tw/politics/4072363",
+   "time_str": "2026-12-29 04:08",
+   "timestamp": 1798488480.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民進黨派女主播出戰台中立委補選？資深黨員憂：心臟真大顆 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125103/9969179",
+   "time_str": "2026-12-29 04:11",
+   "timestamp": 1798488660.0
+  },
+  {
+   "source": "中央社",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "劉方慈獲綠徵召補選立委 徵詢何欣純意見、賴清德拍板 - 中央社",
+   "link": "https://www.cna.com.tw/news/aipl/202612290265.aspx",
+   "time_str": "2026-12-29 04:12",
+   "timestamp": 1798488720.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "彰化第四選區立委補選 綠營鎖定兩人、吳音寧還沒接獲通知 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9969040",
+   "time_str": "2026-12-29 04:26",
+   "timestamp": 1798489560.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "嘉市立委補選綠營人選律師曾錦源出線 陳澤嘉婉拒原因曝 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9969222",
+   "time_str": "2026-12-29 04:38",
+   "timestamp": 1798490280.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "王義川戰台南、吳音寧戰彰化！民進黨公布6立委補選人選 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261229003608-260407",
+   "time_str": "2026-12-29 08:36",
+   "timestamp": 1798504560.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "綠營高雄立委補選擬徵召高閔琳 鄭光峰喊尊重：成功不必在我 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261229003812-260407",
+   "time_str": "2026-12-29 09:23",
+   "timestamp": 1798507380.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "賴瑞隆首開市政會議喊「鎖緊螺絲」 立委補選尊重賴清德徵召 - 知新聞",
+   "link": "https://www.knews.com.tw/news/FCBBE9C79DA065C7AD2CD8C99465F171",
+   "time_str": "2026-12-29 10:45",
+   "timestamp": 1798512300.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "民進黨立委補選名單出爐！ 台中確定徵召主播劉方慈出戰- 政治 - 華視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPSUg3ZHZxOVFYcTZLQ3VfLTk1NEZqZEozdUw3NXF2VU5sY0ZUTUhEbjgtTjlqV2ZfY0psaV91S2xIRjRrak1XUk9hWDdqdE9YNWx1NjNtTHZsUWYzZ240cFZ1Z19kaHBZcmFoUmJiSkZ6dw?oc=5",
+   "time_str": "2026-12-29 16:50",
+   "timestamp": 1798534200.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "綠擬提名劉方慈補選立委 正國會有意見：突然丟個媒體人就要選立委 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xb0dJbURlM1B0Z3l1TmVVLXpsd1ZOWlQ2WU12cERJYV8zeS1TdW4tOTJNcU9ROF9lMjlqRzBycXZBSUFRN3hvb3ZLSWRNRXZwbjdURC1CcXjSAVhBVV95cUxOcW9HSW1EZTNQdGd5dU5lVS16bHdWTlpUNllNdnBESWFfM3ktU3VuLTkyTXFPUThfZTI5akcwcnF2QUlBUTd4b292S0lkTUV2cG43VEQtQnF4?oc=5",
+   "time_str": "2026-12-29 16:54",
+   "timestamp": 1798534452.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "賴清德拍板！民進黨立委補選7人名單出爐 劉方慈、蘇治芬、王義川、吳音寧入列 | 羅立邦 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PMjB1WE8zR01NTWdoT2FGMUxhci11Z1VaVG14TFMxcXNUZ3JnZGRvMWJJUTAxd2FGNmZoUFctdEI4ZW5qZDdzR19ORjlmdw?oc=5",
+   "time_str": "2026-12-29 17:01",
+   "timestamp": 1798534860.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "彰化立委補選三腳督成形！綠營推黑馬吳音寧　藍白布局全曝光 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lOXRYbEoyeU9FTGtsUVpZSHV0czQ2MURhNXlqYmxuRVlmcWFNYk1Oa1VtdmRUa2NyR0JYbzhSd3g3c01qcEtEOWFibXVnVkV1T3JGb04yWVFFMy1tYlHSAUtBVV95cUxOeVdjVlZPMnNzWWdaWDFDVTRJeTVQVm42ZGVESEhZRmQ4WWgxQUVndkN2cThNWW5PaW1SVGVQbUVtbkFDQ0paNDFCWFE?oc=5",
+   "time_str": "2026-12-29 17:13",
+   "timestamp": 1798535580.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰化第四選區立委補選 綠營鎖定兩人、吳音寧還沒接獲通知 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YMWFraDhiaDVuQkRTQjFYdWRTa0FBRlFOZVBITmVUTjlRa2t0VXB6TnFSTHBLbjViVS1tQlJENmloS3A0ay02bll3eG5GTGQ5VEZDM0Vqb1bSAVhBVV95cUxPZ3R0WFJxT1BjZnpMMWN6djZ1cFpEdkhpU2otYWhRM0t1OEc1a0V3VmNfQVhELTJBX0hmalA5NGdYeVRnal81dkZQN0ZMTzdSLXFnVTF6RWhV?oc=5",
+   "time_str": "2026-12-29 17:14",
+   "timestamp": 1798535649.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "2027立委補選懶人包》綠營建議7區人選出爐！8選區藍綠白名單與投票時間一次看 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jTG00ZGFjdFVwZVdmSWFEM0t0bjh2dDlnZ1hqS0FYSWZOWmNhaTNMRTZMeGtFMXlCLVpxUUM0LXFiZEFYZ2dCMTVvcFNmZ2QwWWdF?oc=5",
+   "time_str": "2026-12-29 17:18",
+   "timestamp": 1798535880.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "綠營“立委”補選人馬出爐 王義川戰台南、金門不提人 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xX1YyQUFTMWNsWXBNdWlqTDNCX21sNktfUDVneWdwaU5OM1Qyd2Y4VnpTV0hhREpTVVl3QW9Va2ZWdnkwdmE0SnU1X2k3SHBIN0tjU0NNTW9RelNDUzJRQ2Z3?oc=5",
+   "time_str": "2026-12-29 17:19",
+   "timestamp": 1798535952.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "立委補選　民進黨協調小組建議徵召劉方慈、王義川等7人 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lQ2ZRWlpwYlFJVjRaTHBuS3BPV2pVRkp1TVhYbkF3bE5ETXBGUzZZOEZuWEoyQm1raE0yQldXM0tjNjhrdkx1YzFfaXZsM0dLNjZlaGpKUFFieTRUNVNoeU9yZl9YSEpUWHfSAW9BVV95cUxOV3JLbHM0QXFLV3FlYTJMdW8zd2N5NzhETXNuSGRxY2xMWU90aTZtLXhXTmpWcG5EZXBCVnQ0dks4cnpzX1I4ZVpuSjJGYjFJZUpiN2RGSjJoN3Y3cGdCaG5sZ0FxM3JkZEZlenFLaGc?oc=5",
+   "time_str": "2026-12-29 17:21",
+   "timestamp": 1798536064.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "綠營立委補選「高雄徵召高閔琳」　鄭光峰發聲：成功不必在我 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rZWdEYXJpVUwwdU9aWjVTTE1NLU1nQ3FvYUY2V3J5WjlIYV9CVy1JZjBaZnUzOWptTFRJNmpmMm00dEhlS3JSVWsyaHNsNDRVMFpUelVfRzZfdFJEeUHSAUtBVV95cUxNVEZ3YmxOVDJyV1BEWnQzUUhQQ25aRHJ5VXpzeUdGNFUzcmx6N0NTNVY4LUhCZnlaZktGN2QwLUhRYlAwVUgyTXBBSzQ?oc=5",
+   "time_str": "2026-12-29 17:23",
+   "timestamp": 1798536180.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "立委補選名單｜主播劉方慈出戰台中！8選區藍綠白名單一次看（不斷更新） - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdF9WUXdQRVVQUHFTQldWaE5BaUNiQm03LWNyc1ljYXdfekxyaHVGTWZ2bGJzRXNyNnR5RGVIclNxNGhrczhGOG50ZVUyRXU2eFZ6LU9heXowNlpzYnRGRzd4RjlFbW92U0VFSjdiTnZYdk5QQWp0TndLSHVnS3dGQ2VoOA?oc=5",
+   "time_str": "2026-12-29 17:29",
+   "timestamp": 1798536540.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "高雄立委補選民進黨將徵召高閔琳 鄭光峰：尊重黨中央決定 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53bG9vZmpqY0FWRm1mWHBzRGxWa3ViR1FyU3RIZHBmMVFSNjgxR3VwWXROMWRPM0R2bVIyMzlmZTg3NkxPX25hN3JKUndKMmwxR1BsV042NENKejMxdGxrOHVhX1dmSk8zX3fSAW9BVV95cUxPUFRrWnFKWGtMam5XM3psdWM4RzhEOFpYVlVhZ0wyZFV0bnRTT2JVLWI3UXllZ3B4UmthNXRFYlp3ekZPZVcySEtMRGhKZ2thZ3o2V0x4X2ZnWUxTcHVOSHBwQjFEODFydjFUR2Q1MVE?oc=5",
+   "time_str": "2026-12-29 17:43",
+   "timestamp": 1798537392.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "確定了！高閔琳將投入高雄立委補選 對手鄭光峰：成功不必在我 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbTFuT0hSSlpKYmdiUVllMHczV1htQUVEOFZiSEk2bXB4dVZnaDk3cjMteXU5clZGQmt1d3ZITjJaeUlYcXlHZjBqR0NkQmhKTGY4?oc=5",
+   "time_str": "2026-12-29 17:44",
+   "timestamp": 1798537478.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "民進黨徵召戰台南立委補選　王義川喊「全力以赴」：這是場不容易的選舉 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmTEM3UF9Rand2NnRQelYxRmlWMlhJZmw2Vm8tQXRuOEdkalgyMTYxOV9uMHNxT0p6MFpyaVZ4REhKS241aU5HTtIBTEFVX3lxTE1wZnBjR3BlelpMLWF0aFprc3BFOG9nLXNzQVBEclFBR3ZGRWtRWTM0cmhKN0IxaW1UQVlZSVNpXzVoLWQzMHUtUWRxTTY?oc=5",
+   "time_str": "2026-12-29 18:02",
+   "timestamp": 1798538520.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "民進黨徵召戰台南立委補選　王義川：全力以赴！這是場不容易的選舉 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1OElIeHpxaGYwY0NBeGZJdGZlNlBhQU5OeHJ3aWFVT3JwQUNpT1dNU0QtN1BsdFlhU2xUVnJYUUNWS1hLOFlCeXM2ZXZVUVh5ZDR2ajVWb0x4Nm5xUmfSAUtBVV95cUxPekRPLVAtX2VhTkJhY0ZaRm5WRFI2Xy1zWExNeWZWWUgwZ2t1OXB2aG9VbEYzZjZzU29DVFRSRm11UHFZVkg2eC1XblE?oc=5",
+   "time_str": "2026-12-29 18:08",
+   "timestamp": 1798538880.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "徵召劉方慈參選中市大里太平立委補選 綠基層允全力輔選、也有抱怨不認識 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vVVlpaUZ0bXhTUS1tZ1I0c1JERzk2aUFsOFhKanJUZE54eGhmclEzUWVUSHRSbkdqbUd4M210bWtKWkxPNjNfajZzSXloRVJ6OGtfaGNxSlpLbEhtR09hRXhsNFo5ZERBeWfSAW9BVV95cUxNUjUxaU9VOER3WGFhUElGU0w2MTZ3SnYzWjRsbk44dks3WGJRR29xOWJYU2ZST3p2YWRKWHgtVnEtVDR0bHlsNnd5OGJ3ekZEbXNGNFVjVzczOEJaM0RtVVV0QjNhUXJ3N1I3SEpPWmM?oc=5",
+   "time_str": "2026-12-29 18:10",
+   "timestamp": 1798539036.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民進黨派女主播出戰台中立委補選？資深黨員憂：心臟真大顆 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iUVM0X2U2eFcwREF4OTZvSENObEVOZ3dodjZWaGxxR2lhYjF2aFJ2T21UUVN3Y0Y3NHpWcV9TemdhaEw0QlF2T19sanNnWUxrUmNj0gFYQVVfeXFMTV8zTDRWMjRCWkhMMEI3eDJFbDB4V1hWd1FpWWJ6OFQxWDBtUE5sejZVNTl3N2tsM195RjdlTDBEMkZVM3NJdXI4cU16N0hNdmZmTlZwd3Z1dQ?oc=5",
+   "time_str": "2026-12-29 18:11",
+   "timestamp": 1798539065.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "補選「奇兵」曝！ 賴清德拍板主播劉方慈選台中立委 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUbk0wQXhHUDNLcFVCaDYxWk1faUw3WTFXYVNvRUxTUzg4NU9xLWFESkF0MXpQeTEzMERJdnFaT0xibDNxcVI4dUswLUNiX05xNU1HWjMydXA?oc=5",
+   "time_str": "2026-12-29 18:24",
+   "timestamp": 1798539840.0
+  }
+ ]
+}

@@ -1,5 +1,226 @@
 [
  {
+  "id": "20261229_1846",
+  "date_str": "2026-12-29 18:46",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "立委補選",
+  "headline": "DPP Finalises Seven Legislative By-Election Candidates amid Internal Debate",
+  "what_all_sides_report": "Following the 2026 local elections, the Central Election Commission scheduled legislative by-elections for 13 March 2027 to fill eight vacant seats. The Democratic Progressive Party coordination group proposed candidates for seven of the seats, with decisions finalised by party chair Lai Ching-te (賴清德) after consulting Taichung Mayor Ho Hsin-chun (何欣純). The proposed lineup includes news anchor Liu Fang-chi (劉方慈) for Taichung and Wang Yi-chuan (王義川) for Tainan.",
+  "missed_if_blue_only": "Nothing that could be traced to a source article in this edition",
+  "missed_if_green_only": "Specific criticisms from Faction member and member of the KMT Central Standing Committee Chen Mao-sing (陳茂松) publicly questioning Liu Fang-chi for not being a party member and lacking grassroots discussion.",
+  "nobody_explained": "The practical test of candidate mobilisation capacities posed by typically lower voter turnout in legislative by-elections, and the specific nomination integration progress of the Taiwan People's Party and the Kuomintang in the respective constituencies.",
+  "source_trail": "Business Today first reported on 28 December 2026 that the ruling party was considering Liu Fang-chi, followed by other outlets reporting on the coordination group's recommended list and responses from nominees.",
+  "reliability_verdict": "The election schedule set by the Central Election Commission and the Democratic Progressive Party's proposed list of seven candidates are confirmed facts, whereas party faction coordination processes and local grassroots reactions represent political commentary and individual viewpoints.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "Commercial Times",
+     "TVBS",
+     "Economic Daily News",
+     "Storm Media"
+    ],
+    "summary": "Emphasised internal party resistance to the nomination of non-party member Liu Fang-chi in Taichung, citing concerns from faction members and senior figures over a lack of grassroots and electoral experience."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "SETN"
+    ],
+    "summary": "Emphasised the candidate lineup proposed by the coordination group and responses from nominees, including Wang Yi-chuan stating he would go all out, alongside reports of grassroots support and some local reservations in Taichung."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Business Today",
+     "Central News Agency (CNA)",
+     "Knews",
+     "CTS",
+     "ETtoday",
+     "Nextapple News"
+    ],
+    "summary": "Detailed the election schedule set by the Central Election Commission and the decision-making process of the ruling party coordination group, noting that the nominations were finalised by party chair Lai Ching-te."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "劉方慈",
+    "en": "Liu Fang-chi",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "鄭光峰",
+    "en": "Cheng Kuang-feng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "何明杰",
+    "en": "Ho Ming-chieh",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳茂松",
+    "en": "Chen Mao-sing",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "高閔琳",
+    "en": "Kao Min-lin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳音寧",
+    "en": "Wu Yin-ning",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蘇治芬",
+    "en": "Su Chih-fen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "曾錦源",
+    "en": "Tseng Chin-yuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳澤嘉",
+    "en": "Chen Tse-chia",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳皇昇",
+    "en": "Wu Huang-sheng",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 22,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 16,
+    "green": 4,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "綠營高雄立委補選擬徵召高閔琳 鄭光峰喊尊重：成功不必在我",
+    "url": "https://www.chinatimes.com/realtimenews/20261229003812-260407",
+    "time": "2026-12-29 09:23"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "嘉市立委補選綠營人選律師曾錦源出線 陳澤嘉婉拒原因曝",
+    "url": "https://udn.com/news/story/6656/9969222",
+    "time": "2026-12-29 04:38"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "徵召劉方慈參選中市大里太平立委補選 綠基層允全力輔選、也有抱怨不認識",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vVVlpaUZ0bXhTUS1tZ1I0c1JERzk2aUFsOFhKanJUZE54eGhmclEzUWVUSHRSbkdqbUd4M210bWtKWkxPNjNfajZzSXloRVJ6OGtfaGNxSlpLbEhtR09hRXhsNFo5ZERBeWfSAW9BVV95cUxNUjUxaU9VOER3WGFhUElGU0w2MTZ3SnYzWjRsbk44dks3WGJRR29xOWJYU2ZST3p2YWRKWHgtVnEtVDR0bHlsNnd5OGJ3ekZEbXNGNFVjVzczOEJaM0RtVVV0QjNhUXJ3N1I3SEpPWmM?oc=5",
+    "time": "2026-12-29 18:10"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "民進黨徵召戰台南立委補選 王義川喊「全力以赴」：這是場不容易的選舉",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmTEM3UF9Rand2NnRQelYxRmlWMlhJZmw2Vm8tQXRuOEdkalgyMTYxOV9uMHNxT0p6MFpyaVZ4REhKS241aU5HTtIBTEFVX3lxTE1wZnBjR3BlelpMLWF0aFprc3BFOG9nLXNzQVBEclFBR3ZGRWtRWTM0cmhKN0IxaW1UQVlZSVNpXzVoLWQzMHUtUWRxTTY?oc=5",
+    "time": "2026-12-29 18:02"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "賴瑞隆首開市政會議喊「鎖緊螺絲」 立委補選尊重賴清德徵召",
+    "url": "https://www.knews.com.tw/news/FCBBE9C79DA065C7AD2CD8C99465F171",
+    "time": "2026-12-29 10:45"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "劉方慈獲綠徵召補選立委 徵詢何欣純意見、賴清德拍板",
+    "url": "https://www.cna.com.tw/news/aipl/202612290265.aspx",
+    "time": "2026-12-29 04:12"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "flagged",
+   "issues": [
+    "[missed_if_green_only] 「Specific criticisms from Faction member and member of the KMT Central Standing Committee Chen Mao-sing publicly questioning Liu Fang-chi for not being a party member and lacking grassroots discussion.」：Chen Mao-sing is a DPP faction (Normal Committee / 正國會) member, not a member of the KMT Central Standing Committee, violating rule 7 and 2. Additionally, the field does not correctly restate its Chinese source paragraph (rule 6)."
+   ]
+  },
+  "zh_names_added": [
+   "Liu Fang-chi 補上 (劉方慈)",
+   "Chen Mao-sing 補上 (陳茂松)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Ho Hsin-chun 補上 (何欣純)",
+   "Wang Yi-chuan 補上 (王義川)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-29 18:46"
+ },
+ {
   "id": "20261228_1845",
   "date_str": "2026-12-28 18:45",
   "period": "晚報",

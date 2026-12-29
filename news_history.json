@@ -1,5 +1,315 @@
 [
   {
+    "id": "20261229_1846",
+    "date_str": "2026-12-29 18:46",
+    "period": "晚報",
+    "topic": "立委補選",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 6,
+    "fetch_stats": {
+      "google": 35,
+      "bing": [
+        7,
+        8
+      ],
+      "bing_new": 13,
+      "relevant": 48,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 13,
+      "tried": 8,
+      "page": 6,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true,
+      "blindspot_left": [
+        "寫「本期泛藍報導較少提及民進黨協調小組決策過程中，經徵詢台中市長何欣純意見後才由黨主席賴清德拍板的完整程序說明（見中央社報導」，但同陣營的TVBS新聞網有報「協調小組、經徵詢台中市長何欣純意見後、黨主席賴清德」"
+      ]
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 0,
+      "cites": 5,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "evidence": {
+      "mode": "enforce",
+      "units": 13,
+      "removed": [
+        {
+          "where": "summary",
+          "text": "民進黨立委補選徵召提名協調小組建議徵召台中市劉方慈、彰化縣吳音寧、雲林縣蘇治芬、嘉義縣翁章梁、嘉義市曾錦源、台南市王義川、高雄市高閔琳等7人，名單將送交30日中",
+          "why": "根據的報導沒有這個數字：7人"
+        },
+        {
+          "where": "blind",
+          "text": "本期泛藍報導較少提及民進黨協調小組決策過程中，經徵詢台中市長何欣純意見後才由黨主席賴清德拍板的完整程序說明（見中央社報導）。",
+          "why": "中央社報導已詳細提及徵詢何欣純意見及賴拍板程序"
+        }
+      ],
+      "asked_again": 2,
+      "fixed": [
+        {
+          "where": "stance",
+          "old": "表態個人支持前議員何明杰，認為劉方慈未入黨且為外部尋找，主張將名單交給總統討論。",
+          "new": "表態個人支持前議員何明杰，認為劉方慈未入黨，主張將名單交給總統討論。"
+        }
+      ],
+      "cite_fixed": 1
+    },
+    "report": "### 🎯 本時段焦點政治議題：立委補選\n**【多方對照事實摘要】**：2026年九合一選後共有8席區域立委出缺，中選會定於2027年3月13日進行補選投票。其中台中市徵召民視主播劉方慈引發黨內正國會中常委陳茂松與基層異音，而國民黨與民眾黨亦陸續布局相關選區。\n**【議題主導陣營】**：🟩 綠營主導戰場｜公布7席立委補選徵召名單引發跨陣營關注\n**【當事人表態對照】**：\n- 🟩 劉方慈：證實接獲徵召電話，坦言既意外又感恩，目前正以正向、積極、謹慎態度評估中。\n- 🟩 鄭光峰：針對高雄立委補選尊重黨中央徵召決定，表示「成功不必在我」，將繼續努力。\n- 🟩 陳茂松：表態個人支持前議員何明杰，認為劉方慈未入黨，主張將名單交給總統討論。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n- 泛藍傾向 | 聯合新聞網、UDN、中時新聞網、工商時報、TVBS新聞網、經濟日報、風傳媒、TVBS新聞、中國評論新聞 | 聚焦綠營內部對於徵召非黨員主播劉方慈的雜音與正國會的反彈，引述資深黨員憂心「心臟真大顆」（見聯合新聞網報導） | 民進黨提名未經黨內充分討論且空降政治小白，恐難以應付基層選戰\n- 泛綠傾向 | 自由時報、三立新聞 | 強調民進黨協調小組提出的補選名單與人選表態，引述王義川喊出「全力以赴」面對不容易的選舉（見三立新聞報導） | 執政黨積極布局立委補選，人選展現團結與承擔態度\n- 公媒／通訊社與商業綜合 | 今周刊、中央社、知新聞、華視新聞網、ETtoday新聞雲、壹蘋新聞網、鏡新聞 | 平實報導中選會期程與民進黨協調小組建議名單，引述中央社報導經徵詢台中市長何欣純意見後由賴清德拍板（見中央社報導） | 補選時程已定且執政黨提名程序經黨政高層協調拍板定案\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對民進黨台中市立委補選徵召民視主播劉方慈一事，泛藍媒體如聯合新聞網與TVBS新聞網強調黨內正國會中常委陳茂松反對、未入黨以及基層擔憂缺乏選舉經驗（見聯合新聞網報導）；泛綠媒體如自由時報則同時報導基層基於勝選考量允全力輔選並提及部分抱怨（見自由時報報導）；公媒與商業綜合如中央社則詳細還原協調小組討論過程與經徵詢台中市長何欣純意見後由黨主席賴清德拍板的決策程序（見中央社報導）。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n本時段議題設定權由執政黨民進黨公布7席立委補選建議名單主導，泛藍媒體聚焦於黨內派系異音與空降人選的爭議，公媒與通訊社則側重於選務時程與決策程序的完整還原。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次沒有找到能對照報導原文的資訊落差，因此不列。\n- **只看泛綠媒體的受眾盲點**：本期泛綠報導較少深入報導黨內正國會中常委陳茂松公開質疑劉方慈未入黨且未經基層討論的具體批評（見TVBS新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月28日深夜由今周刊率先報導民進黨立委補選將爆黑馬徵召劉方慈；29日清晨起聯合新聞網、工商時報、TVBS新聞網等泛藍與財經媒體陸續跟進報導台中與其他選區布局；29日白天中央社與自由時報等公媒及綠媒發布協調小組開會結果與當事人回應。\n- **🔗 真正消息源頭判定**：本波新聞源頭來自民進黨立委補選徵召提名協調小組於2026年12月29日召開會議後對外公布的建議徵召名單與黨內人士轉述。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營多聚焦於民進黨的徵召名單與黨內人事爭議，較少提及立委補選投票率通常較低對候選人動員能力的實際考驗，以及民眾黨與國民黨在各該選區的具體提名整合進度。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法來自民進黨協調小組成員陳培瑜、中常委陳茂松及當事人劉方慈、鄭光峰等人之具名發言與報導。\n  - **跨陣營共識（23/25分）**：補選時程與民進黨建議徵召名單獲各大陣營媒體共同報導與證實。\n  - **具體數據與文本（22/25分）**：報導包含中選會發布的登記與投票具體日期，以及各選區擬徵召人選。\n  - **單一來源風險控管（20/25分）**：部分台中選區內幕轉述依賴與會人士匿名說法，但已有多家媒體交叉印證。\n  - **查證結論**：中選會立委補選時程與民進黨建議徵召7人名單為已確認事實；至於黨內派系協調過程與地方基層反應則屬於政治評論與各方立場表達。",
+    "sources": [
+      {
+        "source": "今周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "8席立委補選爆黑馬！民視美女主播劉方慈證實接獲徵召，民進黨30日拍板…對決民眾黨吳皇昇？ - 今周刊",
+        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612290021/",
+        "time_str": "2026-12-28 22:05",
+        "timestamp": 1798466700.0
+      },
+      {
+        "source": "今周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "民進黨拍板7席立委補選！劉方慈、吳音寧、王義川入列…陳茂松怒轟「別假了」？ - 今周刊",
+        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612290048/",
+        "time_str": "2026-12-29 03:07",
+        "timestamp": 1798484820.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "彰化第四選區立委補選 綠營鎖定兩人、吳音寧還沒接獲通知 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7325/9969040",
+        "time_str": "2026-12-29 03:14",
+        "timestamp": 1798485240.0
+      },
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "民進黨立委補選七名戰將明拍板 台中擬徵召主播劉方慈現雜音 - 工商時報",
+        "link": "https://www.ctee.com.tw/news/20261229701843-430104",
+        "time_str": "2026-12-29 03:22",
+        "timestamp": 1798485720.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "確定了！高閔琳將投入高雄立委補選 對手鄭光峰：成功不必在我 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125103/9969102",
+        "time_str": "2026-12-29 03:44",
+        "timestamp": 1798487040.0
+      },
+      {
+        "source": "TVBS新聞網",
+        "bias_tag": "泛藍／商業綜合傾向",
+        "title": "綠營派「美女主播」戰台中立委補選！周玉蔻酸：推薦人在想什麼 - TVBS新聞網",
+        "link": "https://news.tvbs.com.tw/politics/4072363",
+        "time_str": "2026-12-29 04:08",
+        "timestamp": 1798488480.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "民進黨派女主播出戰台中立委補選？資深黨員憂：心臟真大顆 - 聯合新聞網",
+        "link": "https://udn.com/news/story/125103/9969179",
+        "time_str": "2026-12-29 04:11",
+        "timestamp": 1798488660.0
+      },
+      {
+        "source": "中央社",
+        "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+        "title": "劉方慈獲綠徵召補選立委 徵詢何欣純意見、賴清德拍板 - 中央社",
+        "link": "https://www.cna.com.tw/news/aipl/202612290265.aspx",
+        "time_str": "2026-12-29 04:12",
+        "timestamp": 1798488720.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "彰化第四選區立委補選 綠營鎖定兩人、吳音寧還沒接獲通知 - 經濟日報",
+        "link": "https://money.udn.com/money/story/7307/9969040",
+        "time_str": "2026-12-29 04:26",
+        "timestamp": 1798489560.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "嘉市立委補選綠營人選律師曾錦源出線 陳澤嘉婉拒原因曝 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9969222",
+        "time_str": "2026-12-29 04:38",
+        "timestamp": 1798490280.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "王義川戰台南、吳音寧戰彰化！民進黨公布6立委補選人選 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261229003608-260407",
+        "time_str": "2026-12-29 08:36",
+        "timestamp": 1798504560.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "綠營高雄立委補選擬徵召高閔琳 鄭光峰喊尊重：成功不必在我 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261229003812-260407",
+        "time_str": "2026-12-29 09:23",
+        "timestamp": 1798507380.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "賴瑞隆首開市政會議喊「鎖緊螺絲」 立委補選尊重賴清德徵召 - 知新聞",
+        "link": "https://www.knews.com.tw/news/FCBBE9C79DA065C7AD2CD8C99465F171",
+        "time_str": "2026-12-29 10:45",
+        "timestamp": 1798512300.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "民進黨立委補選名單出爐！ 台中確定徵召主播劉方慈出戰- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPSUg3ZHZxOVFYcTZLQ3VfLTk1NEZqZEozdUw3NXF2VU5sY0ZUTUhEbjgtTjlqV2ZfY0psaV91S2xIRjRrak1XUk9hWDdqdE9YNWx1NjNtTHZsUWYzZ240cFZ1Z19kaHBZcmFoUmJiSkZ6dw?oc=5",
+        "time_str": "2026-12-29 16:50",
+        "timestamp": 1798534200.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "綠擬提名劉方慈補選立委 正國會有意見：突然丟個媒體人就要選立委 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xb0dJbURlM1B0Z3l1TmVVLXpsd1ZOWlQ2WU12cERJYV8zeS1TdW4tOTJNcU9ROF9lMjlqRzBycXZBSUFRN3hvb3ZLSWRNRXZwbjdURC1CcXjSAVhBVV95cUxOcW9HSW1EZTNQdGd5dU5lVS16bHdWTlpUNllNdnBESWFfM3ktU3VuLTkyTXFPUThfZTI5akcwcnF2QUlBUTd4b292S0lkTUV2cG43VEQtQnF4?oc=5",
+        "time_str": "2026-12-29 16:54",
+        "timestamp": 1798534452.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "賴清德拍板！民進黨立委補選7人名單出爐 劉方慈、蘇治芬、王義川、吳音寧入列 | 羅立邦 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PMjB1WE8zR01NTWdoT2FGMUxhci11Z1VaVG14TFMxcXNUZ3JnZGRvMWJJUTAxd2FGNmZoUFctdEI4ZW5qZDdzR19ORjlmdw?oc=5",
+        "time_str": "2026-12-29 17:01",
+        "timestamp": 1798534860.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "彰化立委補選三腳督成形！綠營推黑馬吳音寧　藍白布局全曝光 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lOXRYbEoyeU9FTGtsUVpZSHV0czQ2MURhNXlqYmxuRVlmcWFNYk1Oa1VtdmRUa2NyR0JYbzhSd3g3c01qcEtEOWFibXVnVkV1T3JGb04yWVFFMy1tYlHSAUtBVV95cUxOeVdjVlZPMnNzWWdaWDFDVTRJeTVQVm42ZGVESEhZRmQ4WWgxQUVndkN2cThNWW5PaW1SVGVQbUVtbkFDQ0paNDFCWFE?oc=5",
+        "time_str": "2026-12-29 17:13",
+        "timestamp": 1798535580.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "彰化第四選區立委補選 綠營鎖定兩人、吳音寧還沒接獲通知 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YMWFraDhiaDVuQkRTQjFYdWRTa0FBRlFOZVBITmVUTjlRa2t0VXB6TnFSTHBLbjViVS1tQlJENmloS3A0ay02bll3eG5GTGQ5VEZDM0Vqb1bSAVhBVV95cUxPZ3R0WFJxT1BjZnpMMWN6djZ1cFpEdkhpU2otYWhRM0t1OEc1a0V3VmNfQVhELTJBX0hmalA5NGdYeVRnal81dkZQN0ZMTzdSLXFnVTF6RWhV?oc=5",
+        "time_str": "2026-12-29 17:14",
+        "timestamp": 1798535649.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "2027立委補選懶人包》綠營建議7區人選出爐！8選區藍綠白名單與投票時間一次看 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jTG00ZGFjdFVwZVdmSWFEM0t0bjh2dDlnZ1hqS0FYSWZOWmNhaTNMRTZMeGtFMXlCLVpxUUM0LXFiZEFYZ2dCMTVvcFNmZ2QwWWdF?oc=5",
+        "time_str": "2026-12-29 17:18",
+        "timestamp": 1798535880.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "綠營“立委”補選人馬出爐 王義川戰台南、金門不提人 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xX1YyQUFTMWNsWXBNdWlqTDNCX21sNktfUDVneWdwaU5OM1Qyd2Y4VnpTV0hhREpTVVl3QW9Va2ZWdnkwdmE0SnU1X2k3SHBIN0tjU0NNTW9RelNDUzJRQ2Z3?oc=5",
+        "time_str": "2026-12-29 17:19",
+        "timestamp": 1798535952.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "立委補選　民進黨協調小組建議徵召劉方慈、王義川等7人 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lQ2ZRWlpwYlFJVjRaTHBuS3BPV2pVRkp1TVhYbkF3bE5ETXBGUzZZOEZuWEoyQm1raE0yQldXM0tjNjhrdkx1YzFfaXZsM0dLNjZlaGpKUFFieTRUNVNoeU9yZl9YSEpUWHfSAW9BVV95cUxOV3JLbHM0QXFLV3FlYTJMdW8zd2N5NzhETXNuSGRxY2xMWU90aTZtLXhXTmpWcG5EZXBCVnQ0dks4cnpzX1I4ZVpuSjJGYjFJZUpiN2RGSjJoN3Y3cGdCaG5sZ0FxM3JkZEZlenFLaGc?oc=5",
+        "time_str": "2026-12-29 17:21",
+        "timestamp": 1798536064.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "綠營立委補選「高雄徵召高閔琳」　鄭光峰發聲：成功不必在我 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rZWdEYXJpVUwwdU9aWjVTTE1NLU1nQ3FvYUY2V3J5WjlIYV9CVy1JZjBaZnUzOWptTFRJNmpmMm00dEhlS3JSVWsyaHNsNDRVMFpUelVfRzZfdFJEeUHSAUtBVV95cUxNVEZ3YmxOVDJyV1BEWnQzUUhQQ25aRHJ5VXpzeUdGNFUzcmx6N0NTNVY4LUhCZnlaZktGN2QwLUhRYlAwVUgyTXBBSzQ?oc=5",
+        "time_str": "2026-12-29 17:23",
+        "timestamp": 1798536180.0
+      },
+      {
+        "source": "壹蘋新聞網",
+        "bias_tag": "商業綜合／揭弊與民生導向",
+        "title": "立委補選名單｜主播劉方慈出戰台中！8選區藍綠白名單一次看（不斷更新） - 壹蘋新聞網",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdF9WUXdQRVVQUHFTQldWaE5BaUNiQm03LWNyc1ljYXdfekxyaHVGTWZ2bGJzRXNyNnR5RGVIclNxNGhrczhGOG50ZVUyRXU2eFZ6LU9heXowNlpzYnRGRzd4RjlFbW92U0VFSjdiTnZYdk5QQWp0TndLSHVnS3dGQ2VoOA?oc=5",
+        "time_str": "2026-12-29 17:29",
+        "timestamp": 1798536540.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "高雄立委補選民進黨將徵召高閔琳 鄭光峰：尊重黨中央決定 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53bG9vZmpqY0FWRm1mWHBzRGxWa3ViR1FyU3RIZHBmMVFSNjgxR3VwWXROMWRPM0R2bVIyMzlmZTg3NkxPX25hN3JKUndKMmwxR1BsV042NENKejMxdGxrOHVhX1dmSk8zX3fSAW9BVV95cUxPUFRrWnFKWGtMam5XM3psdWM4RzhEOFpYVlVhZ0wyZFV0bnRTT2JVLWI3UXllZ3B4UmthNXRFYlp3ekZPZVcySEtMRGhKZ2thZ3o2V0x4X2ZnWUxTcHVOSHBwQjFEODFydjFUR2Q1MVE?oc=5",
+        "time_str": "2026-12-29 17:43",
+        "timestamp": 1798537392.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "確定了！高閔琳將投入高雄立委補選 對手鄭光峰：成功不必在我 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbTFuT0hSSlpKYmdiUVllMHczV1htQUVEOFZiSEk2bXB4dVZnaDk3cjMteXU5clZGQmt1d3ZITjJaeUlYcXlHZjBqR0NkQmhKTGY4?oc=5",
+        "time_str": "2026-12-29 17:44",
+        "timestamp": 1798537478.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "民進黨徵召戰台南立委補選　王義川喊「全力以赴」：這是場不容易的選舉 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmTEM3UF9Rand2NnRQelYxRmlWMlhJZmw2Vm8tQXRuOEdkalgyMTYxOV9uMHNxT0p6MFpyaVZ4REhKS241aU5HTtIBTEFVX3lxTE1wZnBjR3BlelpMLWF0aFprc3BFOG9nLXNzQVBEclFBR3ZGRWtRWTM0cmhKN0IxaW1UQVlZSVNpXzVoLWQzMHUtUWRxTTY?oc=5",
+        "time_str": "2026-12-29 18:02",
+        "timestamp": 1798538520.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "民進黨徵召戰台南立委補選　王義川：全力以赴！這是場不容易的選舉 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1OElIeHpxaGYwY0NBeGZJdGZlNlBhQU5OeHJ3aWFVT3JwQUNpT1dNU0QtN1BsdFlhU2xUVnJYUUNWS1hLOFlCeXM2ZXZVUVh5ZDR2ajVWb0x4Nm5xUmfSAUtBVV95cUxPekRPLVAtX2VhTkJhY0ZaRm5WRFI2Xy1zWExNeWZWWUgwZ2t1OXB2aG9VbEYzZjZzU29DVFRSRm11UHFZVkg2eC1XblE?oc=5",
+        "time_str": "2026-12-29 18:08",
+        "timestamp": 1798538880.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "徵召劉方慈參選中市大里太平立委補選 綠基層允全力輔選、也有抱怨不認識 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vVVlpaUZ0bXhTUS1tZ1I0c1JERzk2aUFsOFhKanJUZE54eGhmclEzUWVUSHRSbkdqbUd4M210bWtKWkxPNjNfajZzSXloRVJ6OGtfaGNxSlpLbEhtR09hRXhsNFo5ZERBeWfSAW9BVV95cUxNUjUxaU9VOER3WGFhUElGU0w2MTZ3SnYzWjRsbk44dks3WGJRR29xOWJYU2ZST3p2YWRKWHgtVnEtVDR0bHlsNnd5OGJ3ekZEbXNGNFVjVzczOEJaM0RtVVV0QjNhUXJ3N1I3SEpPWmM?oc=5",
+        "time_str": "2026-12-29 18:10",
+        "timestamp": 1798539036.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "民進黨派女主播出戰台中立委補選？資深黨員憂：心臟真大顆 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iUVM0X2U2eFcwREF4OTZvSENObEVOZ3dodjZWaGxxR2lhYjF2aFJ2T21UUVN3Y0Y3NHpWcV9TemdhaEw0QlF2T19sanNnWUxrUmNj0gFYQVVfeXFMTV8zTDRWMjRCWkhMMEI3eDJFbDB4V1hWd1FpWWJ6OFQxWDBtUE5sejZVNTl3N2tsM195RjdlTDBEMkZVM3NJdXI4cU16N0hNdmZmTlZwd3Z1dQ?oc=5",
+        "time_str": "2026-12-29 18:11",
+        "timestamp": 1798539065.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "補選「奇兵」曝！ 賴清德拍板主播劉方慈選台中立委 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUbk0wQXhHUDNLcFVCaDYxWk1faUw3WTFXYVNvRUxTUzg4NU9xLWFESkF0MXpQeTEzMERJdnFaT0xibDNxcVI4dUswLUNiX05xNU1HWjMydXA?oc=5",
+        "time_str": "2026-12-29 18:24",
+        "timestamp": 1798539840.0
+      }
+    ]
+  },
+  {
     "id": "20261229_1146",
     "date_str": "2026-12-29 11:46",
     "period": "午報",
@@ -7697,280 +8007,6 @@
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUVVJY2RVMGs4amFKTDJYSWNqaGhhVFJGZHJYTUZTMnlaQ3BJeDZCc0lPenEyeEE4Z245UFBaNWVaOWtic0xuSFdaeDJEWlVTdmRSNDJKRQ?oc=5",
         "time_str": "2026-12-20 06:40",
         "timestamp": 1797720019.0
-      }
-    ]
-  },
-  {
-    "id": "20261219_1845",
-    "date_str": "2026-12-19 18:45",
-    "period": "晚報",
-    "topic": "李四川 周榆修",
-    "article_count": 30,
-    "fulltext_count": 8,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 6
-      },
-      "google": 35,
-      "bing": [
-        8,
-        7
-      ],
-      "bing_new": 7,
-      "relevant": 42,
-      "dropped": 0,
-      "relevance": "all_match",
-      "fetchable": 12,
-      "tried": 10,
-      "page": 8,
-      "summary_only": 0
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：李四川 周榆修\n**【多方對照事實摘要】**：新北市長當選人李四川公布就職後新北市府小內閣名單，其中最大亮點為延攬台灣民眾黨秘書長周榆修出任副市長，並由朱惕之續任副市長，展現藍白合作與不分黨派的用人格局，雙北皆透過人事布局落實藍白共治，引發政壇高度關注與各界解讀。\n**【議題主導陣營】**：🟦 藍營主導戰場｜以藍白合與專業用人為主軸發動小內閣人事戰局\n**【當事人表態對照】**：\n- 🟦 李四川：強調用人唯才、不分顏色，延攬周榆修出任新北市副市長，落實選前藍白合作承諾。\n- ⬜ 周榆修：感謝李四川肯定，強調經與柯文哲、黃國昌交換意見後共同認為應落實2026地方聯合治理。\n- 🟦 洪孟楷：肯定小內閣有經驗有戰力，認為周榆修任副市長及藍白合布局能讓新北市政更好。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、中時新聞網、風傳媒、聯合新聞網、中天新聞網、TVBS新聞|強調李四川展現「海納百川」與格局謀略，延攬周榆修出任副市長印證藍白合布局，洪孟楷點名肯定多位具戰力的新舊成員（見聯合新聞網、中時新聞網報導）。|新北人事布局兼具專業與政治敏感度，藍白合作將使市政運作與未來政局更具前瞻性。|\n|泛綠傾向|鏡週刊Mirror Media、放言Fount Media|形容「藍白共治不演了」，指出國民黨副市長直接給民眾黨秘書長周榆修，並分析此舉形同以基層養白營，為2028布局（見鏡週刊、放言報導）。|國民黨實質讓出重要職位給民眾黨，藉此交換政治利益並為未來選戰埋下隱憂。|\n|泛白／第三勢力|匯流新聞網|聚焦李四川公布完整小內閣名單，強調以用人唯才、不分黨派為原則，納入女性及青年世代，周榆修出任副市長成跨黨派合作焦點（見匯流新聞網報導）。|民眾黨成功參與地方聯合治理，展現不分顏色、重視世代交替的具體實踐。|\n|公媒／通訊社與商業綜合|鏡新聞、NOWnews今日新聞、知新聞、FTNN 新聞網、SPN新聞網、Rti 中央廣播電臺、報新聞 Mega News|詳細梳理周榆修揭露與李四川交換意見及柯黃交辦的秘辛，並對照蔣萬安市府亦延攬民眾黨人選，呈現雙北藍白共治全貌（見鏡新聞、FTNN新聞網報導）。|人事案非單純政治利益算計，而是經過多方溝通、落實地方聯合治理的具體展現。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對李四川延攬周榆修一事，泛藍與商業綜合媒體（如聯合新聞網、FTNN新聞網）切入點在於李四川用人「海納百川」、周榆修透露柯文哲與黃國昌提醒其加入新北團隊應「理性、科學、務實」；泛綠媒體（如鏡週刊、放言）則切入「國民黨擠出幾袋的大血來養白營基層」、「藍白共治不演了」，將焦點導向政黨資源分配與2028立委選舉布局。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各媒體皆如實報導周榆修接任新北副市長及相關人事亮點。\n- **🧭 風向總評**：本時段由泛藍與公媒／商業綜合媒體主導議題設定，聚焦於李四川小內閣的跨黨派組合與女力、青年亮點；泛綠陣營則聚焦於藍白合對政黨版圖與2028大選的政治效應。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：部分泛藍與泛白報導較少提及資深媒體人分析此舉可能引發國民黨基層資源遭瓜分及對2028藍白立委競合的隱憂（見鏡週刊報導）。\n- **只看泛綠媒體的受眾盲點**：部分泛綠報導較少提及李四川小內閣中同時留任多位侯友宜市府團隊成員、拔擢多位8年級生局長及女性首長比例達4成的專業治理細節（見知新聞、TVBS新聞報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-19清晨04:07由聯合新聞網率先以「新聞幕後」形式披露李四川找周榆修的原因，隨後鏡新聞、FTNN新聞網等商業與公媒於清晨接力報導，上午起各陣營與地方媒體陸續跟進完整名單、各方政界人士（如洪孟楷、陳世軒）的評論及周榆修本人受訪說法。\n- **🔗 真正消息源頭判定**：本新聞的原始起點為新北市長當選人李四川於2026年12月19日正式召開或發布的小內閣人事記者會與新聞稿。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方陣營與媒體多聚焦於副市長人選的政治意涵與藍白合動向，但對於新北市議會未來面對跨黨派副市長時的實際監督機制、以及第三席副市長人選確切公布時間點與考量標準，報導著墨較少。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心人事命令來自新北市長當選人李四川官方發布，周榆修本人亦具名受訪回應。\n  - **跨陣營共識（25/25分）**：藍、綠、白及公媒各界均共同證實周榆修將出任新北副市長一事。\n  - **具體數據與文本（22/25分）**：報導列出具體小內閣成員名單、女性首長比例（4成）與三位8年級生局長年次。\n  - **單一來源風險控管（20/25分）**：少數「新聞幕後」內幕分析雖引用匿名知情人士說法，但核心人事布局已獲當事人及官方證實。\n  - **查證結論**：李四川延攬周榆修出任新北副市長為「已確認事實」；至於背後政黨高層協調細節與2028選舉效應，則屬「政黨推論與媒體解讀」。",
-    "sources": [
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "新聞幕後／李四川為何找周榆修擔任副市長？ 原因曝光 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9950558",
-        "time_str": "2026-12-19 04:07",
-        "timestamp": 1797624420.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "不是黃國昌！ 李四川延攬周榆修出任新北副市長 - 鏡新聞",
-        "link": "https://www.mnews.tw/story/20261219sot1821001",
-        "time_str": "2026-12-19 04:21",
-        "timestamp": 1797625260.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "接新北副市長 周榆修揭秘辛：有與李四川交換意見、柯文哲黃國昌也給一交待 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/606670",
-        "time_str": "2026-12-19 04:32",
-        "timestamp": 1797625920.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "新北市藍白合！李四川公布小內閣名單 民眾黨秘書長周榆修出任副市長 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/mirrordaily_104941",
-        "time_str": "2026-12-19 07:19",
-        "timestamp": 1797635940.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "李四川小內閣亮相 洪孟楷點名肯定這3人：有戰力、有衝勁 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261219002366-260407",
-        "time_str": "2026-12-19 07:57",
-        "timestamp": 1797638220.0
-      },
-      {
-        "source": "匯流新聞網",
-        "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
-        "title": "李四川小內閣完整名單曝光 延攬周榆修任新北副市長 - 匯流新聞網",
-        "link": "https://cnews.com.tw/248261219a03/",
-        "time_str": "2026-12-19 07:59",
-        "timestamp": 1797638340.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "李四川小內閣震撼彈！白營秘書長周榆修接副市長 楊智伃掌青年局 - 中天新聞網",
-        "link": "https://ctinews.com/news/items/4OaZ6gyoa6",
-        "time_str": "2026-12-19 10:45",
-        "timestamp": 1797648300.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "李四川小內閣名單出爐！周榆修任副市長 劉和然新職曝光 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261219002293-260407",
-        "time_str": "2026-12-19 15:16",
-        "timestamp": 1797664575.0
-      },
-      {
-        "source": "SPN新聞網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "李四川公布新北小內閣名單 周榆修任副市長、劉和然轉任捷運董座 - SPN新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uZVFQRmZBMTlFZkFONjk5NHBDZnoyVWQzNThHTkdTSVBjOThRZlZxVzRpSjlHTWt0ZHRTSVdycDhVWjNNWEJwcVlHbzBFbVp4YVZ6dEx0UlhPSlE?oc=5",
-        "time_str": "2026-12-19 15:50",
-        "timestamp": 1797666600.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "李四川公布小內閣！周榆修任副市長 30歲楊智伃當青年局長 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wVjh6VS02aVVtbTJINWIxRVZRMG1FVUhOMGNrQ3dSWHBMcF8ySlYwSUMwQ2hNdHdneEhzd1NrWFI4b2RFR2F3a2pHUmdQTlFvaVMtSHhYQUR6d1E?oc=5",
-        "time_str": "2026-12-19 16:07",
-        "timestamp": 1797667620.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "李四川藍白合小內閣出爐 周榆修任副市長、劉和然轉新北捷董座 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RNThsZkJqY3ZfV0xhRDJwZDNwUFNDWl85S2dhcTZlRG1DYk5Xb19sYjNfOGNVbmtHU2VTWDMzd0JJQlhCajNiU0VieTJCUE5EM2sybXZaMzQzNlVVZTZPallIRVBEQQ?oc=5",
-        "time_str": "2026-12-19 16:11",
-        "timestamp": 1797667860.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "新北小內閣出爐！周榆修任副市長 洪孟楷：相信藍白合讓新北更好 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJNTl2VU9ZUTQyU0RpZmtoMjJQUF9jblRicF9rQXROSUFlUW9mWUlHbGM0OHY1alRQd0hHYUZ2U19LRTJGQ1BJMS13aWFCWkIwSjNj0gFYQVVfeXFMUGU1WkY1MldoMlNFcDNtMUREOEVFMVp0UnY4WUYxVWpad0dDRGxockJfVzJPLWRwa2FaRUNDcVc1bEtuZFFRMVR3TjdkX1hlVHg2S015S1dYYg?oc=5",
-        "time_str": "2026-12-19 16:17",
-        "timestamp": 1797668226.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "李四川小內閣亮相！洪孟楷點名3人：令人眼睛一亮| 要聞 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xbml2QjFMaTYxc3BmanJ2Y0RCLWdycHhacjcxdGNVMHloQTVjdlRER3RtX1hwcndiY2RzeEE3cTRpVTBZc0diWlVJWHg?oc=5",
-        "time_str": "2026-12-19 16:37",
-        "timestamp": 1797669476.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "周榆修入列李四川小內閣！陳世軒喊非政治利益算計：監督不會打折| 要聞 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tN2lkMFVrN3BMSlhkY2NhMTB2YTNvMnV1N2lCNlQ4LWY4UTBNTEo1Ul9pczMyTFY0TjBuZDJzd05idDkzN3VWVU9LbFo?oc=5",
-        "time_str": "2026-12-19 16:42",
-        "timestamp": 1797669749.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "影／周榆修將任新北副市長民眾黨議員陳世軒：不訝異| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hbVRqMDFzZ25VVnFrbXVBZ2VGTDljYzJtNEplTWFlb2pGZDliR0cwc2l3eFQtM0ZBaV90aGwzakJaTGlVTnhXclFsUkJjRkd2eUJmczl3?oc=5",
-        "time_str": "2026-12-19 16:56",
-        "timestamp": 1797670560.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "影／周榆修將任新北副市長 民眾黨議員陳世軒：不訝異 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pRTZBRTlzSmhVblBSX2ZRb28yQ2NNSVFrbExNbXVIQk9tMHo1ZVBwY242WHVsWFdMajZ6amtSaDdRS0cxTmNMMWF0b2NrTTRCWHdR0gFYQVVfeXFMTXpPbkQzVTZldWg4XzY0VkpfQUVpMGNpRHUxeHJ1bm1kWllDM0lVTTFfYW9qeXRqLVExei1tNWliUW1Fa2JvNGVvcExza3JFWF9JVEFUbnRkaQ?oc=5",
-        "time_str": "2026-12-19 16:56",
-        "timestamp": 1797670587.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "李四川小內閣亮點！周榆修任副手、侯家軍熟面孔、3名8年級生局長 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4067677",
-        "time_str": "2026-12-19 17:04",
-        "timestamp": 1797671040.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "李四川小內閣公布！延攬民眾黨周榆修任副手 4成女力3位8年級生入列 - 知新聞",
-        "link": "https://www.knews.com.tw/news/DC9E2DDC8123705D1C924EF667812DBE",
-        "time_str": "2026-12-19 17:04",
-        "timestamp": 1797671088.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "新北小內閣藍白合 民眾黨副秘書長周榆修任副市長 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CRXROVmItWWpXZ19BbFlRRmUyRnA3clhsTzVQV2pqMHpTVmF2eVkxd096QmgxN1ZmYk83NXpLMXd0dFpWQ0huQ2FkMVFCOTVFeXZ2MXBoS3E?oc=5",
-        "time_str": "2026-12-19 17:12",
-        "timestamp": 1797671520.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "藍白共治不演了、副市長直接給民眾黨秘書長周榆修！李四川新北小內閣公布 - 放言Fount Media",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVEpERGZ6RERodllyQmZsNkMyR1d6ZzZRV0lDQUdaQ3VvVzJUc0hMdW5MWkhuNklpSVdTRlFCSE43T3BUcGVQSlFVVEctSlFYT1E?oc=5",
-        "time_str": "2026-12-19 17:23",
-        "timestamp": 1797672185.0
-      },
-      {
-        "source": "Rti 中央廣播電臺",
-        "bias_tag": "公媒／國家廣播電台（央廣）",
-        "title": "李四川小內閣藍白合 周榆修任副市長 侯市府多人留任 - Rti 中央廣播電臺",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OQ180aHdqQml0RDE1WHJoaHdzT1BqaHB6UzllSkhxS3R3N0dxQkdpWTQtRUZhS2VRaEZyUXhHOHFUejRqMThVWUpYRjVCSjdxRHEyMUZ2R1I?oc=5",
-        "time_str": "2026-12-19 17:31",
-        "timestamp": 1797672673.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "李四川小內閣藍白合！周榆修、朱惕之任副市長 25局處長名單一次看 | 社群中心 | 風生活 - 風傳媒",
-        "link": "https://www.storm.mg/lifestyle/11192540",
-        "time_str": "2026-12-19 17:44",
-        "timestamp": 1797673440.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "黃國昌未入閣、最年輕局長30歲 李四川小內閣藏3大用人密碼 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42SFFyb1FKZUE2MzF5a01iRmtZYnRjRUc2eTBGUk9fTVltT01oRFhDak9jVGhybW5yQ1JnNFNmQjQ5OEstS1BBMm1UWko4aXVZVVJXNFlRNnBMNzhlbXNuYW1RWHV2dw?oc=5",
-        "time_str": "2026-12-19 17:52",
-        "timestamp": 1797673920.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "周榆修是誰？ 李四川延攬任新北副市長從綠到白超狂經歷一次看 - 風傳媒",
-        "link": "https://www.storm.mg/lifestyle/11192543",
-        "time_str": "2026-12-19 17:59",
-        "timestamp": 1797674340.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "新聞幕後／李四川為何找周榆修擔任副市長？原因曝光| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84b0JIUUtrTF9PNUs3X045YmJIOGJDLWFmcTViZlJScldHUzZ2SGRPUXBralpoa3RMaHAzMVYwUkljMnA4aWYwd0pwY3dkdlZTTllweXlB?oc=5",
-        "time_str": "2026-12-19 18:06",
-        "timestamp": 1797674760.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "雙北首波小內閣出爐 白營槓沈索資1／不是黃國昌！ 李四川延攬周榆修出任新北副市長 - 鏡新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NeWJrZ2dMTDhONmp5S1IyR3JxZHJoS0o2VDlXV0FmeHJVUEZMY2psTkc1VTEwWnZQLWVhb2VySms4VXItdXBfbnVMWmVncGdDVGNjYk1aN2Q?oc=5",
-        "time_str": "2026-12-19 18:21",
-        "timestamp": 1797675660.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "周榆修接新北副市長！揭李四川徵詢過程曝柯文哲交代內容| 要聞 - NOWnews今日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTU2R3MERvMjBYczZDY1dmc1pnSmdhTi0xYW1nSnRfRU81NGE5bllxS3o0TGQ2M29jMkVLcXNISnVxVjh1RHRfSy16ZzQ?oc=5",
-        "time_str": "2026-12-19 18:30",
-        "timestamp": 1797676206.0
-      },
-      {
-        "source": "報新聞 Mega News",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "新北市長當選人李四川19日公布小內閣名單 民眾黨秘書長周榆修出任副市長 - 報新聞 Mega News",
-        "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVkxXc3FicldIRFNSX3dYWlNpN1lObW5WNnBYcVJLcU0tYlEyTGdhVU5wV2JYb3VXYUEzS001bFNrcjh4WUVvcVppVmFTREEyNFFDQnctSkFxWmZIWFdudjQydlNfdTdnQzN6TTFFUEZNck5pS0V5dTg0VXV3UmJvVHZRZno3cjZRYUNzc0ZBVG5HckJOenExb3Azd1NCTjhIekhrVlQzQVB0ZDdlbmNNdGVTVVpmUFBsVWhjUDdEbG0tYUJxcTNOZ2IzamU4ZmVTMWtncDFIVkxVeFVtSFk0SC1UN3c2RXpTM3QzcklGS0tjdV9Ha20yQk9BVElCMkxmM3UtaUFZbjJxSmRhSElmdjB1dXhOOEJwRXZ5dDdnR3RzUV9UZVJReVh2VnVVQ1hPMXdoWTBPYWo5T2NyYjBwTUdyaUJvaHJXWnNwanZmaW5zeFo0VFVwanJhQmdsZG1jMURfLXBCYmIwZw?oc=5",
-        "time_str": "2026-12-19 18:30",
-        "timestamp": 1797676207.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "履行藍白合！民眾黨秘入主新北市府當副手 周榆修：為市民捲起袖子打拼 - 知新聞",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jbS1reXlHVDN4a25Ea1NhWmhSTFFZdlFXczNsU1hiTHNLQldKTHNOajZPOVd2MV9wRHRMZXEyb2FQbmMtSUJMTmZ5S3U1X3EwdnNtVWpmT3pWSTA4TGNSR3BPRUhPRGs0R2F4bUpXNA?oc=5",
-        "time_str": "2026-12-19 18:35",
-        "timestamp": 1797676500.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "李四川組閣展現格局謀略學者評三亮點：預示2028藍白合角色更積極| 2026九合一選舉 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zdVEyMEg3OXhKVnZrTW1PNkVFT1dMQzM4cS00RU45NDFCYVJqN3M3MmxOLVBGaEpvdkUxejVOelF0TEY1NU1aM29pbkF5UDFfdXI4RHJ3?oc=5",
-        "time_str": "2026-12-19 18:41",
-        "timestamp": 1797676880.0
       }
     ]
   }
