@@ -1,5 +1,306 @@
 [
   {
+    "id": "20261229_1146",
+    "date_str": "2026-12-29 11:46",
+    "period": "午報",
+    "topic": "川普 台灣",
+    "article_count": 30,
+    "fulltext_count": 7,
+    "excerpt_count": 7,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 5
+      },
+      "google": 35,
+      "bing": [
+        9,
+        10
+      ],
+      "bing_new": 15,
+      "relevant": 50,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 15,
+      "tried": 12,
+      "page": 7,
+      "summary_only": 0
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 1,
+      "cites": 0,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "evidence": {
+      "mode": "enforce",
+      "units": 13,
+      "removed": [
+        {
+          "where": "stance",
+          "text": "莊瑞雄：呼籲朝野政黨都沒有必要因為川普的一封簡訊，就自我否定主權獨立。",
+          "why": "原文的說話者是「民進黨團」"
+        },
+        {
+          "where": "stance",
+          "text": "洪毓祥：批評民進黨政府缺乏強烈官方抗議，民眾黨團將向AIT遞交抗議聲明。",
+          "why": "原文的說話者是「民眾黨團」"
+        }
+      ]
+    },
+    "report": "### 🎯 本時段焦點政治議題：川普 台灣\n**【多方對照事實摘要】**：美國總統川普透過社群平台與私下簡訊稱台灣是中國的一部分，並批評晶片出口管制法案恐引發第三次世界大戰。對此，行政院長卓榮泰強調台灣命運不應由地理位置決定，民進黨團呼籲朝野勿自我否定主權，而國民黨與民眾黨則要求政府向美方嚴正抗議並說明外交掌握程度。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜在野黨質疑外交部掌握度並要求抗議，執政黨則定調呼籲朝野團結\n**【當事人表態對照】**：\n- 🟩 卓榮泰：強調沒必要用地理位置來決定台灣命運，台灣就是台灣。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n|---|---|---|---|\n| 泛藍傾向 | UDN、聯合新聞網、中時新聞網、風傳媒、TVBS新聞、經濟日報 | 聚焦川普涉台發言對外交與軍售的衝擊，並質疑執政黨未能強硬應對。如中時新聞網報導民眾黨團質疑綠營未向美方表達強烈抗議。 | 凸顯執政黨對美外交被動，質疑台美關係生變。\n| 泛綠傾向 | 鏡週刊、自由時報、三立新聞、太報 TaiSounds | 強調台美友好與維持主體性，呼籲朝野勿因外國言論自我否定。如太報報導民進黨團呼籲朝野勿因一通簡訊否定自身主權獨立。 | 穩定內部信心，強調實質台美夥伴關係不受影響。\n| 公媒／通訊社與商業綜合 | NOWnews今日新聞、FTNN 新聞網、今日新聞、tw.stock、關鍵評論網、上報、Rti 中央廣播電臺、震傳媒、华尔街日报中文网、華視新聞網 | 客觀報導川普發言及美議員與官員反應，如今日新聞報導美眾議員金映玉駁川普強調台美關係非任何言論可改變。 | 提供多方國際反應與政策脈絡，聚焦美中台經貿與安全衝擊。\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對川普稱台灣是中國的一部分，泛藍媒體如中時新聞網聚焦於在野黨要求向AIT遞交抗議聲明並批綠營未強烈表達；泛綠媒體如太報 TaiSounds 則強調民進黨團呼籲朝野勿因一封私下簡訊而自我否定主權。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本期議題主導權由泛藍陣營與商業綜合媒體透過川普爭議言論迅速擴散，聚焦於對台軍售凍結與主權衝擊；執政陣營與公媒則以行政院長卓榮泰及黨團發言回應，試圖穩定國內政局並強調主權獨立。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早於2026-12-28 21:00由聯合新聞網率先發布川普稱台灣是中國一部分及民進黨團回應之報導；隨後NOWnews、FTNN、今日新聞等商業與綜合媒體於晚間陸續跟進川普發言與美議員反應；28日深夜至29日早晨，中時、風傳媒、鏡週刊及各台陸續加入學者分析、在野黨抗議聲明以及行政院長卓榮泰的回應。\n- **🔗 真正消息源頭判定**：源自美國總統川普於社群平台Truth Social發文及向國會共和黨議員發送之私下簡訊，經美媒《Axios》披露後引發台灣各界關注。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營多聚焦於政治口水與主權表態，較少深入探討美國《2026年現代化出口管制法案》的具體條文內容，以及凍結140億美元對台軍售的行政審查實際進度與法律效力。\n- **🛡️ 消息可靠度評分**：78分\n  - **具名來源（20/25分）**：核心說法來自美國總統川普公開貼文、跨黨派美國議員發言及國內具名黨政公職（如行政院長卓榮泰、立委莊瑞雄、洪毓祥等），具備明確發言主體。\n  - **具體數據與文本（20/25分）**：報導引述了特定法案名稱（出口管制現代化法案）及相關軍售金額數據，但部分簡訊內容屬匿名外媒披露。\n  - **跨陣營共識（20/25分）**：川普發言事實本身獲得各陣營媒體共同證實，但在解讀上藍綠各有不同政治立場與攻防焦點。\n  - **單一來源風險控管（18/25分）**：部分川普私下簡訊內容高度依賴外媒《Axios》報導，國內媒體多為轉述與延伸評論。\n  - **查證結論**：川普發表「台灣是中國一部分」之言論與批評晶片法案為「已確認事實」；至於其真實意圖是否為安撫北京或作為經貿談判籌碼，則屬於「政黨推論與學者分析」。",
+    "sources": [
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "川普又稱台灣是中國一部分 民進黨團：沒必要因一封簡訊 自我否定主權 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9967943",
+        "time_str": "2026-12-28 21:00",
+        "timestamp": 1798462800.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "川普稱「台灣是中國的一部分」 陸學者：或為晶片案安撫北京 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7331/9968046",
+        "time_str": "2026-12-28 21:27",
+        "timestamp": 1798464420.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "川普一個月兩度稱台灣是中國！ 110億對台軍售至今仍沒動靜 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6904477",
+        "time_str": "2026-12-28 21:35",
+        "timestamp": 1798464900.0
+      },
+      {
+        "source": "FTNN 新聞網",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "川普才稱台灣晶片是「中國製造」！AIT突曬FBI赴台訓練畫面 強調深化台美執法夥伴關係 - FTNN 新聞網",
+        "link": "https://www.ftnn.com.tw/news/609202",
+        "time_str": "2026-12-28 21:35",
+        "timestamp": 1798464900.0
+      },
+      {
+        "source": "今日新聞",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台灣是中國的？美眾議員金映玉駁川普：台美關係非任何言論可改變 - 今日新聞",
+        "link": "https://www.nownews.com/news/6904475",
+        "time_str": "2026-12-28 21:41",
+        "timestamp": 1798465260.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "川普稱台灣是中國一部分 民眾黨團向AIT遞抗議聲明 批綠無強烈表達 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261229001921-260407",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "國際熱議》「中國攻台無可避免」、甚至引發第三次世界大戰？美國晶片出口管制新法為何讓川普如此憂心？ - 風傳媒",
+        "link": "https://www.storm.mg/article/11195097",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "tw.stock",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "中國若打台灣「恐爆發三戰」？吳嘉隆解讀川普警告：美國必參戰 - tw.stock",
+        "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%8B%A5%E6%89%93%E5%8F%B0%E7%81%A3-%E6%81%90%E7%88%86%E7%99%BC%E4%B8%89%E6%88%B0-%E5%90%B3%E5%98%89%E9%9A%86%E8%A7%A3%E8%AE%80%E5%B7%9D%E6%99%AE%E8%AD%A6%E5%91%8A-%E7%BE%8E%E5%9C%8B%E5%BF%85%E5%8F%83%E6%88%B0-002900151.html",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "川普扯台灣屬於中國 他示警：軍售恐泡湯 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1963199",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "鏡週刊",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "川普稱台灣是中國的 3招借刀殺人反制曝光 - 鏡週刊",
+        "link": "https://www.mirrormedia.mg/external/setn_1963192",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "川普稱台灣是中國一部分 國民黨質疑外交部事前掌握多少 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261229001173-260407",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "關鍵評論網",
+        "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
+        "title": "無法選擇鄰居的兩個島嶼：川普突襲古巴，給台灣上了一堂殘酷的國際現實課 - 關鍵評論網",
+        "link": "https://www.thenewslens.com/article/271988",
+        "time_str": "2026-12-28 23:59",
+        "timestamp": 1798473540.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "川普看不起台灣早有跡象！社群再稱台灣屬中國 美國數十年對台政策恐生變 - 上報",
+        "link": "https://www.upmedia.mg/tw/international/headlines/278016",
+        "time_str": "2026-12-29 03:45",
+        "timestamp": 1798487100.0
+      },
+      {
+        "source": "經濟日報",
+        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+        "title": "對台政策大變？川普稱台灣是中國一部分 美前官員批：走向戰略荒謬 - 經濟日報",
+        "link": "https://money.udn.com/money/story/5599/9967681",
+        "time_str": "2026-12-29 09:17",
+        "timestamp": 1798507060.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "有片／川普遭連問2次台灣！記者追問「為何稱台灣屬中國」他反應曝 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/world/4071950",
+        "time_str": "2026-12-29 09:30",
+        "timestamp": 1798507800.0
+      },
+      {
+        "source": "Rti 中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "川普提「中國(台灣)」 卓榮泰：勿以地理位置決定台灣命運 - Rti 中央廣播電臺",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpUjdndjJScVN4TkRFODNCSHNwbFBXTXFLRks2YTJDallvU2ctblZfdkYzU29oRUlfXzRGMm9ZWUotWjFyaG1xb3Fjd2ltNEplZlVsU2RCVWM?oc=5",
+        "time_str": "2026-12-29 10:18",
+        "timestamp": 1798510726.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "為何稱台灣是中國一部分？ 川普遭記者當面連問2次反應曝 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR0diV205REZ3MTFXNjhhYU9PVVczNnhSYzZiQjVkbjZtVy1RNW9ubmx6YjlTZUZYUllCSFJkTUc0MndtYkJnS1RTNDlTbG9oQ0M1M2RjTXYwZXZ6Q0E1UTdRaWNnZ9IBa0FVX3lxTE1lSDVKQW02enBFUFlObHdPdVdzSk5VRjd1czlGRUJxMDluZC1KU0JZRnNObGNQTW82cG9RdW9RWTRzQmxkZUZORllpYkZaeVRIZFd1V2NITWlNWERLWmJubWVTVWdoUmpMeGxZ?oc=5",
+        "time_str": "2026-12-29 10:24",
+        "timestamp": 1798511082.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "川普稱台灣屬大陸卓榮泰：沒必要用地理位置來決定台灣命運| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MQ1A1Wl91UlczZ0t0dzZwLUpGNnVDWkZUVG9nS2FXNV96Q1VtWENZRUVUT0hQN0pMd3J4OGdiSUdScC1RMi1oMWNaYUMxVE05TXZDRDgtcjd6ZmVOaVowbHItZzJoR05sZXRaT3poWGRWcElLdWJnT1p1WUc?oc=5",
+        "time_str": "2026-12-29 10:31",
+        "timestamp": 1798511508.0
+      },
+      {
+        "source": "震傳媒",
+        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+        "title": "川普稱台灣就是中國 國民黨：美對台政策轉變、賴政府應說明是否知情 - 震傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wQzJFaFFrdWxNN1BBVFA4UUQwa0RhYXAtTHl1VlFZc1BiZVh3X3NNc0JNSW5rVE5iMkJDYXI3UWR5MklsZ0JqZFRRbWE3cHRubXU1N0xCTEh6U0U?oc=5",
+        "time_str": "2026-12-29 10:32",
+        "timestamp": 1798511543.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "川普再稱台灣是中國的！作家喊話「台派川粉」該醒了：認清1現實 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HX29QVGhYYlJvZmF0TWRvVFZNbzB4bUh3NWlXNHdwYmtHMFBKSkQ2dFpNaFVoLVptcmRhdUlqblJrSHU4cnNtT2tKS0xtTW1sbWRn?oc=5",
+        "time_str": "2026-12-29 10:33",
+        "timestamp": 1798511580.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "美前駐聯合國大使霸氣KO川普：台灣不是中國！習近平永遠不是朋友 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsRmt0Z0JtcXEyMm1WY3NqYnpTUkRhc0RpU3hiNHBIZDUtdzl4NGJWXzhuSW5udHNPek5ESFZVMlJ6NGowWHN0OdIBTEFVX3lxTFBJa3VNcVB5Z09lSUZLOVR0d0tBNUk2QzMyVWxiMVBEZmpOT1Q3NkpBOFRlOHVBM3AzWGpscmN4NUxkeUZUNklXcmdLdGk?oc=5",
+        "time_str": "2026-12-29 10:33",
+        "timestamp": 1798511580.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "川普稱「台灣是中國的一部分」 卓榮泰：沒必要用地理位置決定台灣命運 | 劉庭宇 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aQU50U0EwREN5Q09YcTA1Umc4aDhXSy1OWGJ0SnhOOHktcXhDbmkzbzIxalhXdDh4eHZRa0NiS3QtLUFLMzNQdE02SjFxZw?oc=5",
+        "time_str": "2026-12-29 10:37",
+        "timestamp": 1798511820.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "「台派川粉該醒了」川普稱台灣是中國的作家：他被洗腦成功| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92RDVaSmpKdDNBd2l5d25ZVUtPNHRuSXRXZE43bU9RM3laYWpsNlNwczgzVDRKRXozcHN4TmdBdTVlZDZVbTNUY01CclI3d1Rq?oc=5",
+        "time_str": "2026-12-29 10:47",
+        "timestamp": 1798512448.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "川普稱「台灣是中國的一部分」 民眾黨團要向AIT遞交抗議聲明 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rTVBneE1hOFdCajg4eklhVkZ1SVFCeVA3NTJQcHZoT3JvU2pOUVVnUXRUdUpOQm9zMHJUSmcwMXFWY09Ocmtid01HMkFtX05m0gFWQVVfeXFMUHlqclJrUnRmWWZWR2FmVDhSWHBSUjE0eHZQQTFNZ3Z0NXRrLTRLaTEzNGhVVlV2UDZpVDcwa3BSbmM1R3cxN2V4QWQ2MW1zeGRlZDFrMUE?oc=5",
+        "time_str": "2026-12-29 10:53",
+        "timestamp": 1798512789.0
+      },
+      {
+        "source": "华尔街日报中文网",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "川普批評美國晶片法案，觸動中國和台灣神經 - 华尔街日报中文网",
+        "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPNVcteG16RGpQeDB0VC1qb3JtTmlza0JLQ2tENExQNm9yeGZCeFVmcXRldnYwckd1N3V2ckxIZGJWcW9NekNXZHFVakI1akVyd2ViTi1pb09fNnBjVFpicVNIaWt4ZU5IN3dBNWhSd25XOEp3aVkyTWlvVk5sTXBxQjlHX05Yc2Q1NUh1MGtSLVNwT0M1MC0tODFVSW9ON190Mjh0bFlSNktWVHgwREFrODlZblNkbjFjejFlQWtrTGVYN2hEcnVMRmFPaWZzeE5ZN2NZemxPdG93R0xKX1dfU3BKWFpfc2NlRzNvbjBpRDJJZ2lvV1RPa05MTUdKREVaYlBkbEJvZFd2V0pXaERBOWVXMXItVXJta2l3SFROWWlvZW54TXVqY01TaU5Ic19uRVh1aFRRN01PWldKaDEyM3k4VllvSHc2bnlV?oc=5",
+        "time_str": "2026-12-29 11:01",
+        "timestamp": 1798513289.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "川普又稱「台灣是中國一部分」 卓榮泰：沒必要用地理位置決定台灣命運- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EV2tKa1VCZnNlWkhaM3VieXhBUkdsNVdnVWlqSlVDaHViTHVhM2dHVnlMOEhjNUNQcGJYaTNhWDdEcGxsMkF0RGpWZWY5THFtWk05YWhnc2gyNldZaHdmOUxnLWRaWndxaEU0R1U1cGJpUQ?oc=5",
+        "time_str": "2026-12-29 11:06",
+        "timestamp": 1798513560.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "影／為何說台灣是中國的一部分？記者追問川普 他做1動作後離場 | 國際要聞 | 全球 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iWE81elNqajNwc1p2QXI5NUE5dkRJYmkxZjFqZ096NjR6UW1pbHN6d2luWDlOWWhkNzI4aC1iMHZOdlJTbGJQVW5VcnI?oc=5",
+        "time_str": "2026-12-29 11:06",
+        "timestamp": 1798513600.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "川普稱「台灣屬中國」 民進黨團籲朝野：勿因一通簡訊否定自身主權獨立| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyRGxiNklqSkdROG9tbnl3V0d1MzZnNnlNb0ZsVHlSQXVGNjVQUXBUZG9IN2dKUk5PTWVPZEItc1c2Q29qaDdObVBuMHAyWS1HN1BHTWhHMlc0RkE5?oc=5",
+        "time_str": "2026-12-29 11:18",
+        "timestamp": 1798514317.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "川普稱「台灣是中國的一部分」 陸學者：或為晶片案安撫北京 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wSlJhOUVqdVJ4UFMzdVpjbWEzeDYwMTJPM0dROGVaNEhJN3hSMHFqU19UWUR2ZC1lQ0Y5Q3l2RFJjYl82TFBfbnZiZTB1RnJZ0gFWQVVfeXFMTWpGQ3JlMGZRZHZNa0N1NUpYMXk0N3c3dm5sbGoycmVjMkZ4R0JYWVp1TFA2Mk9KV3hfX2oxR1NxUG0tbzVuMFViTHY1Z1BNVXIwUnJJanc?oc=5",
+        "time_str": "2026-12-29 11:27",
+        "timestamp": 1798514830.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "川普稱台灣是中國 卓榮泰：台灣就是台灣 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNWtYR2ZWMkVmMEFULXVDOF94YUVuckg2VG1vUXFtdGstbTZmOWZQeDUyWll6TUFJUFd2YmZ2TURqZkgwYnZHRmVsSE9USHB00gFWQVVfeXFMT1BPNk9rSXRwS1BoLU05SUdWMEI3bkpEX01BZ2pUSzkzamxrazRZUU04MUtYbi1SVUQ5X3ZCakhfaExpU0dBcGU4OGNIRlA1T1UweGZhaFE?oc=5",
+        "time_str": "2026-12-29 11:32",
+        "timestamp": 1798515137.0
+      }
+    ]
+  },
+  {
     "id": "20261229_0746",
     "date_str": "2026-12-29 07:46",
     "period": "早報",
@@ -7670,283 +7971,6 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zdVEyMEg3OXhKVnZrTW1PNkVFT1dMQzM4cS00RU45NDFCYVJqN3M3MmxOLVBGaEpvdkUxejVOelF0TEY1NU1aM29pbkF5UDFfdXI4RHJ3?oc=5",
         "time_str": "2026-12-19 18:41",
         "timestamp": 1797676880.0
-      }
-    ]
-  },
-  {
-    "id": "20261219_1145",
-    "date_str": "2026-12-19 11:45",
-    "period": "午報",
-    "topic": "國民黨 總統候選人",
-    "article_count": 30,
-    "fulltext_count": 9,
-    "excerpt_count": 9,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 3
-      },
-      "google": 35,
-      "bing": [
-        8,
-        10
-      ],
-      "bing_new": 15,
-      "relevant": 48,
-      "dropped": 2,
-      "relevance": "ai",
-      "fetchable": 15,
-      "tried": 14,
-      "page": 9,
-      "summary_only": 0,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：國民黨 總統候選人\n**【多方對照事實摘要】**：國民黨立法院黨團發出聲明要求黨中央於2027年3月中旬前完成2028總統候選人提名，並由參選人共同決定不分區立委名單，引發黨內對黨權與提名權限之爭；黨團總召傅崐萁更點名6位可能人選並呼籲盡速訂定遊戲規則，黨中央則回應提名與權責分配應回歸黨章與民主程序。\n**【議題主導陣營】**：🟦 藍營黨團主導戰場｜立院黨團發動連署要求提前提名並參與不分區分配\n**【當事人表態對照】**：\n- 🟦 傅崐萁：要求黨中央盡快於2027年3月中旬前推出總統候選人與遊戲規則，強調不容許重蹈過去三次大選拖垮候選人的覆轍。\n- 🟦 許宇甄：指出過去朱立倫曾與總統候選人共同決定不分區，且比照上屆侯友宜徵召經驗，3月中旬前完成提名時間絕對充裕。\n- 🟦 鄭麗文：呼籲黨內同志應改變長期互相攻擊的文化，強調團結是國民黨的必修課，提名制度不應因人設事。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、聯合新聞網、中天新聞網、CTWANT、經濟日報、風傳媒、TVBS新聞、UDN|強調基層有74%民意期盼盡快提名（傅崐萁語），並由許宇甄舉前例護航時程可行性與不分區慣例。|黨內基層焦慮且時程絕對可行，黨中央應順應民意盡速訂定遊戲規則。|\n|泛綠傾向|自由時報、鏡報、鏡週刊Mirror Media、三立新聞、Newtalk新聞、放言Fount Media|聚焦傅崐萁與黨主席鄭麗文的激烈交鋒，形容傅「怒槓鄭麗文」、企圖架空黨權及把敗選責任推給中央（林俊憲語）。|國民黨內部矛盾再次浮現且派系互打嚴重，黨團逼宮動作頻頻導致領導威信受挫。|\n|公媒／通訊社與商業綜合|公視新聞網 PNN、壹電視、FTNN 新聞網、鏡新聞、震傳媒|平衡引述黨團訴求（3月前提名、組隊權）與黨中央文傳會主委陳以信的回應（回歸黨章、制度不因人廢）。|國民黨內對於提名時程與權限出現雜音，黨中央與國會黨團雙方各有立場。|\n\n- **🔍 同一事實，兩邊怎麼切？**：針對傅崐萁點名6位人選並將黨主席鄭麗文也納入其中一事，泛藍媒體如《中時新聞網》側重於「黨內人才濟濟、任何人願表態都給機會」的整合姿態；泛綠媒體如《三立新聞》與《Newtalk新聞》則聚焦於傅崐萁藉此逼宮鄭麗文、質疑「鄭麗文能選嗎」以及翻出國民黨過去三次大選拖垮候選人的舊帳。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，皆如實呈現國民黨團要求3月提名及黨中央強調回歸黨章的對立點。\n- **🧭 風向總評**：本時段由國民黨立院黨團（傅崐萁、許宇甄等人）主導議題設定，透過聯合聲明與密集受訪施壓黨中央；泛綠與泛藍媒體則分別從「派系內鬥逼宮」與「順應基層民意」的不同視角進行解讀與擴散。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營與公媒報導點出民進黨立委林俊憲公開分析，質疑藍營黨團此舉的真實盤算是為了先把九合一敗選責任推給黨中央，這部分泛藍報導較少提及，見震傳媒報導）。\n- **只看泛綠媒體的受眾盲點**：（藍營與公媒報導詳細說明了國民黨團書記長許宇甄舉出的具體法理依據與歷史慣例，包含上屆大選朱立倫也曾與總統候選人共同決定不分區，且從3月中旬倒算僅需不到兩個月即可完成徵召，這類細節在泛綠報導中較少完整呈現，見聯合新聞網、公視新聞網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：公視新聞網於 2026-12-17 13:35率先發布關於藍黨團籲明年3月前提總統人選及國民黨中央回應循黨章的報導；隨後Newtalk新聞與自由時報於當日下午針對傅崐萁槓上鄭麗文展開追擊；隔日（12月18日）起，泛藍與各商業綜合媒體陸續跟進傅崐萁點名6人、許宇甄舉例說明、以及黃國昌澄清民眾黨時程未與國民黨串通等後續發展。\n- **🔗 真正消息源頭判定**：源自立法院國民黨團於2026年12月16日發出的大會共同聲明，並由黨團總召傅崐萁與書記長許宇甄於17、18日接連公開受訪擴大發言。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方在辯論黨內提名時程與不分區組隊權時，皆未提及國民黨現行黨章中對於總統提名辦法與中常會權限的確切條文修訂程序是否來得及在3個月內完成。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心說法皆來自國民黨團總召傅崐萁、黨團書記長許宇甄、文傳會主委陳以信及民眾黨主席黃國昌等具名公職與黨政主管。\n  - **跨陣營共識（23/25分）**：黨團要求3月提名與黨中央堅持依黨章處理的基本事實，獲各大陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導引用了74%民調數據、3月中旬期限及過去大選時程等具體細節。\n  - **單一來源風險控管（20/25分）**：部分政黨內鬥與派系解讀（如綠營引述林俊憲說法）帶有高度政治推論色彩。\n  - **查證結論**：國民黨團要求3月前完成總統提名及黨中央回應循黨章為「已確認事實」；至於是否涉及架空黨主席或派系逼宮，則屬「政黨政治攻關與媒體解讀」。",
-    "sources": [
-      {
-        "source": "公視新聞網 PNN",
-        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
-        "title": "藍黨團籲明年3月前提總統人選 國民黨中央：循黨章、民主程序 - 公視新聞網 PNN",
-        "link": "https://news.pts.org.tw/article/840421",
-        "time_str": "2026-12-17 13:35",
-        "timestamp": 1797485700.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "傅崐萁怒槓鄭麗文：沒有人能凌駕黨之上、盡快提出總統候選人 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-17/1077516",
-        "time_str": "2026-12-17 14:26",
-        "timestamp": 1797488760.0
-      },
-      {
-        "source": "自由時報電子報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "再槓鄭麗文！翻前3次總統大選舊帳 傅崐萁：把自己的候選人拖垮 - 自由時報電子報",
-        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5675731",
-        "time_str": "2026-12-17 15:02",
-        "timestamp": 1797490920.0
-      },
-      {
-        "source": "mirrordaily",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡報的網域名稱）",
-        "title": "稱「不是黨內互打」回應鄭麗文 傅崐萁重申：盡快推出總統候選人是重要課題 - mirrordaily",
-        "link": "https://www.mirrordaily.news/story/104557",
-        "time_str": "2026-12-17 15:32",
-        "timestamp": 1797492720.0
-      },
-      {
-        "source": "nexttv",
-        "bias_tag": "商業綜合／電視新聞台（壹電視的網域名稱）",
-        "title": "架空鄭麗文黨權？ 國民黨團要求明年3月提名總統 - nexttv",
-        "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-17/2558652.html",
-        "time_str": "2026-12-17 18:23",
-        "timestamp": 1797502980.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "再喊話盡快推出總統候選人、勿和稀泥 傅崐萁：國民黨已三次拖垮自己候選人 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/606142",
-        "time_str": "2026-12-17 19:27",
-        "timestamp": 1797506820.0
-      },
-      {
-        "source": "CTWANT",
-        "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
-        "title": "國民黨團催2028總統提名明年3月完成 許宇甄舉侯友宜前例：時間一定來得及 - CTWANT",
-        "link": "https://www.ctwant.com/article/511980/",
-        "time_str": "2026-12-18 11:44",
-        "timestamp": 1797565440.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "總統參選人參與不分區立委提名 許宇甄指是慣例：朱立倫也如此 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9948146",
-        "time_str": "2026-12-18 11:59",
-        "timestamp": 1797566340.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "突喊「鄭麗文可以成為總統候選人」！傅崐萁：只要願意表態都希望給機會 - 三立新聞",
-        "link": "https://www.setn.com/news/1957820",
-        "time_str": "2026-12-18 12:21",
-        "timestamp": 1797567660.0
-      },
-      {
-        "source": "經濟日報",
-        "bias_tag": "泛藍／財經務實傾向（聯合報系）",
-        "title": "傅崐萁籲速訂總統提名規則 盼國民黨菁英表態 - 經濟日報",
-        "link": "https://money.udn.com/money/story/7307/9948414",
-        "time_str": "2026-12-18 13:46",
-        "timestamp": 1797572760.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "國民黨誰選2028總統？ 傅崐萁點名這6個人！ - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261218002773-260407",
-        "time_str": "2026-12-18 13:53",
-        "timestamp": 1797573204.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "再喊話訂定規則推出總統候選人 傅崐萁：若黨中央不提中常會也可提 - 鏡新聞",
-        "link": "https://www.mnews.tw/external/mirrordaily104790",
-        "time_str": "2026-12-18 15:29",
-        "timestamp": 1797578940.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "籲儘速訂2028提名規則 傅崐萁：黨中央不提辦法、中常會也能提 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3BtMXYwdDhSSHNKa1M2VEU4eEJyWmdDMk9JNDNYN3BoNTd2dWFtbWJHUlRpZ2JLcEc3X2ttUk1GNldCaU4tU19WVGVkY0RndkZEQ25naGthbFZJSGVFaGwwS2hISWRSd0tlYUVXeHZEQWxDQlMtWlYwWnVFVUJEdVAxLVlNZw?oc=5",
-        "time_str": "2026-12-18 15:34",
-        "timestamp": 1797579240.0
-      },
-      {
-        "source": "震傳媒",
-        "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
-        "title": "國民黨團架空鄭麗文？林俊憲揭盤算：先把敗選責任推給黨中央 - 震傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZzNHQURZYmVSYXloQllUMXVBV0FWb2dJTjdsOW41bUdsNGJaaktaVlpPT3YxNE9NNDFBZ3RhUEUwU2pSdEVEanJJa2hLSGRkYlNwbXRWUldXcGc?oc=5",
-        "time_str": "2026-12-18 16:29",
-        "timestamp": 1797582588.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "傅崐萁催促國民黨啟動2028總統提名機制，侯友宜、盧秀燕、韓國瑜之外，江宜樺、管中閔也被列入名單 - 放言Fount Media",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5veHZLUUtxLThhcFpXZjF5X3g4dGNYM3l1V3BEcmh1VGk1VEljYko4TnV0Y01rXzgzeXpzU2V4OElDX2YyOWVIT3BZOHVKTWMxLXc?oc=5",
-        "time_str": "2026-12-18 17:04",
-        "timestamp": 1797584651.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "不只盧秀燕、侯友宜！傅崐萁點將2028總統人選 「鄭麗文能選嗎」他這樣說 | 李瑋萱 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiU3p0bHp6NDlyeXR0OVRPeWhKYTBNbjFBcmYxZTRKREd4UHoyOUo4eEg2TG85RjJBaUlsN0FOMWp1N0U2QmpNSzBUZW1VZw?oc=5",
-        "time_str": "2026-12-18 18:15",
-        "timestamp": 1797588900.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "鄭麗文進退兩難？詹為元揭基層心聲：國民黨不能忽略這群人- 政治 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xX0Z3eTY2b21PZTRDbEJuMmhPckdoS2NuVE0tSWVDaHBBSjhIRi1mNlQ3XzUzU1ZLMTRtc0p2VWcyOGFPaFlXSmxVTW5tUkEzZTJDc0JZdy0tN0VqQkltTzRabVY0a0NIOWVSeGF3?oc=5",
-        "time_str": "2026-12-18 19:38",
-        "timestamp": 1797593900.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "2028「盧韓配」有譜？郭正亮直言韓國瑜不可能當副手 轟國民黨別再拖：趕快表態！ - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUNnppdkh4RTgtZ2JWTFhVNTQ4YUJmU09IcW02UkpfSUdCM3VvNzlIS2V5dUdQRkVzenYydklaVFFJLVF2bUFlMnlYX0FwQWRZaXdv?oc=5",
-        "time_str": "2026-12-18 20:20",
-        "timestamp": 1797596440.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "與國民黨團同主張3月推總統候選人 黃國昌：沒跟他們串通 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9949965",
-        "time_str": "2026-12-18 20:51",
-        "timestamp": 1797598260.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "中時社論》逼宮取代路線 國民黨本末倒置 - 中時新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11T3N4TlhZSVJDSVZfWUpvN25uUWdvY0RBT1R4eG1xLXRYVWdWVjJtTnpWVEw4S3pxeG55TExNZXN3UmZTd1VTT0s2RjRXSFdWLTJ3VEN4LXpuVlF4Q3NFcG9Hc0dqMkE?oc=5",
-        "time_str": "2026-12-18 22:00",
-        "timestamp": 1797602430.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "國民黨2028總統誰出戰？逾萬人投票結果曝 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1958211",
-        "time_str": "2026-12-19 00:00",
-        "timestamp": 1797609600.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "傅崐萁嗆黨中央不提總統提名規則中常會提 國民黨回應了 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUWWxiVG43My1jWEFvVVZLcFRMbmlFSXp2NjdaR2ZUX2RfLV94V3hMVTRtdlR0Znhhb0dJVkxaU2hFbzduN1ZGMHZEYzRnT1NLZk1FeG1IU3NfRDJxeGdfNnlJNWR0Z1gtalHSAW9BVV95cUxOb3QzWEN6VVV2SlhyMnJaMWoxNm9CMHU5c1A0aEtmMEpzS1RpTUc5eWNGaG1jaUFWdlhzWV95bS1hMGVBOXAyRHdzbE9oNHgxaHA0a0o0SUZ4QmltTmlnb1dReTAzQVF2ZWM4M0RCUHc?oc=5",
-        "time_str": "2026-12-19 05:51",
-        "timestamp": 1797630660.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "民眾黨明年3年擬推出總統候選人 黃國昌：未與國民黨串通 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Gem9RME9FTTZGUks3cGRjWm83VWVubFVOeXYxaVVaN0RjR3BZZllsWFg3ZTZ4R0NVZWkxMHBfMTNVeGM3SThvR05JeklEUUY4dEJHcXRFR29SM25aSHJ5ZDVqTUg?oc=5",
-        "time_str": "2026-12-19 08:12",
-        "timestamp": 1797639120.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "民眾黨明年3年擬推出總統候選人 黃國昌：未與國民黨串通 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YMnhubXFoOVFheGlPbGI5ZDNaTkFMNzA5VDF4RDZjdG12ektMMEFadi1RQXZ0eEN5MjZuRHJGLXgtUEg3Vkd4cmlpWmZqUWhWSnNV?oc=5",
-        "time_str": "2026-12-19 08:12",
-        "timestamp": 1797639120.0
-      },
-      {
-        "source": "中天新聞網",
-        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
-        "title": "國民黨2028誰出馬？萬人網路投票「盧秀燕奪冠」！ - 中天新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CaFBFaW5sQ253cFl6NlNVNXc3QmtZeWs5Qmo4YWFvdGlqaGVweW13Z204VVNrSldnNmNzcWVoMERzNFVGM1Q3anY1am1aWldSSmlJ?oc=5",
-        "time_str": "2026-12-19 08:52",
-        "timestamp": 1797641543.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "國民黨總統人選點將！傅崐萁「一次點6大咖」 鄭麗文也入列 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4067456",
-        "time_str": "2026-12-19 09:00",
-        "timestamp": 1797642000.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "2028年總統大選誰當選？命理師預言「賴清德結局」：國民黨、民眾黨加油 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tOTFqU2ZZMU1tdG44OFJ0YzAtUkhsOFhWYU9xQlVQQXJIa2xZUVN5TWRGZ1QxeXdyT3JYMXQtbmJQazJPNjd5SXl4cy1ORVQ2cTM0?oc=5",
-        "time_str": "2026-12-19 09:51",
-        "timestamp": 1797645060.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "國民黨2028總統誰出戰？逾萬人網路投票結果曝　前2名僅差0.4個百分點 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52TlZfWGY4NVRaakVXbjRIMkMxeVFKVGdOd3RtT1R3UEJESHJuMUJiQnZNYmFGZ0w3U3lNczVyVWo1UkllOHJlctIBTEFVX3lxTE42OVJSR3FqTHZzV0FsRjExZ0NYV2dNSm9xY2ZXWXl6VXVmTXF1QkViVjZsYVNaS0pNbUdfeDdHdlBGXzI3VENGRHlOZEE?oc=5",
-        "time_str": "2026-12-19 10:11",
-        "timestamp": 1797646260.0
-      },
-      {
-        "source": "UDN",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "與國民黨團同主張3月推總統候選人黃國昌：沒跟他們串通| 政治 | 要聞 - UDN",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQTFBLWk42bWlqRjdHeVk2ekgtVDFINVYxUGx6a0Z4eFJLZHZtRF9obHVyUGtPb09ZZUZvU1c3blYyUDFNbUkyQWh5UzlXbUlR?oc=5",
-        "time_str": "2026-12-19 10:51",
-        "timestamp": 1797648660.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "國民黨為何陷混亂？學者曝關鍵：讓人失望 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wY0pQc05MWlB6UE9nYnZweXZWakx6Vmw1LWZJbl8zcm9hX043NDZSdjhlMThfYlRzMHEyS3pNWWZ2ZzJnZ001M1lrb0V4SnBIOG1HX2Z1RTlzcGZw?oc=5",
-        "time_str": "2026-12-19 11:24",
-        "timestamp": 1797650640.0
       }
     ]
   }

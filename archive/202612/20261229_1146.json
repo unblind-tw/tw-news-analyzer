@@ -1,0 +1,301 @@
+{
+ "id": "20261229_1146",
+ "date_str": "2026-12-29 11:46",
+ "period": "午報",
+ "topic": "川普 台灣",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 7,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 5
+  },
+  "google": 35,
+  "bing": [
+   9,
+   10
+  ],
+  "bing_new": 15,
+  "relevant": 50,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 15,
+  "tried": 12,
+  "page": 7,
+  "summary_only": 0
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 1,
+  "cites": 0,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 13,
+  "removed": [
+   {
+    "where": "stance",
+    "text": "莊瑞雄：呼籲朝野政黨都沒有必要因為川普的一封簡訊，就自我否定主權獨立。",
+    "why": "原文的說話者是「民進黨團」"
+   },
+   {
+    "where": "stance",
+    "text": "洪毓祥：批評民進黨政府缺乏強烈官方抗議，民眾黨團將向AIT遞交抗議聲明。",
+    "why": "原文的說話者是「民眾黨團」"
+   }
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：川普 台灣\n**【多方對照事實摘要】**：美國總統川普透過社群平台與私下簡訊稱台灣是中國的一部分，並批評晶片出口管制法案恐引發第三次世界大戰。對此，行政院長卓榮泰強調台灣命運不應由地理位置決定，民進黨團呼籲朝野勿自我否定主權，而國民黨與民眾黨則要求政府向美方嚴正抗議並說明外交掌握程度。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜在野黨質疑外交部掌握度並要求抗議，執政黨則定調呼籲朝野團結\n**【當事人表態對照】**：\n- 🟩 卓榮泰：強調沒必要用地理位置來決定台灣命運，台灣就是台灣。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n|---|---|---|---|\n| 泛藍傾向 | UDN、聯合新聞網、中時新聞網、風傳媒、TVBS新聞、經濟日報 | 聚焦川普涉台發言對外交與軍售的衝擊，並質疑執政黨未能強硬應對。如中時新聞網報導民眾黨團質疑綠營未向美方表達強烈抗議。 | 凸顯執政黨對美外交被動，質疑台美關係生變。\n| 泛綠傾向 | 鏡週刊、自由時報、三立新聞、太報 TaiSounds | 強調台美友好與維持主體性，呼籲朝野勿因外國言論自我否定。如太報報導民進黨團呼籲朝野勿因一通簡訊否定自身主權獨立。 | 穩定內部信心，強調實質台美夥伴關係不受影響。\n| 公媒／通訊社與商業綜合 | NOWnews今日新聞、FTNN 新聞網、今日新聞、tw.stock、關鍵評論網、上報、Rti 中央廣播電臺、震傳媒、华尔街日报中文网、華視新聞網 | 客觀報導川普發言及美議員與官員反應，如今日新聞報導美眾議員金映玉駁川普強調台美關係非任何言論可改變。 | 提供多方國際反應與政策脈絡，聚焦美中台經貿與安全衝擊。\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對川普稱台灣是中國的一部分，泛藍媒體如中時新聞網聚焦於在野黨要求向AIT遞交抗議聲明並批綠營未強烈表達；泛綠媒體如太報 TaiSounds 則強調民進黨團呼籲朝野勿因一封私下簡訊而自我否定主權。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本期議題主導權由泛藍陣營與商業綜合媒體透過川普爭議言論迅速擴散，聚焦於對台軍售凍結與主權衝擊；執政陣營與公媒則以行政院長卓榮泰及黨團發言回應，試圖穩定國內政局並強調主權獨立。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早於2026-12-28 21:00由聯合新聞網率先發布川普稱台灣是中國一部分及民進黨團回應之報導；隨後NOWnews、FTNN、今日新聞等商業與綜合媒體於晚間陸續跟進川普發言與美議員反應；28日深夜至29日早晨，中時、風傳媒、鏡週刊及各台陸續加入學者分析、在野黨抗議聲明以及行政院長卓榮泰的回應。\n- **🔗 真正消息源頭判定**：源自美國總統川普於社群平台Truth Social發文及向國會共和黨議員發送之私下簡訊，經美媒《Axios》披露後引發台灣各界關注。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營多聚焦於政治口水與主權表態，較少深入探討美國《2026年現代化出口管制法案》的具體條文內容，以及凍結140億美元對台軍售的行政審查實際進度與法律效力。\n- **🛡️ 消息可靠度評分**：78分\n  - **具名來源（20/25分）**：核心說法來自美國總統川普公開貼文、跨黨派美國議員發言及國內具名黨政公職（如行政院長卓榮泰、立委莊瑞雄、洪毓祥等），具備明確發言主體。\n  - **具體數據與文本（20/25分）**：報導引述了特定法案名稱（出口管制現代化法案）及相關軍售金額數據，但部分簡訊內容屬匿名外媒披露。\n  - **跨陣營共識（20/25分）**：川普發言事實本身獲得各陣營媒體共同證實，但在解讀上藍綠各有不同政治立場與攻防焦點。\n  - **單一來源風險控管（18/25分）**：部分川普私下簡訊內容高度依賴外媒《Axios》報導，國內媒體多為轉述與延伸評論。\n  - **查證結論**：川普發表「台灣是中國一部分」之言論與批評晶片法案為「已確認事實」；至於其真實意圖是否為安撫北京或作為經貿談判籌碼，則屬於「政黨推論與學者分析」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普又稱台灣是中國一部分 民進黨團：沒必要因一封簡訊 自我否定主權 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9967943",
+   "time_str": "2026-12-28 21:00",
+   "timestamp": 1798462800.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普稱「台灣是中國的一部分」 陸學者：或為晶片案安撫北京 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7331/9968046",
+   "time_str": "2026-12-28 21:27",
+   "timestamp": 1798464420.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "川普一個月兩度稱台灣是中國！ 110億對台軍售至今仍沒動靜 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904477",
+   "time_str": "2026-12-28 21:35",
+   "timestamp": 1798464900.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "川普才稱台灣晶片是「中國製造」！AIT突曬FBI赴台訓練畫面 強調深化台美執法夥伴關係 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/609202",
+   "time_str": "2026-12-28 21:35",
+   "timestamp": 1798464900.0
+  },
+  {
+   "source": "今日新聞",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台灣是中國的？美眾議員金映玉駁川普：台美關係非任何言論可改變 - 今日新聞",
+   "link": "https://www.nownews.com/news/6904475",
+   "time_str": "2026-12-28 21:41",
+   "timestamp": 1798465260.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "川普稱台灣是中國一部分 民眾黨團向AIT遞抗議聲明 批綠無強烈表達 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261229001921-260407",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "國際熱議》「中國攻台無可避免」、甚至引發第三次世界大戰？美國晶片出口管制新法為何讓川普如此憂心？ - 風傳媒",
+   "link": "https://www.storm.mg/article/11195097",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "tw.stock",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "中國若打台灣「恐爆發三戰」？吳嘉隆解讀川普警告：美國必參戰 - tw.stock",
+   "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%8B%A5%E6%89%93%E5%8F%B0%E7%81%A3-%E6%81%90%E7%88%86%E7%99%BC%E4%B8%89%E6%88%B0-%E5%90%B3%E5%98%89%E9%9A%86%E8%A7%A3%E8%AE%80%E5%B7%9D%E6%99%AE%E8%AD%A6%E5%91%8A-%E7%BE%8E%E5%9C%8B%E5%BF%85%E5%8F%83%E6%88%B0-002900151.html",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "川普扯台灣屬於中國 他示警：軍售恐泡湯 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1963199",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "川普稱台灣是中國的 3招借刀殺人反制曝光 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1963192",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "川普稱台灣是中國一部分 國民黨質疑外交部事前掌握多少 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261229001173-260407",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "關鍵評論網",
+   "bias_tag": "商業綜合／網路媒體（評論與多方投書）",
+   "title": "無法選擇鄰居的兩個島嶼：川普突襲古巴，給台灣上了一堂殘酷的國際現實課 - 關鍵評論網",
+   "link": "https://www.thenewslens.com/article/271988",
+   "time_str": "2026-12-28 23:59",
+   "timestamp": 1798473540.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "川普看不起台灣早有跡象！社群再稱台灣屬中國 美國數十年對台政策恐生變 - 上報",
+   "link": "https://www.upmedia.mg/tw/international/headlines/278016",
+   "time_str": "2026-12-29 03:45",
+   "timestamp": 1798487100.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "對台政策大變？川普稱台灣是中國一部分 美前官員批：走向戰略荒謬 - 經濟日報",
+   "link": "https://money.udn.com/money/story/5599/9967681",
+   "time_str": "2026-12-29 09:17",
+   "timestamp": 1798507060.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "有片／川普遭連問2次台灣！記者追問「為何稱台灣屬中國」他反應曝 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/world/4071950",
+   "time_str": "2026-12-29 09:30",
+   "timestamp": 1798507800.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "川普提「中國(台灣)」 卓榮泰：勿以地理位置決定台灣命運 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpUjdndjJScVN4TkRFODNCSHNwbFBXTXFLRks2YTJDallvU2ctblZfdkYzU29oRUlfXzRGMm9ZWUotWjFyaG1xb3Fjd2ltNEplZlVsU2RCVWM?oc=5",
+   "time_str": "2026-12-29 10:18",
+   "timestamp": 1798510726.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "為何稱台灣是中國一部分？ 川普遭記者當面連問2次反應曝 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR0diV205REZ3MTFXNjhhYU9PVVczNnhSYzZiQjVkbjZtVy1RNW9ubmx6YjlTZUZYUllCSFJkTUc0MndtYkJnS1RTNDlTbG9oQ0M1M2RjTXYwZXZ6Q0E1UTdRaWNnZ9IBa0FVX3lxTE1lSDVKQW02enBFUFlObHdPdVdzSk5VRjd1czlGRUJxMDluZC1KU0JZRnNObGNQTW82cG9RdW9RWTRzQmxkZUZORllpYkZaeVRIZFd1V2NITWlNWERLWmJubWVTVWdoUmpMeGxZ?oc=5",
+   "time_str": "2026-12-29 10:24",
+   "timestamp": 1798511082.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普稱台灣屬大陸卓榮泰：沒必要用地理位置來決定台灣命運| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MQ1A1Wl91UlczZ0t0dzZwLUpGNnVDWkZUVG9nS2FXNV96Q1VtWENZRUVUT0hQN0pMd3J4OGdiSUdScC1RMi1oMWNaYUMxVE05TXZDRDgtcjd6ZmVOaVowbHItZzJoR05sZXRaT3poWGRWcElLdWJnT1p1WUc?oc=5",
+   "time_str": "2026-12-29 10:31",
+   "timestamp": 1798511508.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "川普稱台灣就是中國 國民黨：美對台政策轉變、賴政府應說明是否知情 - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wQzJFaFFrdWxNN1BBVFA4UUQwa0RhYXAtTHl1VlFZc1BiZVh3X3NNc0JNSW5rVE5iMkJDYXI3UWR5MklsZ0JqZFRRbWE3cHRubXU1N0xCTEh6U0U?oc=5",
+   "time_str": "2026-12-29 10:32",
+   "timestamp": 1798511543.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "川普再稱台灣是中國的！作家喊話「台派川粉」該醒了：認清1現實 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HX29QVGhYYlJvZmF0TWRvVFZNbzB4bUh3NWlXNHdwYmtHMFBKSkQ2dFpNaFVoLVptcmRhdUlqblJrSHU4cnNtT2tKS0xtTW1sbWRn?oc=5",
+   "time_str": "2026-12-29 10:33",
+   "timestamp": 1798511580.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "美前駐聯合國大使霸氣KO川普：台灣不是中國！習近平永遠不是朋友 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsRmt0Z0JtcXEyMm1WY3NqYnpTUkRhc0RpU3hiNHBIZDUtdzl4NGJWXzhuSW5udHNPek5ESFZVMlJ6NGowWHN0OdIBTEFVX3lxTFBJa3VNcVB5Z09lSUZLOVR0d0tBNUk2QzMyVWxiMVBEZmpOT1Q3NkpBOFRlOHVBM3AzWGpscmN4NUxkeUZUNklXcmdLdGk?oc=5",
+   "time_str": "2026-12-29 10:33",
+   "timestamp": 1798511580.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "川普稱「台灣是中國的一部分」 卓榮泰：沒必要用地理位置決定台灣命運 | 劉庭宇 | 新聞 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aQU50U0EwREN5Q09YcTA1Umc4aDhXSy1OWGJ0SnhOOHktcXhDbmkzbzIxalhXdDh4eHZRa0NiS3QtLUFLMzNQdE02SjFxZw?oc=5",
+   "time_str": "2026-12-29 10:37",
+   "timestamp": 1798511820.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "「台派川粉該醒了」川普稱台灣是中國的作家：他被洗腦成功| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92RDVaSmpKdDNBd2l5d25ZVUtPNHRuSXRXZE43bU9RM3laYWpsNlNwczgzVDRKRXozcHN4TmdBdTVlZDZVbTNUY01CclI3d1Rq?oc=5",
+   "time_str": "2026-12-29 10:47",
+   "timestamp": 1798512448.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普稱「台灣是中國的一部分」 民眾黨團要向AIT遞交抗議聲明 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rTVBneE1hOFdCajg4eklhVkZ1SVFCeVA3NTJQcHZoT3JvU2pOUVVnUXRUdUpOQm9zMHJUSmcwMXFWY09Ocmtid01HMkFtX05m0gFWQVVfeXFMUHlqclJrUnRmWWZWR2FmVDhSWHBSUjE0eHZQQTFNZ3Z0NXRrLTRLaTEzNGhVVlV2UDZpVDcwa3BSbmM1R3cxN2V4QWQ2MW1zeGRlZDFrMUE?oc=5",
+   "time_str": "2026-12-29 10:53",
+   "timestamp": 1798512789.0
+  },
+  {
+   "source": "华尔街日报中文网",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "川普批評美國晶片法案，觸動中國和台灣神經 - 华尔街日报中文网",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPNVcteG16RGpQeDB0VC1qb3JtTmlza0JLQ2tENExQNm9yeGZCeFVmcXRldnYwckd1N3V2ckxIZGJWcW9NekNXZHFVakI1akVyd2ViTi1pb09fNnBjVFpicVNIaWt4ZU5IN3dBNWhSd25XOEp3aVkyTWlvVk5sTXBxQjlHX05Yc2Q1NUh1MGtSLVNwT0M1MC0tODFVSW9ON190Mjh0bFlSNktWVHgwREFrODlZblNkbjFjejFlQWtrTGVYN2hEcnVMRmFPaWZzeE5ZN2NZemxPdG93R0xKX1dfU3BKWFpfc2NlRzNvbjBpRDJJZ2lvV1RPa05MTUdKREVaYlBkbEJvZFd2V0pXaERBOWVXMXItVXJta2l3SFROWWlvZW54TXVqY01TaU5Ic19uRVh1aFRRN01PWldKaDEyM3k4VllvSHc2bnlV?oc=5",
+   "time_str": "2026-12-29 11:01",
+   "timestamp": 1798513289.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "川普又稱「台灣是中國一部分」 卓榮泰：沒必要用地理位置決定台灣命運- 政治 - 華視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EV2tKa1VCZnNlWkhaM3VieXhBUkdsNVdnVWlqSlVDaHViTHVhM2dHVnlMOEhjNUNQcGJYaTNhWDdEcGxsMkF0RGpWZWY5THFtWk05YWhnc2gyNldZaHdmOUxnLWRaWndxaEU0R1U1cGJpUQ?oc=5",
+   "time_str": "2026-12-29 11:06",
+   "timestamp": 1798513560.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "影／為何說台灣是中國的一部分？記者追問川普 他做1動作後離場 | 國際要聞 | 全球 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iWE81elNqajNwc1p2QXI5NUE5dkRJYmkxZjFqZ096NjR6UW1pbHN6d2luWDlOWWhkNzI4aC1iMHZOdlJTbGJQVW5VcnI?oc=5",
+   "time_str": "2026-12-29 11:06",
+   "timestamp": 1798513600.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "川普稱「台灣屬中國」 民進黨團籲朝野：勿因一通簡訊否定自身主權獨立| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyRGxiNklqSkdROG9tbnl3V0d1MzZnNnlNb0ZsVHlSQXVGNjVQUXBUZG9IN2dKUk5PTWVPZEItc1c2Q29qaDdObVBuMHAyWS1HN1BHTWhHMlc0RkE5?oc=5",
+   "time_str": "2026-12-29 11:18",
+   "timestamp": 1798514317.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普稱「台灣是中國的一部分」 陸學者：或為晶片案安撫北京 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wSlJhOUVqdVJ4UFMzdVpjbWEzeDYwMTJPM0dROGVaNEhJN3hSMHFqU19UWUR2ZC1lQ0Y5Q3l2RFJjYl82TFBfbnZiZTB1RnJZ0gFWQVVfeXFMTWpGQ3JlMGZRZHZNa0N1NUpYMXk0N3c3dm5sbGoycmVjMkZ4R0JYWVp1TFA2Mk9KV3hfX2oxR1NxUG0tbzVuMFViTHY1Z1BNVXIwUnJJanc?oc=5",
+   "time_str": "2026-12-29 11:27",
+   "timestamp": 1798514830.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "川普稱台灣是中國 卓榮泰：台灣就是台灣 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNWtYR2ZWMkVmMEFULXVDOF94YUVuckg2VG1vUXFtdGstbTZmOWZQeDUyWll6TUFJUFd2YmZ2TURqZkgwYnZHRmVsSE9USHB00gFWQVVfeXFMT1BPNk9rSXRwS1BoLU05SUdWMEI3bkpEX01BZ2pUSzkzamxrazRZUU04MUtYbi1SVUQ5X3ZCakhfaExpU0dBcGU4OGNIRlA1T1UweGZhaFE?oc=5",
+   "time_str": "2026-12-29 11:32",
+   "timestamp": 1798515137.0
+  }
+ ]
+}
