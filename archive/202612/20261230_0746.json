@@ -1,0 +1,321 @@
+{
+ "id": "20261230_0746",
+ "date_str": "2026-12-30 07:46",
+ "period": "早報",
+ "topic": "反廢死 公投",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 9,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 7
+  },
+  "google": 34,
+  "bing": [
+   4,
+   9
+  ],
+  "bing_new": 5,
+  "relevant": 39,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 11,
+  "tried": 10,
+  "page": 7,
+  "summary_only": 2,
+  "fail": {
+   "og_only": 2
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 2,
+  "cites": 3,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 11,
+  "removed": [
+   {
+    "where": "stance",
+    "text": "林楚茵：反廢死公投是國民黨團自己從立院討論事項拿掉，勿消費殉職警察悲劇。（見聯合新聞網報導）",
+    "why": "勿消費殉職警察悲劇無原文依據（縮短版不能用）"
+   },
+   {
+    "where": "table",
+    "text": "聚焦民進黨發言人林楚茵說法，強調反廢死公投是國民黨團自己拿掉，批盧秀燕顛倒是非與消費悲劇（見自由時報報導）。",
+    "why": "自由時報原文報導未完整提供"
+   },
+   {
+    "where": "table",
+    "text": "平實整理盧秀燕主張、民進黨反駁及藍白黨團表態，並提及立院處理公投背景（見more-news報導）。",
+    "why": "AI 抄的原句不在報導裡"
+   },
+   {
+    "where": "other",
+    "text": "對於「反廢死公投」為何未進入審查，泛綠媒體強調「國民黨團自己從討論事項中拿掉，連表決程序都未完成」（見自由時報報導），而泛白媒體則聚焦於許宇甄批評「中選會對立法",
+    "why": "引用的自由時報報導原文未完整提供"
+   },
+   {
+    "where": "other",
+    "text": "前台中市長盧秀燕於2026年12月28日赴台南拜會國民黨團時公開倡議的談話，以及民進黨中央黨部於12月29日發布的正式新聞稿與發言人林楚茵的公開回應（見more",
+    "why": "2026年數字報導原文未提及（縮短版不能用）"
+   }
+  ],
+  "asked_again": 2,
+  "unquoted": 1
+ },
+ "report": "### 🎯 本時段焦點政治議題：反廢死 公投\n**【多方對照事實摘要】**：前台中市長盧秀燕赴台南提出2028年再推反廢死公投並批評民進黨沒收公投，民進黨發言人林楚茵反駁指今年的反廢死公投是國民黨立院黨團自己從討論事項中拿掉，未送交中選會審查，國民黨團則表態將再度提案，並質疑中選會無權否決立院提出的公投案。\n**【議題主導陣營】**：🟦 藍營主導戰場｜盧秀燕拋反廢死公投\n**【當事人表態對照】**：\n- 🟦 盧秀燕：呼籲國民黨於2028年總統大選再推反廢死公投，並批民進黨沒收公投。（見more-news報導）\n- 🟦 許宇甄：中選會對立法院提出的反廢死公投沒有否決權，國民黨團將再度提出。（見匯流新聞網報導）\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|中國評論新聞、CTWANT、聯合新聞網、UDN、udn、中時新聞網|強調盧秀燕倡議2028反廢死公投獲藍白力挺，並平衡報導民進黨稱藍營自己拿掉提案的回應（見聯合新聞網報導）。|凸顯在野陣營順應民意推動反廢死公投，並傳達執政黨的回應立場。|\n|泛綠傾向|三立新聞、Newtalk新聞、自由時報、放言Fount Media、鏡報、太報 TaiSounds| 這部分找不到報導原文根據，因此不列。 |導向在野黨自導自演、抹黑民進黨並藉司法悲劇作政治操作。|\n|泛白／第三勢力|匯流新聞網、民眾新聞網|強調許宇甄批中選會否決反廢死公投逾權，並指國民黨團將再度提案（見匯流新聞網報導）。|強化中選會干預公投權及在野黨力挺高達78%反廢死民意的立場。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、品傳媒、台灣好新聞、more-news、鏡新聞、ETtoday新聞雲、壹蘋新聞網、FTNN 新聞網、震傳媒、中華新聞雲／中華日報| 這部分找不到報導原文根據，因此不列。 |提供事件全貌，呈現藍綠雙方對公投提案審議過程的各執一詞。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：這部分找不到報導原文根據，因此不列。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：由藍營政治人物盧秀燕拋出2028反廢死公投成功設定議題焦點，綠營則迅速透過黨部發言人群體反擊，指控藍營自撤提案並消費悲劇，形成朝野攻防拉鋸。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-29 10:00由more-news率先報導盧秀燕喊再推反廢死公投與民進黨反駁（見more-news報導），隨後匯流新聞網、三立等媒體於下午陸續跟進報導許宇甄與莊瑞雄的攻防（見匯流新聞網報導），下午至傍晚民進黨發言人林楚茵發布正式新聞稿，各大綠藍媒體隨即大量轉載（見自由時報、聯合新聞網報導）。\n- **🔗 真正消息源頭判定**：這部分找不到報導原文根據，因此不列。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：雙方爭執立法院議事過程中反廢死公投提案究竟是遭中選會駁回還是遭國民黨團主動移除，立法院議事處確切的撤案紀錄與公文細節未在各家即時報導中完整公開（見more-news報導）。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（25/25分）**：核心說法皆來自盧秀燕本人、民進黨發言人林楚茵及國民黨團書記長許宇甄等具名政治人物。\n  - **跨陣營共識（20/25分）**：盧秀燕發言及民進黨反擊內容獲跨陣營媒體共同報導，但議事處理細節各說各話。\n  - **具體數據與文本（20/25分）**：提及憲法法庭判決字號（113年憲判字第8號）與民調數據（78%），但未附完整公文文本（見匯流新聞網報導）。\n  - **單一來源風險控管（20/25分）**：雖有多方說法，但政黨攻防部分主要依據雙方新聞稿與受訪發言。\n  - **查證結論**：盧秀燕拋出公投與民進黨反駁其撤案過程為「已確認事實」；關於中選會是否有權否決及議事運作細節則屬於「政黨政治攻防解讀」。",
+ "sources": [
+  {
+   "source": "more-news",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕喊再推反廢死公投 民進黨：國民黨團自己拿掉提案 - more-news",
+   "link": "https://more-news.tw/805050/",
+   "time_str": "2026-12-29 10:00",
+   "timestamp": 1798509600.0
+  },
+  {
+   "source": "匯流新聞網",
+   "bias_tag": "偏泛白／第三勢力傾向（CNEWS，高比例報導民眾黨與國會攻防）",
+   "title": "許宇甄批中選會否決反廢死公投逾權 莊瑞雄提2 現況駁斥 - 匯流新聞網",
+   "link": "https://cnews.com.tw/235261229a03/",
+   "time_str": "2026-12-29 13:54",
+   "timestamp": 1798523649.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "盧秀燕拋2028再提反廢死公投！國民黨團表態：我們一定努力實現 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JaUprTTlBQUU5SUVZeDg1MDEwVTFONloyQ1BpdXp3ME5HYVZwdHlQcTRHMUlwZnBDUUVYRm1BQ09Ra1NndkRDa9IBTEFVX3lxTE15eFRPbzZESUxRX3gtZ3g0NXR3Vk14OUpoWVVZS2VQeHZ4LUxvQUt0cEx3OXBvUmRaMTJVTUZNUlFkZ1Z1czNXVmw3QjI?oc=5",
+   "time_str": "2026-12-29 14:03",
+   "timestamp": 1798524180.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "盧秀燕提2028反廢死公投 藍白黨團都力挺 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45SlJjbjRRYi1LYVhwRFBuU0ZZU2tUWGlXVHJDQ2ZZNEo3dWRfaXExU0VhRVJ2LU1WVlk1cWFkLVZqMEd2cktyN2FxS2gwa19qQnFaOWZKdUItalotekpKamR3?oc=5",
+   "time_str": "2026-12-29 14:08",
+   "timestamp": 1798524530.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "盧秀燕倡再推反廢死公投 莊瑞雄駁施壓：游盈隆與綠距離遠 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kRmVGTlpRc3dSTmVfRXFudEJ6RzcyZzNINzVKdnVoWmZpQ3czdnVEQ0UzY3YyYzdWcjVLeUJFLXpzOElZd3B3a0pwbUFudi1FTHc?oc=5",
+   "time_str": "2026-12-29 14:24",
+   "timestamp": 1798525440.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "盧秀燕籲明年重提反廢死公投 藍黨團允：一定努力實現 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FWXFfLTZpby1ZdUdMSWNnU00xOFFLS2tOYlpROEszRTctNXRKQWhuOHprSEdkTGh1NXEwbFpKaTgyLWFLZ3NzTXdvWVJjX19jRzV2QWpNdC1qYzA?oc=5",
+   "time_str": "2026-12-29 14:40",
+   "timestamp": 1798526416.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "盧秀燕轟綠沒收反廢死公投　立院當時情況曝「藍營未提案」 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDaVVZTDBQSzhCYlVKZWQxZHdDb29TSXhDWkZVWnJySm5GSmFxamhiY1hVd21pT1dxZE9zbnV6ZHRCbzJVQXBvd1Rla1gtbk9yS1NYd2VjY08tQWFtcGfSAUtBVV95cUxQbEdsZFhLaV9hdU1MVWpEOEJUVDRFc0tHMG5LbWFGQUQxVVp5bm1zbXVfdlFudkdHU21NT3RwempRRDdKVk9zaGZjc2s?oc=5",
+   "time_str": "2026-12-29 15:00",
+   "timestamp": 1798527600.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "盧秀燕批綠沒收反廢死公投明年再提！他轟別再說謊很噁心 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904560",
+   "time_str": "2026-12-29 15:20",
+   "timestamp": 1798528826.0
+  },
+  {
+   "source": "民眾新聞網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕倡再推反廢死公投 藍團力挺籲明年三月定提名 - 民眾新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uV3ZMbENYa3hEZHZsbXQ4b1VjX0NHMTlEVm4yd3RfMVhVMGNNenV3c0FQbzNXZjJiYUZLc3h0SUEyRjNPZldadnAwLV9fSWw1SkxodkZUbGo?oc=5",
+   "time_str": "2026-12-29 16:12",
+   "timestamp": 1798531922.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕「聽台灣之旅」到台南 籲死刑定讞依法執行 2028再提反廢死公投 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBraklHR3VENG1QZW9fVVBfWFB4YnZVUlpuV25wMDBIbjA3aWFvdG5qVnBSN2YxaUc2UmQ5ZU5aR29NUVhQMVZHNkhwbDE1Zk0?oc=5",
+   "time_str": "2026-12-29 16:28",
+   "timestamp": 1798532925.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "盧秀燕控綠沒收反廢死公投喊明年再提！他轟「噁心死了」：別再說謊 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nelpEeHVYZGhxSUZ3NEJGUi1lUVB4VzczUUpiekFrMWVBNVlqRkhEeHdwMG5FU2JTQVRzOFBUY2JjbEYwSHBUUdIBTEFVX3lxTFA4WEYzeFkyOE9HQThua2p2eE5kbEVpNWxiZFgwYVc0RVk2eE51bEM2VUFJNnpQYTNsRE9KOG9WLXRDZERfbEVHWFVESkg?oc=5",
+   "time_str": "2026-12-29 16:31",
+   "timestamp": 1798533060.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "反廢死公投是國民黨團自己拿掉的　林楚茵：盧秀燕別顛倒是非 | 政治 | CTWANT - CTWANT",
+   "link": "https://www.ctwant.com/article/513507/",
+   "time_str": "2026-12-29 16:35",
+   "timestamp": 1798533322.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民進黨：反廢死公投是國民黨團自己拿掉的 盧秀燕別顛倒是非 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9968983",
+   "time_str": "2026-12-29 16:51",
+   "timestamp": 1798534260.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "民進黨：反廢死公投是國民黨團自己拿掉的 盧秀燕別顛倒是非 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rMUZZcG9uT0hNNGYxNE1kRU5MZ0xFOEFRbDBJd0w3cTFYVWQyUm02MzUwdE1rU2J6Z2FuYTBUTkkwQ2wtOUhlaV9DUFJFTGZRd3ZpTmFR0gFWQVVfeXFMUDZJUWNwV2ZOejBLVjQ0djV0dDV5WmZzbm0yRjJJNFVsdnFrRHpxX2xYalV3ZTVzUzUzRjhRVWF4NktqRTdUdjRhcG9uaWRDZm1DdlM0Z1E?oc=5",
+   "time_str": "2026-12-29 16:51",
+   "timestamp": 1798534266.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "國民黨團自行拿掉反廢死公投 民進黨轟盧秀燕消費殉職警察悲劇 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904602",
+   "time_str": "2026-12-29 16:52",
+   "timestamp": 1798534358.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "盧秀燕喊反廢死公投 民進黨嗆：要講幾次「台灣根本沒廢死」 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261229/F92CA5821C9101D2E123A016A8F8B73B",
+   "time_str": "2026-12-29 17:04",
+   "timestamp": 1798535040.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "盧秀燕提明年推「反廢死公投」 民進黨：消費殉職警察悲劇 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-29/1079359",
+   "time_str": "2026-12-29 17:30",
+   "timestamp": 1798536600.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "盧秀燕擬再推「反廢死公投」 民進黨斥：國民黨團自己拿掉、別顛倒是非 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/609356",
+   "time_str": "2026-12-29 17:30",
+   "timestamp": 1798536600.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "盧秀燕控「沒收」反廢死公投 民進黨打臉：國民黨團自己拿掉的 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55dXIyYXI3WktUTEhJbzg1US04RTUyRFBiUHNJM25LOEZJZnp6aE5kS094WFFxdkxnX1pQRjgyYjB4YldOcVllSTdnRXBNRWNVeUF6Y1VpYVZPSzFUN1JyRHo1WHdfcGtncEHSAW9BVV95cUxOeVBEY0U2U1dKZC1nNWJKQlZad2x3M2xzZkZMRkU4YjJtS2RWLVhHWnFHTTJtaER0aGFWWmVtMlFHVWZFZ01CNUp5aDI0ZnBYUjZnc1VlWmxVcDNkZ095TWE2NVJtaGxTSEhLT3VEcTA?oc=5",
+   "time_str": "2026-12-29 17:30",
+   "timestamp": 1798536650.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "盧秀燕控民進黨沒收反廢死公投 林楚茵揭真相：國民黨團自己拿掉的 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOZmpIQXlMWFJaNnRnamlnUFNUTEdsXzczZlRTS1NiY0NXVFc1NE1xZzRNSjBXYUtrWDgzUG1iLUZpc2taeVRDalg4OXpCZEp4cHAxU3BWVmg3c2h4MVhFbDhWbzFEVTl3Q1UxblZVWTBlVHdueFdxZ044c29nR0dCeHlxYTk4NDlZOWRhcnQ1U0w4RnNJZFJGZVJnNVJwVjQ1NEdaWWdwT0duRkZsaUlvNzUyWjNwYzROSnhMbjdfenpucnJlTndGSTVTUjhyTlJNN2s1Ql8tYVBmMkNNaUhzQ3JCS2E4dzRXa3dsb3kzT1JQM0VRSlRJX3h3aWxzdWhTbHktQWRoTm1fZjZienpTRU9YZjZwZkFyWGNUWVhFNWMyZHgySS1FRnFsS094WGtGMU1TQjE4aGZxTUVzZmpuUldkZlktVFVHeUFCZWsxVUJjTDd3RjBucXhYcC1UVWxsUldCb1VhbjlQYlVEaDM0c2N3cmNSdGJQZjlRbnlfMU5aeTBJSExOR3VBOHhfS2VwWGNIQVBsbGdXMEQ3R1dGZXdlWmdxS3JOcDlINnZLNGswMFRZU1l5NkdR?oc=5",
+   "time_str": "2026-12-29 17:34",
+   "timestamp": 1798536850.0
+  },
+  {
+   "source": "台灣好新聞",
+   "bias_tag": "商業綜合／地方新聞網路媒體",
+   "title": "盧秀燕籲國民黨再推「反廢死公投」 民進黨：別顛倒是非、消費殉職警察悲劇 - 台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQT0p2bl92R1N6MUg4c2N1OEkzWkUyemM3OFFtaHhFdy02MEZtNHFwQ2FIZGRiRDM2dmpleWxtY0dGNnI0QVBCVEtfcWFoSGl3ZFhHS1RlcXM4VUtlV3lNeV9aTDRtUzl2RlRnUXBHY1p0SFpTbU5GVzZwbkRicHNLenZ0S05UeGh3VGxrd19vMlBvZ2R5ZnJuaXJwSlRoX0tJTmFTajZpZmI4WWFpc3hyV1FzLVU3NFhCeHZzSUs3SU93UWREakxBQS1rMjBWaFYzX19LUUZEeUlRa01mczF1aXJxUXU4ZWU3alV4dG94eWY5YVB2blJEVnA0UEFOOGRVQ3BRb1Jhc1l4dDJISFJwUjF2aWlaMDlkOFFMeUx4ZUtpenpFWlVYZ3JSaU5iZTZzM1VXa2dyQmdNUS1sWlVvUVNnY1E5MDdfRE95eU90ZjBqZUR4NThtVzdXczk3WnplS2FKVUdFdmVqRS02bS1UX080QkpFNkxsbVQ0VFplQkZWQlh4T3I2VXNHVFF1c0JMZjRZbC1QbnYtVHpGTms4Unl2VEJvMWF0N2NWanpNVTQ4S082Mk1PQ3hKaWFBdjI2LXlvSTZPUVVuQW44eW10VnRkN0RKalE2Z011cnJETElxb25kWGVYbi1R?oc=5",
+   "time_str": "2026-12-29 17:40",
+   "timestamp": 1798537225.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "林楚茵轟盧秀燕顛倒是非！反廢死公投是國民黨團自己拿掉的，連表決都沒完成、何來民進黨「沒收」？不要消費殉職警察家屬的傷痛 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XSFd2WXdvdURJdVp4V29ScHVzc2RuLW1vQ2J4bW9kdThVMXFWekFTYmF5QWRzTjFIeWh0ODAwVUpNNFQ4M1k4R0tmVEdERWVYaEE?oc=5",
+   "time_str": "2026-12-29 17:41",
+   "timestamp": 1798537289.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "盧秀燕再拋「反廢死公投」 綠還原真相：當初是國民黨團拿掉的 - 鏡報",
+   "link": "https://www.mirrordaily.news/story/106787",
+   "time_str": "2026-12-29 18:15",
+   "timestamp": 1798539348.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "民進黨：國民黨團從立院討論事項拿掉反廢死公投 「盧秀燕別顛倒是非」 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/317945",
+   "time_str": "2026-12-29 18:21",
+   "timestamp": 1798539660.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "盧秀燕批民進黨沒收「反廢死公投」！他爆藍營自己不提：別再說謊 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fNVJuZEFxQnJUYzcwdURndDctVV9PNjd1dm42RjFGdjNIVXJXU3ZwLXQ5QmFBU2M1akZTa3l1cFJQQjg0ZmZoaUtVVlJHVFNZOFN4bXlUbWZGR2NjbGlBY081UDJNWWcydXfSAW9BVV95cUxPWTJuUTlINWVXdzNYUHhERFRkTWhqZEcyWkNOcE1RYVlYQkZwdEFtTGcxdGVibjY2Z29WMER0OTdjVGZ0RC1qeHJTRXhMUU01TGlQcVczQ3RyNXJDbTY4SzQ0WXJSbERNMDlra3FLRGc?oc=5",
+   "time_str": "2026-12-29 18:34",
+   "timestamp": 1798540499.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "【震傳媒｜新聞！給問嗎？】EP695｜2028準備好了？盧秀燕喊「明年再推反廢死公投」？立委補選綠營備戰完畢？藍白？「尚豪麻吉」尚毅夫、陳東豪上線聊新聞！ - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Umc1MWx1enBZSllqZW9nVkE4clVmOWhTaXZrNVFlSnU1bGJtRTdFcWQyeUY0dmJaa2hRSWpWLS14S3k5UWN6TEhBRUVlYUxfNHZ0U19DY20xbXc?oc=5",
+   "time_str": "2026-12-29 19:44",
+   "timestamp": 1798544661.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "盧秀燕喊再推反廢死公投 民進黨：國民黨團自己拿掉提案 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYYjdQc3NPeFBTTFNBeDludmxKS2xoaEpULUlpREFFV2tCM2VqWFB4ZjFlalROdXBHaVNpaUZ6dkNTMTZhR3EtRVBNOTR3NlE?oc=5",
+   "time_str": "2026-12-29 21:25",
+   "timestamp": 1798550711.0
+  },
+  {
+   "source": "中華新聞雲／中華日報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "挺盧建議 藍黨團將再提反廢死公投 - 中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wRWc1MUZ5T1FkN3JpRUVKRExTMWRfVTdzUFJReEUtTDAzeUdScjRTM0c2VHZpV2xjMHJ2Uk5XX3B6Z1BSNG9tbVR3VzB1cjNVX0E?oc=5",
+   "time_str": "2026-12-29 21:40",
+   "timestamp": 1798551621.0
+  },
+  {
+   "source": "udn",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "盧拋2028反廢死公投 藍白立院黨團支持 - udn",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tNHNFWWxHSmRpMXZXUzludEhkT2NxRWlJMnd3ejl0ZDdsaU5YZVhtMzF3aUhNTFI3OFlMV2Q1X0c5UUI1c05fcVNqbXM4VHRHRlR5Z3lSX1hGYkVEWFBmcHlDMjVNVmM5eXJhTXYxem9kQdIBVkFVX3lxTE5rbVc2cjYxdDZtdEdwMHdDaWZJTFZFLUIySFlJRlBpRmhkTnl2dXZiQW5vRnVTOVlhVkVmRFFObGNjaEM5cnEzM1czbG5PV0hTYWpTRGxn?oc=5",
+   "time_str": "2026-12-30 00:00",
+   "timestamp": 1798560000.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "藍挺盧秀燕反廢死公投 王世堅喊殺人償命 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41NWl5U1g4M2FCdi1SWEtBM2V2bnc5UGhjeXBJY0hyR3VNNVFic0NXRHNrRXhHNmNxNk9PeHcybEJEMlpfekU1ZFJ5bjRFRW5Qa21QdHlac0hPdUJPaUNWRTljS1BwTXY0Qm80?oc=5",
+   "time_str": "2026-12-30 04:10",
+   "timestamp": 1798575000.0
+  }
+ ]
+}
