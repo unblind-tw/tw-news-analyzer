@@ -1,5 +1,168 @@
 [
  {
+  "id": "20261230_1146",
+  "date_str": "2026-12-30 11:46",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "個資外洩",
+  "headline": "Nearly 460,000 Household Registration Records Compromised in MyData Breach",
+  "what_all_sides_report": "The Ministry of Digital Affairs' MyData platform was allegedly breached by hackers using AI tools and overseas IP proxies, potentially exposing 458,986 household registration records, representing about 4.6% of the national total. The Ministry discovered the anomaly on 16 December and launched an online query system for affected citizens starting at 10:00 on 30 December.",
+  "missed_if_blue_only": "Data allegedly leaked from MyData does not include mobile phone numbers, email addresses, or messaging app accounts, meaning officials will not proactively notify concerned parties via text message or LINE, and citizens were advised to guard against phishing scams mimicking the query service.",
+  "missed_if_green_only": "KMT legislator Lo Chih-chiang (羅智強) and others filed specific demands urging the Legislative Yuan to pass a resolution requiring the Executive Yuan to instruct the Ministry of Digital Affairs to arrange compensation for affected citizens, proposing a baseline of NT$500 to NT$20,000 per person per event referencing the Personal Data Protection Act.",
+  "nobody_explained": "Reports mentioned the Personal Data Protection Act baseline of NT$500 to NT$20,000 per person and the total ceiling of NT$200 million, but did not delve into the threshold applied in judicial practice for victims to prove actual damages and causation, leaving the legal procedure and winning probability for citizens highly uncertain.",
+  "source_trail": "TaiSounds first broke the story at 21:14 on 29 December, reporting that the MyData website would allow citizens to check whether their personal data had been leaked starting the next morning.",
+  "reliability_verdict": "The breach of the Ministry of Digital Affairs' MyData platform and the potential exposure of 458,986 household records are confirmed facts. Claims regarding government concealment motives and actual victim compensation amounts remain matters of political debate and legal interpretation.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "CTi News",
+     "TVBS",
+     "China Review News Agency",
+     "UDN",
+     "Meihua News"
+    ],
+    "summary": "Emphasised the government's 13-day delay in disclosing the breach and criticized the administration for poor cybersecurity, with KMT lawmakers calling for an apology and demanding compensation for affected individuals."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "TaiSounds",
+     "Newtalk",
+     "Liberty Times",
+     "Mirror Daily"
+    ],
+    "summary": "Highlighted the Ministry of Digital Affairs' query service and anti-fraud advisories, while noting criticisms from governing party caucuses urging the ministry to improve its performance."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "NOWnews",
+     "ETtoday",
+     "Knews",
+     "TTV",
+     "The Epoch Times",
+     "Business Next"
+    ],
+    "summary": "Reported on the scale of the breach, the technical methods involving AI bypass tools, and the handling progress by the Ministry of the Interior and the Ministry of Digital Affairs."
+   }
+  ],
+  "context_notes": [
+   "The Executive Yuan is Taiwan's Cabinet and is headed by the premier."
+  ],
+  "names_to_check": [
+   {
+    "zh": "陳沂",
+    "en": "Chen Yi",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 5,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 3
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "快查！數發部MyData系統45萬戶籍資料恐外洩 30秒速查個資是否安全",
+    "url": "https://news.tvbs.com.tw/life/4072608",
+    "time": "2026-12-30 10:52"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "近46萬戶個資疑外洩 陳以信：行政院知情13天為何不公布？",
+    "url": "https://www.chinatimes.com/realtimenews/20261230001760-260407",
+    "time": "2026-12-30 10:32"
+   },
+   {
+    "camp": "green",
+    "outlet": "自由電子報3C科技",
+    "outlet_listed": false,
+    "title_zh": "數發部MyData遭駭！近46萬戶戶籍資料疑外洩 3步驟查有沒有你",
+    "url": "https://3c.ltn.com.tw/news/68861",
+    "time": "2026-12-30 11:25"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "數發部MyData近46萬戶個資外洩 民眾黨團怒：拖13天才公布",
+    "url": "https://newtalk.tw/news/view/2026-12-29/1079380",
+    "time": "2026-12-29 21:27"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "數發部MyData爆45萬戶個資外洩 莊瑞雄提3點要求促司法介入",
+    "url": "https://www.mnews.tw/story/20261230nm012",
+    "time": "2026-12-30 11:28"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "羅智強出手了！MyData近46萬戶個資恐外洩 連署每人最高賠2萬",
+    "url": "https://www.nownews.com/news/6904752",
+    "time": "2026-12-30 10:43"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lo Chih-chiang 補上 (羅智強)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-30 11:46"
+ },
+ {
   "id": "20261229_1846",
   "date_str": "2026-12-29 18:46",
   "period": "晚報",

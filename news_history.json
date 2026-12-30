@@ -1,5 +1,312 @@
 [
   {
+    "id": "20261230_1146",
+    "date_str": "2026-12-30 11:46",
+    "period": "午報",
+    "topic": "個資外洩",
+    "article_count": 30,
+    "fulltext_count": 8,
+    "excerpt_count": 9,
+    "fetch_stats": {
+      "google": 35,
+      "bing": [
+        9,
+        10
+      ],
+      "bing_new": 9,
+      "relevant": 44,
+      "dropped": 0,
+      "relevance": "ai",
+      "fetchable": 15,
+      "tried": 12,
+      "page": 8,
+      "summary_only": 1,
+      "fail": {
+        "og_only": 2
+      }
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true,
+      "blindspot_left": [
+        "寫「（綠營與商業媒體有報導MyData疑似外流的資料不含手機號碼、電子郵件及通訊軟體帳號，因此官方不會透過手機簡訊或LINE」，但同陣營的TVBS新聞有報「媒體、疑似外流的資料、手機號碼、通訊軟體、帳號、不會、手機簡訊、通知當事人、提醒、詐騙」"
+      ]
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 7,
+      "cites": 8,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "evidence": {
+      "mode": "enforce",
+      "units": 12,
+      "removed": [
+        {
+          "where": "stance",
+          "text": "羅智強：建請立法院作成決議要求政院責成數發部賠償受害民眾，並在30日內提出方案（見中時新聞網報導）。",
+          "why": "原文的說話者是「國民黨立委羅智強等10名藍委」"
+        },
+        {
+          "where": "other",
+          "text": "針對「數發部發現異常與對外公布的時間差」，藍營媒體如《中時新聞網》與《中國評論新聞》強調「行政院知情13天為何不公布」、「卓榮泰要道歉」；",
+          "why": "句子寫「卓榮泰」說的，原文的說話者是「陳清龍、陳以信」"
+        }
+      ],
+      "asked_again": 3,
+      "cite_fixed": 6,
+      "unquoted": 1
+    },
+    "report": "### 🎯 本時段焦點政治議題：個資外洩\n**【多方對照事實摘要】**：數發部MyData平台疑遭駭客入侵，共45萬8,986筆戶籍資料可能遭不當下載或讀取，約占全國戶籍資料4.6%。數發部於12月16日發現異常，經調查駭客利用AI工具與境外IP跳板繞過身分驗證，並在30日上午10時起開放民眾線上查詢，行政院知情13天後公布引發在野黨強烈批評與追究責任（見自由電子報3C科技、太報 TaiSounds報導）。\n**【議題主導陣營】**：🟦 藍白陣營主導戰場｜以政府隱匿13天與個資外洩為由追究行政責任與賠償方案\n**【當事人表態對照】**：\n- 🟦 陳以信：質疑數發部與行政院早在12月16日發現異常卻隱匿13天不公布，要求卓榮泰道歉（見中時新聞網、中國評論新聞報導）。\n- ⬜ 陳清龍：痛批數發部拖了13天才向社會公布，質疑未履行《個資法》主動通知義務（見Newtalk新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、中天新聞網、TVBS新聞、中國評論新聞、UDN、梅花新聞網|聚焦執政黨隱匿13天與螺絲掉滿地，藍委羅智強等人提出「要求政府賠償民眾最高2萬元」及限期30日內提方案（見中時新聞網報導）。|政府資安防護失靈且隱匿不報，應追究行政責任並實質賠償受害民眾。|\n|泛綠傾向|太報 TaiSounds、Newtalk新聞、自由時報、鏡報、自由電子報3C科技|強調數發部提供MyData查詢服務與呼籲民眾防範詐騙，同時引述綠營黨團對數發部「該打屁股」的監督批評（見自由電子報3C科技報導）。|政府雖發生資安事件但已快速應變並開放查詢，應防範詐騙集團利用事件行騙。|\n|公媒／通訊社與商業綜合|NOWnews今日新聞、ETtoday財經雲、知新聞、iThome、台視新聞網、大紀元新聞網、數位時代、鉅亨網、鏡新聞、TechNews 科技新報|詳細報導MyData遭駭事件規模、駭客利用AI繞過驗證的技術手法，以及內政部與數發部的處理進度（見台視新聞網報導）。|事件起因於AI駭客技術攻擊，民眾可透過官方系統查詢，並應留意後續防詐及求償機制。|\n\n**🧭 同一事實，兩邊怎麼切？（敘事框架對照）**：\n- 綠營與商業媒體如《Newtalk新聞》與《數位時代》則在報導中同時提及數發部已於30日上午10時開放查詢並提供3步驟教學，並說明駭客是利用AI工具繞過驗證程式。\n\n**📰 標題 vs. 內文落差抓包**：\n- 本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：\n- 藍白陣營與綠營媒體在此議題上分別掌握「政治追責」與「民生防詐／官方處置說明」的敘事主導權，藍白集中火力攻擊行政院隱匿13天與要求金錢賠償，綠營與商業媒體則側重技術成因、查詢教學與防範詐騙。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：（綠營與商業媒體有報導MyData疑似外流的資料不含手機號碼、電子郵件及通訊軟體帳號，因此官方不會透過手機簡訊或LINE主動通知當事人，並提醒民眾慎防假冒查詢的釣魚詐騙（見NOWnews今日新聞、數位時代報導）。\n- **只看泛綠媒體的受眾盲點**：（藍白媒體與部分商業媒體有報導國民黨立委羅智強等人提出具體訴求，建請立法院作成決議要求行政院責成數發部辦理受害民眾賠償，並主張參照《個資法》以每人每一事件500元至2萬元為基準擬訂方案（見中時新聞網、NOWnews今日新聞報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  - 2026-12-29 21:14：太報 TaiSounds 率先發布第一篇報導，說明MyData網站30日早上開放民眾查詢個資是否外洩。\n  - 2026-12-29 21:27：Newtalk新聞報導數發部MyData近46萬戶個資外洩，並引述民眾黨團批評拖13天才公布。\n  - 2026-12-30 00:00起：中時新聞網、TVBS新聞、中天新聞網等泛藍與商業媒體陸續跟進藍委賠償提案、技術細節與查詢教學。\n- **🔗 真正消息源頭判定**：數位發展部於12月29日召開首場資安議題例行記者會對外公布事件，為本波新聞的官方源頭。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：\n  - 報導雖提及《個資法》第28條每人500元至2萬元的賠償基準與總額2億元上限，但未深入探討法院實務上對於被害人舉證實際損害與「因果關係」的認定門檻，民眾實際獲得賠償的法律程序與勝訴機率仍有高度不確定性。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法來自數位發展部官方記者會、內政部盤點及立委公開記者會與質詢。\n  - **跨陣營共識（20/25分）**：個資外洩戶數與開放查詢等基本事實獲各陣營媒體共同證實，主要落差在政治責任的歸屬解讀。\n  - **具體數據與文本（25/25分）**：報導明確附上45萬8,986戶、占全國4.6%、查詢網址及《個資法》相關條文。\n  - **單一來源風險控管（20/25分）**：事件經過官方證實，未過度依賴匿名放話。\n  - **查證結論**：數發部MyData平台遭駭與45.8萬戶戶籍資料可能遭讀取屬於「已確認事實」；關於政府刻意隱匿的動機與實際受害求償金額則屬於「政黨攻防與法律適用推論」。",
+    "sources": [
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "你的戶籍個資有沒有外洩？快進MyData網站1步驟完成查詢 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/76/318059",
+        "time_str": "2026-12-29 21:14",
+        "timestamp": 1798550040.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "數發部MyData近46萬戶個資外洩 民眾黨團怒：拖13天才公布 - Newtalk新聞",
+        "link": "https://newtalk.tw/news/view/2026-12-29/1079380",
+        "time_str": "2026-12-29 21:27",
+        "timestamp": 1798550820.0
+      },
+      {
+        "source": "台視新聞網",
+        "bias_tag": "商業綜合／傳統老三台",
+        "title": "又爆駭客入侵！近46萬戶個資驚傳外洩 數發部致歉：明開放查詢 - 台視新聞網",
+        "link": "https://news.ttv.com.tw/news/11512290036500N",
+        "time_str": "2026-12-29 21:43",
+        "timestamp": 1798551780.0
+      },
+      {
+        "source": "大紀元新聞網",
+        "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
+        "title": "韓移民網站接連遭網攻 40萬外籍個資恐外洩 - 大紀元新聞網",
+        "link": "https://www.epochtimes.com/b5/26/12/29/n14916523.htm",
+        "time_str": "2026-12-29 22:19",
+        "timestamp": 1798553940.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "數發部MyData爆個資外洩！11藍委作決議要求政府賠償民眾最高2萬元 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261230002103-260407",
+        "time_str": "2026-12-30 00:00",
+        "timestamp": 1798560000.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "LINE MUSIC爆駭客入侵！1.5萬個資外洩、沒用過也遭殃 - 中天新聞網",
+        "link": "https://ctinews.com/news/items/gzaeGjrknm",
+        "time_str": "2026-12-30 03:44",
+        "timestamp": 1798573440.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "今10點查個資外洩有你嗎？數發部MyData遭駭45.8萬戶 查詢網址曝 | 3C車市 | 生活 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6904736",
+        "time_str": "2026-12-30 09:42",
+        "timestamp": 1798594961.0
+      },
+      {
+        "source": "數位時代",
+        "bias_tag": "商業綜合／科技與產業媒體",
+        "title": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中 - 數位時代",
+        "link": "https://www.bnext.com.tw/article/93702/mydata-household-data-breach-check-2026",
+        "time_str": "2026-12-30 10:06",
+        "timestamp": 1798596360.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "數發部46萬戶個資疑外洩 國民黨爆「政院知情13天不說」 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYZFVvckFqWmswOURCQkFMSGlWNEx1d1dPWE12eW5zaGs2aENtSHA5b3Y3WXRDc1d6OG9oVHdPR29vVGhzZV82b0lJdmhuekMzSVhF?oc=5",
+        "time_str": "2026-12-30 10:09",
+        "timestamp": 1798596568.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "Mydata遭駭！近46萬戶個資恐外洩陳沂查一事酸爆：有政府好安心- 政治 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53S3Z5a0E2UDRveXA3S1FseUVlWHI1ek1yYmp0ZXpYb1hRMm8yZzhyc2R2RDVVc2t4M0VKOWhNNV96U0RZU0ZFa2huQ3RFRVNxbE9nS0liOEtFaWZBTFRILTBiSEZ1Tnh4ejRaY2hn?oc=5",
+        "time_str": "2026-12-30 10:20",
+        "timestamp": 1798597215.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "近46萬戶個資疑外洩 陳以信：行政院知情13天為何不公布？ - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261230001760-260407",
+        "time_str": "2026-12-30 10:32",
+        "timestamp": 1798597979.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "MyData逾45萬筆戶籍資料恐外洩 內政部：正在盤點調查中 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tLXRGakdmR2dhdkZLZG0zQ2U5dXF3cDJyMldwbmtqcjVYSFp6V0NISHZWaERzS0luZG82QU5zSWxzMERmTDYyTHp0MklHVnJaR2ZzNFFYVzY4R3Axdnpkd0RpTU9VcF9kMUHSAW9BVV95cUxOa3FITlVHS3Q1eGd1VjE4V1N1eTA0SjNTWWVVd1d6VU1nRjBBazNkRFN3OWVUTFdVaGlxeDQ5QzdWdlIyWC1DblJ1WnhTSUxhemt5eXV1MUVla2JMM2xKeXQzaWhNekNvemNPMzJUWjA?oc=5",
+        "time_str": "2026-12-30 10:34",
+        "timestamp": 1798598057.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "近46萬戶個資疑外洩 陳以信轟隱匿13天卓榮泰要道歉 - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPZ3pqMkxTN2FjTnZTWDg4cjJhN01NV2FtUjl6eGtNd1J2VldKak41TS1MbkNsR3JNdGkzVERBQlJGWUhoMXYyc0dvSnVPWGtQTzFOYWN5SnVwc3BHVExac2Jn?oc=5",
+        "time_str": "2026-12-30 10:34",
+        "timestamp": 1798598074.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "羅智強出手了！MyData近46萬戶個資恐外洩 連署每人最高賠2萬 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6904752",
+        "time_str": "2026-12-30 10:43",
+        "timestamp": 1798598588.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "快查！數發部MyData系統45萬戶籍資料恐外洩 30秒速查個資是否安全 - TVBS新聞",
+        "link": "https://news.tvbs.com.tw/life/4072608",
+        "time_str": "2026-12-30 10:52",
+        "timestamp": 1798599120.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "近46萬戶個資疑外洩賴士葆呼籲賴總統換數發部長| 科技產業| 產經 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KX1NUc0l2ZFRyb0l1VUNlakNacVc1SmN5TTR1dU1fWjRxNV94SkhlWXhLM1NaSkdOdjVrbmlCODFuU01NV2xFNmhRVlpXTzB5?oc=5",
+        "time_str": "2026-12-30 10:55",
+        "timestamp": 1798599301.0
+      },
+      {
+        "source": "ETtoday財經雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "MyData近46萬戶個資外洩！10點開放查詢　查法一次看 - ETtoday財經雲",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEWUlSbklLMmladWJrc19LQUVsbmkzWndkYXVZcWhtcHZXcUFJQXpFb1hXQklySGszVjVfRzZtVi04SVFxYTVxSEtYT2tMSXBmSEHSAVBBVV95cUxNcG9lT0JQNnUxS0xzVHRUN1ZrdERBQzExWFlndWgzOGpWTUxCVTlBZmR2MFliei1BR002UFhPRnRSTUZCYkd0NnUxV1JFOE55NQ?oc=5",
+        "time_str": "2026-12-30 10:57",
+        "timestamp": 1798599420.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "MyData遭駭個資外洩！藍委連署4訴求：30日內提方案、受害者最高賠償2萬 - 知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YMERNVGZBc3paMy1MRkhMQk5nYkk1QWRzS1JIaWhpbDFZWWJKbFUzb00yLUJxc1RwN0p3X2lkWjk1UWU5OUJGSGh4OFJfdWxVcWVmcl8ybUxOOHZic09OQl9KdVRGWng1YmptamZtYw?oc=5",
+        "time_str": "2026-12-30 11:00",
+        "timestamp": 1798599600.0
+      },
+      {
+        "source": "鉅亨網",
+        "bias_tag": "商業綜合／財經新聞網站",
+        "title": "MyData爆45.8萬戶個資疑外洩 數發部致歉並於今日10時開放官網查詢 - 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GNDRNTjBPMUthNUxONWhPa3lNN3d5dzlERG1VcVdncmhTbHFlTF9nb0liQ1FQUWpZTXhyNGh1NXk3RVNDNUZTVTI3MnlkTmc?oc=5",
+        "time_str": "2026-12-30 11:04",
+        "timestamp": 1798599847.0
+      },
+      {
+        "source": "iThome",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號 - iThome",
+        "link": "https://www.ithome.com.tw/news/181791",
+        "time_str": "2026-12-30 11:07",
+        "timestamp": 1798600060.0
+      },
+      {
+        "source": "iThome",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響 - iThome",
+        "link": "https://www.ithome.com.tw/news/181792",
+        "time_str": "2026-12-30 11:11",
+        "timestamp": 1798600275.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "MyData爆45萬戶個資疑遭外洩 民進黨團批：數發部該打屁股 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81aUszNmVjb0JjR0IxSUR1OGxmNXRvY3QxTWdFX0pPbUs3UFBwMGMwb0x1cGJLVzg0ckdXZENSVEhiWVdVMnZVLXd6anlWNUxaUlVj?oc=5",
+        "time_str": "2026-12-30 11:15",
+        "timestamp": 1798600500.0
+      },
+      {
+        "source": "知新聞",
+        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+        "title": "數發部Mydata被駭今查個資外洩！輸入錯誤仍「沒有外流」一堆人驚呆 發現外流這樣做 - 知新聞",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rYjVad09nRTJiY2ttOVRnYlVHa0dBdVhQTGtPNVhSaTMtaGNhT3hKQjN3dTFfd3J6RDdkZ2hjSVVobzlsZEdTLUJycnF3YThIemE3NmpnU283OEVRREVIRmx2RVoyZ1hnUkJkQWpjUQ?oc=5",
+        "time_str": "2026-12-30 11:19",
+        "timestamp": 1798600740.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "46萬戶個資疑外洩「線上可以查了」！網實測傻眼：有用嗎 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPNlkzbnpKWFFzYmJ1OFZxSWFfRzBKam90aXprUndibF9KRkY4ZHZyVHU2Y0g0UW84VlljTjd1c3lwS252REtyZ25FRURYNG5GRjFDWmdUTUg0VlRWc0HSAUtBVV95cUxPajNweUJUbkdBaXdkc2pNdWNTeXJvZUZ6amJEQmdPZ3JoM3F1SUJ4a29HcW5xbFNHcDktVVJqN2EydW5UX19HVDJSSDA?oc=5",
+        "time_str": "2026-12-30 11:20",
+        "timestamp": 1798600800.0
+      },
+      {
+        "source": "自由電子報3C科技",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "數發部MyData遭駭！近46萬戶戶籍資料疑外洩　3步驟查有沒有你 - 自由電子報3C科技",
+        "link": "https://3c.ltn.com.tw/news/68861",
+        "time_str": "2026-12-30 11:25",
+        "timestamp": 1798601100.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "46萬戶籍資料恐外洩 綠黨團怒轟數發部要「打屁股」 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GRlo0ZEd3dFg2U0RYTTVMRGZsVnBGVEktOE5fdGRJaWpzZzlyZEFhWjA5MXBjWmdlanNYTzIyYjlXaDVEV1dGQWRpMzlpRWFYQ1dR?oc=5",
+        "time_str": "2026-12-30 11:25",
+        "timestamp": 1798601100.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "數發部MyData爆45萬戶個資外洩 莊瑞雄提3點要求促司法介入 - 鏡新聞",
+        "link": "https://www.mnews.tw/story/20261230nm012",
+        "time_str": "2026-12-30 11:28",
+        "timestamp": 1798601280.0
+      },
+      {
+        "source": "梅花新聞網",
+        "bias_tag": "泛藍傾向",
+        "title": "韓國法務部移民系統接連遭入侵 39.8萬筆外國人敏感個資外洩 - 梅花新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96a0NxX20tanRpVHNZQl9GYW1UWWtpeFlnWWRmNGRfYXdfR21LZG9XRW1oWXZEcWY3TG9kWXZFMURCdzlna2o4Rm5EZDNFTDhhcUFNQUVhd0Q?oc=5",
+        "time_str": "2026-12-30 11:30",
+        "timestamp": 1798601400.0
+      },
+      {
+        "source": "TechNews 科技新報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮 - TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbjhpR1o0YTMtMGNhTXFYNkc5OVU5ZFlFbzVXVlNHdDVtWUNSNTgwYVpCOHVKbldXQW1uN3ZSYTFyYXdjVTRsUlZZMmxhbE1rSG11VUw1dmo2N0E1OE94TFI2clZSOUNIcUVqbGlycWpTeGxDQlIwTzdZNzQ2eHk2Qw?oc=5",
+        "time_str": "2026-12-30 11:31",
+        "timestamp": 1798601507.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "46萬戶個資疑外洩 國民黨團批「螺絲掉滿地」要求依法賠償 - 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUXdUUWgwa19OMTYwVlFjZjNuT1ROTUg5TlRwM0hBdFd2VXBua1Bma2ppWmFzLUtBb1ZYcEk3eVZJblBvbmd1cFQyd1pyTFlETUZkUFNKSU1QTUpLRjdETVFpU2VndW9zZGFhUlJB?oc=5",
+        "time_str": "2026-12-30 11:35",
+        "timestamp": 1798601719.0
+      }
+    ]
+  },
+  {
     "id": "20261230_0746",
     "date_str": "2026-12-30 07:46",
     "period": "早報",
@@ -7854,203 +8161,6 @@
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWUE3Zk44WmUweG1USWZXOW5aVGlNODNVdm0wR1ZmUGNoNlE5UUlCdkJKYk5oSzhwZFFPUTd4c2gzMzJYUGZQQUttaFRHblZHSUpUWG1VOGFuS1R3YmhyUnlFamRuT3gxNFI0bWJqNEZtT3cwZDBDLWl0Rzk0Zk44MzVEOA?oc=5",
         "time_str": "2026-12-20 18:01",
         "timestamp": 1797760860.0
-      }
-    ]
-  },
-  {
-    "id": "20261220_1146",
-    "date_str": "2026-12-20 11:46",
-    "period": "午報",
-    "topic": "傅崐萁 藍白合",
-    "article_count": 20,
-    "fulltext_count": 7,
-    "excerpt_count": 7,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 3
-      },
-      "google": 29,
-      "bing": [
-        9,
-        11
-      ],
-      "bing_new": 4,
-      "relevant": 20,
-      "dropped": 13,
-      "relevance": "rule",
-      "fetchable": 12,
-      "tried": 11,
-      "page": 7,
-      "summary_only": 0,
-      "fail": {
-        "og_only": 2
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：傅崐萁 藍白合\n**【多方對照事實摘要】**：國民黨團總召傅崐萁在黨團大會上不滿黨中央藍白協調小組形同虛設，痛批「談到哪、哪都死」，點名新竹縣、竹北市、斗六市與台中市，控訴遭架空；黨務人士則回應協調範圍僅限4縣市長，雙方存在認知落差，同時藍營內部亦就2028總統提名時程與藍白合機制交鋒。\n**【議題主導陣營】**：⚔️ 朝野與黨內攻防拉鋸｜傅崐萁砲轟黨中央藍白協調小組虛設引發內訌。\n**【當事人表態對照】**：\n- 🟦 傅崐萁：痛批黨中央藍白協調小組「談到哪、哪都死」，點名4縣市指控遭架空並要求重談。\n- 🟦 國民黨黨務人士：回應藍白協商工作小組原僅負責4縣市長整合，雙方可能存在認知落差。\n- ⬜ 許甫：證實民眾黨與國民黨在新竹溝通後就斷線，點出藍白協調停滯的實際狀況。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | TVBS新聞 | 聚焦傅崐萁飆罵藍白協調「談到哪哪都死」並點名4縣市，同時引用評論點出鄭麗文去留與藍營內鬥危機。 | 藍營內部對藍白合與黨中央領導風格矛盾已浮上檯面，面臨嚴重內耗危機。 |\n| 泛綠傾向 | 自由時報、鏡週刊Mirror Media、太報 TaiSounds、三立新聞、放言Fount Media | 放大國民黨內鬥與傅崐萁遭架空情節，強調「談到哪哪都死」及竹北談破要傅擦屁股等細節。 | 國民黨內部因藍白合分配與提名時程分崩離析，協調機制形同具文。 |\n| 公媒／通訊社與商業綜合 | 台視新聞網、壹電視、ccss3172.blogspot、美洲台灣日報、ETtoday新聞雲、壹蘋新聞網、新華報導、上報Up Media | 綜合報導傅崐萁點名總統人選、嗆黨中央中常會也能提，以及藍白合若只剩利益分配將難以為繼的深度反思。 | 藍白合卡關不僅是人事分配問題，更牽動國民黨2028總統提名主導權之爭。 |\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：\n針對傅崐萁痛批藍白協調小組「談到哪、哪都死」一事，泛綠媒體如《放言Fount Media》與《自由時報》特別強調傅崐萁「掛名被架空、竹北談破還要他擦屁股」，藉此凸顯國民黨內部派系鬥爭與決策失能；泛藍媒體如《TVBS新聞》則在報導傅崐萁砲轟之餘，同步引述黨務人士「協商範圍僅限4縣市長、認知落差」的說法，並穿插名嘴分析鄭麗文去留與藍營內鬥的結構性危機。\n\n**📰 標題 vs. 內文落差抓包**：\n本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體多直接引用傅崐萁在黨團大會上的「談到哪，哪都死」原話與點名4縣市之核心事實。\n\n**🧭 風向總評**：\n本時段議題設定權由泛綠與商業綜合媒體主導，藉由傅崐萁在黨團大會的強烈抨擊，全面放大國民黨中央與立院黨團在藍白合與2028提名時程上的矛盾，凸顯在野陣營內部利益分配與領導權之爭。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：綠營與公媒報導詳細披露了竹北協調破局後，傅崐萁選前帶領十多位藍委南下幫民眾黨候選人邱臣遠站台擦屁股的具體細節，見放言Fount Media、自由時報報導\n- **只看泛綠媒體的受眾盲點**：藍白與公媒報導提及國民黨黨務人士強調當初協商範圍僅限新北市、新竹市、宜蘭縣及嘉義市4個縣市長，並未涵蓋其他鄉鎮市長，點出雙方認知落差，見ETtoday新聞雲、TVBS新聞報導\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：最早由《自由時報》於2026-12-19 11:49率先報導 NCC人事案及相關立院動態，隨後《台視新聞網》於12:05報導傅崐萁點名總統6人選；隨後各泛綠與商業綜合媒體於19日至20日間大量跟進傅崐萁飆罵藍白協調小組「談到哪哪都死」與點名4縣市的內幕。\n- **🔗 真正消息源頭判定**：源自立法院國民黨團16日召開選後首次黨團大會中，由「知情人士」向特定媒體（如《自由時報》）透露傅崐萁在會中的發言內容。\n- **🧩 各陣營都沒講的<span>「缺失拼圖」（事實基準線）</span>**：雙方陣營與媒體聚焦於傅崐萁與黨中央的權力衝突及藍白合破局口水戰，卻均未具體公開國民黨中央藍白協調小組的正式書面授權範圍、會議記錄，以及民眾黨對於各縣市整合的具體底線條件。\n- **🛡️ 消息可靠度評分**：70分\n  - **具名來源（10/25分）**：核心指控多來自匿名「知情人士」放話，僅民眾黨許甫具名回應，黨中央則由未具名「黨務人士」說明。\n  - **跨陣營共識（20/25分）**：傅崐萁在黨團大會開砲、點名4縣市及黨中央回應「認知落差」等基本事實獲多家跨陣營媒體共同報導證實。\n  - **具體數據與文本（15/25分）**：有傅崐萁的具體原話引述與點名的4縣市名稱，但缺乏正式協商文件或會議記錄佐證。\n  - **單一來源風險控管（25/25分）**：報導多源自同一篇獨家爆料（《自由時報》轉載與引述），存在高度依賴單一消息來源的風險。\n  - **查證結論**：傅崐萁在黨團大會飆罵與點名4縣市屬於「已確認之黨內衝突事件」，但關於協調小組是否「蓄意架空」及具體協商破局責任，則屬於各說各話的「政黨內部政治角力放話」。",
-    "sources": [
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "5機關人事遭藍白卡關停擺 立院明年1/8表決NCC人事案 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMFhWQXVNTFh6ZHE0bWlFYUJHLVZlaHo2aURnMEtISFBpenZpeEg1amFUM3FBVURVbTVlejRtbTRIQURyVGdja21veVpPQW15S2RFelZPQjNING5uQTIwSzNTaDNjXzRPLUHSAW9BVV95cUxOX2JhRTZwZG5aZzcyTDd4LS1qOVBUZXcwZ2lXMnpXalpTWmgyZlIzMnBKcy14b2RsNWhQNUZ6dElBeDVtX3FNNW5PNTVaVU9BMVRzRFNLVFVWeWo0V3E1NEx0LUZQX3J0RUlQcmUtZE0?oc=5",
-        "time_str": "2026-12-19 11:49",
-        "timestamp": 1797652162.0
-      },
-      {
-        "source": "台視新聞網",
-        "bias_tag": "商業綜合／傳統老三台",
-        "title": "傅崐萁點名總統6人選！稱若黨中央不提2028規則「中常會也能提」 - 台視新聞網",
-        "link": "https://news.ttv.com.tw/news/11512190010600N",
-        "time_str": "2026-12-19 12:05",
-        "timestamp": 1797653115.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "新北市藍白合！李四川公布小內閣名單 民眾黨秘書長周榆修出任副市長 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZ0E3WUNXWjROeVhjUTRLSjBNQzRuMmhoaHhwQXY5cFVmZVh5LV80YklZYmU4MnZJc1NkLVlyTnZGaDdPMm0xdGhGOHhrZUx5bmZZVVcweThoazRKM19xN1R0TVQ?oc=5",
-        "time_str": "2026-12-19 15:20",
-        "timestamp": 1797664800.0
-      },
-      {
-        "source": "壹電視",
-        "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
-        "title": "《鷸蚌相爭！傅崐萁得利！藍營逼宮鄭麗文！逼3月中定總統+藍白合！傅崐萁：封建腐敗時代已過！》【2026.12.19『年代向錢看』週末精選】 - 壹電視",
-        "link": "https://www.nexttv.com.tw/NextTV/News/Programs/50EraMoney/2026-12-19/2560093.html",
-        "time_str": "2026-12-19 17:00",
-        "timestamp": 1797670800.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "被問是否擔憂藍白合「國民黨處境」 秦慧珠：關我屁事啊 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wYjNwQ1c0d3liR1JSa0k5c0JJRTlYb2dBR05UX0dpQXJ5aUtCeExtNTlkNXhuT21lU2Yxa2V4d0RvUE9nZ2prLTJLSENSQnpseF8ycS1ORUVkUUNJSTJyWXpqRW15cHdXN1HSAW9BVV95cUxQaTFKcEVTYVpBR0FpdWNDR3ZXN1JPVHJ1MjkxQjFwcEdNbFRqaDE5bWJ0Y3pMNGRhN1Z0c1NvdFV4RmNFWWxMeFI0Qlowc2NEQnVzTWh3cFZSeG5JYV9vNHNSVEdWNXNBVnBxSEdVZnc?oc=5",
-        "time_str": "2026-12-19 19:37",
-        "timestamp": 1797680243.0
-      },
-      {
-        "source": "ccss3172.blogspot",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "藍白合到底建立在什麼基點？若只剩利益分配，合作終將走不下去 - ccss3172.blogspot",
-        "link": "https://ccss3172.blogspot.com/2026/12/blog-post_339.html",
-        "time_str": "2026-12-19 19:43",
-        "timestamp": 1797680580.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "傅崐萁飆罵藍白協調小組形同虛設 許甫：新竹溝通後就斷線 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/316265",
-        "time_str": "2026-12-19 20:59",
-        "timestamp": 1797685140.0
-      },
-      {
-        "source": "美洲台灣日報",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "驚爆新聞線- 中國也想逼鄭麗文下台？ 傅崐萁嗆下週衝中常會 1219 - 美洲台灣日報",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Eam1CUHphSkJVanVpU0MtdXo1MjNsMkpRR2gxM1duQ2pVTmd4U2tuNWRQZTl4RWFrc29IS2VpOFplcUh3X0xQdWxHMFdURkVzek0yNE9mNkhxREFMUHBlTjEzaUk5U0J0Z3d0dzR5V3BXZzhQX0xr?oc=5",
-        "time_str": "2026-12-19 22:42",
-        "timestamp": 1797691329.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "傅崐萁傳轟「藍白協調」 直接點名4縣市 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1958554",
-        "time_str": "2026-12-20 00:11",
-        "timestamp": 1797696660.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "傅崐萁飆罵：藍白協調小組 談到哪哪都死 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWEl5OHVKWGNwbWlndXJUYXhyQ3JJZ29PZnV5QzcwUHR2U2l1b0hldkdtRmptNG12NTBNZXJTLXJCMFFaS2g2X0E1UlQ2TDZZTW44WW95S21hN2otdW9IYtIBZkFVX3lxTE05NjJ0d2kxRDZEeDNQaURaVXhXR18wLVQtWERVblhzQXlrd1NPeWxNenBJcmNlN1lQekdtUmg2aHY4YTFYVkNuYUdIa2JWZkpRTGZwdjVKU1FfTnhYbm1kSHZHR1FGUQ?oc=5",
-        "time_str": "2026-12-20 05:30",
-        "timestamp": 1797715800.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "傅崐萁轟「藍白」協調「談哪都死」 國民黨：認知有落差 - 自由時報",
-        "link": "https://news.ltn.com.tw/news/politics/breakingnews/5678170",
-        "time_str": "2026-12-20 06:04",
-        "timestamp": 1797717840.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "傅崐萁傳轟「藍白協調」：談到哪，哪都死　點名4縣市 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261220/3291740.htm",
-        "time_str": "2026-12-20 06:48",
-        "timestamp": 1797720480.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "轟藍白協調「談到哪哪都死」！傳傅崐萁開砲 大動作點名4縣市 - TVBS新聞",
-        "link": "https://news.tvbs.com.tw/politics/4067793",
-        "time_str": "2026-12-20 07:42",
-        "timestamp": 1797723720.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "傳轟藍白協調！傅崐萁嗆「談到哪哪都死」　直接點名4縣市 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KY2FnSE1hUnVPekpKSHNHclhIZUgyN1BKYkdIcHRFcjdGRXRhVFVXRkcwTTF5SWJmeDBLMXZtVXRCbDk1SFptSNIBTEFVX3lxTE9CSk9MSTVsdndTYmZPYVN3djJ5MkRCb3BGZHQ1MFA1QloyZ3N0QW1aN28tWmY0WVRadkNtNkJtdmw1cHdrRTBIYXk2Q00?oc=5",
-        "time_str": "2026-12-20 08:12",
-        "timestamp": 1797725520.0
-      },
-      {
-        "source": "壹蘋新聞網",
-        "bias_tag": "商業綜合／揭弊與民生導向",
-        "title": "傅崐萁嗆「藍白協調都在騙」：談到哪，哪都死 點名4縣市 - 壹蘋新聞網",
-        "link": "https://news.nextapple.com/politics/20261220/620FD084AE52CFF9A2B600EC205B7D37",
-        "time_str": "2026-12-20 08:35",
-        "timestamp": 1797726900.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "李四川找周榆修當副市長！新北議長藍白合？民眾黨準議員：一定團進團出 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aTWJuVjZoYXNKTFBNcU5YN2NvU2VJT2dSUHFGZHJVbTcycDZmV05qVEVTZVpqQVh0X3JwSWRLOVNvOUxIWU4zYtIBTEFVX3lxTFBYUFljdVQyZkI3NFU4T3ZMLXQ5Sjh4UHpaNHE2V3dJTjItR1kxMDItdnd1R1pDQlF0WkNnMEptaTJsMXVHWnhQTktRbks?oc=5",
-        "time_str": "2026-12-20 09:32",
-        "timestamp": 1797730320.0
-      },
-      {
-        "source": "新華報導",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "藍白合到底建立在什麼基點？若只剩利益分配，合作終將走不下去 - 新華報導",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fbnNmc2NBRFR4UmVWcVRzZlZuSnFuMDRNWjhFSkxvTVpjMXc2ekt3bU95Z1pFNnFCWjFKeUNvN1B2dzR3WWFlc3EzUC1ONlNVa1pqYXBHVVM0ZENINUwzdDlPdTNPR0U?oc=5",
-        "time_str": "2026-12-20 09:43",
-        "timestamp": 1797730980.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "國民黨內鬥不休！傅崐萁轟黨中央虛設騙人、掛名被架空，黨中央回應協調只談四縣市、認知落差 - 放言Fount Media",
-        "link": "https://www.fountmedia.io/article/456193",
-        "time_str": "2026-12-20 09:58",
-        "timestamp": 1797731896.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "轟李乾龍藍白協調小組「談到哪、哪都死」！傳傅崐萁點名4縣市開砲| 政治焦點 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/316251",
-        "time_str": "2026-12-20 09:58",
-        "timestamp": 1797731909.0
-      },
-      {
-        "source": "上報Up Media",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "傅崐萁轟黨中央「談到哪都死」 控遭架空、點名4縣市 - 上報Up Media",
-        "link": "https://www.upmedia.mg/tw/focus/politics/277380",
-        "time_str": "2026-12-20 10:39",
-        "timestamp": 1797734340.0
       }
     ]
   }
