@@ -1,6 +1,18 @@
 {
  "emails": [
   {
+   "date": "2026-12-30",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_4cpcz3x5jv93evg2q8w52ab58r",
+   "subject": "Dec 30: Nearly 460,000 Household Registration Records Compromised in MyData Breach",
+   "editions": [
+    "20261230_1146"
+   ],
+   "at": "2026-12-30 18:47",
+   "chars": 2509
+  },
+  {
    "date": "2026-12-28",
    "mode": "on",
    "status": "sent",
@@ -260,6 +272,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-30 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-28 18:47",
    "count": 0,
