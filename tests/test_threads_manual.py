@@ -175,12 +175,19 @@ print("\n=== 七、每週成效（洞察） ===")
 
 
 class InsightAPI:
-    def __init__(self):
+    def __init__(self, replies_error=False):
         self.calls = []
+        self.replies_error = replies_error
 
     def __call__(self, method, path, token, **params):
         self.calls.append((method, path, dict(params)))
         assert method == "GET", "洞察只可以讀"
+        if path.endswith("/replies"):
+            if self.replies_error:
+                raise RuntimeError("Threads API GET replies 失敗：HTTP 403｜permission｜code 10")
+            return {"data": [{"id": "M9", "permalink": "c9", "timestamp": "2026-12-12T10:00:00+0000", "text": "留言內容"},
+                             {"id": "M8", "permalink": "c8", "timestamp": "2026-12-12T11:00:00+0000", "root_post": {"id": "M5"}},
+                             {"id": "BAD", "permalink": "cb", "timestamp": "2026-12-12T12:00:00+0000"}]}
         if path == "BAD/insights":
             raise RuntimeError("Threads API GET insights 失敗：HTTP 400｜media not found｜code 100")
         if path.endswith("/threads_insights"):
@@ -211,6 +218,15 @@ check("類型分開記（晚報／幕後文）、晚報保留標籤組別", by["
       and by["20261212_1845"]["tag_group"] == "broad")
 check("帳號：時間序列加總（過去 7 天瀏覽 157）、粉絲數取總數", snap["account_7d"]["views"] == 157 and snap["account_7d"]["followers_count"] == 3,
       json.dumps(snap["account_7d"]))
+cm = {c["media_id"]: c for c in snap["comments"]}
+check("留言：列出別人貼文底下的，自己貼文底下的第 2 則不算", set(cm) == {"M9", "BAD"}, str(list(cm)))
+check("留言：有瀏覽數和網址；單則讀不到就記錯誤", cm["M9"]["views"] == 90 and cm["M9"]["permalink"] == "c9" and "error" in cm["BAD"])
+check("留言：不存留言內容", "留言內容" not in json.dumps(snap, ensure_ascii=False))
+rep = [c for c in iapi.calls if c[1].endswith("/replies")][0][2]
+check("留言：只讀最近 14 天", rep["since"] == int(NOW.timestamp()) - 14 * 24 * 3600)
+bad = tm.collect_insights(InsightAPI(replies_error=True), TOKEN, "U1", evening, manual, now=NOW)
+check("留言讀不到：記下原因，貼文和帳號數字照常", bad["comments"] == [] and "403" in bad["comments_error"]
+      and bad["account_7d"]["views"] == 157 and len(bad["posts"]) == 3)
 acct = [c for c in iapi.calls if c[1].endswith("threads_insights")][0][2]
 check("帳號洞察查過去 7 天（since／until）", acct["until"] - acct["since"] == 7 * 24 * 3600)
 check("全部都是 GET（唯讀）", all(c[0] == "GET" for c in iapi.calls))
