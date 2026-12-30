@@ -1,5 +1,193 @@
 [
  {
+  "id": "20261230_1846",
+  "date_str": "2026-12-30 18:46",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "民眾黨 人事",
+  "headline": "Taiwan People's Party Announces First Wave of Leadership Appointments",
+  "what_all_sides_report": "The opposition Taiwan People's Party (TPP) announced its first wave of party headquarters appointments under TPP chair Huang Kuo-chang (黃國昌). Former NPP chair Hsu Yung-ming (徐永明) was appointed deputy director of the policy committee, former TPP chair Ko Wen-je (柯文哲) retained his position as director of the National Governance Institute, and Lai Yi-a (賴苡安) assumed the role of director of the international affairs department.",
+  "missed_if_blue_only": "This text is identical for all camps in the source analysis.",
+  "missed_if_green_only": "This text is identical for all camps in the source analysis.",
+  "nobody_explained": "Outlets focused on the newly appointed and retained personnel lists, but did not explain the exact overall organizational staffing vacancies and the precise schedule for the second wave of personnel announcements following the transfer of multiple party and public officials to local governments and Secretary-General Chou Yu-hsiu (周榆修)'s transfer as New Taipei City deputy mayor.",
+  "source_trail": "The story originated from the first wave of party department personnel orders announced by TPP chair Huang Kuo-chang during a Central Committee meeting and press release on 30 December 2026, first reported by FTNN at 00:08.",
+  "reliability_verdict": "The personnel appointments and titles from the TPP's first wave of announcements are confirmed facts based on official party promulgation. Public speculation regarding the political backgrounds of specific individuals remains political inference and media commentary.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "TVBS",
+     "UDN"
+    ],
+    "summary": "Emphasised that Hsu Yung-ming joined the TPP to take up the post of deputy director of the policy committee and that Lai Yi-a, the sister of Lai Yi-ren (賴苡任), took charge of the international affairs department."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "FTV News",
+     "Liberty Times",
+     "Mirror Daily",
+     "Mirror Media",
+     "Newtalk",
+     "SETN"
+    ],
+    "summary": "Highlighted that Hsu Yung-ming obtained a position immediately upon joining the TPP and noted Ko Wen-je's retention as director of the National Governance Institute."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "CTS",
+     "FTNN",
+     "MNews",
+     "NOWnews",
+     "TTV",
+     "Up Media"
+    ],
+    "summary": "Reported the details of the first wave of party department appointments announced by Huang Kuo-chang, noting the retention of most incumbent supervisors alongside the new appointments."
+   }
+  ],
+  "context_notes": [
+   "The Taiwan People's Party (TPP) is a smaller opposition party that cooperated with the KMT in the 2026 local elections."
+  ],
+  "names_to_check": [
+   {
+    "zh": "徐永明",
+    "en": "Hsu Yung-ming",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴苡安",
+    "en": "Lai Yi-a",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴苡任",
+    "en": "Lai Yi-ren",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "周榆修",
+    "en": "Chou Yu-hsiu",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 88,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 21,
+   "counts": {
+    "blue": 5,
+    "green": 9,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 1
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 21,
+   "note": "Full article text was read for 8 of 21 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "黃國昌公布民眾黨人事令 「賴苡任胞妹」賴苡安任國際事務部主任",
+    "url": "https://news.tvbs.com.tw/politics/4072802",
+    "time": "2026-12-30 14:32"
+   },
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "民眾黨第一波人事令出爐！「賴苡任胞妹」升國際部主任",
+    "url": "https://www.chinatimes.com/realtimenews/20261230002894-260407",
+    "time": "2026-12-30 14:13"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "黃國昌新一波人事 徐永明任政策會副主委、賴苡任胞妹接國際部主任",
+    "url": "https://newtalk.tw/news/view/2026-12-30/1079521",
+    "time": "2026-12-30 15:21"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "民眾黨新人事！徐永明出任政策會副主委 賴苡任胞妹賴苡安接掌國際事務部",
+    "url": "https://www.mirrormedia.mg/story/20261230edi052",
+    "time": "2026-12-30 14:58"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "NOWnews",
+    "outlet_listed": true,
+    "title_zh": "徐永明接要職！民眾黨首波人事名單不見這人 黃國昌：他病倒了 | 政治快訊 | 要聞",
+    "url": "https://www.nownews.com/news/6904890",
+    "time": "2026-12-30 16:06"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "MNews",
+    "outlet_listed": true,
+    "title_zh": "接棒林子宇任民眾黨國際事務主任 「賴苡任胞妹」賴苡安生完二寶換跑道",
+    "url": "https://www.mnews.tw/story/20261230nm034",
+    "time": "2026-12-30 04:17"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "flagged",
+   "issues": [
+    "[missed_if_blue_only] 「This text is identical for all camps in the source analysis.」：Field 6 error: does not restate its own Chinese source paragraph for missed_if_blue_only.",
+    "[missed_if_green_only] 「This text is identical for all camps in the source analysis.」：Field 6 error: does not restate its own Chinese source paragraph for missed_if_green_only."
+   ]
+  },
+  "zh_names_added": [
+   "Hsu Yung-ming 補上 (徐永明)",
+   "Lai Yi-a 補上 (賴苡安)",
+   "Lai Yi-ren 補上 (賴苡任)",
+   "Chou Yu-hsiu 補上 (周榆修)",
+   "Huang Kuo-chang 補上 (黃國昌)",
+   "Ko Wen-je 補上 (柯文哲)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-30 19:57"
+ },
+ {
   "id": "20261230_1146",
   "date_str": "2026-12-30 11:46",
   "period": "午報",
