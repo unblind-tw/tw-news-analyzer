@@ -1,6 +1,25 @@
 {
  "posted": [
   {
+   "id": "20261230_1146",
+   "date": "2026-12-30",
+   "period": "午報",
+   "headline": "Nearly 460,000 Household Registration Records Compromised in MyData Breach",
+   "mode": "on",
+   "status": "posted",
+   "at": "2026-12-30 11:46",
+   "link": "https://unblindnews.com/en#20261230_1146",
+   "text": "Nearly 460,000 Household Registration Records Compromised in MyData Breach\n\nBlue-leaning outlets emphasised the government's 13-day delay in disclosing the…; green-leaning outlets highlighted the Ministry of Digital Affairs' query service…\n\nAI-generated · method: unblindnews.com/en-method",
+   "chars": 289,
+   "card": {
+    "uri": "https://unblindnews.com/en#20261230_1146",
+    "title": "Nearly 460,000 Household Registration Records Compromised in MyData Breach",
+    "description": "The Ministry of Digital Affairs' MyData platform was allegedly breached by hackers using AI tools and overseas IP proxies, potentially exposing 458,986 household registration records, representing about 4.6% of the national total. The Ministry discovered the anomaly on 16 December and launched an…"
+   },
+   "post_uri": "at://did:plc:b6rfazqzlcun25vsscmecfbx/app.bsky.feed.post/3n5ub24vde72h",
+   "post_url": "https://bsky.app/profile/did:plc:b6rfazqzlcun25vsscmecfbx/post/3n5ub24vde72h"
+  },
+  {
    "id": "20261228_1845",
    "date": "2026-12-28",
    "period": "晚報",
