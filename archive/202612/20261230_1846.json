@@ -1,0 +1,236 @@
+{
+ "id": "20261230_1846",
+ "date_str": "2026-12-30 18:46",
+ "period": "晚報",
+ "topic": "民眾黨 人事",
+ "article_count": 21,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 4
+  },
+  "google": 15,
+  "bing": [
+   7,
+   9
+  ],
+  "bing_new": 6,
+  "relevant": 21,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 11,
+  "tried": 11,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1,
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true,
+  "blindspot_left": [
+   "寫「本期兩邊報導重點相近，雙方均完整列出柯文哲留任國家治理學院院長及徐永明、賴苡安等人的新職務，未見明顯資訊落差。」，但同陣營的Newtalk新聞有報「柯文哲、留任、國家治理學院院長、等人、資訊」"
+  ]
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 6,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 9,
+  "removed": [
+   {
+    "where": "other",
+    "text": "關於徐永明接任政策會副主委與賴苡安接任國際事務部主任一事，泛綠媒體如《鏡週刊》特別強調徐永明「上週剛追隨黃國昌、加入民眾黨」並提及賴苡任去年因偽造文書被起訴的背",
+    "why": "AI 抄的原句不在報導裡"
+   }
+  ],
+  "cite_fixed": 3,
+  "unquoted": 1,
+  "party_fixed": [
+   "賴苡任 ⬜→🟦"
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：民眾黨 人事\n**【多方對照事實摘要】**：民眾黨主席黃國昌連任後公布第一波中央黨部人事令，創黨主席柯文哲留任國家治理學院院長，前時代力量主席徐永明出任政策會副主委，前立委賴苡任胞妹、法律顧問賴苡安接任國際事務部主任，另有多數現職主管留任，引發各界對其黨內布局與2028年選戰戰力的關注。\n**【議題主導陣營】**：⬜ 白營主導人事布局｜透過布達第一波黨務人事與延攬前時力主席徐永明展現戰力。\n**【當事人表態對照】**：\n- ⬜ 黃國昌：按照民眾黨慣例，黨主席改選前主管總辭，重新盤點人力以在2028年全國性選舉發揮最大戰力（見聯合新聞網報導）。\n- 🟦 賴苡任：代為向外界轉達胞妹賴苡安平安生下二寶的喜訊，並感謝民眾黨支持者的關心（見鏡新聞報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|TVBS新聞、聯合新聞網、中時新聞網、UDN|聚焦於前時代力量主席徐永明入黨接任政策會副主委，以及國民黨落選人賴苡任胞妹賴苡安接掌國際事務部主任，如中時指出升任國際部主任，TVBS提及賴苡安曾任民眾黨法律顧問並曾代表民眾黨提告總統（見中時新聞網、TVBS新聞報導）。|民眾黨新一波人事納入具爭議色彩或跨黨派背景人物，引發外界對其人事布局與政治算計的聯想。|\n|泛綠傾向|鏡週刊Mirror Media、自由時報、三立新聞、太報 TaiSounds、民視新聞網、Newtalk新聞、鏡報|強調徐永明「剛加入民眾黨就有位置」並出任政策會副主委，鏡週刊特別提及柯文哲留任國家治理學院院長及謝泊泓留任，並點出賴苡任去年因偽造文書被起訴的背景（見鏡週刊Mirror Media報導）。|民眾黨人事安排帶有政治酬庸或收編色彩，凸顯黃國昌主導下的人事布局爭議。|\n|公媒／通訊社與商業綜合|FTNN 新聞網、台視新聞網、華視新聞網、鏡新聞、mknews、上報Up Media、NOWnews今日新聞|客觀報導黃國昌公布的第一波黨部人事令細節，如台視新聞指出柯文哲留任國家治理學院院長、徐永明任政策會副主委、賴苡安接掌國際事務部，鏡新聞與FTNN也詳細列出各主管留任與升遷名單（見台視新聞網報導）。|民眾黨黨部人事以多數留任為主，並進行局部人事調整與戰力盤點。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：而泛藍媒體如《中時新聞網》與《TVBS新聞》則聚焦於「賴苡任胞妹」的親屬身分，並提及賴苡安曾任民眾黨法律顧問及曾代表民眾黨提告總統的經歷（見中時新聞網、TVBS新聞報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本期議題主導權由民眾黨主席黃國昌的人事布達發動，媒體焦點集中在徐永明入黨接任要職及賴苡安接掌國際部的跨黨派背景，泛綠媒體藉此質疑人事安排，泛藍與商業媒體則側重人事名單細節與背景盤點。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，針對民眾黨第一波人事名單之主管留任、徐永明與賴苡安任職等核心資訊，藍白與綠營媒體均有提及，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，雙方均完整列出柯文哲留任國家治理學院院長及徐永明、賴苡安等人的新職務，未見明顯資訊落差。\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月30日00:08由FTNN新聞網率先發布黃國昌公布民眾黨首波人事派令的報導（見FTNN 新聞網報導），隨後台視新聞網、聯合新聞網、華視新聞網與鏡新聞於凌晨至清晨陸續跟進（見台視新聞網、聯合新聞網報導），午後各大政論與泛綠、泛藍媒體則針對徐永明與賴苡安人事案展開全面擴散與報導（見三立新聞、中時新聞網報導）。\n- **🔗 真正消息源頭判定**：本新聞的原始起點為民眾黨主席黃國昌於2026年12月30日舉行中央委員會並正式布達之第一波中央黨部人事令記者會與新聞稿（見鏡新聞報導）。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各陣營媒體多聚焦於新任或留任的人事名單，但對於民眾黨因多位黨公職轉任地方政府及秘書長周榆修轉任新北市副市長後，中央黨部實際整體的組織編缺與後續第二波人事公布的確切時程，報導中僅提及黃國昌希望「下週」公布，未有更具體的組織架構調整藍圖（見聯合新聞網報導）。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心人事命令來自民眾黨主席黃國昌於中央委員會的正式布達與公開發言，來源明確。\n  - **跨陣營共識（25/25分）**：人事名單細節（如徐永明接政策會副主委、柯文哲留任學院院長、賴苡安接國際部）獲跨陣營各類媒體一致報導，事實獲得全面證實。\n  - **具體數據與文本（20/25分）**：報導列出多位主管留任與升遷名單，但缺乏黨部組織規程細節與完整編制數據。\n  - **單一來源風險控管（20/25分）**：資訊基於官方人事布達，雖有多家媒體交叉引述，但多數源自同一場黨中央記者會發布之新聞稿。\n  - **查證結論**：民眾黨第一波人事布達名單與職稱屬於「已確認事實」，而外界對特定人事背景的政治聯想與解讀，則屬於「政黨推論或媒體評論」。",
+ "sources": [
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "黃國昌新一屆黨主席首波人事派令出爐！多數主管留任 賴苡任胞妹接掌民眾黨國際部 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/609611",
+   "time_str": "2026-12-30 00:08",
+   "timestamp": 1798560480.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "民眾黨首波人事！柯文哲留任國家治理學院長、徐永明入政策會 - 台視新聞網",
+   "link": "https://news.ttv.com.tw/news/11512300001800W",
+   "time_str": "2026-12-30 01:05",
+   "timestamp": 1798563900.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌公布民眾黨新人事 徐永明進政策會、賴苡安掌國際事務部 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125082/9971094",
+   "time_str": "2026-12-30 01:16",
+   "timestamp": 1798564560.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "民眾黨公布新人事 徐永明任政策會副主委 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202612/202612303117495.html",
+   "time_str": "2026-12-30 01:47",
+   "timestamp": 1798566420.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "接棒林子宇任民眾黨國際事務主任 「賴苡任胞妹」賴苡安生完二寶換跑道 - 鏡新聞",
+   "link": "https://www.mnews.tw/story/20261230nm034",
+   "time_str": "2026-12-30 04:17",
+   "timestamp": 1798575420.0
+  },
+  {
+   "source": "mknews",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "黃國昌公布民眾黨首波黨中央人事 徐永明出任政策會副主委 - mknews",
+   "link": "https://mknews.com.tw/2026/12/1131571/",
+   "time_str": "2026-12-30 09:25",
+   "timestamp": 1798593900.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "民眾黨人事出爐！徐永明「政策會」副主委、柯文哲「國家治理學院」院長 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WaUpPZEZlaEg5eXZDckhTZjdqMEFyaEt0ZzI3clpwcS1VYlUtckNDM1JCVGQ5RWhyd2d4dDFuRlplem1pcDExMNIBTEFVX3lxTE9aV2dqTDVBYUU4bjg4eVFzVXc4ZS1GWndoYl9Kc0F3eGI3TGlMdVBLejY1UXUxVy1ZbmxmY2xQNjRzNTRkMW9IdkI3eTY?oc=5",
+   "time_str": "2026-12-30 13:59",
+   "timestamp": 1798610340.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "黃國昌公布民眾黨新人事徐永明入政策會、賴苡任妹妹掌國際部| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CR2kwblRidUdkU0pBMnA4aXJ6WjNISy1HRUVXTzZ4UUJiOE5ZVW11alk1djJmTEMxcWh6dC05T0g2bnpINFBpYzdFamxoVW1EdzV2UUJGMmx2M1N6?oc=5",
+   "time_str": "2026-12-30 14:11",
+   "timestamp": 1798611098.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "民眾黨第一波人事令出爐！「賴苡任胞妹」升國際部主任 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261230002894-260407",
+   "time_str": "2026-12-30 14:13",
+   "timestamp": 1798611201.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "剛加入民眾黨就有位置！黃國昌簽字了 前時代力量主席「他」接任幹部 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlOWFYRkc0X2hkWjJFTFV0emJmQnNQOHJBMzZ1RDI4Y3lfWHBwNzdDdXFORmt4VXZoQXYxTEFNelhHSFdybTh1UUdjdHpyUktrclZES1JtemNCWERjZHhiWg?oc=5",
+   "time_str": "2026-12-30 14:14",
+   "timestamp": 1798611288.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "黃國昌公布民眾黨人事令 「賴苡任胞妹」賴苡安任國際事務部主任 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4072802",
+   "time_str": "2026-12-30 14:32",
+   "timestamp": 1798612320.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "民眾黨新人事！徐永明出任政策會副主委 賴苡任胞妹賴苡安接掌國際事務部 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20261230edi052",
+   "time_str": "2026-12-30 14:58",
+   "timestamp": 1798613880.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "黃國昌公布民眾黨新人事 徐永明進政策會、賴苡安掌國際事務部 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfUGRsTmxMOENHM2ZaREhtMzVwWWJUX2VHQ0dRSUQzTXk3TGxPSFlYQ1FXS0lsX3ZOVnJTdGRtM3ZtZmJJcW56NkVYU2xvUHdMenk00gFYQVVfeXFMT1AzU0wxN0ktMXpsTXpIaGRLVk5rbXhUNjR1UG1WTFRVbEVlbEFLX05md0FLNzZZS3gwTUNPMDI4cGxYZl9WdmpYU1B0NzFfUDNmQTdpb0MxQQ?oc=5",
+   "time_str": "2026-12-30 15:15",
+   "timestamp": 1798614914.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "黃國昌新一波人事 徐永明任政策會副主委、賴苡任胞妹接國際部主任 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-30/1079521",
+   "time_str": "2026-12-30 15:21",
+   "timestamp": 1798615301.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "民眾黨人事出爐 柯文哲續任國家治理學院院長、徐永明任政策會副主委、 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iRDJCUG9QT29sR29JZ2tmdkhHX2MxSVozMDNtUTFlQmVScG9yb21Wcm4xSzB6U1g4VEFNM1lmYXdTOUozOS1yQkEtZVpfWDZEclFYbmNkRHBjWUxhSFlfbFNQWnNNZnNlRGfSAW9BVV95cUxPYVdVQkxrSGtpdnRuQlR1UkVGLV9FdDVJaHJybUxxZDNwLWdLR1pBcW9Ld24tVGZqaXIxU24wX3J4Q0V0aUZjOWswOWttaW1zY1R1bUk4dzI0LUl3Tjd2eC1YaHpWanlyOVQ3cm9aRVU?oc=5",
+   "time_str": "2026-12-30 15:25",
+   "timestamp": 1798615500.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "才落選市議員！美食網紅表態：願「代表民眾黨」參戰嘉義立委補選 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UZFptMG5ocDRHYk9UN21iNWZRcEdqa0JFSWV5RGVuQk5xUmVHQTYyRzJMbFRCWWVfNjF3QWctekUxVGVpNDBxcGVCVHNZeWhUZ0Qw?oc=5",
+   "time_str": "2026-12-30 15:36",
+   "timestamp": 1798616160.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "民眾黨公布新人事 國民黨賴苡任妹妹掌國際部 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZUFTVWVCUlpoNkVyQkMySVBJYTk0TTN4MS1KVDB4WE5KeWpNVDNTRnhocTN5THZqUFVZX1Z5UENYdkljM2x5S0syVUNDM1ZjTU44QlRaUjFYd0E?oc=5",
+   "time_str": "2026-12-30 15:51",
+   "timestamp": 1798617060.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "民眾黨公布新人事　徐永明任政策會副主委 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsMm9wYWtkVXZYSmtyZnF0NDJKbDZkSzZqalIxVk9zTTRoYXd6YTMtU3UtckhlNFZKOXVjeVRwc1hoVWJYeEFXdjlSMUJxUVRsaWEzVjZ6SUJkdkkwZ2RXNThIQURPS3Z4UEHSAW9BVV95cUxPdmU5d0Y0YllTdkpqWm5lV0FTdHZsWVQ3c19reGNjMTdDYXZteEI3dkZHa1JveE00ZWtOaU1hYVZYOW4ya1JTSFFyQy16bEVFX3pJQ3NNa1NEellpRXRBUkJ3UURYTXNkUWNqQXVPcEE?oc=5",
+   "time_str": "2026-12-30 15:54",
+   "timestamp": 1798617244.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "徐永明接要職！民眾黨首波人事名單不見這人 黃國昌：他病倒了 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904890",
+   "time_str": "2026-12-30 16:06",
+   "timestamp": 1798617993.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "民眾黨新一波人事令！徐永明出任政策會副主委、賴苡安接國際部主任 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kbjZYTUZQRlpwZDdnOGV2RjRpekp2TUZxSlVVbXBjenQ1Qkhwc1gtUWM4QUFhZHlzZjJxNy1YVG5ZMXZaZjZpNmNzbkdrOHZjYXh3?oc=5",
+   "time_str": "2026-12-30 16:26",
+   "timestamp": 1798619160.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "接棒林子宇任民眾黨國際事務主任 「賴苡任胞妹」賴苡安生完二寶換跑道 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YNnhad3Jtc0I4cVV6aDUxeWViaWFncFdiOUd6aHVXZGZzQ3FHeUM2Qnp0STNDNUdTZmdsdzQ0d3l4NnhiTFplMWcwTGZ4NTJ2c2VHb0UzZk5zMVJqdllidU5vS0dZUQ?oc=5",
+   "time_str": "2026-12-30 18:18",
+   "timestamp": 1798625880.0
+  }
+ ]
+}
