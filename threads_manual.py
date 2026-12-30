@@ -275,7 +275,7 @@ def metric_values(body):
     return out
 
 
-def collect_comments(api, token, uid, own_ids, now=None, days=COMMENT_DAYS):
+def collect_comments(api, token, uid, now=None, days=COMMENT_DAYS):
     """本帳號最近 days 天在「別人貼文」底下的留言和每則洞察（只讀）。回傳 (留言清單, 錯誤文字或 None)。
     自己貼文底下的第 2 則不算（API 只在原貼文是自己的時候才回傳 root_post，2026-12-30 實測）。
     只存網址和數字，不存留言內容。"""
@@ -287,8 +287,7 @@ def collect_comments(api, token, uid, own_ids, now=None, days=COMMENT_DAYS):
         return [], str(e)[:200]
     out = []
     for d in body.get("data", []):
-        root = (d.get("root_post") or {}).get("id")
-        if root and str(root) in own_ids:
+        if d.get("root_post"):
             continue
         c = {"kind": "留言", "media_id": d.get("id"), "posted_at": d.get("timestamp"), "permalink": d.get("permalink")}
         try:
@@ -322,7 +321,7 @@ def collect_insights(api, token, uid, evening_posts, manual_posts, now=None):
                                     since=until - 7 * 24 * 3600, until=until))
     except Exception as e:
         account = {"error": str(e)[:200]}
-    comments, comments_error = collect_comments(api, token, uid, {str(p["media_id"]) for p in posts}, now=now)
+    comments, comments_error = collect_comments(api, token, uid, now=now)
     snap = {"at": now.strftime("%Y-%m-%d %H:%M"), "account_7d": account, "posts": posts, "errors": errors,
             "comments": comments}
     if comments_error:

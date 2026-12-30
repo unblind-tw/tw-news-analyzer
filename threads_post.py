@@ -301,10 +301,14 @@ def wait_public(url, timeout=90):
 def api(method, path, token, **params):
     params["access_token"] = token
     url = f"{GRAPH}/{path}"
-    if method == "GET":
-        r = requests.get(url, params=params, timeout=60)
-    else:
-        r = requests.post(url, data=params, timeout=60)
+    try:
+        if method == "GET":
+            r = requests.get(url, params=params, timeout=60)
+        else:
+            r = requests.post(url, data=params, timeout=60)
+    except requests.RequestException as e:
+        # 連線錯誤的原文含完整網址（裡面有權杖），只留錯誤種類
+        raise RuntimeError(f"Threads API {method} {path.split('/')[-1]} 連線失敗：{type(e).__name__}") from None
     try:
         body = r.json()
     except ValueError:

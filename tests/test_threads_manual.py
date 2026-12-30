@@ -186,7 +186,7 @@ class InsightAPI:
             if self.replies_error:
                 raise RuntimeError("Threads API GET replies 失敗：HTTP 403｜permission｜code 10")
             return {"data": [{"id": "M9", "permalink": "c9", "timestamp": "2026-12-12T10:00:00+0000", "text": "留言內容"},
-                             {"id": "M8", "permalink": "c8", "timestamp": "2026-12-12T11:00:00+0000", "root_post": {"id": "M5"}},
+                             {"id": "M8", "permalink": "c8", "timestamp": "2026-12-12T11:00:00+0000", "root_post": {"id": "APP_POST"}},
                              {"id": "BAD", "permalink": "cb", "timestamp": "2026-12-12T12:00:00+0000"}]}
         if path == "BAD/insights":
             raise RuntimeError("Threads API GET insights 失敗：HTTP 400｜media not found｜code 100")
@@ -227,6 +227,18 @@ check("留言：只讀最近 14 天", rep["since"] == int(NOW.timestamp()) - 14 
 bad = tm.collect_insights(InsightAPI(replies_error=True), TOKEN, "U1", evening, manual, now=NOW)
 check("留言讀不到：記下原因，貼文和帳號數字照常", bad["comments"] == [] and "403" in bad["comments_error"]
       and bad["account_7d"]["views"] == 157 and len(bad["posts"]) == 3)
+old_get = tm.tp.requests.get
+def refused(url, params=None, timeout=None):
+    raise tm.tp.requests.ConnectionError(f"Max retries exceeded with url: {url}?access_token={params['access_token']}")
+tm.tp.requests.get = refused
+try:
+    tm.tp.api("GET", "U1/replies", TOKEN)
+    msg = ""
+except RuntimeError as e:
+    msg = str(e)
+finally:
+    tm.tp.requests.get = old_get
+check("連線失敗的訊息不含權杖和網址", "連線失敗：ConnectionError" in msg and TOKEN not in msg and "access_token" not in msg, msg)
 acct = [c for c in iapi.calls if c[1].endswith("threads_insights")][0][2]
 check("帳號洞察查過去 7 天（since／until）", acct["until"] - acct["since"] == 7 * 24 * 3600)
 check("全部都是 GET（唯讀）", all(c[0] == "GET" for c in iapi.calls))
