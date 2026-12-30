@@ -1,5 +1,221 @@
 [
  {
+  "id": "20261231_0745",
+  "date_str": "2026-12-31 07:45",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "立委補選",
+  "headline": "Taiwan Prepares for Legislative By-Elections as Parties Name Candidates",
+  "what_all_sides_report": "Following the local elections, eight regional legislator seats will face by-elections on 13 March 2027, with candidate registration opening on 4 January. The Democratic Progressive Party Central Executive Committee formally approved seven candidates, while the Taiwan People's Party and the Kuomintang have also begun candidate selection and local coordination.",
+  "missed_if_blue_only": "The Democratic Progressive Party officially announced its complete list of seven legislator by-election nominees on 30 December, with party chair Lai Ching-te (賴清德) personally holding a press conference to endorse them.",
+  "missed_if_green_only": "The Taiwan People's Party has officially nominated Wu Huang-sheng (吳皇昇) to run in Taichung and Lai Yin-chu (賴銀柱) to run in Changhua, while cooperation between the Kuomintang and the Taiwan People's Party on the by-elections currently remains limited to local party branches exchanging information.",
+  "nobody_explained": "Reports mostly focused on candidate lists and political sparring, but spent less time detailing voter turnout estimates, campaign spending limits, and the specific statutory timelines related to the election and recall laws.",
+  "source_trail": "Business Today first reported the Democratic Progressive Party's seven-candidate nomination list at 17:06 on 30 December 2026, followed by subsequent coverage from outlets such as UDN, SETN, and the Central News Agency.",
+  "reliability_verdict": "The Democratic Progressive Party's official nomination list and the Taiwan People's Party candidates are confirmed facts, whereas certain Kuomintang candidate selections in specific constituencies remain unconfirmed internal party coordination and rumors.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Economic Daily News",
+     "TVBS"
+    ],
+    "summary": "Emphasised internal Kuomintang candidate deployments, such as reports of fielding a political newcomer in Yunlin against the Democratic Progressive Party candidate, and scrutinised candidate qualifications and administrative resource controversies."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Mirror Daily",
+     "SETN"
+    ],
+    "summary": "Emphasised the governing party's unity, mobilisation, and the strong local connections of its nominated candidates gearing up for the upcoming by-elections."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Business Today",
+     "CTS",
+     "Central News Agency (CNA)",
+     "ETtoday",
+     "NOWnews",
+     "Next TV"
+    ],
+    "summary": "Reported the official candidate nomination lists released by the political parties, the statements made by the candidates, and the ongoing local coordination between the opposition parties."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "劉方慈",
+    "en": "Liu Fang-tzu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳音寧",
+    "en": "Wu Yin-ning",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "蘇治芬",
+    "en": "Su Chih-fen",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "曾錦源",
+    "en": "Tseng Chin-yuan",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "翁章梁",
+    "en": "Weng Chang-liang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "高閔琳",
+    "en": "Kao Min-lin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "顏婉儒",
+    "en": "Yen Wan-ju",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "吳皇昇",
+    "en": "Wu Huang-sheng",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "賴銀柱",
+    "en": "Lai Yin-chu",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃敏惠",
+    "en": "Huang Min-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 10,
+    "green": 6,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "吳音寧火速向政院請辭！ 出戰彰化立委補選拚了",
+    "url": "https://news.tvbs.com.tw/politics/4073071",
+    "time": "2026-12-30 20:36"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "雲林山線立委補選 國民黨31歲美女刺客出線 政治素人對決蘇治芬",
+    "url": "https://money.udn.com/money/story/7307/9971668",
+    "time": "2026-12-30 20:11"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "返台南戰立委補選！喊「我深愛故鄉」疑似哽咽 王義川笑曝原因",
+    "url": "https://www.setn.com/news/1964185",
+    "time": "2026-12-30 18:12"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Daily",
+    "outlet_listed": true,
+    "title_zh": "立委補選提名進入最後作業階段 鄭麗文先點名2人：得到一致肯定",
+    "url": "https://www.mirrordaily.news/story/107028",
+    "time": "2026-12-30 17:39"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Next TV",
+    "outlet_listed": true,
+    "title_zh": "民進黨立委補選名單7人拍板！ 主播劉方慈接受徵召",
+    "url": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-30/2571193.html",
+    "time": "2026-12-30 21:02"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Central News Agency (CNA)",
+    "outlet_listed": true,
+    "title_zh": "立委補選 劉方慈稱可立即上工、蘇治芬允一年後交棒",
+    "url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+    "time": "2026-12-30 20:32"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Wu Huang-sheng 補上 (吳皇昇)",
+   "Lai Yin-chu 補上 (賴銀柱)",
+   "Lai Ching-te 補上 (賴清德)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-31 07:45"
+ },
+ {
   "id": "20261230_1846",
   "date_str": "2026-12-30 18:46",
   "period": "晚報",
