@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: threads-manual
@@ -23,7 +23,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: claude/threads-comment-insights-probe
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -37,6 +37,15 @@ jobs:
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "News Analyzer Bot"
-          python threads_manual.py insights
+          python - <<'PY'
+          import os, json, threads_post as tp, threads_manual as tm
+          t = os.environ["THREADS_ACCESS_TOKEN"].strip()
+          me = tp.api("GET", "me", t, fields="id,username")
+          for f in ("id,permalink,timestamp,root_post", "id,permalink,timestamp"):
+              try:
+                  b = tp.api("GET", f"{me['id']}/replies", t, fields=f, limit=5)
+                  print(f, json.dumps(b.get("data"), ensure_ascii=False))
+              except Exception as e:
+                  print(f, "ERR", e)
+          print(json.dumps(tm.collect_comments(tp.api, t, me["id"], set()), ensure_ascii=False))
+          PY

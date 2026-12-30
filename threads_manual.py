@@ -40,6 +40,7 @@ MAX_WEIGHT = 500          # Threads 官方上限 500 字元（emoji 以 UTF-8 �
 MAX_RECORDS = 200
 INSIGHT_METRICS = "views,likes,replies,reposts,quotes"
 INSIGHTS_FILE = "insights.json"
+COMMENT_DAYS = 14   # 在別人貼文底下的留言，讀最近幾天
 MAX_SNAPSHOTS = 26
 ACCOUNT_METRICS = "views,likes,replies,reposts,quotes,followers_count"
 
@@ -273,6 +274,31 @@ def metric_values(body):
     return out
 
 
+def collect_comments(api, token, uid, own_ids, now=None, days=COMMENT_DAYS):
+    """本帳號最近 days 天在「別人貼文」底下的留言和每則洞察（只讀）。回傳 (留言清單, 錯誤文字或 None)。
+    自己貼文底下的第 2 則不算；分不出原貼文是誰的，就照列並標 root_unknown。只存網址和數字，不存留言內容。"""
+    now = now or datetime.now(TW_TZ)
+    since = int(now.timestamp()) - days * 24 * 3600
+    try:
+        body = api("GET", f"{uid}/replies", token, fields="id,permalink,timestamp,root_post", since=since, limit=100)
+    except Exception as e:
+        return [], str(e)[:200]
+    out = []
+    for d in body.get("data", []):
+        root = (d.get("root_post") or {}).get("id")
+        if root and str(root) in own_ids:
+            continue
+        c = {"kind": "留言", "media_id": d.get("id"), "posted_at": d.get("timestamp"), "permalink": d.get("permalink")}
+        if not root:
+            c["root_unknown"] = True
+        try:
+            c.update(metric_values(api("GET", f"{d['id']}/insights", token, metric=INSIGHT_METRICS)))
+        except Exception as e:
+            c["error"] = str(e)[:200]
+        out.append(c)
+    return out, None
+
+
 def collect_insights(api, token, uid, evening_posts, manual_posts, now=None):
     """讀每篇洞察和帳號洞察，回傳一次快照。單篇讀不到就記錯誤、繼續下一篇（唯讀，不影響任何貼文）。"""
     now = now or datetime.now(TW_TZ)
@@ -296,7 +322,12 @@ def collect_insights(api, token, uid, evening_posts, manual_posts, now=None):
                                     since=until - 7 * 24 * 3600, until=until))
     except Exception as e:
         account = {"error": str(e)[:200]}
-    return {"at": now.strftime("%Y-%m-%d %H:%M"), "account_7d": account, "posts": posts, "errors": errors}
+    comments, comments_error = collect_comments(api, token, uid, {str(p["media_id"]) for p in posts}, now=now)
+    snap = {"at": now.strftime("%Y-%m-%d %H:%M"), "account_7d": account, "posts": posts, "errors": errors,
+            "comments": comments}
+    if comments_error:
+        snap["comments_error"] = comments_error
+    return snap
 
 
 def insights_main():
@@ -327,6 +358,14 @@ def insights_main():
     for p in snap["posts"][:30]:
         lines.append(f"| {p['kind']} | {p.get('id')} | {p.get('posted_at')} | {p.get('views', '－')} | {p.get('likes', '－')} "
                      f"| {p.get('replies', '－')} | {p.get('topic_tag') or ''} |")
+    if snap.get("comments_error"):
+        lines += ["", f"- ⚠️ 留言讀不到：{snap['comments_error']}"]
+    else:
+        lines += ["", f"**最近 {COMMENT_DAYS} 天在別人貼文底下的留言：{len(snap['comments'])} 則**", "",
+                  "| 留言時間 | 瀏覽 | 讚 | 回覆 | 連結 |", "|---|---|---|---|---|"]
+        for c in snap["comments"]:
+            lines.append(f"| {c.get('posted_at')} | {c.get('views', '－')} | {c.get('likes', '－')} "
+                         f"| {c.get('replies', '－')} | {c.get('permalink') or ''} |")
     lines.append(f"\n- 紀錄：https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'unblind-tw/tw-news-analyzer')}"
                  f"/{BRANCH}/{INSIGHTS_FILE}")
     tp.summary(lines)
