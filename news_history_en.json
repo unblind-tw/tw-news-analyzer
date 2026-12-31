@@ -1,5 +1,187 @@
 [
  {
+  "id": "20261231_1146",
+  "date_str": "2026-12-31 11:46",
+  "period": "午報",
+  "period_en": "midday edition",
+  "topic_zh": "行政院會",
+  "headline": "Mayors Attend Executive Yuan Meeting to Seek Transport and Infrastructure Funding",
+  "what_all_sides_report": "Following their swearing-in on 25 December, six special municipality mayors attended the Executive Yuan meeting for the first time, with Taoyuan Mayor Chang San-cheng (張善政) represented by Deputy Mayor Su Chun-pin (蘇俊賓) while the other five mayors attended in person. Mayors sought central government funding and support for local transportation and infrastructure projects.",
+  "missed_if_blue_only": "Nothing that could be traced to a source article in this edition",
+  "missed_if_green_only": "Specific implementation plans and expert backing for Taipei Mayor Chiang Wan-an (蔣萬安) and New Taipei Deputy Mayor Lee Shu-chuan's push for Shuang-Taipei 399 public transport monthly pass funding",
+  "nobody_explained": "Reports focused on mayors seeking funding and subsidies from the central government, but neither blue-leaning nor green-leaning reports provided in-depth coverage of the actual financial capacity of central ministries and departments, review schedules such as the exact approval date for the MRT Purple Line feasibility assessment, or the proportion of corresponding local matching funds.",
+  "source_trail": "UDN first published a report on Tainan Mayor Chen Ting-fei (陳亭妃) seeking Tainan Airport expansion on 30 December at 12:17, followed by the Economic Daily News reporting on Chiang Wan-an seeking the 399 monthly pass that afternoon. On the morning of 31 December, media outlets conducted real-time interviews and widespread reporting around the Executive Yuan meeting.",
+  "reliability_verdict": "The attendance of the mayors at the Executive Yuan meeting and their appeals for transport and infrastructure funding are confirmed facts. Whether the funding will be successfully approved and the cost-sharing proportions between the central and local governments remain ongoing policy pursuits by the respective city governments.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "Economic Daily News",
+     "CTi News",
+     "TVBS",
+     "CTWANT",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised Taipei Mayor Chiang Wan-an and New Taipei Deputy Mayor Lee Shu-chuan (李四川) securing funding for the Shuang-Taipei 399 public transport monthly pass, while also highlighting questions from a city councilor regarding the previous proposal to abolish Songshan Airport."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "FTV News",
+     "TaiSounds",
+     "Mirror Media",
+     "Newtalk"
+    ],
+    "summary": "Emphasised newly elected mayors bringing project lists to the capital to actively secure central government support for major infrastructure, mass rapid transit systems, and airport expansions."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "ETtoday",
+     "Radio Taiwan International (Rti)",
+     "NOWnews",
+     "Z.Media",
+     "Nextapple News",
+     "Knews"
+    ],
+    "summary": "Reported on the six mayors attending the Executive Yuan meeting, detailing specific requests such as Kaohsiung Mayor Lai Jui-lung (賴瑞隆) stating that Kaohsiung Metro faces a funding shortfall of NT$13.6 billion and Tainan Mayor Chen Ting-fei seeking support for Tainan Airport expansion."
+   }
+  ],
+  "context_notes": [
+   "The Kuomintang (KMT) is Taiwan's main opposition party.",
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency."
+  ],
+  "names_to_check": [
+   {
+    "zh": "蘇俊賓",
+    "en": "Su Chun-pin",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "何孟樺",
+    "en": "Ho Meng-hua",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "詹為元",
+    "en": "Chan Wei-yuan",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 93,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 23,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 11,
+    "green": 12,
+    "white": 0,
+    "neutral": 7,
+    "unclassified": 0
+   }
+  },
+  "basis": {
+   "fulltext": 8,
+   "total": 30,
+   "note": "Full article text was read for 8 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "TVBS",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安現身行政院院會 綠議員溫馨提醒：還記得遷建松機嗎？",
+    "url": "https://news.tvbs.com.tw/politics/4073192",
+    "time": "2026-12-31 10:11"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "選後首度列席行政院會 蔣萬安、李四川爭取399公車定期票經費",
+    "url": "https://udn.com/news/story/7323/9972453",
+    "time": "2026-12-30 20:25"
+   },
+   {
+    "camp": "green",
+    "outlet": "Newtalk",
+    "outlet_listed": true,
+    "title_zh": "六都首長今首度列席行政院會 積極爭取交通建設經費及月票補助",
+    "url": "https://newtalk.tw/news/view/2026-12-31/1079645",
+    "time": "2026-12-31 10:36"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "蔣萬安赴行政院會！何孟樺：記得廢松機嗎",
+    "url": "https://www.mirrormedia.mg/external/setn_1964416",
+    "time": "2026-12-31 09:54"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "首赴行政院會！賴瑞隆喊「高捷還缺136億」：要當面拜託卓榮泰",
+    "url": "https://news.nextapple.com/politics/20261231/0355DD06E385381FB722A43B67C5C0F4",
+    "time": "2026-12-31 11:09"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Knews",
+    "outlet_listed": true,
+    "title_zh": "行政院會新科市長報到！陳亭妃爭取台南機場擴建 賴瑞隆尋求捷運經費補助",
+    "url": "https://www.knews.com.tw/news/B111151517E293F38E5DB6A36F94C922",
+    "time": "2026-12-31 11:09"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Su Chun-pin 補上 (蘇俊賓)",
+   "Chiang Wan-an 補上 (蔣萬安)",
+   "Chang San-cheng 補上 (張善政)",
+   "Lee Shu-chuan 補上 (李四川)",
+   "Chen Ting-fei 補上 (陳亭妃)",
+   "Lai Jui-lung 補上 (賴瑞隆)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-31 11:46"
+ },
+ {
   "id": "20261231_0745",
   "date_str": "2026-12-31 07:45",
   "period": "早報",

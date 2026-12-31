@@ -1,0 +1,303 @@
+{
+ "id": "20261231_1146",
+ "date_str": "2026-12-31 11:46",
+ "period": "午報",
+ "topic": "行政院會",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "google": 34,
+  "bing": [
+   9,
+   10
+  ],
+  "bing_new": 9,
+  "relevant": 41,
+  "dropped": 2,
+  "relevance": "ai",
+  "fetchable": 12,
+  "tried": 10,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true,
+  "blindspot_left": [
+   "寫「，亦較少詳述台中市長何欣純所提出的台中巨蛋與捷運藍橘線等七大建設清單（見自由時報電子報報導）。」，但同陣營的CTWANT有報「何欣純、台中巨蛋、捷運藍橘線等、大建設」",
+   "寫「本期泛綠媒體較少報導台北市長蔣萬安與新北市長李四川爭取雙北399公車定期票經費的具體推動方案與專家學者認同背景（見經濟日」，但同陣營的鏡週刊有報「台北市長蔣萬安與新北市長李四川爭取雙北399公車定期票經費」"
+  ]
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 4,
+  "cites": 6,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 10,
+  "removed": [
+   {
+    "where": "blind",
+    "text": "本期泛藍媒體較少深入報導高雄市長賴瑞隆提及《財劃法》修正後高捷經費短缺136億元的具體財政落差細節（見壹蘋新聞網報導），亦較少詳述台中市長何欣純所提出的台中巨蛋",
+    "why": "原文未提及泛藍媒體報導較少，且何欣純提出的是多項建設清單未限定七大。（縮短版不能用）"
+   }
+  ],
+  "asked_again": 1,
+  "cite_fixed": 1,
+  "unquoted": 1
+ },
+ "report": "### 🎯 本時段焦點政治議題：行政院會\n**【多方對照事實摘要】**：六都首長於12月25日宣誓就職後首次列席行政院會，桃園市長張善政由副市長蘇俊賓代表，其餘五都首長皆親自出席。會中台北市長蔣萬安與新北市長李四川共同爭取雙北399公車定期票中央補助；台中市長何欣純提出捷運藍橘線等七大建設；台南市長陳亭妃爭取台南機場航廈擴建及鐵道建設；高雄市長賴瑞隆則針對財劃法修法後高捷短缺136億元經費及紫線可行性評估尋求中央支持。\n**【議題主導陣營】**：🏛️ 地方首長跨黨派突圍｜五都首長親赴政院爭取交通與建設經費\n**【當事人表態對照】**：\n- 🟦 蔣萬安：明天將和李四川一同出席行政院會，向行政院長卓榮泰爭取雙北399公車定期票經費（見經濟日報報導）。\n- 🟩 陳亭妃：未來每週四的行政院會一定親自參加，爭取台南機場擴建及鐵道建設支持（見太報 TaiSounds報導）。\n- 🟩 賴瑞隆：高雄捷運經費今年還短缺136億元，要當面拜託卓榮泰繼續補助並核定紫線（見壹蘋新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、聯合新聞網、經濟日報、中天新聞網、TVBS新聞、CTWANT、中國評論新聞、風傳媒|聚焦雙北市長蔣萬安與李四川爭取「雙北公車399定期票」經費，同時穿插綠營議員質疑蔣萬安廢松機進度（見TVBS新聞報導）。|地方首長積極向中央爭取民生交通經費，並檢視藍營首長的政治承諾。|\n|泛綠傾向|自由時報、民視新聞網、太報 TaiSounds、鏡週刊、Newtalk新聞|強調綠營新科首長何欣純、陳亭妃、賴瑞隆帶著清單北上積極爭取捷運與機場重大建設（見自由時報報導）。|新科綠營首長展現行動力與企圖心，積極向中央爭取地方建設資源。|\n|公媒／通訊社與商業綜合|ETtoday新聞雲、Rti 中央廣播電臺、NOWnews今日新聞、震傳媒、壹蘋新聞網、知新聞|客觀報導六都首長出席行政院會，並詳列賴瑞隆喊「高捷還缺136億」及陳亭妃爭取台南機場擴建之訴求（見壹蘋新聞網、知新聞報導）。|新科首長就任首場政院會聚焦交通與財政補助，呈現各市具體訴求。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對蔣萬安與李四川出席行政院會一事，泛藍傾向的《經濟日報》主打「蔣萬安明天和李四川共赴行政院會 爭取雙北399公車月票」，聚焦於雙北交通政策的民生爭取；而泛綠傾向的《鏡週刊Mirror Media》則以「蔣萬安赴行政院會！何孟樺：記得廢松機嗎」為題，將焦點轉向綠營議員對蔣萬安先前拋出廢除松山機場政策的質疑與進度追問。\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n**🧭 風向總評**：本期議題由六都首長集體列席行政院會主導，藍綠陣營分別聚焦自身首長的爭取重點（藍營聚焦雙北399月票，綠營聚焦中南部捷運與機場擴建），呈現地方向中央尋求資源的務實攻防。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次沒有找到能對照報導原文的資訊落差，因此不列。\n- **只看泛綠媒體的受眾盲點**：本期泛綠媒體較少報導台北市長蔣萬安與新北市長李四川爭取雙北399公車定期票經費的具體推動方案與專家學者認同背景（見經濟日報報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：聯合新聞網於2026年12-30 12:17率先發布陳亭妃爭取台南機場擴建報導，隨後經濟日報於當日下午發布蔣萬安爭取399月票報導；31日早晨起各家媒體隨行政院會進行即時採訪與大量擴散。\n- **🔗 真正消息源頭判定**：新聞源頭來自12月31日新任地方首長上任後首次列席行政院會前之公開受訪，以及各市政府會前發布之重大市政清單與媒體聯訪。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：各報導皆聚焦於首長向中央「爭取」經費與補助，但對於中央各部會的實際財政負擔能力、審議時程表（例如捷運紫線可行性評估確切核定日），以及地方相對應的配合款籌措比例，藍綠報導皆未深入交待。\n- **🛡️ 消息可靠度評分**：93分\n  - **具名來源（25/25分）**：核心說法皆來自台北市長蔣萬安、台南市長陳亭妃、高雄市長賴瑞隆、台中市長何欣純等本人公開受訪與政見。\n  - **跨陣營共識（23/25分）**：六都首長出席行政院會及各自提出交通建設訴求獲各陣營媒體共同證實，僅細節側重不同。\n  - **具體數據與文本（25/25分）**：報導包含具體數字，如台南機場航廈規模擴大至3倍、高雄捷運短缺136億元、雙北399公車月票等。\n  - **單一來源風險控管（20/25分）**：部分議員質疑與政治攻防引述自特定民代臉書發文，但整體首長訴求皆有公開記者會與院會採訪佐證。\n  - **查證結論**：首長出席行政院會及爭取各項交通、建設經費屬於「已確認事實」；至於經費能否順利核定與中央地方分攤比例，則屬於「各府爭取中之政策訴求」。",
+ "sources": [
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "推動台南機場航廈擴建爭取更多國際航線 陳亭妃：明行政院會爭取支持 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7326/9970602",
+   "time_str": "2026-12-30 12:17",
+   "timestamp": 1798604220.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "蔣萬安明天和李四川共赴行政院會 爭取雙北399公車月票 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9971123",
+   "time_str": "2026-12-30 15:39",
+   "timestamp": 1798616340.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "賴瑞隆上任高雄市長後首度列席行政院會 爭取捷運、治水經費 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/318255",
+   "time_str": "2026-12-30 20:02",
+   "timestamp": 1798632120.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "上任台南市長後首度列席行政院會 陳亭妃：爭取鐵道建設、機場擴建，未來每週親自列席 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/318262",
+   "time_str": "2026-12-30 20:24",
+   "timestamp": 1798633440.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "選後首度列席行政院會 蔣萬安、李四川爭取399公車定期票經費 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7323/9972453",
+   "time_str": "2026-12-30 20:25",
+   "timestamp": 1798633500.0
+  },
+  {
+   "source": "自由時報電子報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "重要建設不能再等！何欣純帶「清單」北上出席首次行政院會 - 自由時報電子報",
+   "link": "https://news.ltn.com.tw/news/Taichung/breakingnews/5688739",
+   "time_str": "2026-12-30 20:50",
+   "timestamp": 1798635000.0
+  },
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "新科首長赴行政院會 向中央爭取建設經費 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1964405",
+   "time_str": "2026-12-31 00:00",
+   "timestamp": 1798646400.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／何欣純出招！北上出席行政院會 爭取台中「7大建設」經費 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoY1owSnN5RzdaaWMybVk2QmdIa2MtR0dEMnNHX0JjdDNlV05RaDJaXzBTT1VOSE9ZUGVKZVlESU42UWNHMDNvLVhCWFhzRmtGSWxyV2JFX050VHFDUjJpVg?oc=5",
+   "time_str": "2026-12-31 09:45",
+   "timestamp": 1798681555.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "蔣萬安赴行政院會！何孟樺：記得廢松機嗎 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/external/setn_1964416",
+   "time_str": "2026-12-31 09:54",
+   "timestamp": 1798682040.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "何欣純上任後首出席行政院會！提七大建設爭取中央支持 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LQjBJMEgyY3cwbnRybWRodG1RUk1rSjdnbC0yLW9RSnZKOUVWeUpvMWxhS2N4bEVoZGxGZWk3VUt3U09XTHFMR3drYjY3c19PUlpZ?oc=5",
+   "time_str": "2026-12-31 10:02",
+   "timestamp": 1798682539.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／上任後首度院會！賴瑞隆拚高捷紫線「這時」完成可行性評估 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uNmZBSmhXbDk2aG1tb1RiY3JfaHJCZDVPWktxMWdtWmV5Yjg1NHBYbk9uQUFVYWFIU2ZiWFZWX1JMM2p4T0JsNjhjMl8zZlZOcmtrSHljT1hnTEF3cmR3NA?oc=5",
+   "time_str": "2026-12-31 10:09",
+   "timestamp": 1798682954.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "新任六都首長首列席行政院會 雙北爭399公車月票、中南高拚捷運建設 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aZmZjLWNLdzZkeDEtRFA4U1lDRG1KUGU5aDd0TnhfMmZfem1uSWpWektHb2prZkpwWmVyMVFWbzlZOU9RT0xrT1BGeUVTa0hHLXE0bGlR0gFWQVVfeXFMUDFtMmVaWDVCMnNjQ05vWW1neDVqNERuVFBvNUplVHFDTUo3T09lcTFLOUhyNm1SNUh2VmxQa3FhaWVYTHhXa1FBQVV5M2hJb0duUUxHbGc?oc=5",
+   "time_str": "2026-12-31 10:10",
+   "timestamp": 1798683053.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "蔣萬安現身行政院院會 綠議員溫馨提醒：還記得遷建松機嗎？ - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4073192",
+   "time_str": "2026-12-31 10:11",
+   "timestamp": 1798683060.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "六都市長首赴行政院會 爭取交通建設經費 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92bmM2Q3ZIaGsxaFJaTl9YT0IzSHZ0bTJYYW0yZ3ZOMV9OTzJEcVFSak9lcXN2T0tIYkVuSUVCVXhwT1pkVEthbGlXN2FoazU1eUVuOERtb1k?oc=5",
+   "time_str": "2026-12-31 10:12",
+   "timestamp": 1798683136.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "首赴行政院會拜託兩件事 陳亭妃：未來院會一定親自參加 | 政治快訊 | 要聞 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mT3IyRlF5S1lGWmhYNWtfOFZpNXByaEp1OUljWUNvSVgySFVtdktHYVRCNzRYc2hlVDR0YlBwSlpBR3VnR1NnQ0VYY3g?oc=5",
+   "time_str": "2026-12-31 10:12",
+   "timestamp": 1798683149.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "何欣純首度出席行政院會　提台中巨蛋、捷運藍橘線等7大建設　盼中央加速支持 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vd3NEb2ZYaVowaHFlNDJOdDB3TUZJNUNUMzJQLV9sRVhfX2xLSmZwWGJKNmZfeU51SWJacm1HOExNdy1CQmtRSkRIZm5WRUXSAVRBVV95cUxNNllGNEtrUlpqclZnWlVEeGdVb1B4X3BQdGp6UC1DWmd4QjJZZmFTY0tuSkVxZUl4Ri10TGhrS1R2SlFwZ1NUVHJpSUplYXc4OUJnSXQ?oc=5",
+   "time_str": "2026-12-31 10:16",
+   "timestamp": 1798683411.0
+  },
+  {
+   "source": "震傳媒",
+   "bias_tag": "商業綜合／網路媒體（政治新聞與民調）",
+   "title": "蔣萬安今赴行政院會爭取399交通月票 何孟樺：還記得廢除松機？ - 震傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TRXI4dGFEd2VxZm95ZlNxdmJkOERTMDlOS01TRGZKdnlsU3BtQmUxMTJGRmRSVVd3R1N0SlhBZFF3NWdkb3JWQ1hEWHhrZGNsS2hQSDNLZGhCRUU?oc=5",
+   "time_str": "2026-12-31 10:21",
+   "timestamp": 1798683693.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "赴行政院請託兩件事　陳亭妃承諾未來院會親自出席 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvaENoV1l1V0dpa0xfczhHbnQzUDJKaUxkWnItdEdnR1phUTE3S3Mza2JDNHBNOEFkdUtjMnVqMmw2TXR0QVZlY1RheFZmaG1zWFo1dHJ6WnpkZzRSWEHSAUtBVV95cUxPRkdFTjVYV1dGT2ZmcG1fN1lqYXJJRjZ3R01VbGQ2OTBPclFGSHVlSGF1OGptME9qTmtzTlExRWJXVkJqaWs0Tm1wVWs?oc=5",
+   "time_str": "2026-12-31 10:22",
+   "timestamp": 1798683720.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "民進黨新科直轄市長首列席行政院會 爭取捷運軌道建設 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mS3FYRlNFUWpDV2c1ZXozSWFGcDZvNVBqd1lab2pSajJmemhoVWRRYURpc3UzcWYxSmpIUkN3NFJ0aGNPczRMMFp1aFBxZFk0QU5ROHB6VHhFaVQwcXVjLUJ6d0pYM3ZYOWfSAW9BVV95cUxPTFJ4anZMa2RpRVVrcGZyM1JOeXFmTWpmNk1kVHVaTFgzZF9VcjdMaVBjaUNoQjlJMmRqWHEwUW5RbEhlc201UUZDeWpvN3JtRmQ3dzlHeTVUUGVlVFZ0Mm96eVlLcWJWOWdDVWRYVUU?oc=5",
+   "time_str": "2026-12-31 10:22",
+   "timestamp": 1798683732.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "選後首度列席行政院會 蔣萬安、李四川爭取399公車定期票經費 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EejQzMEpOWnBneUJGdDVpekJQdTF5Y0hnQW81UEJhVWNjNXdXWmZzbWxIZ2hJZlREZHRlSTZ0YnVnUzR3cWtxajktMTJ0Rk5H0gFWQVVfeXFMTUd1QU1NeWk4eGdPcG1rVHdrTWE5Zm5pbDM2TVZwajM1NXB0RURIVGNjRkdISzJCUlNYUWVMYmJvRGQxdlhUbFY0YUdHeWhfOUJsdC1rc3c?oc=5",
+   "time_str": "2026-12-31 10:25",
+   "timestamp": 1798683925.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "首度出席行政院會　賴瑞隆爭取捷運經費、治水預算 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16c1lBQVdGd1lSYkprbktGTEZVUzJieHBsTHVuM2tnWUt0NGNqT0lMRF9zVXU5eDJUZEFaWXd6T0U0eVRucmlzU0FrREFObHlxR0dfRzhDLWJLMkZfV0HSAUtBVV95cUxPLXgxQUNyNW9zblhPVGVEMHJfckNJN1FHbG5GTGc4QzVTVjlVZjRybWhGTGhkTnZOVGRJLWlGYkdmZWdXdHZEQksxZDA?oc=5",
+   "time_str": "2026-12-31 10:32",
+   "timestamp": 1798684320.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "快新聞／北上爭取3大交通建設！陳亭妃：未來行政院會每次都會參加 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EUURUNDRiWW05Ym9lSFVTYXM5Ml91TVI2QlN6UmxYcmlsLU1zMENQLVRMNkFOOTlvWTNVbEtDRkFGb3B0aFNzRlpJbDZpQzRXdDFCSm9ySG50SFRlUWgxbw?oc=5",
+   "time_str": "2026-12-31 10:33",
+   "timestamp": 1798684438.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "六都首長今首度列席行政院會 積極爭取交通建設經費及月票補助 - Newtalk新聞",
+   "link": "https://newtalk.tw/news/view/2026-12-31/1079645",
+   "time_str": "2026-12-31 10:36",
+   "timestamp": 1798684561.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "重要建設不能再等！何欣純備妥「清單」北上出席首次行政院會 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNLWlvUmwwaUxyQlZrTGRwb0lqRjNiZ3h0YUoxY2wwQ19wTThJQXhlQkwyaWtMa2tCRVM3aFl4dUR2enZuZ1hqdXJLVUZydU1kd0lXOWVodnhsTFJZZFRIT0taMzNVYmFVYnfSAW9BVV95cUxPMktrWXVkaGV4QWVoMXNra2l0N1RhUUpZVjNydlZtZUMxd1BGLXkwWlZtZ19aYm4xdmVpMWRYRGliNzJGNkFSdHhHcUpXRktuWWNSc1FPQ2pVX25RT3ZLTFhMczJMdjFnS2xKWS1vRE0?oc=5",
+   "time_str": "2026-12-31 10:50",
+   "timestamp": 1798685432.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "雙北爭取399公車月票補助 詹為元：中央地方分攤可減輕1200月票負擔 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yX25heGJmSXRFZWZSS2dnbk9GTUU0NXFYNnNQcnJ6SmszNHU3UmhkQTg0QTY3WnYtMi1RODZQZ1c5SDVlcHh5Y1BlMzBaQm1j0gFWQVVfeXFMTlk2ZU80dVhGZ2ZRaVJ6d0dtVDFYM0JkNlhfMl9YTDVVcktqY21PYWVhU1o0ZUd5NEVUSmZsbEVQUzhZSC1nczh2U21sTTI1SVVCVFdQbGc?oc=5",
+   "time_str": "2026-12-31 10:59",
+   "timestamp": 1798685999.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "首赴行政院會！賴瑞隆喊「高捷還缺136億」：要當面拜託卓榮泰 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20261231/0355DD06E385381FB722A43B67C5C0F4",
+   "time_str": "2026-12-31 11:09",
+   "timestamp": 1798686540.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "行政院會新科市長報到！陳亭妃爭取台南機場擴建 賴瑞隆尋求捷運經費補助 - 知新聞",
+   "link": "https://www.knews.com.tw/news/B111151517E293F38E5DB6A36F94C922",
+   "time_str": "2026-12-31 11:09",
+   "timestamp": 1798686540.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "蔣萬安赴政院爭取399月票 何孟樺追問「廢松機」進度：索資1個月無下文 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWW5aQWhvVm5NT0N6a1BaSlpadFVnSlZ1WnllRkE2T3NGTk9sb3pUajRqOWRGdS1aejNsM253bW1OcHdGRlB2eWFCc1k4a0cteGREcFRXUVVJTHc?oc=5",
+   "time_str": "2026-12-31 11:24",
+   "timestamp": 1798687473.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "新任六都市長首赴“政院”搶建設 綠營三位全到 - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBreVRNM3JOdXEwakFHQ2JIZFVacHhSX0dZWlNTbU9fY0ZRNUhvanlXOGFxNjlRR24tY1hNblBMaXM1cFhyRnlqSzhRTWQxUlFHY04tS3lrdW9BVnFOakZOUEdB?oc=5",
+   "time_str": "2026-12-31 11:29",
+   "timestamp": 1798687750.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "何欣純首赴行政院會！拋台中巨蛋、捷運藍橘線 7項重大建設一次看 | 林弼萱 | 風生活 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Bdk1VUFJlS1lwTnZuTTN6djJ4aVFsazhMUG1tSkpsWkU3aUJPSThuVnFHUklnY1o1RndVSUZ3TERkXzZNQmQzMUh5VGR6eEdW?oc=5",
+   "time_str": "2026-12-31 11:41",
+   "timestamp": 1798688460.0
+  }
+ ]
+}
