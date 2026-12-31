@@ -1,0 +1,325 @@
+{
+ "id": "20270101_0746",
+ "date_str": "2027-01-01 07:46",
+ "period": "早報",
+ "topic": "總統府 升旗",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 8
+  },
+  "google": 34,
+  "bing": [
+   6,
+   10
+  ],
+  "bing_new": 5,
+  "relevant": 39,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 13,
+  "tried": 12,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "http_403": 1,
+   "og_only": 1
+  }
+ },
+ "consistency": {
+  "status": "flagged",
+  "ai_checked": true,
+  "issues": [
+   "「三立新聞」報告把「三立新聞」寫成泛藍傾向媒體，但媒體光譜（第 1 段表格同一套分類）是「泛綠傾向」"
+  ]
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 6,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 11,
+  "removed": [
+   {
+    "where": "stance",
+    "text": "總統府發言人／府方回應：針對副總統蕭美琴缺席元旦升旗典禮一事，對外說明係因「副總統另有公務」（見三立新聞、東森新聞報導）。",
+    "why": "原文的說話者是「總統府」"
+   }
+  ],
+  "fixed": [
+   {
+    "where": "stance",
+    "old": "以立法院長身分出席元旦升旗典禮，穿著深色西裝搭配紅色領帶並別上國旗徽章（見中時新聞網、經濟日報報導）。",
+    "new": "以立法院長身分出席元旦升旗典禮，穿著深色西裝搭配紅色領帶並別上國旗徽章（見中時新聞網報導）。"
+   },
+   {
+    "where": "table",
+    "old": "聚焦賴清德服裝、手持國旗進場、與韓國瑜互動，以及國防特展與新年談話（見中時新聞網、經濟日報報導）。",
+    "new": "聚焦賴清德服裝、手持國旗進場、與韓國瑜互動，以及國防特展與新年談話（見中時新聞網報導）。"
+   },
+   {
+    "where": "table",
+    "old": "報導賴清德手持國旗、與韓國瑜握手，並點出鄭麗文零互動與蕭美琴因公缺席（見三立新聞、太報 TaiSounds報導）。",
+    "new": "報導賴清德手持國旗、與韓國瑜握手，並點出鄭麗文零互動與蕭美琴因公缺席（見三立新聞報導）。"
+   },
+   {
+    "where": "table",
+    "old": "廣泛報導交通管制、紀念品發放、全台元旦升旗懶人包及國防特展資訊（見applealmondrealty、NOWnews今日新聞報導）。",
+    "new": "廣泛報導交通管制、紀念品發放、全台元旦升旗懶人包及國防特展資訊（見NOWnews今日新聞報導）。"
+   }
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：總統府 升旗\n**【多方對照事實摘要】**：民國116年元旦總統府升旗典禮以「守護和平，你我一起」為主題，融合25種國防產業聲響展演。總統賴清德手持國旗出席，依序與行政院長卓榮泰、立法院長韓國瑜握手致意，國民黨主席鄭麗文低調觀禮未互動；副總統蕭美琴則因另有公務缺席，民眾黨主席黃國昌轉往新北市升旗。\n**【議題主導陣營】**：🏛️ 府方與公私協力單位主導｜以國防聲音特展與元旦升旗鋪陳新年願景。\n**【當事人表態對照】**：\n- 🟩 賴清德：手持國旗出席元旦升旗典禮，並在典禮後發表新年談話記者會展望施政願景（見中時新聞網、工商時報報導）。\n- 🟦 韓國瑜：以立法院長身分出席元旦升旗典禮，穿著深色西裝搭配紅色領帶並別上國旗徽章（見中時新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|中時新聞網、工商時報、中天新聞網、TVBS新聞、經濟日報|聚焦賴清德服裝、手持國旗進場、與韓國瑜互動，以及國防特展與新年談話（見中時新聞網報導）。|凸顯朝野互動細節（如與鄭麗文零互動）及國防產業亮點。|\n|泛綠傾向|太報 TaiSounds、三立新聞、Newtalk新聞、自由時報|報導賴清德手持國旗、與韓國瑜握手，並點出鄭麗文零互動與蕭美琴因公缺席（見三立新聞報導）。|強調總統元旦行程及朝野政要出席動態。|\n|公媒／通訊社與商業綜合|壹蘋新聞網、JUKSY 街星、蘋果仁、applealmondrealty、NOWnews今日新聞、網路溫度計 DailyView、Marie Claire 美麗佳人、上報Up Media、客新聞 HakkaNews、newsdaily.tw、硬是要學、台視新聞網、ETtoday新聞雲、LIFE 生活網、Rti 中央廣播電臺、東森新聞、Harper's BAZAAR|廣泛報導交通管制、紀念品發放、全台元旦升旗懶人包及國防特展資訊（見NOWnews今日新聞報導）。|提供實用民生資訊與全台活動指南。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對朝野政要出席元旦升旗互動，泛藍媒體如經濟日報與泛綠媒體如三立新聞皆報導賴清德進場時與立法院長韓國瑜握手致意，並點出國民黨主席鄭麗文因站位較遠而「零互動」；綠媒如三立新聞額外強調副總統蕭美琴因另有公務缺席。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本期議題主軸環繞元旦升旗典禮的官方儀式、朝野互動及國防特展。各陣營媒體多聚焦於政要互動細節（如賴清德與韓國瑜握手、與鄭麗文零互動）以及民生紀念品資訊，未見劇烈的政治攻防對立。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次泛藍報導多聚焦於賴清德與韓國瑜互動，較少提及民眾黨主席黃國昌缺席府前升旗並轉往新北市府升旗的動向（見太報 TaiSounds報導）。\n- **只看泛綠媒體的受眾盲點**：本次泛綠報導多聚焦於府前升旗儀式與朝野互動，較少深入報導交通管制細節、捷運疏運規劃以及全台各縣市元旦升旗紀念品發放資訊（見applealmondrealty、NOWnews今日新聞報導）。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月31日凌晨由applealmondrealty率先發布交通管制資訊，隨後各大商業與生活網接力發布紀念品懶人包；2027年1月1日清晨升旗結束後，各大泛藍與泛綠媒體隨即發布現場圖輯與政要互動（如賴清德、韓國瑜握手）即時新聞。\n- **🔗 真正消息源頭判定**：源自總統府官方對於116年元旦升旗典禮暨元旦大開放活動的公開行程與新聞稿釋出。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：本次升旗典禮首度由「台灣國防產業發展協會」主辦並結合25種國防聲音採集計畫，但相關民間產業與國防自主合作的實質效益與後續預算編列細節，各家媒體多著墨於儀式與表演，較少深入探討。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：活動資訊來自總統府官方公告與現場公開採訪。\n  - **跨陣營共識（25/25分）**：升旗時間、出席政要及互動細節獲各陣營媒體共同證實。\n  - **具體數據與文本（20/25分）**：明確記錄時間（6:27）、紀念品數量（3,500份）與25種國防聲音，惟部分細節仍以新聞稿為主。\n  - **單一來源風險控管（20/25分）**：多數媒體皆有現場記者或引用官方統一資訊，風險極低。\n  - **查證結論**：本期報導多數屬於公開儀式與官方行程之現場紀實，屬高度確定的已確認事實，政黨政治互動亦有現場畫面佐證。",
+ "sources": [
+  {
+   "source": "applealmondrealty",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027 元旦總統府升旗交通管制：12/31 晚上 9 點起 3 階段封路、捷運出口與進場時間整理 - applealmondrealty",
+   "link": "https://applealmondrealty.com/posts/57299",
+   "time_str": "2026-12-31 03:06",
+   "timestamp": 1798657560.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "2027元旦升旗紀念品！總統府與六都7場免費領 時間、地點一次看 | 生活消費 | 生活 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6904841",
+   "time_str": "2026-12-31 10:31",
+   "timestamp": 1798684260.0
+  },
+  {
+   "source": "網路溫度計 DailyView",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027元旦升旗懶人包！六都、新竹免費好禮一次看｜熱門話題 - 網路溫度計 DailyView",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sM1FGeTJBOG1yTHl0S1pNd0R2ZV9HRTZsQTZBOUpxTENKQmdrUEJQT3pfcFB0YUN2QjM4elRMNzVFNkw4NGxCZklndWtQNkQ0TjZF?oc=5",
+   "time_str": "2026-12-31 14:00",
+   "timestamp": 1798696800.0
+  },
+  {
+   "source": "Marie Claire 美麗佳人",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027元旦去哪玩？全台10大元旦活動推薦，升旗典禮、迎曙光、登山健走及免費好禮迎新年 - Marie Claire 美麗佳人",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JTHNiZVRIRElFbEtTNkZSREJ2S2RCNnNZLTNxdDZ5Tm5rMzM2ZTRjWFpENVFBeEFBdFFMOC1MRGxxa0ZvMkt6bzlFeXM3Snl3SUpEQ3NZOUhZUGlYUDRFTDJuQQ?oc=5",
+   "time_str": "2026-12-31 14:10",
+   "timestamp": 1798697447.0
+  },
+  {
+   "source": "上報Up Media",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "【2027 全台元旦升旗典禮、紀念品懶人包】總統府送御守與春聯！高雄贈羊年版一卡通 - 上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YN1BOb05yUlBRdVdWdUx1TDl0ZHQ4QWo2d2NRMEs1bm5GQ19Kc1VhbEN1QkFNMHNFSTdmVHkza28xbjJ5WkVOVHRGYU9FYzB5dDhyMEszbmF5SlY5emc?oc=5",
+   "time_str": "2026-12-31 15:00",
+   "timestamp": 1798700400.0
+  },
+  {
+   "source": "客新聞 HakkaNews",
+   "bias_tag": "商業綜合／客家議題網路媒體",
+   "title": "總統府元旦開放參觀！11家廠商秀無人機、無人艇 海鯤號模型亮相 - 客新聞 HakkaNews",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Z2VfMUlIdnBqTVMxZXh4aC1jWEVqQ0t0dWNGd0FScHctNllmVmR5ZnItdGFPbzBnSWYwenNZTEhVZEZmaVowc0k0NkNRTGJB?oc=5",
+   "time_str": "2026-12-31 15:38",
+   "timestamp": 1798702698.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "元旦升旗典禮細雨中進行！賴清德、韓國瑜握手 鄭麗文低調觀禮 - 太報 TaiSounds",
+   "link": "https://www.taisounds.com/news/content/71/318467",
+   "time_str": "2026-12-31 17:22",
+   "timestamp": 1798708920.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "總統府春聯、紅包袋明起免費索取！「八方吉羊」首用隸書體 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJWnJmdDE3TFpHcUo3SHFHSkx3SUdnZFBISjA2dmJNQnNuZTNlR25ldUFPZ0dwbFlKV1V6b3FfWjF2Rks4VlNCTXJjbk5CQ1hGcVF3NVo4R3JPeVN1QldsSnRxaUdkdGZya05rYTlEaFRseU1JSV9McVN4dE1tQQ?oc=5",
+   "time_str": "2026-12-31 17:24",
+   "timestamp": 1798709040.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "影》元旦升旗賴清德手持國旗現身 與韓國瑜互動曝光！ - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20270101000960-260407",
+   "time_str": "2026-12-31 17:37",
+   "timestamp": 1798709820.0
+  },
+  {
+   "source": "JUKSY 街星",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027元旦升旗紀念品懶人包！高雄送5000張羊年一卡通，總統府6時27分升旗！ - JUKSY 街星",
+   "link": "https://www.juksy.com/article/162540",
+   "time_str": "2026-12-31 18:38",
+   "timestamp": 1798713480.0
+  },
+  {
+   "source": "JUKSY 街星",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "元旦升旗總統府送御守和紀念飄帶！高雄發5000張羊年一卡通！ - JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WZGtpc1pNZEdKMkp1bFRsWENfaGhuUzVmOFRBelNZQ0wtMFlIQ2l3YUJnazdaRnBkaUVrMV9KQVMtcm9rT3IzLW56emU?oc=5",
+   "time_str": "2026-12-31 18:38",
+   "timestamp": 1798713484.0
+  },
+  {
+   "source": "蘋果仁",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027 元旦升旗典禮在哪裡？總統府 6:27 升旗、全台各縣市時間地點與紀念品整理 - 蘋果仁",
+   "link": "https://applealmond.com/posts/338401",
+   "time_str": "2026-12-31 20:02",
+   "timestamp": 1798718532.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "2027第一道曙光去哪看？全台30場升旗迎曙光懶人包 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YTE5hMVhOeVNTdC11SGx5X3JrajVvUEdOQjNEWlNsQ1R0dGZ3QmJWcEVZOU1RMXZfM19oWHlycjdvVmpOek11SG5nelhpd01vMHZ0VkxnejVDWGtlVDctbjBaNkNaNlEyU2Fwd1hHMU4zSEtxazNVQVhmR0loQQ?oc=5",
+   "time_str": "2026-12-31 21:00",
+   "timestamp": 1798722000.0
+  },
+  {
+   "source": "蘋果仁",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027 總統府元旦升旗直播哪裡看？1/1 清晨 6:27 升旗，線上看與典禮流程整理 - 蘋果仁",
+   "link": "https://applealmond.com/posts/338423",
+   "time_str": "2026-12-31 21:02",
+   "timestamp": 1798722135.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "總統府 辦國防特展迎接2027 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20270101700049-439901",
+   "time_str": "2026-12-31 23:45",
+   "timestamp": 1798731900.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "總統府元旦升旗迎2027！限量御守飄帶、春聯紅包袋一次拿 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20270101/C6032056CF54EE428BBB7A5944D8FC2A",
+   "time_str": "2027-01-01 00:01",
+   "timestamp": 1798732860.0
+  },
+  {
+   "source": "newsdaily.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027總統府元旦升旗幾點？清晨6時27分登場 限量3500份御守、紀念飄帶免費送 - newsdaily.tw",
+   "link": "https://newsdaily.tw/news/x2idckkwg2i",
+   "time_str": "2027-01-01 01:35",
+   "timestamp": 1798738500.0
+  },
+  {
+   "source": "硬是要學",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027 元旦升旗典禮直播線上看！總統府升旗時間、活動流程 - 硬是要學",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1phUlRma3FOeDZSQUZ3MVdHclhvTGZfUVlFZlFValNITFBWaFNoSG5DZ19MbDRyd0VlTDkzRVFrU09NMjVvcFZ2blVxX2RQalVMcmJ1MV9fR2tiaklMMlRVSHdZT1JiNHlKSU5wU0NsQUdHUVN6bWtXU19HYzlLdTlB?oc=5",
+   "time_str": "2027-01-01 02:00",
+   "timestamp": 1798740058.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "勇鷹「狼嚎」、飛彈發射聲全入樂！元旦升旗藏25種國防聲音 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvSzdwRUlSLVMtU1lSMzVTNUMyNHk5SFJEQTRuamVUU0Nhck1xSmlJRElsQUVXM05DRVI3S19SV0lHTTB4SkcyVkJiNHExdlFmRjBj?oc=5",
+   "time_str": "2027-01-01 05:08",
+   "timestamp": 1798751317.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "元旦圖輯／2027年總統府升旗典禮登場！ 現場精彩畫面一次看 - 台視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEU1hpRGVJR2dBcW4zam9CQUdiRk83U1cxMVRoQTBDcGJqNC1WZkJXa3BVVG1uaV9Ec21nRGx2cFF2Y1N3bU5JenlSLWFfNUtqRHlITElCaw?oc=5",
+   "time_str": "2027-01-01 05:17",
+   "timestamp": 1798751822.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "賴清德深藍英倫風衣、手持國旗現身元旦升旗　跟韓國瑜握手致意 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KQlFkSzJkeV91a0lqbEs4bG5SLWN3X2xuZU9hRVE3RkNEVjFydWxIT2xvYkZFX1g0U1pIV2VYdjNadjM5WmtEcUVMX0Z1Vy04RVMweldNUFA5RURtZVHSAUtBVV95cUxPMVdPWFRuVmd0c1c4OUxSQnUtR0RYWXBEQ2E3Y1NBSXlhZXg0SzRUaV9ORjhXSXJsZ3I5VnY1TF9FTjBTbkZxOEU5T28?oc=5",
+   "time_str": "2027-01-01 06:50",
+   "timestamp": 1798757400.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "元旦升旗賴清德、韓國瑜互動曝光 卓榮泰「這時機」才脫帽 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxORHl4Z0N0djBCZGxyU3JnWU91QmFINkZmYVloYXh3UFBuem1KR3JKVk9PcnJSUTVOTzdUaWIxU2ZOTnZVVG9vbkZUMFpVZzRpYlVCV2VhNzZCU1k4Z1RlakVlQVRnMzRtam5ueHZ6Z3M3MGZSdE84UXR4T0xIMGtTdmhXNXAySmhLTjN0MnhFcVNySDd1MUpsTzZUXzlkMDRHNy1tN2JPMjZsZmFqZ2RMMUthbEotVkhlRjhWY1Bvak9NemRlcnNPZ19SQkJqVDJkX3RiVXdSb2JESTFFQWQzR3JIU2NZSy1DbUo5VG9qcEJjM3RDZTd1YnhqSVZCQnRlU0pZQkd2M21wbXZHRnltTUJxN2U3S0lhNnA5NWdkcE5ZMXJhMG9qdDU4NWN0V0d3WnljdXJhZFdxVzhmR3ZOR0VCLXpXajZWWjgxWTA4SWsyV09FaldUYnI4QWZnMHlC?oc=5",
+   "time_str": "2027-01-01 07:00",
+   "timestamp": 1798758059.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "總統府元旦升旗！賴清德、鄭麗文零互動　蕭美琴「另有公務」缺席 - 三立新聞",
+   "link": "https://www.setn.com/news/1964999",
+   "time_str": "2027-01-01 07:05",
+   "timestamp": 1798758300.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "元旦升旗典禮》賴清德手持小國旗與韓國瑜握手 蕭美琴未現身 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndkhSRk5qazNyeVhSZnUyZjM2TkU3Rlh4QlVsWHQ3RWdpS1FPNnZMRTNmUnRDUTFvQWZkWE1zWVdPRzI2UGkzZnYySE9SaVkwSzl5bGlXRkFienc?oc=5",
+   "time_str": "2027-01-01 07:23",
+   "timestamp": 1798759380.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "府前元旦升旗細雨中旗海飄揚 民眾盼台灣平安、國運昌隆 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UNFNocFBKYUxEYkVyaGlkNkJjU3lpN3dGUEdBbThnQmhjNHV1MWxJcHZVNXYtOVJPWTRwbVJ6Z2xGMDZjaWFxSHNScWVKeTNBLTV5UlB4TDc?oc=5",
+   "time_str": "2027-01-01 07:23",
+   "timestamp": 1798759385.0
+  },
+  {
+   "source": "東森新聞",
+   "bias_tag": "商業綜合／電視新聞台（東森電視，仍須依當篇用詞判讀）",
+   "title": "賴清德手持國旗現身元旦升旗 蕭美琴缺席原因曝 - 東森新聞",
+   "link": "https://news.ebc.net.tw/news/politics/588603",
+   "time_str": "2027-01-01 07:31",
+   "timestamp": 1798759860.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "總統府元旦升旗登場！賴清德全程開口唱國歌 與鄭麗文零互動 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1SmYxUGh4Z004ek15U1huejZ4Wk0xVUh6S0J0RzhYR3JsZFJWS3NLaEdFMTJxODFwZHdQRG5HcDg0bWphOFVRRzZCdk51SnhQclhV?oc=5",
+   "time_str": "2027-01-01 07:32",
+   "timestamp": 1798759920.0
+  },
+  {
+   "source": "經濟日報",
+   "bias_tag": "泛藍／財經務實傾向（聯合報系）",
+   "title": "總統府元旦升旗典禮　賴總統與韓國瑜握手致意 - 經濟日報",
+   "link": "https://money.udn.com/money/story/7307/9974329",
+   "time_str": "2027-01-01 07:32",
+   "timestamp": 1798759955.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "總統府元旦升旗！賴清德握手韓國瑜、鄭麗文零互動- 政治 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0akMzaWNSbHJReEpqY3pCVGVJM0dubERvTnBkWEFJWVZNNEpjUC1VSXA3d0tEczU1UHZNcjVTTFRiNGhGaEpqREJsOE50OEpDQWx3U21zeEo2UV9LbVRsSlljVm9rT3dSV1E?oc=5",
+   "time_str": "2027-01-01 07:36",
+   "timestamp": 1798760166.0
+  },
+  {
+   "source": "Harper's BAZAAR",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "2027全台元旦升旗典禮資訊！台北總統府、台中、高雄活動時間地點＋紀念品一次看 - Harper's BAZAAR",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnM4dEZ0SmQxNjNKUXZnWUNLdUtOTHlIODJTaU1pVUFZNVVZZWZEX253UGVPMktieVhiZlRGQlJEcG9jN0RNQlZNWnlHT1JVT1lncUNHd1VTOENMUkhhOE1BR3dkYlcwM1VsSnVaOVFHT09jNFFKekVjNEMxc1VHTU5UdlN4a1NNVFVuaFV0MFhRaFlwTkZzSFhwUmdHdw?oc=5",
+   "time_str": "2027-01-01 07:40",
+   "timestamp": 1798760408.0
+  }
+ ]
+}

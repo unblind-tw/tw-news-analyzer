@@ -1,5 +1,171 @@
 [
  {
+  "id": "20270101_0746",
+  "date_str": "2027-01-01 07:46",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "總統府 升旗",
+  "headline": "Presidential Office Holds New Year's Day Flag-Raising Ceremony with Defense Exhibition",
+  "what_all_sides_report": "The Presidential Office held a New Year's Day flag-raising ceremony themed around peace and featuring a defense sound exhibition. President Lai Ching-te (賴清德) attended holding a national flag and shook hands with Executive Yuan Premier Cho Jung-tai (卓榮泰) and Legislative Yuan Speaker Han Kuo-yu (韓國瑜). KMT chair Cheng Li-wun (鄭麗文) observed quietly without interacting.",
+  "missed_if_blue_only": "The dynamic regarding TPP chair Huang Kuo-chang (黃國昌) missing the presidential office flag-raising ceremony and going instead to the New Taipei City Government ceremony.",
+  "missed_if_green_only": "Traffic control details, MRT transit planning, and information on New Year flag-raising souvenir distribution across counties and cities island-wide.",
+  "nobody_explained": "The flag-raising ceremony was co-organized for the first time by the Taiwan National Defense Industry Association (台灣國防產業發展協會) and incorporated a defense sound collection project, but details regarding the substantive benefits and subsequent budget compilation for private industry and national defense self-reliance cooperation were rarely explored in depth by media outlets focusing mostly on the ceremonies and performances.",
+  "source_trail": "Traffic control information was first released by applealmondrealty on 31 December 2026, followed by commercial and lifestyle outlets issuing souvenir guides. Live coverage and event footage were published by blue-leaning and green-leaning media on the morning of 1 January 2027.",
+  "reliability_verdict": "The reports are highly confirmed as they involve on-site coverage of public official ceremonies and official itineraries, backed by live footage of political interactions.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "China Times",
+     "Commercial Times",
+     "CTi News",
+     "TVBS",
+     "Economic Daily News"
+    ],
+    "summary": "Emphasised details of cross-party interactions, such as President Lai Ching-te's attire, holding the national flag, and his interaction with Legislative Speaker Han Kuo-yu, alongside the defense exhibition and New Year address."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "TaiSounds",
+     "SETN",
+     "Newtalk",
+     "Liberty Times"
+    ],
+    "summary": "Highlighted President Lai Ching-te holding the national flag and shaking hands with Legislative Speaker Han Kuo-yu, while noting zero interaction with KMT chair Cheng Li-wun and Vice President Hsiao Bi-khim (蕭美琴)'s absence due to official duties."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Nextapple News",
+     "NOWnews",
+     "Up Media",
+     "Hakka News",
+     "TTV",
+     "ETtoday"
+    ],
+    "summary": "Reported on traffic controls, souvenir distributions, island-wide New Year flag-raising guides, and the defense exhibition."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "台灣國防產業發展協會",
+    "en": "Taiwan National Defense Industry Association",
+    "type": "organisation",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 5,
+    "green": 4,
+    "white": 0,
+    "neutral": 10,
+    "unclassified": 11
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 30,
+   "note": "Full article text was read for 7 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Economic Daily News",
+    "outlet_listed": true,
+    "title_zh": "總統府元旦升旗典禮 賴總統與韓國瑜握手致意",
+    "url": "https://money.udn.com/money/story/7307/9974329",
+    "time": "2027-01-01 07:32"
+   },
+   {
+    "camp": "blue",
+    "outlet": "Commercial Times",
+    "outlet_listed": true,
+    "title_zh": "總統府 辦國防特展迎接2027",
+    "url": "https://www.ctee.com.tw/news/20270101700049-439901",
+    "time": "2026-12-31 23:45"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "總統府元旦升旗！賴清德、鄭麗文零互動 蕭美琴「另有公務」缺席",
+    "url": "https://www.setn.com/news/1964999",
+    "time": "2027-01-01 07:05"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "元旦升旗典禮細雨中進行！賴清德、韓國瑜握手 鄭麗文低調觀禮",
+    "url": "https://www.taisounds.com/news/content/71/318467",
+    "time": "2026-12-31 17:22"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "EBC",
+    "outlet_listed": true,
+    "title_zh": "賴清德手持國旗現身元旦升旗 蕭美琴缺席原因曝",
+    "url": "https://news.ebc.net.tw/news/politics/588603",
+    "time": "2027-01-01 07:31"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Nextapple News",
+    "outlet_listed": true,
+    "title_zh": "總統府元旦升旗迎2027！限量御守飄帶、春聯紅包袋一次拿",
+    "url": "https://news.nextapple.com/politics/20270101/C6032056CF54EE428BBB7A5944D8FC2A",
+    "time": "2027-01-01 00:01"
+   }
+  ],
+  "caution": "Our automated check flagged a possible inconsistency in who said what in the underlying analysis; treat attributed remarks with care.",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Taiwan National Defense Industry Association 補上 (台灣國防產業發展協會)",
+   "Lai Ching-te 補上 (賴清德)",
+   "Hsiao Bi-khim 補上 (蕭美琴)",
+   "Cho Jung-tai 補上 (卓榮泰)",
+   "Han Kuo-yu 補上 (韓國瑜)",
+   "Cheng Li-wun 補上 (鄭麗文)",
+   "Huang Kuo-chang 補上 (黃國昌)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2027-01-01 07:46"
+ },
+ {
   "id": "20261231_1846",
   "date_str": "2026-12-31 18:46",
   "period": "晚報",
