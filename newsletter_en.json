@@ -1,6 +1,20 @@
 {
  "emails": [
   {
+   "date": "2026-12-31",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_4faen4k6008z8rz98741m78k82",
+   "subject": "Dec 31: DPP Legislator Lin Resigns over Graft Conviction and Open-Mic Controversy (+2 more)",
+   "editions": [
+    "20261231_0745",
+    "20261231_1146",
+    "20261231_1846"
+   ],
+   "at": "2026-12-31 18:47",
+   "chars": 5777
+  },
+  {
    "date": "2026-12-30",
    "mode": "on",
    "status": "sent",
@@ -272,6 +286,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2026-12-31 18:47",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-30 18:47",
    "count": 0,
