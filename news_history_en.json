@@ -1,5 +1,175 @@
 [
  {
+  "id": "20261231_1846",
+  "date_str": "2026-12-31 18:46",
+  "period": "晚報",
+  "period_en": "evening edition",
+  "topic_zh": "林宜瑾 辭職",
+  "headline": "DPP Legislator Lin Resigns over Graft Conviction and Open-Mic Controversy",
+  "what_all_sides_report": "Democratic Progressive Party (DPP) legislator Lin I-chin (林宜瑾) was sentenced to seven years in prison for embezzling NT$14.12 million in assistant fees between 2009 and 2024. Amid a controversy over an overheard conversation mentioning high-level officials discussing her case, Lin announced her resignation from the legislature, which takes effect on 1 January 2027. The Central Election Commission (CEC) confirmed that a by-election for Tainan City's 4th electoral district must be completed within three months.",
+  "missed_if_blue_only": "Lin I-chin's case details, the effective date of her resignation, and the by-election schedule were covered by both sides.",
+  "missed_if_green_only": "The 'Doctor Lai' and 'Xiao Duan' conversations mentioned in the microphone controversy and the opposition's questioning were covered by both sides.",
+  "nobody_explained": "Both camps focused on the microphone controversy and the by-election layout without delving into the legal details of the Public Officials Election and Recall Act regarding the three-month completion deadline for by-elections after a legislator resigns and how remaining terms are calculated, nor their specific impact on the local political landscape.",
+  "source_trail": "On the morning of 31 December 2026, Business Today and CTS first reported Lin I-chin's open-mic incident and her resignation, followed by other outlets covering the case details and by-election reactions.",
+  "reliability_verdict": "Lin I-chin's graft conviction, announced resignation, effective date, and statutory by-election are confirmed facts. Interpretations of the private microphone conversation regarding high-level involvement remain political inferences.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "UDN",
+     "China Times",
+     "CTi News",
+     "China Review News Agency"
+    ],
+    "summary": "Emphasised the open-mic remarks regarding high-level officials discussing the case, questioning whether the ruling leadership intervened in the judicial process and impacted the by-election layout in Tainan."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "SETN",
+     "FTV News",
+     "Newtalk",
+     "Fount Media",
+     "Mirror Media"
+    ],
+    "summary": "Emphasised that Lin resigned to face the judicial proceedings respectfully and that the by-election will proceed according to legal regulations, while criticising the opposition's interpretation."
+   }
+  ],
+  "context_notes": [
+   "The Democratic Progressive Party (DPP) is the governing party and holds the presidency.",
+   "The Kuomintang (KMT) is Taiwan's main opposition party."
+  ],
+  "names_to_check": [
+   {
+    "zh": "段宜康",
+    "en": "Tuan Yi-kang",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "黃偉哲",
+    "en": "Huang Wei-che",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "陳柏惟",
+    "en": "Chen Po-wei",
+    "type": "person",
+    "origin": "Taiwan"
+   },
+   {
+    "zh": "郭貞慧",
+    "en": "Kuo Cheng-hui",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 30,
+   "counts": {
+    "blue": 7,
+    "green": 10,
+    "white": 0,
+    "neutral": 11,
+    "unclassified": 2
+   }
+  },
+  "basis": {
+   "fulltext": 6,
+   "total": 30,
+   "note": "Full article text was read for 6 of 30 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "China Times",
+    "outlet_listed": true,
+    "title_zh": "林宜瑾喊「賴關心官司」後閃辭 台南立委補選＋1 他呼聲高",
+    "url": "https://www.chinatimes.com/realtimenews/20261231003811-260407",
+    "time": "2026-12-31 17:11"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "林宜瑾提早辭立委 補選可能披掛人選反應曝",
+    "url": "https://udn.com/news/story/6656/9973700",
+    "time": "2026-12-31 04:15"
+   },
+   {
+    "camp": "green",
+    "outlet": "Mirror Media",
+    "outlet_listed": true,
+    "title_zh": "受官司影響林宜瑾宣布請辭 台南增一席立委補選",
+    "url": "https://www.mirrormedia.mg/story/20261231-165inv-160455",
+    "time": "2026-12-31 17:09"
+   },
+   {
+    "camp": "green",
+    "outlet": "Liberty Times",
+    "outlet_listed": true,
+    "title_zh": "林宜瑾涉詐領助理費辭立委 中選會：3個月內完成補選",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZDJDQ2wyU1pQelpSVzNwR0VTaXh6aU9ZTTctNVF4bGZ1Vk5ndVhkTXhZeFRQSE0wclBXNzZIelN2dElQVHZPNE1xR1dBejBFeWRpWWJOcnpTbHE3X1JEc3hwQkFUckVMTFHSAW9BVV95cUxQMVJZQk0zT2NFTTRUTFJDdUZBWlExVnVaT1FjMm1BTFYxWGYwVkZvbXRtN2pzUzNvTEtVUkdYVGI3Vnk3ekhhc3hNRUtwMmNYbHhVZDkyMmlKOU5FdWhXR29QN0JGY2c3cy1Cdi1ETEk?oc=5",
+    "time": "2026-12-31 18:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Radio Taiwan International (Rti)",
+    "outlet_listed": true,
+    "title_zh": "林宜瑾涉詐領助理費宣布請辭立委 台南將增一席補選",
+    "url": "https://www.rti.org.tw/news?uid=3&pid=1060808",
+    "time": "2026-12-31 17:24"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Global Views Monthly",
+    "outlet_listed": true,
+    "title_zh": "民進黨林宜瑾涉貪宣布辭立委！「離開立法院後將好好面對官司」",
+    "url": "https://www.gvm.com.tw/article/140431",
+    "time": "2026-12-31 10:23"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lin I-chin 補上 (林宜瑾)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2026-12-31 18:46"
+ },
+ {
   "id": "20261231_1146",
   "date_str": "2026-12-31 11:46",
   "period": "午報",

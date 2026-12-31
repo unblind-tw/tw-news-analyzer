@@ -1,5 +1,306 @@
 [
   {
+    "id": "20261231_1846",
+    "date_str": "2026-12-31 18:46",
+    "period": "晚報",
+    "topic": "林宜瑾 辭職",
+    "article_count": 30,
+    "fulltext_count": 6,
+    "excerpt_count": 6,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 2
+      },
+      "google": 35,
+      "bing": [
+        7,
+        7
+      ],
+      "bing_new": 7,
+      "relevant": 42,
+      "dropped": 0,
+      "relevance": "all_match",
+      "fetchable": 10,
+      "tried": 10,
+      "page": 6,
+      "summary_only": 0,
+      "fail": {
+        "http_403": 2,
+        "http_202": 1
+      }
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 2,
+      "cites": 4,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "evidence": {
+      "mode": "enforce",
+      "units": 11,
+      "removed": [
+        {
+          "where": "table",
+          "text": "聚焦林宜瑾宣布辭職「好好面對官司」、補選依法於3個月內完成，並反擊在野黨追殺與政治操作（見鏡週刊、自由時報報導）。",
+          "why": "AI 沒有填原文的說話者"
+        }
+      ],
+      "asked_again": 1
+    },
+    "report": "### 🎯 本時段焦點政治議題：林宜瑾 辭職\n**【多方對照事實摘要】**：民進黨立委林宜瑾涉嫌自2009年至2024年以人頭詐領助理費共1412萬餘元，一審遭判刑7年、褫奪公權4年。她在立法院審查預算休息期間疑因未關麥克風，私下談及「賴醫師」、「小段」關心官司及補選考量引發爭議，隨後於31日宣布辭去立委職務，辭職日於2027年1月1日生效，台南市第4選區依法須在3個月內完成補選投票。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜雙方針對麥克風風波、司法關說疑雲與補選布局激烈交鋒。\n**【當事人表態對照】**：\n- 🟩 林宜瑾：已遞出辭呈辭去立委職務，強調離開立法院後會好好面對官司並尊重最終判決，並喊話徐巧芯「請收回政治奧步」。\n- 🟦 徐巧芯：質疑林宜瑾未關麥克風對話內容涉及「賴醫師」關心官司，批評其出包還要被讚佩是惡意剪輯。\n- 🟩 段宜康：還原與賴清德談話脈絡，指因律師研判二審可能於2月1日前宣判，建議林宜瑾1月主動請辭以保住選區補選機會。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n- 泛藍傾向 | 中天新聞網、UDN、聯合新聞網、中時新聞網、中國評論新聞 | 強調林宜瑾「忘記關麥克風」自爆「賴醫師」與「小段」關心官司，質疑執政高層介入司法並牽動台南補選佈局（見聯合新聞網、中時新聞網報導）。 | 綠營高層涉入司法關說與補選算計，林宜瑾請辭是止血之舉。\n- 泛綠傾向 | 放言Fount Media、鏡週刊Mirror Media、鏡報、Newtalk新聞、三立新聞、民視新聞網、自由時報 | 這部分找不到報導原文根據，因此不列。 | 當事人已明快請辭並尊重司法，補選依法進行，在野黨過度政治化解讀。\n- 公媒／通訊社與商業綜合 | 華視新聞網、NOWnews今日新聞、今周刊、公視新聞網 PNN、上報、遠見雜誌、Rti 中央廣播電臺、鏡新聞、ETtoday新聞雲、maygoddejia.com.tw、美麗島電子報 | 客觀還原林宜瑾助理費案一審判刑7年、未關麥克風對話風波、辭職生效日與選區補選時程（見公視新聞網、上報報導）。 | 提供事件全貌、法規時限與各界反應，供讀者檢視補選期程與爭議。\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對林宜瑾私下提及「賴醫師」與「小段」對話，泛藍媒體如聯合新聞網與中時新聞網聚焦於質疑執政高層干預司法及黨內派系協調補選時機；泛綠媒體如鏡週刊與放言則引述段宜康說法，強調是因律師研判二審宣判日期恐影響補選資格，才建議主動請辭以保障選區權益。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體均針對林宜瑾一審判刑、未關麥克風風波及辭職補選進行實質報導。\n- **🧭 風向總評**：本時段由泛藍陣營主導議題設定，透過放大「麥克風未關」的對話細節緊咬執政高層動向；泛綠陣營則以落實法規補選與當事人辭職面對司法定調進行防守。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，泛藍媒體對於林宜瑾案情細節、辭職生效日與補選時程均有提及，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，泛綠媒體對麥克風風波中提及之「賴醫師」、「小段」對話及在野黨質疑亦有涉獵，未見明顯資訊落差。\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月31日凌晨，今周刊與華視新聞網率先報導林宜瑾忘記關麥克風及宣布請辭立委；隨後公視、NOWnews、聯合新聞網等媒體接力跟進助理費案情與補選人選反應；下午至傍晚各大媒體陸續報導立法院證實辭職信收件與元旦生效之消息。\n- **🔗 真正消息源頭判定**：事件源頭起於立法院教育及文化委員會審查預算休息期間，議事直播收音流出林宜瑾與同黨立委吳思瑤的私下對話，隨後由在野黨立委質疑並經媒體擴散。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於麥克風風波與補選人選佈局時，均較少深入探討《公職人員選舉罷免法》針對立委辭職後補選期限（3個月內完成）與剩餘任期計算之法理細節對地方政治版圖的具體衝擊。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心辭職消息來自立法院正式證實、當事人臉書聲明及前立委段宜康公開具名發言。\n  - **跨陣營共識（25/25分）**：林宜瑾請辭立委、一審判刑7年及台南市第4選區將進行補選為各陣營媒體共同確認之事實。\n  - **具體數據與文本（20/25分）**：報導包含具體詐領金額1412萬餘元、一審判刑7年、褫奪公權4年及辭職生效日期。\n  - **單一來源風險控管（20/25分）**：私下對話內容主要源自立院直播收音與單一臉書貼文，對話解讀存在各黨派政治立場的推論。\n  - **查證結論**：林宜瑾涉貪判刑、宣布辭職、元旦生效及依法補選屬於「已確認事實」；至於麥克風對話中所涉高層關心官司之意圖與黨政協調內幕，則屬於「各政黨依立場不同之政治推論」。",
+    "sources": [
+      {
+        "source": "今周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "林宜瑾請辭立委理由曝光！忘關麥克風提「賴醫師、小段」關心官司，她喊徐巧芯惡意剪輯：請收回政治奧步 - 今周刊",
+        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612310036/",
+        "time_str": "2026-12-31 03:27",
+        "timestamp": 1798658820.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "近30年民代生涯告終！ 林宜瑾宣布請辭立委 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cts/politics/202612/202612313117985.html",
+        "time_str": "2026-12-31 03:30",
+        "timestamp": 1798659000.0
+      },
+      {
+        "source": "公視新聞網 PNN",
+        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+        "title": "詐領助理費遭判7年 綠委林宜瑾宣布辭立委 - 公視新聞網 PNN",
+        "link": "https://news.pts.org.tw/article/842544",
+        "time_str": "2026-12-31 04:00",
+        "timestamp": 1798660800.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "林宜瑾辭立委！誰補選？黃偉哲呼聲最高 陳柏惟、郭貞慧也被點名 - NOWnews今日新聞",
+        "link": "https://www.nownews.com/news/6905202",
+        "time_str": "2026-12-31 04:04",
+        "timestamp": 1798661040.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "林宜瑾提早辭立委 補選可能披掛人選反應曝 - 聯合新聞網",
+        "link": "https://udn.com/news/story/6656/9973700",
+        "time_str": "2026-12-31 04:15",
+        "timestamp": 1798661700.0
+      },
+      {
+        "source": "上報",
+        "bias_tag": "商業綜合／政經幕後與國安評論導向",
+        "title": "林宜瑾涉貪沒關麥爆賴清德「要她做多久算多久」 段宜康還原對話 - 上報",
+        "link": "https://www.upmedia.mg/tw/focus/politics/278253",
+        "time_str": "2026-12-31 09:51",
+        "timestamp": 1798681860.0
+      },
+      {
+        "source": "遠見雜誌",
+        "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+        "title": "民進黨林宜瑾涉貪宣布辭立委！「離開立法院後將好好面對官司」 - 遠見雜誌",
+        "link": "https://www.gvm.com.tw/article/140431",
+        "time_str": "2026-12-31 10:23",
+        "timestamp": 1798683780.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "受官司影響林宜瑾宣布請辭 台南增一席立委補選 - 鏡週刊Mirror Media",
+        "link": "https://www.mirrormedia.mg/story/20261231-165inv-160455",
+        "time_str": "2026-12-31 17:09",
+        "timestamp": 1798708140.0
+      },
+      {
+        "source": "中時新聞網",
+        "bias_tag": "泛藍／親中傾向（旺中集團）",
+        "title": "林宜瑾喊「賴關心官司」後閃辭 台南立委補選＋1 他呼聲高 - 中時新聞網",
+        "link": "https://www.chinatimes.com/realtimenews/20261231003811-260407",
+        "time_str": "2026-12-31 17:11",
+        "timestamp": 1798708282.0
+      },
+      {
+        "source": "Rti 中央廣播電臺",
+        "bias_tag": "公媒／國家廣播電台（央廣）",
+        "title": "林宜瑾涉詐領助理費宣布請辭立委 台南將增一席補選 - Rti 中央廣播電臺",
+        "link": "https://www.rti.org.tw/news?uid=3&pid=1060808",
+        "time_str": "2026-12-31 17:24",
+        "timestamp": 1798709047.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "才喊「賴醫師」、「小段」！林宜瑾辭去立委職務：會好好面對官司 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WM3ZTTmVvbGFCOEhwNVNTZDUyOTYyajZzWkdRUjR6cXI4RmRtVXJJdzZuUVFJWmJWY0NPTXI5NGlPVXgtRURXS0JNTTdmX0g3MVJj?oc=5",
+        "time_str": "2026-12-31 17:25",
+        "timestamp": 1798709121.0
+      },
+      {
+        "source": "鏡報",
+        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+        "title": "涉詐領助理費風波未歇 林宜瑾宣布請辭立委：會好好面對官司 - 鏡報",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBNllkREd1RXpsQkt6T1o5bzV4ZUVSRVBGYy1nUVdWZS15N0R4VDkxRVhiblljdE11cUhDbk1uNUZxeWxxS0FZWlhvcDdoNUNXYjlN?oc=5",
+        "time_str": "2026-12-31 17:27",
+        "timestamp": 1798709220.0
+      },
+      {
+        "source": "鏡新聞",
+        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+        "title": "林宜瑾宣布辭去立委 「離開立院後好好面對官司」 - 鏡新聞",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QbzctRXA3SjN4dGdCS2FiRTBzTGtBNHRtcTE1VHZ3djByUDJCSXEweEJqR2lCb1FUdUhzMi00VFJLRjljRktCbC1ZNkU5ZGZJbE1pMkZJNGk?oc=5",
+        "time_str": "2026-12-31 17:29",
+        "timestamp": 1798709340.0
+      },
+      {
+        "source": "ETtoday新聞雲",
+        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+        "title": "快訊／立法院收到林宜瑾辭職信了！　生效日期曝 - ETtoday新聞雲",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KRU5JbktsUVhMWE52OXQtRENpS1lRcGlvWnFBeF8xS0JqanNiQkJyNGl2MGcyRkNjWVZPOVIzOGY3ZjFkU3pjN25fWGtBNV9vV0kzeVhWSXNVOXFsQVHSAUtBVV95cUxQcFRueC1CWDE5R1l5OHZUUkNSNkxnN25wb1Rnc1dUNmtLbzY2b01SdmlxNE5mWE5zZC1xMFpXWVQ2UG4xcUk0OURHUEk?oc=5",
+        "time_str": "2026-12-31 17:30",
+        "timestamp": 1798709400.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "忘關麥自爆「賴醫師關心官司」 林宜瑾宣布請辭立委- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNdHFadkc2ZWE3c1pET29GRk5YRmtzS25xc0VEVVlpREQzUG9mQkVMTk41VGFnVkF3T3BEdjBHempmUXBjNzRNRU4tWEVIS2hQTmQ4eU4tMUNiYnN3VjRGaGZtZFpYTmFDVXNkR3B1UGF5Zw?oc=5",
+        "time_str": "2026-12-31 17:30",
+        "timestamp": 1798709400.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "林宜瑾請辭立委立院證實：辭職日1月1日生效| 政治 | 要聞 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vZzZRTHR2REN0blRlNUdadkZ3bWMzZlFXU0ZYRDJ5Q2V6SG1PbUxRd1hXLVFBMzB6ZS02RTY5UkdNSHBIbXJ0bHJtdUNYcmtmY2dxVjE3cWhHQUs1YUM5Mjh1czhRY3JLdzVyU0YyNE1FLURC?oc=5",
+        "time_str": "2026-12-31 17:38",
+        "timestamp": 1798709918.0
+      },
+      {
+        "source": "maygoddejia.com.tw",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "林宜瑾辭立委元旦生效！助理費案一審判7年上訴中 台南第4選區何時補選？ - maygoddejia.com.tw",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjZpbDUycXN4alhKZXMtbXlzUWE5NFhsSGdobE9jUFhtZV9qc1UtQ0RzYmFDTFhmYV9pdWc1T3QwbE5pcTlqMHQ2dnFGbG9fX0V2M0Vvak5pd2lfZVVOMzV0M2ZMLW5PUnJlZkVpbXFvajNmcDdVTWJjTWJ5WWpycHNrRQ?oc=5",
+        "time_str": "2026-12-31 17:39",
+        "timestamp": 1798709945.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "林宜瑾請辭 洪毓祥酸：若昨麥克風有關 今天還會辭？ - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5SDB4a2FlTFNPcE8yZktIMXFwbG1IazNwN1JHeTdsbkduMnk3QzVFMXZfVWUtU00xOEZ5cHFPMTRxbUtoYjNkSndZcXlwNXdPdnZnUTV1TTZzRzQ?oc=5",
+        "time_str": "2026-12-31 17:40",
+        "timestamp": 1798710021.0
+      },
+      {
+        "source": "鏡週刊Mirror Media",
+        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+        "title": "林宜瑾請辭立委「好好面對官司」 徐巧芯追殺狠酸：出包了也要敬佩？ - 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMWZEcndzbndoTy03ZHpLLWtxeE02YjJYZzg4VVI1YmVxR1hRRVhJNWJJc3dUbG1yWHBkSnBGQm1CSzBlQ1ZDb0RtaE1kbnBMV2R3MnA5c050Ymw5Q3Vmdk5xSTdvZw?oc=5",
+        "time_str": "2026-12-31 17:43",
+        "timestamp": 1798710180.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "「我已遞出辭呈，辭去立委職務！」忘關麥風波隔天，林宜瑾宣布辭職：離開立法院後好好面對官司，尊重最終判決 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMXFiUXVKdWRCLTdXZ1JPMEVMVFB0VEN0c05NWGNVNGpHd0x1WUtyRWJxOUk0WDF0Tm5uaGREN25DcFEzeXU5S2F0eHpLWUNDNlE?oc=5",
+        "time_str": "2026-12-31 17:46",
+        "timestamp": 1798710390.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "立法院證實了！林宜瑾辭職2027年1月1日生效，將發文通知中選會，台南第4選區補選依法3個月內完成 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zellqMm1WZGo1T3VYT05UM016OEZNQU5mUE5jbVRiTThHTkdkZmdBd1RLb3Y0STRMOWR0RVV3MHZXOW5LOEpUSWJtUFFHcTJ5RUE?oc=5",
+        "time_str": "2026-12-31 17:56",
+        "timestamp": 1798710991.0
+      },
+      {
+        "source": "美麗島電子報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "林宜瑾宣布辭去立委 明年元旦生效台南第4選區將補選 - 美麗島電子報",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ydW82T2NoazhfRmVwX0E2QlZ2UWY2cThyYVMwWFdJN3lVVGtnSnluU0cxczNVc3JBTHhGbGJjYWk4YVB4Y1k5VktkdlVsXzFjUFJpRHlWV0p5eVJHWnY2RmdXYWc3Y1l3WnFMWUlIU0U1WmRrWjNvZUN3?oc=5",
+        "time_str": "2026-12-31 18:07",
+        "timestamp": 1798711642.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "徐巧芯爆「記者錯框」稱林宜瑾將辭！果真遞辭呈、立法院已收件| 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRY2Etai1VbHgzOEpQN2hoWU1wTGJVd1JtcDFoaE5hMmF4dVY5UWwtbzF1bnpIWWMyOUVNLXlmRkQ0S0RQcmtYZEZvUlg?oc=5",
+        "time_str": "2026-12-31 18:07",
+        "timestamp": 1798711667.0
+      },
+      {
+        "source": "放言Fount Media",
+        "bias_tag": "泛綠傾向",
+        "title": "林宜瑾辭職、補選開打！黃偉哲呼聲最高卻說「不要逼我」，郭貞慧已表態參戰 - 放言Fount Media",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TbzYyNjlLMzBZc2xQcUktVW4ydlEwdjRGOHEtY3dVMXNZN1Q5dkt2c0pGTHh2NW1HUE5falFZMkgxMVhrV1RFUkpMUWRoOVR3ZHc?oc=5",
+        "time_str": "2026-12-31 18:11",
+        "timestamp": 1798711904.0
+      },
+      {
+        "source": "中國評論新聞",
+        "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+        "title": "曾和“賴醫師”聊官司 林宜瑾火速請辭“立委” - 中國評論新聞",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Jdk9FTlpLbmdCV2lqdjlHUzVqcHJoTzJIWkxWdlpCLTZvRjhfUjdxVEk2WG13R01XVTYwY2ozdW5aTUZ3bWF4Z19tSEtoV3c5ZmRkbkdYTC1jYVZxVFRpVUN3?oc=5",
+        "time_str": "2026-12-31 18:14",
+        "timestamp": 1798712099.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "林宜瑾提早辭立委 補選可能披掛人選反應曝 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uVmZZeXIzVHRUMVd2d0F4YTdTdk9XSmdaRFNLdlFhNER5ZFNqWWhQZDdyZU92ZVNUZVFGM2gwZ3hDYkNTaTRzb0tYN1ItbVFU0gFWQVVfeXFMTXpTWnUzRGctZUxUbWZBUkNWNnZVQzdxRXNYbXNwYm9Pa1ZKSzAwTEFfemlyUXB3dV9GN2hvdjN3VzgtQ21telV6X0c0OVRLWGRaS3o5OWc?oc=5",
+        "time_str": "2026-12-31 18:15",
+        "timestamp": 1798712146.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "林宜瑾宣布請辭立委中選會：應自辭職之日起3個月內完成補選投票| 政治 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RTkhOcFV5U2N2U01OdHgyYThmc3VJX25zT1UzcncxOVpWWWduZHo0Y3BTZG5TQnNwQlZNVDQ4dVl0cjJpMHVPcA?oc=5",
+        "time_str": "2026-12-31 18:18",
+        "timestamp": 1798712280.0
+      },
+      {
+        "source": "中天新聞網",
+        "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+        "title": "林宜瑾宣布辭立委！立法院證實：明年元旦生效 - 中天新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nLW8zdkRvN3pRX3dKZ1hRaG5fZHljQXFTcjdzUjZmVlZNbkhCeXhPOUhwQ3NqMkpoTmxZS1M2MFVqNWxUMXlscFV2V0w1TXhOOHZr?oc=5",
+        "time_str": "2026-12-31 18:20",
+        "timestamp": 1798712434.0
+      },
+      {
+        "source": "民視新聞網",
+        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+        "title": "捲忘關麥風波！林宜瑾宣布請辭立委 台南第四選區可望迎補選 - 民視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lTDc0ZFlVeVFtOWxhNFZQRGJjR0Rael9LTDJUVTlCT0NGOEFIbE1wVmpZRVZBdXVpUzJnT1RRYkdvM05ua3dhSUt2cHZ6NHNRRHFDWjdRV3FLRElTNWJWcQ?oc=5",
+        "time_str": "2026-12-31 18:26",
+        "timestamp": 1798712792.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "林宜瑾涉詐領助理費辭立委 中選會：3個月內完成補選 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZDJDQ2wyU1pQelpSVzNwR0VTaXh6aU9ZTTctNVF4bGZ1Vk5ndVhkTXhZeFRQSE0wclBXNzZIelN2dElQVHZPNE1xR1dBejBFeWRpWWJOcnpTbHE3X1JEc3hwQkFUckVMTFHSAW9BVV95cUxQMVJZQk0zT2NFTTRUTFJDdUZBWlExVnVaT1FjMm1BTFYxWGYwVkZvbXRtN2pzUzNvTEtVUkdYVGI3Vnk3ekhhc3hNRUtwMmNYbHhVZDkyMmlKOU5FdWhXR29QN0JGY2c3cy1Cdi1ETEk?oc=5",
+        "time_str": "2026-12-31 18:29",
+        "timestamp": 1798712959.0
+      }
+    ]
+  },
+  {
     "id": "20261231_1146",
     "date_str": "2026-12-31 11:46",
     "period": "午報",
@@ -7952,283 +8253,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rS3dwRHFmWnFnbDEyVEI1bnJtTjdQOUZVNUlGanBBWTBTUlprS2l1bE9IcTg1cXBoYjZERXFvb1ZmOVJwajFfUTR3OGljS19NdFhHRmVhY2g?oc=5",
         "time_str": "2026-12-22 00:00",
         "timestamp": 1797868800.0
-      }
-    ]
-  },
-  {
-    "id": "20261221_1846",
-    "date_str": "2026-12-21 18:46",
-    "period": "晚報",
-    "topic": "國民黨 黨主席",
-    "article_count": 30,
-    "fulltext_count": 7,
-    "excerpt_count": 8,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 3
-      },
-      "google": 35,
-      "bing": [
-        7,
-        9
-      ],
-      "bing_new": 13,
-      "relevant": 48,
-      "dropped": 0,
-      "relevance": "ai",
-      "fetchable": 13,
-      "tried": 10,
-      "page": 7,
-      "summary_only": 1,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：國民黨 黨主席\n**【多方對照事實摘要】**：國民黨因九合一選舉痛失6縣市、議員席次減少23席，黨主席鄭麗文面臨黨內究責壓力，基隆市議員藍敏煌與前議長蔡旺璉相繼宣布退黨，並質疑鄭麗文敗選未請辭及藍白合助長民眾黨；面對退黨潮與議長選舉挑戰，市長謝國樑緩稱退黨與正副議長選舉有關，而黨內亦有張亞中將赴黨中央遞交改革提案、外界點名接掌主席人選等動態（見太報 TaiSounds、聯合新聞網、中時新聞網報導）。\n**【議題主導陣營】**：⚔️ 藍營內部路線交鋒｜九合一敗選究責與退黨潮引發黨內領導權爭議。\n**【當事人表態對照】**：\n- 🟦 鄭麗文：因感冒缺席台東感恩茶會，強調不找戰犯，並重申2028無私推舉最強人選（見聯合新聞網報導）。\n- 🟦 藍敏煌：批評鄭麗文敗選未請辭負起政治責任，且不滿藍白合助長民眾黨，宣布退黨（見太報 TaiSounds報導）。\n- 🟦 謝國樑：對藍綠議員退黨表遺憾，但不認為與黨主席鄭麗文路線有關，直指與正副議長選舉相關（見TVBS新聞網報導）。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|聯合新聞網、udn、風傳媒、TVBS新聞、TVBS新聞網、中時新聞網|聚焦基隆退黨潮並引述謝國樑說法將其導向「與正副議長選舉有關」，並澄清鄭麗文因感冒缺席茶會與退黨無關（見聯合新聞網、TVBS新聞網報導）。|退黨潮屬於地方議長選舉的權謀角力，黨中央領導階層並非主因，呼籲黨內團結（見聯合新聞網、TVBS新聞網報導）。|\n|泛綠傾向|鏡週刊Mirror Media、Newtalk新聞、自由時報、太報 TaiSounds、放言Fount Media、三立新聞|強調國民黨敗選未檢討、鄭麗文遭基隆市議員退黨逼宮，並對比民眾黨主席黃國昌得票暴跌互批（見Newtalk新聞、太報 TaiSounds報導）。|國民黨面臨內部嚴重分裂與領導危機，藍白陣營各自面臨信任崩解（見Newtalk新聞、太報 TaiSounds報導）。|\n|公媒／通訊社與商業綜合|上報、LIFE 生活網、NOWnews今日新聞、鏡新聞、more-news、life、信傳媒、翻爆|客觀羅列基隆藍營議員藍敏煌與蔡旺璉接連退黨之聲明內容，並報導黨內改革派動作及議長選舉局勢（見上報、NOWnews今日新聞報導）。|國民黨九合一敗選後地方山頭不滿情緒擴大，正副議長選舉面臨五五波激戰（見上報、信傳媒報導）。|\n\n- **🔍 同一事實，兩邊怎麼切？** 針對基隆市議員藍敏煌與蔡旺璉退黨一事，泛藍媒體如《TVBS新聞網》與《聯合新聞網》強調基隆市長謝國樑的看法，認為退黨與「本週即將到來的正副議長選舉有關」，淡化黨主席鄭麗文的領導責任；泛綠媒體如《太報 TaiSounds》與《Newtalk新聞》則直接放大藍敏煌聲明中「痛失6個執政縣市未辭職負責」及「藍白合壯大民眾黨」之批判，凸顯國民黨內部對鄭麗文領導路線的不滿。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：議題主導權由泛綠與商業綜合媒體掌握，透過基隆市議員退黨骨牌效應凸顯國民黨後九合一時代的領導危機；泛藍媒體則試圖透過轉移至議長選舉布局及主席身體因素來化解逼宮壓力。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：泛藍與泛白媒體較少深入報導黨內改革派如張亞中預告赴黨中央遞交改革提案、要求2028總統候選人取得全黨指揮權的具體逼宮細節（見放言Fount Media報導）。\n- **只看泛綠媒體的受眾盲點**：泛綠媒體較少詳細報導國民黨副主席蕭旭岑代為出席地方檢討會時，呼籲黨內團結迎戰總統立委大選及基層黨員希望給中央黨部機會的聲音（見聯合新聞網、LIFE 生活網報導）。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：\n  1. 2026-12-20 12:34：Newtalk新聞率先報導民眾黨主席黃國昌得票暴跌及評論員吳靜怡對鄭麗文之評論。\n  2. 2026-12-20 20:57～22:46：太報 TaiSounds、TVBS新聞網、NOWnews今日新聞、鏡新聞、上報密集報導基隆市議員藍敏煌宣布退黨並砲轟鄭麗文。\n  3. 2026-12-21 01:24～14:09：上報、聯合新聞網、鏡週刊等接續報導前議長蔡旺璉跟進退黨、謝國樑回應及蕭旭岑澄清鄭麗文感冒。\n  4. 2026-12-21 下午：各陣營媒體擴散張亞中將遞交改革提案、黃國昌談正副議長合作及外界點名接掌黨主席人選等後續效應。\n- **🔗 真正消息源頭判定**：基隆市議員藍敏煌與前議長蔡旺璉透過個人臉書公開發表退黨聲明。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：退黨議員所提及的基隆市正副議長選舉實際投票意向分布、黨紀處分機制之落實狀況，以及退黨是否實際影響國民黨在基隆市議會的實質過半與否，報導中未提供完整的議會席次結構全貌。\n- **🛡️ 消息可靠度評分**：85分\n  - **具名來源（22/25分）**：退黨聲明、謝國樑受訪、蕭旭岑回應及黃國昌發言均為具名當事人或公職人員。\n  - **跨陣營共識（22/25分）**：議員退黨事實與藍白於議長選舉之互動獲各陣營媒體共同證實。\n  - **具體數據與文本（21/25分）**：報導引用具體得票數、流失縣市與席次數據，以及退黨聲明原話。\n  - **單一來源風險控管（20/25分）**：部分政論評論與接掌黨主席人選點名屬於媒體人觀點與政黨推論。\n  - **查證結論**：基隆市議員退黨及黨主席動向為「已確認事實」，而退黨動機歸咎於議長選舉或主席路線則屬於「各陣營政治解讀與推論」。",
-    "sources": [
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "黃國昌同額參選連任民眾黨主席得票暴跌 吳靜怡：憑什麼對鄭麗文指指點點 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-20/1077890",
-        "time_str": "2026-12-20 12:34",
-        "timestamp": 1797741240.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "基隆國民黨議員藍敏煌退黨！批鄭麗文敗選不下台、「藍白合」壯大民眾黨 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/71/316399",
-        "time_str": "2026-12-20 20:57",
-        "timestamp": 1797771420.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "基隆國民黨議員爆退黨潮！謝國樑替鄭麗緩頰「認與議長選舉有關」 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4068227",
-        "time_str": "2026-12-20 22:12",
-        "timestamp": 1797775920.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "黨員出走中！跟進六連霸議員 國民黨基隆資深議員宣布退黨 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6902501",
-        "time_str": "2026-12-20 22:13",
-        "timestamp": 1797775980.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "藍敏煌、蔡旺璉宣布退出國民黨 謝國樑：非常的遺憾 - 鏡新聞",
-        "link": "https://www.mnews.tw/story/20261221sot1238001",
-        "time_str": "2026-12-20 22:38",
-        "timestamp": 1797777480.0
-      },
-      {
-        "source": "上報",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "基隆6連霸議員藍敏煌宣布退出國民黨 砲轟鄭麗文未負敗選責任 - 上報",
-        "link": "https://www.upmedia.mg/tw/focus/politics/277435",
-        "time_str": "2026-12-20 22:46",
-        "timestamp": 1797777960.0
-      },
-      {
-        "source": "more-news",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨敗選檢討延燒！藍敏煌宣布退黨 鄭麗文強調不找戰犯 - more-news",
-        "link": "https://more-news.tw/798488/",
-        "time_str": "2026-12-21 00:00",
-        "timestamp": 1797782400.0
-      },
-      {
-        "source": "中時新聞網",
-        "bias_tag": "泛藍／親中傾向（旺中集團）",
-        "title": "爆綠營為正副議長選舉嘗試接觸白營 白主席：北市不會與綠合作 - 中時新聞網",
-        "link": "https://www.chinatimes.com/realtimenews/20261221002544-260407",
-        "time_str": "2026-12-21 00:00",
-        "timestamp": 1797782400.0
-      },
-      {
-        "source": "life",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "基隆市議員藍敏煌宣布退黨 批國民黨主席鄭麗文敗選後未請辭 - life",
-        "link": "https://life.tw/article/基隆市議員藍敏煌宣布退黨-批國民黨主席鄭麗文敗選後未請辭-3275681",
-        "time_str": "2026-12-21 00:00",
-        "timestamp": 1797782400.0
-      },
-      {
-        "source": "上報",
-        "bias_tag": "商業綜合／政經幕後與國安評論導向",
-        "title": "基隆藍營一天2人退黨 前議長蔡旺璉宣布退出國民黨 - 上報",
-        "link": "https://www.upmedia.mg/tw/focus/politics/277460",
-        "time_str": "2026-12-21 01:24",
-        "timestamp": 1797787440.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "鄭麗文缺席台東場感恩茶會 蕭旭岑澄清：主席感冒、跟退黨無關 - 聯合新聞網",
-        "link": "https://udn.com/news/story/6656/9953797",
-        "time_str": "2026-12-21 04:34",
-        "timestamp": 1797798840.0
-      },
-      {
-        "source": "聯合新聞網",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "開第一槍！國民黨基隆議員藍敏煌退黨 不滿6縣市敗選鄭麗文卻未辭主席 - 聯合新聞網",
-        "link": "https://udn.com/news/story/125082/9952446",
-        "time_str": "2026-12-21 09:39",
-        "timestamp": 1797817140.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "退出國民黨+1！ 前基隆市議長：基於核心價值考量 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OdXFXOGU4alJFUDBQdlNtcjlVdHFnUDk4T21IMzQ1S0J3WXkxd3FVQUQ3SHpTZFFFcWxOcDJ5eHpfZzFuM1dkWU9GejBCUHd2N0VRNnJCaWJRdXM?oc=5",
-        "time_str": "2026-12-21 12:47",
-        "timestamp": 1797828420.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "基隆2藍議員接連退黨蕭旭岑籲團結迎戰總統立委大選| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJTHk0RVBhSEY5ZGwxWG51ZE9fZXRLekdqMlh0UDZJRDJxb1ZNSGw2dEZoNFJxLUU0alZOM0tZVk5ZZEw4ZGNyQ0x1bjFBdGFmM1VRYUVCWF8?oc=5",
-        "time_str": "2026-12-21 12:53",
-        "timestamp": 1797828780.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "基隆市議會掀退黨潮 謝國樑：不認為是黨主席鄭麗文的路線所致 - Newtalk新聞",
-        "link": "https://newtalk.tw/news/view/2026-12-21/1078049",
-        "time_str": "2026-12-21 13:23",
-        "timestamp": 1797830607.0
-      },
-      {
-        "source": "信傳媒",
-        "bias_tag": "商業綜合／財經與政壇觀察導向",
-        "title": "「倒鄭」開槍！基隆市藍營2資深議員退黨 正副議長選舉藍綠回到「五五波」 - 信傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05eGRSLURpdldBWVlYSU9ZNDdaYjVPR2ZsN1hjWUUzTml2cHBQdDJKeENkaHdsWW02Y3JzcTR3U0pXRUplWHRyYS1paVcxREtURVRLZk1IT3l6QQ?oc=5",
-        "time_str": "2026-12-21 13:50",
-        "timestamp": 1797832231.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "「倒鄭」骨牌效應？基隆藍營第2位 前議長宣布退出國民黨 | 蔣季容 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OYmhpRWgtX1cxRk9xYVdCcGVyWVFQQXdsa0FPaUk3V0lxajY0QVlFUm1nVXBEVndvZ1RMeUhJNjh1U0lqMF91XzlwR2hlZw?oc=5",
-        "time_str": "2026-12-21 13:51",
-        "timestamp": 1797832260.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "批逢選必演提名與究責戲碼！ 張亞中預告明赴黨中央遞改革提案 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtbTg0b1JxUklUWkJqN3RaX0x2SXNnc21pZ0lxNWNJWG9vWnpUMml1cUdXRGtRTURGRkw1UmpJVzIyd2RuOHpFYUU3WUhrdDlCU1pQZVh1a2NvNU5VZVVvU3kzWGw2QQ?oc=5",
-        "time_str": "2026-12-21 14:00",
-        "timestamp": 1797832800.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "基隆2國民黨市議員退黨 謝國樑無奈：不認為跟鄭麗文有關 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVGFUVHZVM0lCT3pSZDNJVEFjSnRFNUJaOHlrdGJ4TmFQQXZUcDdXVFN1YW0wUVN2S2ZNMHluNnd2YTFSUVRqdTVuaEdRa3M2c2pDVWtxX1ZjYzA?oc=5",
-        "time_str": "2026-12-21 14:09",
-        "timestamp": 1797833340.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "完全不想打電話給鄭麗文！黃國昌怒轟：擺明沒要鳥我還熱臉貼冷屁股？ - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPbE5kOW1fLXN3S3ZyNkczVzR2QWF0bXVXM0VNc2dmWTNkUnJVdGRybkxrNmtVZTNTMHFZSEpFcGNuNzJtUDBzSlVKN2ZQVF94a0dFVFVVbnE1a0ozaGFueldpdTZ5S2JfbEHSAW9BVV95cUxOWGwtTU5JUmdfbU1YTHBwdFBVSWNCYWhxYjFKT25zTW8xQUpCdjlqNURsSUJtbVVfTW1yNlJBTEJEVFF4S1ZqVDFJdkdQNnRZWU5IR1Nsa0RzVDNjdG1mRjVTbWxkX2x6VU5keHEzVlU?oc=5",
-        "time_str": "2026-12-21 14:12",
-        "timestamp": 1797833556.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "不是韓國瑜、盧秀燕！「他」被點名接掌國民黨：谷底翻身贏陳其邁 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpa2Q2QzkwRTVtSGZJVDFEWEhYVGptbXpCZS0wN0tpRGVhNmNJVnA2YUpVbl90ZkoweWVGSUtuQ2tyY09KTUZlWERQU1hFSFYycExj?oc=5",
-        "time_str": "2026-12-21 14:57",
-        "timestamp": 1797836220.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "張亞中也向鄭麗文逼宮！明赴國民黨中央提交改革方案，要求2028總統候選人取得全黨指揮權 - 放言Fount Media",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZOTRibF9NNjVLS3N3YjZqaHNGc1p0SHlhWWIwaXpsTFJtMWpfTU45cTVoeDdoTHd1clVma2s5Ymlma0ZLVEw2N3ppQWZzenQ4amc?oc=5",
-        "time_str": "2026-12-21 15:09",
-        "timestamp": 1797836971.0
-      },
-      {
-        "source": "翻爆",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "盧秀燕明為台中正副議長選舉拜會民眾黨 白主席爆：藍議員威脅跑票 - 翻爆",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sR25mY2phTW55WklodUtqcEYtbzIycWQtazNzM2FIV0Z2dkhwMVhEeUU2NWJPMUt6LUZKY2dMOTZxbmY4QXJHNVdGU3U0S2cwWWt2Z2NLNzlBTUhGUldUSHg1SFBqMHJiYW5XNXQxVWNEbzQ?oc=5",
-        "time_str": "2026-12-21 15:40",
-        "timestamp": 1797838829.0
-      },
-      {
-        "source": "TVBS新聞",
-        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
-        "title": "黃國昌怒了！不打算打電話給鄭麗文：沒要鳥我還熱臉貼冷屁股 - TVBS新聞",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NMVY1RFZFVk52am1NeGZ6WXlXVW1jRUxmVGhHRXhxZXdMa1BubFdGQ0dRUW41dVNwWFAwZm1STllrS3pENlUwTlVRcl9LUFRqOF9r?oc=5",
-        "time_str": "2026-12-21 16:11",
-        "timestamp": 1797840660.0
-      },
-      {
-        "source": "LIFE 生活網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "鄭麗文感冒生病！蕭旭岑代出席花蓮檢討會 喊話國民黨團結 - LIFE 生活網",
-        "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQbjA5T2hGZWpaN2RZdWdBMlJuZ1ZiR2tSYndadTZjZzFzWFBfV2xEQTBGcXk2a0JPUWZ1Y3Bpdy1CRTFtMl8wYW00Ny1oNjVlMGpsY3NHNGlCcVVjSWlNUWpzRjNlSXl6OTdydHJob280dkNUS1dPUDNiSU1aWmlPUW9tV2hBSWxuSGdsRFFmaGhCWGdTRjZ0TUJJUDlhLXpXbUlDczlpZXRncHB6VXBsYmNnRHlVdnhpOEVuNHpBUnZwT3cxQVFVTUt1QUozUEptTnphYkN4NUgwOUN1cjJPbGJPdWJfakctU3dCdENaYVdLbmV2UFppc2tFNGkzVkVFb3RTWTR0aUlIdDZ3ZS1wa1p3Q2pteHBCdkVIcnNVa3hMTXlrSlVaMlQwbE1zdzl5azJqelJFaENZZUtUT2FFcGdLS0pabWUyM1JJT1Q5ZllzRGhuSXcwOGlidjcyRmVocU9acTAwMVQycTZJSXh6eTcwcDhZZw?oc=5",
-        "time_str": "2026-12-21 16:30",
-        "timestamp": 1797841829.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "黃國昌：未與國民黨中央聯繫 雙北借將無黨對黨協商 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZOTh3YWtvY0Naa1BsbGhYQVBjcktCdGp5UE9vQ2oyWUpGejdJZjV5djNiNzVVUUFYQTVWTDNUdW54M0RvY0otOFhwZ2g2U1Z5T0VYWWU1RVZzRzlwdnlja1c2SzRwNzFzaHfSAW9BVV95cUxPMloyVFFabm5ONEhmcXVDdkE0YnkyVHBNRmxXcEtYNWY1MktLT2hSMnU2RXdDcnJLSmR0bm5KeC05U2FnbWtrbk14S2Z2RlUzN2xaLURHYm5rSkZ2NFNmaHRiemFkYUVzbklKV1pibzA?oc=5",
-        "time_str": "2026-12-21 16:33",
-        "timestamp": 1797842032.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "甩開韓國瑜、盧秀燕！「他」被點名接國民黨主席：谷底翻身擊敗陳其邁 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pNEJabmJQeDktVzdqRDYxaVRGanVQMlFubDNmNURyVERheWlqWXpNQ0hfTmF3YTFCbllYeU9WZ2huMmtlQjZDMNIBTEFVX3lxTFBFNkhYei1qWHlweXJHSHBtSjlhRmtlMmVtTWJBUXpnb2FHcnJqTURkdFJoNWxnQy1qRTBXTVZlTGNsMVQ1VUNHYmNsd3E?oc=5",
-        "time_str": "2026-12-21 17:19",
-        "timestamp": 1797844740.0
-      },
-      {
-        "source": "LIFE 生活網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "若國民黨提名侯友宜談藍白合 黃國昌答「可以」、籲別再翻舊帳 - LIFE 生活網",
-        "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOM1laN2FFMFU2X093VDg1eno1a3V1VXpwNWVwVmgzaTAtcjBZWFlzT1ZCaDd3ZU5lbUpqREM1VlJPY0xvQlR4Tkd1NkphaWRyTVNlMzJLMjV4VEZJVTYzQV94RzNyMVMwV3F3cmdSaVEtUzdESWJuMWxPQklXZkJMOVJQb3l5cTd3Umx4WThKdk5USzBLRVN2N29panRoYnY3bjJHNW9ubjBVSUpUaGQySk0yNjdTQ1lFVU9idm1uSU9ONkJObHRfWEYwVTNraU9UQWlDR0oyY2RHTHZiWUREY3B5T0p0WVlvQUVLOXpRV29nNVYxakxjMUZlMy0xMzIwUDFuUktoZGtSUFpSd3RvcjBIT3pDS3dNcS1CLXEybmpGSjBnX1ZPMWRyX0xFaVdfODZXSTROVHFMVkRpZUQtSWtoNkJQa2MyZGpUdk1pNnBFRFI5ODRsVGlzZmY3YU1WMHE2WjM2YlNqTW9kc2FuQmNCcFB2LXM?oc=5",
-        "time_str": "2026-12-21 17:37",
-        "timestamp": 1797845820.0
-      },
-      {
-        "source": "風傳媒",
-        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
-        "title": "不是盧秀燕、韓國瑜！媒體人點名「他」接掌國民黨主席：谷底翻身打趴陳其邁 | 張庭維 | 新聞 - 風傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IX1NzSEs0NnI5dTVzWG8tNUQwLUlycWRQUlhXbDZnRkF1UVl2MTVEQlMtMG5QMFliYTExT3Z4RzdRVkVGajI5LTJ0LTRCQQ?oc=5",
-        "time_str": "2026-12-21 18:09",
-        "timestamp": 1797847740.0
-      },
-      {
-        "source": "udn",
-        "bias_tag": "泛藍傾向（聯合報系）",
-        "title": "鄭麗文缺席台東場感恩茶會蕭旭岑澄清：主席感冒、跟退黨無關| 2026九合一選舉 - udn",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vQmpQb3N6N0VwZ2pvODJhaVZWcGNJbzRiMWVERTVxb2pSYVBwWnJLZFlBQy1ZWWtiaTdDdEtfSDVRcFNWT1FpSVFnUExZNnJfSnVvcDg5cVE?oc=5",
-        "time_str": "2026-12-21 18:34",
-        "timestamp": 1797849244.0
       }
     ]
   }

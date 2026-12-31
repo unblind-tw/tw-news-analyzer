@@ -1,0 +1,301 @@
+{
+ "id": "20261231_1846",
+ "date_str": "2026-12-31 18:46",
+ "period": "晚報",
+ "topic": "林宜瑾 辭職",
+ "article_count": 30,
+ "fulltext_count": 6,
+ "excerpt_count": 6,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 2
+  },
+  "google": 35,
+  "bing": [
+   7,
+   7
+  ],
+  "bing_new": 7,
+  "relevant": 42,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 10,
+  "tried": 10,
+  "page": 6,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 2,
+   "http_202": 1
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 2,
+  "cites": 4,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 11,
+  "removed": [
+   {
+    "where": "table",
+    "text": "聚焦林宜瑾宣布辭職「好好面對官司」、補選依法於3個月內完成，並反擊在野黨追殺與政治操作（見鏡週刊、自由時報報導）。",
+    "why": "AI 沒有填原文的說話者"
+   }
+  ],
+  "asked_again": 1
+ },
+ "report": "### 🎯 本時段焦點政治議題：林宜瑾 辭職\n**【多方對照事實摘要】**：民進黨立委林宜瑾涉嫌自2009年至2024年以人頭詐領助理費共1412萬餘元，一審遭判刑7年、褫奪公權4年。她在立法院審查預算休息期間疑因未關麥克風，私下談及「賴醫師」、「小段」關心官司及補選考量引發爭議，隨後於31日宣布辭去立委職務，辭職日於2027年1月1日生效，台南市第4選區依法須在3個月內完成補選投票。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜雙方針對麥克風風波、司法關說疑雲與補選布局激烈交鋒。\n**【當事人表態對照】**：\n- 🟩 林宜瑾：已遞出辭呈辭去立委職務，強調離開立法院後會好好面對官司並尊重最終判決，並喊話徐巧芯「請收回政治奧步」。\n- 🟦 徐巧芯：質疑林宜瑾未關麥克風對話內容涉及「賴醫師」關心官司，批評其出包還要被讚佩是惡意剪輯。\n- 🟩 段宜康：還原與賴清德談話脈絡，指因律師研判二審可能於2月1日前宣判，建議林宜瑾1月主動請辭以保住選區補選機會。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n- 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論\n- 泛藍傾向 | 中天新聞網、UDN、聯合新聞網、中時新聞網、中國評論新聞 | 強調林宜瑾「忘記關麥克風」自爆「賴醫師」與「小段」關心官司，質疑執政高層介入司法並牽動台南補選佈局（見聯合新聞網、中時新聞網報導）。 | 綠營高層涉入司法關說與補選算計，林宜瑾請辭是止血之舉。\n- 泛綠傾向 | 放言Fount Media、鏡週刊Mirror Media、鏡報、Newtalk新聞、三立新聞、民視新聞網、自由時報 | 這部分找不到報導原文根據，因此不列。 | 當事人已明快請辭並尊重司法，補選依法進行，在野黨過度政治化解讀。\n- 公媒／通訊社與商業綜合 | 華視新聞網、NOWnews今日新聞、今周刊、公視新聞網 PNN、上報、遠見雜誌、Rti 中央廣播電臺、鏡新聞、ETtoday新聞雲、maygoddejia.com.tw、美麗島電子報 | 客觀還原林宜瑾助理費案一審判刑7年、未關麥克風對話風波、辭職生效日與選區補選時程（見公視新聞網、上報報導）。 | 提供事件全貌、法規時限與各界反應，供讀者檢視補選期程與爭議。\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對林宜瑾私下提及「賴醫師」與「小段」對話，泛藍媒體如聯合新聞網與中時新聞網聚焦於質疑執政高層干預司法及黨內派系協調補選時機；泛綠媒體如鏡週刊與放言則引述段宜康說法，強調是因律師研判二審宣判日期恐影響補選資格，才建議主動請辭以保障選區權益。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體均針對林宜瑾一審判刑、未關麥克風風波及辭職補選進行實質報導。\n- **🧭 風向總評**：本時段由泛藍陣營主導議題設定，透過放大「麥克風未關」的對話細節緊咬執政高層動向；泛綠陣營則以落實法規補選與當事人辭職面對司法定調進行防守。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，泛藍媒體對於林宜瑾案情細節、辭職生效日與補選時程均有提及，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，泛綠媒體對麥克風風波中提及之「賴醫師」、「小段」對話及在野黨質疑亦有涉獵，未見明顯資訊落差。\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月31日凌晨，今周刊與華視新聞網率先報導林宜瑾忘記關麥克風及宣布請辭立委；隨後公視、NOWnews、聯合新聞網等媒體接力跟進助理費案情與補選人選反應；下午至傍晚各大媒體陸續報導立法院證實辭職信收件與元旦生效之消息。\n- **🔗 真正消息源頭判定**：事件源頭起於立法院教育及文化委員會審查預算休息期間，議事直播收音流出林宜瑾與同黨立委吳思瑤的私下對話，隨後由在野黨立委質疑並經媒體擴散。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於麥克風風波與補選人選佈局時，均較少深入探討《公職人員選舉罷免法》針對立委辭職後補選期限（3個月內完成）與剩餘任期計算之法理細節對地方政治版圖的具體衝擊。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心辭職消息來自立法院正式證實、當事人臉書聲明及前立委段宜康公開具名發言。\n  - **跨陣營共識（25/25分）**：林宜瑾請辭立委、一審判刑7年及台南市第4選區將進行補選為各陣營媒體共同確認之事實。\n  - **具體數據與文本（20/25分）**：報導包含具體詐領金額1412萬餘元、一審判刑7年、褫奪公權4年及辭職生效日期。\n  - **單一來源風險控管（20/25分）**：私下對話內容主要源自立院直播收音與單一臉書貼文，對話解讀存在各黨派政治立場的推論。\n  - **查證結論**：林宜瑾涉貪判刑、宣布辭職、元旦生效及依法補選屬於「已確認事實」；至於麥克風對話中所涉高層關心官司之意圖與黨政協調內幕，則屬於「各政黨依立場不同之政治推論」。",
+ "sources": [
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "林宜瑾請辭立委理由曝光！忘關麥克風提「賴醫師、小段」關心官司，她喊徐巧芯惡意剪輯：請收回政治奧步 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202612310036/",
+   "time_str": "2026-12-31 03:27",
+   "timestamp": 1798658820.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "近30年民代生涯告終！ 林宜瑾宣布請辭立委 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cts/politics/202612/202612313117985.html",
+   "time_str": "2026-12-31 03:30",
+   "timestamp": 1798659000.0
+  },
+  {
+   "source": "公視新聞網 PNN",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "詐領助理費遭判7年 綠委林宜瑾宣布辭立委 - 公視新聞網 PNN",
+   "link": "https://news.pts.org.tw/article/842544",
+   "time_str": "2026-12-31 04:00",
+   "timestamp": 1798660800.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "林宜瑾辭立委！誰補選？黃偉哲呼聲最高 陳柏惟、郭貞慧也被點名 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6905202",
+   "time_str": "2026-12-31 04:04",
+   "timestamp": 1798661040.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "林宜瑾提早辭立委 補選可能披掛人選反應曝 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9973700",
+   "time_str": "2026-12-31 04:15",
+   "timestamp": 1798661700.0
+  },
+  {
+   "source": "上報",
+   "bias_tag": "商業綜合／政經幕後與國安評論導向",
+   "title": "林宜瑾涉貪沒關麥爆賴清德「要她做多久算多久」 段宜康還原對話 - 上報",
+   "link": "https://www.upmedia.mg/tw/focus/politics/278253",
+   "time_str": "2026-12-31 09:51",
+   "timestamp": 1798681860.0
+  },
+  {
+   "source": "遠見雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "民進黨林宜瑾涉貪宣布辭立委！「離開立法院後將好好面對官司」 - 遠見雜誌",
+   "link": "https://www.gvm.com.tw/article/140431",
+   "time_str": "2026-12-31 10:23",
+   "timestamp": 1798683780.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "受官司影響林宜瑾宣布請辭 台南增一席立委補選 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20261231-165inv-160455",
+   "time_str": "2026-12-31 17:09",
+   "timestamp": 1798708140.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "林宜瑾喊「賴關心官司」後閃辭 台南立委補選＋1 他呼聲高 - 中時新聞網",
+   "link": "https://www.chinatimes.com/realtimenews/20261231003811-260407",
+   "time_str": "2026-12-31 17:11",
+   "timestamp": 1798708282.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "林宜瑾涉詐領助理費宣布請辭立委 台南將增一席補選 - Rti 中央廣播電臺",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1060808",
+   "time_str": "2026-12-31 17:24",
+   "timestamp": 1798709047.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "才喊「賴醫師」、「小段」！林宜瑾辭去立委職務：會好好面對官司 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WM3ZTTmVvbGFCOEhwNVNTZDUyOTYyajZzWkdRUjR6cXI4RmRtVXJJdzZuUVFJWmJWY0NPTXI5NGlPVXgtRURXS0JNTTdmX0g3MVJj?oc=5",
+   "time_str": "2026-12-31 17:25",
+   "timestamp": 1798709121.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "涉詐領助理費風波未歇 林宜瑾宣布請辭立委：會好好面對官司 - 鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBNllkREd1RXpsQkt6T1o5bzV4ZUVSRVBGYy1nUVdWZS15N0R4VDkxRVhiblljdE11cUhDbk1uNUZxeWxxS0FZWlhvcDdoNUNXYjlN?oc=5",
+   "time_str": "2026-12-31 17:27",
+   "timestamp": 1798709220.0
+  },
+  {
+   "source": "鏡新聞",
+   "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
+   "title": "林宜瑾宣布辭去立委 「離開立院後好好面對官司」 - 鏡新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QbzctRXA3SjN4dGdCS2FiRTBzTGtBNHRtcTE1VHZ3djByUDJCSXEweEJqR2lCb1FUdUhzMi00VFJLRjljRktCbC1ZNkU5ZGZJbE1pMkZJNGk?oc=5",
+   "time_str": "2026-12-31 17:29",
+   "timestamp": 1798709340.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "快訊／立法院收到林宜瑾辭職信了！　生效日期曝 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KRU5JbktsUVhMWE52OXQtRENpS1lRcGlvWnFBeF8xS0JqanNiQkJyNGl2MGcyRkNjWVZPOVIzOGY3ZjFkU3pjN25fWGtBNV9vV0kzeVhWSXNVOXFsQVHSAUtBVV95cUxQcFRueC1CWDE5R1l5OHZUUkNSNkxnN25wb1Rnc1dUNmtLbzY2b01SdmlxNE5mWE5zZC1xMFpXWVQ2UG4xcUk0OURHUEk?oc=5",
+   "time_str": "2026-12-31 17:30",
+   "timestamp": 1798709400.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "忘關麥自爆「賴醫師關心官司」 林宜瑾宣布請辭立委- 政治 - 華視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNdHFadkc2ZWE3c1pET29GRk5YRmtzS25xc0VEVVlpREQzUG9mQkVMTk41VGFnVkF3T3BEdjBHempmUXBjNzRNRU4tWEVIS2hQTmQ4eU4tMUNiYnN3VjRGaGZtZFpYTmFDVXNkR3B1UGF5Zw?oc=5",
+   "time_str": "2026-12-31 17:30",
+   "timestamp": 1798709400.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "林宜瑾請辭立委立院證實：辭職日1月1日生效| 政治 | 要聞 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vZzZRTHR2REN0blRlNUdadkZ3bWMzZlFXU0ZYRDJ5Q2V6SG1PbUxRd1hXLVFBMzB6ZS02RTY5UkdNSHBIbXJ0bHJtdUNYcmtmY2dxVjE3cWhHQUs1YUM5Mjh1czhRY3JLdzVyU0YyNE1FLURC?oc=5",
+   "time_str": "2026-12-31 17:38",
+   "timestamp": 1798709918.0
+  },
+  {
+   "source": "maygoddejia.com.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "林宜瑾辭立委元旦生效！助理費案一審判7年上訴中 台南第4選區何時補選？ - maygoddejia.com.tw",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMjZpbDUycXN4alhKZXMtbXlzUWE5NFhsSGdobE9jUFhtZV9qc1UtQ0RzYmFDTFhmYV9pdWc1T3QwbE5pcTlqMHQ2dnFGbG9fX0V2M0Vvak5pd2lfZVVOMzV0M2ZMLW5PUnJlZkVpbXFvajNmcDdVTWJjTWJ5WWpycHNrRQ?oc=5",
+   "time_str": "2026-12-31 17:39",
+   "timestamp": 1798709945.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "林宜瑾請辭 洪毓祥酸：若昨麥克風有關 今天還會辭？ - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5SDB4a2FlTFNPcE8yZktIMXFwbG1IazNwN1JHeTdsbkduMnk3QzVFMXZfVWUtU00xOEZ5cHFPMTRxbUtoYjNkSndZcXlwNXdPdnZnUTV1TTZzRzQ?oc=5",
+   "time_str": "2026-12-31 17:40",
+   "timestamp": 1798710021.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "林宜瑾請辭立委「好好面對官司」 徐巧芯追殺狠酸：出包了也要敬佩？ - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMWZEcndzbndoTy03ZHpLLWtxeE02YjJYZzg4VVI1YmVxR1hRRVhJNWJJc3dUbG1yWHBkSnBGQm1CSzBlQ1ZDb0RtaE1kbnBMV2R3MnA5c050Ymw5Q3Vmdk5xSTdvZw?oc=5",
+   "time_str": "2026-12-31 17:43",
+   "timestamp": 1798710180.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "「我已遞出辭呈，辭去立委職務！」忘關麥風波隔天，林宜瑾宣布辭職：離開立法院後好好面對官司，尊重最終判決 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMXFiUXVKdWRCLTdXZ1JPMEVMVFB0VEN0c05NWGNVNGpHd0x1WUtyRWJxOUk0WDF0Tm5uaGREN25DcFEzeXU5S2F0eHpLWUNDNlE?oc=5",
+   "time_str": "2026-12-31 17:46",
+   "timestamp": 1798710390.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "立法院證實了！林宜瑾辭職2027年1月1日生效，將發文通知中選會，台南第4選區補選依法3個月內完成 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zellqMm1WZGo1T3VYT05UM016OEZNQU5mUE5jbVRiTThHTkdkZmdBd1RLb3Y0STRMOWR0RVV3MHZXOW5LOEpUSWJtUFFHcTJ5RUE?oc=5",
+   "time_str": "2026-12-31 17:56",
+   "timestamp": 1798710991.0
+  },
+  {
+   "source": "美麗島電子報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "林宜瑾宣布辭去立委 明年元旦生效台南第4選區將補選 - 美麗島電子報",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ydW82T2NoazhfRmVwX0E2QlZ2UWY2cThyYVMwWFdJN3lVVGtnSnluU0cxczNVc3JBTHhGbGJjYWk4YVB4Y1k5VktkdlVsXzFjUFJpRHlWV0p5eVJHWnY2RmdXYWc3Y1l3WnFMWUlIU0U1WmRrWjNvZUN3?oc=5",
+   "time_str": "2026-12-31 18:07",
+   "timestamp": 1798711642.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "徐巧芯爆「記者錯框」稱林宜瑾將辭！果真遞辭呈、立法院已收件| 要聞 - NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRY2Etai1VbHgzOEpQN2hoWU1wTGJVd1JtcDFoaE5hMmF4dVY5UWwtbzF1bnpIWWMyOUVNLXlmRkQ0S0RQcmtYZEZvUlg?oc=5",
+   "time_str": "2026-12-31 18:07",
+   "timestamp": 1798711667.0
+  },
+  {
+   "source": "放言Fount Media",
+   "bias_tag": "泛綠傾向",
+   "title": "林宜瑾辭職、補選開打！黃偉哲呼聲最高卻說「不要逼我」，郭貞慧已表態參戰 - 放言Fount Media",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TbzYyNjlLMzBZc2xQcUktVW4ydlEwdjRGOHEtY3dVMXNZN1Q5dkt2c0pGTHh2NW1HUE5falFZMkgxMVhrV1RFUkpMUWRoOVR3ZHc?oc=5",
+   "time_str": "2026-12-31 18:11",
+   "timestamp": 1798711904.0
+  },
+  {
+   "source": "中國評論新聞",
+   "bias_tag": "港媒／親北京、促統立場（中國評論通訊社，歸入泛藍是比照既有「親中」媒體的作法）",
+   "title": "曾和“賴醫師”聊官司 林宜瑾火速請辭“立委” - 中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Jdk9FTlpLbmdCV2lqdjlHUzVqcHJoTzJIWkxWdlpCLTZvRjhfUjdxVEk2WG13R01XVTYwY2ozdW5aTUZ3bWF4Z19tSEtoV3c5ZmRkbkdYTC1jYVZxVFRpVUN3?oc=5",
+   "time_str": "2026-12-31 18:14",
+   "timestamp": 1798712099.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "林宜瑾提早辭立委 補選可能披掛人選反應曝 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uVmZZeXIzVHRUMVd2d0F4YTdTdk9XSmdaRFNLdlFhNER5ZFNqWWhQZDdyZU92ZVNUZVFGM2gwZ3hDYkNTaTRzb0tYN1ItbVFU0gFWQVVfeXFMTXpTWnUzRGctZUxUbWZBUkNWNnZVQzdxRXNYbXNwYm9Pa1ZKSzAwTEFfemlyUXB3dV9GN2hvdjN3VzgtQ21telV6X0c0OVRLWGRaS3o5OWc?oc=5",
+   "time_str": "2026-12-31 18:15",
+   "timestamp": 1798712146.0
+  },
+  {
+   "source": "三立新聞",
+   "bias_tag": "泛綠傾向",
+   "title": "林宜瑾宣布請辭立委中選會：應自辭職之日起3個月內完成補選投票| 政治 - 三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RTkhOcFV5U2N2U01OdHgyYThmc3VJX25zT1UzcncxOVpWWWduZHo0Y3BTZG5TQnNwQlZNVDQ4dVl0cjJpMHVPcA?oc=5",
+   "time_str": "2026-12-31 18:18",
+   "timestamp": 1798712280.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "林宜瑾宣布辭立委！立法院證實：明年元旦生效 - 中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nLW8zdkRvN3pRX3dKZ1hRaG5fZHljQXFTcjdzUjZmVlZNbkhCeXhPOUhwQ3NqMkpoTmxZS1M2MFVqNWxUMXlscFV2V0w1TXhOOHZr?oc=5",
+   "time_str": "2026-12-31 18:20",
+   "timestamp": 1798712434.0
+  },
+  {
+   "source": "民視新聞網",
+   "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
+   "title": "捲忘關麥風波！林宜瑾宣布請辭立委 台南第四選區可望迎補選 - 民視新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lTDc0ZFlVeVFtOWxhNFZQRGJjR0Rael9LTDJUVTlCT0NGOEFIbE1wVmpZRVZBdXVpUzJnT1RRYkdvM05ua3dhSUt2cHZ6NHNRRHFDWjdRV3FLRElTNWJWcQ?oc=5",
+   "time_str": "2026-12-31 18:26",
+   "timestamp": 1798712792.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "林宜瑾涉詐領助理費辭立委 中選會：3個月內完成補選 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZDJDQ2wyU1pQelpSVzNwR0VTaXh6aU9ZTTctNVF4bGZ1Vk5ndVhkTXhZeFRQSE0wclBXNzZIelN2dElQVHZPNE1xR1dBejBFeWRpWWJOcnpTbHE3X1JEc3hwQkFUckVMTFHSAW9BVV95cUxQMVJZQk0zT2NFTTRUTFJDdUZBWlExVnVaT1FjMm1BTFYxWGYwVkZvbXRtN2pzUzNvTEtVUkdYVGI3Vnk3ekhhc3hNRUtwMmNYbHhVZDkyMmlKOU5FdWhXR29QN0JGY2c3cy1Cdi1ETEk?oc=5",
+   "time_str": "2026-12-31 18:29",
+   "timestamp": 1798712959.0
+  }
+ ]
+}
