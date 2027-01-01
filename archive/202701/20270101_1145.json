@@ -1,0 +1,305 @@
+{
+ "id": "20270101_1145",
+ "date_str": "2027-01-01 11:45",
+ "period": "午報",
+ "topic": "賴清德 元旦談話",
+ "article_count": 30,
+ "fulltext_count": 7,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "topic_check": {
+   "both": 5
+  },
+  "google": 35,
+  "bing": [
+   11,
+   9
+  ],
+  "bing_new": 11,
+  "relevant": 46,
+  "dropped": 0,
+  "relevance": "all_match",
+  "fetchable": 15,
+  "tried": 13,
+  "page": 7,
+  "summary_only": 1,
+  "fail": {
+   "http_202": 1,
+   "og_only": 2
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 3,
+  "cites": 5,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 11,
+  "removed": [
+   {
+    "where": "other",
+    "text": "針對賴清德反駁美國總統川普言論，公視新聞與商業綜合媒體詳細記錄賴清德強調「台積電到美國投資足以證明台灣就是台灣，中國就是中國，千萬不可混為一談」（見公視新聞報導",
+    "why": "句子寫「賴清德」說的，原文的說話者是「公視新聞」"
+   },
+   {
+    "where": "other",
+    "text": "泛藍陣營如TVBS新聞與工商時報則聚焦於賴清德向川普喊話「台灣製造和中國製造截然不同」（見TVBS新聞報導），強調對美關係與經貿定位的攻防。",
+    "why": "句子寫「賴清德」說的，原文的說話者是「TVBS新聞」"
+   }
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：賴清德 元旦談話\n**【多方對照事實摘要】**：總統賴清德於2027年元旦發表以「以實力守護和平，以繁榮照顧人民」為題的新年談話，並公布經濟成長率預估達13.28%、普發1萬元現金等六大施政方向，隨後接受媒體提問死刑依法執行、水庫光電板擬搬家及暫不換閣揆等議題，引發朝野高度關注與激烈攻防。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜雙方針對元旦談話政績、兩岸路線與死刑執行交鋒\n**【當事人表態對照】**：\n- 🟩 賴清德：宣示2027年六大施政方向，強調死刑依法執行、台灣與中國製造截然不同，目前暫不考量內閣改組。\n- 🟦 陳以信：批評元旦談話通篇無反省，對能源、憲政、兩岸、外交及未提蔣經國李國鼎等五大問題避而不談。\n- ⬜ 黃國昌：抨擊賴清德以華麗辭藻逃避現實、話術治國，號召民眾於1月10日赴司法院抗議死刑與司改問題。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|UDN、工商時報、TVBS新聞、風傳媒、聯合新聞網、中天新聞網、中時新聞網|國民黨文傳會主委陳以信批評賴清德元旦談話「享前人成果卻不提蔣經國、李國鼎」，並指五大問題避而不談（見聯合新聞網報導）；黃國昌怒轟死刑談話一堆空話並號召赴司法院討交代（見TVBS新聞報導）。|執政黨元旦談話流於自吹自擂與避重就輕，未真正反省民生與司法爭議。|\n|泛綠傾向|鏡週刊、太報 TaiSounds、Newtalk新聞、Taiwan News、鏡報|聚焦賴清德公布普發1萬元與水庫光電板擬搬家等施政牛肉（見鏡週刊報導），並引述國民黨批評後同時凸顯綠營政策推動的必要性。|新的一年執政團隊提出具體經濟與社福紅利，朝野應理性看待國家發展方向。|\n|公媒／通訊社與商業綜合|今周刊、遠見雜誌、壹蘋新聞網、台視新聞網、NOWnews今日新聞、ETtoday新聞雲、newsdaily.tw、LIFE 生活網、公視新聞網、品傳媒、Rti 中央廣播電臺|詳細梳理賴清德元旦談話六大施政方向、逐字反駁川普晶片言論，並完整記錄在野黨質疑（見公視新聞、今周刊報導）。|全面呈現元旦談話內容與朝野攻防，提供各界客觀政策細節與爭點。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：這部分找不到報導原文根據，因此不列。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由執政黨元旦談話內容主導議題設定，泛藍陣營隨即發動五大質疑與死刑議題反擊，形成政績宣示與在野強力監督的對立格局。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026年12月31日晚間由鏡週刊與聯合新聞網率先報導黃國昌開罵及陳以信預先批評；2027年1月1日清晨起，各大商業、公媒與泛藍泛綠媒體全面發布元旦談話全文、六大施政方向及朝野各界反應。\n- **🔗 真正消息源頭判定**：本波新聞源頭為總統賴清德於2027年1月1日上午在總統府前發表之元旦新年談話及隨後的媒體聯訪。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：普發1萬元現金與各項社福津貼的具體財源籌措細節、預算審議時程，以及修法將「非核家園」改以「溫室氣體淨零轉型」取代的實際法案條文變更程序，報導中較少提及完整法制作業期程。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法皆來自總統賴清德本人公開談話、國民黨文傳會主委陳以信與民眾黨主席黃國昌之公開具名發言。\n  - **跨陣營共識（20/25分）**：元旦談話內容與朝野批評雙方皆有報導，惟對政績與政策成效之詮釋存在分歧。\n  - **具體數據與文本（25/25分）**：報導包含經濟成長率13.28%、出口金額突破9000億美元及普發1萬元等具體數據。\n  - **單一來源風險控管（20/25分）**：各家媒體皆根據官方公開直播與記者會現場採訪，無過度依賴匿名放話情形。\n  - **查證結論**：總統元旦談話內容與在野黨批評皆屬已確認之公開事實，針對歷史評價與政策成效的解讀則屬於政黨攻防觀點。",
+ "sources": [
+  {
+   "source": "鏡週刊",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "賴清德元旦談話還沒講…黃國昌搶先開罵 - 鏡週刊",
+   "link": "https://www.mirrormedia.mg/external/setn_1965094",
+   "time_str": "2026-12-31 19:20",
+   "timestamp": 1798716000.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "批賴總統元旦談話無反省 陳以信：享前人成果卻不提蔣經國、李國鼎 - 聯合新聞網",
+   "link": "https://udn.com/news/story/6656/9974556",
+   "time_str": "2026-12-31 20:31",
+   "timestamp": 1798720260.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "賴清德拋死刑依法執行！反駁川普：台積電赴美已證台灣非中國，水庫光電板將搬家、暫不換閣揆…還說了什麼 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202701010003/",
+   "time_str": "2026-12-31 20:42",
+   "timestamp": 1798720920.0
+  },
+  {
+   "source": "遠見雜誌",
+   "bias_tag": "商業綜合／財經與政策雜誌（仍須依當篇用詞判讀）",
+   "title": "賴清德2027元旦談話，揭開哪六大施政方向？全文重點一次看 - 遠見雜誌",
+   "link": "https://www.gvm.com.tw/article/140436",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "晶片MIT和中國製造截然不同 賴清德：台灣居全球不可或缺地位 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20270101700503-430101",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "今周刊",
+   "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+   "title": "賴清德元旦談話／MIT與中國製截然不同、提香港回歸示警：和平不能只靠一紙協定！五方向全文一次看 - 今周刊",
+   "link": "https://www.businesstoday.com.tw/article/category/183027/post/202701010001/",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "工商時報",
+   "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+   "title": "推四大社福方向 賴清德：打造「果實共享、全齡照顧」溫暖社會 - 工商時報",
+   "link": "https://www.ctee.com.tw/news/20270101700528-430101",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "中天新聞網",
+   "bias_tag": "深藍／強烈監督執政黨傾向（旺中集團）",
+   "title": "賴清德元旦談話定調「以實力守護和平」 向對岸重申共同責任 - 中天新聞網",
+   "link": "https://ctinews.com/news/items/9pWzMXRenv",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "news.nextapple",
+   "bias_tag": "商業綜合／揭弊與民生導向（壹蘋新聞網的網域名稱）",
+   "title": "聽完賴清德談話「國民黨直搖頭」！ 他轟：5大問題沒交代 - news.nextapple",
+   "link": "https://news.nextapple.com/politics/20270101/36E467D1BDDC0F339D25B6281E915B04",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "台視新聞網",
+   "bias_tag": "商業綜合／傳統老三台",
+   "title": "【完整公開】LIVE 總統賴清德 2027元旦新年談話 - 台視新聞網",
+   "link": "http://news.ttv.com.tw/",
+   "time_str": "2027-01-01 03:45",
+   "timestamp": 1798746300.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "不與中國混為一談！賴清德元旦談話喊話川普：台灣、中國製造截然不同 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4073732",
+   "time_str": "2027-01-01 09:17",
+   "timestamp": 1798766220.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "賴清德2027元旦談話以香港為鑑！提「1教訓」 重申兩岸互不隸屬 - 風傳媒",
+   "link": "https://www.storm.mg/lifestyle/11196572",
+   "time_str": "2027-01-01 10:11",
+   "timestamp": 1798769460.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "元旦談話提政績避談司法爭議 許宇甄：賴清德欠人民一個交代 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PQXhoTWRwZkYxRTBRc19PeWk3MGwtR0d2VXhNU21vQmFKei0zYjVKSzN0cXlkQ1EyZVl0RnR2eE9UVmZTRHpab2pmTjRVeXVwdlJ1cVZ1V1o4elhfempDUFh4RnVNMFhVWWFWMVdn?oc=5",
+   "time_str": "2027-01-01 10:19",
+   "timestamp": 1798769969.0
+  },
+  {
+   "source": "NOWnews今日新聞",
+   "bias_tag": "商業綜合／立場視議題而定",
+   "title": "賴清德元旦談話拋6大方向黃國昌轟：別再以華麗辭藻逃避現實| 要聞 - NOWnews今日新聞",
+   "link": "https://www.nownews.com/news/6905314",
+   "time_str": "2027-01-01 10:20",
+   "timestamp": 1798770010.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "賴清德元旦談話國民黨：沒說的比說的還重要、該說清楚的避而不談| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02V1FjYl8xQk5pU2dnYkZMOEpvbFVveFY4eV9icUYtUU1DR2NVZ0JUVU1sTUE1Qzdlcjl3YUF1RUl0XzZtZVZxX01aZmNzQ3VZcDhHMk5XaXo2VnlP?oc=5",
+   "time_str": "2027-01-01 10:22",
+   "timestamp": 1798770133.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "國民黨聽完賴清德談話直搖頭　轟5大問題沒交代：看不到自我反省 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJcV9UUTUzWFh3ZFNIUUpYbnpBVDZxNmtJZFk0S1prZ3dFUzkxOVp5YTVsS3R6cnBWUkZOMGpDWE5lMnlCS0sybVJXRG4tUmpSQzlhZGtWQUI2NzViRFHSAUtBVV95cUxQVDRrcGFUeHVPNHZXdmlsZ2xFX0FQYnRDbnFiV2NYSXVXYXhZUEhLbEhpS29YSEJUTl9Kak9jSGk4Ry1SdjUwWDg3SHc?oc=5",
+   "time_str": "2027-01-01 10:28",
+   "timestamp": 1798770480.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "普發1萬元何時開始領？賴清德2027新年談話全文、6大方向一次看 | 社群中心 | 風生活 - 風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EMFVsanBKUVllUng5Q0NKdkxTNkM5MlRCdVBwaDAtLTg2RXNHNW5xSzVSQ0x2WE9kS2w4X1BFMDhaMmwwMTFDdk5iN3AxWjZa?oc=5",
+   "time_str": "2027-01-01 10:29",
+   "timestamp": 1798770540.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "批賴總統元旦談話無反省 陳以信：享前人成果卻不提蔣經國、李國鼎 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1R3UwdmZiei0wT3NTeEoxeUZlZElya3Q1TjFPOHdTS3NDdVJXZ181d1VCVU9WeXF2ZWMyN2J2dUVoVHFNREhLWG9YLWJaNnpI0gFWQVVfeXFMTW04dDRxaVItMDdVMWlHSVd5RHBVa1RtYjFYaGdRTGxnVDhVRVNad1pHaTJqWEpVcjhRNFdaNmFFLVBxZnZOU3JJVW8zY0lBQ1psbTlRc1E?oc=5",
+   "time_str": "2027-01-01 10:31",
+   "timestamp": 1798770717.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "評賴總統元旦談話 許宇甄：只吹噓政績 沒肚量跟在野黨對話？ - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjakpWUUhrbHNncmRPaG5zV3BiOFdoQWJGMWtRTzFzVUlBd0hsS2pGMXQwM3g1RUdXbS10Ukl2RUlqRFJ4dnUxRENLZjdqM19f0gFWQVVfeXFMUENETnROX3RZVXo4RHBRdHpIWFRhSl9vQ0NWZzJjbkpqNzgwb3A0RVVfX0NXSzE3bDU2VmVCckhaTnNYaXRFZHY3ay0yV0FReTA1S3JvaXc?oc=5",
+   "time_str": "2027-01-01 10:33",
+   "timestamp": 1798770812.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "轟賴清德談死刑一堆空話！黃國昌怒號召1/10赴司法院討交代 - TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VMndOeVY2ZllyZ2FidHBSOWl3WmV4QWpfOFFWN3FRZi1yX2phNEJHbzhwRjVjbjU0V09QVGtQUXdyMlFzbnkzRjBYMEdwUTFYakRN?oc=5",
+   "time_str": "2027-01-01 10:53",
+   "timestamp": 1798771980.0
+  },
+  {
+   "source": "Newtalk新聞",
+   "bias_tag": "泛綠／本土派傾向",
+   "title": "賴清德元旦談話 國民黨點5大問題：川普稱台灣是中國為何沒向國人交代 - Newtalk新聞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uTXBXdkZmSkRuVmJSVVFCTi1JTF90UVl0ald3eW8wbmNPbEJRU1hhV3JoLTM0cWdWSGk0QWlNa2k3Wm5leUw1YWhYUGtWa1p1TUFha1JMRHBzaUE?oc=5",
+   "time_str": "2027-01-01 10:57",
+   "timestamp": 1798772245.0
+  },
+  {
+   "source": "newsdaily.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "台北／賴清德2027元旦談話！普發1萬元農曆年前開始發放 0至18歲成長津貼每月5000元 - newsdaily.tw",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWLVVfNWxTU2ZIM3I1ZEhBVjRJTHJyUDA1T2Rvb0FGSkFMaEVhRVd6REYxQ0lrcFhIb3N0TWdISDFYSkpTWlo2ZGVJWG44QQ?oc=5",
+   "time_str": "2027-01-01 10:59",
+   "timestamp": 1798772340.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "賴清德未回應司改質疑！黃國昌喊「1月10日號召赴司法院陳情」 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrNjNsanFKV2pnNmoyU3JkVnZzV3ItZHBXeTlUZWhvWFNJNElGOUxpX1owWklnX1QxZWVIQ0lLZHBMdjNLSHU5VkZpbzVXUDct0gFWQVVfeXFMT0JZOGh6VF9uUnRVUm1iUzN0dWZuTEtGcWVJaGlla3VsdHlObmFPRC1vMnlOOEJGUVlHaG0zR2hGZVBYam5DUkxoWHM0UmtwSG9lV3JMb2c?oc=5",
+   "time_str": "2027-01-01 11:01",
+   "timestamp": 1798772470.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "賴清德元旦談話曝6大施政！普發1萬元農曆年前發 水庫光電板擬搬家 - 鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01YUlVTWF2YnZMa0JmZDJMMk1NUlBFXzJrcDJ2MHlac2ZGVHZ5RzlLazJETGVnalBQRmF2ZmJ2M2U4MDZzYldwbF9uS0VkRmlOemx6aHRWYm90ZDA?oc=5",
+   "time_str": "2027-01-01 11:03",
+   "timestamp": 1798772580.0
+  },
+  {
+   "source": "LIFE 生活網",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "元旦談話端出政策牛肉 賴清德宣布普發1萬、0至18歲月領5000元 - LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOVmVUWWM5YWswWmNaWXJOSjB0WUo2Q1ZQRGpkU01WYUpJMG8zY1hZenMxY1dzeE5sNEJieTlzXzh4QVlSNFprSGJOdkV5U3hZU0dnYXhKdlNLdFNUQjJFZkk5LWdYdzlHd05CT0RYN0NfMzM1S00yQ1k4ZFh6ZmdpREtvSVJaM2Q3Vjh2Yk10UU1mZzlBSUIxaEdvN08yaEw2bVp3UWpuVlhjMElERngzRUpZNXNnVkFkQnhtajdVbmpDcC1SX0piOWdxUHFFcjMydHc5NERJQXlWTDRtQmd6ZFZUWmxpZ3VUYmFNV2VHVGw5NlB1cVpfOU5JbExJVkd5WmxQb2w1R082S2dkYjU0aWZpN0UwcDBxTThHNmtpZmViWldKdUFsUkhCa0kycTVQMmVHY3ZiUXEyNzl1R19tdnVkNTFYNy1JQWJiY1VKbEQ1NEJGTi1zNVBR?oc=5",
+   "time_str": "2027-01-01 11:05",
+   "timestamp": 1798772700.0
+  },
+  {
+   "source": "Taiwan News",
+   "bias_tag": "泛綠傾向（英文網路報，義美食品經營）",
+   "title": "賴清德元旦談話提六大施政方向 喊話以實力守護和平 - Taiwan News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QTWtLZTdPcDBubU5IbG5Pb2ZVejdPMHRUN3RsSFFwRllMNVRBMzI2U29EWnlsaU83UnZUNUV6TWxRSjRsRWdyVVhSbzZNWERUdGtlMTJneEk?oc=5",
+   "time_str": "2027-01-01 11:07",
+   "timestamp": 1798772820.0
+  },
+  {
+   "source": "鏡報",
+   "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
+   "title": "國民黨轟賴清德元旦談話「5大問題」避而不談 喊話自我反省別再撕裂台灣 - 鏡報",
+   "link": "https://www.mirrordaily.news/story/107323",
+   "time_str": "2027-01-01 11:16",
+   "timestamp": 1798773360.0
+  },
+  {
+   "source": "公視新聞",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "總統賴清德2027元旦談話 談台美關係強調「台灣就是台灣」 - 公視新聞",
+   "link": "https://news.pts.org.tw/article/842621",
+   "time_str": "2027-01-01 11:16",
+   "timestamp": 1798773392.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨批賴清德元旦談話避談五問題 陳以信：沒說的更重要 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Jd1d0cG5ta2tGUkxFcGFpUGFvUWNpQXR4MmNlQjBpWVlqQ3hMYlRCZzU4UUtURmJ0b3VWWmNtNzlvaXZ2N1I2YTV3cVhUc28?oc=5",
+   "time_str": "2027-01-01 11:25",
+   "timestamp": 1798773902.0
+  },
+  {
+   "source": "Rti 中央廣播電臺",
+   "bias_tag": "公媒／國家廣播電台（央廣）",
+   "title": "賴清德總統元旦發表新年談話 擘劃台灣方向 總統表示將以實力守護人民 府城內戰…林宜瑾請辭換補選 賴清德掌提名權 - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQVotLWVlM2xFZ2dZeDJKQTNTeFhNcnpzdFBzSjNUNGZFWU9xOVlleHpGdllXRFRaRHVnSzJJa1ZRSVNQajBCRVFrNDVxT2M2dF9ISmxsX05TMXpfdi04OA?oc=5",
+   "time_str": "2027-01-01 11:27",
+   "timestamp": 1798774023.0
+  }
+ ]
+}
