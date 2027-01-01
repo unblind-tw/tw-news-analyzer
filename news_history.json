@@ -1,5 +1,304 @@
 [
   {
+    "id": "20270102_0746",
+    "date_str": "2027-01-02 07:46",
+    "period": "早報",
+    "topic": "無人機 國防特展",
+    "article_count": 27,
+    "fulltext_count": 7,
+    "excerpt_count": 8,
+    "fetch_stats": {
+      "topic_check": {
+        "both": 3
+      },
+      "google": 19,
+      "bing": [
+        8,
+        8
+      ],
+      "bing_new": 10,
+      "relevant": 27,
+      "dropped": 2,
+      "relevance": "ai",
+      "fetchable": 13,
+      "tried": 11,
+      "page": 7,
+      "summary_only": 1,
+      "fail": {
+        "http_403": 1,
+        "og_only": 2
+      }
+    },
+    "consistency": {
+      "status": "rewritten",
+      "ai_checked": true
+    },
+    "grounding": {
+      "mode": "record",
+      "numbers": 11,
+      "cites": 1,
+      "counts": {
+        "title": 0,
+        "cite": 0,
+        "number": 0
+      },
+      "issues": []
+    },
+    "evidence": {
+      "mode": "enforce",
+      "units": 12,
+      "removed": [
+        {
+          "where": "stance",
+          "text": "賴清德：期許持續布局無人載具等關鍵領域，勉勵台船等造艦團隊繼續加油並發送限定版乖乖。",
+          "why": "部分內容為不同場合言論拼湊（縮短版不能用）"
+        },
+        {
+          "where": "stance",
+          "text": "/🟩 吳明蔚：表示台灣擁有AI與智慧製造優勢，透過落實MIT與非紅供應鏈達到自立自強。",
+          "why": "句尾「達到自立自強」無原文直接支持（縮短版不能用）"
+        },
+        {
+          "where": "blind",
+          "text": "本次收集到的泛藍報導較少詳細提及現場展示的「黑鯨」水下無人載具深潛深度與「黑翼X」遊蕩式彈藥的具體作戰性能細節（見公視新聞報導）。",
+          "why": "公視新聞報導實際上有詳細提及深潛深度與黑翼X細節。"
+        },
+        {
+          "where": "blind",
+          "text": "本次收集到的泛綠報導較少提及國防部採購預算具體期程與軍工概念股在資本市場的實際股價波動細節（見聯合新聞網報導）。",
+          "why": "聯合新聞網不屬於泛綠媒體，且報導中實際有提及相關細節。"
+        },
+        {
+          "where": "other",
+          "text": "雙方報導多聚焦於特展展示裝備與採購總額，但對於1320艘無人艇的完整交貨時程、具體預算編列法源依據及後續立法院審議進度，皆未多作深度追蹤。",
+          "why": "公視新聞報導中已提及1320艘無人艇相關資訊，並非皆未追蹤。"
+        }
+      ],
+      "asked_again": 3,
+      "cite_fixed": 1,
+      "unquoted": 1
+    },
+    "report": "### 🎯 本時段焦點政治議題：無人機 國防特展\n**【多方對照事實摘要】**：總統府於2027年元旦舉辦台灣國防產業特展，集結漢翔、龍德造船等11家單位展示無人機與無人艇等先進裝備，吸引逾1.5萬人參觀創下單日新高，總統賴清德親自參觀並勉勵國造潛艦台船團隊與無人載具產業持續深化國防自主（見工商時報報導）。\n**【議題主導陣營】**：🏛️ 府方與商業綜合媒體主導｜透過元旦大開放與國防特展轉移焦點並宣示國防自主（15字內）\n**【當事人表態對照】**：\n- 🏛️ 潘孟安：預檢國防產業特展並逐一視察無人機性能與高效能艦艇裝備。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|立場分類|本次上榜媒體|主打敘事框架與具體引述|試圖引導受眾相信的結論|\n|---|---|---|---|\n|泛藍傾向|工商時報、UDN、聯合新聞網、TVBS新聞、風傳媒|聚焦321億無人機大單與軍工概念股漲幅，如聯合新聞網指出「321億無人機大單明年開標 這檔率先大漲」。|軍工產業受惠於巨額國防預算與無人機採購案，具備高度投資商機與市場題材。|\n|泛綠傾向|三立新聞、太報 TaiSounds、三立新聞網、Newtalk新聞、自由時報|強調元旦大開放突破1.5萬人創歷史新高，並凸顯賴清德親自開箱無人機與勉勵國造潛艦團隊。|總統府元旦特展成功吸引人潮，凸顯民眾對國防自主與本土軍工研發的高度支持。|\n|公媒／通訊社與商業綜合|華視新聞網、NOWnews今日新聞、今周刊、公視新聞網、青年日報、新唐人亞太電視台、硬是要學、東方日報|詳實介紹5大領域裝備與11家參展單位，如公視新聞報導「國軍擬購1320艘無人艇」，並關注供應鏈非紅化。|特展具體展示我國不對稱戰力與無人載具研發成果，傳達強化國防自主的重要性。|\n\n**🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對321億元無人機採購與軍工產業一事，泛藍媒體如聯合新聞網偏重財務投資角度，強調「321億無人機大單明年開標 這檔率先大漲」；而公媒與商業綜合媒體如公視新聞則聚焦於戰略需求，報導「國軍擬購1320艘無人艇」與非紅供應鏈的落實。\n\n**📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n\n**🧭 風向總評**：本時段由執政團隊藉由元旦府內特展成功主導公共議程，泛綠與公媒側重全民國防與自主研發成果，泛藍媒體則多將焦點延伸至資本市場的軍工股商機與預算規模，呈現政策宣示與財經投資並行的雙軌風向。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／白媒體的受眾盲點**：本次沒有找到能對照報導原文的資訊落差，因此不列。\n- **只看泛綠媒體的受眾盲點**：本次沒有找到能對照報導原文的資訊落差，因此不列。\n\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：工商時報於2026年12月31日率先發布潘孟安預檢國防特展報導；隨後華視與聯合新聞網於同日跟進；2027年1月1日元旦當天，各大綠營、公媒與商業綜合媒體全面發布賴清德參觀特展、發送紅包與乖乖及特展細節的即時報導。\n- **🔗 真正消息源頭判定**：源自總統府於2026年12月31日釋出的預檢影片以及2027年元旦當日實際開放參觀與官方採訪行程。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：這部分找不到報導原文根據，因此不列。\n- **🛡️ 消息可靠度評分**：90分\n  - **具名來源（25/25分）**：核心說法與現場展示內容均來自總統府官方公開行程、參展廠商代表（如龍德造船、台船、漢翔）及官方新聞稿。\n  - **跨陣營共識（25/25分）**：特展舉辦、參觀人數突破1.5萬人及11家廠商參展等核心事實，獲藍、綠及公媒全面共同證實。\n  - **具體數據與文本（20/25分）**：報導包含具體的321.9億元招標預算、11家參展單位及1.5萬人次等明確數據。\n  - **單一來源風險控管（20/25分）**：活動現場展示內容公開透明，但部分軍工產業投資分析仍帶有法人推論色彩。\n  - **查證結論**：總統府元旦國防特展之展出內容與參觀人數屬「已確認事實」，而相關軍工股受惠程度與資本市場解讀則屬於「財經法人推論」。",
+    "sources": [
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "元旦總統府開放參觀 潘孟安預檢國防特展 無人機艇齊亮相 - 工商時報",
+        "link": "https://www.ctee.com.tw/news/20261231701113-430101",
+        "time_str": "2026-12-31 00:00",
+        "timestamp": 1798646400.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "總統府元旦開放參觀 國防特展無人機艇亮相 - 華視新聞網",
+        "link": "https://news.cts.com.tw/cna/politics/202612/202612313117753.html",
+        "time_str": "2026-12-31 11:06",
+        "timestamp": 1798686360.0
+      },
+      {
+        "source": "聯合新聞網",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "國防產業特展明登場！321億無人機大單明年開標 這檔率先大漲 - 聯合新聞網",
+        "link": "https://udn.com/news/story/7251/9972892",
+        "time_str": "2026-12-31 12:48",
+        "timestamp": 1798692480.0
+      },
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "元旦國防展 無人載具秀肌肉 搶百億單 - 工商時報",
+        "link": "https://www.ctee.com.tw/news/20270101700116-439901",
+        "time_str": "2027-01-01 03:00",
+        "timestamp": 1798743600.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "總統府元旦國防特展 這6檔成投資密碼？ - 三立新聞",
+        "link": "https://www.setn.com/news/1964767",
+        "time_str": "2027-01-01 09:03",
+        "timestamp": 1798765414.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "賴清德參觀國防特展勉勵台船團隊繼續加油| 政治焦點 - 太報 TaiSounds",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vTGxhOExjQXdZSzZWRkNEZ0lxdDlEdHdvVXg4ZlN4Y2xkU25hZnpzSnplelFDenk5YWR1OGgxUFBqODBMeEFuSWZIRTFING5ZMzJ4VUh0TGhib3kz?oc=5",
+        "time_str": "2027-01-01 12:48",
+        "timestamp": 1798778925.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "賴清德參觀國防特展 勉勵台船團隊繼續加油 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/71/318514",
+        "time_str": "2027-01-01 12:49",
+        "timestamp": 1798778940.0
+      },
+      {
+        "source": "三立新聞網",
+        "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
+        "title": "蔡明亮跨年談兩岸快互通 網：明年不來了 - 三立新聞網",
+        "link": "https://www.setn.com/news/1965119",
+        "time_str": "2027-01-01 12:50",
+        "timestamp": 1798779000.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "元旦逛國防特展！賴清德勉勵國造潛艦團隊　化身「帶貨王」開箱國軍盲盒 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LSFdRZVFJLVRDOXoydDAzZmJpc1FxXzRXX196TjFUdTJiVFlHYUxJbURNT0NhUWw4UUZaaWRpd19ObXFIZnNSbNIBTEFVX3lxTE1VWlp0LUJSNjRqN0kwdHFCUzh2RXJPcjBFbWwwXzVjLVYtMEVKd1l4cHcxLV9kV3ppenpuc3Q5bHJQdEg3LUNvV2h1UW4?oc=5",
+        "time_str": "2027-01-01 12:50",
+        "timestamp": 1798779000.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "參觀國防特展抽到柴犬公仔！賴清德勉勵台船國造潛艦「繼續加油」 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wbnJ1RmZqMEhzbVJDUHZkNVB0V1Q2UGhGcHQxZ0ZtRlVLdlNkbGRTZlhCUEt6UG1NczZZU1dIS1B1YkQ2LTdCT3FxVTk?oc=5",
+        "time_str": "2027-01-01 13:58",
+        "timestamp": 1798783122.0
+      },
+      {
+        "source": "工商時報",
+        "bias_tag": "泛藍／財經產業界傾向（旺中集團）",
+        "title": "賴總統參觀國防特展勉勵台船國艦國造繼續加油- 要聞 - 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tQ19LOGVpMGd2Nm1wNzhIdHVXVDJzVm9qWTJXcmJjZ2pDZk1tQWhZRG93N3VJWlRVTW83dUVQekg1a1dXY3oyU09MSlkzeGQyMWY0OWJIZGVTLVZnY1VB?oc=5",
+        "time_str": "2027-01-01 14:02",
+        "timestamp": 1798783320.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "迎接新年！賴總統發紅包、乖乖 參觀國防產業特展 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YUWhlS3VnN2dhekpQZmNmR19WMGFwMnd5VkNVa0trRnhZYWJlS1JGazZRVElYdklUX1VSTjAyNkdtbEgzMzZ0dTFfai13M19tUmfSAVdBVV95cUxNaVVsMTRMSXh0cXRnUzhnQUp4U2d5T051SUQ2Vm5pbU9feEN6LXRLOVRpU2lCWjZVbFZYN0R1dEZybGwzUzFMQjJKRlR5Rl9TZDFWeXg4dzg?oc=5",
+        "time_str": "2027-01-01 14:19",
+        "timestamp": 1798784340.0
+      },
+      {
+        "source": "華視新聞網",
+        "bias_tag": "公媒／公共化媒體",
+        "title": "台船拚海鯤號交艦賴總統邀民眾鼓掌打氣- 政治 - 華視新聞網",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9URzktcnItaDdhZlZ0Ynp5d0VoSHNmMlQ1UjFvUjVBZEJVVWNNS3NGRWE5a0ZWZWFJVE14NGFMUzFyeXY0MUpYdktHSXNKVFQxenc3SjVhV0ZXbWhwaTdNaUMzZnVvYVVrRjNOTGx1bXFrZw?oc=5",
+        "time_str": "2027-01-01 14:43",
+        "timestamp": 1798785790.0
+      },
+      {
+        "source": "今周刊",
+        "bias_tag": "商業綜合／財經雜誌（仍須依當篇用詞判讀）",
+        "title": "海鯤號進入深水潛航！賴清德逛國防特展發限定乖乖，雷虎、漢翔、台船⋯11家秀肌肉，5大領域裝備一次看 - 今周刊",
+        "link": "https://www.businesstoday.com.tw/article/category/183027/post/202701010005/",
+        "time_str": "2027-01-01 14:50",
+        "timestamp": 1798786200.0
+      },
+      {
+        "source": "公視新聞",
+        "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+        "title": "總統府國防特展秀無人載具 國軍擬購1320艘無人艇 - 公視新聞",
+        "link": "https://news.pts.org.tw/article/842632",
+        "time_str": "2027-01-01 15:29",
+        "timestamp": 1798788540.0
+      },
+      {
+        "source": "三立新聞",
+        "bias_tag": "泛綠傾向",
+        "title": "破紀錄！元旦總統府大開放湧人潮　破1.5萬人創史上新高 - 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vUTdpTTlfVE5EMFN0MjJ4MkZtemdtaXJuT1ROTU40ckk4Q3pmT1BzS3dIWk5oWGk3b0ZQRFI2d2owQmdSSTVfa9IBTEFVX3lxTE14TE9pa3lsNUZoODNVNWtmbWJPSDhvV2dVUkI0Unk5V0YwTlRIcnp1UUNhVHhXUEZSX1NHYTVNWFA1Q3JoaGd6Z2JxWmk?oc=5",
+        "time_str": "2027-01-01 16:19",
+        "timestamp": 1798791540.0
+      },
+      {
+        "source": "UDN",
+        "bias_tag": "泛藍傾向（聯合報系）",
+        "title": "總統府元旦展國防特展 破1.5萬人參觀創單日最高紀錄 - UDN",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUWFyTDF3aGdmak95MlRwUkVBd2o5QXBrd0I5SUpZc1hzMkZfWGx2QndCYm9TYmdyNlAxS2I0bUFqX29WMWZNdFR0aWZTVzlaaHfSAVdBVV95cUxPQ2ZuOFE1WUpQN29kbkhnZlp6dW1MejFLc0U1eWNRdmRyM3ZJR1hGb1VJQ3lnRklYUUtfTHN1eEl0WVNYYXJ5blNVWS1sM1p1b1Z5aWhnYUE?oc=5",
+        "time_str": "2027-01-01 16:29",
+        "timestamp": 1798792154.0
+      },
+      {
+        "source": "Newtalk新聞",
+        "bias_tag": "泛綠／本土派傾向",
+        "title": "破紀錄！總統府元旦大開放逾1萬5000人參與 國防特展成亮點 - Newtalk新聞",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMXg2U2hrV3JUQnk5Q2ZWVDhxSUFoQ080MVNQQ3ZqNDBLRHdqbVRwbmdCdkVqX3hvWFIyQUo3RVdjeTJfQUlncGRVS1JRdUFKY0FUcHREdzlwbWM?oc=5",
+        "time_str": "2027-01-01 16:32",
+        "timestamp": 1798792363.0
+      },
+      {
+        "source": "TVBS新聞",
+        "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+        "title": "總統府元旦大開放創新高 逾1.5萬人排隊領春聯、紅包袋 - TVBS新聞",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RMGlUbDFvZTlDN1dqQmthS1AwMGItRGFNVm56T0xUaW5CekZiY0tTd19zYm9nUm0yUDdETFRMZmlrbGZaazA5enJxT2hDQXFULUNn?oc=5",
+        "time_str": "2027-01-01 16:47",
+        "timestamp": 1798793220.0
+      },
+      {
+        "source": "太報 TaiSounds",
+        "bias_tag": "泛綠／本土自由派傾向",
+        "title": "破紀錄！ 總統府元旦大開放 參觀人數破1.5萬人創新高 - 太報 TaiSounds",
+        "link": "https://www.taisounds.com/news/content/70/318565",
+        "time_str": "2027-01-01 16:53",
+        "timestamp": 1798793580.0
+      },
+      {
+        "source": "NOWnews今日新聞",
+        "bias_tag": "商業綜合／立場視議題而定",
+        "title": "創歷年新高！總統府元旦大開放湧1.5萬人參觀 首推國防特展助攻 | 政治快訊 | 要聞 - NOWnews今日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MV1ItTHpLWi1yMXBUa2RiTXNIZWJBVWROdjROT3l1c0tEb3E1bk5lQ3NCTWJ2a2FOZ1dpSGF4YndRNDZySGo1RG5wTmM?oc=5",
+        "time_str": "2027-01-01 18:01",
+        "timestamp": 1798797692.0
+      },
+      {
+        "source": "青年日報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "總統府開放 國防產業特展深化全民國防 - 青年日報",
+        "link": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=653990",
+        "time_str": "2027-01-01 19:19",
+        "timestamp": 1798802340.0
+      },
+      {
+        "source": "新唐人亞太電視台",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "台灣總統府展出無人載具 傳達國防自主 - 新唐人亞太電視台",
+        "link": "https://www.ntdtv.com.tw/b5/20270101/video/413195.html?%E5%8F%B0%E7%81%A3%E7%B8%BD%E7%B5%B1%E5%BA%9C%E5%B1%95%E5%87%BA%E7%84%A1%E4%BA%BA%E8%BC%89%E5%85%B7%20%E5%82%B3%E9%81%94%E5%9C%8B%E9%98%B2%E8%87%AA%E4%B8%BB",
+        "time_str": "2027-01-01 21:12",
+        "timestamp": 1798809174.0
+      },
+      {
+        "source": "風傳媒",
+        "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+        "title": "軍方「黑名單」也入列？總統府元旦國防產業特展 從海裡到太空11間廠商秀肌肉 | 鍾秉哲 | 新聞 - 風傳媒",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KaFNlRnVpVWNvTVUxVTg0U3pYY2xxQmVMVDlTYmhIVFgxV2dJbV9nN0VycnkwS2dQbkU5cUNCOHlrU3FybDRZeWJFcVFPdw?oc=5",
+        "time_str": "2027-01-01 22:26",
+        "timestamp": 1798813560.0
+      },
+      {
+        "source": "硬是要學",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "軍事科技｜元旦國防特展開進總統府，黑鯨、勁蜂四型和黑翼 X 讓民眾近距離看台灣無人裝備 - 硬是要學",
+        "link": "https://www.soft4fun.net/tech/news/taiwan-presidential-office-defense-expo-2027.htm",
+        "time_str": "2027-01-02 00:00",
+        "timestamp": 1798819214.0
+      },
+      {
+        "source": "東方日報",
+        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+        "title": "賴清德辦公室開放 舉行特展晒無人機等 - 東方日報",
+        "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPSHVoVXlDMk5iRkRFbV81c3JQdldnazdzU3JyWEs1RFJuMlV3Q2t2bzhCYUduMzVUdHBiVVZRVWh5bktIb3poWm1DbXpqRHo1c0hDaEhyWHdvWW4wSEpVS3RXZjRfMVNpdHV0dmxZeHkxUi10UWRpNE5wb1Y2X1NGcDkwZldKZDllaXRPdU5jR1J1QXhoc3gwUHdqUjdMYk1oU0xIWkkwZ1R6RFo2bVMxWUM0RUZkRnZmaE5hcktEdFBOcWZvek5WUmVfYlFIN1ZKbGUzbGtlVzMxWmhTMHIxazRfS1FUZXlHS3hmdEVaUzJfMkIxalBOTTVtczR1T21XMDNEMjlSU291MGxteEo0dU94ZzEwSGkySDQ5eTlVWHdob2hBQm1KMUpIeGljcEo2Wl9vRmp0X2JtX2Voc0cxVVNua3hTU0FFTlZZQkF4MTdkZ3RNVk9ZVVJWaE1SUy1OTmFsYzNQSDdwaFpRSmhHSW5n?oc=5",
+        "time_str": "2027-01-02 03:40",
+        "timestamp": 1798832443.0
+      },
+      {
+        "source": "自由時報",
+        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+        "title": "總統府國防特展 無人載具大軍列陣 - 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Z3dZbksxVnhRQWw3Q3VLVFJaZkhQb254aHFVd1dMS09VT3F0MXdyZ191aTFXNVlZNTVyTHVONlppUFZSNHE0dUIwVkxDTjJEeTZVdTdwSEhLUnNDdk1PUNIBZkFVX3lxTE9iRWExdkoxcFZwUnpWSHBabFhvcVZRV1pPQ2tsUHVQOHpUWWthV3VhMlNCOExqQm1nZmhoNDN2M21aM09WVkdXWE9kVjVXMWxJVHo5UUl3SldEQUdiNXRUM1YwZDZfQQ?oc=5",
+        "time_str": "2027-01-02 05:30",
+        "timestamp": 1798839000.0
+      }
+    ]
+  },
+  {
     "id": "20270101_1846",
     "date_str": "2027-01-01 18:46",
     "period": "晚報",
@@ -7958,243 +8257,6 @@
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpZ0JDVkFVQldUTjRRV0NGSlBIZWZOdWVBakNLSVE2NmF0aTl3VU5reUlpZkFqNWVLOGstcmx3NG9TOXRycFN0cEo3ekU?oc=5",
         "time_str": "2026-12-23 11:42",
         "timestamp": 1797997361.0
-      }
-    ]
-  },
-  {
-    "id": "20261223_0745",
-    "date_str": "2026-12-23 07:45",
-    "period": "早報",
-    "topic": "張亞中 鄭麗文",
-    "article_count": 25,
-    "fulltext_count": 6,
-    "excerpt_count": 7,
-    "fetch_stats": {
-      "topic_check": {
-        "both": 1
-      },
-      "google": 23,
-      "bing": [
-        7,
-        10
-      ],
-      "bing_new": 6,
-      "relevant": 25,
-      "dropped": 4,
-      "relevance": "ai",
-      "fetchable": 13,
-      "tried": 12,
-      "page": 6,
-      "summary_only": 1,
-      "fail": {
-        "og_only": 1
-      }
-    },
-    "consistency": {
-      "status": "ok",
-      "ai_checked": true
-    },
-    "report": "### 🎯 本時段焦點政治議題：張亞中 鄭麗文\n**【多方對照事實摘要】**：國民黨主席鄭麗文面臨九合一敗選逼宮潮，孫文學校總校長張亞中22日赴中央黨部遞交制度改革建議提案書，主張總統初選後黨主席應退居第二線交出選戰指揮權，並設立不分區立委提名委員會納入黨內大老參與決議，國民黨文傳會主委陳以信則回應感謝關心並強調須依現行黨章程序辦理。\n**【議題主導陣營】**：🟦 藍營內部改革派主導｜以張亞中赴黨中央踢館並拋出交兵權與提名改革為核心焦點。\n**【當事人表態對照】**：\n- 🟦 張亞中：主張總統初選後黨主席應退居二線交出指揮權，並改組不分區立委提名機制避免少數閉門決策。\n- 🟦 陳以信：回應感謝張亞中關心建言，並強調國民黨已有完備黨章與提名辦法，改革提案須遵循現行制度程序。\n- 🟦 李乾龍：表示因行程未親接提案但有電話聯繫，強調對黨內各方提出的好建議均欣然接受。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n|【立場分類】|【本次上榜媒體】|【主打敘事框架與具體引述】|【試圖引導受眾相信的結論】|\n|---|---|---|---|\n|泛藍傾向|TVBS新聞網|聚焦張亞中踢館鄭麗文，喊話公開辦2028總統初選與不分區共同提名（見TVBS新聞網報導）。|鄭麗文成敗選眾矢之起，黨內逼宮與制度改革壓力擴大。|\n|泛綠傾向|鏡週刊、三立新聞、自由時報、民視新聞網、太報 TaiSounds、Newtalk新聞、鏡報、放言Fount Media|聚焦逼宮鄭麗文聲浪不斷，形容張亞中「明赴黨中央踢館」並呼籲總統初選後「黨魁交兵權」（見鏡週刊、三立新聞、自由時報報導）。|國民黨內亂加劇、派系角力浮現，黨中央對改革回應保守被動。|\n|公媒／通訊社與商業綜合|more-news、壹電視、知新聞、NOWnews今日新聞、ETtoday新聞雲、FTNN 新聞網、大紀元、鏡新聞、聚財網、LIFE 生活網、品傳媒|客觀報導張亞中遞交制度改革提案，詳細記錄陳以信回應「須依黨章程序、尊重制度是全黨責任」（見ETtoday新聞雲、more-news報導）。|藍營黨中央定調尊重現行制度，黨內針對指揮權與提名權出現不同意見。|\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對張亞中赴黨中央提案一事，泛綠媒體如《三立新聞》與《鏡週刊》多以「踢館鄭麗文」、「逼宮鄭麗文聲浪不斷」等強烈政治鬥爭框架切入；而商業綜合與中立媒體如《ETtoday新聞雲》與《more-news》則聚焦於具體提案內容與文傳會主委陳以信的回應，強調黨中央重申「須依黨章程序辦理」。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲，各家媒體對於張亞中提出「總統初選後黨主席交出指揮權」及國民黨回應「審慎研議、尊重制度」的核心事實描述一致。\n- **🧭 風向總評**：本時段由藍營內部改革派張亞中主動出擊設定議題，綠營媒體藉此放大國民黨內亂與逼宮氛圍，而商業綜合與公媒則著重在制度面與黨中央的回應程序。\n\n---\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本次時段屬單邊陣營推動熱度，泛白／第三勢力尚未大規模跟進，相關政治效應多聚焦於國民黨內部。綠營與公媒報導中提及國民黨立法院黨團先前已發表共同聲明主張由參選人決定不分區名單，且柯志恩私下串聯江啟臣等立委另立共主的黨內派系運作細節，泛藍媒體報導較少深入探討此一立院與地方勢力的串聯脈絡（見鏡新聞、自由時報報導）。\n- **只看泛綠媒體的受眾盲點**：藍營與公媒報導中詳細列出張亞中提案建議的不分區提名委員會結構，包含納入馬英九、張善政、朱立倫、韓國瑜、傅崐萁等各方代表之具體名單與制度設計，部分泛綠報導多聚焦於「逼宮」與「交兵權」的政治衝突，較少完整呈現張亞中針對不分區「5＋3」合議制的技術性細節與陳以信強調依循黨章程序的法理基礎（見ETtoday新聞雲、more-news報導）。\n---\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：2026-12-21 00:00由《鏡週刊》率先披露張亞中將赴黨中央踢館；同日12:01《TVBS新聞網》跟進報導張亞中拋出的改革方案；2026-12-22上午張亞中正式前往國民黨中央黨部遞交提案，各大媒體隨即於中午至下午密集發布陳以信的回應與各方評論。\n- **🔗 真正消息源頭判定**：本波新聞源頭為孫文學校總校長張亞中於2026年12月21日主動發布採訪通知與預告，並於22日上午親赴國民黨中央黨部遞交「制度改革建議提案書」之公開採訪活動。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於黨主席交權與不分區提名權的政治角力時，均未深入探討現行國民黨黨章中關於黨主席職權與總統初選辦理辦法的具體修法門檻與程序繁簡，亦未明言若要落實張亞中的「5＋3」不分區提名委員會，是否必須先經全國代表大會修改黨章方能執行。\n- **🛡️ 消息可靠度評分**：92分\n  - **具名來源（25/25分）**：核心說法皆來自張亞中本人公開記者會、國民黨文傳會主委陳以信及相關立委具名發言。\n  - **跨陣營共識（22/25分）**：張亞中赴黨中央遞交提案及國民黨中央回應「尊重制度」之事實獲跨陣營媒體共同證實。\n  - **具體數據與文本（20/25分）**：報導明確提及提案名稱、不分區提名委員會架構及黨團聲明時點，具備一定文本基礎。\n  - **單一來源風險控管（25/25分）**：事件為公開採訪行程，有多家媒體同時在場採訪，無過度依賴單一匿名爆料之風險。\n  - **查證結論**：張亞中赴黨中央提案與國民黨中央官方回應屬於「已確認事實」，而「逼宮」與「派系另立共主」則為政治解讀與政黨推論。",
-    "sources": [
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "不忍了！張亞中明赴黨中央踢館鄭麗文 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1959202",
-        "time_str": "2026-12-21 00:00",
-        "timestamp": 1797782400.0
-      },
-      {
-        "source": "TVBS新聞網",
-        "bias_tag": "泛藍／商業綜合傾向",
-        "title": "張亞中踢館鄭麗文！拋改革方案：2028總統候選人指揮國民黨 - TVBS新聞網",
-        "link": "https://news.tvbs.com.tw/politics/4068287",
-        "time_str": "2026-12-21 12:01",
-        "timestamp": 1797825660.0
-      },
-      {
-        "source": "鏡週刊",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "張亞中踢館黨中央拋2改革！國民黨：感謝 - 鏡週刊",
-        "link": "https://www.mirrormedia.mg/external/setn_1959781",
-        "time_str": "2026-12-22 06:17",
-        "timestamp": 1797891420.0
-      },
-      {
-        "source": "more-news",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨回應張亞中改革提案 陳以信稱黨中央審慎研議、須依黨章程序 - more-news",
-        "link": "https://more-news.tw/799915/",
-        "time_str": "2026-12-22 09:59",
-        "timestamp": 1797904740.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "盧秀燕卸任倒數！賴士葆喊「快宣告承擔」：挺張亞中移交黨權防雙頭馬車 - 三立新聞",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1odW5tTWptM3pxT1Y5NDJiakwzU1RXZGZkeXdza0NPRi1IT0xfV01McVBSZzNmYWltU1pxMUtXZkRWVkRSNmRfZdIBTEFVX3lxTE5yaHhNWFNtZFpUZWxUbFdEcWttMjdjVnVKMmdXam5OOWhBYy1kRGhYR1g5MDRaOUFGaEZXbGxvaVo5ODJMdWNoMkphbXM?oc=5",
-        "time_str": "2026-12-22 10:31",
-        "timestamp": 1797906660.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "逼宮鄭麗文聲浪不斷！王金平：為對方設想 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50RTk0SXVJOUkxTUdza05TNnRrOGwzRVd5cXdHdlRMb05EbUlJeExHTnN2UDNpVWV0ZmpVNHBFcTkxNHFZb2Zjb2l2VkczUTYtcjhWRXBkS3pfZ241?oc=5",
-        "time_str": "2026-12-22 10:54",
-        "timestamp": 1797908040.0
-      },
-      {
-        "source": "民視新聞網",
-        "bias_tag": "泛綠／深綠本土傾向（鮮明支持台灣主體性與執政黨）",
-        "title": "逼宮鄭麗文？張亞中赴黨中央踢館 籲總統初選後交兵權 - 民視新聞網",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1INGhzSDJoZXVwcFMwelZGdGpjSENrOUpCbVFrcXpsVFA4WlVSNmNuU3lhdkdUWVlyQmswc2RBZmtkZW9FNnNIOGVia1A3LWJFazZOWGlKZi1rOGkzelBhRQ?oc=5",
-        "time_str": "2026-12-22 11:15",
-        "timestamp": 1797909306.0
-      },
-      {
-        "source": "壹電視",
-        "bias_tag": "商業綜合／電視新聞台（仍須依當篇用詞判讀）",
-        "title": "踢館鄭麗文！ 張亞中籲總統初選後「黨魁交兵權」 - 壹電視",
-        "link": "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-12-22/2563015.html",
-        "time_str": "2026-12-22 12:46",
-        "timestamp": 1797914760.0
-      },
-      {
-        "source": "知新聞",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "黨中央踢館鄭麗文！張亞中籲總統初選後「黨魁交兵權」 國民黨：審慎研議 - 知新聞",
-        "link": "https://www.knews.com.tw/news/EA1356DDB71FE2F6F15CD8EF41F8F490",
-        "time_str": "2026-12-22 13:59",
-        "timestamp": 1797919140.0
-      },
-      {
-        "source": "NOWnews今日新聞",
-        "bias_tag": "商業綜合／立場視議題而定",
-        "title": "張亞中出手！要馬朱韓傅參與決定不分區 國民黨冷回：要尊重制度 | 政治快訊 | 要聞 - NOWnews今日新聞",
-        "link": "https://www.nownews.com/news/6902789",
-        "time_str": "2026-12-22 14:09",
-        "timestamp": 1797919775.0
-      },
-      {
-        "source": "三立新聞",
-        "bias_tag": "泛綠傾向",
-        "title": "鄭麗文昔對手出招！張亞中拋「指揮權給總統候選人」　國民黨：感謝關心 - 三立新聞",
-        "link": "https://www.setn.com/news/1959781",
-        "time_str": "2026-12-22 14:17",
-        "timestamp": 1797920220.0
-      },
-      {
-        "source": "太報 TaiSounds",
-        "bias_tag": "泛綠／本土自由派傾向",
-        "title": "張亞中籲總統候選人統籌選戰、鄭麗文退居二線國民黨：審慎研議| 政治焦點 - 太報 TaiSounds",
-        "link": "https://www.taisounds.com/news/content/70/316657",
-        "time_str": "2026-12-22 14:32",
-        "timestamp": 1797921165.0
-      },
-      {
-        "source": "ETtoday新聞雲",
-        "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
-        "title": "張亞中拋總統初選後「鄭麗文交兵權」　國民黨冷回：尊重制度 - ETtoday新聞雲",
-        "link": "https://www.ettoday.net/news/20261222/3292835.htm",
-        "time_str": "2026-12-22 14:57",
-        "timestamp": 1797922620.0
-      },
-      {
-        "source": "FTNN 新聞網",
-        "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
-        "title": "張亞中再提黨主席讓權總統候選人 陳以信：黨中央須遵循現行規定 - FTNN 新聞網",
-        "link": "https://www.ftnn.com.tw/news/607440",
-        "time_str": "2026-12-22 15:10",
-        "timestamp": 1797923400.0
-      },
-      {
-        "source": "大紀元",
-        "bias_tag": "境外媒體／海外華文媒體（對中共持批判立場，仍須依當篇用詞判讀）",
-        "title": "張亞中提案「制度改革建議提案書」 藍黨中央：審慎研議 - 大紀元",
-        "link": "https://www.epochtimes.com/b5/26/12/22/n14911926.htm",
-        "time_str": "2026-12-22 15:22",
-        "timestamp": 1797924120.0
-      },
-      {
-        "source": "Newtalk新聞",
-        "bias_tag": "泛綠／本土派傾向",
-        "title": "張亞中籲黨主席退居二線 國民黨：審議研議 - Newtalk新聞",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrNzV2X0JFMEFIY0RMeHpRekRlV3NQODBabk1FTGJMWHVKX0MtOEtRdDZXRF82V1g2NE1UOGU4U25nOVRITjhlSFhiX1dhLTlRQUpCNnN4Ync1REU?oc=5",
-        "time_str": "2026-12-22 15:24",
-        "timestamp": 1797924273.0
-      },
-      {
-        "source": "鏡週刊Mirror Media",
-        "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
-        "title": "黨內都搞不好怎麼治理國家？張亞中親送「2028提名改革提案」內容曝光 國民黨回應了 - 鏡週刊Mirror Media",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XeWppTTRKbnJzQTF3WG1hV0xQb0o5TWhKTGlCaGNYcDREMjJudklQOFo1Y3M0LWZBcFZDWERQLW0ydUpGaDJxWDE1VEtlMFpGYkU2a19XUERmczg?oc=5",
-        "time_str": "2026-12-22 16:01",
-        "timestamp": 1797926460.0
-      },
-      {
-        "source": "鏡報",
-        "bias_tag": "偏綠／揭弊與政經網媒（鏡傳媒體系）",
-        "title": "張亞中籲推總統候選人後「黨主席退二線」 國民黨：尊重制度是全黨責任 - 鏡報",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxTFR5eEowam1pTjdOS0tTamtveHhBZnpnNUtjcEpIZzNUMm1SV2pUM1dhSktha1FCYTFoRlA1NnJZQjBveFp4M2dKT01SNklBcXpr?oc=5",
-        "time_str": "2026-12-22 17:12",
-        "timestamp": 1797930760.0
-      },
-      {
-        "source": "放言Fount Media",
-        "bias_tag": "泛綠傾向",
-        "title": "張亞中親赴黨中央要求交出選戰指揮權！鄭麗文領導的國民黨中央正式回應陳以信強調黨章與現行制度不能踰越 - 放言Fount Media",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uRDR2SnhVSDFQblBuZkJ1X0REaEdtZDB5amtWN2lYQlRpWkVBN0ZPblJ2QmJXUzVScVlpUTBpNU4wUHZMSFRNZU9lRVJHa0tHUXc?oc=5",
-        "time_str": "2026-12-22 17:26",
-        "timestamp": 1797931568.0
-      },
-      {
-        "source": "鏡新聞",
-        "bias_tag": "商業綜合／新聞台（仍須依當篇用詞判讀）",
-        "title": "獨家／鄭麗文壓力來了？柯志恩私下串聯另立共主 黃復興系統恐遭波及 - 鏡新聞",
-        "link": "https://www.mnews.tw/external/mirrordaily105530",
-        "time_str": "2026-12-22 17:29",
-        "timestamp": 1797931740.0
-      },
-      {
-        "source": "聚財網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "逼宮鄭麗文？張亞中提案黨中央 籲總統初選後黨主席「交兵權」 - 聚財網",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPUEhGQ2JWcm9QemZ3UHVIRmEwbWFMOElxSnZRM19zYVhMNjJvbmNaSlBOQkF3d2xKWXBEc3BDckRFRV9JbDdFQmNpem0?oc=5",
-        "time_str": "2026-12-22 18:50",
-        "timestamp": 1797936611.0
-      },
-      {
-        "source": "LIFE 生活網",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "盼國民黨打贏2028年大選 張亞中提案總統候選人主導指揮權、黨主席退居第二線 - LIFE 生活網",
-        "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQOXBEcDhUbHBFUTNRYzRFUnBkNmVwcDA1ak1MSktHMzRXM1JwU0pta3l3WDUtckdjZVpQNndPVHQ5SE94UGlvS0U3OHR4LWVTdEN5bUJqX0dseUpXX3Y4WHRqRkZTYjRFMXNFSzZUcGdRVHpHXy1iZjFna2NLZ280UmtfU2xzcVRwRHFmQ25Od2xtVEhtQ2VrVmVxQlg5OVRFdXRkcy1lQXE0VTU4ZENYbVlBWlJpNF9WTFduZXp6UkRyZWJ6c21fRjFzUG50MDEtS0luUHZMcEFpaXIzaUxZMVBPYlZtX2JzTllHY0NkWEhkMXNBdldQRk5VS1JDeXJkLU1LZ0hGUmR0YzJFM1g2R2hlVU5LckdfbjNZUjdIUFV5OEprd0JuUkhMUmFxTV9TMmJtcjNldGFhZ1pOXzdvUjRGTE1MdVdCTXhpRXMzbkxLd09HRUpWTWwtQTk1VXEycXd2OGRzNDFnbzRScGc?oc=5",
-        "time_str": "2026-12-22 19:14",
-        "timestamp": 1797938050.0
-      },
-      {
-        "source": "品傳媒",
-        "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
-        "title": "國民黨回應張亞中改革提案 陳以信稱黨中央審慎研議、須依黨章程序 - 品傳媒",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kd2tGakZjYmw5TVhkeWt5RGFRRFFjelRfbXM4VHVNa3EzN2xzNjQ2alM3dGREVGFiODJKdGNZQUM3NGwzRENzWDlvTDBzcWs?oc=5",
-        "time_str": "2026-12-22 21:27",
-        "timestamp": 1797946060.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "張亞中建議鄭麗文把指揮權交給總統候選人 國民黨竟願研議 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WeWJhVzduSE5jeElqUFd0QlZQSGFJZFdKbFQxVnFHSTdYMTRQUHlkbTlYZ2VucU4yeGVrdjNfNE1IUmNEdENjeEJHa05mSkc4S1VZR0dmalpsaE9WNHQtWU93aDFjaDA3dVHSAW9BVV95cUxOeXVyS3RsMVBKb3JEVVRPa0FFSl9BMXNFZnFzQXJiVXk3eWtjLXM3UUh3MUl5ZFZsYzZtbloyd2hjakd6SmUzWUJfZ1IxU3VvZ1ZpLTBIeDZUcGJHNFVIbUJNX1IwODFnVzMyUFd4OGM?oc=5",
-        "time_str": "2026-12-23 00:16",
-        "timestamp": 1797956173.0
-      },
-      {
-        "source": "自由時報",
-        "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
-        "title": "國民黨內亂 王金平籲鄭與黨團多溝通 - 自由時報",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRm80S0ZfbGk0cVRDYmZWbHRHZGVxYU1CMS1TenRXVVhnbmxTQlpvbTZnY19BMldvdm9HcnQyVDMyVEhkcFlHeFVoRjNIRVFXbnNWMFo5NW5tTnl5R2lXYtIBZkFVX3lxTFB3a3hqT1VYYzVxeE15Z0tzUG9sRVZBM1N1a0ZxS21UZ19sRTByUUpGNlFfM0ttU0U3QnJyVEFZX1B0VlNYREZvNTRwSTlLcUtNemwxMTl0S2JfaUotaHZNa0JScVJVZw?oc=5",
-        "time_str": "2026-12-23 05:30",
-        "timestamp": 1797975000.0
       }
     ]
   }

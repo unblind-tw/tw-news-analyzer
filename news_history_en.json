@@ -1,5 +1,162 @@
 [
  {
+  "id": "20270102_0746",
+  "date_str": "2027-01-02 07:46",
+  "period": "早報",
+  "period_en": "morning edition",
+  "topic_zh": "無人機 國防特展",
+  "headline": "Taiwan Holds Presidential Office Defense Exhibition for New Year",
+  "what_all_sides_report": "The Presidential Office held a national defense industry exhibition on 1 January 2027, featuring drones and unmanned boats from 11 participating units. President Lai Ching-te (賴清德) visited the exhibition, and visitor numbers surpassed 15,000 to reach a single-day record.",
+  "missed_if_blue_only": "Nothing that could be traced to a source article in this edition",
+  "missed_if_green_only": "Nothing that could be traced to a source article in this edition",
+  "nobody_explained": "No missing piece could be traced to source articles in this edition.",
+  "source_trail": "Commercial Times first published a preview report on the defense exhibition on 31 December 2026, followed by comprehensive coverage on 1 January 2027 as the exhibition opened to the public.",
+  "reliability_verdict": "The exhibition's staging, visitor numbers, and displayed equipment are confirmed facts from official sources, whereas the analyses of stock market gains and corporate benefits represent financial commentary and projections.",
+  "framing": [
+   {
+    "camp": "blue",
+    "outlets": [
+     "Commercial Times",
+     "UDN",
+     "TVBS",
+     "Storm Media"
+    ],
+    "summary": "Emphasised the financial investment aspects, stock market gains, and the scale of upcoming defense contracts such as unmanned aerial vehicles."
+   },
+   {
+    "camp": "green",
+    "outlets": [
+     "Liberty Times",
+     "Newtalk",
+     "SETN",
+     "TaiSounds"
+    ],
+    "summary": "Emphasised the record-breaking visitor turnout and the President's inspection and encouragement of indigenous submarine and defense development teams."
+   },
+   {
+    "camp": "neutral",
+    "outlets": [
+     "Business Today",
+     "CTS",
+     "NOWnews",
+     "PTS News"
+    ],
+    "summary": "Detailed the specific equipment areas and participating units at the exhibition, noting planned procurements and supply chain security."
+   }
+  ],
+  "context_notes": [],
+  "names_to_check": [
+   {
+    "zh": "潘孟安",
+    "en": "Pan Men-an",
+    "type": "person",
+    "origin": "Taiwan"
+   }
+  ],
+  "reliability": {
+   "score": 90,
+   "parts": [
+    {
+     "name": "Named sources",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Cross-camp agreement",
+     "got": 25,
+     "max": 25
+    },
+    {
+     "name": "Concrete figures and documents",
+     "got": 20,
+     "max": 25
+    },
+    {
+     "name": "Single-source risk",
+     "got": 20,
+     "max": 25
+    }
+   ]
+  },
+  "coverage": {
+   "total": 27,
+   "counts": {
+    "blue": 8,
+    "green": 9,
+    "white": 0,
+    "neutral": 6,
+    "unclassified": 4
+   }
+  },
+  "basis": {
+   "fulltext": 7,
+   "total": 27,
+   "note": "Full article text was read for 7 of 27 articles; the rest of the analysis relies on headlines and summaries."
+  },
+  "links": [
+   {
+    "camp": "blue",
+    "outlet": "Commercial Times",
+    "outlet_listed": true,
+    "title_zh": "元旦國防展 無人載具秀肌肉 搶百億單",
+    "url": "https://www.ctee.com.tw/news/20270101700116-439901",
+    "time": "2027-01-01 03:00"
+   },
+   {
+    "camp": "blue",
+    "outlet": "UDN",
+    "outlet_listed": true,
+    "title_zh": "國防產業特展明登場！321億無人機大單明年開標 這檔率先大漲",
+    "url": "https://udn.com/news/story/7251/9972892",
+    "time": "2026-12-31 12:48"
+   },
+   {
+    "camp": "green",
+    "outlet": "TaiSounds",
+    "outlet_listed": true,
+    "title_zh": "破紀錄！ 總統府元旦大開放 參觀人數破1.5萬人創新高",
+    "url": "https://www.taisounds.com/news/content/70/318565",
+    "time": "2027-01-01 16:53"
+   },
+   {
+    "camp": "green",
+    "outlet": "SETN",
+    "outlet_listed": true,
+    "title_zh": "蔡明亮跨年談兩岸快互通 網：明年不來了",
+    "url": "https://www.setn.com/news/1965119",
+    "time": "2027-01-01 12:50"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "PTS News",
+    "outlet_listed": true,
+    "title_zh": "總統府國防特展秀無人載具 國軍擬購1320艘無人艇",
+    "url": "https://news.pts.org.tw/article/842632",
+    "time": "2027-01-01 15:29"
+   },
+   {
+    "camp": "neutral",
+    "outlet": "Business Today",
+    "outlet_listed": true,
+    "title_zh": "海鯤號進入深水潛航！賴清德逛國防特展發限定乖乖，雷虎、漢翔、台船⋯11家秀肌肉，5大領域裝備一次看",
+    "url": "https://www.businesstoday.com.tw/article/category/183027/post/202701010005/",
+    "time": "2027-01-01 14:50"
+   }
+  ],
+  "caution": "",
+  "ai_disclosure": "Compiled automatically from Taiwanese news coverage with AI assistance. Outlet leanings follow our published media-spectrum list. Check the linked originals before citing.",
+  "review": {
+   "status": "ok",
+   "issues": []
+  },
+  "zh_names_added": [
+   "Lai Ching-te 補上 (賴清德)"
+  ],
+  "model": "gemini-2.5-flash",
+  "glossary_version": "20261215v7",
+  "generated_at": "2027-01-02 07:46"
+ },
+ {
   "id": "20270101_0746",
   "date_str": "2027-01-01 07:46",
   "period": "早報",
