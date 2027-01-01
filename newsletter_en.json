@@ -1,6 +1,18 @@
 {
  "emails": [
   {
+   "date": "2027-01-01",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_0hddfdq1k79n4ax2dy0nddpp77",
+   "subject": "Jan 1: Presidential Office Holds New Year's Day Flag-Raising Ceremony with Defense Exhibition",
+   "editions": [
+    "20270101_0746"
+   ],
+   "at": "2027-01-01 18:48",
+   "chars": 2203
+  },
+  {
    "date": "2026-12-31",
    "mode": "on",
    "status": "sent",
@@ -286,6 +298,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2027-01-01 18:48",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2026-12-31 18:47",
    "count": 0,
