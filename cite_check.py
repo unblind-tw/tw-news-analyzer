@@ -21,6 +21,7 @@ import re
 import evidence as ev
 import grounding
 
+STYLE_RE = re.compile(r"平實|詳實|客觀(?:報導|記錄)|完整記錄|角度|戰略需求|切入|(?:偏重|側重|著重)(?!.*(?:批評|質疑|隱匿|不足))")
 MIN_QUOTED = 4   # 引號裡至少幾個字才當成原話核對
 LIST_RE = re.compile(r"上榜媒體|^\s*(?:泛藍|泛綠|泛白|公媒)[^：:，。]{0,20}[：:]?\s*$")  # 表格寫成清單時，列媒體名稱的那一行
 BOOK_RE = re.compile(r"《([^》]{2,20})》")
@@ -53,7 +54,7 @@ def build_prompt(units, arts):
 - "a" 和 "quote"：先在 by 那家媒體的報導裡找，逐字照抄原文（10～60 字，不可改字、不可拼接）。那家沒有寫、別家有寫，就抄別家的。都沒有就留空字串。
 - "same"：抄的原文是不是真的在講這件事，true 或 false。原文只寫「要求開會」，句子寫「已經開會」，就是 false；說話的人不同、批評的對象不同、時間先後相反、語氣比原文絕對，也是 false。
 
-不用列的：整個陣營的比較（「泛綠媒體較少提到」「藍媒多聚焦」）、「聚焦」「強調」「激烈」這類形容、我們自己的推論。
+不用列的：整個陣營的比較（「泛綠媒體較少提到」「藍媒多聚焦」）、「聚焦」「強調」「激烈」「平實報導」「偏重○○角度」這類形容（但「聚焦甲事」的甲事要列）、我們自己的推論。
 寧可嚴格：只有大致相關、沒有真的寫到，就不算。
 
 只輸出 JSON，每一句都要有：
@@ -95,6 +96,11 @@ def quoted_elsewhere(unit, arts, same_outlet):
     return out
 
 
+def _is_style(claim):
+    """「平實記錄各方說法」「偏重財務投資角度」只是形容寫法，沒有說誰做了什麼，不用找原文。有引號、數字、發言的不算。"""
+    return bool(STYLE_RE.search(claim)) and len(ev.plain(claim)) <= 32 and not re.search(r"[「『\d]", claim) and not ev.SPEECH_RE.search(claim)
+
+
 def judge(unit, answer, arts, same_outlet):
     """回傳 (對不上的說明, 可以改引的媒體)。說明是空字串＝對得上。
     可以改引的媒體：每一件事都在同一家別的媒體找得到時才有。"""
@@ -102,9 +108,18 @@ def judge(unit, answer, arts, same_outlet):
     if not claims:
         return "AI 沒有逐項核對這一句", []
     bad, hit, real = [], set(), []
-    for c in claims:
+    facts = [c for c in claims if not _is_style(str(c["claim"]))]
+    found = set()  # 括號列好幾家、沒說哪件事是哪家寫的：AI 每家各列一筆時，有一家寫了就算
+    for c in facts:
+        a = ev.find_article(str(c.get("quote") or ""), str(c.get("a") or "").strip().strip("[]"), arts) if c.get("same") is True else None
+        if a and any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["cites"]):
+            found.add(ev.plain(str(c["claim"])))
+    for c in facts:
         quote, by = str(c.get("quote") or ""), str(c.get("by") or "").strip("《》 ")
         a = ev.find_article(quote, str(c.get("a") or "").strip().strip("[]"), arts) if c.get("same") is True else None
+        if not (a and any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["outlets"])) \
+                and not unit["named"] and ev.plain(str(c["claim"])) in found:
+            continue
         if not a:
             bad.append(f"找不到原文：{str(c['claim'])[:40]}")
             real.append(None)
@@ -119,7 +134,8 @@ def judge(unit, answer, arts, same_outlet):
             bad.append(f"{'、'.join(want)}沒寫、{a['source']}才有：{str(c['claim'])[:40]}")
     lost = quoted_elsewhere(unit, arts, same_outlet)
     bad += [f"被引的媒體沒有「{q[:30]}」這句原話" for q in lost]
-    bad += [f"{o}沒有對得上的內容" for o in unit["named"] if o not in hit and not bad]
+    if facts and not bad:
+        bad += [f"{o}沒有對得上的內容" for o in unit["named"] if o not in hit]
     swap = list(dict.fromkeys(real)) if bad and None not in real else []
     if len(swap) != 1:
         swap = []

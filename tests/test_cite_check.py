@@ -94,6 +94,14 @@ check("沒有引媒體的句子不問 AI、一字不改", new == plain_report an
 
 new, info, p = run("- 本次上榜媒體：自由時報、鏡報、上報")
 check("只列媒體名稱的那一行不查", not p and info["units"] == 0)
+two = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合在選前、選舉中間跟選後都不會改變"), claim("不會改變", "鏡報", same=False)]
+new, info, p = run(R5, [two])
+check("括號列兩家、AI 每家各列一筆：有一家寫就留，只留那一家", "（見自由時報報導）" in new and not info["removed"], (new, info))
+R8 = HEAD + "《自由時報》與《鏡報》都提到新北藍白合不會改變。"
+new, info, p = run(R8, [two], "")
+check("正文說兩家都有寫：兩家都要對得上", "鏡報" not in new and info["removed"], (new, info))
+check("形容寫法的不查，有內容的照查", cc._is_style("聯合新聞網偏重財務投資角度") and cc._is_style("平實記錄各方說法")
+      and not cc._is_style("關注其政治經驗不足的挑戰") and not cc._is_style("平實報導「該打屁股」") and not cc._is_style("安理會召開緊急會議"))
 R7 = HEAD + "自由時報寫到新北藍白合不會改變，並引發在野黨批評（見自由時報報導）。"
 bad7 = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合在選前、選舉中間跟選後都不會改變"), claim("在野黨批評", "自由時報")]
 new, info, p = run(R7, [bad7], "自由時報寫到新北藍白合不會改變（見自由時報報導）。", [bad7[:1]])
