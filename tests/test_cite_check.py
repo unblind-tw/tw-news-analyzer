@@ -92,6 +92,15 @@ plain_report = "**【多方對照事實摘要】**：數發部開放查詢。\n\
 new, info, p = run(plain_report)
 check("沒有引媒體的句子不問 AI、一字不改", new == plain_report and not p and info["units"] == 0)
 
+new, info, p = run("- 本次上榜媒體：自由時報、鏡報、上報")
+check("只列媒體名稱的那一行不查", not p and info["units"] == 0)
+R7 = HEAD + "自由時報寫到新北藍白合不會改變，並引發在野黨批評（見自由時報報導）。"
+bad7 = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合在選前、選舉中間跟選後都不會改變"), claim("在野黨批評", "自由時報")]
+new, info, p = run(R7, [bad7], "自由時報寫到新北藍白合不會改變（見自由時報報導）。", [bad7[:1]])
+check("「引發批評」整個小句沒根據：可以刪掉那一段", new.endswith("自由時報寫到新北藍白合不會改變（見自由時報報導）。"), (new, info))
+new, info, p = run(R7, [bad7], "（見自由時報報導）。")
+check("刪到只剩出處括號：整句拿掉", "（見自由時報報導）" not in new, new)
+
 print("=== 三、職稱、不在清單的媒體、數字 ===")
 new, info, p = run("**【多方對照事實摘要】**：新北市副市長李四川表示藍白合不會改變，議會也會繼續合作。")
 check("職稱照報導改正", "新北市市長李四川" in new and info["titles"], (new, info))

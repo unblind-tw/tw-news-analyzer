@@ -22,6 +22,7 @@ import evidence as ev
 import grounding
 
 MIN_QUOTED = 4   # 引號裡至少幾個字才當成原話核對
+LIST_RE = re.compile(r"上榜媒體|^\s*(?:泛藍|泛綠|泛白|公媒)[^：:，。]{0,20}[：:]?\s*$")  # 表格寫成清單時，列媒體名稱的那一行
 BOOK_RE = re.compile(r"《([^》]{2,20})》")
 OTHER_CAMP = {"blue": ("blue", "white"), "green": ("green",)}
 
@@ -44,7 +45,8 @@ def build_prompt(units, arts):
     data = "\n\n".join(f"[{a['id']}] {a['source']}\n{a['text'].strip()}" for a in arts)
     return f"""你是查證編輯，只查一件事：句子說「某媒體有報導」的內容，那家媒體是不是真的有寫。
 
-把【待查句子】每一句拆成一件一件可以查的事（claims），不可以漏掉：每個事件、動作、說法、引號裡的原話、數字、細節都各算一件。例如「安理會召開緊急會議與中俄譴責」是兩件：安理會開了會、中俄譴責。
+把【待查句子】每一句拆成一件一件可以查的事（claims），不可以漏掉：每個事件、動作、說法、引號裡的原話、數字、細節都各算一件。
+一件事裡不可以用「與」「及」「以及」「並」「、」連著兩件：「安理會召開緊急會議與中俄譴責細節」要拆成三筆「安理會已經召開緊急會議」「中國譴責」「俄羅斯譴責」。標題只寫到其中一件，其他幾件就是沒有寫。
 每一件事填：
 - "claim"：這件事，照句子的意思寫，不可以改得比較模糊。
 - "by"：句子說是哪一家寫的，從「引用的媒體」裡選一家。句子說好幾家都寫了同一件事（例如「甲報與乙報都提到…」），就每家各填一筆；句子後面的括號列了好幾家、沒有說哪件事是哪一家寫的，就選真的有寫的那一家。
@@ -164,7 +166,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
             for p in parts:
                 checked.append((r.get("field") or r["kind"], r.get("pre") if isinstance(r.get("pre"), str) else "", p))
     for where, pre, p in checked:
-        if where == "table" and "id" not in p:
+        if (where == "table" and "id" not in p) or LIST_RE.search(p["text"]) or "上榜媒體" in pre:
             continue  # 上榜媒體、推論結論那幾欄
         p["text"], notes = fix_titles(p["text"], arts)
         titles += notes
@@ -206,7 +208,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
                 print(f"⚠️ 出處改寫失敗，直接拿掉對不上的句子：{e}")
                 fixes = {}
             for u in bad:
-                new = ev.clean_fix(u, fixes.get(u["id"]) or {}, arts)
+                new = ev.clean_fix(u, fixes.get(u["id"]) or {}, arts, keep_speech=False)
                 if new and ev.plain(new) != ev.plain(u["old"]):
                     u["text"] = new
                     u["cites"], u["named"] = outlets_in(new, sources, same_outlet)
@@ -223,6 +225,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
                 answers = {}
             for u in retry:
                 problem, _ = judge(u, answers.get(u["id"]), arts, same_outlet)
+                u["problem"] = problem
                 _trace(trace, u, answers.get(u["id"]), "改寫後")
                 if problem:
                     u["drop"], u["why"] = True, problem
@@ -262,7 +265,7 @@ def _keep_hit(u):
 
 def _trace(trace, u, answer, note=""):
     if trace is not None:
-        trace.append(f"{note}{'✗' if u.get('problem') or note else '○'}｜{u['text'].strip()[:160]}" + (f"\n    ！{u['problem']}" if u.get("problem") else "")
+        trace.append(f"{note}{'✗' if u.get('problem') else '○'}｜{u['text'].strip()[:160]}" + (f"\n    ！{u['problem']}" if u.get("problem") else "")
                      + "".join(f"\n    {c.get('by')}｜{c.get('same')}｜{c.get('claim')} ← {c.get('a')} {c.get('quote')}"
                                for c in (answer or {}).get("claims") or [] if isinstance(c, dict)))
 

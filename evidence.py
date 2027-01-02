@@ -347,10 +347,10 @@ def _clauses(text):
     return [c for c in out if c]
 
 
-def _only_cut(new, old, quotes, stance):
+def _only_cut(new, old, quotes, stance, keep_speech=True):
     """縮短版只能「刪」：每一小句要整句照原句，或是原句、原文裡某一小句的一段，
     而且刪掉的部分不能有否定、保留語氣或「誰說的」，免得意思變了。"""
-    if not stance and SPEECH_RE.search(old) and not SPEECH_RE.search(new):
+    if keep_speech and not stance and SPEECH_RE.search(old) and not SPEECH_RE.search(new):
         return False
     base = _clauses(old)
     source = base + [c for q in quotes for c in _clauses(q)]
@@ -366,19 +366,20 @@ def _only_cut(new, old, quotes, stance):
     return True
 
 
-def clean_fix(unit, answer, arts):
-    """AI 提出的縮短版能不能用：不可以更長，只能刪，不能改寫。不能用回傳空字串。"""
+def clean_fix(unit, answer, arts, keep_speech=True):
+    """AI 提出的縮短版能不能用：不可以更長，只能刪，不能改寫。不能用回傳空字串。
+    keep_speech=False：可以把「引發批評」這種對不上的小句整句刪掉（cite_check.py 刪完會再核對一次）。"""
     old, new = paren_cites(unit["text"]), paren_cites(str(answer.get("fix") or "").strip().replace("\n", ""))
     if unit["where"] == "stance":
         new = re.sub(r"^(?:〔[^〕]*〕|[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r")\s*[：:]\s*", "", new)
     new = new.replace("|", "").replace("｜", "").replace("**", "")
-    if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)) + 6:
+    if len(plain(CITE_PAREN_RE.sub("", new))) < 8 or len(plain(new)) > len(plain(old)) + 6:
         return ""
     quotes = []
     for e in answer.get("evidence") or []:
         if isinstance(e, dict) and find_article(str(e.get("quote") or ""), str(e.get("a") or "").strip("[] "), arts):
             quotes.append(str(e["quote"]))
-    if not _only_cut(new, old, quotes, unit["where"] == "stance"):
+    if not _only_cut(new, old, quotes, unit["where"] == "stance", keep_speech):
         return ""
     if unit["where"] == "blind" and not re.search(r"較少|未|沒有|淡化", new):
         return ""
