@@ -1,6 +1,18 @@
 {
  "emails": [
   {
+   "date": "2027-01-02",
+   "mode": "on",
+   "status": "sent",
+   "email_id": "em_2h4vwvbxwv97xs69qnqt8waygn",
+   "subject": "Jan 2: Taiwan Holds Presidential Office Defense Exhibition for New Year",
+   "editions": [
+    "20270102_0746"
+   ],
+   "at": "2027-01-02 18:45",
+   "chars": 1725
+  },
+  {
    "date": "2027-01-01",
    "mode": "on",
    "status": "sent",
@@ -298,6 +310,13 @@
   }
  ],
  "subscribers": [
+  {
+   "at": "2027-01-02 18:45",
+   "count": 0,
+   "source": "newsletter",
+   "limit": 100,
+   "alert_80": false
+  },
   {
    "at": "2027-01-01 18:48",
    "count": 0,
