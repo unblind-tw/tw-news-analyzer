@@ -15,7 +15,6 @@ import requests
 import blindspot
 import evidence
 import grounding
-import news_time
 
 API_KEY = os.environ.get("GEMINI_API_KEY")
 TW_TZ = timezone(timedelta(hours=8))
@@ -265,8 +264,7 @@ def fetch_rss(query, max_items=45):
             "direct_url": "",
             "snippet": "",
             "time_str": ts_str,
-            "timestamp": ts_val,
-            "time_from": "google"
+            "timestamp": ts_val
         })
         if len(articles) >= max_items:
             break
@@ -326,8 +324,7 @@ def fetch_bing_rss(query, max_items=25, sort_by_date=False):
             "direct_url": direct_url,
             "snippet": snippet,
             "time_str": ts_str,
-            "timestamp": ts_val,
-            "time_from": "bing"  # Bing 的時間常差 14 小時，抓完內文後由 news_time.correct 校正
+            "timestamp": ts_val
         })
         if len(articles) >= max_items:
             break
@@ -479,7 +476,6 @@ def fetch_topic_articles(hot_topic, pool):
         if existing.get("timestamp", 0) == 0 and a.get("timestamp", 0) > 0:
             existing["timestamp"] = a["timestamp"]
             existing["time_str"] = a["time_str"]
-            existing["time_from"] = a.get("time_from", "")
 
     def merge_batch(batch):
         added = matched = 0
@@ -633,9 +629,6 @@ def extract_jsonld_body(raw_html, max_chars=MAX_EXCERPT_CHARS):
     return clean_html_text(body)[:max_chars].strip()
 
 
-PAGE_TIMES = {}  # {網址: news_time.page_time 的結果}，抓內文時順便記下
-
-
 def fetch_page_excerpt(url):
     """回傳 (文字, 種類, 狀態)。種類 page＝抓到網頁內文；og＝只拿到網頁的摘要欄位；空字串＝失敗。"""
     if not url or "news.google.com" in url:
@@ -649,7 +642,6 @@ def fetch_page_excerpt(url):
             raw_bytes = resp.raw.read(MAX_PAGE_BYTES, decode_content=True) or b""
             declared = resp.encoding
         raw_html = decode_html_bytes(raw_bytes, declared)
-        PAGE_TIMES[url] = news_time.page_time(raw_html)
         excerpt = extract_article_excerpt(raw_html, MAX_EXCERPT_CHARS)
         if len(excerpt) >= 80:
             return excerpt, "page", "ok"
@@ -722,17 +714,6 @@ def enrich_cross_camp_excerpts(articles):
         print(f"  內文抓取 {domain}：{status}")
         if kind != "page":
             fail_counter[status] += 1
-
-    # Bing 給的時間常差 14 小時：用網頁時間校正，分不出來的標「未知時間」（要在組摘錄之前做）
-    before = {id(a): a["time_str"] for a in articles}
-    try:
-        FETCH_STATS["bing_time"] = news_time.correct(articles, PAGE_TIMES, time.time(), title_key)
-    except Exception as e:  # noqa: BLE001  校正出錯不影響本期報告
-        FETCH_STATS["bing_time"] = {"error": str(e)[:120] or type(e).__name__}
-    print(f"Bing 時間校正：{json.dumps(FETCH_STATS['bing_time'], ensure_ascii=False)}")
-    for a in articles:
-        if a.get("time_from") == "bing":
-            print(f"  {before[id(a)]} → {a['time_str']}｜{a['source']}｜{a['title'][:30]}")
 
     # 每陣營最多 MAX_FULLTEXT_PER_CAMP 篇、總計最多 MAX_FULLTEXT_TOTAL 篇；先挑真的抓到內文的，名額沒滿才用摘要補
     excerpts = []
@@ -1951,14 +1932,12 @@ def main():
     print(f"鎖定本時段分析議題：{hot_topic}")
 
     topic_articles = fetch_topic_articles(hot_topic, pool)
-    def by_time(x):
-        return x["timestamp"] if x["timestamp"] > 0 else 9999999999
-
-    topic_articles.sort(key=by_time)
+    topic_articles.sort(
+        key=lambda x: x["timestamp"] if x["timestamp"] > 0 else 9999999999
+    )
 
     # 跨陣營抓內文摘錄（讓 AI 看得到真實數據、法條與完整引述）
     fulltext_excerpts = enrich_cross_camp_excerpts(topic_articles)
-    topic_articles.sort(key=by_time)  # 抓內文時校正過 Bing 的時間，要重排
 
     # 統計各陣營真實篇數，避免單邊聲量時 AI 硬湊偽均衡
     camp_counts = Counter(
@@ -2042,9 +2021,6 @@ def main():
 【人物現任職務與黨籍（程式對照表，2026-12 查證；資料一、資料二寫法不同時以資料為準，資料沒寫職稱時才用這裡）】
 {roles_text}
 
-【日期換算】
-{news_time.date_note(started_tw)}
-
 【核心寫作鐵律（務必嚴格遵守，否則報告不合格）】
 1. **零空話原則**：禁止寫出「藍媒強調在野監督、綠媒強調執政說明」這類套話。每一項盲點、框架對照都必須盡可能引用上述資料中的**具體數字、法條／預算名稱、人名原話或時間點**。
 2. **禁止腦補原則**：所有數據與引述必須來自上方資料一或資料二；資料中未提及的細節不得自行編造。
@@ -2093,7 +2069,7 @@ def main():
 - **只看泛綠媒體的受眾盲點**：（寫藍白或公媒有報、但綠營報導沒提到的在野黨質疑、預算／程序細節或民間反彈依據，附出處）
 
 ### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核
-- **🕒 傳播時間軸還原**：哪一家原生媒體在幾點幾分率先發布第一篇報導？隨後各陣營媒體如何接力擴散、改寫標題或發動反擊？日期和時間照資料一抄；標「未知時間」的報導不要寫時間，也不要說它率先或較晚報導。時間軸寫的是媒體發稿的時間，不要當成事情發生的時間。
+- **🕒 傳播時間軸還原**：哪一家原生媒體在幾點幾分率先發布第一篇報導？隨後各陣營媒體如何接力擴散、改寫標題或發動反擊？
 - **🔗 真正消息源頭判定**：這波新聞的最原始起點為何？（如官方記者會／立院公開質詢／特定政治人物公開貼文／匿名「知情人士」放話等）
 - **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：指出藍綠雙方忙著口水攻防時，都刻意省略或沒講清楚的 1～2 個關鍵前提（例如現行法規原本怎麼規定、該筆金額佔總預算比例、後續仍須經過哪些法定程序，或單一消息來源尚未獲第三方證實）。
 - **🛡️ 消息可靠度評分**：80分（請直接將此處的「80分」替換為下方四項加總後的 0～100 實際總分，例如「84分」，切勿在冒號前加上任何數字）
