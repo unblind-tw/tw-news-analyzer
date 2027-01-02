@@ -261,6 +261,12 @@ def basis_of(entry):
             "note": "The analysis relies mainly on headlines and summaries."}
 
 
+def _known_time(a):
+    """報導時間；「未知時間」回空字串。"""
+    t = a.get("time_str", "")
+    return t if t[:1].isdigit() else ""
+
+
 def pick_links(entry, outlets, per_camp=2, limit=8):
     """每個立場挑最新的幾篇附原文連結（優先有原始網址的）。"""
     by_camp = {c: [] for c in CAMP_ORDER}
@@ -271,7 +277,8 @@ def pick_links(entry, outlets, per_camp=2, limit=8):
         if camp == "unclassified":
             continue  # 未分類媒體沒有英文名稱，也無法標示立場，不放進連結
         # 先依時間由新到舊，再把有原始網址的排前面（sorted 是穩定排序，同組內維持時間順序）
-        arts = sorted(by_camp[camp], key=lambda a: a.get("time_str", ""), reverse=True)
+        # 「未知時間」排最後：直接比字串，中文會排在數字前面，變成最新的
+        arts = sorted(by_camp[camp], key=_known_time, reverse=True)
         arts = sorted(arts, key=lambda a: "news.google.com" in a.get("link", ""))
         seen = set()
         for a in arts:
@@ -286,7 +293,7 @@ def pick_links(entry, outlets, per_camp=2, limit=8):
                 "outlet_listed": outlets.key_of(a.get("source", "")) is not None,
                 "title_zh": re.sub(r"\s+", " ", a.get("title", "").split(" - ")[0]).strip(),
                 "url": a.get("link", ""),
-                "time": a.get("time_str", ""),
+                "time": _known_time(a),
             })
             if sum(1 for x in links if x["camp"] == camp) >= per_camp:
                 break

@@ -183,8 +183,11 @@ def parse(report_md):
                 first = 3
             else:  # 「- 陣營：媒體｜框架｜結論」或「- 陣營｜媒體｜框架｜結論」
                 first = 1 if re.search(r"[：:]", line.split(sep)[0]) else 2
-            rows.append({"kind": "table", "sep": sep, "cells": [cell_of(c, "table") if n == first and not header else [{"text": c, "drop": False}]
-                                                                for n, c in enumerate(line.split(sep))]})
+            cells = [cell_of(c, "table") if n == first and not header else [{"text": c, "drop": False}] for n, c in enumerate(line.split(sep))]
+            if not header:
+                for part in cells[first] if first < len(cells) else []:
+                    part["framing"] = True  # 出處核對（cite_check.py）用：這一欄每一句都要看
+            rows.append({"kind": "table", "sep": sep, "cells": cells})
         else:
             lm = LABEL_RE.match(line)
             skipping = skipping and "**" not in line
@@ -347,10 +350,10 @@ def _clauses(text):
     return [c for c in out if c]
 
 
-def _only_cut(new, old, quotes, stance):
+def _only_cut(new, old, quotes, stance, keep_speech=True):
     """縮短版只能「刪」：每一小句要整句照原句，或是原句、原文裡某一小句的一段，
     而且刪掉的部分不能有否定、保留語氣或「誰說的」，免得意思變了。"""
-    if not stance and SPEECH_RE.search(old) and not SPEECH_RE.search(new):
+    if keep_speech and not stance and SPEECH_RE.search(old) and not SPEECH_RE.search(new):
         return False
     base = _clauses(old)
     source = base + [c for q in quotes for c in _clauses(q)]
@@ -366,19 +369,20 @@ def _only_cut(new, old, quotes, stance):
     return True
 
 
-def clean_fix(unit, answer, arts):
-    """AI 提出的縮短版能不能用：不可以更長，只能刪，不能改寫。不能用回傳空字串。"""
+def clean_fix(unit, answer, arts, keep_speech=True):
+    """AI 提出的縮短版能不能用：不可以更長，只能刪，不能改寫。不能用回傳空字串。
+    keep_speech=False：可以把「引發批評」這種對不上的小句整句刪掉（cite_check.py 刪完會再核對一次）。"""
     old, new = paren_cites(unit["text"]), paren_cites(str(answer.get("fix") or "").strip().replace("\n", ""))
     if unit["where"] == "stance":
         new = re.sub(r"^(?:〔[^〕]*〕|[-*\s]*(?:🟦|🟩|⬜|🏛️|🏛)?\s*" + re.escape(unit["head"]) + r")\s*[：:]\s*", "", new)
     new = new.replace("|", "").replace("｜", "").replace("**", "")
-    if len(plain(new)) < 8 or len(plain(new)) > len(plain(old)) + 6:
+    if len(plain(CITE_PAREN_RE.sub("", new))) < 8 or len(plain(new)) > len(plain(old)) + 6:
         return ""
     quotes = []
     for e in answer.get("evidence") or []:
         if isinstance(e, dict) and find_article(str(e.get("quote") or ""), str(e.get("a") or "").strip("[] "), arts):
             quotes.append(str(e["quote"]))
-    if not _only_cut(new, old, quotes, unit["where"] == "stance"):
+    if not _only_cut(new, old, quotes, unit["where"] == "stance", keep_speech):
         return ""
     if unit["where"] == "blind" and not re.search(r"較少|未|沒有|淡化", new):
         return ""
@@ -582,6 +586,16 @@ def headline_summary(articles):
     return "本期報導的原標題：" + "、".join(picked[:3]) + "。"
 
 
+def refill_summary(rows, articles):
+    """事實摘要是必要欄位：拿掉後剩太少，就改列報導的原標題，不把沒根據的句子放回去。有補回傳 True。"""
+    done = False
+    for r in rows:
+        if r.get("field") == "summary" and any(p["drop"] for p in r["parts"]) and len(plain(_join(r["parts"]))) < MIN_SUMMARY:
+            r["parts"].append({"text": headline_summary(articles), "drop": False})
+            done = True
+    return done
+
+
 def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, known_people=(), check=None, trace=None):
     """拿掉沒有原文根據的句子。ask(prompt) 回傳 AI 的回答文字（JSON）；check(report) 回傳問題描述（空字串＝可以用）。
     trace 是清單時，把每一句的判斷和原文放進去（試跑時人工核對用）。
@@ -623,11 +637,8 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
         u["text"], n = unquote(text, arts)
         unquoted += n
     orphans = drop_orphans(rows)
-    # 事實摘要是必要欄位：拿掉後剩太少，就改列報導的原標題，不把沒根據的句子放回去
-    for r in rows:
-        if r.get("field") == "summary" and any(p["drop"] for p in r["parts"]) and len(plain(_join(r["parts"]))) < MIN_SUMMARY:
-            info["summary_titles"] = True
-            r["parts"].append({"text": headline_summary(articles), "drop": False})
+    if refill_summary(rows, articles):
+        info["summary_titles"] = True
     party = []
     for r in rows:
         if r["kind"] != "stance" or r["parts"][0]["drop"] or r["pre"][1].startswith("🏛"):

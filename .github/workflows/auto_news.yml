@@ -28,8 +28,8 @@ concurrency:
 jobs:
   analyze_news:
     runs-on: ubuntu-latest
-    # 網路或 AI 異常卡住時，最多 20 分鐘就中止，不浪費 Actions 分鐘數
-    timeout-minutes: 20
+    # 網路或 AI 異常卡住時，最多 25 分鐘就中止，不浪費 Actions 分鐘數
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4

@@ -564,7 +564,7 @@ def extract_stances(current, parsed):
     sentences = [s.strip() for s in re.split(r"[。；]", summary) if len(s.strip()) > 6]
 
     # 有做原文根據檢查的期別：只顯示報告裡留下來的表態，不從摘要補
-    if (current.get("evidence") or {}).get("units"):
+    if any((current.get(k) or {}).get("units") for k in ("evidence", "cite_check")):
         return stances[:4]
 
     if len(stances) == 1 and len(sentences) >= 2:
@@ -762,7 +762,7 @@ def render_source_list(sources, source_camps):
         safe_time = html.escape(src.get("time_str", "未知時間"))
         safe_link = html.escape(src.get("link", "#"), quote=True)
         emo_tag = '<span class="emo-badge">🎭 含情緒詞</span>' if emo_hits else ""
-        first_tag = '<span class="first-badge">🏆 全網首發</span>' if idx == 1 else ""
+        first_tag = '<span class="first-badge">🏆 全網首發</span>' if idx == 1 and src.get("time_str", "")[:1].isdigit() else ""
         rows.append(
             f'<div class="news-row"><code>#{idx:02d}</code> <strong>{safe_time}</strong> ｜ {badge} '
             f'<strong>[{safe_src}]</strong> <a href="{safe_link}" target="_blank">{highlighted_title}</a> '
@@ -886,10 +886,12 @@ else:
         ]
         if valid_sources:
             first_source = valid_sources[0]
-        elif sources:
-            first_source = sources[0]
+        elif sources:  # 全部都是未知時間：不能拿清單第一家當首發
+            first_source = {"source": "無法判定", "time_str": "未知時間", "title": ""}
         else:
             first_source = {"source": "無", "time_str": "無", "title": ""}
+        unknown_times = len(sources) - len(valid_sources)
+        unknown_note = f"・另有 {unknown_times} 篇時間不明" if valid_sources and unknown_times else ""
 
         # 第一排：獨立橫幅卡片顯示本時段最大議題
         filter_note = f"・已排除 {excluded_count} 篇轉載入口" if excluded_count > 0 else "・僅計原生媒體"
@@ -957,7 +959,7 @@ else:
             <div class="metric-card">
                 <div class="metric-head">🥇 最早首發媒體</div>
                 <div class="metric-val">{html.escape(first_source["source"])}</div>
-                <div class="metric-sub">🕒 首發時間：{html.escape(str(first_source.get("time_str", ""))[-5:])}</div>
+                <div class="metric-sub">🕒 首發時間：{html.escape(str(first_source.get("time_str", ""))[-5:])}{unknown_note}</div>
             </div>
             """, unsafe_allow_html=True)
 
