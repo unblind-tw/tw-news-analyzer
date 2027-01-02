@@ -214,6 +214,27 @@ for t, n in (("泛綠的三立新聞網聚焦於甲事", 1), ("綠媒如三立�
 new, info, p = run(W.replace("民視新聞網", "中央社、民視新聞網"), [[claim("通過總預算", o, "A7", "行政院通過總預算案送立法院審議") for o in ("中央社", "民視新聞網")]], arts=wire)
 check("兩家登同一則稿、都有引：兩家都留", "中央社、民視新聞網" in new, (new, info))
 
+print("=== 三之五、第四輪審查找到的情況 ===")
+S3 = ["聯合新聞網", "FTNN新聞網", "華視新聞網", "中央廣播電臺"]
+check("括號並列兩家都認得", len(cc._names_in("商業媒體（如聯合新聞網、FTNN新聞網）切入點在於甲事", S3, fx.same_outlet)) == 2)
+check("「同步記錄」也認得", len(cc._names_in("如華視新聞網指出甲事，中央廣播電臺同步記錄乙事", S3, fx.same_outlet)) == 2)
+text = HEAD + "自由時報指出新北藍白合不會改變，鏡報一貫以來對此著墨，認為數發部該打屁股（見自由時報報導）。"
+new, info, p = run(text, [[c2[0], claim("新北藍白合不會改變", "自由時報", "A6", N6)]])
+check("另一家的寫法認不出來、但真的有寫：不刪", new == text, (new, info))
+text = HEAD + "泛綠媒體如自由時報報導新北藍白合不會改變（見自由時報、鏡報報導）。"
+new, info, p = run(text, [[claim("不會改變", "自由時報", "A6", N6), claim("不會改變", "鏡報")]])
+check("只有括號多列的那家沒寫：只拿掉那家", "（見自由時報報導）" in new and not info["removed"], (new, info))
+LI = [{"source": "中央社", "title": "新北市長李四川表示將推動政策 - 中央社", "snippet": "參觀人次達15,379人創單日新高"}]
+for t in ("台北市副市長李四川今天出席活動，各界關注後續動向。", "蔣萬安與當年的副市長李四川共同推動公車月票，各界關注。"):
+    t = "**【多方對照事實摘要】**：" + t
+    new, info, p = run(t, arts=LI)
+    check("別的縣市、以前的職稱不改", new == t, new)
+t = "**【多方對照事實摘要】**：特展吸引逾1.5萬人參觀創下單日新高，總統到場參觀並勉勵團隊。"
+new, info, p = run(t, arts=LI)
+check("約數有相近的數字：不刪", new == t, (new, info))
+new, info, p = run(t.replace("1.5", "8.5"), arts=LI)
+check("約數差很多仍拿掉", info["removed"], (new, info))
+
 print("=== 四、出狀況時 ===")
 new, info, p = run(R1, [bad1], [bad1], RuntimeError("x"))
 check("改寫時 AI 失敗：拿掉對不上的句子", "中俄" not in new, new)

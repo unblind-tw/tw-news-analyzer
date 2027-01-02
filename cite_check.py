@@ -33,15 +33,15 @@ NAME_BEFORE = re.compile(r"(?:^|[如像據依由、與和及，。；：（(「�
 REPORT = (r"(?:報導|指出|提到|提及|強調|聚焦|引述|引用|轉述|著重|側重|偏重|關注|凸顯|突顯|點出|披露|描述|記錄|刊出|刊登|直指|指稱|所報|回顧|分析|列出|列舉|還原|解讀|呈現|整理"
           r"|[將把][^，。；]{0,12}(?:焦點|重點|重心|解讀)|[以從][^，。；]{0,20}(?:角度|面向|為題|標題|切入|報導|描述|形容|呈現))")
 # 媒體自己是新聞主角時（「公視的預算遭凍結」「公視與文化部協商」）不算出處，所以「的」「等」「與」後面也要接報導相關的字
-NAME_AFTER = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)?\s*(?:[（(](?:公媒|商業|泛)[^（）()]{0,6}[）)])?(?:[）)「]"
-                        r"|(?:也|則|亦|特別|並|皆|均|都|多|主要|僅|只|另|額外|平實|客觀|詳實|地|進一步|大幅|同樣|同時|詳細|完整)*" + REPORT +
+NAME_AFTER = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)?\s*(?:[（(](?:公媒|商業|泛)[^（）()]{0,6}[）)])?(?:[）)「]|[、與和及][^，。；（）()]{1,40}[）)]"
+                        r"|(?:也|則|亦|特別|並|皆|均|都|多|主要|僅|只|另|額外|平實|客觀|詳實|地|進一步|大幅|同樣|同時|同步|選擇|鮮明|直接|明確|詳細|完整)*" + REPORT +
                         r"|的(?:報導|標題|內文|角度|觀點|框架)|等[^，。；]{0,8}(?:媒體|報導|" + REPORT + r")|[、與和及][^，。；]{1,40}?" + REPORT + ")")
 SUFFIX_RE = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)$")
 LATIN_TAIL_RE = re.compile(r"(?<=[一-鿿])[\s\-]*[A-Za-z][A-Za-z .']*$")   # 「中央社 CNA」「公視新聞網 PNN」
 LATIN_HEAD_RE = re.compile(r"^[A-Za-z]+\s+(?=[一-鿿]{4})")             # 「Rti 中央廣播電臺」
 NOT_SHORT = {"聯合", "中央", "今日", "自由", "知", "大紀元"}
 # 「副市長」「市長」這種一字之差，才由程式直接照報導改；接任、調任等職務正在變動的不碰
-MOVING_RE = re.compile(r"新任|接任|調任|出任|轉任|升任|將任|擬任|卸任|候任|準|前")
+MOVING_RE = re.compile(r"新任|接任|調任|出任|轉任|升任|將任|擬任|卸任|候任|當年|時任|曾|原|準|前")
 MIN_QUOTED = 4   # 引號裡至少幾個字才當成原話核對
 LIST_RE = re.compile(r"上榜媒體|^\s*(?:泛藍|泛綠|泛白|公媒)[^：:，。]{0,20}[：:]?\s*$")  # 表格寫成清單時，列媒體名稱的那一行
 BOOK_RE = re.compile(r"《([^》]{2,20})》")
@@ -86,6 +86,9 @@ def split_parts(unit, sources, same_outlet):
         part = {"id": f"{unit['id']}-{i + 1}", "where": unit["where"], "head": unit["head"], "text": lead + text[a:b]}
         part["cites"], part["named"] = outlets_in(part["text"], sources, same_outlet)
         part["outlets"] = list(dict.fromkeys(part["cites"] + part["named"]))
+        # 已經認出一家，句子裡還有別家的名字、但寫法認不出來：那家有寫也算，免得把對的刪掉
+        body = ev.CITE_PAREN_RE.sub("", part["text"])
+        part["loose"] = [s for s in sources if any(n in body for n in _aliases(s))] if part["named"] else []
         if part["outlets"]:
             unit["parts"].append(part)
             lead = ""
@@ -154,7 +157,7 @@ def _focus(part):
 
 def quoted_elsewhere(unit, arts, same_outlet):
     """引號裡的原話：別家有、被引的媒體都沒有。回傳那些原話。"""
-    own = [a for a in arts if any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["outlets"])]
+    own = [a for a in arts if a["source"] in unit.get("loose", ()) or any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["outlets"])]
     out = []
     for q in ev.QUOTED_RE.findall(_focus(unit)[1]):
         p = ev.plain(q)
@@ -187,13 +190,14 @@ def judge(part, answer, arts, same_outlet):
     part["asked"] = {o for o in part["outlets"] for c in claims if grounding._is_cited_outlet(str(c.get("by") or "").strip("《》 ") or "？", o, same_outlet)
                      or grounding._is_cited_outlet(o, str(c.get("by") or "").strip("《》 "), same_outlet)}
     facts = [(c, find(c)) for c in claims if not _is_style(str(c["claim"]))]
-    # 只有括號列好幾家、沒說哪件事是哪家寫的：AI 每家各列一筆時，有一家寫了就算
-    found = {ev.plain(str(c["claim"])) for c, a in facts if a in own} if not part["named"] else set()
+    # 只列在括號裡的媒體，沒說哪件事是哪家寫的：AI 每家各列一筆時，有一家寫了就算（正文點名的那家不行）
+    found = {ev.plain(str(c["claim"])) for c, a in facts if a in own}
     bad, real = [], []
     focus, rest = map(ev._pairs, _focus(part))
     for c, a in facts:
         claim, by = str(c["claim"])[:40], str(c.get("by") or "").strip("《》 ")
-        if a not in own and ev.plain(str(c["claim"])) in found:
+        by_named = [o for o in part["named"] if by and grounding._is_cited_outlet(by, o, same_outlet)]
+        if a not in own and not by_named and (by or not part["named"]) and ev.plain(str(c["claim"])) in found:
             continue
         mine = ev._pairs(str(c["claim"]))
         if a and len(mine & focus) > len(mine & rest):
@@ -203,13 +207,13 @@ def judge(part, answer, arts, same_outlet):
             bad.append(f"找不到原文：{claim}")
             continue
         # 正文直接說是哪家寫的，就要那一家有寫；只有括號出處、或 by 沒填時，被引的任何一家有寫就算
-        want = [o for o in part["named"] if by and grounding._is_cited_outlet(by, o, same_outlet)] or part["outlets"]
+        want = by_named or part["outlets"]
         if any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in want):
             # 好幾家登同一則稿：每一家都用同一段原文找一次
             part["hit"].update(o for o in part["outlets"] if ev.find_article(
                 str(c.get("quote") or ""), "", [x for x in own if grounding._is_cited_outlet(o, x["source"], same_outlet)]))
             part["hit"].update(o for o in part["outlets"] if grounding._is_cited_outlet(o, a["source"], same_outlet))
-        else:
+        elif a["source"] not in part["loose"]:
             bad.append(f"{'、'.join(want)}沒寫、{a['source']}才有：{claim}")
     bad += [f"被引的媒體沒有「{q[:30]}」這句原話" for q in quoted_elsewhere(part, arts, same_outlet)]
     if facts and not bad:
@@ -258,11 +262,22 @@ def fix_titles(text, arts):
         if not re.search(rf"(?<![副前]){right}{name}", source) or re.search(rf"(?<!前){wrong}{name}", source if wrong.startswith("副") else re.sub(f"副{wrong}", "", source)):
             continue
         for m in re.finditer(re.escape(it["quote"]), text):
+            # 句子寫了哪個縣市、哪個院：報導也要是同一個（「台北市副市長李四川」不能因為他現在是新北市長就改）
+            place = re.search(rf"(?:(?:{ev.COUNTIES})[市縣]?(?:政府)?|[一-鿿]{{2}}院)$", text[:m.start()])
+            if place and not re.search(rf"{place.group(0)[:2]}[市縣院]?(?:政府)?{right}{name}", source):
+                continue
             if not MOVING_RE.search(re.split(r"[，。；]", text[:m.start()])[-1]):
                 text = text[:m.start()] + right + name + text[m.end():]
                 notes.append(f"{it['quote']}→{right}{name}")
                 break
     return text, notes
+
+
+def _rounded(text, shown, value, known):
+    """「逾1.5萬人」對「15,379人」：報告寫約數、報導有相近的數字就算有根據。"""
+    i = grounding._norm(text).find(shown)
+    near = grounding._norm(text)[max(0, i - 3):i + len(shown) + 2]
+    return value and re.search(r"逾|近|約|超過|破|多|餘|上下|左右", near) and any(abs(v - value) <= 0.1 * value for v in known)
 
 
 def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, camp_of=None, check=None, trace=None):
@@ -370,6 +385,10 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
         if p["drop"] or (where == "table" and not p.get("framing")) or p["text"].startswith("本期報導的原標題："):
             continue
         issues = [i for i in grounding.check_grounding(p["text"], articles, excerpts, same_outlet)["issues"] if i["kind"] != "title"]
+        if any(i["kind"] == "number" for i in issues):
+            known = set().union(*(grounding._values(a["text"]) for a in arts))
+            values = dict(grounding._numbers(p["text"]))
+            issues = [i for i in issues if i["kind"] != "number" or not _rounded(p["text"], i["quote"], values.get(i["quote"]), known)]
         if issues:
             p.setdefault("where", where)
             p["drop"], p["why"] = True, f"「{issues[0]['quote']}」{issues[0]['problem']}"
