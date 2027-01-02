@@ -13,6 +13,7 @@ from datetime import datetime, timezone, timedelta
 import requests
 
 import blindspot
+import cite_check
 import evidence
 import grounding
 import news_time
@@ -1799,7 +1800,19 @@ def generate_report(analysis_prompt, timeline_text, excerpts_text, camp_texts=No
 
 
 def enforce_evidence(report_md, articles, excerpts, trace=None):
-    """拿掉找不到報導原文根據的句子（evidence.py）。回傳 (報告, 紀錄)；檢查失敗時報告照原樣，不讓整期缺刊。"""
+    """拿掉找不到報導原文根據的句子（evidence.py）。"""
+    return _enforce("原文根據檢查", report_md, lambda ask, check: evidence.enforce(
+        report_md, articles, excerpts, ask, same_outlet, PEOPLE_PARTY, check, trace))
+
+
+def enforce_cites(report_md, articles, excerpts, trace=None):
+    """引的媒體沒寫那件事：改寫，仍對不上就拿掉（cite_check.py，20270102 使用者決定）。"""
+    return _enforce("出處核對", report_md, lambda ask, check: cite_check.enforce(
+        report_md, articles, excerpts, ask, same_outlet, camp_key_of, check, trace))
+
+
+def _enforce(name, report_md, run):
+    """回傳 (報告, 紀錄)；檢查失敗時報告照原樣，不讓整期缺刊。"""
     if not EVIDENCE_CHECK or not API_KEY:
         return report_md, {"mode": "off", "error": "已關閉或沒有金鑰"}
 
@@ -1819,10 +1832,10 @@ def enforce_evidence(report_md, articles, excerpts, trace=None):
     last = ""
     for _ in range(2):  # 回答格式壞掉或暫時連不上時再問一次，總時間有上限
         try:
-            return evidence.enforce(report_md, articles, excerpts, ask, same_outlet, PEOPLE_PARTY, check, trace)
+            return run(ask, check)
         except Exception as e:  # noqa: BLE001
             last = str(e)[:120] or type(e).__name__
-            print(f"⚠️ 原文根據檢查未完成：{last}")
+            print(f"⚠️ {name}未完成：{last}")
     return report_md, {"mode": "enforce", "error": last}
 
 
@@ -2128,7 +2141,21 @@ def main():
                               + "".join(f"\n  - 沒抓到：{p[:100]}" for p in kept_wrong))
         print("【故意改錯明細】\n" + "\n".join(trace2))
 
-    # 20261226：出處檢查（數字、職稱、「見○○報導」有沒有本期資料佐證），先只記錄、不擋報告
+    # 20270102：引的媒體沒寫那件事就重寫，仍對不上就刪掉（使用者決定，原本只記錄）
+    before_cites, trace = report_md, [] if DRY_RUN else None
+    report_md, cite_info = enforce_cites(report_md, topic_articles, fulltext_excerpts, trace)
+    evidence_lines += cite_check.summary_lines(cite_info)
+    if DRY_RUN:
+        print("【出處核對明細】\n" + "\n".join(trace))
+        wrong, planted = cite_check.plant_errors(before_cites, topic_articles, fulltext_excerpts, same_outlet)
+        trace2 = []
+        after_wrong, _ = enforce_cites(wrong, topic_articles, fulltext_excerpts, trace2)
+        kept_wrong = [p for p in planted if p in after_wrong]
+        evidence_lines.append(f"- 故意引錯媒體測試：改錯 {len(planted)} 句，抓到 {len(planted) - len(kept_wrong)} 句"
+                              + "".join(f"\n  - 沒抓到：{p[:140]}" for p in kept_wrong))
+        print("【故意引錯媒體明細】\n" + "\n".join(trace2))
+
+    # 20261226：出處檢查（數字、職稱、「見○○報導」有沒有本期資料佐證）：上面擋過之後還剩下的，留紀錄
     try:
         grounding_info = grounding.check_grounding(report_md, topic_articles, fulltext_excerpts, same_outlet)
         grounding_line = grounding.summary_line(grounding_info)
@@ -2166,6 +2193,7 @@ def main():
         "consistency": consistency,
         "grounding": grounding_info,
         "evidence": evidence_info,
+        "cite_check": cite_info,
         "report": report_md,
         "sources": compact_sources
     }
@@ -2321,6 +2349,13 @@ def check_entry(entry_id):
     lines.append(f"- 來源相關性試算（{rel['method']}，不改資料）：{len(srcs)} 篇 → 保留 {len(kept)} 篇、篩掉 {len(dropped)} 篇")
     lines.append(f"  - 陣營篇數 篩選前：{json.dumps(dict(before), ensure_ascii=False)}｜篩選後：{json.dumps(dict(after), ensure_ascii=False)}")
     lines += [f"  - 篩掉：[{a.get('source', '')}] {a.get('title', '')[:60]}" for a in dropped[:30]]
+    # 出處核對試跑（不改資料）：重新抓當期有原始網址的報導內文，看這一期會擋下哪些句子
+    for a in srcs:
+        a.setdefault("direct_url", "" if "news.google.com" in a.get("link", "") else a.get("link", ""))
+    trace = []
+    _, cite_info = enforce_cites(entry.get("report", ""), srcs, enrich_cross_camp_excerpts(srcs), trace)
+    lines += cite_check.summary_lines(cite_info)
+    print("【出處核對明細】\n" + "\n".join(trace))
     write_summary(lines)
 
 

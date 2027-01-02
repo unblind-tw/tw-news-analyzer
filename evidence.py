@@ -582,6 +582,16 @@ def headline_summary(articles):
     return "本期報導的原標題：" + "、".join(picked[:3]) + "。"
 
 
+def refill_summary(rows, articles):
+    """事實摘要是必要欄位：拿掉後剩太少，就改列報導的原標題，不把沒根據的句子放回去。有補回傳 True。"""
+    done = False
+    for r in rows:
+        if r.get("field") == "summary" and any(p["drop"] for p in r["parts"]) and len(plain(_join(r["parts"]))) < MIN_SUMMARY:
+            r["parts"].append({"text": headline_summary(articles), "drop": False})
+            done = True
+    return done
+
+
 def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, known_people=(), check=None, trace=None):
     """拿掉沒有原文根據的句子。ask(prompt) 回傳 AI 的回答文字（JSON）；check(report) 回傳問題描述（空字串＝可以用）。
     trace 是清單時，把每一句的判斷和原文放進去（試跑時人工核對用）。
@@ -623,11 +633,8 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
         u["text"], n = unquote(text, arts)
         unquoted += n
     orphans = drop_orphans(rows)
-    # 事實摘要是必要欄位：拿掉後剩太少，就改列報導的原標題，不把沒根據的句子放回去
-    for r in rows:
-        if r.get("field") == "summary" and any(p["drop"] for p in r["parts"]) and len(plain(_join(r["parts"]))) < MIN_SUMMARY:
-            info["summary_titles"] = True
-            r["parts"].append({"text": headline_summary(articles), "drop": False})
+    if refill_summary(rows, articles):
+        info["summary_titles"] = True
     party = []
     for r in rows:
         if r["kind"] != "stance" or r["parts"][0]["drop"] or r["pre"][1].startswith("🏛"):

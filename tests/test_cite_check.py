@@ -1,0 +1,129 @@
+# -*- coding: utf-8 -*-
+"""出處核對（cite_check.py）離線測試：AI 換成假的。案例來自 2027-01-02 查證過的出處錯誤。
+用法：python tests/run_tests.py；或 python tests/test_cite_check.py <程式資料夾> <資料資料夾>"""
+import json
+import os
+import sys
+
+SRC = sys.argv[1]
+DATA = sys.argv[2]
+os.environ.pop("GEMINI_API_KEY", None)
+os.environ.pop("GITHUB_STEP_SUMMARY", None)
+sys.path.insert(0, SRC)
+import cite_check as cc  # noqa: E402
+import evidence as ev  # noqa: E402
+import fetch_and_analyze as fx  # noqa: E402
+
+results = []
+
+
+def check(name, cond, detail=""):
+    results.append(bool(cond))
+    print(("✅" if cond else "❌"), name, detail if not cond else "")
+
+
+ARTS = [
+    {"source": "中央廣播電臺", "title": "美軍空襲古巴 - 中央廣播電臺", "snippet": "古巴駐聯合國外交代表團已要求聯合國安全理事會召開緊急會議。"},
+    {"source": "上報", "title": "中俄同聲譴責美軍空襲古巴 - 上報", "snippet": ""},
+    {"source": "自由電子報3C科技", "title": "數發部MyData遭駭！3步驟查有沒有你 - 自由電子報3C科技", "snippet": "駭客疑似利用AI工具，繞過MyData的身分驗證機制。"},
+    {"source": "鏡報", "title": "MyData爆個資疑遭外洩 民進黨團批：數發部該打屁股 - 鏡報", "snippet": ""},
+    {"source": "Newtalk新聞", "title": "MyData疑遭入侵 明日開放查詢 - Newtalk新聞", "snippet": "數發部預計明日上午10時起開放民眾查詢自身資料是否受到影響。"},
+    {"source": "自由時報", "title": "李四川：新北藍白合不會改變 - 自由時報", "snippet": "新北市長李四川表示，新北所有的藍白合在選前、選舉中間跟選後都不會改變。"},
+]
+HEAD = "### 1. 光譜\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**："
+BLIND = "### 2. 盲點\n- **只看泛藍／泛白媒體的受眾盲點**："
+GREEN = "### 2. 盲點\n- **只看泛綠媒體的受眾盲點**："
+
+
+def claim(text, by, a="", quote="", same=True):
+    return {"claim": text, "by": by, "a": a, "quote": quote, "same": same}
+
+
+def run(report, *answers, arts=ARTS, **kw):
+    """answers：每次問 AI 依序回傳的內容（清單＝每一句的 claims；字串＝改寫）。"""
+    seq, prompts = list(answers), []
+
+    def ask(prompt):
+        prompts.append(prompt)
+        x = seq.pop(0)
+        if isinstance(x, Exception):
+            raise x
+        if isinstance(x, str):
+            return json.dumps({"units": [{"id": "C1", "fix": x, "evidence": []}]})
+        return json.dumps({"units": [{"id": f"C{i}", "claims": c} for i, c in enumerate(x, 1)]})
+    new, info = cc.enforce(report, arts, [], ask, fx.same_outlet, fx.camp_key_of, **kw)
+    return new, info, prompts
+
+
+print("=== 一、查證過的錯誤 ===")
+Q1 = "古巴駐聯合國外交代表團已要求聯合國安全理事會召開緊急會議"
+R1 = BLIND + "泛藍媒體較少提到古巴要求安理會召開緊急會議，以及中俄同聲譴責（見中央廣播電臺報導）。"
+bad1 = [claim("古巴要求安理會開會", "中央廣播電臺", "A1", Q1), claim("中俄同聲譴責", "中央廣播電臺", "A2", "中俄同聲譴責美軍空襲古巴")]
+new, info, p = run(R1, [bad1], "")
+check("央廣沒寫中俄譴責：改不了就刪", "中俄" not in new and ev.NOTE_BLIND in new and "上報才有" in info["removed"][0]["why"], (new, info))
+new, info, p = run(R1, [bad1], "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [bad1[:1]])
+check("改寫後對得上就留下刪短的", new.endswith("較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。") and len(info["cut"]) == 1 and len(p) == 3, (new, info))
+new, info, p = run(R1, [bad1], "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [[claim("x", "中央廣播電臺")]])
+check("改寫後仍對不上就刪", "安理會" not in new, new)
+new, info, p = run(R1, [[claim("安理會已開會", "中央廣播電臺", "A1", Q1, same=False)]], "")
+check("「要求開會」寫成「已開會」不算對得上", "安理會" not in new, new)
+
+R2 = HEAD + "《Newtalk新聞》提到數發部開放查詢，並說明駭客利用AI工具繞過驗證。"
+new, info, p = run(R2, [[claim("開放查詢", "Newtalk新聞", "A5", "數發部預計明日上午10時起開放民眾查詢"), claim("駭客用AI", "Newtalk新聞", "A3", "駭客疑似利用AI工具，繞過MyData的身分驗證機制")]], "")
+check("正文直接寫媒體名稱、沒有括號也查", "AI工具" not in new and info["units"] == 1, (new, info))
+
+R3 = "**【多方對照事實摘要】**：民進黨團批評數發部「該打屁股」，認為通報太慢（見自由電子報3C科技報導）。"
+ok3 = [claim("該打屁股", "自由電子報3C科技", "A4", "民進黨團批：數發部該打屁股")]
+new, info, p = run(R3, [ok3])
+check("摘要引錯媒體、別家真的有寫：改成那一家", "（見鏡報報導）" in new and info["recited"] and len(p) == 1, (new, info))
+cheat = [claim("批評數發部", "自由電子報3C科技", "A3", "駭客疑似利用AI工具，繞過MyData的身分驗證機制")]
+new, info, p = run(R3, [cheat], "")
+check("AI 說對得上，但引號原話只在別家：仍擋", "打屁股」，認為" not in new, (new, info))
+
+print("=== 二、對得上的不動 ===")
+R5 = GREEN + "泛綠媒體較少提到新北藍白合不會改變（見自由時報、鏡報報導）。"
+good5 = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合在選前、選舉中間跟選後都不會改變")]
+new, info, p = run(R5, [good5])
+check("兩家只有一家有寫：出處只留那一家", "（見自由時報報導）" in new and not info["removed"] and len(p) == 1, new)
+R6 = GREEN + "泛綠媒體較少提到新北藍白合不會改變（見鏡報報導）。"
+new, info, p = run(R6, [good5], "")
+check("盲點不能改引同陣營的媒體（自由時報是泛綠）", "自由時報" not in new and info["removed"], new)
+plain_report = "**【多方對照事實摘要】**：數發部開放查詢。\n\n- **🧭 風向總評**：《上報》主導。"
+new, info, p = run(plain_report)
+check("沒有引媒體的句子不問 AI、一字不改", new == plain_report and not p and info["units"] == 0)
+
+print("=== 三、職稱、不在清單的媒體、數字 ===")
+new, info, p = run("**【多方對照事實摘要】**：新北市副市長李四川表示藍白合不會改變，議會也會繼續合作。")
+check("職稱照報導改正", "新北市市長李四川" in new and info["titles"], (new, info))
+new, info, p = run(HEAD + "數發部通知300人。")
+check("本期資料沒有的數字：那句拿掉", "300人" not in new and info["removed"], (new, info))
+
+print("=== 四、出狀況時 ===")
+new, info, p = run(R1, [bad1], RuntimeError("x"))
+check("改寫時 AI 失敗：拿掉對不上的句子", "中俄" not in new, new)
+new, info, p = run(R1, [bad1], "", check=lambda t: "太短")
+check("拿掉後缺必要欄位：改回原報告並留紀錄", new == R1 and info["reverted"] == "太短")
+try:
+    run(R1, [])
+    check("AI 沒回答：丟例外，由外層保留原報告", False)
+except ValueError:
+    check("AI 沒回答：丟例外，由外層保留原報告", True)
+same, info = fx.enforce_cites(R1, ARTS, [])
+check("沒有金鑰：報告照原樣", same == R1 and "error" in info and "未完成" in cc.summary_lines(info)[0])
+wrong, planted = cc.plant_errors(R1, ARTS, [], fx.same_outlet)
+check("故意引錯媒體（試跑用）", len(planted) == 1 and "中央廣播電臺報導" not in wrong, wrong)
+
+print("=== 五、快照：AI 全部回答對不上，也不能缺必要欄位 ===")
+hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8"))
+bad = []
+for e in hist:
+    def nope(prompt):
+        return json.dumps({"units": [{"id": f"C{i}", "claims": [claim("x", "")]} for i in range(1, 99)]})
+    new, info = cc.enforce(e["report"], e["sources"], [], nope, fx.same_outlet, fx.camp_key_of)
+    lost = set(fx.find_missing_markers(new)) - set(fx.find_missing_markers(e["report"]))
+    if lost or (fx.validate_report(new) and not fx.validate_report(e["report"])):
+        bad.append((e["id"], lost, fx.validate_report(new)))
+check(f"{len(hist)} 期", not bad, bad[:3])
+
+print(f"\n通過 {sum(results)}／{len(results)}")
+sys.exit(0 if all(results) else 1)
