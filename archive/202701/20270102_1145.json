@@ -1,0 +1,301 @@
+{
+ "id": "20270102_1145",
+ "date_str": "2027-01-02 11:45",
+ "period": "午報",
+ "topic": "立委補選",
+ "article_count": 30,
+ "fulltext_count": 8,
+ "excerpt_count": 8,
+ "fetch_stats": {
+  "google": 35,
+  "bing": [
+   6,
+   8
+  ],
+  "bing_new": 9,
+  "relevant": 44,
+  "dropped": 0,
+  "relevance": "kept_few",
+  "fetchable": 12,
+  "tried": 9,
+  "page": 8,
+  "summary_only": 0,
+  "fail": {
+   "http_403": 1
+  }
+ },
+ "consistency": {
+  "status": "rewritten",
+  "ai_checked": true
+ },
+ "grounding": {
+  "mode": "record",
+  "numbers": 0,
+  "cites": 5,
+  "counts": {
+   "title": 0,
+   "cite": 0,
+   "number": 0
+  },
+  "issues": []
+ },
+ "evidence": {
+  "mode": "enforce",
+  "units": 9,
+  "removed": [
+   {
+    "where": "stance",
+    "text": "公視新聞網 PNN引述賴清德：補選就像是季後賽，爭取勝利是唯一目標。",
+    "why": "原文的說話者是「賴清德」"
+   },
+   {
+    "where": "stance",
+    "text": "吳皇昇：民主政治的價值不在於誰掌握更多的麥克風，而是在於誰能真正解決人民的問題。",
+    "why": "句子漏掉了原文中的「更多的攝影棚」（縮短版不能用）"
+   }
+  ]
+ },
+ "report": "### 🎯 本時段焦點政治議題：立委補選\n**【多方對照事實摘要】**：全國8席區域立委因議員當選市長等因素將於3月13日補選，藍綠白三黨積極佈局，民進黨提名7人，國民黨拍板6區徵召、2區禮讓，民眾黨也推出人選，其中彰化縣與台中市成為三方競逐與藍白合的關鍵選區。\n**【議題主導陣營】**：⚔️ 朝野攻防拉鋸｜三黨積極佈局8席立委補選，展開提名與藍白合角力\n**【當事人表態對照】**：\n- 🟦 鄭麗文：只要恪守黨內制度、無私推舉最強人選並團結一心，2028年我們沒有輸的道理。\n\n---\n\n### 1. 🧭 政黨風向與媒體立場光譜分析\n| 立場分類 | 本次上榜媒體 | 主打敘事框架與具體引述 | 試圖引導受眾相信的結論 |\n|---|---|---|---|\n| 泛藍傾向 | 聯合新聞網、UDN、風傳媒、中時新聞網、CTWANT、TVBS新聞 | 強調國民黨整合過程與在地人選實力，如風傳媒報導國民黨勸進黃敏惠回鍋嘉義市（見風傳媒報導），聯合新聞網指出彰化縣魏平政民調領先（見聯合新聞網報導）。 | 藍營積極佈局在地即戰力，並透過內參民調與協商尋求勝選。 |\n| 泛綠傾向 | 自由時報、三立新聞網、太報 TaiSounds、鏡週刊Mirror Media | 聚焦民進黨提名人選就位，並報導在野陣營協調爭議，如三立新聞網報導林家興因藍白合退選並感嘆黨內遭貼紅統標籤（見三立新聞網報導）。 | 執政黨布局迅速且人選到位，在野陣營則面臨整合摩擦與內部雜音。 |\n| 公媒／通訊社與商業綜合 | 壹蘋新聞網、公視新聞網 PNN、華視新聞網、FTNN 新聞網、南部最大聲、ETtoday新聞雲、知新聞、台灣好報、newsdaily.tw、品傳媒、中央社 CNA | 平實報導各政黨8席立委補選提名名單與登記時程，如公視新聞網報導全國8席立委1月4日登記補選（見公視新聞網報導），FTNN新聞網報導白營對魏平政改口參選提出質疑（見FTNN新聞網報導）。 | 呈現三黨對立與補選時程全貌，並關注各陣營參選人的爭議與動向。 |\n\n- **🔍 同一事實，兩邊怎麼切？（敘事框架對照）**：針對台中市第7選區立委補選，泛綠的三立新聞網聚焦於國民黨林家興因藍白合退選並嘆黨內遭貼紅統標籤（見三立新聞網報導）；而泛藍的聯合新聞網則側重於藍白夜會談合作及綠營母雞帶小雞跑基層（見聯合新聞網報導）。\n- **📰 標題 vs. 內文落差抓包**：本期跨陣營標題大致符合內文原意，未見明顯標題黨扭曲。\n- **🧭 風向總評**：本時段由朝野各黨的提名名單公佈與藍白合動態主導議題設定，綠營強調提早完成佈局，藍白則在特定選區進行合作與協調，但也伴隨地方基層與參選人的不同意見。\n\n### 2. 🕳️ 同溫層盲點分析（Blindspot Analysis）\n- **只看泛藍／泛白媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n- **只看泛綠媒體的受眾盲點**：本期兩邊報導重點相近，未見明顯資訊落差。\n\n### 3. 🕵️‍♂️ 源頭追蹤、缺失拼圖與可查證度檢核\n- **🕒 傳播時間軸還原**：公視新聞網於2026年12月30日率先發布民進黨提名7位選將與補選登記時程報導，隨後三立新聞網於2027年1月1日報導台中藍白合與林家興退選內幕，聯合新聞網與風傳媒隨後跟進彰化民調與嘉義黃敏惠動態，各大商業與公媒則於1月2日全面報導國民黨拍板8席補選佈局名單。\n- **🔗 真正消息源頭判定**：本波新聞源頭主要來自民進黨中執會與國民黨中央黨部於2026年12月30日至2027年1月2日陸續公布的立委補選提名決議與記者會，以及參選人個人的公開聲明與臉書發文。\n- **🧩 各陣營都沒講的「缺失拼圖」（事實基準線）**：藍綠雙方聚焦於各區提名人選與藍白合協調結果，但對於補選投票率偏低下的地方動員效能、各選區確切選舉成本，以及補選當選人僅能做完本屆剩餘任期的實際國會效應，未多加著墨。\n- **🛡️ 消息可靠度評分**：88分\n  - **具名來源（23/25分）**：核心人事佈局與參選聲明皆來自黨部主委、黨主席及參選人具名發言與臉書貼文。\n  - **跨陣營共識（23/25分）**：8席補選名單與登記時程等基本事實獲各陣營媒體共同證實。\n  - **具體數據與文本（22/25分）**：報導明確指出投票日期（3月13日）、登記起迄日與各區提名人選。\n  - **單一來源風險控管（20/25分）**：部分參選人內部心境與退選細節多引述其個人臉書長文，少部分政治角力解讀仍待後續驗證。\n  - **查證結論**：各黨提名名單與登記時程屬於已確認事實，至於藍白合效應及地方陣營的反彈與質疑，則屬於政黨角力與參選人主觀表態。",
+ "sources": [
+  {
+   "source": "公視新聞網 PNN",
+   "bias_tag": "公媒／公共媒體（PTS，公共化電視台，仍須檢視單篇選題與引述平衡）",
+   "title": "全國8席區域立委1/4登記補選 綠提名7位選將、白派2人出戰 - 公視新聞網 PNN",
+   "link": "https://news.pts.org.tw/article/842419",
+   "time_str": "2026-12-30 20:34",
+   "timestamp": 1798634040.0
+  },
+  {
+   "source": "三立新聞網",
+   "bias_tag": "泛綠傾向（親執政黨，常聚焦批判藍白陣營）",
+   "title": "台中立委補選藍白合！林家興「電話被打爆」 深耕地方3年嘆：忍辱負重 - 三立新聞網",
+   "link": "https://www.setn.com/news/1965004",
+   "time_str": "2027-01-01 09:00",
+   "timestamp": 1798765200.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰化立委補選藍營民調魏平政、黃正盛領先 中央綜合評估再決定人選 - 聯合新聞網",
+   "link": "https://udn.com/news/story/125103/9974945",
+   "time_str": "2027-01-01 13:31",
+   "timestamp": 1798781460.0
+  },
+  {
+   "source": "華視新聞網",
+   "bias_tag": "公媒／公共化媒體",
+   "title": "國民黨立委補選名單出爐 台中市禮讓民眾黨候選人 - 華視新聞網",
+   "link": "https://news.cts.com.tw/cna/politics/202701/202701023118379.html",
+   "time_str": "2027-01-01 19:55",
+   "timestamp": 1798804500.0
+  },
+  {
+   "source": "FTNN 新聞網",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "魏平政獲藍徵召補選彰化立委 白營賴銀柱翻舊帳：他曾稱縣長選輸就是人生最後選戰選後卻轉彎 - FTNN 新聞網",
+   "link": "https://www.ftnn.com.tw/news/610293",
+   "time_str": "2027-01-01 20:28",
+   "timestamp": 1798806480.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "影／藍白合備戰台中立委補選 劉方慈：自己專注勤走基層 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7325/9976017",
+   "time_str": "2027-01-01 21:43",
+   "timestamp": 1798810980.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "剛卸任嘉義市長7天！藍營勸進她「回鍋補選立委」 黃敏惠正面回應了 - 風傳媒",
+   "link": "https://www.storm.mg/article/11196707",
+   "time_str": "2027-01-01 22:28",
+   "timestamp": 1798813680.0
+  },
+  {
+   "source": "聯合新聞網",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰立委補選 藍魏平政民調居首 - 聯合新聞網",
+   "link": "https://udn.com/news/story/7325/9975429",
+   "time_str": "2027-01-02 00:00",
+   "timestamp": 1798819200.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "國民黨完成立委補選作業 嘉義徵召黃敏惠、台中禮讓民眾黨 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjQzdzQjZqS01zMDd0bk9oM2ZSQkU3VFFfTVB5MURLTUFZbFV4ZkRHaFY1XzI2Y1p3Q2dQX2NyeHNKRnBaXzEtTXJCMEE1SDRqLVhFc0xXVVFleW9FMFYwc2NKcXIwRENtUVHSAW9BVV95cUxORnlsTTE2SlJzNGtDS2s0R2FsZjlTR3RsUHczV0M3ckw3eXh5NjRJaWlRaExEdE5WLUNGQkNSckFEbi05RUtidXBoTEI0Wm9ZQkhIMlpMLTFGVExxbDl3ZjZsZmt4VVp6NzNhU2ZpQXM?oc=5",
+   "time_str": "2027-01-02 09:45",
+   "timestamp": 1798854311.0
+  },
+  {
+   "source": "太報 TaiSounds",
+   "bias_tag": "泛綠／本土自由派傾向",
+   "title": "台中立委補選藍白合！吳皇昇拜會林家興感謝對方展現氣度| 政治焦點 - 太報 TaiSounds",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lWE5OX3BIODZtb2NKc2VXTVAzb1RNWjhyNk1CRXFkUGZ1ZERjRmcyNnVoUkZySWNRRGM5dUNVN1JyenZfX3dfdDRlVUZvWnlyTHBpdG5vbzZ2Szd2?oc=5",
+   "time_str": "2027-01-02 09:55",
+   "timestamp": 1798854924.0
+  },
+  {
+   "source": "CTWANT",
+   "bias_tag": "泛藍／旺中集團（王道旺台媒體，周刊王與時報周刊的網站）",
+   "title": "台南立委補選獲勸進　黃偉哲話未說死：每一席都重要 | 政治 | CTWANT - CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iNWg5UTBDVWc0ZG1MYkNkZWZwUFlIOXR3WjdUQjhyWVpSNEpvbWFzNzhuajMzVlE2amJaMDBibVRPTjZtTFdEd05jWjNJcXPSAVRBVV95cUxQZGhkZXhTcm1fMWxLOXhrYnc5VDR2VjItMU1QcnZVeUZub1hreFpNc0ZMRnRLS0ZiUWtpZFJpM0FhRFBQU0xIdnZjQmNBcHpZVXZMcHM?oc=5",
+   "time_str": "2027-01-02 09:55",
+   "timestamp": 1798854929.0
+  },
+  {
+   "source": "鏡週刊Mirror Media",
+   "bias_tag": "偏綠／揭弊調查傾向（常進行政商黑幕調查報導）",
+   "title": "國民黨8立委補選陣容出爐！黃敏惠回鍋選嘉市 台中「藍白合」禮讓民眾黨吳皇昇 - 鏡週刊Mirror Media",
+   "link": "https://www.mirrormedia.mg/story/20270102edi011",
+   "time_str": "2027-01-02 09:58",
+   "timestamp": 1798855080.0
+  },
+  {
+   "source": "風傳媒",
+   "bias_tag": "泛藍白／批判執政黨傾向（政論與幕後分析居多）",
+   "title": "最新》國民黨8席立委補選人選拍板！魏平政確定戰彰化、台中禮讓藍綠白完整名單一次看| 李瑋萱 | 新聞 - 風傳媒",
+   "link": "https://www.storm.mg/article/11196747",
+   "time_str": "2027-01-02 10:01",
+   "timestamp": 1798855260.0
+  },
+  {
+   "source": "南部最大聲",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨立委補選布局底定！6區徵召、2區禮讓 蔡宗豪、蔡武宏出戰南高 - 南部最大聲",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiUkRDamV0SU00emROWEl5dWtDUVVwbDFjMi1Da1N6VUlQSWFRemFITENhZ1hiQ2k0YVFMLXpLeVVTcFdkemoxWmtBNWFZYkJ6SHExb0t3Sm1ldw?oc=5",
+   "time_str": "2027-01-02 10:10",
+   "timestamp": 1798855843.0
+  },
+  {
+   "source": "ETtoday新聞雲",
+   "bias_tag": "商業綜合／流量導向（即時快訊與網路輿情為主，立場視議題而定）",
+   "title": "一圖看／8立委補選313登場！　藍綠白彰化三腳督對戰 - ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mbFdhYngzbVNWbnJadjlBY3lrUHNzV1ZFRm5mRFAzNmcwZUVqZFE1LUFxZkJvMUZGUElWVjdocVVkVWdaVk1RLUVRV3hVcm91blJzdlktYjRmWWh6d3fSAUtBVV95cUxQUUNOZENSam9CbHlHMGR3S0lsX1VKdUtnZ1hUeEdlZmF2SzE2YUlqMkRjMmIwRzdWQjFVcmsydkFSQ1V3YWFNbDZpN0U?oc=5",
+   "time_str": "2027-01-02 10:21",
+   "timestamp": 1798856460.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "嘉義縣海區立委補選 藍營禮讓吳品叡 翁章梁：現在開始有事了 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PeVQ0WHZfUEhNb0dnRHZkZ1owcVNFVmMxcXhCdTZnMTRLTGkzWklsdXdNS3l1TFgzQUg1eDFrXzBzVkpvWldldHpLY2duNmR3X3lydnM3QmxkSG1zc0hwZmFyRXo0LVNiY1NrREFn?oc=5",
+   "time_str": "2027-01-02 10:22",
+   "timestamp": 1798856549.0
+  },
+  {
+   "source": "知新聞",
+   "bias_tag": "商業綜合／網路媒體（立場視議題而定）",
+   "title": "立委補選名單掀牌！國民黨禮讓白營選台中 徵召黃敏惠、楊鎮浯轉戰立委 - 知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjWmY1WVhOV0M5N2s0czF0TG9DVzBYek9UOEJ0d25rRGwwc0hRZGl5aVJudjJsNV9HY0VCUm9tX3RKUkZaTlh5aXlRdkozQ2RVaWVZVjZSRTJUbjRzLUpBRkJqUVU2WFNQR0t5Q3c3RQ?oc=5",
+   "time_str": "2027-01-02 10:39",
+   "timestamp": 1798857540.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "台中立委補選開跑！藍白夜會談合作 綠母雞帶小雞跑基層 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zYTdiQXpoZmt0X01NdGNZdUhiaXRrMzVDeTl3NGVxQ19FVGx3Y1J0ZjBwX1JWcm45Tzh1ZVhZQkt3bzZEZzdWRGk2enRFNjluMnow?oc=5",
+   "time_str": "2027-01-02 10:39",
+   "timestamp": 1798857548.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "彰化立委補選》魏平政獲國民黨徵召 曾說不選今喊「假議題」 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuQjdQa3R4MFlRdjFzVmkwaHh0cG5PTG4yVHJFc29YT29Ka2hyUXdvcmEwa2xUTVNKUlFidFUwRmJ6TDVrU3drdkpfY2hzTE1BM3MwU0VQMG9PUUROLUpWWTdyb1c1YTJkdFHSAW9BVV95cUxPbGtRLTF2UjRNZUVZQVJVbVBmSnBZMWp1VTJvSDZTUTdVQ1ZXdEVsb29OWkUzdWlvVWV4TFREMHVmY19CNzNvc2lMR3Y3eHdrcGhoQW5fbG45c2xZWXFXYTBfQTc5d29RZWVFZjRkV1U?oc=5",
+   "time_str": "2027-01-02 10:44",
+   "timestamp": 1798857889.0
+  },
+  {
+   "source": "自由時報",
+   "bias_tag": "泛綠／本土派傾向（傳統四大報，鮮明支持本土執政與抗中）",
+   "title": "高雄立委補選藍營徵召蔡武宏 對決高閔琳 - 自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tM1RlUjNwbXVvbm1VV0U0N0VaWEZZOE9iRTV4bDZVZ2h2YXNoUnFYb29RWFpzX0lacVo0WkZwVHVmWkptcEZvQlQ2UndMaUxYSl9OMnE1VTVxQjhmd3JLeUd2YnpBUWZjemfSAW9BVV95cUxOLW1UOXp6Q1l5REJJU1BjbXBPTGhmLVJMaDA3Y0xJemxGbHRzcHExUnJ5TXE2Rm40U2xhNWRqUm5FVkVneHI2OUhOYk1oLTI4QlpfRWw4UjlPVEd5QXZiU29CXzNKV3NsNjcwOVJqSVk?oc=5",
+   "time_str": "2027-01-02 10:47",
+   "timestamp": 1798858039.0
+  },
+  {
+   "source": "台灣好報",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨立委補選8選區布局底定！6區徵召、2區合作 高雄蔡武宏出戰 - 台灣好報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhX0hYSXFJQ3ZJb3RJQXo5VkNZSEFYTjJfWm5LUmt6SWFyc3BfTU8xWlRuWkZHMG8tTVhhcE5nTVpLci1VSmp1TDh6aGNQZnZnR1BN?oc=5",
+   "time_str": "2027-01-02 10:49",
+   "timestamp": 1798858174.0
+  },
+  {
+   "source": "TVBS新聞",
+   "bias_tag": "泛藍／商業綜合傾向（關注藍營動態與民生監督）",
+   "title": "藍徵召魏平政選彰立委補選 白營批「曾說絕不參選」 - TVBS新聞",
+   "link": "https://news.tvbs.com.tw/politics/4074150",
+   "time_str": "2027-01-02 10:51",
+   "timestamp": 1798858260.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "國民黨立委補選名單出爐 嘉市黃敏惠、彰化魏平政、台中市禮讓白候選人 - 壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTnFTRFFpa2pWc0RERGdnUlVWSjQtQXpfUUUzY24tVGo0VFU0VmdyNk1xQ3NlV21kRWlRbmplVVVXWHV1RV9DLVdVSkFhUThNNkN2WVFhNTdmTlNPSldfYnRJSUJIenp1RmVNRjRfc01PZDZLMTBGS3NXNUhfREh5OWVTZw?oc=5",
+   "time_str": "2027-01-02 10:57",
+   "timestamp": 1798858620.0
+  },
+  {
+   "source": "newsdaily.tw",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "國民黨徵召蔡宗豪戰台南立委補選 王義川喊加油：勝選關鍵是我自己 - newsdaily.tw",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CR2QyRmZkUDU1aFFuWHlsT3VBWEh4Q2pBaFZ3WWlvRzVRbXZiUmo2UGRBbzJaTV9ObjZiMjRhaVBtajVTX1JMWHpZRElUdw?oc=5",
+   "time_str": "2027-01-02 11:01",
+   "timestamp": 1798858860.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰化立委補選 魏平政遭質疑誠信：沒選擇戰場權利 吳音寧：全力以赴 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQVzVzcF9DVmFxSWh3ejI4VHFJMld4U1FKc29xZmdUektTZWpvb29QUlpOUklnZ1BPUi03bElucXlyckt3eDBBZ1hhWkhrUlU1UHlZ0gFYQVVfeXFMTzBmNEQ5dEJhTEpTY2FkV0daSVJSSjltS0ZWcmpWRklHZHlqSnVzeHpxVXQxMGFSYkVJdk9hUDJPVGJQdTlXQUNGNnFMbFgtQUFFNHdRRUdRTA?oc=5",
+   "time_str": "2027-01-02 11:01",
+   "timestamp": 1798858880.0
+  },
+  {
+   "source": "壹蘋新聞網",
+   "bias_tag": "商業綜合／揭弊與民生導向",
+   "title": "台中立委補選藍白合 藍戰將想選「怯戰不爭？」本人吐心聲 - 壹蘋新聞網",
+   "link": "https://news.nextapple.com/politics/20270102/C6A2BED9046C6C5D3E0B63A8D8FCD1DE",
+   "time_str": "2027-01-02 11:22",
+   "timestamp": 1798860120.0
+  },
+  {
+   "source": "品傳媒",
+   "bias_tag": "未預設光譜之原生媒體（請依標題與內文用詞直接判定）",
+   "title": "民眾黨質疑魏平政改口參選彰化立委補選 藍綠白三方對決 - 品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53aXo0SkMzVlNseG94ZmZDUWN3bDByZGQ2Q2NKRXJhWEw0UlFoNnZWVnFIX21ONHd1c3pSZ09JOWEtNXFrWjdpR0R4cVZibjg?oc=5",
+   "time_str": "2027-01-02 11:24",
+   "timestamp": 1798860282.0
+  },
+  {
+   "source": "中央社 CNA",
+   "bias_tag": "公媒／國家通訊社（CNA，以官方公開資訊與平實陳述為主，仍須檢視單篇框架）",
+   "title": "國民黨立委補選名單出爐徵召黃敏惠魏平政、台中市禮讓民眾黨| 政治 - 中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sSXVnbVdteHJxNHdVRHg4TS1sTWxaVS16eG9la1VtX2d2ZEZsTk1GRjUyVEwtdEV6bHdzVFFhMDRHZ3hQTC01UkM2MDVWaHdRUDJjbURNWG45eGRoS2pZ?oc=5",
+   "time_str": "2027-01-02 11:27",
+   "timestamp": 1798860420.0
+  },
+  {
+   "source": "中時新聞網",
+   "bias_tag": "泛藍／親中傾向（旺中集團）",
+   "title": "8立委補選313投票！ 藍綠白名單一次看彰化陷激戰- 政治 - 中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mMXRyZkZUb3pyTnFBZnJ0bkNtUTdaTWxwM2VNYjdXZFFEVGFGUzByQUtVQkctWmgwNTB1YWxlbjNaUlQ3YzQ5dV9CNFJuUXdIQU1RdWViakdOMlJlcmtXMHdsaDBQQ3Z5SjFjWnhn?oc=5",
+   "time_str": "2027-01-02 11:38",
+   "timestamp": 1798861120.0
+  },
+  {
+   "source": "UDN",
+   "bias_tag": "泛藍傾向（聯合報系）",
+   "title": "彰化立委補選藍推魏平政 民眾黨賴銀柱質疑魏誠信 - UDN",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zaWJac1RhaTFlSGhPMldnNW9sZmVHSnl4dkFLWkRJbVNPcUwtbTZydUVkYlR6aFJGUW44ZTJvM0oyUVc5TWRlMVhsVmxub200cXozbG9feFgzNV9kQUVfTThSMG5tNlZWTWFzUjJQbWtqd9IBVkFVX3lxTE41VHhKLTdydDVVRURQbFJyZV9raFdVMGtBbmZzODRzbXlnd213cXFFVXYwQkEtT3JXTE13QlBHYWZuU0dHRUYwLXpSVG16eld4NjFuYklB?oc=5",
+   "time_str": "2027-01-02 11:40",
+   "timestamp": 1798861219.0
+  }
+ ]
+}
