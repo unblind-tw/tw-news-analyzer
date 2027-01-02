@@ -3,6 +3,7 @@
 用法：python tests/run_tests.py；或 python tests/test_cite_check.py <程式資料夾> <資料資料夾>"""
 import json
 import os
+import re
 import sys
 
 SRC = sys.argv[1]
@@ -48,9 +49,10 @@ def run(report, *answers, arts=ARTS, **kw):
         x = seq.pop(0)
         if isinstance(x, Exception):
             raise x
+        ids = re.findall(r"^(C[\d-]+)｜", prompt, re.M)
         if isinstance(x, str):
-            return json.dumps({"units": [{"id": "C1", "fix": x, "evidence": []}]})
-        return json.dumps({"units": [{"id": f"C{i}", "claims": c} for i, c in enumerate(x, 1)]})
+            return json.dumps({"units": [{"id": ids[0], "fix": x, "evidence": []}]})
+        return json.dumps({"units": [{"id": i, "claims": c} for i, c in zip(ids, x)]})
     new, info = cc.enforce(report, arts, [], ask, fx.same_outlet, fx.camp_key_of, **kw)
     return new, info, prompts
 
@@ -105,6 +107,7 @@ R8 = HEAD + "《自由時報》與《鏡報》都提到新北藍白合不會改�
 new, info, p = run(R8, [two], "")
 check("正文說兩家都有寫：兩家都要對得上", "鏡報" not in new and info["removed"], (new, info))
 check("形容寫法的不查，有內容的照查", cc._is_style("聯合新聞網偏重財務投資角度") and cc._is_style("平實記錄各方說法")
+      and not cc._is_style("鏡報客觀報導總統已簽署法案") and not cc._is_style("國民黨戰略需求是棄保")
       and not cc._is_style("關注其政治經驗不足的挑戰") and not cc._is_style("平實報導「該打屁股」") and not cc._is_style("安理會召開緊急會議"))
 R7 = HEAD + "自由時報寫到新北藍白合不會改變，並引發在野黨批評（見自由時報報導）。"
 bad7 = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合在選前、選舉中間跟選後都不會改變"), claim("在野黨批評", "自由時報")]
@@ -118,6 +121,40 @@ new, info, p = run("**【多方對照事實摘要】**：新北市副市長李�
 check("職稱照報導改正", "新北市市長李四川" in new and info["titles"], (new, info))
 new, info, p = run(HEAD + "數發部通知300人。")
 check("本期資料沒有的數字：那句拿掉", "300人" not in new and info["removed"], (new, info))
+
+for name, text in (("剛接任的人", "**【多方對照事實摘要】**：新任主委李四川今天上任，各界關注後續人事安排。"),
+                   ("前副市長", "**【多方對照事實摘要】**：前新北市副市長李四川今天出席活動，各界關注後續動向。"),
+                   ("不同類職稱", "**【多方對照事實摘要】**：法務部次長李四川今天出席活動，各界關注後續動向。")):
+    new, info, p = run(text)
+    check(f"職稱不亂改：{name}", new == text, new)
+
+print("=== 三之二、獨立審查找到的情況 ===")
+N6 = "新北所有的藍白合在選前、選舉中間跟選後都不會改變"
+T = BLIND + "泛藍媒體如上報較少提到新北藍白合不會改變（見自由時報報導）。"
+new, info, p = run(T, [[claim("不會改變", "自由時報", "A6", N6)]])
+check("點名「沒報的那家」不用有寫", new == T, (new, info))
+new, info, p = run(HEAD + "自由時報寫到新北藍白合不會改變（見自由時報報導）。", [[]], [[]])
+check("AI 兩次都沒回答某一句：丟例外或留紀錄，不當成對不上", False) if "removed" in info and info["removed"] else check("AI 沒回答的句子照原樣留著", info.get("unchecked") and "不會改變" in new, info)
+S = "**【多方對照事實摘要】**：國民黨團痛批，新北藍白合不會改變，並引發民眾恐慌（見自由時報報導）。"
+b = [claim("不會改變", "自由時報", "A6", N6), claim("民眾恐慌", "自由時報")]
+new, info, p = run(S, [b], "新北藍白合不會改變（見自由時報報導）。", [b[:1]])
+check("不可以刪掉「誰說的」讓指控變成事實", "不會改變" not in new and info["removed"], (new, info))
+two = HEAD + "數發部該打屁股（見自由時報報導），新北藍白合不會改變（見鏡報報導）。"
+x1, x2 = [claim("該打屁股", "鏡報", "A4", "民進黨團批：數發部該打屁股")], [claim("不會改變", "自由時報", "A6", N6)]
+new, info, p = run(two, [x1, x2], [x1, x2], "")
+check("一句兩個出處互相引錯：擋", info["removed"] and "打屁股" not in new, (new, info))
+ok2 = HEAD + "數發部該打屁股（見鏡報報導），新北藍白合不會改變（見自由時報報導）。"
+new, info, p = run(ok2, [x1, x2])
+check("一句兩個出處都對：一字不差", new == ok2, (new, info))
+new, info, p = run(HEAD + "自由時報強調新北藍白合不會改變（見鏡報報導）。", [x2], "")
+check("正文點名的有寫、括號那家沒寫：擋", info["removed"], (new, info))
+for text in ("民眾可在網路上報名參加", "代表向上報告進度", "公視預算遭刪減", "中央社會福利支出增加"):
+    check(f"不是在引媒體：{text}", not cc._names_in(text, ["上報", "公視", "中央社"], fx.same_outlet), text)
+check("媒體簡稱也認得", cc._names_in("如TVBS引述藍營說法，而台視則聚焦民生", ["TVBS新聞", "台視新聞網"], fx.same_outlet) == ["TVBS", "台視"])
+wire = ARTS + [{"source": "中央社", "title": "行政院通過總預算案送立法院審議 - 中央社", "snippet": ""}, {"source": "民視新聞網", "title": "行政院通過總預算案送立法院審議 - 民視新聞網", "snippet": ""}]
+W = BLIND + "泛藍媒體較少提到行政院通過總預算案（見民視新聞網報導）。"
+new, info, p = run(W, [[claim("通過總預算", "民視新聞網", "A7", "行政院通過總預算案送立法院審議")]], arts=wire)
+check("兩家登同一則稿、AI 填另一家的編號：算對得上", new == W and len(p) == 1, (new, info))
 
 print("=== 四、出狀況時 ===")
 new, info, p = run(R1, [bad1], [bad1], RuntimeError("x"))
@@ -139,7 +176,7 @@ hist = json.load(open(os.path.join(DATA, "news_history.json"), encoding="utf-8")
 bad = []
 for e in hist:
     def nope(prompt):
-        return json.dumps({"units": [{"id": f"C{i}", "claims": [claim("x", "")]} for i in range(1, 99)]})
+        return json.dumps({"units": [{"id": i, "claims": [claim("x", "")]} for i in re.findall(r"^(C[\d-]+)｜", prompt, re.M)]})
     new, info = cc.enforce(e["report"], e["sources"], [], nope, fx.same_outlet, fx.camp_key_of)
     lost = set(fx.find_missing_markers(new)) - set(fx.find_missing_markers(e["report"]))
     if lost or (fx.validate_report(new) and not fx.validate_report(e["report"])):

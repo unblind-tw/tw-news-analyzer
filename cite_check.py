@@ -10,7 +10,8 @@
 2. 程式核對抄的原句在不在、是不是那家媒體的。另外，引號裡的原話只出現在別家、沒出現在被引的媒體，也算對不上。
 3. 對不上的句子改一次：全部都在別家找得到時，改成真正有寫的媒體；否則請 AI 刪掉沒根據的部分（只能刪，不能加）。
    改完再核對一次，仍對不上就拿掉那一句。
-4. 數字、職稱、媒體不在來源清單（grounding.py 抓到的）：職稱照報導改正，其他拿掉那一句。
+4. 數字、職稱、媒體不在來源清單（grounding.py 抓到的）：數字、出處拿掉那一句；「副市長／市長」這種照報導改正，
+   其他職稱不合只留紀錄（可能是剛換職務）。
 
 對藍、綠、白規則一樣。AI 呼叫失敗時保留原報告並留紀錄，不讓整期產不出來。
 只看得到標題、導言和部分內文：那家媒體其實有寫、只是沒抓到內文的，也會被拿掉（寧可少寫）。
@@ -21,24 +22,58 @@ import re
 import evidence as ev
 import grounding
 
-STYLE_RE = re.compile(r"平實|詳實|客觀(?:報導|記錄)|完整記錄|角度|戰略需求|切入|(?:偏重|側重|著重)(?!.*(?:批評|質疑|隱匿|不足))")
+# 只有整筆都是形容寫法才略過；「客觀報導總統已簽署法案」還是要查
+STYLE_RE = re.compile(r"[^，。]{0,16}?(?:(?:平實|詳實|客觀|完整)(?:地|的)?(?:記錄|報導|呈現|整理)?(?:了)?(?:各方|各政黨|各陣營|各界)?(?:的)?(?:說法|反應|立場)?"
+                      r"|(?:偏重|側重|著重|聚焦於?|從|以)[^，。]{0,8}(?:角度|面向|觀點)(?:切入|出發|報導)?)")
+LACK_RE = re.compile(r"較少|鮮少|未|沒有|淡化|忽略|略過|不提")
+# 沒有書名號的媒體名稱：前後文要像在講媒體，才不會把「網路上報名」「公視預算」當成出處
+NAME_BEFORE = re.compile(r"(?:^|[如像據依由、與和及，。；：（(「』」）)\s]|媒體|而|但)$")
+NAME_AFTER = re.compile(r"\s*(?:[、與和及）)等也則亦特的以並]|報導|指出|提到|提及|強調|聚焦|引述|著重|側重|偏重|點出|披露|描述|記錄|刊出|直指|指|所報|回顧|分析|「)")
+SUFFIX_RE = re.compile(r"(?:\s*Mirror Media|新聞網|新聞雲|新聞|電子報|\s*TaiSounds)$")
+NOT_SHORT = {"聯合", "中央", "今日", "自由", "知", "大紀元"}
+# 「副市長」「市長」這種一字之差，才由程式直接照報導改；接任、調任等職務正在變動的不碰
+MOVING_RE = re.compile(r"新任|接任|調任|出任|轉任|升任|將任|擬任|卸任|候任|準|前")
 MIN_QUOTED = 4   # 引號裡至少幾個字才當成原話核對
 LIST_RE = re.compile(r"上榜媒體|^\s*(?:泛藍|泛綠|泛白|公媒)[^：:，。]{0,20}[：:]?\s*$")  # 表格寫成清單時，列媒體名稱的那一行
 BOOK_RE = re.compile(r"《([^》]{2,20})》")
 OTHER_CAMP = {"blue": ("blue", "white"), "green": ("green",)}
 
 
+def _names_in(text, sources, same_outlet):
+    """正文直接寫出的媒體（報導裡說它寫了什麼）；「UDN較少提到…」說的是它沒寫，不算。"""
+    hits = [(m.start(), m.end(), m.group(1).strip()) for m in BOOK_RE.finditer(text)
+            if any(grounding._is_cited_outlet(m.group(1).strip(), s, same_outlet) for s in sources)]
+    names = {s for s in sources if len(s) >= 2}
+    names |= {n for n in (SUFFIX_RE.sub("", s).strip() for s in names) if len(n) >= 2 and n not in NOT_SHORT}
+    for n in sorted(names, key=len, reverse=True):
+        for m in re.finditer(re.escape(n), text):
+            if not any(a < m.end() and m.start() < b for a, b, _ in hits) \
+                    and NAME_BEFORE.search(text[:m.start()]) and NAME_AFTER.match(text[m.end():]):
+                hits.append((m.start(), m.end(), n))
+    return [n for _, end, n in sorted(hits) if not LACK_RE.search(re.split(r"[，。；]", text[end:])[0][:16])]
+
+
 def outlets_in(text, sources, same_outlet):
     """句子引了哪些媒體：(括號出處, 正文直接寫出的媒體)。正文只認本期來源清單裡的媒體。"""
-    cites = list(dict.fromkeys(ev._cites(text)))
     body = ev.CITE_PAREN_RE.sub("", ev.paren_cites(text))
-    named = [n.strip() for n in BOOK_RE.findall(body) if any(grounding._is_cited_outlet(n.strip(), s, same_outlet) for s in sources)]
-    rest = BOOK_RE.sub("", body)
-    for s in sorted(sources, key=len, reverse=True):
-        if len(s) >= 2 and s in rest:
-            named.append(s)
-            rest = rest.replace(s, "")
-    return cites, list(dict.fromkeys(named))
+    return list(dict.fromkeys(ev._cites(text))), list(dict.fromkeys(_names_in(body, sources, same_outlet)))
+
+
+def split_parts(unit, sources, same_outlet):
+    """一句有兩個以上「（見○○報導）」時，每個括號只負責它前面那一段，分開核對。接起來等於原句。"""
+    text = ev.paren_cites(unit["text"])
+    marks = list(ev.CITE_PAREN_RE.finditer(text))
+    cuts = [0] + [m.end() for m in marks[:-1]] + [len(text)]
+    unit["parts"] = []
+    for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
+        part = {"id": f"{unit['id']}-{i + 1}", "where": unit["where"], "head": unit["head"], "text": text[a:b]}
+        part["cites"], part["named"] = outlets_in(part["text"], sources, same_outlet)
+        part["outlets"] = list(dict.fromkeys(part["cites"] + part["named"]))
+        if part["outlets"]:
+            unit["parts"].append(part)
+        elif unit["parts"]:
+            unit["parts"][-1]["text"] += part["text"]
+    return bool(unit["parts"])
 
 
 def build_prompt(units, arts):
@@ -54,7 +89,7 @@ def build_prompt(units, arts):
 - "a" 和 "quote"：先在 by 那家媒體的報導裡找，逐字照抄原文（10～60 字，不可改字、不可拼接）。那家沒有寫、別家有寫，就抄別家的。都沒有就留空字串。
 - "same"：抄的原文是不是真的在講這件事，true 或 false。原文只寫「要求開會」，句子寫「已經開會」，就是 false；說話的人不同、批評的對象不同、時間先後相反、語氣比原文絕對，也是 false。
 
-不用列的：整個陣營的比較（「泛綠媒體較少提到」「藍媒多聚焦」）、「聚焦」「強調」「激烈」「平實報導」「偏重○○角度」這類形容（但「聚焦甲事」的甲事要列）、我們自己的推論。
+不用列的：整個陣營或某家媒體「較少提到」「沒有提到」什麼（要列的是真正有報導的那家寫了什麼）、「聚焦」「強調」「激烈」「平實報導」「偏重○○角度」這類形容（但「聚焦甲事」的甲事要列）、我們自己的推論。
 寧可嚴格：只有大致相關、沒有真的寫到，就不算。
 
 只輸出 JSON，每一句都要有：
@@ -97,52 +132,61 @@ def quoted_elsewhere(unit, arts, same_outlet):
 
 
 def _is_style(claim):
-    """「平實記錄各方說法」「偏重財務投資角度」只是形容寫法，沒有說誰做了什麼，不用找原文。有引號、數字、發言的不算。"""
-    return bool(STYLE_RE.search(claim)) and len(ev.plain(claim)) <= 32 and not re.search(r"[「『\d]", claim) and not ev.SPEECH_RE.search(claim)
+    """「平實記錄各方說法」「偏重財務投資角度」只是形容寫法，沒有說誰做了什麼，不用找原文。"""
+    return bool(STYLE_RE.fullmatch(claim.strip("。 "))) and not re.search(r"[「『\d]", claim)
 
 
-def judge(unit, answer, arts, same_outlet):
-    """回傳 (對不上的說明, 可以改引的媒體)。說明是空字串＝對得上。
+def judge(part, answer, arts, same_outlet):
+    """回傳 (對不上的說明, 可以改引的媒體)。說明是空字串＝對得上；None＝AI 沒有回答，不知道對不對。
     可以改引的媒體：每一件事都在同一家別的媒體找得到時才有。"""
+    part["hit"] = set()
     claims = [c for c in (answer or {}).get("claims") or [] if isinstance(c, dict) and str(c.get("claim") or "").strip()]
     if not claims:
-        return "AI 沒有逐項核對這一句", []
-    bad, hit, real = [], set(), []
-    facts = [c for c in claims if not _is_style(str(c["claim"]))]
-    found = set()  # 括號列好幾家、沒說哪件事是哪家寫的：AI 每家各列一筆時，有一家寫了就算
-    for c in facts:
-        a = ev.find_article(str(c.get("quote") or ""), str(c.get("a") or "").strip().strip("[]"), arts) if c.get("same") is True else None
-        if a and any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["cites"]):
-            found.add(ev.plain(str(c["claim"])))
-    for c in facts:
-        quote, by = str(c.get("quote") or ""), str(c.get("by") or "").strip("《》 ")
-        a = ev.find_article(quote, str(c.get("a") or "").strip().strip("[]"), arts) if c.get("same") is True else None
-        if not (a and any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["outlets"])) \
-                and not unit["named"] and ev.plain(str(c["claim"])) in found:
+        return None, []
+    own = [a for a in arts if any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in part["outlets"])]
+
+    def find(c):
+        """先在被引的媒體找：好幾家登同一則稿時，不可以說成別家才有。"""
+        if c.get("same") is not True:
+            return None
+        quote, aid = str(c.get("quote") or ""), str(c.get("a") or "").strip().strip("[]")
+        return ev.find_article(quote, aid, own) or ev.find_article(quote, aid, arts)
+
+    facts = [(c, find(c)) for c in claims if not _is_style(str(c["claim"]))]
+    # 只有括號列好幾家、沒說哪件事是哪家寫的：AI 每家各列一筆時，有一家寫了就算
+    found = {ev.plain(str(c["claim"])) for c, a in facts if a in own} if not part["named"] else set()
+    bad, real = [], []
+    for c, a in facts:
+        claim, by = str(c["claim"])[:40], str(c.get("by") or "").strip("《》 ")
+        if a not in own and ev.plain(str(c["claim"])) in found:
             continue
+        real.append(a and a["source"])
         if not a:
-            bad.append(f"找不到原文：{str(c['claim'])[:40]}")
-            real.append(None)
+            bad.append(f"找不到原文：{claim}")
             continue
-        real.append(a["source"])
         # 正文直接說是哪家寫的，就要那一家有寫；只有括號出處、或 by 沒填時，被引的任何一家有寫就算
-        want = [o for o in unit["named"] if by and grounding._is_cited_outlet(by, o, same_outlet)] or unit["outlets"]
-        own = [o for o in want if grounding._is_cited_outlet(o, a["source"], same_outlet)]
-        if own:
-            hit.update(own)
+        want = [o for o in part["named"] if by and grounding._is_cited_outlet(by, o, same_outlet)] or part["outlets"]
+        if any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in want):
+            part["hit"].update(o for o in part["outlets"] if grounding._is_cited_outlet(o, a["source"], same_outlet))
         else:
-            bad.append(f"{'、'.join(want)}沒寫、{a['source']}才有：{str(c['claim'])[:40]}")
-    lost = quoted_elsewhere(unit, arts, same_outlet)
-    bad += [f"被引的媒體沒有「{q[:30]}」這句原話" for q in lost]
+            bad.append(f"{'、'.join(want)}沒寫、{a['source']}才有：{claim}")
+    bad += [f"被引的媒體沒有「{q[:30]}」這句原話" for q in quoted_elsewhere(part, arts, same_outlet)]
     if facts and not bad:
-        bad += [f"{o}沒有對得上的內容" for o in unit["named"] if o not in hit]
+        bad += [f"{o}沒有對得上的內容" for o in part["named"] if o not in part["hit"]]
+        if part["cites"] and not part["hit"] & set(part["cites"]):
+            bad.append(f"{'、'.join(part['cites'])}沒有對得上的內容")
     swap = list(dict.fromkeys(real)) if bad and None not in real else []
-    if len(swap) != 1:
+    if len(swap) != 1 or quoted_elsewhere({**part, "outlets": swap}, arts, same_outlet):
         swap = []
-    if swap and quoted_elsewhere({**unit, "outlets": swap}, arts, same_outlet):
-        swap = []
-    unit["hit"] = hit
     return "；".join(bad), swap
+
+
+def judge_all(unit, answers, arts, same_outlet):
+    """整句的結果：每一段都對得上才算。有對不上的先報；沒有對不上、但有沒回答的回 None。"""
+    got = [judge(p, answers.get(p["id"]), arts, same_outlet) for p in unit["parts"]]
+    bad = [g for g, _ in got if g]
+    swap = got[0][1] if len(got) == 1 else []
+    return ("；".join(bad) if bad else None if any(g is None for g, _ in got) else ""), swap
 
 
 def recite(unit, outlet, camp_of):
@@ -159,13 +203,18 @@ def recite(unit, outlet, camp_of):
 
 
 def fix_titles(text, arts):
-    """職稱和本期報導寫的不一樣，而且報導只有一種寫法：照報導改。回傳 (新文字, 改了什麼)。"""
+    """「副市長／市長」這種只差一個「副」字、而且報導只有一種寫法：照報導改。其他職稱不合只留紀錄（可能是剛換職務）。"""
     notes = []
-    for it in grounding.find_title_mismatch(grounding._norm(text), "\n".join(grounding._norm(a["text"]) for a in arts)):
+    for it in grounding.find_title_mismatch(text, "\n".join(grounding._norm(a["text"]) for a in arts)):
         right, name = it["problem"].replace("本期資料寫的是", ""), it["quote"][-3:]
-        if "、" not in right and it["quote"] in text:
-            text = text.replace(it["quote"], right + name)
-            notes.append(f"{it['quote']}→{right}{name}")
+        wrong = it["quote"][:-3]
+        if "、" in right or right.removeprefix("副") != wrong.removeprefix("副"):
+            continue
+        for m in re.finditer(re.escape(it["quote"]), text):
+            if not MOVING_RE.search(re.split(r"[，。；]", text[:m.start()])[-1]):
+                text = text[:m.start()] + right + name + text[m.end():]
+                notes.append(f"{it['quote']}→{right}{name}")
+                break
     return text, notes
 
 
@@ -190,32 +239,40 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
         if cites or named:
             p.setdefault("where", where)
             p.setdefault("head", pre.strip(" -*：:"))
-            p.update(id=f"C{len(units) + 1}", cites=cites, named=named, outlets=list(dict.fromkeys(cites + named)))
+            p.update(id=f"C{len(units) + 1}", cites=cites, named=named)
+            split_parts(p, sources, same_outlet)
             units.append(p)
     info["units"] = len(units)
 
     def ask_units(todo):
-        return ev.parse_answers(ask(build_prompt(todo, arts))) if todo else {}
+        return ev.parse_answers(ask(build_prompt([x for u in todo for x in u["parts"]], arts)))
 
-    recited, cut = [], []
+    recited, cut, unchecked = [], [], []
     if units:
         answers = ask_units(units)
-        if len(answers) * 2 < len(units):
-            raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
-        # AI 有時抄了別家的原文，其實被引的那家也有寫：只針對這種句子再問一次，仍要過同樣的核對
-        again = [u for u in units if "沒寫、" in judge(u, answers.get(u["id"]), arts, same_outlet)[0]]
+        total = sum(len(u["parts"]) for u in units)
+        if len(answers) * 2 < total:
+            raise ValueError(f"AI 只回答 {len(answers)}／{total} 句")
+        # 沒回答的、或抄了別家原文的（被引的那家可能也有寫）再問一次，仍要過同樣的核對
+        again = [u for u in units if any(j is None or "沒寫、" in j for j in (judge(p, answers.get(p["id"]), arts, same_outlet)[0] for p in u["parts"]))]
         if again:
             info["asked_again"] = len(again)
             try:
                 second = ask_units(again)
-                answers.update({u["id"]: second[u["id"]] for u in again
-                                if u["id"] in second and not judge(u, second[u["id"]], arts, same_outlet)[0]})
+                for u in again:
+                    old = judge_all(u, answers, arts, same_outlet)[0]
+                    new = judge_all(u, {**answers, **second}, arts, same_outlet)[0]
+                    if new == "" or (old is None and new is not None):
+                        answers.update({p["id"]: second[p["id"]] for p in u["parts"] if p["id"] in second})
             except Exception as e:  # noqa: BLE001  第二次失敗就用第一次的回答
                 print(f"⚠️ 出處再問一次失敗：{e}")
         bad = []
         for u in units:
-            u["problem"], swap = judge(u, answers.get(u["id"]), arts, same_outlet)
-            _trace(trace, u, answers.get(u["id"]))
+            u["problem"], swap = judge_all(u, answers, arts, same_outlet)
+            _trace(trace, u, answers)
+            if u["problem"] is None:  # 問兩次都沒回答：不知道對不對，照原樣留著並留紀錄
+                unchecked.append(u["text"].strip()[:80])
+                continue
             if not u["problem"]:
                 _keep_hit(u)
                 continue
@@ -235,14 +292,12 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
                 fixes = {}
             for u in bad:
                 new = ev.clean_fix(u, fixes.get(u["id"]) or {}, arts, keep_speech=False)
-                if new and ev.plain(new) != ev.plain(u["old"]):
+                u["drop"], u["why"] = True, u["why_first"]
+                if new and ev.plain(new) != ev.plain(u["old"]) and _speech_kept(new, u["old"]):
                     u["text"] = new
                     u["cites"], u["named"] = outlets_in(new, sources, same_outlet)
-                    u["outlets"] = list(dict.fromkeys(u["cites"] + u["named"]))
-                if new and ev.plain(new) != ev.plain(u["old"]) and u["outlets"]:
-                    retry.append(u)
-                else:
-                    u["drop"], u["why"] = True, u["why_first"]
+                    if split_parts(u, sources, same_outlet):
+                        retry.append(u)
         if retry:
             try:
                 answers = ask_units(retry)
@@ -250,12 +305,11 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
                 print(f"⚠️ 改寫後再核對失敗，拿掉這幾句：{e}")
                 answers = {}
             for u in retry:
-                problem, _ = judge(u, answers.get(u["id"]), arts, same_outlet)
-                u["problem"] = problem
-                _trace(trace, u, answers.get(u["id"]), "改寫後")
-                if problem:
-                    u["drop"], u["why"] = True, problem
-                else:
+                u["problem"] = judge_all(u, answers, arts, same_outlet)[0]
+                _trace(trace, u, answers, "改寫後")
+                if u["problem"] == "":
+                    u["drop"] = False
+                    del u["why"]
                     _keep_hit(u)
                     cut.append({"old": u["old"].strip()[:120], "new": u["text"].strip()[:120]})
 
@@ -271,7 +325,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     info["removed"] = [{"where": p["where"], "text": (p.get("old") or p["text"]).strip()[:80], "why": p["why"][:120]}
                        for _, _, p in checked if p["drop"]]
     info["removed"] += ev.drop_orphans(rows)
-    info.update({k: v for k, v in (("recited", recited), ("cut", cut), ("titles", titles)) if v})
+    info.update({k: v for k, v in (("recited", recited), ("cut", cut), ("titles", titles), ("unchecked", unchecked)) if v})
     if ev.refill_summary(rows, articles):
         info["summary_titles"] = True
     new = ev.render(rows)
@@ -282,18 +336,31 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
     return new, info
 
 
+def _speech_kept(new, old):
+    """「國民黨團痛批，數發部隱匿…」不可以只刪掉「國民黨團痛批」，指控會變成事實。
+    整句刪掉有發言動詞的小句時，只准刪接在最後面、另起一件事的（「並引發在野黨批評」「以及中俄譴責」）。"""
+    left, base = ev._clauses(new), ev._clauses(old)
+    kept = [i for i, c in enumerate(base) if any(c in x or x in c for x in left)]
+    return all(i > max(kept, default=-1) and re.match(r"並|以及|也|亦|同時|更|且|還|引發|引起|招致|.{0,20}(?:引發|引起|招致)", c)
+               for i, c in enumerate(base) if i not in kept and ev.SPEECH_RE.search(c))
+
+
 def _keep_hit(u):
     """括號列了好幾家、只有幾家對得上：只留對得上的。"""
-    ok = [c for c in u["cites"] if c in u["hit"]]
-    if ok and len(ok) < len(u["cites"]):
-        u["text"] = ev.keep_cites(ev.paren_cites(u["text"]), ok)
+    out = []
+    for p in u["parts"]:
+        ok = [c for c in p["cites"] if c in p["hit"]]
+        out.append(ev.keep_cites(p["text"], ok) if ok and len(ok) < len(p["cites"]) else p["text"])
+    if "".join(out) != ev.paren_cites(u["text"]):
+        u["text"] = "".join(out)
 
 
-def _trace(trace, u, answer, note=""):
+def _trace(trace, u, answers, note=""):
     if trace is not None:
-        trace.append(f"{note}{'✗' if u.get('problem') else '○'}｜{u['text'].strip()[:160]}" + (f"\n    ！{u['problem']}" if u.get("problem") else "")
+        mark = {None: "？", "": "○"}.get(u["problem"], "✗")
+        trace.append(f"{note}{mark}｜{u['text'].strip()[:160]}" + (f"\n    ！{u['problem']}" if u["problem"] else "")
                      + "".join(f"\n    {c.get('by')}｜{c.get('same')}｜{c.get('claim')} ← {c.get('a')} {c.get('quote')}"
-                               for c in (answer or {}).get("claims") or [] if isinstance(c, dict)))
+                               for p in u["parts"] for c in (answers.get(p["id"]) or {}).get("claims") or [] if isinstance(c, dict)))
 
 
 def plant_errors(report_md, articles, excerpts, same_outlet=grounding._same_name):
@@ -317,6 +384,8 @@ def summary_lines(info):
     if "error" in info:
         return [f"- ⚠️ 出處核對：未完成，報告照原樣（{info['error']}）"]
     head = f"- 出處核對（對不上就擋）：{info['units']} 句，拿掉 {len(info['removed'])} 句、刪短 {len(info.get('cut', []))} 句、改正出處 {len(info.get('recited', []))} 句"
+    if "unchecked" in info:
+        head += f"；⚠️ {len(info['unchecked'])} 句 AI 沒有回答，照原樣留著"
     if "titles" in info:
         head += f"；職稱改正：{'、'.join(info['titles'])}"
     if "summary_titles" in info:

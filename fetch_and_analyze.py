@@ -63,7 +63,8 @@ CHECK_MAX_OUTPUT_TOKENS = 2048
 EVIDENCE_CHECK = os.environ.get("EVIDENCE_CHECK", "on").strip().lower() != "off"
 EVIDENCE_THINKING_BUDGET = 4096
 EVIDENCE_MAX_OUTPUT_TOKENS = 16384
-EVIDENCE_TOTAL_SECONDS = 240   # 整個檢查最多用這麼久：流程上限 20 分鐘，不能為了檢查害整期沒發
+CITE_TOTAL_SECONDS = 150        # 出處核對（cite_check.py）另外最多用這麼久
+EVIDENCE_TOTAL_SECONDS = 240   # 整個檢查最多用這麼久：流程上限 25 分鐘，不能為了檢查害整期沒發
 
 BROAD_QUERY = "(政治 OR 立法院 OR 行政院 OR 總統府 OR 國民黨 OR 民進黨 OR 民眾黨) when:18h"
 
@@ -1808,15 +1809,15 @@ def enforce_evidence(report_md, articles, excerpts, trace=None):
 def enforce_cites(report_md, articles, excerpts, trace=None):
     """引的媒體沒寫那件事：改寫，仍對不上就拿掉（cite_check.py，20270102 使用者決定）。"""
     return _enforce("出處核對", report_md, lambda ask, check: cite_check.enforce(
-        report_md, articles, excerpts, ask, same_outlet, camp_key_of, check, trace))
+        report_md, articles, excerpts, ask, same_outlet, camp_key_of, check, trace), CITE_TOTAL_SECONDS)
 
 
-def _enforce(name, report_md, run):
+def _enforce(name, report_md, run, seconds=EVIDENCE_TOTAL_SECONDS):
     """回傳 (報告, 紀錄)；檢查失敗時報告照原樣，不讓整期缺刊。"""
     if not EVIDENCE_CHECK or not API_KEY:
         return report_md, {"mode": "off", "error": "已關閉或沒有金鑰"}
 
-    deadline = time.monotonic() + EVIDENCE_TOTAL_SECONDS
+    deadline = time.monotonic() + seconds
 
     def ask(prompt):
         left = deadline - time.monotonic()
