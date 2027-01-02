@@ -633,7 +633,7 @@ def extract_jsonld_body(raw_html, max_chars=MAX_EXCERPT_CHARS):
     return clean_html_text(body)[:max_chars].strip()
 
 
-PAGE_TIMES = {}  # {網址: 網頁自己寫的發布時間}，抓內文時順便記下
+PAGE_TIMES = {}  # {網址: news_time.page_time 的結果}，抓內文時順便記下
 
 
 def fetch_page_excerpt(url):

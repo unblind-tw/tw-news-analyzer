@@ -30,15 +30,16 @@ _JSONLD_RE = re.compile(r'"datePublished"\s*:\s*("(?:[^"\\]|\\.)*")')
 
 
 def parse_page_time(text):
-    """網頁寫的時間 → timestamp；沒寫時區當台灣時間。只有日期、沒有幾點幾分的不算。失敗回 0。"""
+    """網頁寫的時間 → (timestamp, 是不是標成 UTC)；沒寫時區當台灣時間。
+    只有日期的（沒寫幾點幾分，或寫成 0 點 0 分）不算。失敗回 (0, False)。"""
     s = (text or "").strip().replace("/", "-")
     m = re.match(r"(\d{4}-\d{1,2}-\d{1,2})[T\s]+(\d{1,2}:\d{2})(?::(\d{2}))?(?:\.\d+)?\s*(Z|[+-]\d{2}:?\d{2})?\s*$", s, re.IGNORECASE)
-    if not m:
-        return 0
+    if not m or re.fullmatch(r"0?0:0[01]", m.group(2)):
+        return 0, False
     try:
         dt = datetime.strptime(f"{m.group(1)} {m.group(2)}:{m.group(3) or '00'}", "%Y-%m-%d %H:%M:%S")
     except ValueError:
-        return 0
+        return 0, False
     zone = (m.group(4) or "").upper()
     if zone == "Z":
         tz = timezone.utc
@@ -47,24 +48,24 @@ def parse_page_time(text):
         tz = timezone(sign * timedelta(hours=int(zone[1:3]), minutes=int(zone[-2:])))
     else:
         tz = TW_TZ
-    return dt.replace(tzinfo=tz).timestamp()
+    return dt.replace(tzinfo=tz).timestamp(), tz.utcoffset(None) == timedelta(0)
 
 
 def page_time(raw_html):
-    """從網頁原始碼找發布時間（meta 欄位優先，再找 JSON-LD 的 datePublished）；找不到回 0。"""
+    """從網頁原始碼找發布時間（meta 欄位優先，再找 JSON-LD 的 datePublished），格式同 parse_page_time。"""
     for tag in _META_RE.findall(raw_html or ""):
         if _NAME_RE.search(tag):
             m = _CONTENT_RE.search(tag)
-            ts = parse_page_time(m.group(1)) if m else 0
-            if ts:
-                return ts
+            found = parse_page_time(m.group(1)) if m else (0, False)
+            if found[0]:
+                return found
     m = _JSONLD_RE.search(raw_html or "")
     if m:
         try:
             return parse_page_time(json.loads(m.group(1)))
         except ValueError:
-            return 0
-    return 0
+            pass
+    return 0, False
 
 
 def is_midnight(ts):
@@ -72,14 +73,15 @@ def is_midnight(ts):
     return int(ts + UTC_SLIP) % DAY < 120
 
 
-def _from_page(page_ts, rss_ts, now):
-    """網頁時間能不能用。有些網站把台灣時間標成 UTC，會晚 8 小時：減 8 小時剛好對上 RSS 才照改。"""
+def _from_page(page, rss_ts, now):
+    """網頁時間能不能用。有些網站把台灣時間標成 UTC，會晚 8 小時：標 UTC、而且減 8 小時剛好對上 RSS 才照改。"""
+    page_ts, utc = page
     def matches(ts):
         return any(abs(ts - t) <= NEAR for t in (rss_ts, rss_ts + SHIFT))
 
     if not page_ts or is_midnight(page_ts):
         return 0
-    if not matches(page_ts) and matches(page_ts - UTC_SLIP):
+    if utc and not is_midnight(rss_ts) and not matches(page_ts) and matches(page_ts - UTC_SLIP):
         return page_ts - UTC_SLIP
     # 離 RSS 時間太遠的，多半抓到相關報導、網站本身的日期或沒填的預設值（0001-01-01）
     return page_ts if rss_ts - DAY <= page_ts <= min(now + FUTURE_OK, rss_ts + SHIFT + DAY) else 0
@@ -91,7 +93,7 @@ def _set(a, ts):
 
 
 def correct(articles, page_times, now, title_key):
-    """就地校正 time_from 是 bing 的報導，回傳各種處理的篇數。page_times：{網址: 網頁發布時間}。"""
+    """就地校正 time_from 是 bing 的報導，回傳各種處理的篇數。page_times：{網址: page_time 的結果}。"""
     stats = {"page": 0, "shifted": 0, "kept": 0, "unknown": 0}
     google = {}
     for a in articles:
@@ -101,7 +103,7 @@ def correct(articles, page_times, now, title_key):
         if a.get("time_from") != "bing" or a.get("timestamp", 0) <= 0:
             continue
         ts = a["timestamp"]
-        page_ts = _from_page(page_times.get(a.get("direct_url"), 0), ts, now)
+        page_ts = _from_page(page_times.get(a.get("direct_url"), (0, False)), ts, now)
         if page_ts:
             _set(a, page_ts)
             stats["page"] += 1
