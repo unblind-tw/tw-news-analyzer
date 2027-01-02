@@ -125,8 +125,8 @@ def judge(unit, answer, arts, same_outlet):
             real.append(None)
             continue
         real.append(a["source"])
-        # by 沒填或填了沒引的媒體：被引的任何一家有寫就算
-        want = [o for o in unit["outlets"] if by and grounding._is_cited_outlet(by, o, same_outlet)] or unit["outlets"]
+        # 正文直接說是哪家寫的，就要那一家有寫；只有括號出處、或 by 沒填時，被引的任何一家有寫就算
+        want = [o for o in unit["named"] if by and grounding._is_cited_outlet(by, o, same_outlet)] or unit["outlets"]
         own = [o for o in want if grounding._is_cited_outlet(o, a["source"], same_outlet)]
         if own:
             hit.update(own)
@@ -202,6 +202,16 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
         answers = ask_units(units)
         if len(answers) * 2 < len(units):
             raise ValueError(f"AI 只回答 {len(answers)}／{len(units)} 句")
+        # AI 有時抄了別家的原文，其實被引的那家也有寫：只針對這種句子再問一次，仍要過同樣的核對
+        again = [u for u in units if "沒寫、" in judge(u, answers.get(u["id"]), arts, same_outlet)[0]]
+        if again:
+            info["asked_again"] = len(again)
+            try:
+                second = ask_units(again)
+                answers.update({u["id"]: second[u["id"]] for u in again
+                                if u["id"] in second and not judge(u, second[u["id"]], arts, same_outlet)[0]})
+            except Exception as e:  # noqa: BLE001  第二次失敗就用第一次的回答
+                print(f"⚠️ 出處再問一次失敗：{e}")
         bad = []
         for u in units:
             u["problem"], swap = judge(u, answers.get(u["id"]), arts, same_outlet)

@@ -59,26 +59,30 @@ print("=== 一、查證過的錯誤 ===")
 Q1 = "古巴駐聯合國外交代表團已要求聯合國安全理事會召開緊急會議"
 R1 = BLIND + "泛藍媒體較少提到古巴要求安理會召開緊急會議，以及中俄同聲譴責（見中央廣播電臺報導）。"
 bad1 = [claim("古巴要求安理會開會", "中央廣播電臺", "A1", Q1), claim("中俄同聲譴責", "中央廣播電臺", "A2", "中俄同聲譴責美軍空襲古巴")]
-new, info, p = run(R1, [bad1], "")
+new, info, p = run(R1, [bad1], [bad1], "")
 check("央廣沒寫中俄譴責：改不了就刪", "中俄" not in new and ev.NOTE_BLIND in new and "上報才有" in info["removed"][0]["why"], (new, info))
-new, info, p = run(R1, [bad1], "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [bad1[:1]])
-check("改寫後對得上就留下刪短的", new.endswith("較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。") and len(info["cut"]) == 1 and len(p) == 3, (new, info))
-new, info, p = run(R1, [bad1], "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [[claim("x", "中央廣播電臺")]])
+new, info, p = run(R1, [bad1], [bad1], "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [bad1[:1]])
+check("改寫後對得上就留下刪短的", new.endswith("較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。") and len(info["cut"]) == 1 and len(p) == 4, (new, info))
+new, info, p = run(R1, [bad1], [bad1], "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [[claim("x", "中央廣播電臺")]])
 check("改寫後仍對不上就刪", "安理會" not in new, new)
 new, info, p = run(R1, [[claim("安理會已開會", "中央廣播電臺", "A1", Q1, same=False)]], "")
 check("「要求開會」寫成「已開會」不算對得上", "安理會" not in new, new)
 
 R2 = HEAD + "《Newtalk新聞》提到數發部開放查詢，並說明駭客利用AI工具繞過驗證。"
-new, info, p = run(R2, [[claim("開放查詢", "Newtalk新聞", "A5", "數發部預計明日上午10時起開放民眾查詢"), claim("駭客用AI", "Newtalk新聞", "A3", "駭客疑似利用AI工具，繞過MyData的身分驗證機制")]], "")
+new, info, p = run(R2, [[claim("開放查詢", "Newtalk新聞", "A5", "數發部預計明日上午10時起開放民眾查詢"), claim("駭客用AI", "Newtalk新聞", "A3", "駭客疑似利用AI工具，繞過MyData的身分驗證機制")]], RuntimeError("x"), "")
 check("正文直接寫媒體名稱、沒有括號也查", "AI工具" not in new and info["units"] == 1, (new, info))
 
 R3 = "**【多方對照事實摘要】**：民進黨團批評數發部「該打屁股」，認為通報太慢（見自由電子報3C科技報導）。"
 ok3 = [claim("該打屁股", "自由電子報3C科技", "A4", "民進黨團批：數發部該打屁股")]
-new, info, p = run(R3, [ok3])
-check("摘要引錯媒體、別家真的有寫：改成那一家", "（見鏡報報導）" in new and info["recited"] and len(p) == 1, (new, info))
+new, info, p = run(R3, [ok3], [ok3])
+check("摘要引錯媒體、別家真的有寫：改成那一家", "（見鏡報報導）" in new and info["recited"] and len(p) == 2, (new, info))
 cheat = [claim("批評數發部", "自由電子報3C科技", "A3", "駭客疑似利用AI工具，繞過MyData的身分驗證機制")]
 new, info, p = run(R3, [cheat], "")
 check("AI 說對得上，但引號原話只在別家：仍擋", "打屁股」，認為" not in new, (new, info))
+
+right = [claim("要求開會", "中央廣播電臺", "A1", Q1)]
+new, info, p = run(BLIND + "泛藍媒體較少提到古巴要求安理會召開緊急會議（見中央廣播電臺報導）。", [[bad1[1]]], [right])
+check("AI 第一次抄了別家、再問後被引的那家有寫：留著", "緊急會議（見中央廣播電臺報導）" in new and not info["removed"] and len(p) == 2, (new, info))
 
 print("=== 二、對得上的不動 ===")
 R5 = GREEN + "泛綠媒體較少提到新北藍白合不會改變（見自由時報、鏡報報導）。"
@@ -86,7 +90,7 @@ good5 = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合�
 new, info, p = run(R5, [good5])
 check("兩家只有一家有寫：出處只留那一家", "（見自由時報報導）" in new and not info["removed"] and len(p) == 1, new)
 R6 = GREEN + "泛綠媒體較少提到新北藍白合不會改變（見鏡報報導）。"
-new, info, p = run(R6, [good5], "")
+new, info, p = run(R6, [good5], [good5], "")
 check("盲點不能改引同陣營的媒體（自由時報是泛綠）", "自由時報" not in new and info["removed"], new)
 plain_report = "**【多方對照事實摘要】**：數發部開放查詢。\n\n- **🧭 風向總評**：《上報》主導。"
 new, info, p = run(plain_report)
@@ -116,9 +120,9 @@ new, info, p = run(HEAD + "數發部通知300人。")
 check("本期資料沒有的數字：那句拿掉", "300人" not in new and info["removed"], (new, info))
 
 print("=== 四、出狀況時 ===")
-new, info, p = run(R1, [bad1], RuntimeError("x"))
+new, info, p = run(R1, [bad1], [bad1], RuntimeError("x"))
 check("改寫時 AI 失敗：拿掉對不上的句子", "中俄" not in new, new)
-new, info, p = run(R1, [bad1], "", check=lambda t: "太短")
+new, info, p = run(R1, [bad1], [bad1], "", check=lambda t: "太短")
 check("拿掉後缺必要欄位：改回原報告並留紀錄", new == R1 and info["reverted"] == "太短")
 try:
     run(R1, [])
