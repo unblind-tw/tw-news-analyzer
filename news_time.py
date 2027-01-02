@@ -5,7 +5,7 @@
 當天剛發布的報導，Bing 大多剛好早 14 小時；也有對的，光看 RSS 分不出來。Google 的時間沒有這個問題。
 
 只處理時間來自 Bing 的報導，依序：
-1. 抓得到原網頁 → 用網頁自己寫的發布時間。
+1. 抓得到原網頁 → 用網頁自己寫的發布時間（離 RSS 太遠、或剛好半夜 0 點的不用）。
 2. 同標題的 Google 報導剛好晚 14 小時 → 加 14 小時。
 3. 加 14 小時會變成未來 → 原本的時間是對的。
 4. 其他分不出來的 → 標「未知時間」，不拿來判斷誰先報。
@@ -18,6 +18,7 @@ TW_TZ = timezone(timedelta(hours=8))
 SHIFT = 14 * 3600
 UTC_SLIP = 8 * 3600
 NEAR = 30 * 60        # 網頁時間和 RSS 時間差在半小時內算同一個
+DAY = 86400
 FUTURE_OK = 10 * 60   # 容許網站時鐘快一點
 UNKNOWN = "未知時間"
 
@@ -66,16 +67,22 @@ def page_time(raw_html):
     return 0
 
 
+def is_midnight(ts):
+    """台灣時間 00:00、00:01：只有日期、沒有時間時的預設值，不能當成半夜發稿。"""
+    return int(ts + UTC_SLIP) % DAY < 120
+
+
 def _from_page(page_ts, rss_ts, now):
     """網頁時間能不能用。有些網站把台灣時間標成 UTC，會晚 8 小時：減 8 小時剛好對上 RSS 才照改。"""
     def matches(ts):
         return any(abs(ts - t) <= NEAR for t in (rss_ts, rss_ts + SHIFT))
 
-    if not page_ts:
+    if not page_ts or is_midnight(page_ts):
         return 0
     if not matches(page_ts) and matches(page_ts - UTC_SLIP):
         return page_ts - UTC_SLIP
-    return page_ts if page_ts <= now + FUTURE_OK else 0
+    # 離 RSS 時間太遠的，多半抓到相關報導、網站本身的日期或沒填的預設值（0001-01-01）
+    return page_ts if rss_ts - DAY <= page_ts <= min(now + FUTURE_OK, rss_ts + SHIFT + DAY) else 0
 
 
 def _set(a, ts):
@@ -101,8 +108,8 @@ def correct(articles, page_times, now, title_key):
         elif any(abs(g - ts - SHIFT) <= 120 for g in google.get(title_key(a["title"]), []) if title_key(a["title"])):
             _set(a, ts + SHIFT)
             stats["shifted"] += 1
-        elif ts + SHIFT > now + FUTURE_OK and datetime.fromtimestamp(ts, TW_TZ).strftime("%H:%M") not in ("00:00", "00:01"):
-            stats["kept"] += 1  # 00:00、00:01 是只有日期、沒有時間的預設值
+        elif ts + SHIFT > now + FUTURE_OK and not is_midnight(ts):
+            stats["kept"] += 1
         else:
             _set(a, 0)
             stats["unknown"] += 1

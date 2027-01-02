@@ -66,6 +66,10 @@ s, t = run([art("2026-12-31 20:31")])
 check("分不出來標未知時間", t == [nt.UNKNOWN] and s["unknown"] == 1, t)
 s, t = run([art("2027-01-01 00:00")])
 check("00:00 是預設值，標未知時間", t == [nt.UNKNOWN], t)
+for name, page in (("沒填的預設值 0001-01-01", nt.parse_page_time("0001-01-01T00:00:00")), ("好幾年前的日期", ts("2019-05-01 10:00")),
+                   ("網頁只填日期（0 點）", ts("2027-01-01 00:00"))):
+    s, t = run([art("2026-12-31 20:31")], {"https://a.tw/1": page})
+    check(f"網頁時間不能用：{name}", t == [nt.UNKNOWN] and s["page"] == 0, t)
 a = art("2026-12-31 19:20", "google")
 s, t = run([a], {"https://a.tw/1": want})
 check("Google 的時間不動", t == ["2026-12-31 19:20"] and sum(s.values()) == 0, t)
@@ -76,6 +80,14 @@ arts = [dict(art("2026-12-31 20:31"), source="聯合新聞網", bias_tag="", sni
 ex = fx.enrich_cross_camp_excerpts(arts)
 check("報導和摘錄都用校正後的時間", arts[0]["time_str"] == ex[0]["time_str"] == "2027-01-01 10:31", (arts, ex))
 check("統計寫進 fetch_stats", fx.FETCH_STATS["bing_time"]["page"] == 1)
+
+real, nt.correct = nt.correct, lambda *a: 1 / 0
+arts = [dict(art("2026-12-31 20:31"), source="聯合新聞網", bias_tag="", snippet="")]
+check("校正出錯時照原時間繼續", len(fx.enrich_cross_camp_excerpts(arts)) == 1 and "error" in fx.FETCH_STATS["bing_time"])
+nt.correct = real
+import english_edition as en  # noqa: E402
+check("英文版：未知時間不排前面", sorted(["a", "b"], key=lambda k: en._known_time({"time_str": {"a": nt.UNKNOWN, "b": "2027-01-01 10:00"}[k]}),
+                                  reverse=True) == ["b", "a"])
 
 print("=== 四、提示詞的日期換算 ===")
 note = nt.date_note(datetime(2027, 1, 2))

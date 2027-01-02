@@ -725,8 +725,11 @@ def enrich_cross_camp_excerpts(articles):
 
     # Bing 給的時間常差 14 小時：用網頁時間校正，分不出來的標「未知時間」（要在組摘錄之前做）
     before = {id(a): a["time_str"] for a in articles}
-    FETCH_STATS["bing_time"] = news_time.correct(articles, PAGE_TIMES, time.time(), title_key)
-    print(f"Bing 時間校正：{json.dumps(FETCH_STATS['bing_time'])}")
+    try:
+        FETCH_STATS["bing_time"] = news_time.correct(articles, PAGE_TIMES, time.time(), title_key)
+    except Exception as e:  # noqa: BLE001  校正出錯不影響本期報告
+        FETCH_STATS["bing_time"] = {"error": str(e)[:120] or type(e).__name__}
+    print(f"Bing 時間校正：{json.dumps(FETCH_STATS['bing_time'], ensure_ascii=False)}")
     for a in articles:
         if a.get("time_from") == "bing":
             print(f"  {before[id(a)]} → {a['time_str']}｜{a['source']}｜{a['title'][:30]}")
