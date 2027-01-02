@@ -29,8 +29,13 @@ STYLE_RE = re.compile(r"[^，。]{0,16}?(?:(?:平實|詳實|客觀|完整)(?:地
 LACK_RE = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)?(?:報導|媒體)?(?:[、與和及][^，。；、與和及]{2,10}?)*(?:等)?(?:媒體|報導)?(?:中|裡)?(?:則|均|都|也|卻)*(?:相對|比較)?"
                      r"(?:(?:較少|鮮少|很少|未|並未|沒有|不)(?:明確|特別|完整|詳細)?(?:提|報導|著墨|強調|寫|說明|交代|呈現|觸及|引述)|淡化|忽略|略過)")
 # 沒有書名號的媒體名稱：前後文要像在講媒體，才不會把「網路上報名」「公視預算」當成出處
-NAME_BEFORE = re.compile(r"(?:^|[如像據依由、與和及，。；：（(「』」）)\s]|媒體|而|但)$")
-NAME_AFTER = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)?\s*(?:[、與和及）)等也則亦特的以並]|報導|指出|提到|提及|強調|聚焦|引述|著重|側重|偏重|點出|披露|描述|記錄|刊出|直指|指|所報|回顧|分析|「)")
+NAME_BEFORE = re.compile(r"(?:^|[如像據依由、與和及，。；：（(「』」）)\s]|媒體|而|但|(?:泛[藍綠白]|傾向|陣營|媒體)的)$")
+REPORT = (r"(?:報導|指出|提到|提及|強調|聚焦|引述|引用|轉述|著重|側重|偏重|關注|凸顯|突顯|點出|披露|描述|記錄|刊出|刊登|直指|指稱|所報|回顧|分析|列出|列舉|還原|解讀|呈現|整理"
+          r"|[將把][^，。；]{0,12}(?:焦點|重點|重心|解讀)|[以從][^，。；]{0,20}(?:角度|面向|為題|標題|切入|報導|描述|形容|呈現))")
+# 媒體自己是新聞主角時（「公視的預算遭凍結」「公視與文化部協商」）不算出處，所以「的」「等」「與」後面也要接報導相關的字
+NAME_AFTER = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)?\s*(?:[（(](?:公媒|商業|泛)[^（）()]{0,6}[）)])?(?:[）)「]"
+                        r"|(?:也|則|亦|特別|並|皆|均|都|多|主要|僅|只|另|額外|平實|客觀|詳實|地|進一步|大幅|同樣|同時|詳細|完整)*" + REPORT +
+                        r"|的(?:報導|標題|內文|角度|觀點|框架)|等[^，。；]{0,8}(?:媒體|報導|" + REPORT + r")|[、與和及][^，。；]{1,40}?" + REPORT + ")")
 SUFFIX_RE = re.compile(r"(?:新聞網|新聞雲|新聞|電子報)$")
 LATIN_TAIL_RE = re.compile(r"(?<=[一-鿿])[\s\-]*[A-Za-z][A-Za-z .']*$")   # 「中央社 CNA」「公視新聞網 PNN」
 LATIN_HEAD_RE = re.compile(r"^[A-Za-z]+\s+(?=[一-鿿]{4})")             # 「Rti 中央廣播電臺」
@@ -47,6 +52,7 @@ def _aliases(source):
     """來源名稱去掉英文名、「新聞網」這類字尾後的簡稱，報告常這樣寫。"""
     names = {source, LATIN_TAIL_RE.sub("", source).strip(), LATIN_HEAD_RE.sub("", source).strip()}
     names |= {SUFFIX_RE.sub("", n).strip() for n in names}
+    names |= {k2 for f in grounding.FAMILY if any(k in source.lower() for k in f) for k in f for k2 in (k, k.upper())}  # 聯合報＝聯合新聞網
     return {n for n in names if len(n) >= 2 and n not in NOT_SHORT}
 
 
@@ -105,6 +111,7 @@ def build_prompt(units, arts):
 每一件事填：
 - "claim"：這件事，照句子的意思寫，不可以改得比較模糊。
 - "by"：句子說是哪一家寫的，從「引用的媒體」裡選一家。句子說好幾家都寫了同一件事（例如「甲報與乙報都提到…」），就每家各填一筆；句子後面的括號列了好幾家、沒有說哪件事是哪一家寫的，也是每家各填一筆，claim 的字要完全一樣。
+  例外：「泛藍媒體多聚焦甲事，較少提到乙事（見○○報導）」這種句子，○○只負責乙事；甲事是整個陣營在報的，抄任何一家的原文都可以。
 - "a" 和 "quote"：先在 by 那家媒體的報導裡找，逐字照抄原文（10～60 字，不可改字、不可拼接）。那家沒有寫、別家有寫，就抄別家的。都沒有就留空字串。
 - "same"：抄的原文是不是真的在講這件事，true 或 false。原文只寫「要求開會」，句子寫「已經開會」，就是 false；說話的人不同、批評的對象不同、時間先後相反、語氣比原文絕對，也是 false。
 
@@ -139,11 +146,17 @@ def build_fix_prompt(units, arts):
 """
 
 
+def _focus(part):
+    """盲點「泛藍媒體多聚焦甲事，較少提到乙事（見○○報導）」：回傳（甲事那段, 其餘）。甲事不是○○要負責的。"""
+    m = re.match(r"[^。；]*?(?:媒體|報導|陣營|讀者|受眾)[^，。；]{0,8}(?:聚焦|強調|著重|側重|偏重|集中|關注|報導)[^。；]*?(?=[，,][^，。；]{0,12}?(?:較少|鮮少|很少|未|沒有|淡化|忽略|略過))", part["text"])
+    return (m.group(0), part["text"][m.end():]) if m and part["where"] == "blind" else ("", part["text"])
+
+
 def quoted_elsewhere(unit, arts, same_outlet):
     """引號裡的原話：別家有、被引的媒體都沒有。回傳那些原話。"""
     own = [a for a in arts if any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in unit["outlets"])]
     out = []
-    for q in ev.QUOTED_RE.findall(unit["text"]):
+    for q in ev.QUOTED_RE.findall(_focus(unit)[1]):
         p = ev.plain(q)
         if len(p) >= MIN_QUOTED and any(p in a["plain"] for a in arts) and not any(p in a["plain"] for a in own):
             out.append(q)
@@ -177,10 +190,14 @@ def judge(part, answer, arts, same_outlet):
     # 只有括號列好幾家、沒說哪件事是哪家寫的：AI 每家各列一筆時，有一家寫了就算
     found = {ev.plain(str(c["claim"])) for c, a in facts if a in own} if not part["named"] else set()
     bad, real = [], []
+    focus, rest = map(ev._pairs, _focus(part))
     for c, a in facts:
         claim, by = str(c["claim"])[:40], str(c.get("by") or "").strip("《》 ")
         if a not in own and ev.plain(str(c["claim"])) in found:
             continue
+        mine = ev._pairs(str(c["claim"]))
+        if a and len(mine & focus) > len(mine & rest):
+            continue  # 整個陣營在報的那件事：有一家寫就算
         real.append(a)
         if not a:
             bad.append(f"找不到原文：{claim}")
@@ -188,6 +205,9 @@ def judge(part, answer, arts, same_outlet):
         # 正文直接說是哪家寫的，就要那一家有寫；只有括號出處、或 by 沒填時，被引的任何一家有寫就算
         want = [o for o in part["named"] if by and grounding._is_cited_outlet(by, o, same_outlet)] or part["outlets"]
         if any(grounding._is_cited_outlet(o, a["source"], same_outlet) for o in want):
+            # 好幾家登同一則稿：每一家都用同一段原文找一次
+            part["hit"].update(o for o in part["outlets"] if ev.find_article(
+                str(c.get("quote") or ""), "", [x for x in own if grounding._is_cited_outlet(o, x["source"], same_outlet)]))
             part["hit"].update(o for o in part["outlets"] if grounding._is_cited_outlet(o, a["source"], same_outlet))
         else:
             bad.append(f"{'、'.join(want)}沒寫、{a['source']}才有：{claim}")
@@ -323,6 +343,8 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
             for u in bad:
                 new = ev.clean_fix(u, fixes.get(u["id"]) or {}, arts, keep_speech=False)
                 u["drop"], u["why"] = True, u["why_first"]
+                if u["where"] == "blind" and re.match(r"\W*(?:則|也)?(?:較少|鮮少|很少|未|沒有|淡化|忽略)", new) and not re.match(r"\W*(?:較少|鮮少|很少|未|沒有|淡化|忽略)", u["old"]):
+                    continue  # 主詞（哪個陣營）被刪掉了
                 if new and ev.plain(new) != ev.plain(u["old"]) and _speech_kept(new, u["old"]):
                     u["text"] = new
                     u["cites"], u["named"] = outlets_in(new, sources, same_outlet)
