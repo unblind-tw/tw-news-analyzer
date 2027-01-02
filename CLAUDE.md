@@ -13,9 +13,11 @@
 | 檔案 | 用途 |
 |---|---|
 | fetch_and_analyze.py | 早中晚報：選題、抓 Google／Bing 新聞、呼叫 Gemini 分析，寫入 news_history.json |
-| grounding.py | 出處檢查：報告的數字、職稱、「見○○報導」和本期抓到的資料比對，結果存在每期的 grounding 欄位。2026-12-26 起**只記錄、不擋報告** |
+| grounding.py | 出處檢查：報告的數字、職稱、「見○○報導」和本期抓到的資料比對，結果存在每期的 grounding 欄位。本身只記錄；2027-01-02 起由 cite_check.py 拿掉數字、出處對不上的句子 |
 | blindspot.py | 盲點對照：把各陣營全部標題分開給 AI，並用程式比對「說某陣營看不到、其實同陣營有報」的句子；抓到就附證據退回重寫一次，仍矛盾只留紀錄（consistency 的 blindspot_left），不自動刪句 |
 | evidence.py | 原文根據檢查（2026-12-28 使用者決定「寧可少寫」）：人物發言、引述、出處找不到報導原句就拿掉；結果存在每期的 evidence 欄位。GitHub Variables 設 `EVIDENCE_CHECK`=off 可關閉（沒設定＝開）。試跑（Analysis Diagnose 的 full）會印出每句的原文，並故意改錯幾句看抓不抓得到 |
+| cite_check.py | 出處核對（2027-01-02 使用者決定「對不上就擋」）：句子說「某媒體報導某事」，那家要真的有寫；對不上就改引真正有寫的媒體或刪短，仍對不上就拿掉那一句；AI 沒回答的句子照原樣留著並記錄。結果存在每期的 cite_check 欄位。和 evidence.py 共用 `EVIDENCE_CHECK` 開關。試跑會故意引錯媒體看抓不抓得到 |
+| news_time.py | 報導時間：Bing 的時間常差 14 小時，改用網頁或 Google 的時間，分不出來標「未知時間」 |
 | english_edition.py、glossary_en.json | 英文版：從中文報告產生英文版，寫入 news_history_en.json；glossary 是人名與用詞對照表 |
 | media_spectrum.json | 媒體光譜（藍／綠／白／公媒商業），官網、英文版、LINE 機器人共用 |
 | app.py | Streamlit 儀表板（官網 /dashboard 嵌入），推到 main 後 Streamlit 會自動更新 |

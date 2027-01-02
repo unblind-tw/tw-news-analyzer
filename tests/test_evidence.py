@@ -248,7 +248,7 @@ ns = {"re": _re}
 exec(compile(ast.Module([n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name == "extract_stances"], []), "app.py", "exec"), ns)  # noqa: S102
 REP_S = "**【當事人表態對照】**：\n- ⬜ 民眾黨：未表態\n\n---"
 SUM_S = {"summary": "國民黨立委質疑預算編列不當。行政院長卓榮泰回應依法行政。"}
-check("儀表板：查過的期別不從摘要拼湊立場，舊期別照舊", ns["extract_stances"]({"report": REP_S, "evidence": {"units": 5}}, SUM_S) == [] and ns["extract_stances"]({"report": REP_S}, SUM_S))
+check("儀表板：查過的期別不從摘要拼湊立場，舊期別照舊", ns["extract_stances"]({"report": REP_S, "evidence": {"units": 5}}, SUM_S) == [] and ns["extract_stances"]({"report": REP_S, "evidence": {"error": "x"}, "cite_check": {"units": 5}}, SUM_S) == [] and ns["extract_stances"]({"report": REP_S}, SUM_S))
 import english_edition as ee  # noqa: E402
 src_en = open(os.path.join(SRC, "english_edition.py"), encoding="utf-8").read()
 check("英文版：拿掉的欄位不可自己補", "{unlisted_rule}" in src_en and ev.NOTE_OTHER.endswith("因此不列。") and ev.NOTE_BLIND.endswith("因此不列。"))

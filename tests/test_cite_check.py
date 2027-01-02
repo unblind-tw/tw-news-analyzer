@@ -89,7 +89,7 @@ check("AI 第一次抄了別家、再問後被引的那家有寫：留著", "緊
 print("=== 二、對得上的不動 ===")
 R5 = GREEN + "泛綠媒體較少提到新北藍白合不會改變（見自由時報、鏡報報導）。"
 good5 = [claim("不會改變", "自由時報", "A6", "新北所有的藍白合在選前、選舉中間跟選後都不會改變")]
-new, info, p = run(R5, [good5])
+new, info, p = run(R5, [good5 + [claim("不會改變", "鏡報")]])
 check("兩家只有一家有寫：出處只留那一家", "（見自由時報報導）" in new and not info["removed"] and len(p) == 1, new)
 R6 = GREEN + "泛綠媒體較少提到新北藍白合不會改變（見鏡報報導）。"
 new, info, p = run(R6, [good5], [good5], "")
@@ -155,6 +155,49 @@ wire = ARTS + [{"source": "中央社", "title": "行政院通過總預算案送�
 W = BLIND + "泛藍媒體較少提到行政院通過總預算案（見民視新聞網報導）。"
 new, info, p = run(W, [[claim("通過總預算", "民視新聞網", "A7", "行政院通過總預算案送立法院審議")]], arts=wire)
 check("兩家登同一則稿、AI 填另一家的編號：算對得上", new == W and len(p) == 1, (new, info))
+
+print("=== 三之三、第二輪審查找到的情況 ===")
+check("刪掉誰說的、只剩指控：不行", not cc._speech_kept("數發部隱匿資安漏洞。", "民進黨團批評數發部隱匿資安漏洞，引發民眾恐慌。")
+      and cc._speech_kept("民進黨團批評數發部隱匿資安漏洞。", "民進黨團批評數發部隱匿資安漏洞，引發民眾恐慌。"))
+ST = [{"source": "上報", "title": "黃大明要求道歉並徹查全案 - 上報", "snippet": ""}, {"source": "中央社", "title": "行政院記者會 - 中央社", "snippet": ""}]
+for who, good in (("李小華", False), ("黃大明", True)):
+    text = f"**【當事人表態對照】**：\n- 🟦 {who}：要求道歉並徹查全案，並公布名單（見中央社報導）。"
+    c = [claim("要求道歉並徹查", "中央社", "A1", "黃大明要求道歉並徹查全案")]
+    new, info, p = run(text, [c], [c], "", arts=ST)
+    check(f"表態改引別家：那家要有這位當事人（{who}）", ("見上報報導" in new) == good and f"{who}說：" in p[0], (new, info))
+two = HEAD + "自由時報偏重地方人選角度，鏡報則提到民進黨團批評數發部（見鏡報報導）。"
+c = [claim("民進黨團批評數發部", "鏡報", "A4", "民進黨團批：數發部該打屁股")]
+new, info, p = run(two, [c], [c])
+check("其中一家只有形容寫法：不刪，記成沒查到", new == two and info.get("unchecked"), (new, info))
+text = "**【多方對照事實摘要】**：副市長李四川今天出席活動，各界關注後續動向。"
+for title, want in (("李四川市長參選人登記", text), ("市長李四川出席", text.replace("副市長", "市長"))):
+    new, info, p = run(text, arts=[{"source": "中央社", "title": title + " - 中央社", "snippet": ""}])
+    check(f"職稱只認緊接在名字前面的：{title}", new == want, new)
+text = HEAD + "行政院已撥款（見報導者），新北藍白合不會改變（見自由時報報導）。"
+new, info, p = run(text, [[claim("不會改變", "自由時報", "A6", N6)]])
+check("第一個括號認不出媒體：前半句不會消失", new == text, new)
+TB = "### 1. 光譜\n| 立場分類 | 上榜媒體 | 主打敘事框架 | 結論 |\n|---|---|---|---|\n| 🟩 泛綠 | 自由時報 | 聚焦布局，如自由時報報導林家興退選。 | 支持綠營 |"
+c = [claim("林家興退選", "自由時報")]
+new, info, p = run(TB, [c], [c], "")
+check("表格框架欄直接寫媒體名稱也查", info["units"] == 1 and "林家興" not in new and "支持綠營" in new, (new, info))
+pnn = ["公視新聞網 PNN", "中央社 CNA", "TVBS新聞", "Rti 中央廣播電臺"]
+check("來源名稱帶英文也認得", len(cc._names_in("公視新聞網指出甲事，中央社報導乙事，TVBS新聞網提到丙事，中央廣播電臺指出丁事", pnn, fx.same_outlet)) == 4)
+check("報導內容有「未」「沒有」不算沒報", len(cc._names_in("自由時報指出未來三年預算倍增，上報報導藍營沒有提出配套", ["自由時報", "上報"], fx.same_outlet)) == 2
+      and not cc._names_in("泛藍媒體如上報、中央社則較少提到", ["上報", "中央社"], fx.same_outlet))
+def odd(prompt):
+    return json.dumps({"units": [{"id": f"X{i}", "claims": [claim("x", "")]} for i in range(9)]})
+try:
+    cc.enforce(BLIND + "泛藍媒體較少提到新北藍白合（見自由時報報導）。", ARTS, [], odd, same_outlet=fx.same_outlet)
+    check("AI 編號對不上：算沒完成", False)
+except ValueError:
+    check("AI 編號對不上：算沒完成", True)
+text = "### 3. 缺口\n- **缺失拼圖**：自由時報報導數發部該打屁股（見自由時報報導）。後續程序仍待說明。"
+c = [claim("該打屁股", "自由時報")]
+new, info, p = run(text, [c], [c], "")
+check("欄位刪到太短：只換那一欄的說明", "打屁股" not in new and "因此不列" in new, (new, info))
+text = "**【多方對照事實摘要】**：新北藍白合在選前選後都不會改變（見自由時報、上報報導）。"
+new, info, p = run(text, [[claim("不會改變", "自由時報", "A6", N6)]])
+check("AI 沒查到的那家出處不刪", new == text, (new, info))
 
 print("=== 四、出狀況時 ===")
 new, info, p = run(R1, [bad1], [bad1], RuntimeError("x"))

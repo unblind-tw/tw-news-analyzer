@@ -183,8 +183,11 @@ def parse(report_md):
                 first = 3
             else:  # 「- 陣營：媒體｜框架｜結論」或「- 陣營｜媒體｜框架｜結論」
                 first = 1 if re.search(r"[：:]", line.split(sep)[0]) else 2
-            rows.append({"kind": "table", "sep": sep, "cells": [cell_of(c, "table") if n == first and not header else [{"text": c, "drop": False}]
-                                                                for n, c in enumerate(line.split(sep))]})
+            cells = [cell_of(c, "table") if n == first and not header else [{"text": c, "drop": False}] for n, c in enumerate(line.split(sep))]
+            if not header:
+                for part in cells[first] if first < len(cells) else []:
+                    part["framing"] = True  # 出處核對（cite_check.py）用：這一欄每一句都要看
+            rows.append({"kind": "table", "sep": sep, "cells": cells})
         else:
             lm = LABEL_RE.match(line)
             skipping = skipping and "**" not in line
