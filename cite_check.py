@@ -56,8 +56,8 @@ def _aliases(source):
     return {n for n in names if len(n) >= 2 and n not in NOT_SHORT}
 
 
-def _names_in(text, sources, same_outlet):
-    """正文直接寫出的媒體（報導裡說它寫了什麼）；「UDN較少提到…」說的是它沒寫，不算。"""
+def _names_in(text, sources, same_outlet, lacking=False):
+    """正文直接寫出的媒體（報導裡說它寫了什麼）；「UDN較少提到…」說的是它沒寫，不算（lacking=True 時只回傳這種）。"""
     hits = [(m.start(), m.end(), m.group(1).strip()) for m in BOOK_RE.finditer(text)
             if any(grounding._is_cited_outlet(m.group(1).strip(), s, same_outlet) for s in sources)]
     # 簡稱比對不到來源時，用來源的全名
@@ -65,9 +65,9 @@ def _names_in(text, sources, same_outlet):
     for n in sorted(names, key=len, reverse=True):
         for m in re.finditer(re.escape(n), text):
             if not any(a < m.end() and m.start() < b for a, b, _ in hits) \
-                    and NAME_BEFORE.search(text[:m.start()]) and NAME_AFTER.match(text[m.end():]):
+                    and NAME_BEFORE.search(text[:m.start()]) and (NAME_AFTER.match(text[m.end():]) or LACK_RE.match(text[m.end():])):
                 hits.append((m.start(), m.end(), names[n]))
-    return [n for _, end, n in sorted(hits) if not LACK_RE.match(text[end:])]
+    return [n for _, end, n in sorted(hits) if bool(LACK_RE.match(text[end:])) == lacking]
 
 
 def outlets_in(text, sources, same_outlet):
@@ -88,7 +88,9 @@ def split_parts(unit, sources, same_outlet):
         part["outlets"] = list(dict.fromkeys(part["cites"] + part["named"]))
         # 已經認出一家，句子裡還有別家的名字、但寫法認不出來：那家有寫也算，免得把對的刪掉
         body = ev.CITE_PAREN_RE.sub("", part["text"])
-        part["loose"] = [s for s in sources if any(n in body for n in _aliases(s))] if part["named"] else []
+        known = part["named"] + _names_in(body, sources, same_outlet, lacking=True)
+        part["loose"] = [s for s in sources if any(n in body for n in _aliases(s)) and not any(
+            grounding._is_cited_outlet(k, s, same_outlet) or _aliases(k) & _aliases(s) for k in known)] if part["named"] else []
         if part["outlets"]:
             unit["parts"].append(part)
             lead = ""
@@ -273,11 +275,24 @@ def fix_titles(text, arts):
     return text, notes
 
 
-def _rounded(text, shown, value, known):
-    """「逾1.5萬人」對「15,379人」：報告寫約數、報導有相近的數字就算有根據。"""
-    i = grounding._norm(text).find(shown)
-    near = grounding._norm(text)[max(0, i - 3):i + len(shown) + 2]
-    return value and re.search(r"逾|近|約|超過|破|多|餘|上下|左右", near) and any(abs(v - value) <= 0.1 * value for v in known)
+def _rounded(text, shown, arts):
+    """「逾1.5萬人」對「15,379人」：單位相同、方向對、差一成以內，才算約數有根據。百分比、席次、票數要完全一樣。"""
+    text = grounding._norm(text)
+    i, value = text.find(shown), dict(grounding._numbers(text)).get(shown)
+    unit = re.sub(r"^[\d.,千百兆億萬]+", "", shown)
+    before, after = text[max(0, i - 3):i], text[i + len(shown):i + len(shown) + 2]
+    if not value or not unit or unit[0] in "%％席票成歲年月日點":
+        return False
+    up = bool(re.search(r"逾|超過|破|多|餘", before[-2:] + after[:1]))
+    down = bool(re.search(r"近|將近|不到", before[-2:]))
+    if not (up or down or re.search(r"約", before[-2:]) or re.match(r"上下|左右", after)):
+        return False
+    for a in arts:
+        for token, v in grounding._numbers(a["text"]):
+            u = re.sub(r"^[\d.,千百兆億萬]+", "", token)
+            if u and u[0] == unit[0] and v and abs(v - value) <= 0.1 * value and not (up and v < value) and not (down and v > value):
+                return True
+    return False
 
 
 def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name, camp_of=None, check=None, trace=None):
@@ -386,9 +401,7 @@ def enforce(report_md, articles, excerpts, ask, same_outlet=grounding._same_name
             continue
         issues = [i for i in grounding.check_grounding(p["text"], articles, excerpts, same_outlet)["issues"] if i["kind"] != "title"]
         if any(i["kind"] == "number" for i in issues):
-            known = set().union(*(grounding._values(a["text"]) for a in arts))
-            values = dict(grounding._numbers(p["text"]))
-            issues = [i for i in issues if i["kind"] != "number" or not _rounded(p["text"], i["quote"], values.get(i["quote"]), known)]
+            issues = [i for i in issues if i["kind"] != "number" or not _rounded(p["text"], i["quote"], arts)]
         if issues:
             p.setdefault("where", where)
             p["drop"], p["why"] = True, f"「{issues[0]['quote']}」{issues[0]['problem']}"

@@ -235,6 +235,22 @@ check("約數有相近的數字：不刪", new == t, (new, info))
 new, info, p = run(t.replace("1.5", "8.5"), arts=LI)
 check("約數差很多仍拿掉", info["removed"], (new, info))
 
+print("=== 三之六、第五輪審查找到的情況 ===")
+hit4, hit6 = "民進黨團批：數發部該打屁股", N6
+text = HEAD + "自由時報強調民進黨團批數發部，鏡報則聚焦新北藍白合不會改變。"
+c = [claim("民進黨團批數發部", "自由時報", "A4", hit4), claim("藍白合不會改變", "鏡報", "A6", hit6)]
+new, info, p = run(text, [c], [c], "")
+check("兩家互換：擋", info["removed"], (new, info))
+text = HEAD + "鏡報報導新北藍白合不會改變，自由時報則較少提到。"
+c = [claim("藍白合不會改變", "鏡報", "A6", hit6)]
+new, info, p = run(text, [c], [c], "")
+check("說沒報的那家才有寫：擋", info["removed"], (new, info))
+NU = [{"source": "中央社", "title": "2026年集會現場湧入群眾，張清照得票率52%當選 - 中央社", "snippet": "共15,379人參觀"}]
+for t, keep in (("現場湧入逾2200人參加集會", False), ("張清照拿下破56%得票率當選", False), ("特展吸引逾1.5萬人參觀", True), ("特展吸引近1.5萬人參觀", False)):
+    t = "**【多方對照事實摘要】**：" + t + "，各界持續關注後續發展情況。"
+    new, info, p = run(t, arts=NU)
+    check(f"約數：{t[14:28]}", (new == t) == keep, (new, info))
+
 print("=== 四、出狀況時 ===")
 new, info, p = run(R1, [bad1], [bad1], RuntimeError("x"))
 check("改寫時 AI 失敗：拿掉對不上的句子", "中俄" not in new, new)
